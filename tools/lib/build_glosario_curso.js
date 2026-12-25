@@ -35,7 +35,7 @@ var FIN = {
     else fijas[llave(low(m[1]), p[0])] = [p.length > 1 ? p[0] : m[1], p[p.length - 1], 1];
   });
   // the words of each week: one word, its article aside
-  (course.weeks || []).forEach(function (w) { (w.vocab || []).forEach(function (v) {
+  (course.weeks || []).forEach(function (w) { (w.vocab || []).concat(w.mas || []).forEach(function (v) {
     var b = art ? v[0].replace(art, "").trim() : v[0]; if (/\s|[\/(]/.test(b)) return;
     put(b, v[0], v[1], w.week); lemas.push({ f: fold(b), lema: v[0], es: v[1], w: w.week, n: b !== v[0] });
   }); });

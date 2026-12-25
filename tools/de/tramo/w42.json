@@ -1,0 +1,176 @@
+{
+ "week": 42,
+ "level": "C1",
+ "lettura": {
+  "title": "Vier Tage, und dann?",
+  "emoji": "⏳",
+  "genre": "Essay",
+  "grammar": "argumentar: einerseits, hingegen, zwar … jedoch, wer das behauptet, übersieht",
+  "text": "Im Jahr 1930 schrieb der Ökonom John Maynard Keynes einen kurzen Text für seine Enkel, die er nicht hatte. In hundert Jahren, so vermutete er, werde man nur noch fünfzehn Stunden pro Woche arbeiten. Die Maschinen würden den Rest erledigen, und das größte Problem der Menschheit werde darin bestehen, die freie Zeit sinnvoll zu füllen. Die hundert Jahre sind fast vorbei. Die Maschinen sind da. Die fünfzehn Stunden sind es nicht.\n\nSeit einigen Jahren wird nun über einen bescheideneren Vorschlag gestritten: vier Tage statt fünf, bei vollem Lohn. Die Befürworter verweisen auf Versuche in mehreren Ländern. Dort seien die Beschäftigten gesünder und zufriedener gewesen, und die meisten Betriebe hätten nicht weniger verkauft als zuvor. Wer ausgeruht ist, so das Argument, macht weniger Fehler und verschwendet weniger Zeit in Sitzungen, die auch eine Mail hätten sein können.\n\nDagegen lässt sich einiges einwenden. An solchen Versuchen nehmen vor allem Firmen teil, die ohnehin an die Idee glauben, und das verfälscht das Ergebnis. Außerdem ist ein Büro kein Krankenhaus. Ein Bericht lässt sich in vier Tagen schreiben, wenn man sich konzentriert. Ein Patient hingegen muss sieben Tage in der Woche gepflegt werden, und zwar nicht schneller. Wer dort die Arbeitszeit verkürzt, braucht mehr Personal, und genau daran fehlt es. Die Vier-Tage-Woche droht also zu einem Vorrecht derer zu werden, die ohnehin schon bequem sitzen.\n\nDieser Einwand wiegt schwer. Er beweist jedoch weniger, als er zu beweisen scheint. Als im 19. Jahrhundert der Zehnstundentag gefordert wurde, hieß es ebenfalls, die Fabriken könnten sich das nicht leisten. Als der freie Samstag kam, warnte man vor dem Ruin. «Samstags gehört Vati mir», stand 1956 auf einem Plakat der Gewerkschaften, und viele hielten es für eine Frechheit. Heute würde niemand den freien Samstag als Geschenk bezeichnen. Was unbezahlbar schien, wurde erst zur Ausnahme, dann zur Regel und schließlich so selbstverständlich, dass man vergaß, dass es erkämpft worden war.\n\nZwar wäre es naiv, daraus zu schließen, dass jede Verkürzung gelingt. Aber die Geschichte zeigt immerhin, dass die Länge des Arbeitstages kein Naturgesetz ist. Sie ist das Ergebnis eines Streits darüber, wem die gewonnene Zeit gehört. Jede neue Maschine stellt diese Frage von Neuem: Arbeiten wir weniger, oder stellen wir mehr her? Bisher lautete die Antwort fast immer: mehr.\n\nVielleicht liegt hier der eigentliche Kern der Debatte. Wir reden über Stunden und Prozente, als ginge es um eine Rechenaufgabe. In Wahrheit geht es um die Frage, was wir mit dem fünften Tag anfangen würden. Keynes fürchtete, die Menschen könnten an der Freiheit scheitern, weil sie verlernt hätten, etwas zu tun, das keinen Zweck hat. Der Verdacht ist nicht unbegründet. Wer am freien Freitag seine Mails liest, hat keinen freien Tag gewonnen, sondern nur einen unbezahlten Arbeitstag.\n\nIch bin trotzdem für den Versuch, auch in den Krankenhäusern, und gerade dort. Nicht weil er billig wäre, sondern weil eine Gesellschaft, in der die Pflegenden selbst krank werden, bereits teuer genug bezahlt. Und falls wir wirklich nicht wissen sollten, was wir mit der Zeit anfangen sollen, wäre auch das eine Erkenntnis. Man könnte an einem Freitag damit beginnen, darüber nachzudenken.",
+  "gloss": {
+   "ökonom": "economista",
+   "vermutete": "suponía",
+   "bestehen": "(darin bestehen) consistir en",
+   "bescheideneren": "más modesta",
+   "lohn": "salario",
+   "befürworter": "los que están a favor",
+   "ausgeruht": "descansado",
+   "verschwendet": "desperdicia",
+   "einwenden": "objetar",
+   "ohnehin": "de todos modos",
+   "verfälscht": "distorsiona",
+   "hingegen": "en cambio",
+   "gepflegt": "atendido, cuidado",
+   "verkürzt": "acorta",
+   "droht": "amenaza con",
+   "vorrecht": "privilegio",
+   "einwand": "objeción",
+   "wiegt": "(schwer wiegen) pesar mucho",
+   "gewerkschaften": "sindicatos",
+   "frechheit": "descaro",
+   "selbstverständlich": "obvio, natural",
+   "erkämpft": "conseguido luchando",
+   "immerhin": "al menos",
+   "naturgesetz": "ley de la naturaleza",
+   "rechenaufgabe": "cuenta, problema de cálculo",
+   "scheitern": "fracasar",
+   "verlernt": "desaprendido",
+   "zweck": "fin, propósito",
+   "verdacht": "sospecha",
+   "pflegenden": "los que cuidan enfermos",
+   "erkenntnis": "descubrimiento, saber algo nuevo"
+  },
+  "questions": [
+   [
+    "Was hatte Keynes 1930 erwartet?",
+    [
+     "Dass man im 21. Jahrhundert kaum noch arbeitet",
+     "Dass seine Enkel reich werden",
+     "Dass man im 21. Jahrhundert vier Tage pro Woche arbeitet",
+     "Dass die Maschinen verschwinden"
+    ],
+    "Dass man im 21. Jahrhundert kaum noch arbeitet"
+   ],
+   [
+    "Warum sind die Versuche mit der Vier-Tage-Woche nur bedingt aussagekräftig?",
+    [
+     "Sie fanden nur in Fabriken statt",
+     "Es fehlen genaue Daten zur Gesundheit der Beschäftigten",
+     "Sie dauerten nur vier Tage",
+     "Es machen vor allem überzeugte Firmen mit"
+    ],
+    "Es machen vor allem überzeugte Firmen mit"
+   ],
+   [
+    "Wozu dient das Beispiel vom freien Samstag?",
+    [
+     "Es zeigt, dass Gewerkschaften immer gewinnen",
+     "Es zeigt, dass Fabriken pleitegingen",
+     "Es zeigt, dass Plakate nichts bewirken",
+     "Es zeigt, dass Unmögliches normal werden kann"
+    ],
+    "Es zeigt, dass Unmögliches normal werden kann"
+   ],
+   [
+    "Worum geht es nach Ansicht des Autors im Kern?",
+    [
+     "Um den Preis der Maschinen",
+     "Um die genaue Zahl der Stunden in jedem Beruf",
+     "Um die Rechte der Firmen",
+     "Um die Frage, was wir mit freier Zeit tun"
+    ],
+    "Um die Frage, was wir mit freier Zeit tun"
+   ],
+   [
+    "Welche Position vertritt der Autor am Schluss?",
+    [
+     "Man soll es versuchen, auch in der Pflege",
+     "Man soll bei fünf Tagen bleiben",
+     "Man soll es zuerst nur in den Büros versuchen",
+     "Man soll fünfzehn Stunden arbeiten"
+    ],
+    "Man soll es versuchen, auch in der Pflege"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Autor verschweigt die Argumente gegen die Vier-Tage-Woche.",
+    "falsch",
+    "Dagegen lässt sich einiges einwenden."
+   ],
+   [
+    "Das Plakat «Samstags gehört Vati mir» stammt aus dem Jahr 1956.",
+    "richtig"
+   ],
+   [
+    "In einem Krankenhaus lässt sich die Arbeit nicht einfach beschleunigen.",
+    "richtig"
+   ],
+   [
+    "Der Autor hält die Länge des Arbeitstages für ein Naturgesetz.",
+    "falsch",
+    "dass die Länge des Arbeitstages kein Naturgesetz ist"
+   ],
+   [
+    "Keynes selbst arbeitete nur fünfzehn Stunden pro Woche.",
+    "steht nicht im Text"
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá las palabras que oponen o conceden (jedoch, hingegen, zwar, trotzdem)",
+   "targets": [
+    "dagegen",
+    "hingegen",
+    "jedoch",
+    "zwar",
+    "aber",
+    "immerhin",
+    "trotzdem",
+    "ohnehin"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "la tesis",
+    [
+     "vier-tage-woche",
+     "eingeführt"
+    ]
+   ],
+   [
+    "dos argumentos",
+    [
+     "erstens",
+     "zweitens",
+     "außerdem"
+    ]
+   ],
+   [
+    "una objeción",
+    [
+     "einwenden",
+     "einwand",
+     "gegner"
+    ]
+   ],
+   [
+    "un cierre",
+    [
+     "insgesamt",
+     "zusammenfassend",
+     "abschließend"
+    ]
+   ]
+  ],
+  "genre": "eroerterung",
+  "title": "Der fünfte Tag",
+  "fonte": "lettura",
+  "min": 169,
+  "max": 229,
+  "t": "Schreib eine Erörterung zu der Frage: Sollte die Vier-Tage-Woche bei vollem Lohn eingeführt werden? Nenn eine klare These, mindestens zwei Argumente mit Beispielen, einen Einwand mit deiner Antwort darauf und einen Schluss. Bezieh dich auf den Essay, aber mit eigenen Worten.",
+  "es": "Texto argumentativo: tesis, dos argumentos con ejemplos, una objeción y tu respuesta, y un cierre. Podés apoyarte en el ensayo, con tus palabras. Usá *zwar … jedoch, hingegen, dagegen lässt sich einwenden*.",
+  "model": "Kaum ein Vorschlag wird in den Betrieben so heftig diskutiert wie die Vier-Tage-Woche. Meiner Ansicht nach sollte sie eingeführt werden, allerdings Schritt für Schritt und nicht überall auf dieselbe Weise.\n\nErstens spricht die Gesundheit dafür. Wer drei Tage Zeit hat, sich zu erholen, wird seltener krank. Eine Freundin von mir arbeitet seit einem Jahr in einer Agentur mit diesem Modell. Früher kam sie jeden Montag müde ins Büro, heute kommt sie gern. Zweitens zwingt die kürzere Zeit dazu, unnötige Aufgaben zu streichen. In vielen Firmen verbringt man Stunden in Besprechungen, nach denen niemand weiß, was entschieden wurde.\n\nDagegen lässt sich einwenden, dass man in der Pflege oder in der Schule nicht einfach schneller arbeiten kann. Das stimmt zwar, beweist jedoch nur, dass dort mehr Personal nötig ist. Dieses findet man leichter, wenn die Bedingungen besser werden. Außerdem hat man auch vor dem freien Samstag gewarnt, und heute möchte ihn niemand mehr abgeben.\n\nZusammenfassend lässt sich sagen: Die Frage ist nicht, ob wir uns den freien Tag leisten können, sondern wem die Zeit gehört, die uns die Technik schenkt. Bisher haben wir sie fast immer in mehr Arbeit verwandelt. Es wäre an der Zeit, es einmal anders zu versuchen, und zwar zuerst bei denen, die für andere sorgen."
+ }
+}

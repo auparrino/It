@@ -218,6 +218,7 @@
       icsSummary: "☕ Kaffeepause: 3 minutos de alemán", icsAlarm: "Los geht's! 3 minutos de alemán",
       dgNotes: "Samstag… Freunde… zum Glück…", dgText: "Rekonstruiere den Text…",
       parlaIn: "Schreib auf Deutsch…", send: "Senden", hi: "Hallo! Wie geht's?", ok: "Verstanden.",
+      sello: "DEUTSCHLAND",   // la estampilla de la hoja (camino.js)
       scriviIn: "Schreib hier, auf Deutsch…",
       switchTo: "Cambiar a Italiano 🇮🇹", switchCode: "it",
       // The 52 weeks are there, but not every module yet: the first start

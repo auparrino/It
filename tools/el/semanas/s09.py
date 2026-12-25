@@ -22,7 +22,7 @@ WEEK = {
         "*Πόσο κάνει;* para una cosa, *Πόσο κάνουν;* para varias.",
     ],
     "lesson": {
-        "intro": "Vamos al mercado. Para comprar tomates, aceitunas y naranjas hace falta el acusativo en plural; para decir qué te gusta, *μου αρέσει*, que es un regalo para quien habla castellano; y para elegir, los colores y las cantidades.",
+        "intro": "Vamos al mercado a comprar tomates, aceitunas y naranjas. Aprendés a pedir varias cosas a la vez, a decir qué te gusta, que en griego se arma igual que en castellano, y a hablar de colores y cantidades.",
         "parts": [
             {"h": "El acusativo plural", "blocks": [0, 1, 2]},
             {"h": "Me gusta, me gustan", "blocks": [3, 4]},
@@ -30,8 +30,9 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "Los artículos: τους, τις, τα",
-                "r": "En la semana 5 viste el acusativo singular: lo que comés, tomás o querés va con *τον, την, το*. En plural los artículos son *τους* (masculino), *τις* (femenino) y *τα* (neutro). En nominativo, *οι* era uno solo para masculino y femenino; en acusativo **se separan**.",
+                "h": "Τους, τις, τα: lo que comprás, en plural",
+                "r": "Cuando comprás o querés varias cosas, *οι* también cambia. Para los masculinos es *τους*, *ξέρω **τους** φίλους σου*; para los femeninos, *τις*, *αγοράζω **τις** ντομάτες*. *Τα* queda igual.",
+                "p": ["Es lo mismo que viste en la semana 5 con *τον* y *την*, pero para varios. Fijate que acá «los» y «las» se separan."],
                 "table": {"head": ["Género", "Nominativo (quién)", "Acusativo (qué, a quién)"], "rows": [
                     ["masculino", "οι φίλοι", "τους φίλους"],
                     ["femenino", "οι ντομάτες", "τις ντομάτες"],
@@ -57,7 +58,8 @@ WEEK = {
             },
             {
                 "h": "El masculino: -οι → -ους",
-                "r": "Los masculinos en *-ος*, que en nominativo plural hacen *-οι*, en acusativo plural hacen *-ους*: *οι φίλοι → τους φίλους*. Los masculinos en *-ας* y en *-ης*, que hacen el plural en *-ες*, **no cambian**: *οι άντρες → τους άντρες*.",
+                "r": "Los masculinos que en plural terminan en *-οι* pasan a *-ους*: *οι φίλοι*, pero *έχω πολλούς φίλ**ους***, tengo muchos amigos.",
+                "p": ["Los que terminan en *-ες* no cambian: *οι άντρες*, *τους άντρες*."],
                 "table": {"head": ["Singular", "Nominativo plural", "Acusativo plural"], "rows": [
                     ["ο φίλος", "οι φίλοι", "τους φίλους"],
                     ["ο αδελφός", "οι αδελφοί", "τους αδελφούς"],
@@ -72,7 +74,7 @@ WEEK = {
                     ["Ο Νίκος έχει τρεις σκύλ*ους*.", "Nikos tiene tres perros."],
                     ["Αγαπάω τους γον*είς* μου.", "Quiero a mis padres."],
                 ],
-                "warn": "Después de *έχω, θέλω, αγοράζω, αγαπάω* no puede quedar el nominativo: no «έχω δύο αδελφοί» sino *έχω δύο αδελφούς*. En castellano no se nota («tengo dos hermanos»); en griego sí.",
+                "warn": "«Tengo dos hermanos» es *έχω δύο αδελφούς*. En castellano no cambia nada, y por eso sale *αδελφοί*.",
                 "tip": "*-ους* se lee «us» y es la misma terminación del artículo: *τους φίλους*, *τους δρόμους*. Riman.",
                 "more": ["Los que agregaban una sílaba en plural no cambian: *οι παππούδες → τους παππούδες*, *οι καφέδες → τους καφέδες*. *Θέλουμε δύο καφέδες.*"],
                 "q": [
@@ -86,7 +88,7 @@ WEEK = {
             },
             {
                 "h": "El femenino y el neutro: no cambian",
-                "r": "Buena noticia: los femeninos y los neutros tienen en acusativo plural **la misma forma** que en nominativo plural. Solo cambia el artículo femenino: *οι → τις*. Así, *οι ντομάτες → τις ντομάτες* y *τα μήλα → τα μήλα*.",
+                "r": "Con los femeninos y los neutros cambia a lo sumo el artículo, nunca la palabra: *οι ντομάτες*, *θέλω τις ντομάτες*; *τα μήλα*, *θέλω τα μήλα*.",
                 "table": {"head": ["Singular", "Nominativo plural", "Acusativo plural"], "rows": [
                     ["η ντομάτα", "οι ντομάτες", "τις ντομάτες"],
                     ["η πατάτα", "οι πατάτες", "τις πατάτες"],
@@ -115,7 +117,8 @@ WEEK = {
             },
             {
                 "h": "Μου αρέσει, μου αρέσουν",
-                "r": "*Μου αρέσει* funciona **como «me gusta»**: lo que gusta es el sujeto, y el verbo va en singular o en plural según sea una cosa o varias. *Μου αρέσει ο καφές* (me gusta el café), *Μου αρέσουν οι ελιές* (me gustan las aceitunas). Lo que gusta va en **nominativo y con artículo**.",
+                "r": "Se arma igual que «me gusta»: *μου αρέσει ο καφές*, me gusta el café. Si son varias cosas, el verbo va en plural: *μου αρέσουν οι ελιές*, me gustan las aceitunas.",
+                "p": ["El café es el que gusta, el que hace la acción, y por eso queda como siempre: *ο καφές*. Podés seguir tu castellano palabra por palabra."],
                 "table": {"head": ["", "Una cosa", "Varias cosas"], "rows": [
                     ["me gusta(n)", "Μου αρέσει το ψάρι.", "Μου αρέσουν τα ψάρια."],
                     ["no me gusta(n)", "Δεν μου αρέσει το κρέας.", "Δεν μου αρέσουν οι πατάτες."],
@@ -127,7 +130,7 @@ WEEK = {
                     ["*Δεν μου αρέσει* το γάλα.", "No me gusta la leche."],
                     ["*Μου αρέσει* πολύ η θάλασσα.", "Me gusta mucho el mar."],
                 ],
-                "warn": "Lo que gusta no va en acusativo: no «μου αρέσει τον καφέ» sino *μου αρέσει ο καφές*. Y lleva artículo aunque hables en general: *Μου αρέσουν οι ντομάτες*, igual que «me gustan **los** tomates».",
+                "warn": "Después de una semana diciendo *θέλω τον καφέ*, sale *μου αρέσει τον καφέ*. Con *αρέσει* va *ο καφές*.",
                 "tip": "Si en castellano dirías «gusta», va *αρέσει*; si dirías «gustan», *αρέσουν*. Esta vez el griego y el castellano piensan igual.",
                 "more": ["*Δεν* va delante de todo el bloque: *Δεν μου αρέσει*. Nunca «μου δεν αρέσει»."],
                 "q": [
@@ -199,8 +202,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "La concordancia: el adjetivo copia todo",
-                "r": "El adjetivo va **delante** del sustantivo, entre el artículo y la palabra, y copia su **género, número y caso**: *ο φρέσκος χυμός*, pero *Θέλω έναν φρέσκο χυμό*; *οι κόκκινες ντομάτες*, y *Αγοράζω τις κόκκινες ντομάτες*. En el masculino plural hace como el sustantivo: *-οι → -ους*.",
+                "h": "Τις κόκκινες ντομάτες: el adjetivo copia todo",
+                "r": "El adjetivo va delante y cambia junto con la palabra: *οι κόκκινες ντομάτες*, *αγοράζω τις κόκκινες ντομάτες*. Con un masculino, también pierde la *ς*: *ο φρέσκος χυμός*, *θέλω έναν φρέσκο χυμό*.",
+                "p": ["En la práctica alcanza con mirar el final de la palabra y ponerle al adjetivo el que hace juego."],
                 "table": {"head": ["", "Nominativo", "Acusativo"], "rows": [
                     ["masculino singular", "ο φτηνός καφές", "τον φτηνό καφέ"],
                     ["femenino singular", "η φρέσκια σαλάτα", "τη φρέσκια σαλάτα"],
@@ -228,7 +232,8 @@ WEEK = {
             },
             {
                 "h": "Las cantidades: ένα κιλό ντομάτες",
-                "r": "La cantidad y la cosa van **una al lado de la otra, sin «de»**: *ένα κιλό ντομάτες* (un kilo de tomates), *μισό κιλό ελιές* (medio kilo de aceitunas), *ένα μπουκάλι λάδι* (una botella de aceite). Lo que se cuenta va en plural (*ντομάτες, μήλα*); lo que no se cuenta, en singular (*λάδι, τυρί, κρέας*).",
+                "r": "La cantidad y la cosa van una al lado de la otra, sin «de»: *ένα κιλό ντομάτες*, un kilo de tomates; *ένα μπουκάλι λάδι*, una botella de aceite.",
+                "p": ["Lo que se cuenta va en plural, como en castellano, y lo que no se cuenta, en singular."],
                 "table": {"head": ["Cantidad", "Ejemplo", "En castellano"], "rows": [
                     ["ένα κιλό", "ένα κιλό πατάτες", "un kilo de papas"],
                     ["μισό κιλό", "μισό κιλό τυρί", "medio kilo de queso"],

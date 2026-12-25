@@ -2,7 +2,7 @@
  * El laboratorio de Weg C1: los datos.  La lógica (sesiones, opciones,
  * intercalado) está en el núcleo, docs/js/lab.js, que lee window.LAB_DATA.
  *
- * El alemán no tiene Ponte ni falsos amigos (RULES y FALSI vacíos): solo
+ * El alemán no tiene Ponte (RULES vacío): tiene los falsos amigos y
  * Capire — input estructurado (VanPatten & Cadierno 1993; VanPatten 2004):
  * antes de producir una forma, aprender a interpretarla.  Cada ítem se
  * resuelve solo mirando la forma (el caso del artículo, el auxiliar, el
@@ -13,8 +13,36 @@
   "use strict";
 
   var RULES = [];
-  var FALSI = [];
-  var FALSI_WEEK = 0;
+  // Los que se parecen a una palabra inglesa (o castellana) y son otra cosa:
+  // [alemán, lo que significa, la trampa que parece, nota].  Cada uno, desde
+  // la semana que lo enseña.
+  var FALSI = [
+    ["bekommen", "recibir, conseguir", "volverse (en inglés, become)", "Volverse es *werden*."],
+    ["also", "entonces, o sea", "también (en inglés, also)", "También es *auch*."],
+    ["fast", "casi", "rápido (en inglés, fast)", "Rápido es *schnell*."],
+    ["bald", "pronto", "pelado (en inglés, bald)", "Pelado es *kahl*. *Bis bald!* = ¡hasta pronto!"],
+    ["das Lied", "la canción", "la mentira (en inglés, lie)", "La mentira es *die Lüge*."],
+    ["der Chef / die Chefin", "el jefe / la jefa", "el cocinero / la cocinera (en inglés, chef)", "Es *der Koch*, *die Köchin*."],
+    ["der Herd", "la cocina (el artefacto)", "el rebaño (en inglés, herd)", "El rebaño es *die Herde*, con *-e*."],
+    ["der Enkel", "el nieto", "el tobillo (en inglés, ankle)", "El tobillo es *der Knöchel*."],
+    ["das Bein", "la pierna", "el hueso (en inglés, bone)", "El hueso es *der Knochen*."],
+    ["das Loch", "el agujero", "la cerradura (en inglés, lock)", "La cerradura es *das Schloss*."],
+    ["der Mund", "la boca", "el mundo", "El mundo es *die Welt*."],
+    ["die Art", "la especie; la manera", "el arte (en inglés, art)", "El arte es *die Kunst*."],
+    ["spenden", "donar", "gastar (en inglés, spend)", "Gastar es *ausgeben*."],
+    ["die Quote", "la tasa, el porcentaje", "la cita (en inglés, quote)", "La cita es *das Zitat*."],
+    ["der Rabatt", "el descuento", "el conejo (en inglés, rabbit)", "El conejo es *das Kaninchen*."],
+    ["das Gift", "el veneno", "el regalo (en inglés, gift)", "El regalo es *das Geschenk*."],
+    ["eventuell", "quizás, dado el caso", "finalmente (en inglés, eventually)", "Finalmente es *schließlich*."],
+    ["aktuell", "actual", "de hecho (en inglés, actual)", "De hecho es *tatsächlich*."],
+    ["sensibel", "sensible", "sensato (en inglés, sensible)", "Sensato es *vernünftig*."],
+    ["die Fabrik", "la fábrica", "la tela (en inglés, fabric)", "La tela es *der Stoff*."],
+    ["der Trost", "el consuelo", "la confianza (en inglés, trust)", "La confianza es *das Vertrauen*."],
+    ["streng", "estricto, severo", "fuerte (en inglés, strong)", "Fuerte es *stark*."],
+    ["die Beute", "el botín; la presa", "la belleza (en inglés, beauty)", "La belleza es *die Schönheit*."]
+  ];
+  var FALSI_WEEK = 16;
+  var FALSI_WEEKS = { "bekommen": 16, "also": 51, "fast": 6, "bald": 6, "das Lied": 7, "der Chef / die Chefin": 19, "der Herd": 10, "der Enkel": 13, "das Bein": 17, "das Loch": 14, "der Mund": 17, "die Art": 27, "spenden": 25, "die Quote": 36, "der Rabatt": 40, "das Gift": 51, "eventuell": 51, "aktuell": 46, "sensibel": 51, "die Fabrik": 51, "der Trost": 48, "streng": 29, "die Beute": 37 };
 
   /* ------------------------------------------------------------ capire */
 
@@ -602,6 +630,7 @@
     RULES: RULES,
     FALSI: FALSI,
     FALSI_WEEK: FALSI_WEEK,
+    FALSI_WEEKS: FALSI_WEEKS,
     CAPIRE: CAPIRE,
     ui: {}
   };

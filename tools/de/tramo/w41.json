@@ -1,0 +1,46 @@
+{
+ "week": 41,
+ "level": "C1",
+ "fuente": "w-41",
+ "compito": {
+  "punti": [
+   [
+    "qué dice Mau",
+    [
+     "mau"
+    ]
+   ],
+   [
+    "la imagen del hueso",
+    [
+     "knochen",
+     "bruch"
+    ]
+   ],
+   [
+    "si te convence",
+    [
+     "überzeugt",
+     "überzeugend",
+     "stimme"
+    ]
+   ],
+   [
+    "comparar con tu país",
+    [
+     "argentinien",
+     "in meinem land",
+     "bei uns"
+    ]
+   ]
+  ],
+  "genre": "forumsbeitrag",
+  "title": "Ein Land, zwei Erinnerungen",
+  "fonte": "lettura",
+  "min": 165,
+  "max": 225,
+  "t": "In einem Forum wird gefragt: «Wie lange dauert es, bis ein geteiltes Land wieder eins ist?» Schreib einen Beitrag: Gib wieder, was Steffen Mau über den Osten sagt, erklär sein Bild vom Knochen, sag, ob es dich überzeugt, und vergleich mit einer Krise oder einem Bruch in deinem Land.",
+  "es": "Aporte a un foro: qué dice Mau del Este, qué significa la imagen del hueso, si te convence, y una comparación con una crisis de tu país. Usá *aufgrund, infolge, angesichts, zufolge*.",
+  "model": "Hallo in die Runde,\n\nich habe gerade einen Text über den Soziologen Steffen Mau gelesen und möchte etwas zur Diskussion beitragen. Mau zufolge ist die ostdeutsche Gesellschaft voller Brüche. Er vergleicht sie mit einem Knochen, der zwar geheilt, aber schief zusammengewachsen ist. Von außen sieht man nichts, doch der Mensch bewegt sich anders.\n\nMich überzeugt dieses Bild. Infolge der Privatisierung haben damals sehr viele Leute ihre Arbeit verloren, und mit der Arbeit auch ihren Platz im Leben. Das lässt sich nicht mit einer Tabelle reparieren, in der steht, dass die Renten gestiegen sind. Beides ist wahr: Den meisten geht es besser, und trotzdem fehlt etwas.\n\nIch komme aus Argentinien, und bei uns gibt es einen ähnlichen Bruch. Aufgrund der Krise von 2001 verloren viele Familien ihr Erspartes über Nacht. Seitdem ist über zwanzig Jahre vergangen, aber meine Mutter vertraut noch immer keiner Bank. Statistisch ist diese Krise längst vorbei. In unserer Küche ist sie es nicht.\n\nWie lange dauert es also? Vermutlich so lange, bis die einen erzählen dürfen, ohne dass die anderen sofort mit Zahlen antworten.\n\nViele Grüße\nMarcela"
+ }
+}

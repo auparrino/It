@@ -791,7 +791,9 @@
     "type": "cloze",
     "stem": "un cappello ___ paglia (un sombrero de paja)",
     "answer": "di",
-    "alt": ["in"],
+    "alt": [
+     "in"
+    ],
     "note": "Di indica el material: di paglia. También se dice in paglia."
    },
    {
@@ -1253,7 +1255,9 @@
     "type": "cloze",
     "stem": "Le chiavi sono dietro ___ te.",
     "answer": "di",
-    "alt": ["a"],
+    "alt": [
+     "a"
+    ],
     "note": "Delante de un pronombre, dietro lleva di; también se dice dietro a te."
    },
    {
@@ -1750,7 +1754,9 @@
     "type": "cloze",
     "stem": "Io studio legge ___ mia sorella studia architettura. (pero)",
     "answer": "ma",
-    "alt": ["però"],
+    "alt": [
+     "però"
+    ],
     "note": "Ma y però valen los dos: oponen una cosa a la otra, como «pero»."
    },
    {
@@ -4467,7 +4473,9 @@
     "stem": "Al giorno d'oggi la gente ha paura di uscire di notte. Vent'anni fa… ___ (nadie tenía miedo).",
     "answer": "nessuno aveva paura",
     "alt": [
-     "non aveva paura nessuno"
+     "non aveva paura nessuno",
+     "nessuno aveva paura di uscire",
+     "nessuno aveva paura di uscire di notte"
     ],
     "note": "Imperfetto de avere: aveva."
    },
@@ -4632,7 +4640,9 @@
     "stem": "Mio marito non mi aveva avvertito che… ___ (traía veinte invitados a cenar).",
     "answer": "portava venti invitati a cena",
     "alt": [
-     "avrebbe portato venti invitati a cena"
+     "avrebbe portato venti invitati a cena",
+     "portava venti ospiti a cena",
+     "avrebbe portato venti ospiti a cena"
     ],
     "note": "Imperfetto con valor de futuro en el pasado."
    },

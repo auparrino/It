@@ -1,0 +1,47 @@
+{
+ "week": 45,
+ "level": "C1",
+ "fuente": "w-45",
+ "compito": {
+  "punti": [
+   [
+    "pedir los datos",
+    [
+     "beantrage",
+     "einsicht"
+    ]
+   ],
+   [
+    "tres preguntas concretas",
+    [
+     "erstens",
+     "seit wann",
+     "welche daten"
+    ]
+   ],
+   [
+    "el plazo",
+    [
+     "bis zum",
+     "frist",
+     "innerhalb"
+    ]
+   ],
+   [
+    "pedir confirmación",
+    [
+     "bestätig",
+     "eingang"
+    ]
+   ]
+  ],
+  "genre": "formeller_brief",
+  "title": "Einsicht in meine Daten",
+  "fonte": "lettura",
+  "min": 179,
+  "max": 239,
+  "t": "Du hast erfahren, dass eine Behörde oder eine Firma viele Daten über dich gespeichert hat. Schreib einen formellen Brief: Beantrage Einsicht, nenn das Recht oder das Interesse, auf das du dich berufst, stell drei konkrete Fragen, setz eine Frist und bitte um eine Bestätigung.",
+  "es": "Carta formal: pedís ver los datos que guardaron sobre vos, en qué te apoyás, tres preguntas concretas, un plazo y un acuse de recibo. Usá *beantragen, mitteilen, erhalten, umgehend*.",
+  "model": "Betreff: Antrag auf Einsicht in meine gespeicherten Daten\n\nSehr geehrte Damen und Herren,\n\nseit 2019 bin ich Kundin Ihres Unternehmens. Vor Kurzem habe ich der Presse entnommen, dass Sie auch nach dem Ende eines Vertrags Daten Ihrer Kunden speichern. Hiermit beantrage ich daher Einsicht in alle Informationen, die Sie über mich besitzen. Ich berufe mich dabei auf mein gesetzliches Recht auf Auskunft.\n\nInsbesondere bitte ich Sie, mir Folgendes mitzuteilen: Erstens, welche Daten über mich gespeichert sind und seit wann. Zweitens, zu welchem Zweck sie verwendet werden. Drittens, ob und an wen sie weitergegeben wurden.\n\nSollten einzelne Angaben falsch sein, behalte ich mir vor, ihre Korrektur zu verlangen. Daten, die für den Vertrag nicht mehr notwendig sind, bitte ich zu löschen und mir die Löschung schriftlich zu bestätigen.\n\nIhre Antwort erwarte ich innerhalb eines Monats, spätestens jedoch bis zum 15. Juni. Eine Kopie meines Ausweises liegt diesem Schreiben bei. Bitte bestätigen Sie mir umgehend den Eingang meines Antrags.\n\nFalls für die Bearbeitung weitere Unterlagen erforderlich sind, stehe ich Ihnen gern zur Verfügung.\n\nVielen Dank im Voraus für Ihre Mühe.\n\nMit freundlichen Grüßen\nFlorencia Aguirre"
+ }
+}

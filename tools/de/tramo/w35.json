@@ -1,0 +1,175 @@
+{
+ "week": 35,
+ "level": "B2",
+ "lettura": {
+  "title": "Rettet das Freibad!",
+  "emoji": "🏊",
+  "genre": "Zeitungsbericht",
+  "grammar": "Konjunktiv I del discurso indirecto: er sei, sie habe, es werde",
+  "text": "Hallerstadt. Selten war der Saal des Rathauses so voll wie am Dienstagabend. Rund dreihundert Bürger waren gekommen, viele in Badeschuhen, einige mit Schwimmbrille auf der Stirn. Auf der Tagesordnung stand nur ein Punkt: Soll das städtische Freibad geschlossen werden?\n\nBürgermeisterin Heike Sander eröffnete die Sitzung mit Zahlen. Das Bad sei 1964 gebaut und seit den Neunzigerjahren kaum erneuert worden, sagte sie. Allein die Reparatur der Becken koste 2,8 Millionen Euro. Dazu kämen die laufenden Kosten, die jedes Jahr stiegen. Die Stadt habe dieses Geld schlicht nicht. Sie verstehe die Gefühle der Menschen, sie habe selbst dort schwimmen gelernt. Aber mit Gefühlen lasse sich keine Pumpe bezahlen.\n\nDer Saal antwortete mit Pfiffen. Als Erster ergriff Yusuf Demir das Wort, der Vorsitzende des Schwimmvereins. Es gehe nicht um Nostalgie, erklärte er, sondern um Sicherheit. In der Grundschule nebenan könne inzwischen jedes dritte Kind nicht richtig schwimmen. Wer das Bad schließe, spare heute Geld und zahle morgen einen anderen Preis. Außerdem sei das Freibad der einzige Ort in Hallerstadt, an dem sich im Sommer alle träfen, egal, wie viel Geld sie hätten.\n\nAnders sah es der Unternehmer Thomas Reiter, dem ein Fitnessstudio am Stadtrand gehört. Er habe nichts gegen das Schwimmen, betonte er. Man müsse aber fragen, ob eine Stadt mit 24 000 Einwohnern ein Bad brauche, das nur drei Monate im Jahr geöffnet sei. In der Nachbarstadt gebe es ein modernes Hallenbad, das mit dem Bus in zwanzig Minuten zu erreichen sei. Der Bus fahre am Wochenende gar nicht, rief jemand von hinten. Reiter erwiderte, auch darüber könne man ja reden.\n\nFür die Überraschung des Abends sorgte eine Schülerin. Die sechzehnjährige Greta Lohmann stellte im Namen von zwei Schulen einen Plan vor. Man könne das Bad als Genossenschaft führen, sagte sie. Jeder Bürger dürfe einen Anteil für fünfzig Euro kaufen und bekomme dafür eine Stimme. In zwei Orten der Region funktioniere das seit Jahren. Sie hätten bereits 611 Unterschriften gesammelt, und ein Handwerksbetrieb habe versprochen, die Umkleidekabinen kostenlos zu streichen.\n\nDie Bürgermeisterin zeigte sich beeindruckt, blieb aber vorsichtig. Eine Genossenschaft löse nicht alle Probleme, sagte sie nach der Sitzung dieser Zeitung. Wenn im dritten Jahr das Interesse nachlasse, stehe die Stadt wieder am Anfang. Trotzdem wolle sie den Vorschlag ernsthaft prüfen lassen. Von einer Schließung in diesem Sommer sei jetzt keine Rede mehr.\n\nEntschieden wird im November. Greta Lohmann gab sich nach der Sitzung zuversichtlich. Ob sie nervös gewesen sei? Nur am Anfang, antwortete sie. Es sei wie beim Sprung vom Dreimeterbrett: Man dürfe nicht zu lange nach unten schauen.",
+  "gloss": {
+   "freibad": "pileta al aire libre",
+   "saal": "salón",
+   "stirn": "frente",
+   "tagesordnung": "orden del día",
+   "becken": "(las) piletas",
+   "laufenden": "(laufende Kosten) gastos fijos",
+   "schlicht": "simplemente",
+   "pfiffen": "silbidos",
+   "ergriff": "(das Wort ergreifen) tomó la palabra",
+   "vorsitzende": "presidente",
+   "egal": "sin importar",
+   "betonte": "recalcó",
+   "einwohnern": "habitantes",
+   "hallenbad": "pileta cubierta",
+   "erwiderte": "replicó",
+   "genossenschaft": "cooperativa",
+   "anteil": "parte, cuota social",
+   "unterschriften": "firmas",
+   "umkleidekabinen": "vestuarios",
+   "streichen": "pintar",
+   "beeindruckt": "impresionada",
+   "nachlasse": "afloje, baje",
+   "schließung": "cierre",
+   "zuversichtlich": "confiada",
+   "sprung": "salto",
+   "dreimeterbrett": "trampolín de tres metros"
+  },
+  "questions": [
+   [
+    "Mit welchem Argument begründet die Bürgermeisterin die Schließung?",
+    [
+     "Das Geld für die Reparatur fehlt",
+     "Das Bad ist für die Stadt zu klein geworden",
+     "Niemand geht mehr schwimmen",
+     "Das Wasser ist nicht sauber"
+    ],
+    "Das Geld für die Reparatur fehlt"
+   ],
+   [
+    "Was ist für Yusuf Demir das Wichtigste?",
+    [
+     "Dass die Kinder schwimmen lernen",
+     "Dass der Eintritt teurer wird",
+     "Dass das Bad das ganze Jahr öffnet",
+     "Dass der Verein mehr Mitglieder bekommt"
+    ],
+    "Dass die Kinder schwimmen lernen"
+   ],
+   [
+    "Welches Problem hat Reiters Vorschlag?",
+    [
+     "Die Fahrt dauert zwei Stunden",
+     "Sein Studio hat kein Becken",
+     "Das Hallenbad ist zu alt",
+     "Am Wochenende fährt kein Bus"
+    ],
+    "Am Wochenende fährt kein Bus"
+   ],
+   [
+    "Was schlägt Greta Lohmann vor?",
+    [
+     "Die Bürger sollen Miteigentümer werden",
+     "Der Eintritt soll fünfzig Euro kosten",
+     "Die Schulen sollen das Bad kaufen",
+     "Das Bad soll umziehen"
+    ],
+    "Die Bürger sollen Miteigentümer werden"
+   ],
+   [
+    "Wie reagiert die Bürgermeisterin auf den Plan?",
+    [
+     "Sie äußert sich vor der Zeitung nicht dazu",
+     "Mit großer Begeisterung",
+     "Mit offener Ablehnung",
+     "Interessiert, aber mit Zweifeln"
+    ],
+    "Interessiert, aber mit Zweifeln"
+   ]
+  ],
+  "vf": [
+   [
+    "Die endgültige Entscheidung ist am Dienstag gefallen.",
+    "falsch",
+    "Entschieden wird im November."
+   ],
+   [
+    "Das Freibad ist das ganze Jahr geöffnet.",
+    "falsch",
+    "nur drei Monate im Jahr geöffnet"
+   ],
+   [
+    "In diesem Sommer bleibt das Bad offen.",
+    "richtig"
+   ],
+   [
+    "Thomas Reiter möchte das Grundstück des Freibads kaufen.",
+    "steht nicht im Text"
+   ],
+   [
+    "Heike Sander hat im Freibad schwimmen gelernt.",
+    "richtig"
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá los verbos en Konjunktiv I o en su reemplazo (sei, habe, gebe, kämen)",
+   "targets": [
+    "sei",
+    "koste",
+    "kämen",
+    "verstehe",
+    "gehe",
+    "könne",
+    "spare",
+    "träfen",
+    "brauche",
+    "gebe",
+    "fahre",
+    "dürfe",
+    "bekomme",
+    "funktioniere",
+    "löse",
+    "wolle"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "la intendenta",
+    [
+     "bürgermeisterin",
+     "sander"
+    ]
+   ],
+   [
+    "Demir y la seguridad",
+    [
+     "demir",
+     "schwimmverein"
+    ]
+   ],
+   [
+    "el plan de Greta",
+    [
+     "genossenschaft",
+     "anteil"
+    ]
+   ],
+   [
+    "cómo sigue",
+    [
+     "november"
+    ]
+   ]
+  ],
+  "genre": "bericht",
+  "title": "Was im Rathaus gesagt wurde",
+  "fonte": "lettura",
+  "min": 148,
+  "max": 208,
+  "t": "Du warst bei der Sitzung und schreibst für die Webseite deiner Schule einen Bericht: Gib wieder, was die Bürgermeisterin, Herr Demir und Greta gesagt haben (indirekte Rede), und erkläre, wie es jetzt weitergeht. Keine eigene Meinung. Erste Zeile: ein Titel.",
+  "es": "Crónica para la web de la escuela: qué dijeron la intendenta, Demir y Greta (en discurso indirecto, con Konjunktiv I), y cómo sigue. Sin opinar. En la primera línea, un título.",
+  "model": "Ein Plan für das Freibad\n\nAm Dienstagabend diskutierten rund dreihundert Bürger im Rathaus über die Zukunft des Freibads. Zunächst erklärte die Bürgermeisterin Heike Sander, das Bad sei seit den Neunzigerjahren kaum erneuert worden. Die Reparatur koste 2,8 Millionen Euro, und dieses Geld habe die Stadt nicht.\n\nYusuf Demir vom Schwimmverein widersprach. Es gehe um die Sicherheit der Kinder, sagte er. Jedes dritte Kind in der Grundschule könne nicht richtig schwimmen. Außerdem sei das Freibad ein Ort für alle, auch für Familien mit wenig Geld.\n\nDann stellte unsere Mitschülerin Greta Lohmann einen Plan vor. Sie schlug vor, eine Genossenschaft zu gründen: Jeder Bürger könne für fünfzig Euro einen Anteil kaufen und dürfe dann mitentscheiden. Mehr als sechshundert Personen hätten schon unterschrieben. In anderen Orten funktioniere dieses Modell seit Jahren.\n\nDie Bürgermeisterin sagte nach der Sitzung, sie wolle den Vorschlag prüfen lassen. Allerdings löse eine Genossenschaft nicht alle Probleme. In diesem Sommer bleibt das Bad auf jeden Fall geöffnet. Die endgültige Entscheidung fällt im November. Bis dahin können sich alle Schüler, die mitmachen möchten, bei Greta in der 10a melden."
+ }
+}

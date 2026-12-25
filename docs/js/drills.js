@@ -454,6 +454,8 @@
     VOC = {}; SAME_ES = null;
     (course.weeks || []).forEach(function (w) {
       (w.vocab || []).forEach(function (v) { VOC[v[0]] = { v: v, week: w.week }; });
+      // the second set of the week («Más palabras»): to be recognised
+      (w.mas || []).forEach(function (v) { if (!VOC[v[0]]) VOC[v[0]] = { v: v, week: w.week, mas: 1 }; });
     });
   }
 
@@ -598,7 +600,9 @@
     var e = VOC && VOC[word];
     if (!e) return null;
     var v = e.v, id = "v:" + v[0], card = state && state.cards && state.cards[id];
-    if (!card && !write) {
+    // a word of the second set comes back three times asking what it means before it is asked for in writing
+    if (!write && (!card || e.mas && (card.reps || 0) < 3)) {
+      if (card && ctx == null) ctx = (card.reps || 0) % 2 === 1;
       // distractors: meanings of nearby weeks, never the same Spanish word
       // Same field first (hermano among hija, tío, abuelo), then the same
       // kind of word: a verb among nouns, or «ventana» next to «hermano»,
@@ -647,7 +651,8 @@
     for (var i = 0; i < out.length; i++) {
       var it = out[i];
       if (!it || it.src !== "vocab" || cards[it.id] || done[it.id]) continue;
-      var v = VOC && VOC[it.word || (it.type === "choice" ? it.stem : it.answer)];
+      // by its id: inside its example the answer is only what goes in («fracasso» of «o fracasso»), and the card was skipped
+      var v = VOC && (VOC[String(it.id).slice(2)] || VOC[it.word || (it.type === "choice" ? it.stem : it.answer)]);
       if (!v) continue;
       done[it.id] = 1;
       var at = Math.max(ult + 1, i - 2, 0);      // after the card before it: they are met in order
@@ -702,8 +707,13 @@
   function vocabWords(course, hasta) {
     if (VW[hasta]) return VW[hasta];
     var o = VW[hasta] = {};
-    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
+    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).concat(w.mas || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
     return o;
+  }
+  // a word that is almost the Spanish one (pagare, cena): asking what it means asks nothing
+  function clara(w) {
+    var v = VOC[w].v, art = (R.vocab || {}).article, a = plano(art ? v[0].replace(art, "") : v[0]), b = plano(String(v[1]).split(/[;,(]/)[0].replace(/^(el|la|los|las|un|una)\s+/, ""));
+    return !falso(w) && a.length > 2 && b.length > 2 && dist(a, b) <= Math.max(a.length, b.length) * 0.3;
   }
   function vocabSession(course, week, state, size) {
     if (!VOC) indexVocab(course);
@@ -723,11 +733,6 @@
       var c = cards["v:" + w];
       return VOC[w].week < week.week && c && c.due <= now;
     })).slice(0, 4);
-    // a word that is almost the Spanish one (pagare, cena) is not asked twice
-    var clara = function (w) {
-      var v = VOC[w].v, art = (R.vocab || {}).article, a = plano(art ? v[0].replace(art, "") : v[0]), b = plano(String(v[1]).split(/[;,(]/)[0].replace(/^(el|la|los|las|un|una)\s+/, ""));
-      return !falso(w) && a.length > 2 && b.length > 2 && dist(a, b) <= Math.max(a.length, b.length) * 0.3;
-    };
     // (its card, its meaning, writing it: three screens for each word were eighteen for six.
     //  One of every two goes from the card straight to writing it, which is what fixes it)
     var recog = fresh.filter(function (w, k) { return !pair || !clara(w) && k % 2 === 0; }).map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
@@ -740,6 +745,22 @@
     var both = [];
     recog.forEach(function (it, k) { both.push(it); if (k >= 3 && writeNew[k - 3]) both.push(writeNew[k - 3]); });
     return both.concat(shuffle(writeNew.slice(Math.max(0, recog.length - 3))), rest).filter(Boolean).slice(0, size);
+  }
+
+  /* «Más palabras»: the second set of the week, eight at a time.  Each one is
+     met on its card and asked what it means, half of them inside their
+     example.  The ones Spanish gives away (evitare, dubbio) are asked the
+     other way round: what they have to be learnt for is how they are written. */
+  function masLeft(week, state) {
+    var cards = (state && state.cards) || {};
+    return (week.mas || []).filter(function (v) { return !cards["v:" + v[0]]; }).map(function (v) { return v[0]; });
+  }
+  function masSession(course, week, state) {
+    if (!VOC) indexVocab(course);
+    var left = masLeft(week, state).filter(function (w) { return VOC[w]; }), all = (week.mas || []).map(function (v) { return v[0]; });
+    var now = left.length ? apart(left).slice(0, Math.ceil(left.length / Math.ceil(left.length / 8))) : shuffle(all).slice(0, 8);
+    now.sort(function (a, b) { return all.indexOf(a) - all.indexOf(b); });
+    return now.map(function (w, k) { return vocabItem(w, state, clara(w), k % 2 === 1); }).filter(Boolean);
   }
 
   /* Una ronda mezcla tres fuentes para que ninguna sesión sea igual: los
@@ -1452,7 +1473,7 @@
     dominaMissing: dominaMissing,
     weakItems: weakItems,
     weakness: weakness,
-    buildReview: buildReview, reviewItem: reviewItem, vocabNew: vocabNew,
+    buildReview: buildReview, reviewItem: reviewItem, vocabNew: vocabNew, masSession: masSession, masLeft: masLeft,
     buildColdest: buildColdest,
     roundMix: roundMix,
     knownId: knownId,

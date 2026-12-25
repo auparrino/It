@@ -273,7 +273,7 @@
   // series, with its questions in the target language (js/tramo.js has the
   // listening and the task of the same week).
   var TR = root.TRAMO_DATA || null;
-  if (TR) (TR.SETTIMANE || []).forEach(function (s, k) {
+  if (TR) (TR.SETTIMANE || []).filter(function (s) { return s.lettura; }).forEach(function (s, k) {
     var e = {};
     Object.keys(s.lettura).forEach(function (key) { e[key] = s.lettura[key]; });
     e.id = "l-" + s.week; e.week = s.week; e.level = s.level; e.series = "lunga"; e.n = k + 1;

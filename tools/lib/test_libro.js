@@ -113,7 +113,7 @@ ok(!/classList\.toggle\("lb-sheet-open"/.test(SRC), "y ya no se reserva media pa
 var S = require(path.join(ROOT, "docs/lang/de/scrivi.js"));
 ok(typeof S.parlaStart === "function" && typeof S.parlaTurn === "function" && typeof S.parlaReview === "function" && typeof S.parlaGoals === "function",
    "de: el role-play tiene parlaStart, parlaTurn, parlaReview y parlaGoals");
-ok(S.TASKS && !Object.keys(S.TASKS).length && !S.check, "de: sin tareas de escritura ni corrector de reglas (todavía)");
+ok(S.TASKS && Object.keys(S.TASKS).length === 26 && typeof S.check === "function", "de: las tareas de escritura de las semanas 1 a 26 y su corrector (5.0)");
 var ctx = { level: "A2", week: 12, fare: "Contar el fin de semana", tema: "Perfekt", tenses: "", maxWords: 14, words: ["Wochenende"] };
 var sp = S.parlaScenarioPrompt(ctx);
 ok(/"titolo"/.test(sp) && /"obiettivi"/.test(sp) && /"apertura"/.test(sp) && /alem[aá]n/.test(sp) && /Perfekt/.test(sp), "de: el prompt de la escena pide los campos de app.js y los tiempos del nivel");

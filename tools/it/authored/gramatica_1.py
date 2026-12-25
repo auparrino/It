@@ -109,7 +109,9 @@ ch(35, T_NOT, "«Secondo l'ANSA, il sindaco si sarebbe dimesso.» ¿Qué dice el
    prompt="Leé el titular.")
 tr(35, T_NOT, "Según fuentes oficiales, habría dos detenidos.",
    _combo(["Secondo fonti ufficiali", "Stando a fonti ufficiali"], [", ", " "], "ci sarebbero due ",
-          ["arrestati", "arresti", "fermati"], ["", "."]),
+          ["arrestati", "arresti", "fermati"], ["", "."]) +
+   _combo(["Secondo fonti ufficiali", "Stando a fonti ufficiali"], [", ", " "], "due persone sarebbero state ",
+          ["arrestate", "fermate"], ["", "."]),
    NOT + " «Habría» = *ci sarebbero*: el *ci* de *c'è / ci sono* no se pierde en condizionale.")
 ch(38, T_NOT, "¿Cuál de estos titulares da la noticia como no confirmada?",
    ["I ladri sarebbero entrati dalla finestra.",

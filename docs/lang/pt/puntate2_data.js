@@ -101,7 +101,7 @@
           "Outra moça anda pelo corredor sem parar, de um lado para o outro. Nise chega perto e fala com ela. A moça não responde. Passa pela médica e continua.\n\n" +
           "Então vem uma funcionária da lavanderia com uma lista de roupas. Na lista, ela escreve uma palavra francesa: «peignoir».\n\n" +
           "A moça para. Fica ali, na frente do papel, e olha para aquela palavra.",
-        gloss: { hospício: "hospicio, manicomio", internadas: "internadas", sentimentos: "sentimientos", moça: "chica", corredor: "pasillo",
+        gloss: { "esquizofrenia": "esquizofrenia", "psiquiatria": "psiquiatría", hospício: "hospicio, manicomio", internadas: "internadas", sentimentos: "sentimientos", moça: "chica", corredor: "pasillo",
                  funcionária: "empleada", lavanderia: "lavadero", palavra: "palabra", peignoir: "(francés) bata de casa" },
         questions: [
           ["¿Qué dicen los libros sobre esos enfermos?", ["que no paran de caminar", "que no hablan con nadie", "que no sienten nada"], "que no sienten nada"],

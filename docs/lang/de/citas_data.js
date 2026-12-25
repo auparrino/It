@@ -5,6 +5,18 @@
 (function (root) {
   "use strict";
   root.CITAS_DATA = {
+    "l-27": ["Bei uns wird nicht für die Leute gearbeitet, sondern mit ihnen.", "Das Schwierige ist, das Ding aufzubekommen.", "Die anderen werden zerlegt, und was noch gut ist, kommt in bunte Kisten.", "Seine Mutter hatte ihm eigentlich schon einen neuen Roboter versprochen.", "«Die Welt wird hier nicht gerettet», sagt sie. «Aber der Toaster schon.»"],
+    "l-29": ["Seitdem wird meine Schwester auf Familienfesten bedauert, als wäre jemand krank geworden.", "Er sagt zwar etwas über alle, aber nichts über den Einzelnen.", "Als wäre das eine ein Weg und das andere ein Unfall.", "faire Löhne, normale Arbeitszeiten und Chefs, die nicht brüllen", "Er wackelt nicht."],
+    "l-31": ["dafür werde die Nummer auf der Rückseite gebraucht", "Die Pumpe, sagte er, könne nicht repariert, sondern nur ausgetauscht werden.", "Zwölf Jahre lang hatte sie meine Wäsche gewaschen, nie hatte sie sich beschwert.", "Heraus kamen ein Liter Wasser, eine Haarspange, zwei Knöpfe und etwas, das früher vielleicht eine Socke gewesen war.", "Ich hatte die Anleitung nur bis Seite 12 gelesen."],
+    "l-33": ["Er kannte sie, wie man Nachbarn kennt.", "In einunddreißig Jahren hatte er nie etwas getan, was nicht in der Vorschrift stand.", "Ich glaube, in deinem Brief steht, dass jemand nicht kommt.", "In all den Jahren war ihm die Hand nicht aufgefallen.", "Es war die erste Lüge in einunddreißig Jahren"],
+    "l-35": ["Die Stadt habe dieses Geld schlicht nicht.", "In der Grundschule nebenan könne inzwischen jedes dritte Kind nicht richtig schwimmen.", "Der Bus fahre am Wochenende gar nicht, rief jemand von hinten.", "Jeder Bürger dürfe einen Anteil für fünfzig Euro kaufen und bekomme dafür eine Stimme.", "Die Bürgermeisterin zeigte sich beeindruckt, blieb aber vorsichtig."],
+    "l-37": ["Es wog ungefähr so viel wie eine Geige.", "Er soll Schulden haben, das hatte der Versicherungsmann im Flur geflüstert.", "Nur jemand, der Staub wischt.", "Das Holz habe schon einen Riss gehabt, so lang wie ein kleiner Finger.", "Es könnte etwas darin sein, das Sie vermissen."],
+    "l-40": ["Geht die Ware auf dem Weg verloren, ist das das Problem des Verkäufers und nicht des Käufers.", "Ein Telefonat lässt sich später kaum beweisen, eine Mail schon.", "Ein Gutschein ist ein Angebot, keine Lösung.", "Wer dem Paketdienst selbst einen Ort genannt hat, etwa die Garage oder den Nachbarn, der übernimmt damit auch das Risiko.", "innerhalb von vierzehn Tagen ohne Begründung zurückzugeben"],
+    "l-42": ["werde man nur noch fünfzehn Stunden pro Woche arbeiten", "An solchen Versuchen nehmen vor allem Firmen teil, die ohnehin an die Idee glauben", "Was unbezahlbar schien, wurde erst zur Ausnahme, dann zur Regel", "In Wahrheit geht es um die Frage, was wir mit dem fünften Tag anfangen würden.", "Ich bin trotzdem für den Versuch, auch in den Krankenhäusern, und gerade dort."],
+    "l-44": ["In meinem Kopf lag plötzlich eine Wurst, groß und unerklärlich", "Diese zweite Stufe ist die gefährlichere, denn man sieht dabei klug aus.", "Sie klingt komisch und ist traurig.", "Eines Nachts geht man im Dunkeln in die Küche, und man stößt sich nicht mehr. Dann wohnt man da.", "Zu einer Dame von achtzig Jahren sagt man das nicht."],
+    "l-46": ["Diese Wörter sagen nichts über die Welt. Sie sagen etwas über uns.", "«Komm halt her» heißt, dass man des Diskutierens müde ist.", "«Wir haben ja alle gesehen, wohin das führt» klingt nach gemeinsamem Wissen.", "Vier Buchstaben, und aus dem Verhör war ein Gespräch geworden.", "Am besten hört man eine Weile zu und stiehlt sich zuerst ein einziges."],
+    "l-48": ["«Einsam» ist, wer unter ihrem Fehlen leidet.", "ein lautloses Gespräch, das man mit sich selbst führt", "Ein Amt kann niemanden umarmen. Aber es kann dafür sorgen, dass der Bus auch abends fährt", "Er flieht vor dem anderen, der in ihm wartet und reden möchte.", "Wer nach dem Tod des Partners seit Wochen mit niemandem gesprochen hat, dem ist mit einem Lob der Stille nicht geholfen."],
+    "l-50": ["Wir wissen von dieser Warnung nur deshalb, weil Platon sie aufgeschrieben hat.", "viel zu jung, als dass sich dafür ein eigenes Organ hätte entwickeln können", "sondern mit dem eigenen Wissen verknüpft, ihn prüft und sich in einen fremden Menschen hineinversetzt", "Am Bildschirm überschätzen viele, wie viel sie verstanden haben.", "Nach etwa zwei Wochen war die Fähigkeit zurück."],
     "w-02": ["Als Kind wohnt sie in Königsberg","Wo wohnt sie jetzt? In Paris.","In New York. Dort ist sie Professorin."],
     "w-03": ["Er kommt aus Deutschland und wohnt in Wittenberg.","Hier sind ein Tisch, ein Stuhl und eine Lampe.","Jetzt ist sie auf Deutsch, und das Deutsch ist nicht schwer."],
     "w-04": ["1796 ist der Vater tot","Freunde erzählen, und die Brüder notieren.","Eine Frau, Dortchen Wild, kennt viele Märchen; 1825 heiratet Wilhelm sie."],
@@ -103,6 +115,18 @@
   /* Las afirmaciones verdaderas: dónde lo dice el texto (las falsas y las que no se
      dicen lo llevan al lado).  id de la lectura: { lugar en `vf`: trozo } */
   root.CITAS_VF = {
+    "l-27": {"0": "Im letzten Jahr waren es 412 Geräte, 268 davon funktionieren wieder.", "1": "Bezahlt wird nichts", "4": "früher Physiklehrerin"},
+    "l-29": {"1": "Ich habe selbst studiert, und gern.", "4": "als auch mit dem Meister studieren"},
+    "l-31": {"0": "in der Anleitung steht auf Seite 34, dass es zweimal im Jahr gereinigt werden muss", "3": "Dann drückte er auf «Start». Die Maschine brummte, drehte sich und wusch weiter"},
+    "l-33": {"1": "Wir waren heute mit der Klasse hier.", "4": "legte ihn auf die Bank zurück"},
+    "l-35": {"2": "Von einer Schließung in diesem Sommer sei jetzt keine Rede mehr.", "4": "sie habe selbst dort schwimmen gelernt"},
+    "l-37": {"0": "Seit ihrem Tod liegt die Geige da.» «Seit wann?» «Seit elf Jahren.»", "1": "Kein Fenster war beschädigt, kein Schloss aufgebrochen."},
+    "l-40": {"3": "Der Händler muss beweisen, dass die Ware bei Ihnen angekommen ist.", "4": "Eine Klage ist möglich, aber bei dreißig Euro kaum sinnvoll."},
+    "l-42": {"1": "«Samstags gehört Vati mir», stand 1956 auf einem Plakat der Gewerkschaften", "2": "Ein Patient hingegen muss sieben Tage in der Woche gepflegt werden, und zwar nicht schneller."},
+    "l-44": {"1": "Warum ausgerechnet Wurst, ist umstritten.", "3": "brachte mir der Gastgeber ein Kabel"},
+    "l-46": {"0": "In einem Vertrag haben sie auch wirklich nichts verloren.", "4": "redet nicht wie ein Einheimischer, sondern wie ein schlechter Schauspieler"},
+    "l-48": {"0": "Sie ist auch eine Frage der Stadtplanung.", "2": "In der Einsamkeit der vielen sah sie eine der Voraussetzungen für die totalitäre Herrschaft."},
+    "l-50": {"2": "sondern eine Gewohnheit", "3": "Man warnte vor der «Lesesucht»"},
     "w-02": {"1": "In New York."},
     "w-03": {"1": "Luther ist Lehrer und Mönch.", "3": "Das Haus ist alt, das Zimmer ist klein."},
     "w-04": {"1": "Eine Frau, Dortchen Wild, kennt viele Märchen;"},

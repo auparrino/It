@@ -107,7 +107,7 @@ course.weeks.forEach(function (w, k) {
 var s1 = Engine.load();
 s1.read = { 1: Date.now() };
 var pausa = Drills.buildPausa(course, s1, course.weeks[0], { map: Drills.itemsById(course) });
-ok(pausa.length >= 4 && pausa.every(function (it) { return it && (it.src === "vocab" || /^el\d/.test(it.id)); }),
+ok(pausa.length >= 4 && pausa.every(function (it) { return it && (it.src === "vocab" || /^(el\d|falso:)/.test(it.id)); }),
    "la pausa trae solo griego: " + pausa.map(function (it) { return it && it.id; }).join(","));
 var s2 = Engine.load(), now = Date.now();
 s2.cards[course.items[0].id] = { due: now - 1000, s: 1, d: 5, reps: 1, lapses: 0, ok: 1, last: now - 11 * 86400000, state: 2 };

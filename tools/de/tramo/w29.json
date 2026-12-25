@@ -1,0 +1,170 @@
+{
+ "week": 29,
+ "level": "B2",
+ "lettura": {
+  "title": "Meister oder Master?",
+  "emoji": "🎓",
+  "genre": "Kommentar",
+  "grammar": "conectores de dos partes: entweder … oder, sowohl … als auch, zwar … aber",
+  "text": "Meine Nichte ist achtzehn und hat ein sehr gutes Abitur. Seit dem Sommer lernt sie Tischlerin. Seitdem wird meine Schwester auf Familienfesten bedauert, als wäre jemand krank geworden. «So ein kluges Mädchen», sagt dann eine Tante, «und jetzt das.» Meine Nichte lächelt und isst ihren Kuchen. Sie ist die Einzige am Tisch, die an diesem Tag schon etwas gebaut hat.\n\nWer heute die Schule beendet, hört überall dieselbe Botschaft: entweder Studium oder gar nichts. Das ist sowohl falsch als auch teuer. Falsch, weil in Deutschland überall Leute fehlen, die ein Dach decken, eine Heizung einbauen oder einen Menschen pflegen können. Und teuer, weil viele Studierende ihr Studium wieder abbrechen. Manche von ihnen haben nicht nur zwei Jahre verloren, sondern auch das Vertrauen in sich selbst.\n\nNatürlich gibt es gute Gründe für die Universität. Wer Ärztin werden will, kommt weder an der Anatomie noch an der Statistik vorbei. Auch verdienen Akademiker im Durchschnitt mehr. Aber der Durchschnitt ist ein schlechter Berater. Er sagt zwar etwas über alle, aber nichts über den Einzelnen. Ein Meister mit eigener Werkstatt hat oft mehr auf dem Konto als ein Historiker mit drei halben Verträgen. Und je mehr Leute studieren, desto weniger ist ein Abschluss allein noch wert.\n\nDas eigentliche Problem ist jedoch nicht das Geld, sondern der Blick. Wir sagen gern, dass jede Arbeit gleich viel wert ist. Aber wir sagen es meistens zu den anderen. Sobald es um das eigene Kind geht, klingt der Satz plötzlich anders. Das zeigt schon die Sprache: Auf die Universität «geht» man, in einer Ausbildung «landet» man. Als wäre das eine ein Weg und das andere ein Unfall.\n\nWas könnte man tun? Einerseits müssten die Schulen besser informieren. An vielen Gymnasien wird den Schülern zwar jede Universität erklärt, aber kein einziger Betrieb gezeigt. Andererseits müssten die Betriebe selbst mehr bieten: faire Löhne, normale Arbeitszeiten und Chefs, die nicht brüllen. Mit Plakaten allein gewinnt man keine jungen Leute. Und man sollte die Wege nicht länger trennen. Schon heute kann man sowohl mit dem Abitur eine Lehre machen als auch mit dem Meister studieren. Nur weiß das kaum jemand.\n\nIch will niemandem das Studium ausreden. Ich habe selbst studiert, und gern. Aber der Tisch, an dem ich diesen Text schreibe, ist von meiner Nichte. Er wackelt nicht. Das kann ich weder von meiner Doktorarbeit behaupten noch von diesem Kommentar.",
+  "gloss": {
+   "abitur": "examen final de la secundaria",
+   "tischlerin": "carpintera",
+   "bedauert": "compadecida",
+   "botschaft": "mensaje",
+   "decken": "(ein Dach decken) techar",
+   "einbauen": "instalar",
+   "pflegen": "cuidar (enfermos)",
+   "abbrechen": "abandonar",
+   "vertrauen": "confianza",
+   "vorbei": "(nicht vorbeikommen an) no poder evitar",
+   "berater": "consejero",
+   "meister": "maestro de un oficio",
+   "abschluss": "título",
+   "eigentliche": "verdadero",
+   "landet": "(in etwas landen) ir a parar a",
+   "betrieb": "empresa, taller",
+   "löhne": "salarios",
+   "brüllen": "gritar, bramar",
+   "lehre": "aprendizaje de un oficio",
+   "ausreden": "quitarle a uno la idea",
+   "wackelt": "se tambalea",
+   "doktorarbeit": "tesis de doctorado"
+  },
+  "questions": [
+   [
+    "Wie reagiert die Familie auf die Ausbildung der Nichte?",
+    [
+     "Sie gibt ihr Geld",
+     "Sie ist stolz darauf",
+     "Sie spricht nie darüber",
+     "Sie zeigt Mitleid"
+    ],
+    "Sie zeigt Mitleid"
+   ],
+   [
+    "Warum nennt der Autor den Durchschnitt einen «schlechten Berater»?",
+    [
+     "Er verändert sich zu schnell",
+     "Er gilt nur für Ärzte",
+     "Er sagt nichts über den einzelnen Menschen",
+     "Er wird jedes Jahr mit anderen Zahlen berechnet"
+    ],
+    "Er sagt nichts über den einzelnen Menschen"
+   ],
+   [
+    "Was zeigt das Beispiel mit «gehen» und «landen»?",
+    [
+     "Die Lehre ist gefährlich",
+     "Deutsch ist eine schwere Sprache",
+     "Die Sprache verrät unser Urteil",
+     "Die Universität liegt weit weg"
+    ],
+    "Die Sprache verrät unser Urteil"
+   ],
+   [
+    "Was verlangt der Autor von den Betrieben?",
+    [
+     "Mehr Plakate in den Schulen",
+     "Bessere Bedingungen für die Lehrlinge",
+     "Kurse an der Universität",
+     "Weniger Lehrlinge, die das Abitur haben"
+    ],
+    "Bessere Bedingungen für die Lehrlinge"
+   ],
+   [
+    "Welche Rolle spielt der Tisch am Ende?",
+    [
+     "Er soll bald repariert werden",
+     "Er ist ein Geschenk der Tante",
+     "Er beweist, dass die Nichte ihr Handwerk kann",
+     "Er zeigt, dass der Autor kein Geld für Möbel hat"
+    ],
+    "Er beweist, dass die Nichte ihr Handwerk kann"
+   ]
+  ],
+  "vf": [
+   [
+    "Die Nichte hatte schlechte Noten in der Schule.",
+    "falsch",
+    "hat ein sehr gutes Abitur"
+   ],
+   [
+    "Der Autor hat selbst studiert.",
+    "richtig"
+   ],
+   [
+    "Der Autor findet, dass niemand mehr studieren sollte.",
+    "falsch",
+    "Ich will niemandem das Studium ausreden."
+   ],
+   [
+    "Die Nichte möchte später eine eigene Werkstatt haben.",
+    "steht nicht im Text"
+   ],
+   [
+    "Man kann auch als Meister ein Studium beginnen.",
+    "richtig"
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá las piezas de los conectores de dos partes (entweder … oder, sowohl … als auch…)",
+   "targets": [
+    "entweder",
+    "oder",
+    "sowohl",
+    "auch",
+    "weder",
+    "noch",
+    "zwar",
+    "sondern",
+    "einerseits",
+    "andererseits",
+    "desto"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "resumir la tesis",
+    [
+     "autor",
+     "kommentar"
+    ]
+   ],
+   [
+    "tomar posición",
+    [
+     "stimme",
+     "meiner meinung",
+     "einerseits"
+    ]
+   ],
+   [
+    "comparar con tu país",
+    [
+     "argentinien",
+     "bei uns",
+     "in meinem land"
+    ]
+   ],
+   [
+    "dar un consejo",
+    [
+     "rat",
+     "sollte",
+     "solltet"
+    ]
+   ]
+  ],
+  "genre": "forumsbeitrag",
+  "title": "Studium oder Ausbildung?",
+  "fonte": "lettura",
+  "min": 127,
+  "max": 187,
+  "t": "Im Forum einer Zeitung wird über den Kommentar «Meister oder Master?» diskutiert. Schreib einen Beitrag: Fass die These des Autors in einem Satz zusammen, sag, ob du zustimmst, vergleiche mit deinem Land und gib jungen Leuten einen Rat.",
+  "es": "Aporte a un foro: la tesis del autor en una oración, tu posición, la comparación con tu país y un consejo. Usá dos conectores de dos partes.",
+  "model": "Hallo zusammen,\n\nder Autor des Kommentars meint, dass eine Lehre genauso viel wert ist wie ein Studium, dass wir das aber nicht wirklich glauben. Ich stimme ihm zu, allerdings nicht in allen Punkten.\n\nBei uns in Argentinien ist es noch extremer. Dort studiert, wer kann, und wer nicht studiert, muss es ständig erklären. Mein Cousin ist Elektriker. Er hat sowohl mehr Arbeit als auch mehr Geld als ich, aber meine Oma fragt ihn jedes Jahr, wann er «etwas Richtiges» lernt. Der Blick ist also auch bei uns das Problem, nicht der Beruf.\n\nEinerseits verstehe ich die Eltern: Sie wollen Sicherheit für ihre Kinder. Andererseits gibt es diese Sicherheit nirgends mehr, weder an der Universität noch im Betrieb.\n\nMein Rat ist deshalb einfach: Ihr solltet zuerst ein Praktikum machen, am besten zwei, und dann entscheiden. Man merkt schnell, ob man lieber mit den Händen oder mit Büchern arbeitet.\n\nViele Grüße\nNico"
+ }
+}

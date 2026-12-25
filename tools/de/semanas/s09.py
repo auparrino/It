@@ -45,7 +45,8 @@ WEEK = {
             },
             {
                 "h": "Imperativo con du",
-                "r": "Partí de la forma de *du* en presente, sacá *du* y la terminación *-st*: *du gehst → Geh!* El cambio **e → i / ie se queda** (*du nimmst → Nimm!*), pero el **a → ä se va** (*du fährst → Fahr!*).",
+                "r": "A un amigo, sacale *du* y el *-st* a la forma de siempre: *du gehst* da *geh!*, ¡andá!; *du nimmst* da *nimm!*, ¡tomá!",
+                "p": ["Los que cambian *a* por *ä* acá vuelven atrás: *du fährst*, pero *fahr!* Los que cambian la *e* la mantienen cambiada: *nimm!*, *lies!*"],
                 "table": {"head": ["Infinitivo", "Presente (du)", "Imperativo (du)"], "rows": [
                     ["gehen", "du gehst", "Geh!"],
                     ["kommen", "du kommst", "Komm!"],
@@ -62,7 +63,7 @@ WEEK = {
                     ["*Fahr* nicht so schnell!", "¡No manejes tan rápido!"],
                     ["*Sei* bitte leise!", "¡Hacé silencio, por favor!"],
                 ],
-                "warn": "En el imperativo con *du* no va el pronombre: *Komm!*, no «Komm du!». Y nada de *-st*: «Nimmst!» no es imperativo.",
+                "warn": "No se dice a quién le hablás: *komm!*, y no *komm du!*",
                 "more": ["En registro cuidado a veces se agrega *-e*: *Gehe!*, *Komme!* Es correcto pero suena anticuado. Con los verbos que cambian *e → i* nunca: *Nimm!*, no «Nimme!».", "Si la raíz termina en *-t* o *-d*, esa *-e* va siempre: *Arbeite!*, *Warte!* (esperá)."],
                 "q": [
                     q("Imperativo con *du* de *nehmen*:", "Nimm!", ["Nimm!", "Nehmt!", "Nimmst!"],
@@ -98,7 +99,9 @@ WEEK = {
             },
             {
                 "h": "mit dem Bus, mit der U-Bahn",
-                "r": "Para decir **en qué** viajás, el alemán usa *mit* («con») y el sustantivo en **dativo**, un caso nuevo que vas a ver entero más adelante. Por ahora alcanza esto: *der* y *das* → ***mit dem***; *die* → ***mit der***. A pie no es «mit»: es ***zu Fuß***.",
+                "r": "En qué viajás se dice con *mit*, «con», y el artículo cambia: *ich fahre **mit dem** Bus*, voy en colectivo; ***mit der** U-Bahn*, en subte.",
+                "p": ["Las palabras de *der* y de *das* llevan *dem*; las de *die* llevan *der*. Es una forma nueva del artículo, el dativo, que vas a ver entera en la semana 13. Por ahora aprendé cada transporte con lo suyo.",
+                 "A pie es *zu Fuß*, y con *gehen*: *ich gehe zu Fuß*."],
                 "table": {"head": ["Nominativo", "Con mit (dativo)", "Castellano"], "rows": [
                     ["der Bus", "mit dem Bus", "en colectivo"],
                     ["der Zug", "mit dem Zug", "en tren"],
@@ -113,7 +116,6 @@ WEEK = {
                     ["Wir fahren *mit der* U-Bahn.", "Vamos en subte."],
                     ["Fährst du *mit dem* Fahrrad? – Nein, ich gehe *zu Fuß*.", "¿Vas en bici? – No, voy a pie."],
                 ],
-                "warn": "En castellano decimos «en colectivo», pero en alemán no es «in dem Bus»: es *mit dem Bus*. Y con *zu Fuß* el verbo es *gehen*, no *fahren*: *Ich gehe zu Fuß*.",
                 "tip": "*Ich fahre Fahrrad* (ando en bici, la actividad) y *Ich fahre mit dem Fahrrad* (voy en bici a algún lado) son las dos correctas.",
                 "q": [
                     q("«en tren»", "mit dem Zug", ["mit dem Zug", "mit der Zug", "zu Zug"],
@@ -145,7 +147,8 @@ WEEK = {
             },
             {
                 "h": "Preguntar el camino",
-                "r": "Empezá con *Entschuldigung!* y preguntá: *Wo ist…?* o *Wie komme ich zum… / zur…?* (¿Cómo llego a…?). *zum* es para *der/das* y *zur* para *die*: son *zu* + dativo contraído. Por ahora usalas como fórmula.",
+                "r": "Para preguntar cómo llegar, *wie komme ich **zum** Bahnhof?*, ¿cómo llego a la estación? Con las palabras de *die* va *zur*: *wie komme ich **zur** Post?*",
+                "p": ["Abrí siempre con *Entschuldigung!*, disculpe. Si no sabés si va *zum* o *zur*, preguntá *wo ist…?* y te salvás."],
                 "table": {"head": ["Lugar", "¿Cómo llego…?"], "rows": [
                     ["der Bahnhof", "Wie komme ich zum Bahnhof?"],
                     ["das Museum", "Wie komme ich zum Museum?"],
@@ -158,7 +161,6 @@ WEEK = {
                     ["*Ist das weit?* – Nein, nur fünf Minuten zu Fuß.", "¿Es lejos? – No, solo cinco minutos caminando."],
                     ["Tut mir leid, ich bin nicht von hier.", "Perdón, no soy de acá."],
                 ],
-                "warn": "«Wie komme ich zu der Bahnhof» está mal: es *zum Bahnhof* (masculino) y *zur Post* (femenino). Si no sabés el género, preguntá *Wo ist…?* y te salvás.",
                 "tip": "*Tut mir leid, ich bin nicht von hier* es lo que te van a decir muchas veces. Agradecé igual: *Trotzdem danke!* (¡gracias igual!).",
                 "q": [
                     q("¿Cómo llego a la estación? (*der Bahnhof*)", "Wie komme ich zum Bahnhof?", ["Wie komme ich zum Bahnhof?", "Wie komme ich zur Bahnhof?", "Wie komme ich nach Bahnhof?"],

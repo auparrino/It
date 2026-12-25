@@ -1,0 +1,48 @@
+{
+ "week": 36,
+ "level": "B2",
+ "fuente": "w-36",
+ "compito": {
+  "punti": [
+   [
+    "explicar la frase",
+    [
+     "beck",
+     "satz"
+    ]
+   ],
+   [
+    "un argumento a favor",
+    [
+     "einerseits",
+     "dafür",
+     "tschernobyl"
+    ]
+   ],
+   [
+    "un argumento en contra",
+    [
+     "andererseits",
+     "dagegen",
+     "autobahn"
+    ]
+   ],
+   [
+    "la conclusión",
+    [
+     "schluss",
+     "insgesamt",
+     "zusammenfassend"
+    ]
+   ]
+  ],
+  "genre": "eroerterung",
+  "title": "Sind Gefahren demokratisch?",
+  "fonte": "lettura",
+  "min": 151,
+  "max": 211,
+  "t": "«Not ist hierarchisch, Smog ist demokratisch», schrieb Ulrich Beck. Schreib eine kurze Erörterung: Erklär den Satz, nenn ein Argument dafür und eines dagegen, jeweils mit einem Beispiel, und zieh am Ende einen Schluss.",
+  "es": "Texto argumentativo breve: explicá la frase de Beck, un argumento a favor y uno en contra, con ejemplos, y una conclusión. Usá al menos un atributo largo (*die vom Wind getragene Wolke*).",
+  "model": "Der Soziologe Ulrich Beck meinte, dass Not hierarchisch sei, Smog dagegen demokratisch. Mit diesem Satz wollte er sagen: Armut trifft nicht alle, die moderne Gefahr aber schon.\n\nEinerseits spricht vieles dafür. Die 1986 vom Wind nach Westen getragene Wolke aus Tschernobyl machte an keiner Grenze halt. Sie fragte weder nach dem Pass noch nach dem Konto. Auch der Klimawandel betrifft am Ende alle, denn niemand kann sich eine eigene Atmosphäre kaufen.\n\nAndererseits stimmt der Satz nur zum Teil. Wer genug Geld hat, wohnt nicht direkt an der Autobahn. In meiner Heimatstadt liegen die ärmsten Viertel genau dort, wo der Fluss am schmutzigsten ist. Außerdem können reiche Familien nach einer Katastrophe schneller umziehen. Der Smog mag demokratisch sein, die Klimaanlage ist es jedenfalls nicht.\n\nZusammenfassend lässt sich sagen, dass Beck etwas Wichtiges gesehen hat: Vor manchen Gefahren kann man sich nicht verstecken. Trotzdem sollte man immer fragen, wer sie verursacht und wer am stärksten darunter leidet. Das sind selten dieselben Personen."
+ }
+}

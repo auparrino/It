@@ -20,7 +20,7 @@ WEEK = {
         "Se niega como siempre, con *δεν* delante: *δεν πήγα*. La pregunta de la semana: *Τι έκανες χθες;*",
     ],
     "lesson": {
-        "intro": "Hasta acá hablaste de lo que hacés, de lo que querés hacer y de lo que vas a hacer. Falta contar lo que **hiciste**. La buena noticia: el tema ya lo conocés, es el de *να* y *θα*. Y como es la última semana de la temporada, al final repasamos todo el camino.",
+        "intro": "Ya contás lo que hacés, lo que querés hacer y lo que vas a hacer. Falta lo que **hiciste**. La forma del verbo ya la conocés: es la misma que va con *να* y *θα*, con otros finales. Y al terminar, un repaso de toda la temporada.",
         "parts": [
             {"h": "El aoristo regular", "blocks": [0, 1, 2]},
             {"h": "Los irregulares, ήμουν y είχα", "blocks": [3, 4, 5]},
@@ -28,8 +28,9 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "El aoristo: lo que pasó y terminó",
-                "r": "El **aoristo** es el pasado de lo que se hizo y terminó: «compré», «fuimos», «comieron». Sale del mismo tema que ya usás con *να* y *θα*, con otras terminaciones: **-α, -ες, -ε, -αμε, -ατε, -αν**. *θα αγοράσω* → *αγόρασα* (compré).",
+                "h": "Αγόρασα: lo que hiciste",
+                "r": "Para contar lo que ya pasó tomás la forma de *να* y *θα* y le cambiás el final: *θα αγοράσω*, voy a comprar; *αγόρασα*, compré. Los finales son *-α, -ες, -ε, -αμε, -ατε, -αν*.",
+                "p": ["Sirve para «compré» y para «he comprado». Los libros llaman a esta forma **aoristo**."],
                 "table": {"head": ["", "αγοράζω → αγόρασα", "En castellano"], "rows": [
                     ["εγώ", "αγόρασα", "compré"],
                     ["εσύ", "αγόρασες", "compraste"],
@@ -56,8 +57,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "El acento sube",
-                "r": "En el aoristo el acento va en la **antepenúltima** sílaba (la tercera contando desde el final). Por eso se corre hacia atrás: *αγοράζω* → *αγόρασα*, *μιλάω* → *μίλησα*, *δουλεύω* → *δούλεψα*. En «nosotros» y «ustedes» la palabra tiene una sílaba más y el acento parece volver (*αγοράσαμε, αγοράσατε*), pero sigue siendo la antepenúltima.",
+                "h": "Αγόρασα: la fuerza se corre hacia atrás",
+                "r": "Al pasar al pasado, la fuerza se va a la tercera sílaba contando desde el final: *αγοράζω*, pero *α-**γό**-ρα-σα*; *μιλάω*, pero ***μί**-λη-σα*.",
+                "p": ["Contá siempre desde atrás. Con «nosotros» hay una sílaba más, y por eso la fuerza parece moverse: *α-γο-**ρά**-σα-με*. Sigue siendo la tercera."],
                 "table": {"head": ["Presente", "Con θα", "Aoristo (yo)", "Aoristo (nosotros)"], "rows": [
                     ["αγοράζω", "θα αγοράσω", "αγόρασα", "αγοράσαμε"],
                     ["διαβάζω", "θα διαβάσω", "διάβασα", "διαβάσαμε"],
@@ -77,7 +79,6 @@ WEEK = {
                     ["Η Ελένη *γύρισε* αργά στο σπίτι.", "Eleni volvió tarde a casa."],
                 ],
                 "warn": "El error típico es dejar el acento donde estaba en el tema: *αγοράσα* no existe. Contá tres sílabas desde el final: *α-γό-ρα-σα*.",
-                "tip": "Una palabra griega nunca lleva el acento más atrás que la antepenúltima: por eso *αγόρασα*, pero *αγοράσαμε*.",
                 "q": [
                     q("¿Cuál es el aoristo de *μιλάω* (yo)?", "μίλησα", ["μίλησα", "μιλήσω", "μίλησε"],
                       why="*Μίλησα*, con el acento atrás y *-α*: yo. *Μίλησε* es él, y *μιλήσω* va con *να* o *θα*."),
@@ -86,8 +87,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "El aumento έ-",
-                "r": "¿Y si el verbo es corto y no hay antepenúltima? *γράψω* da *γρα-ψα*, dos sílabas. Entonces se agrega adelante una **έ-** que lleva el acento: *έγραψα*. Esa έ- se llama aumento. Cuando la terminación ya da tres sílabas, no hace falta y se cae: *γράψαμε, γράψατε*.",
+                "h": "Έγραψα: la έ que se agrega",
+                "r": "Si el verbo es muy corto, no hay tres sílabas para contar. Entonces se agrega una *έ* adelante, que lleva la fuerza: *γράψω*, pero *έγραψα*, escribí.",
+                "p": ["Está solo cuando hace falta. *Γρά-ψα-με*, escribimos, ya tiene tres sílabas, y la *έ* desaparece."],
                 "table": {"head": ["", "γράφω", "παίζω", "κάνω"], "rows": [
                     ["εγώ", "έγραψα", "έπαιξα", "έκανα"],
                     ["εσύ", "έγραψες", "έπαιξες", "έκανες"],
@@ -103,7 +105,7 @@ WEEK = {
                     ["Το πλοίο *έφυγε* στις έξι.", "El barco salió a las seis."],
                     ["Η Σοφία *έκλεισε* την πόρτα.", "Sofía cerró la puerta."],
                 ],
-                "warn": "El aumento no es parte del verbo: es un apoyo para el acento. No digas *έγραψαμε*: con tres sílabas, *γράψαμε*. Y con *να* y *θα* no va nunca: *θα γράψω*.",
+                "warn": "Con *θα* y *να* no va nunca: *θα γράψω*.",
                 "tip": "Con aumento, de los verbos que ya conocés: *έγραψα, έπαιξα, έκανα, έμεινα* (de *μένω*), *έκλεισα* (de *κλείνω*) y *έφυγα* (de *φεύγω*).",
                 "more": [
                     "Los verbos que empiezan con vocal tampoco llevan aumento: *ανοίγω* → *άνοιξα*, *αγοράζω* → *αγόρασα*.",

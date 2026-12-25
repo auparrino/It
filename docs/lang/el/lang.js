@@ -240,6 +240,7 @@
       icsSummary: "☕ Διάλειμμα: 3 minutos de griego", icsAlarm: "Πάμε! 3 minutos de griego",
       dgNotes: "Σάββατο… φίλοι… ευτυχώς…", dgText: "Reconstruí el texto…",
       parlaIn: "Γράψε στα ελληνικά…", send: "Enviar", hi: "Γεια σου! Τι κάνεις;", ok: "Entendido.",
+      sello: "ΕΛΛΑΣ",   // la estampilla de la hoja (camino.js)
       scriviIn: "Γράψε εδώ, στα ελληνικά…",
       switchTo: "Cambiar a Italiano 🇮🇹", switchCode: "it",
       // All 52 weeks are there, not every module (no boss, no exam): the

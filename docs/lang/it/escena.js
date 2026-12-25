@@ -5,6 +5,7 @@
  * mayólica.
  *
  *   ESCENA.hero(K, N)        el paisaje, de día o de noche (N)
+ *   ESCENA.etapas[e](K, N)   lo que suma cada etapa del curso (trece semanas)
  *   ESCENA.nodo(K, k, st)    un paso: st «ya» (hecho), «ac» (el que toca) o ""
  *   ESCENA.via(K, V, N)      el camino por una curva V (K.curva)
  *
@@ -15,6 +16,25 @@
   root.ESCENA = {
     borde: "M0 0H430V322q-90 22-215 12T0 328z",
     desde: 0.66,
+    franja: 196,
+    vista: [226, 172, 150],
+    /* Lo que suma cada etapa: 1 primavera (el paisaje solo), 2 verano, 3 otoño, 4 la festa */
+    etapas: [
+      null,
+      function (K, N) {   // más velas en la bahía y gaviotas
+        var b = function (x, y, s, v) { return '<g transform="translate(' + x + " " + y + ") scale(" + s + ')">' + K.p("M-15 2H17L12 10H-10z", N ? "#a44a2c" : "#c4461f") + K.p("M1-30V0H-14z", N ? "#c9d3e6" : "#fffdf9") + K.p("M4-24V0H15z", v) + "</g>"; };
+        return b(150, 259, 0.55, "#1d4f9c") + b(30, 262, 0.5, "#c4461f") + b(118, 296, 0.95, "#1f7f45") + K.pajaro(96, 192, 0.9, N ? "#8fa3c4" : "#fff") + K.pajaro(124, 184, 0.7, N ? "#8fa3c4" : "#fff") + K.pajaro(152, 196, 0.6, N ? "#8fa3c4" : "#fff");
+      },
+      function (K, N) {   // los estorninos de octubre y las barcas con farol
+        for (var r = K.azar(77), o = "", i = 0; i < 70; i++) { var t = i / 70 * 6.28, d = 12 + r() * 30; o += K.C((150 + Math.cos(t) * d * 2.1 + Math.sin(t * 2) * 16).toFixed(1), (196 + Math.sin(t) * d * 0.5).toFixed(1), (0.9 + r() * 0.8).toFixed(1), N ? "#8fa3c4" : "#3b4a63", 'opacity=".8"'); }
+        [[38, 290], [130, 276], [168, 308]].forEach(function (q) { o += '<g transform="translate(' + q.join(" ") + ')">' + K.p("M-13 0H14L9 8H-8z", N ? "#7d3b24" : "#8a4a2b") + K.R(-1, -13, 1.6, 13, "#4a3423") + K.C(0, -14, 3, "#ffd37a") + K.C(0, -14, 8, "#ffd37a", 'opacity="' + (N ? 0.35 : 0.22) + '"') + "</g>"; });
+        return o;
+      },
+      function (K, N) {   // la festa: las luces de una orilla a la otra
+        var col = ["#f7c600", "#fff3d0", "#ef6a4a", "#8fd0a5"], f = function (i) { var c = col[i % 4]; return K.C(0, 5, 3.4, c, N ? "" : 'stroke="#a8743a" stroke-width=".7"') + (N ? K.C(0, 5, 8, c, 'opacity=".28"') : ""); };
+        return K.cuerda([-6, 178], [288, 184], 18, 15, N ? "#93a5c6" : "#6b5a48", f) + K.cuerda([-6, 204], [250, 218], 15, 13, N ? "#93a5c6" : "#6b5a48", f);
+      }
+    ],
     hero: function (K, N) {
       var R = K.R,
         p = K.p,

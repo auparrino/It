@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 16 — Größer, am größten (A2): comparativo y superlativo, als / wie, el clima y las estaciones."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import bl, q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 16,
@@ -23,6 +23,7 @@ WEEK = {
             {"h": "El comparativo", "blocks": [0, 1, 2]},
             {"h": "El superlativo y los irregulares", "blocks": [3, 4, 5]},
             {"h": "El tiempo y las estaciones", "blocks": [6, 7]},
+            {"h": "Si sabés inglés", "blocks": [8, 9]},
         ],
         "blocks": [
             {
@@ -207,6 +208,55 @@ WEEK = {
                       why="*der Herbst* es el otoño. La primavera es *der Frühling*, y el invierno, *der Winter*."),
                 ],
             },
+            {
+                "h": "Si sabés inglés: las letras que se cambian",
+                "r": "El alemán y el inglés son parientes, y algunas letras cambian siempre igual: donde el inglés tiene **d**, el alemán tiene **t** (*day*, *Tag*). Con cinco cambios adivinás cientos de palabras.",
+                "table": {"head": ["Inglés → alemán", "Ejemplos", "Es"], "rows": [
+                    ["t → z (al principio)", "ten → zehn · tongue → die Zunge", "diez, la lengua"],
+                    ["t → ss", "water → das Wasser · eat → essen", "el agua, comer"],
+                    ["p → pf, f", "apple → der Apfel · help → helfen", "la manzana, ayudar"],
+                    ["k → ch", "make → machen · book → das Buch", "hacer, el libro"],
+                    ["d → t", "day → der Tag · door → die Tür", "el día, la puerta"],
+                    ["th → d", "thing → das Ding · thank → danken", "la cosa, agradecer"],
+                ]},
+                "ex": [
+                    ["Der *Pfeffer* ist schärfer als das Salz.", "La pimienta pica más que la sal. (*pepper*)"],
+                    ["Meine *Zunge* ist rot.", "Tengo la lengua roja. (*tongue*)"],
+                    ["Die *Feder* ist leichter als das Buch.", "La pluma es más liviana que el libro. (*feather*)"],
+                ],
+                "tip": "Sirve para reconocer, no para inventar: si leés una palabra que no conocés, deshacé el cambio y fijate si aparece una inglesa.",
+                "q": [
+                    q("*der Pfad* es…", "el sendero", ["el sendero", "el almohadón", "la olla"],
+                      why="*Pf* viene de *p*, y *d* de *th*: *path*. Los otros dos son *das Kissen* y *der Topf*."),
+                    q("*tief* es…", "profundo", ["profundo", "ladrón", "dientes"],
+                      why="*T* viene de *d*, y *f* de *p*: *deep*. «Ladrón», *thief*, empieza con *th*: en alemán es *Dieb*."),
+                ],
+            },
+            {
+                "h": "Si sabés inglés: las que te engañan",
+                "r": "Algunas se parecen a una palabra inglesa y son otra cosa. *Ich bekomme einen Brief* no tiene nada de *become*: es «recibo una carta».",
+                "table": {"head": ["Alemán", "Es", "El inglés te hace pensar", "Eso se dice"], "rows": [
+                    ["bekommen", "recibir", "to become", "werden"],
+                    ["also", "entonces", "also", "auch"],
+                    ["fast", "casi", "fast", "schnell"],
+                    ["bald", "pronto", "bald", "kahl"],
+                    ["der Chef", "el jefe", "chef", "der Koch"],
+                    ["wer", "quién", "where", "wo"],
+                    ["der Rat", "el consejo", "rat", "die Ratte"],
+                ]},
+                "ex": [
+                    ["Ich *bekomme* oft Briefe.", "Recibo cartas seguido."],
+                    ["Das Glas ist *fast* leer.", "El vaso está casi vacío."],
+                    ["*Bis bald!*", "¡Hasta pronto!"],
+                ],
+                "warn": "Con el tiempo, el que acierta es el castellano: «vivo acá **desde hace** dos años» es presente, *ich wohne **seit** zwei Jahren hier*. El inglés, *I have lived*, te lleva al pasado.",
+                "q": [
+                    q("*Der Zug ist fast leer* es…", "El tren está casi vacío.", ["El tren está casi vacío.", "El tren es rápido y está vacío.", "El tren se vacía enseguida."],
+                      why="*Fast* es «casi». «Rápido» se dice *schnell*."),
+                    q("*Wer ist das?* pregunta por…", "una persona", ["una persona", "un lugar", "una hora"],
+                      why="*Wer* es «quién», aunque suene a *where*. El lugar es *wo* y la hora, *wann*."),
+                ],
+            },
         ],
     },
     "vocab": [
@@ -303,5 +353,14 @@ WEEK = {
            [a + " " + b for a in ("Im Januar ist es in Buenos Aires wärmer als in Berlin.", "In Buenos Aires ist es im Januar wärmer als in Berlin.", "Im Januar ist es in Buenos Aires heißer als in Berlin.", "In Buenos Aires ist es im Januar heißer als in Berlin.", "Im Januar ist es in Buenos Aires heisser als in Berlin.")
             for b in ("In Berlin schneit es mehr.", "In Berlin schneit es mehr als in Buenos Aires.", "In Berlin schneit es öfter.", "Es schneit mehr in Berlin.")],
            "*wärmer als* (con *als*, nunca *wie*); *mehr* es el comparativo irregular de *viel*. Después de *Im Januar* o *In Berlin* el verbo va segundo: *ist es, schneit es*."),
+        # si sabés inglés (4.8)
+        bl(8, ch(3, "¿Qué quiere decir? Deshacé el cambio de letras.", "die Pflanze", "la planta", ["la planta", "el avión", "el plan"], "*Pf* viene de *p*: *plant*.")),
+        bl(8, ch(3, "¿Qué quiere decir? Deshacé el cambio de letras.", "die Pfeife", "la pipa; el silbato", ["la pipa; el silbato", "la vida", "el cuchillo"], "Las dos *f* vienen de *p*: *pipe*. *Life* es *Leben* y *knife*, *Messer*.")),
+        bl(8, ch(3, "¿Qué quiere decir? Deshacé el cambio de letras.", "das Zinn", "el estaño", ["el estaño", "el pecado", "el flaco"], "*Z* viene de *t*: *tin*. *Sin* es *Sünde* y *thin*, *dünn*.")),
+        bl(8, ch(3, "¿Qué quiere decir? Deshacé el cambio de letras.", "brechen", "romper", ["romper", "respirar", "criar"], "*Ch* viene de *k*: *break*. *Breathe* es *atmen*.")),
+        bl(9, ch(3, "Elegí la palabra que va. (recibo)", "Ich ___ jeden Tag viele Mails.", "bekomme", ["bekomme", "werde", "komme"], "Te llegan: *bekommen*. *Become* es *werden*.")),
+        bl(9, ch(3, "Elegí la palabra que va. (casi)", "Berlin ist ___ so groß wie Buenos Aires.", "fast", ["fast", "schnell", "bald"], "«Casi» es *fast*. *Schnell* es «rápido» y *bald*, «pronto».")),
+        bl(9, ch(3, "Elegí la palabra que va.", "___ ist der Mann dort? – Mein Onkel.", "Wer", ["Wer", "Wo", "Wann"], "Preguntás por una persona: *wer*. *Where* es *wo*.")),
+        bl(9, tr(3, "También soy argentino.", "Ich bin auch Argentinier.", ["Ich bin auch Argentinier.", "Ich bin auch Argentinierin."], "«También» es *auch*. *Also* es «entonces».")),
     ],
 }

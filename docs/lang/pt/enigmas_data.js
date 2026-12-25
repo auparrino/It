@@ -7,7 +7,7 @@
       q: "¿Llega Luzia al Leblon?",
       papel: { tipo: "El papel de Clara",
         text: "Luzia, hoje é o dia! O nosso amigo está na estação, perto do relógio, com uma camélia branca no peito e um lenço roxo no pescoço. Cuidado: a polícia também conhece a flor.\nVocês vão a pé até a loja de malas do Seixas, na Rua Gonçalves Dias, 50. Você entra na oficina e fica com a Rita até a noite.\nO último bonde para a Gávea sai às dez e meia, do ponto em frente à loja. Ao lado do ponto tem um café muito esquisito.\nDepois do ponto final você segue em frente, a pé, até o mar.\nHoje é aniversário do Seixas! A festa vai até tarde, e depois a gente canta no caminho. Até logo! Clara",
-        gloss: { "camélia": "camelia", "peito": "pecho", "lenço": "pañuelo", "pescoço": "cuello", "bonde": "tranvía", "relógio": "reloj", "ponto final": "última parada", "malas": "valijas", "canta": "cantar", "caminho": "camino" } },
+        gloss: { "último": "último", "camélia": "camelia", "peito": "pecho", "lenço": "pañuelo", "pescoço": "cuello", "bonde": "tranvía", "relógio": "reloj", "ponto final": "última parada", "malas": "valijas", "canta": "cantar", "caminho": "camino" } },
       cruces: [
         { e: "🚉", t: "La estación, cuatro de la tarde", text: "Tem muita gente. Perto do relógio estão três homens, e todos têm uma camélia branca.", gloss: { "relógio": "reloj", "camélia": "camelia" },
           o: [{ t: "Acercarte al del pañuelo rojo", text: "Ele tem um lenço vermelho e sapatos muito bons. «Boa tarde, moça! Você vem de onde?»", gloss: { "lenço": "pañuelo", "sapatos": "zapatos" }, dos: { text: "Ele abre o casaco. Embaixo da flor tem um apito da polícia.", gloss: { "casaco": "saco, abrigo", "apito": "silbato" } } },

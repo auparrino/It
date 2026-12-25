@@ -73,11 +73,12 @@
   }
   function weeks() { return (D().SETTIMANE || []).map(function (s) { return s.week; }); }
 
+  function mk(s) { return H && H.mk ? H.mk(s) : esc(s); }   // *esto* en negrita o cursiva
   function store(state) {
     var s = state || (H && H.state());
     if (!s.tramo || typeof s.tramo !== "object" || Array.isArray(s.tramo)) s.tramo = {};
     var t = s.tramo;
-    ["asc", "brv", "scr", "draft", "fichas"].forEach(function (k) { if (!t[k] || typeof t[k] !== "object" || Array.isArray(t[k])) t[k] = {}; });
+    ["asc", "brv", "scr", "draft", "fichas", "v1"].forEach(function (k) { if (!t[k] || typeof t[k] !== "object" || Array.isArray(t[k])) t[k] = {}; });
     return t;
   }
 
@@ -161,7 +162,7 @@
   // five words that are also in the source.  A task built on a text asks
   // for its ideas in your own words.
   function copied(text, s) {
-    var src = tokens(s.lettura.text + " " + s.ascolto.turns.map(function (t) { return t[1]; }).join(" ")), seen = {}, i;
+    var src = tokens(sourceText({ fonte: "entrambi" }, s)), seen = {}, i;
     for (i = 0; i + 5 <= src.length; i++) seen[src.slice(i, i + 5).join(" ")] = 1;
     var tk = tokens(text), n = 0, hit = 0;
     for (i = 0; i + 5 <= tk.length; i++) { n++; if (seen[tk.slice(i, i + 5).join(" ")]) hit++; }
@@ -188,11 +189,17 @@
     return { n: n, found: found };
   }
 
+  // The reading of a week: its own long one, or the one of the weekly series it leans on («fuente»: «w-28»).
+  function textoDe(s) {
+    if (s.lettura) return s.lettura.text;
+    var e = s.fuente && root.Letture && root.Letture.byId ? root.Letture.byId(s.fuente) : null;
+    return e ? String(e.text || "").replace(/\*/g, "") : "";
+  }
   // The source of the task: the reading, the listening or both.
   function sourceText(task, s) {
     if (!s) return "";
     var a = s.ascolto ? s.ascolto.turns.map(function (t) { return t[1]; }).join(" ") : "";
-    var l = s.lettura ? s.lettura.text : "";
+    var l = textoDe(s);
     return task.fonte === "ascolto" ? a : task.fonte === "entrambi" ? l + " " + a : l;
   }
 
@@ -362,7 +369,7 @@
     var E = root.Engine, pass = function (r) { return !!r && (r.v !== 31 || !E || !E.passed || E.passed(r, LISTEN_PASS)); };
     var miss = function (r) { return E && E.passMissing ? E.passMissing(r, LISTEN_PASS) : ""; };
     var t = store(state), out = [], a = t.asc[w.week], r = t.scr[w.week], g = (D().GENRES || {})[s.compito.genre] || {};
-    out.push({ kind: "tr-asc", arg: String(w.week), done: pass(a), half: !!a && !pass(a), ico: "🎧", title: "Escucha larga: " + s.ascolto.title,
+    if (s.ascolto) out.push({ kind: "tr-asc", arg: String(w.week), done: pass(a), half: !!a && !pass(a), ico: "🎧", title: "Escucha larga: " + s.ascolto.title,
       sub: a && pass(a) ? "Hecha · " + a.pct + " %" : a ? "Tu mejor: " + a.pct + " % · " + miss(a) : esc(s.ascolto.genre) + " · unas " + scriptWords(s.ascolto) + " palabras · dos escuchas, preguntas en " + H.langName() });
     if (s.breve) {
       var b = t.brv[w.week];
@@ -385,7 +392,7 @@
   function R() { return root.Radio || null; }
   function open(kind, weekN, from) {
     var s = kind === "rad" ? (R() ? R().asWeek(weekN) : null) : week(weekN);
-    if (!s || (kind === "brv" && !s.breve)) return;
+    if (!s || (kind === "brv" && !s.breve) || (kind === "asc" && !s.ascolto)) return;
     stop();
     cur = { kind: kind, week: weekN, s: s, from: from || "briefing", plays: 0, done: null, check: null, ai: null, ficha: null };
     // the first task of a genre starts with its ficha
@@ -683,12 +690,12 @@
     if (!f) return "";
     i = Math.max(0, Math.min(f.length - 1, i || 0));
     var x = f[i], html = '<div class="card ficha"><p class="muted small">📐 Ficha del género · ' + (i + 1) + " de " + f.length + "</p>" +
-      "<h2" + langAttr() + ">" + esc(x.h) + "</h2>" + (x.p ? "<p>" + esc(x.p) + "</p>" : "");
+      "<h2" + langAttr() + ">" + esc(x.h) + "</h2>" + (x.p ? "<p>" + mk(x.p) + "</p>" : "");
     if (x.list && x.list.length) html += '<table class="res">' + x.list.map(function (r) {
-      return "<tr><td" + langAttr() + "><b>" + esc(r[0]) + "</b></td><td>" + esc(r[1] || "") + "</td></tr>";
+      return "<tr><td" + langAttr() + "><b>" + esc(r[0]) + "</b></td><td>" + mk(r[1] || "") + "</td></tr>";
     }).join("") + "</table>";
     if (x.model && x.model.length) html += x.model.map(function (r) {
-      return '<p class="model"' + langAttr() + ">" + esc(r[0]) + '</p><p class="muted small">↑ ' + esc(r[1] || "") + "</p>";
+      return '<p class="model"' + langAttr() + ">" + esc(r[0]) + '</p><p class="muted small">↑ ' + mk(r[1] || "") + "</p>";
     }).join("");
     return html + "</div>";
   }
@@ -721,12 +728,12 @@
       "<h1>🖋️ <span" + langAttr() + ">" + esc(c.title) + "</span></h1>" +
       '<p class="lead">Tarea · ' + esc(g.name || c.genre) + " · " + esc(s.level) + " · semana " + cur.week + "</p>" +
       '<div class="card"><p' + langAttr() + ">" + esc(c.t) + "</p>" +
-      '<p class="muted small">' + esc(c.es) + "</p>" +
+      '<p class="muted small">' + mk(c.es) + "</p>" +
       '<div class="row"><button class="tab" id="trsrc" data-src="' + fonte[0] + '">' + fonte[1] + "</button>" +
       (c.fonte === "entrambi" ? '<button class="tab" id="trsrc2">🎧 Volver a escuchar</button>' : "") +
       (fichaOf(g) ? '<button class="tab" id="trficha">📐 Ficha del género</button>' : "") + "</div>" +
-      (g.hint ? '<p class="muted small">📐 ' + esc(g.hint) + "</p>" : "") + structsLine(cur.week) + "</div>" +
-      '<textarea id="trtext" class="grow scrivi" rows="12" spellcheck="false" autocapitalize="sentences"' + langAttr() + ">" + esc(draft) + "</textarea>" +
+      (g.hint ? '<p class="muted small">📐 ' + mk(g.hint) + "</p>" : "") + structsLine(cur.week) + "</div>" +
+      (H.pliego || function (w, a) { return a; })(cur.week, '<textarea id="trtext" class="grow scrivi" rows="12" spellcheck="false" autocapitalize="sentences"' + langAttr() + ">" + esc(draft) + "</textarea>") +
       '<p class="muted small" id="trcount">' + countLine(draft) + "</p>" +
       '<div class="row" style="margin-top:10px"><button class="btn" id="trcheck">🔎 Revisar y entregar</button>' +
       '<button class="tab" id="trmodel">👀 Modelo</button></div>' +
@@ -758,13 +765,14 @@
       html += "<h3>Lo que marcó el corrector</h3><p class=\"model\"" + langAttr() + ">" + root.Scrivi.markup(text, r.check.findings, esc) + "</p>" +
         '<ul class="small">' + r.check.findings.slice(0, 10).map(function (f) { return "<li>" + H.mk(f.msg) + "</li>"; }).join("") + "</ul>";
     }
+    html += segundaHtml(r);
     if (H.aiKey()) html += cur.ai === "…" ? '<p class="muted">🤖 La IA está leyendo tu texto…</p>'
       : cur.ai && cur.ai.err ? '<p class="muted">🤖 La IA no respondió (' + esc(cur.ai.err) + "). Probá de nuevo más tarde.</p>"
       : cur.ai ? aiHtml(cur.ai) : '<button class="btn" id="trai">🤖 Calificar con la rúbrica C1</button>';
     return html + "</div>";
   }
   function aiHtml(a) {
-    var rub = ((LG().exam || {}).rubric) || [];
+    var rub = ((LG().exam || {}).rubric) || (root.Scrivi || {}).RUBRICA || [];
     return "<h3>🤖 Rúbrica C1: " + a.tot + " / 20</h3><p>" + rub.map(function (x) { return a.p[x[0]] != null ? esc(x[1]) + " " + a.p[x[0]] + "/5" : ""; }).filter(Boolean).join(" · ") + "</p>" +
       (a.comment ? "<p>" + esc(a.comment) + "</p>" : "") +
       (a.errors.length ? '<table class="res">' + a.errors.map(function (e) { return "<tr><td" + langAttr() + ">" + esc(e[0]) + "</td><td" + langAttr() + ">" + esc(e[1]) + "</td></tr>"; }).join("") + "</table>" : "");
@@ -785,6 +793,34 @@
     H.persist();
   }
 
+  /* The second version (5.0): what was marked the first time the text was
+     handed in is kept, and from then on the check says what got fixed and
+     what is still there.  Rewriting one's own text with the marks in sight is
+     where a correction turns into learning (Ferris 2010). */
+  function segunda(weekN, text, r) {
+    var t = store(), v = t.v1[weekN], low = " " + String(text).toLowerCase() + " ";
+    var duras = ((r.check && r.check.findings) || []).filter(function (f) { return !f.soft; });
+    if (!v) {
+      if (r.n >= 40) t.v1[weekN] = { t: String(text).slice(0, 6000), n: r.n, f: duras.slice(0, 12).map(function (f) { return [f.bad || "", f.good || ""]; }), at: Date.now() };
+      return null;
+    }
+    if (v.t === text) return null;
+    // fixed: what was wrong is gone, or the good form is there now and was not before
+    var antes = " " + v.t.toLowerCase() + " ";
+    var hechas = v.f.filter(function (x) {
+      var b = String(x[0]).toLowerCase(), g = String(x[1]).toLowerCase();
+      return b && (low.indexOf(b) < 0 || g && low.indexOf(g) >= 0 && antes.indexOf(g) < 0);
+    });
+    return { hechas: hechas, quedan: v.f.length - hechas.length, de: v.f.length, dif: r.n - v.n };
+  }
+  function segundaHtml(r) {
+    var v = r.v2, duras = ((r.check && r.check.findings) || []).filter(function (f) { return !f.soft; }).length;
+    if (v) return '<div class="v2"><h3>✍️ Segunda versión</h3><p>' + (v.de ? "De " + v.de + (v.de === 1 ? " cosa marcada" : " cosas marcadas") + " la primera vez, arreglaste <b>" + v.hechas.length + "</b>" + (v.quedan ? " y " + (v.quedan === 1 ? "queda 1" : "quedan " + v.quedan) : "") + "." : "La primera ya no tenía marcas.") +
+      (v.dif ? " Tiene " + Math.abs(v.dif) + " palabras " + (v.dif > 0 ? "más" : "menos") + "." : "") + "</p>" +
+      (v.hechas.length ? "<p" + langAttr() + ">" + v.hechas.slice(0, 6).map(function (x) { return "<s>" + esc(x[0]) + "</s>" + (x[1] ? " → <b>" + esc(x[1]) + "</b>" : ""); }).join(" · ") + "</p>" : "") + "</div>";
+    return r.ok && duras ? '<p class="v2">✍️ <b>Ahora, en limpio:</b> corregí arriba lo que está marcado y entregala otra vez. La segunda versión es la que enseña.</p>' : "";
+  }
+
   function deliverScr() {
     var box = document.getElementById("trtext");
     if (!box) return;
@@ -792,6 +828,7 @@
     clearTimeout(saveTimer);
     saveDraft(text);
     var r = evaluate(c, text, cur.week, cur.s);
+    r.v2 = segunda(cur.week, text, r);
     cur.check = r;
     cur.ai = null;
     var t = store(), prev = t.scr[cur.week];
@@ -844,6 +881,7 @@
 
   function leggiHtml(state) {
     var list = D().SETTIMANE || [];
+    list = list.filter(function (s) { return s.ascolto; });
     if (!list.length) return "";
     var t = store(state), unlocked = Math.min(state.unlocked || 1, 52);
     var html = "<h2>🎧 " + esc(D().names && D().names.ascolto || "Escuchas largas") + "</h2>" +
@@ -914,7 +952,9 @@
     });
     var box = document.getElementById("trtext"), cnt = document.getElementById("trcount");
     if (box) {
+      if (H.tinta) H.tinta(box, cur.s.compito.min);
       box.addEventListener("input", function () {
+        if (H.tinta) H.tinta(box, cur.s.compito.min);
         if (cnt) cnt.textContent = countLine(box.value);
         clearTimeout(saveTimer);
         var text = box.value;
@@ -937,7 +977,7 @@
       if (box) { clearTimeout(saveTimer); saveDraft(box.value); }
       var from = cur.from, wk = cur.week;
       if (kind === "asc") open("asc", wk, from);
-      else H.openReading("l-" + wk);
+      else H.openReading(cur.s.fuente || "l-" + wk);
     };
     var s1 = document.getElementById("trsrc");
     if (s1) s1.onclick = function () { src(s1.dataset.src); };
@@ -951,7 +991,7 @@
 
   // The long readings, as episodes of the «lunga» series (letture.js).
   function episodes() {
-    return (D().SETTIMANE || []).map(function (s) {
+    return (D().SETTIMANE || []).filter(function (s) { return s.lettura; }).map(function (s) {
       var l = s.lettura, e = {};
       Object.keys(l).forEach(function (k) { e[k] = l[k]; });
       e.id = "l-" + s.week; e.week = s.week; e.level = s.level; e.area = null;
@@ -964,7 +1004,7 @@
   function lexTexts() {
     var out = [];
     (D().SETTIMANE || []).forEach(function (s) {
-      s.ascolto.turns.forEach(function (t) { out.push(t[1]); });
+      if (s.ascolto) s.ascolto.turns.forEach(function (t) { out.push(t[1]); });
       if (s.breve) s.breve.text.forEach(function (p) { out.push(p); });
       out.push(s.compito.model);
     });
@@ -973,7 +1013,7 @@
 
   function attach(host) { H = host; }
 
-  var api = { filas: filas, donde: donde, attach: attach, missions: missions, handles: handles, owns: owns, go: go, open: open, render: render, wire: wire,
+  var api = { filas: filas, donde: donde, segunda: segunda, segundaHtml: segundaHtml, attach: attach, missions: missions, handles: handles, owns: owns, go: go, open: open, render: render, wire: wire,
               leggiHtml: leggiHtml, episodes: episodes, lexTexts: lexTexts, evaluate: evaluate, variety: variety, connectors: connectors,
               fichaHtml: fichaHtml, sourceUse: sourceUse, countList: countList, fichaOf: fichaOf,
               week: week, weeks: weeks, words: words, copied: copied, readAI: readAI, stop: stop, busy: function () { return !!cur; }, registroOf: registroOf,

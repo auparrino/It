@@ -380,7 +380,7 @@ WEEK = {
         cz(2, "Completá: «Su tumba está en Alejandría».", "Ο ___ του είναι στην Αλεξάνδρεια.", "τάφος",
            note="*ο τάφος* es masculino, aunque «la tumba» sea femenino: por eso *ο*. Es el *τάφος* de «epitafio» (lo que se escribe sobre la tumba)."),
         tr(2, "El poeta describió la vejez y la juventud.", "Ο ποιητής περιέγραψε τα γηρατειά και τα νιάτα.",
-           ["Ο ποιητής περιέγραψε τα νιάτα και τα γηρατειά."],
+           ["Ο ποιητής περιέγραψε τα νιάτα και τα γηρατειά.", "Ο ποιητής περιέγραψε τα γηρατειά και τη νιότη.", "Ο ποιητής περιέγραψε τα γηρατειά και τη νεότητα."],
            "«Describió» es *περιέγραψε*, con el aumento adentro. *τα γηρατειά* y *τα νιάτα* son plurales neutros: cada uno con *τα*."),
         tr(2, "La tumba tiene una inscripción.", "Ο τάφος έχει μια επιγραφή.",
            ["Ο τάφος έχει επιγραφή.", "Στον τάφο υπάρχει μια επιγραφή.", "Στον τάφο υπάρχει επιγραφή."],

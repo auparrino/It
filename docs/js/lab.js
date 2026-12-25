@@ -69,7 +69,7 @@
       prompt: UI.falsi || "¿Qué significa?",
       stem: f[0],
       // Options are rebuilt on every draw (see item()), this is the template.
-      answer: f[1], accept: [f[1]], trap: f[2],
+      answer: f[1], accept: [f[1]], trap: String(f[2]).replace(/\s*\(en inglés[^)]*\)/, ""),   // «(en inglés, taste)» would point at it
       note: f[3],
       pool: others.map(function (g) { return g[1]; })
     };
@@ -157,8 +157,9 @@
     return (it && it.week) || FALSI_WEEK || 0;
   }
 
-  function falsiSession(cards) {
-    var all = ids("falso:");
+  function falsiSession(cards, week) {
+    // only the ones whose week has come (the mission passes the week it is in)
+    var all = ids("falso:").filter(function (k) { return !week || falsoWeek(k) <= week; });
     var unseen = shuffle(all.filter(function (k) { return !cards[k]; }));
     var seen = shuffle(all.filter(function (k) { return cards[k]; }));
     return unseen.concat(seen).slice(0, 10).map(item);

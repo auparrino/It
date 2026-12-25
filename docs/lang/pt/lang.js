@@ -226,6 +226,7 @@
       icsSummary: "☕ Cafezinho: 3 minutos de portugués", icsAlarm: "Bora! 3 minutos de portugués",
       dgNotes: "sábado… amigos… ainda bem…", dgText: "Reconstrua o texto…",
       parlaIn: "Escreva em português…", send: "Enviar", hi: "Oi! Tudo bem?", ok: "Entendi.",
+      sello: "BRASIL",   // la estampilla de la hoja (camino.js)
       scriviIn: "Escreva aqui, em português…",
       switchTo: "Cambiar a Italiano 🇮🇹", switchCode: "it"
     }

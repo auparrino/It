@@ -591,7 +591,9 @@
     var h = 7;
     String(n.q).split("").forEach(function (c) { h = (h * 31 + c.charCodeAt(0)) % 2147483647; });
     var seed = h || 1, rnd = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
-    return { ex: ex, own: !!(n.ex && n.ex.length), q: n.q, answer: n.answer, options: shuffle(n.options, rnd), no: n.no || "" };
+    return { ex: ex, own: !!(n.ex && n.ex.length), q: n.q, answer: n.answer, options: shuffle(n.options, rnd), no: n.no || "",
+      // why each of the others is not: {option: text} (pq follows the order of the data)
+      pq: n.options.filter(function (o) { return o !== n.answer; }).reduce(function (a, o, k) { a[o] = (n.pq || [])[k] || ""; return a; }, {}) };
   }
 
   // The playable sequence: intro, then each block followed by its check.

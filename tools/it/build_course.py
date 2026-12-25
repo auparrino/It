@@ -825,7 +825,9 @@ def merge_extra_blocks(lessons: dict, folder=None) -> dict:
 
 # The lesson is read on a phone: short rule, then the table or the examples.
 # Longer explanations go in "more", folded under «Más detalle».
-LIMITS = {"intro": 35, "r": 30, "warn": 30, "tip": 30, "more": 70}
+# Until 5.0 the limit was 30 words, and to fit in it the theory was written as a
+# telegram.  Whole sentences now: the rule, and «p», the paragraphs that explain it.
+LIMITS = {"intro": 60, "r": 50, "warn": 50, "tip": 50, "more": 80, "p": 65}
 
 
 def _words(s: str) -> int:
@@ -843,7 +845,7 @@ def check_lesson(week: int, lesson: dict) -> list:
     blocks = lesson.get("blocks") or []
     if len(blocks) < 3:
         bad.append("settimana %s: solo %d blocchi" % (week, len(blocks)))
-    known = {"h", "r", "table", "ex", "warn", "tip", "more", "q", "qq"}
+    known = {"h", "r", "p", "table", "ex", "warn", "tip", "more", "q", "qq"}
     for i, b in enumerate(blocks, 1):
         extra = set(b) - known
         # «q»: checks written by hand, 3 options with the answer among them
@@ -860,6 +862,12 @@ def check_lesson(week: int, lesson: dict) -> list:
             if b.get(k) and _words(b[k]) > LIMITS[k]:
                 bad.append("settimana %s blocco %d: %s di %d parole (max %d)"
                            % (week, i, k, _words(b[k]), LIMITS[k]))
+        for par in b.get("p") or []:
+            if _words(par) > LIMITS["p"]:
+                bad.append("settimana %s blocco %d: paragrafo di «p» di %d parole (max %d)"
+                           % (week, i, _words(par), LIMITS["p"]))
+        if len(b.get("p") or []) > 3:
+            bad.append("settimana %s blocco %d: più di 3 paragrafi in «p»" % (week, i))
         for par in b.get("more") or []:
             if _words(par) > LIMITS["more"]:
                 bad.append("settimana %s blocco %d: paragrafo di «more» di %d parole (max %d)"
@@ -1652,6 +1660,20 @@ def main() -> None:
         w["vocab"] = best
         given.update(v[0] for v in best)
     print("palabras de la semana: %d en total" % sum(len(w["vocab"]) for w in weeks))
+    # The second set of the week («Más palabras»): frequent words no week
+    # taught, to be recognised (tools/it/bank/parole_piu.py).
+    from bank.parole_piu import PAROLE_PIU
+    twice = [e[0] for w in weeks for e in PAROLE_PIU.get(w["week"], []) if e[0] in given]
+    if twice:
+        raise SystemExit("parole_piu.py repite palabras de la semana: %s" % ", ".join(twice))
+    for w in weeks:
+        for entry in PAROLE_PIU.get(w["week"], []):
+            if ex_week(entry[2]) > w["week"]:
+                raise SystemExit("semana %d: el ejemplo de «%s» (parole_piu.py) usa gramática de la semana %d: %s"
+                                 % (w["week"], entry[0], ex_week(entry[2]), entry[2]))
+        if w["week"] in PAROLE_PIU:
+            w["mas"] = [list(e) for e in PAROLE_PIU[w["week"]]]
+    print("más palabras: %d" % sum(len(w.get("mas", [])) for w in weeks))
     if late_examples:
         print("  palabras que esperan a una semana posterior (su ejemplo usa gramática que falta): %d"
               % len({k for _, k, _ in late_examples}))

@@ -28,7 +28,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "El corchete verbal",
-                "r": "Un verbo modal se conjuga y va en la **posición 2**; el otro verbo va en **infinitivo al final** de la oración. Entre los dos queda todo lo demás, como dentro de un corchete: *Ich **kann** heute gut **schwimmen***.",
+                "r": "Cuando hay dos verbos, se separan. El que cambia con la persona va segundo, y el otro se va al final sin cambiar: *ich **kann** heute **kommen***, hoy puedo venir.",
+                "p": ["Todo lo demás queda en el medio, como adentro de un corchete. Cuanto más larga es la frase, más lejos quedan uno del otro: *ich **muss** am Montag in Berlin **arbeiten***."],
                 "table": {"head": ["Posición 1", "Posición 2 (modal)", "Medio", "Final (infinitivo)"], "rows": [
                     ["Ich", "kann", "gut", "schwimmen."],
                     ["Wir", "müssen", "heute", "arbeiten."],
@@ -39,7 +40,7 @@ WEEK = {
                     ["Wir *müssen* am Montag *arbeiten*.", "El lunes tenemos que trabajar."],
                     ["Sie *will* Deutsch *lernen*.", "Ella quiere aprender alemán."],
                 ],
-                "warn": "En castellano los dos verbos van juntos: «puedo nadar». En alemán se separan: *Ich kann gut schwimmen*, nunca «Ich kann schwimmen gut».",
+                "warn": "En castellano van juntos, «puedo venir hoy», y por eso sale *ich kann kommen heute*. El segundo verbo tiene que ser lo último.",
                 "tip": "El infinitivo no cambia nunca: la persona la marca solo el modal.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich kann gut kochen.", ["Ich kann gut kochen.", "Ich kann kochen gut.", "Ich kann gut kocht."],
@@ -50,7 +51,8 @@ WEEK = {
             },
             {
                 "h": "können: poder y saber",
-                "r": "*können* es «poder» y también «saber hacer algo»: *Ich kann schwimmen* = sé nadar. *können, müssen, dürfen* y *wollen* cambian la vocal en singular (*sollen* no: *ich soll*), y ningún modal **lleva terminación con *ich* ni con *er/sie/es***.",
+                "r": "*Können* es «poder» y también «saber hacer algo»: *ich kann schwimmen*, sé nadar; *er kann heute nicht kommen*, hoy no puede venir.",
+                "p": ["Cambia la vocal en singular: *ich kann, du kannst, er kann*, pero *wir können*. Y con *ich* y *er* no lleva ningún final: las dos son *kann*. Los otros verbos de esta semana hacen lo mismo."],
                 "table": {"head": ["Persona", "können", "müssen"], "rows": [
                     ["ich", "kann", "muss"],
                     ["du", "kannst", "musst"],
@@ -191,7 +193,9 @@ WEEK = {
             },
             {
                 "h": "Saber y conocer: wissen, können, kennen",
-                "r": "El castellano usa «saber» para dos cosas y el alemán las separa. Saber **un dato** (un número, dónde vive alguien, si viene) es *wissen*. Saber **hacer algo** es *können*. Y «conocer» (una persona, una ciudad, un libro) es *kennen*. *wissen* se conjuga como un modal: **sin -t** con *ich* y *er/sie/es*.",
+                "r": "Nuestro «saber» se divide en dos. Un dato va con *wissen*: *ich weiß seine Nummer*, sé su número. Algo que aprendiste a hacer va con *können*: *ich kann schwimmen*, sé nadar.",
+                "p": ["«Conocer» a una persona o un lugar es *kennen*: *ich kenne Berlin*.",
+                 "Para elegir, mirá lo que viene después. Un verbo, *können*. Una persona o un lugar, *kennen*. Un dato o una pregunta, *wissen*."],
                 "table": {"head": ["Persona", "wissen", "kennen"], "rows": [
                     ["ich", "weiß", "kenne"],
                     ["du", "weißt", "kennst"],
@@ -208,8 +212,7 @@ WEEK = {
                     ["Ich *kann* schwimmen.", "Sé nadar."],
                     ["Ich *weiß* es nicht.", "No sé."],
                 ],
-                "warn": "«Sé nadar» no es «Ich weiß schwimmen»: una habilidad va con *können*. Y «Conozco a Anna» no es «Ich weiß Anna»: personas y lugares van con *kennen*. Ojo también con «er weißt»: es *er weiß*, sin -t, como *er kann*.",
-                "tip": "Preguntate qué viene después: ¿un infinitivo (nadar, cocinar)? → *können*. ¿Una persona, un lugar, una cosa conocida? → *kennen*. ¿Un dato o una pregunta (*wo, wann, ob*)? → *wissen*.",
+                "warn": "*Wissen* tampoco lleva *-t* con *er*: *er weiß*, igual que *er kann*.",
                 "q": [
                     q("Completá: *Er ___ die Antwort.*", "weiß", ["weiß", "weißt", "wisst"],
                       why="*wissen* se conjuga como un modal: *er weiß*, sin *-t*. *weißt* es de *du*, y *wisst*, de *ihr*."),

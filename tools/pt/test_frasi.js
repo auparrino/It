@@ -268,12 +268,13 @@ for (var r3 = 0; r3 < 50; r3++) {
   Lab.FALSI.forEach(function (f, i) { idOf[f[0]] = "falso:" + i; });
   var vocWeek = {};
   course.weeks.forEach(function (w) {
-    (w.vocab || []).forEach(function (v) { var k = String(v[0]).toLowerCase(); if (!vocWeek[k]) vocWeek[k] = w.week; });
+    (w.vocab || []).concat(w.mas || []).forEach(function (v) { var k = String(v[0]).toLowerCase(); if (!vocWeek[k]) vocWeek[k] = w.week; });
   });
   Object.keys(Lab.FALSI_WEEKS).forEach(function (wd) {
     var wk = Lab.FALSI_WEEKS[wd];
     ok(!!idOf[wd], "falso amigo con semana propia que no está en la lista: " + wd);
-    ok(wk >= 1 && wk < Lab.FALSI_WEEK && Lab.falsoWeek(idOf[wd]) === wk, "falso amigo antes de FALSI_WEEK: " + wd);
+    // «Más palabras» trae otros más adelante, los que tira el inglés
+    ok(wk >= 1 && Lab.falsoWeek(idOf[wd]) === wk, "falso amigo antes de FALSI_WEEK: " + wd);
     ok(vocWeek[wd] === wk, "el falso amigo entra la semana de su palabra: " + wd + " (" + vocWeek[wd] + ")");
   });
   ok(Lab.falsoWeek(idOf.apelido) === 1 && Lab.falsoWeek(idOf.mala) === 11 && Lab.falsoWeek(idOf.pastel) === Lab.FALSI_WEEK,

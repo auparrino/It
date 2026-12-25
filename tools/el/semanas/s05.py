@@ -22,7 +22,7 @@ WEEK = {
         "*Πόσο κάνει;* es «¿cuánto sale?». *ευρώ* no cambia nunca: *ένα ευρώ, δέκα ευρώ*.",
     ],
     "lesson": {
-        "intro": "Hasta ahora las palabras tenían una sola forma: *ο καφές*, *η μπίρα*, *το νερό*. Esta semana aparece la segunda, el **acusativo**: la forma de lo que pedís. Con eso, diez números y dos verbos, ya te arreglás en cualquier café.",
+        "intro": "Hasta ahora cada palabra tenía una sola forma: *ο καφές*, *το νερό*. Cuando pedís algo, algunas cambian un poco: *έναν καφέ, παρακαλώ*. Esta semana aprendés ese cambio, diez números y dos verbos, y ya te arreglás en cualquier café.",
         "parts": [
             {"h": "El acusativo: lo que querés, tenés o conocés", "blocks": [0, 1, 2, 3]},
             {"h": "Comer, tomar y contar", "blocks": [4, 5, 6]},
@@ -30,8 +30,10 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "El masculino cambia: ο καφές → τον καφέ",
-                "r": "En griego la palabra cambia según su papel. El que hace la acción (el **sujeto**) va en la forma que ya conocés, el nominativo: *Ο καφές είναι καλός*. Lo que recibe la acción (lo que querés, tomás, tenés, leés) va en **acusativo**: *Θέλω τον καφέ*. En masculino cambian el artículo, **ο → τον**, y el nombre, que **pierde la -ς**.",
+                "h": "Θέλω τον καφέ: lo que querés cambia",
+                "r": "En griego la palabra cambia según lo que hace en la frase. En *ο καφές είναι καλός* el café es de quien hablo. En *θέλω **τον καφέ*** es lo que quiero, y ahí el masculino pierde la *-ς*. Esa forma se llama **acusativo**.",
+                "p": ["Cambian dos cosas a la vez: *ο* suma una *ν* y se vuelve *τον*, y la palabra suelta su *ς*.",
+                 "Pasa después de los verbos que ya usás: *θέλω* (quiero), *έχω* (tengo), *πίνω* (tomo), *ξέρω* (conozco)."],
                 "table": {"head": ["Termina en", "Sujeto (nominativo)", "Objeto (acusativo)"], "rows": [
                     ["-ος → -ο", "ο χυμός", "τον χυμό"],
                     ["-ος → -ο", "ο δρόμος", "τον δρόμο"],
@@ -45,9 +47,8 @@ WEEK = {
                     ["Ξέρεις *τον δρόμο*;", "¿Sabés el camino?"],
                     ["Διαβάζω *τον χάρτη*.", "Leo el mapa."],
                 ],
-                "warn": "En castellano «el café» es igual en «el café es bueno» y en «quiero el café». En griego no: «Θέλω ο καφές» es el error número uno de esta semana. Detrás de *θέλω, έχω, πίνω, τρώω, ξέρω, διαβάζω*: acusativo.",
+                "warn": "En castellano «el café» es igual en las dos frases, y por eso sale *θέλω ο καφές*. Es el error más común de esta semana.",
                 "more": ["Con *είμαι* nadie recibe nada: lo que uno **es** va en la misma forma que el sujeto, con su *-ς*: *Ο Νίκος είναι ένας καλός φίλος*."],
-                "tip": "La receta del masculino: al artículo le ponés una *ν* (*ο → τον*) y al nombre le sacás la *ς* (*χυμός → χυμό*). El acento no se mueve.",
                 "q": [
                     q("Completá: *Θέλω ___ καφέ.*", "τον", ["τον", "ο", "το"],
                       why="El café es lo que querés: acusativo, *τον*; *ο* es para el que hace la acción."),
@@ -59,7 +60,8 @@ WEEK = {
             },
             {
                 "h": "Femenino y neutro: casi gratis",
-                "r": "En **femenino** solo cambia el artículo: **η → την**; el nombre queda igual: *η μπίρα* → *την μπίρα*. En **neutro** no cambia **nada**: *το κρασί* → *το κρασί*.",
+                "r": "Los femeninos cambian solo el artículo: *η μπίρα*, pero *θέλω **την** μπίρα*. Los neutros no cambian nada: *το κρασί*, *θέλω το κρασί*.",
+                "p": ["Así que la palabra se toca nada más que con los masculinos."],
                 "table": {"head": ["Género", "Sujeto (nominativo)", "Objeto (acusativo)"], "rows": [
                     ["masculino", "ο χυμός", "τον χυμό"],
                     ["femenino", "η μπίρα", "την μπίρα"],
@@ -85,7 +87,8 @@ WEEK = {
             },
             {
                 "h": "Uno, una: έναν, μία, ένα",
-                "r": "El artículo indefinido hace lo mismo: en masculino cambia, **ένας → έναν**, y el nombre pierde la *-ς*; en femenino y en neutro queda igual, *μία* y *ένα*. Es la forma de **pedir**: *Έναν καφέ, μία μπίρα και ένα νερό, παρακαλώ*.",
+                "r": "Para pedir, el masculino es *έναν*: *έναν καφέ, παρακαλώ*. El femenino y el neutro quedan como estaban: *μία μπίρα*, *ένα νερό*.",
+                "p": ["Aunque no digas *θέλω*, se entiende que lo querés, y por eso va la forma que cambia."],
                 "table": {"head": ["Género", "Sujeto (nominativo)", "Objeto (acusativo)"], "rows": [
                     ["masculino", "ένας χυμός", "έναν χυμό"],
                     ["femenino", "μία σαλάτα", "μία σαλάτα"],
@@ -97,7 +100,7 @@ WEEK = {
                     ["Έχω *έναν φίλο* στην Αθήνα.", "Tengo un amigo en Atenas."],
                     ["*Έναν χυμό*, παρακαλώ.", "Un jugo, por favor."],
                 ],
-                "warn": "«Ένας καφές, παρακαλώ» suena a diccionario, no a pedido. Aunque no digas *θέλω*, el «quiero» está sobreentendido y la palabra va en acusativo: *Έναν καφέ, παρακαλώ*.",
+                "warn": "*Ένας καφές* es el café del que hablás. Para pedirlo es *έναν καφέ*.",
                 "tip": "*μία* se escribe también *μια* (sin acento, dicha de un golpe): las dos valen.",
                 "more": ["El adjetivo acompaña al nombre y hace lo mismo: *έναν μεγάλο καφέ*, *μία μικρή μπίρα*, *ένα μεγάλο νερό*."],
                 "q": [
@@ -111,7 +114,8 @@ WEEK = {
             },
             {
                 "h": "Con las personas también: Ξέρω τον Νίκο",
-                "r": "Los nombres de persona llevan artículo, y los dos pasan al acusativo: *ο Νίκος* → *Ξέρω τον Νίκο*; *η Μαρία* → *Ξέρω τη Μαρία*. No hay nada parecido a nuestra «a» de «conozco **a** María»: el acusativo ya dice quién recibe la acción.",
+                "r": "Con las personas es igual: *ο Νίκος*, pero *ξέρω **τον Νίκο***, conozco a Nikos; *η Μαρία*, pero *ξέρω **τη Μαρία***.",
+                "p": ["No hay nada parecido a nuestra «a» de «conozco **a** María». El cambio del artículo ya lo dice."],
                 "table": {"head": ["Sujeto (nominativo)", "Objeto (acusativo)"], "rows": [
                     ["ο Νίκος", "τον Νίκο"],
                     ["ο Γιώργος", "τον Γιώργο"],
@@ -126,7 +130,7 @@ WEEK = {
                     ["Ο Γιάννης ξέρει *τη Μαρία*.", "Yanis conoce a María."],
                     ["*Τον Γιώργο* ξέρει η Άννα.", "Es a Yorgos al que conoce Anna."],
                 ],
-                "warn": "Como el caso marca quién es quién, el orden se puede dar vuelta: en *Τον Γιώργο ξέρει η Άννα* la que conoce es Anna, porque *η Άννα* está en nominativo. No te guíes por quién aparece primero: mirá el artículo.",
+                "warn": "Como el artículo dice quién es quién, el orden se puede dar vuelta. En *τον Γιώργο ξέρει η Άννα*, la que conoce es Ana, porque *η* marca a la que hace la acción.",
                 "tip": "*ξέρω* es «saber» y también «conocer» a una persona o un lugar: *Ξέρω τον Νίκο*, *Ξέρω την Αθήνα*.",
                 "more": [
                     "Ya usabas un acusativo sin saberlo: en *Τον λένε Νίκο* (se llama Nikos), tanto *τον* como *Νίκο* están en acusativo.",
@@ -141,7 +145,8 @@ WEEK = {
             },
             {
                 "h": "πίνω y τρώω",
-                "r": "*πίνω* (tomar, beber) es regular, como *μένω*. *τρώω* (comer) es **más corto** que los demás: no dice «τρώεις» ni «τρώουμε», sino *τρως* y *τρώμε*. Lo que comés y tomás va en acusativo; si hablás en general, sin artículo: *Πίνω καφέ*.",
+                "r": "*Πίνω* (tomar) va como *μένω*. *Τρώω* (comer) es más corto que los demás: *τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε*.",
+                "p": ["Si hablás en general, va sin artículo, como en castellano: *πίνω καφέ*, tomo café. Si es uno, *πίνω έναν καφέ*."],
                 "table": {"head": ["Persona", "πίνω (tomar)", "τρώω (comer)"], "rows": [
                     ["εγώ", "πίνω", "τρώω"],
                     ["εσύ", "πίνεις", "τρως"],
@@ -157,7 +162,6 @@ WEEK = {
                     ["Ο Νίκος δεν *πίνει* κρασί.", "Nikos no toma vino."],
                 ],
                 "warn": "*τρως* tiene una sola sílaba y por eso va **sin acento**; *τρώω* tiene dos omegas seguidas y suena «tróo». No lo estires como los verbos regulares: «τρώεις» y «τρώουμε» no existen.",
-                "tip": "*Πίνω καφέ* (sin artículo) es «tomo café», en general; *Πίνω έναν καφέ* es «me tomo un café», uno, ahora.",
                 "q": [
                     q("Completá: *Εσύ τι ___;* (comer)", "τρως", ["τρως", "τρώω", "τρώει"],
                       why="*εσύ* termina en *-ς*, y en este verbo la forma es corta: *τρως*; *τρώει* es «él come»."),
@@ -169,7 +173,8 @@ WEEK = {
             },
             {
                 "h": "Con y sin: με, χωρίς",
-                "r": "*με* es «con» y *χωρίς* es «sin». Lo que viene detrás va en **acusativo**: *με τον Νίκο*, *με τη Μαρία*. Con las cosas de comer y tomar, sin artículo: *καφές με γάλα*, *τσάι χωρίς ζάχαρη*.",
+                "r": "*Με* es «con» y *χωρίς* es «sin». Para pedir el café a tu gusto: *με γάλα*, con leche; *χωρίς ζάχαρη*, sin azúcar.",
+                "p": ["Con una persona, el artículo cambia igual que después de *θέλω*: *με τον Νίκο*, *με τη Μαρία*."],
                 "ex": [
                     ["Πίνω καφέ *με* γάλα.", "Tomo café con leche."],
                     ["Ένα τσάι *χωρίς* ζάχαρη, παρακαλώ.", "Un té sin azúcar, por favor."],
@@ -177,7 +182,6 @@ WEEK = {
                     ["Η Άννα τρώει *με τον Γιώργο*.", "Anna come con Yorgos."],
                 ],
                 "warn": "Este *με* no es el de *με λένε* («me llaman»): son dos palabras distintas que se escriben igual. Delante de un nombre o de un artículo es «con».",
-                "tip": "Para pedir el café a tu gusto alcanza con tres palabras: *με γάλα*, *με ζάχαρη*, *χωρίς ζάχαρη*.",
                 "q": [
                     q("¿Qué significa *τσάι χωρίς ζάχαρη*?", "té sin azúcar", ["té sin azúcar", "té con azúcar", "té con leche"],
                       why="*χωρίς* es «sin»; «con» es *με*."),
@@ -243,14 +247,14 @@ WEEK = {
             },
             {
                 "h": "Pagar: Πόσο κάνει;",
-                "r": "*Πόσο κάνει;* es «¿cuánto sale?» (palabra por palabra: «¿cuánto hace?»). Se contesta con el número y *ευρώ*, que **no cambia nunca**: *ένα ευρώ, πέντε ευρώ*. Para pedir la cuenta: *Τον λογαριασμό, παρακαλώ*.",
+                "r": "«¿Cuánto sale?» es *πόσο κάνει;* Se contesta con el número y *ευρώ*, que no cambia nunca: *πέντε ευρώ*. Para la cuenta, *τον λογαριασμό, παρακαλώ*.",
                 "ex": [
                     ["*Πόσο κάνει;* – Κάνει τέσσερα ευρώ.", "¿Cuánto sale? – Sale cuatro euros."],
                     ["Πόσο κάνει *ο χυμός*; – Τρία ευρώ.", "¿Cuánto sale el jugo? – Tres euros."],
                     ["*Τον λογαριασμό*, παρακαλώ.", "La cuenta, por favor."],
                     ["Ο καφές κάνει *δύο ευρώ*.", "El café sale dos euros."],
                 ],
-                "warn": "En *Πόσο κάνει ο χυμός;* el jugo es el **sujeto** (es el que «sale» tanto): va en nominativo, *ο χυμός*. En cambio la cuenta la **pedís**: *τον λογαριασμό*, en acusativo.",
+                "warn": "Al preguntar el precio, el jugo es el que sale tanto, y no cambia: *πόσο κάνει **ο χυμός**;* La cuenta, en cambio, la pedís: *τον λογαριασμό*.",
                 "tip": "*ευρώ* se dice «evró», con el acento al final: el par *ευ* suena «ev», como viste en la semana 2.",
                 "q": [
                     q("Completá: *Πόσο κάνει ___;*", "ο καφές", ["ο καφές", "τον καφέ", "έναν καφέ"],

@@ -18,7 +18,7 @@ WEEK = {
         "Dos objetos: dativo antes que acusativo, salvo que el acusativo sea pronombre: *Ich gebe es dir*.",
     ],
     "lesson": {
-        "intro": "Ya tenés el sujeto (nominativo) y el objeto directo (acusativo). Falta el tercer caso, el que usás para regalar, ayudar, agradecer y decir qué te gusta: el dativo.",
+        "intro": "Ya sabés marcar quién hace la acción, *der Mann*, y a qué se la hace, *den Mann*. Falta el que recibe algo: a quién le das, le ayudás o le agradecés. Se marca también en el artículo, y se llama dativo.",
         "parts": [
             {"h": "Los artículos en dativo", "blocks": [0, 1, 2, 8]},
             {"h": "Pronombres y verbos con dativo", "blocks": [3, 4, 5]},
@@ -26,16 +26,17 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "¿Qué es el dativo?",
-                "r": "El **dativo** marca casi siempre a la **persona que recibe** algo: el «a quién» del objeto indirecto. Su pregunta es *Wem?* (¿a quién?).",
+                "h": "Dem Kind: el que recibe",
+                "r": "El **dativo** marca a la persona que recibe algo: *ich gebe **dem Kind** einen Apfel*, le doy una manzana al nene. El artículo hace el trabajo de nuestra «a».",
+                "p": ["Hay una pregunta para cada uno, y la última letra te ayuda. *Wer?*, ¿quién lo hace? *Wen?*, ¿a quién se lo hace? *Wem?*, ¿a quién le llega?",
+                 "*Wem* termina en *-m*, igual que *dem*."],
                 "ex": [
                     ["Ich gebe *dem* Kind einen Apfel.", "Le doy una manzana al nene."],
                     ["Er hilft *der* Frau.", "Ayuda a la mujer."],
                     ["*Wem* schenkst du die Blumen? – *Der* Lehrerin.", "¿A quién le regalás las flores? – A la profesora."],
                     ["*Wen* besuchst du? – *Meine* Oma.", "¿A quién visitás? – A mi abuela. (objeto directo: *Wen?*)"],
                 ],
-                "warn": "En castellano duplicamos: «*le* doy la manzana *al* nene». En alemán alcanza con el dativo: *Ich gebe dem Kind den Apfel*, sin agregar *ihm*.",
-                "tip": "*Wer?* (sujeto) → *Wen?* (acusativo) → *Wem?* (dativo). La última letra te dice el caso, como en *der → den → dem*.",
+                "warn": "En castellano lo decimos dos veces: «**le** doy la manzana **al nene**». En alemán, una sola.",
                 "q": [
                     q("¿Qué pregunta busca el dativo?", "Wem?", ["Wem?", "Wen?", "Wer?"],
                       why="*Wem?* termina en *-m*, como *dem*: es «¿a quién le…?». *Wen?* es del acusativo, y *Wer?*, del que hace."),
@@ -44,8 +45,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "Los artículos en dativo",
-                "r": "En dativo, masculino y neutro toman **-m** (*dem, einem, keinem, meinem*); el femenino toma **-r** (*der, einer, meiner*); el plural es *den*.",
+                "h": "Dem, der, den: los artículos del que recibe",
+                "r": "Las palabras de *der* y de *das* llevan una *-m*: *dem Mann*, *einem Kind*. Las de *die* llevan una *-r*: *der Frau*, *meiner Schwester*. En plural, *den*.",
+                "p": ["Es la misma letra en todos, así que alcanza con aprender *dem* y *der*: después salen *einem, meinem, keinem* y *einer, meiner, keiner*."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativ", "der / ein", "die / eine", "das / ein", "die / –"],
                     ["Akkusativ", "den / einen", "die / eine", "das / ein", "die / –"],
@@ -56,7 +58,7 @@ WEEK = {
                     ["Das Auto gehört *meiner* Schwester.", "El auto es de mi hermana."],
                     ["Er spielt mit *dem* Hund.", "Juega con el perro."],
                 ],
-                "warn": "*der* puede ser nominativo masculino (*der Mann*) o dativo femenino (*der Frau*). Mirá el resto de la oración: en *Ich helfe der Frau*, el sujeto ya es *ich*.",
+                "warn": "*Der* ahora puede ser dos cosas. En *der Mann* es el que hace. En *ich helfe der Frau*, la que recibe: el que hace ya es *ich*.",
                 "more": ["Los posesivos y *kein* copian a *ein*: *meinem Bruder, deiner Mutter, keinem Kind, unseren Eltern*."],
                 "q": [
                     q("Completá: *Ich helfe ___ Mann.*", "dem", ["dem", "den", "der"],
@@ -66,8 +68,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "El plural en dativo: -n",
-                "r": "En dativo plural, el sustantivo suma **-n**, salvo que ya termine en *-n* o en *-s*.",
+                "h": "Den Kindern: varios que reciben",
+                "r": "Si son varios, además del artículo cambia la palabra: suma una *-n*. *Die Kinder*, pero *ich helfe **den Kindern***, ayudo a los chicos.",
+                "p": ["No se agrega si ya termina en *-n*, *den Frauen*, ni si termina en *-s*, *den Autos*."],
                 "table": {"head": ["Nominativ plural", "Dativ plural"], "rows": [
                     ["die Kinder", "den Kindern"],
                     ["die Freunde", "den Freunden"],
@@ -81,7 +84,7 @@ WEEK = {
                     ["Sie hilft *den Eltern*.", "Ayuda a los padres."],
                     ["Wir schreiben *den Freunden* eine Karte.", "Les escribimos una tarjeta a los amigos."],
                 ],
-                "warn": "Es la *n* que más se olvida: *mit den Kinder* está mal; es *mit den Kindern*.",
+                "warn": "Es la *n* que más se olvida, porque en castellano las palabras no cambian por esto.",
                 "q": [
                     q("Completá: *Ich helfe den ___.* (Kinder)", "Kindern", ["Kindern", "Kinder", "Kind"],
                       why="En dativo plural el sustantivo suma *-n*: *den Kindern*."),
@@ -90,8 +93,10 @@ WEEK = {
                 ],
             },
             {
-                "h": "Pronombres en dativo",
-                "r": "Los pronombres también tienen forma de dativo. *mir* y *dir* son los más usados: son nuestro «me» y «te» de objeto indirecto.",
+                "h": "Mir, dir, ihm, ihr: me, te, le",
+                "r": "«Me», cuando te dan algo o te ayudan, es *mir*, y «te», *dir*: *ich gebe dir meine Nummer*, te doy mi número. «Le» es *ihm* a él e *ihr* a ella.",
+                "p": ["*Dir* ya lo usás desde la primera semana: *wie geht es dir?*",
+                 "Los finales repiten los del artículo: *dem*, *ihm*; *der*, *ihr*."],
                 "table": {"head": ["Nominativ", "Akkusativ", "Dativ"], "rows": [
                     ["ich", "mich", "mir"],
                     ["du", "dich", "dir"],
@@ -109,8 +114,7 @@ WEEK = {
                     ["Wie geht es *Ihnen*?", "¿Cómo le va?"],
                     ["Das Essen schmeckt *ihm* nicht.", "A él no le gusta la comida."],
                 ],
-                "warn": "*ihr* es dos cosas: «ustedes» (sujeto) y «a ella» (dativo): *Ich helfe ihr* = la ayudo (a ella). Y *ihnen* (a ellos) no es *Ihnen* (a usted).",
-                "tip": "*Wie geht es dir?* lo venís diciendo desde la semana 1: ese *dir* ya era dativo.",
+                "warn": "*Ihnen*, con mayúscula, es «a usted», y con minúscula, «a ellos».",
                 "more": ["*ihn* (acusativo) ≠ *ihm* (dativo): *Ich besuche ihn* (lo visito), *Ich helfe ihm* (lo ayudo). El «lo/le» castellano no sirve de guía: decide el verbo alemán."],
                 "q": [
                     q("Completá: *Kannst du ___ helfen?* (a mí)", "mir", ["mir", "mich", "ich"],
@@ -120,8 +124,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "Verbos que piden dativo",
-                "r": "Algunos verbos llevan **solo dativo**, aunque en castellano los sientas como objeto directo. Los más frecuentes: *helfen, danken, gratulieren, gehören, antworten*.",
+                "h": "Ich helfe dir: verbos que van con el que recibe",
+                "r": "Algunos verbos llevan siempre a la persona en dativo: *helfen* (ayudar), *danken* (agradecer), *gratulieren* (felicitar), *gehören* (ser de alguien), *antworten* (contestar). *Ich helfe **dir***, te ayudo.",
+                "p": ["En la mayoría el castellano ayuda, porque también decimos «**le** agradezco», «**le** contesto». Con «ayudar» y «felicitar» no, porque decimos «lo ayudo». Esos dos hay que aprenderlos."],
                 "table": {"head": ["Verbo", "Ejemplo", "Castellano"], "rows": [
                     ["helfen", "Ich helfe dir.", "Te ayudo."],
                     ["danken", "Wir danken Ihnen.", "Le agradecemos."],
@@ -129,7 +134,6 @@ WEEK = {
                     ["gehören", "Der Koffer gehört mir.", "La valija es mía."],
                     ["antworten", "Er antwortet der Lehrerin.", "Le responde a la profesora."],
                 ]},
-                "warn": "«Ayudo a mi hermano» es *Ich helfe meinem Bruder*, no «meinen Bruder». *helfen* nunca va con acusativo, aunque en castellano digas «lo ayudo».",
                 "tip": "*Wem gehört das?* = ¿de quién es esto? – *Das gehört mir.* = es mío.",
                 "more": ["Y al revés: *fragen* y *anrufen* van con **acusativo**, aunque digamos «le pregunto» o «le hablo por teléfono»: *Ich frage den Mann*, *Ich rufe ihn an*. Pero *Ich antworte dem Mann*."],
                 "q": [
@@ -141,7 +145,9 @@ WEEK = {
             },
             {
                 "h": "gefallen y schmecken",
-                "r": "*gefallen* funciona como nuestro «gustar»: lo que gusta es el **sujeto** y la persona va en **dativo**. *schmecken* es lo mismo para la comida y *passen* (+ dativo) es «venir bien».",
+                "r": "*Gefallen* funciona igual que «gustar»: *der Film gefällt mir*, la película me gusta. La cosa es la que hace, y a vos te llega, por eso *mir*.",
+                "p": ["Si gustan varias cosas, el verbo va en plural, como en castellano: *die Schuhe gefallen mir*.",
+                 "Para la comida se usa *schmecken*: *die Pizza schmeckt mir*, me gusta la pizza."],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Der Film gefällt mir.", "Me gusta la película."],
                     ["Die Blumen gefallen ihr.", "A ella le gustan las flores."],
@@ -149,7 +155,6 @@ WEEK = {
                     ["Das Essen hat uns gut geschmeckt.", "La comida nos gustó mucho."],
                     ["Passt es dir um acht?", "¿Te viene bien a las ocho?"],
                 ]},
-                "warn": "*gefallen* cambia la vocal: *es gefällt*. Y si lo que gusta es plural, el verbo va en plural, igual que en castellano: *Die Schuhe gefallen mir* (me gustan los zapatos).",
                 "more": [
                     "*gefallen* es para cosas o personas que ves o conocés (ropa, una ciudad, una película). Para actividades seguís con *gern*: *Ich tanze gern*. Para la comida, *schmecken*.",
                     "En Perfekt, el participio de *gefallen* es *gefallen*: *Die Party hat mir gefallen*.",
@@ -162,15 +167,15 @@ WEEK = {
                 ],
             },
             {
-                "h": "Dos objetos: regalar, dar, mostrar",
-                "r": "*geben, schenken, zeigen, schicken, bringen, erklären, kaufen* llevan **dos objetos**: la persona en dativo y la cosa en acusativo. Si los dos son sustantivos, **primero el dativo**.",
+                "h": "Meiner Mutter einen Schal: a quién y qué",
+                "r": "Cuando das, regalás o mostrás algo hay dos cosas: a quién, en dativo, y qué, en acusativo. Primero va la persona: *ich schenke **meiner Mutter** einen Schal*, le regalo una bufanda a mi mamá.",
                 "ex": [
                     ["Ich schenke *meiner Mutter* *einen Schal*.", "Le regalo una bufanda a mi mamá."],
                     ["Er zeigt *dem Gast* *das Zimmer*.", "Le muestra la habitación al invitado."],
                     ["Wir kaufen *den Kindern* *ein Eis*.", "Les compramos un helado a los chicos."],
                     ["Kannst du *mir* *das Salz* geben?", "¿Me pasás la sal?"],
                 ],
-                "warn": "En castellano decimos «le regalo un libro a mi mamá». En alemán, con dos sustantivos, la persona va antes: *Ich schenke meiner Mutter ein Buch*.",
+                "warn": "Nosotros solemos dejar a la persona para el final, «le regalo un libro a mi mamá». Y ese orden sale solo.",
                 "q": [
                     q("Completá: *Er schenkt ___ Freundin Blumen.*", "seiner", ["seiner", "seine", "seinen"],
                       why="La novia recibe: dativo, y con femenino es *-er*, *seiner Freundin*. *seinen* sería un masculino en acusativo."),
@@ -179,8 +184,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "Con pronombres: es ihm, ihn dir",
-                "r": "Si la cosa es un **pronombre** (*es, ihn, sie*), va **antes** que el dativo: *Ich gebe es dir*. Regla corta: pronombres antes que sustantivos y, entre dos pronombres, primero el acusativo.",
+                "h": "Ich gebe es dir: te lo doy",
+                "r": "Si la cosa es «lo» o «la», pasa adelante de la persona: *ich gebe **es dir***, te lo doy. Es justo al revés que en castellano: «lo a vos».",
+                "p": ["Pasa porque lo corto va primero. *Es* es lo más corto que hay, y siempre queda pegado al verbo."],
                 "table": {"head": ["Dativo", "Acusativo", "Oración"], "rows": [
                     ["sustantivo", "sustantivo", "Ich gebe dem Kind den Ball."],
                     ["pronombre", "sustantivo", "Ich gebe ihm den Ball."],
@@ -191,8 +197,6 @@ WEEK = {
                     ["Schenkst du ihr das Buch? – Ja, ich schenke *es ihr*.", "¿Le regalás el libro? – Sí, se lo regalo."],
                     ["Zeig mir die Fotos! – Ich zeige *sie dir* morgen.", "¡Mostrame las fotos! – Te las muestro mañana."],
                 ],
-                "warn": "En castellano «se lo doy» pone primero a la persona (se) y después la cosa (lo). En alemán es al revés: *Ich gebe es ihm*.",
-                "tip": "*es* es tan corto que casi siempre va primero: *es ihm, es dir, es euch*.",
                 "q": [
                     q("«Se lo doy a él» (lo = das Buch):", "Ich gebe es ihm.", ["Ich gebe es ihm.", "Ich gebe ihm es.", "Ich gebe ihn es."],
                       why="El orden es *es ihm*: con dos pronombres, primero la cosa. Al revés que «se lo»."),
@@ -201,8 +205,10 @@ WEEK = {
                 ],
             },
             {
-                "h": "der Kollege → dem Kollegen: masculinos con -n",
-                "r": "Un grupo de masculinos suma **-n / -en en todos los casos menos el nominativo singular**: *der Kollege → den / dem Kollegen*. Son casi todos personas o animales: los terminados en *-e* (*der Kollege, der Kunde, der Junge, der Neffe*), los extranjeros en *-ent, -ant, -ist* (*der Student, der Praktikant, der Tourist, der Polizist, der Präsident*) y unos pocos más: *der Mensch, der Nachbar, der Herr* (→ *Herrn*).",
+                "h": "Den Kollegen: masculinos que suman -n",
+                "r": "Unos cuantos masculinos llevan una *-n* o *-en* cada vez que no son los que hacen la acción: *der Kollege kommt*, pero *ich frage den Kollege**n***, le pregunto al compañero.",
+                "p": ["Son casi todos personas. Los reconocés por el final: los que terminan en *-e*, como *der Kunde* (el cliente), y los que vienen de afuera en *-ent* o *-ist*, como *der Student*, *der Tourist*.",
+                 "Hay tres más que conviene saber: *der Mensch* (la persona), *der Nachbar* (el vecino) y *der Herr*."],
                 "table": {"head": ["", "der Kollege", "der Student", "der Nachbar", "der Herr"], "rows": [
                     ["Nominativ", "der Kollege", "der Student", "der Nachbar", "der Herr"],
                     ["Akkusativ", "den Kollegen", "den Studenten", "den Nachbarn", "den Herrn"],
@@ -215,8 +221,7 @@ WEEK = {
                     ["Wir fragen *den Polizisten*.", "Le preguntamos al policía."],
                     ["Ich schreibe *Herrn* Müller eine Mail.", "Le escribo un mail al señor Müller."],
                 ],
-                "warn": "*Ich frage den Kollege* está mal: la *-n* va también en el sustantivo, no alcanza con el artículo: *den Kollegen*. Y *Herr* la lleva siempre fuera del sujeto, también en sobres y mails: *an Herrn Weber*, *Ich danke Herrn Weber*; solo el sujeto y el saludo son *Herr Weber* (*Guten Tag, Herr Weber!*, *Sehr geehrter Herr Weber*).",
-                "tip": "Si es un masculino de persona terminado en *-e*, casi seguro es de este grupo. En el diccionario aparecen así: *der Kollege, -n, -n*.",
+                "warn": "*Herr* la lleva también en los sobres y los mails: *an Herrn Weber*. Al saludar no, porque lo estás llamando: *guten Tag, Herr Weber!*",
                 "more": ["*der Name* va casi igual (*den Namen, dem Namen*), pero en genitivo es *des Namens*: lo ves en la semana 26."],
                 "q": [
                     q("Completá: *Ich helfe dem ___.* (der Nachbar)", "Nachbarn", ["Nachbarn", "Nachbar", "Nachbarin"],

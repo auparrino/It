@@ -358,7 +358,7 @@
       ((w.lesson && w.lesson.blocks) || []).forEach(function (b, i) {
         if (!b.h && !b.r) return;
         BLOCKS.push({ id: blockId(w.week, i), week: w.week, weekTitle: w.title, level: w.level, i: i,
-                      h: b.h || "", r: b.r || "", table: b.table || null, ex: b.ex || [], warn: b.warn || "",
+                      h: b.h || "", r: b.r || "", p: b.p || [], table: b.table || null, ex: b.ex || [], warn: b.warn || "",
                       tip: b.tip || "", forms: blockForms(b) });
       });
     });
@@ -385,7 +385,7 @@
   }
 
   function haystack(b) {
-    var t = [b.h, b.r, b.warn, b.tip, b.weekTitle].concat(b.forms);
+    var t = [b.h, b.r, b.warn, b.tip, b.weekTitle].concat(b.p, b.forms);
     if (b.table) t = t.concat(b.table.head || [], [].concat.apply([], b.table.rows || []));
     (b.ex || []).forEach(function (p) { t.push(p[0], p[1]); });
     return plain(strip(t.join(" ")));

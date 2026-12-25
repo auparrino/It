@@ -2,7 +2,7 @@
 # id que la da por mala o la rechaza | la oración | por qué las dos cosas son ciertas
 
 # --- lo que se pregunta es otra cosa
-s4 b7 «ovo / ovos: la o que se abre en el plural» | ovo → ovos | acá se pregunta cuál NO abre la o; en gr2-4-05, cuál la abre
+s4 b7 «Ovo, ovos: la o que se abre» | ovo → ovos | acá se pregunta cuál NO abre la o; en gr2-4-05, cuál la abre
 gr2-4-05 | bolo → bolos | acá se pregunta cuál abre la o; en el chequeo de la s4, cuál no la abre
 gr2-4-06 | cerrada [ô], la de avô | es la o de «nova», que es abierta; la cerrada es la de «novo»
 gr2-14-02 | casa → casarão | pide la casa chica; *casarão* es la grande
@@ -11,8 +11,8 @@ s2-26-02 | O carro dela é azul. | la consigna dice «de él»; *dela* es de ell
 t4pt1-12-05 | Te llamo mañana. | traduce «Me liga amanhã», que es al revés: llamame vos
 
 # --- pide la norma o lo formal, y la consigna lo dice
-s5 b7 «Tu con su verbo: tu falas, tu és» | Tu fala português? | la consigna pide la norma; *tu fala* es del habla, y la s5 y la s16 lo dicen
-s10 b5 «Contracciones: neste, desse, naquele» | Moro nesse prédio. | la consigna pide la norma, donde «este» es *neste*; en el habla vale *nesse*
+s5 b7 «Tu falas: vas a oírlo» | Tu fala português? | la consigna pide la norma; *tu fala* es del habla, y la s5 y la s16 lo dicen
+s10 b5 «Neste, desse, naquele» | Moro nesse prédio. | la consigna pide la norma, donde «este» es *neste*; en el habla vale *nesse*
 s2-24-34 | Não faz isso! | pide lo formal; *não faz* es del habla, y la nota lo dice
 s3-35-01 | Assistimos o jogo no Maracanã. | pide la norma culta; sin la «a» es del habla, y la nota lo dice
 s3-38-11 | Tô chegando, pera aí. | pide el mail formal; esto es de la charla
@@ -21,7 +21,7 @@ gr3-38-03 | A minha irmã, ela mora em Recife. | pide la versión formal; repeti
 s2-16-25 | Eu vi ele ontem. | pide el registro escrito; *vi ele* es del habla
 
 # --- pide el habla de Brasil, no la de Portugal
-s12 b1 «El imperativo hablado: fala!, vem cá!» | Passa-me o sal. | pide el habla de Brasil; en la s46 esa oración es el ejemplo de Portugal
+s12 b1 «Fala, olha, vem cá: la orden que se dice» | Passa-me o sal. | pide el habla de Brasil; en la s46 esa oración es el ejemplo de Portugal
 s1-08-34 | Tu estás a fazer o quê? | la semana 8 enseña el gerundio de Brasil; *estar a* + infinitivo es de Portugal (s46)
 s4-46-25 | Tu estás a fazer o quê? | pide el portugués de Brasil; esa es la forma de Portugal
 s4-46-28 | O meu telemóvel morreu. | pide el portugués de Brasil; *telemóvel* es de Portugal

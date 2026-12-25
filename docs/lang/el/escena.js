@@ -4,6 +4,7 @@
  * camino es el empedrado encalado, y cada paso, una puerta azul.
  *
  *   ESCENA.hero(K, N)        el paisaje, de día o de noche (N)
+ *   ESCENA.etapas[e](K, N)   lo que suma cada etapa del curso (trece semanas)
  *   ESCENA.nodo(K, k, st)    un paso: st «ya» (hecho), «ac» (el que toca) o ""
  *   ESCENA.via(K, V, N)      el camino por una curva V (K.curva)
  *
@@ -14,6 +15,29 @@
   root.ESCENA = {
     borde: "M0 0H430V322q-90 22-215 12T0 328z",
     desde: 0.7,
+    franja: 206,
+    vista: [226, 178, 150],
+    /* Lo que suma cada etapa: 1 primavera (el paisaje solo), 2 verano, 3 otoño, 4 el barquito de Navidad */
+    etapas: [
+      null,
+      function (K, N) {   // el ferry de la mañana y las golondrinas
+        var v = N ? "#ffd37a" : "#7fb2dc", o = '<g transform="translate(146 258)">' + K.p("M-44 0H48L40 13H-38z", N ? "#24416e" : "#1a5fb0") + K.R(-36, -11, 72, 11, N ? "#a9b6cf" : "#fff") + K.R(-26, -20, 52, 9, N ? "#8f9fbe" : "#eef4fa") + K.R(4, -31, 11, 11, N ? "#8c3b2c" : "#d8492f") + K.R(4, -28, 11, 3, "#fff");
+        for (var i = 0; i < 9; i++) o += K.R(-32 + i * 7.5, -8, 4, 4, v);
+        o += "</g>" + K.p("M84 273q24-6 48 0t56 0v4q-28 5-56 0t-48 0z", "#fff", 'opacity="' + (N ? 0.25 : 0.7) + '"');
+        return o + K.pajaro(140, 188, 0.9, N ? "#8fa3c4" : "#24344d") + K.pajaro(166, 200, 0.7, N ? "#8fa3c4" : "#24344d") + K.pajaro(186, 184, 0.6, N ? "#8fa3c4" : "#24344d");
+      },
+      function (K, N) {   // otoño: la rama de olivo y los faroles de pesca
+        var o = K.p("M-6 150q58 2 104 34-50-22-104-26z", N ? "#3f3a2c" : "#7a6a45"), h = N ? ["#4a5f46", "#5d7358"] : ["#6f8f4e", "#93ad72"];
+        for (var i = 0; i < 13; i++) { var x = 4 + i * 7.4, y = 153 + i * i * 0.19; o += '<ellipse rx="9" ry="3" transform="translate(' + x.toFixed(1) + " " + (y + (i % 2 ? 7 : -7)).toFixed(1) + ") rotate(" + (i % 2 ? 58 : -34) + ')" fill="' + h[i % 2] + '"/>'; if (i % 3 === 1) o += '<ellipse cx="' + (x + 3).toFixed(1) + '" cy="' + (y + 13).toFixed(1) + '" rx="3.6" ry="5" fill="' + (N ? "#3a2f4a" : "#4b3a63") + '"/>'; }
+        [[134, 270], [40, 306], [196, 300]].forEach(function (q) { o += '<g transform="translate(' + q.join(" ") + ')">' + K.p("M-14 0Q0 5 15-1L10 8H-9z", N ? "#7a8fb5" : "#fff") + K.p("M-12 4H12L10 8H-9z", "#1a5fb0") + K.C(11, -7, 2.8, "#ffd37a") + K.C(11, -7, 8, "#ffd37a", 'opacity="' + (N ? 0.35 : 0.25) + '"') + K.R(10.4, -5, 1.2, 6, "#4a3423") + "</g>"; });
+        return o;
+      },
+      function (K, N) {   // el karavaki: el barquito con luces de la Navidad griega
+        var g = ["#ffd37a", "#ff9068", "#fff3d0"], l = function (i) { var c = g[i % 3]; return K.C(0, 0, 2.7, c, N ? "" : 'stroke="#b57a1c" stroke-width=".6"') + (N ? K.C(0, 0, 7, c, 'opacity=".3"') : ""); };
+        var o = '<g transform="translate(138 286) scale(1.15)">' + K.p("M-34-4Q0 6 38-7L28 12H-25z", N ? "#2c4f86" : "#1a5fb0") + K.R(-1, -50, 2.4, 46, "#6b4a2e") + K.cuerda([-33, -5], [0, -50], 1, 8, "#6b5a48", l) + K.cuerda([0, -50], [37, -8], 1, 8, "#6b5a48", l) + K.cuerda([-33, -3], [37, -6], 4, 11, "none", l) + K.p("M0-60l2.6 6.4 6.8.4-5.300 4.300 1.800 6.700L0-46l-5.900 3.800 1.800-6.700-5.300-4.300 6.800-.4z", N ? "#ffe39a" : "#f0a92a") + "</g>";
+        return o + K.cuerda([-6, 178], [262, 190], 14, 15, N ? "#93a5c6" : "#6b7f99", l);
+      }
+    ],
     hero: function (K, N) {
       var R = K.R,
         p = K.p,

@@ -2,8 +2,8 @@
  * El laboratorio de Δρόμος C1: los datos.  La lógica (sesiones, opciones,
  * intercalado) está en el núcleo, docs/js/lab.js, que lee window.LAB_DATA.
  *
- * Como el alemán, el griego no tiene Ponte ni falsos amigos (RULES y FALSI
- * vacíos): solo Capire — input estructurado (VanPatten & Cadierno 1993;
+ * Como el alemán, el griego no tiene Ponte (RULES vacío): tiene los falsos
+ * amigos y Capire — input estructurado (VanPatten & Cadierno 1993;
  * VanPatten 2004): antes de producir una forma, aprender a interpretarla.
  * Cada ítem se resuelve solo mirando la forma (el caso, el tema del verbo, el
  * pronombre), no el orden ni el contexto.  Cada set trae `week`: la semana
@@ -13,8 +13,23 @@
   "use strict";
 
   var RULES = [];
-  var FALSI = [];
-  var FALSI_WEEK = 0;
+  // Palabras griegas que en castellano o en inglés cambiaron de sentido:
+  // [griego, lo que significa, la trampa que parece, nota], desde su semana.
+  var FALSI = [
+    ["η εμπάθεια", "el rencor", "la empatía", "La empatía es *η ενσυναίσθηση*."],
+    ["ο ιδιώτης", "el particular", "el idiota", "El idiota es *ο ηλίθιος*."],
+    ["η απολογία", "la defensa del acusado", "la disculpa (en inglés, apology)", "La disculpa es *η συγγνώμη*."],
+    ["το γυμνάσιο", "la secundaria (primeros tres años)", "el gimnasio", "El gimnasio es *το γυμναστήριο*."],
+    ["η αγωνία", "la angustia; el suspenso", "la agonía", "*Με αγωνία*: con el corazón en la boca."],
+    ["το περιοδικό", "la revista", "el periódico, el diario", "El diario es *η εφημερίδα*."],
+    ["ναι", "sí", "no", "Suena a «no», y es «sí». «No» es *όχι*."],
+    ["το στόμα", "la boca", "el estómago", "El estómago es *το στομάχι*."],
+    ["ο χώρος", "el lugar, el espacio", "el coro", "El coro es *η χορωδία*; *ο χορός*, el baile."],
+    ["η κατηγορία", "la acusación; la categoría", "la categoría, nada más", "En un juicio es la acusación."],
+    ["η συνταγή", "la receta", "la sintaxis", "La sintaxis es *η σύνταξη*, que también es la jubilación."]
+  ];
+  var FALSI_WEEK = 34;
+  var FALSI_WEEKS = { "η εμπάθεια": 34, "ο ιδιώτης": 34, "η απολογία": 34, "το γυμνάσιο": 34, "η αγωνία": 34, "το περιοδικό": 50, "ναι": 1, "το στόμα": 18, "ο χώρος": 16, "η κατηγορία": 21, "η συνταγή": 17 };
 
   /* ------------------------------------------------------------ capire */
 
@@ -285,6 +300,7 @@
     RULES: RULES,
     FALSI: FALSI,
     FALSI_WEEK: FALSI_WEEK,
+    FALSI_WEEKS: FALSI_WEEKS,
     CAPIRE: CAPIRE,
     ui: {}
   };

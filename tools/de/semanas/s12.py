@@ -26,8 +26,9 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "¿haben o sein?",
-                "r": "El Perfekt se arma igual que en la semana 11: auxiliar en la posición 2 y participio al final. Pero algunos verbos usan **sein** como auxiliar: los que indican **movimiento de un lugar a otro** (*fahren, fliegen, gehen, kommen*) o un **cambio de estado** (*aufstehen, einschlafen*).",
+                "h": "Ich bin gefahren: con sein",
+                "r": "Algunos verbos cuentan el pasado con *sein* en vez de *haben*. Son los de ir de un lugar a otro, *ich **bin** nach Rom gefahren*, fui a Roma, y los de cambiar de estado, *ich **bin** aufgestanden*, me levanté.",
+                "p": ["Preguntate si la persona terminó en otro lugar o en otro estado que al principio. Si la respuesta es sí, *sein*. Si no, *haben*: *ich habe gearbeitet*, trabajé."],
                 "table": {"head": ["Persona", "fahren (con sein)"], "rows": [
                     ["ich", "bin gefahren"],
                     ["du", "bist gefahren"],
@@ -42,8 +43,7 @@ WEEK = {
                     ["Er *ist* nach Hause *gegangen*.", "Se fue a casa."],
                     ["*Bist* du mit dem Zug *gekommen*?", "¿Viniste en tren?"],
                 ],
-                "warn": "En castellano todo va con «haber»: «he ido», «he comido». En alemán, «fui a Berlín» no es *Ich habe nach Berlin gefahren*: es *Ich bin nach Berlin gefahren*.",
-                "tip": "Preguntate: ¿el sujeto se movió de A a B o cambió de estado? Entonces *sein*. Si no, *haben*.",
+                "warn": "En castellano va siempre «he», «he ido» y «he comido», así que no te sirve de guía.",
                 "q": [
                     q("Completá: *Wir ___ nach Berlin gefahren.*", "sind", ["sind", "haben", "hat"],
                       why="*fahren* es ir de un lugar a otro: en el pasado va con *sein*. Con *wir*, *sind*."),
@@ -108,7 +108,8 @@ WEEK = {
             },
             {
                 "h": "war: el pasado de sein",
-                "r": "Con *sein*, al hablar casi nunca se usa el Perfekt: se usa el **Präteritum** *war*. Fijate que *ich* y *er/sie/es* son iguales, sin terminación.",
+                "r": "Para «ser» y «estar» casi nadie usa el pasado de dos piezas. Se dice *war*: *ich war in Spanien*, estuve en España; *das Hotel war schön*, el hotel era lindo.",
+                "p": ["Una sola forma vale por «era», «fue», «estaba» y «estuvo». Con *ich* y con *er* es igual, *war*."],
                 "table": {"head": ["Persona", "sein (pasado)"], "rows": [
                     ["ich", "war"],
                     ["du", "warst"],
@@ -123,8 +124,6 @@ WEEK = {
                     ["Wir *waren* zwei Wochen am Meer.", "Estuvimos dos semanas en el mar."],
                     ["Wo *warst* du gestern?", "¿Dónde estabas ayer?"],
                 ],
-                "warn": "*war* vale por «era», «fue», «estaba», «estuvo» y «estuve»: el alemán no separa imperfecto e indefinido. *Das Hotel war schön* = el hotel era lindo / estuvo lindo.",
-                "tip": "*Ich bin in Rom gewesen* es correcto, pero suena pesado. En la charla: *Ich war in Rom*.",
                 "q": [
                     q("Completá: *Wo ___ du?*", "warst", ["warst", "war", "wart"],
                       why="Con *du* va *-st*: *du warst*. *war* es de *ich* y *er*, y *wart*, de *ihr*."),
@@ -134,7 +133,7 @@ WEEK = {
             },
             {
                 "h": "hatte: el pasado de haben",
-                "r": "Con *haben* pasa lo mismo: en vez de *ich habe gehabt*, lo normal es **hatte**. Otra vez, *ich* y *er* iguales.",
+                "r": "Con *haben* pasa lo mismo que con *sein*: «tenía» y «tuve» son *hatte*. *Wir hatten viel Glück*, tuvimos mucha suerte.",
                 "table": {"head": ["Persona", "haben (pasado)"], "rows": [
                     ["ich", "hatte"],
                     ["du", "hattest"],
@@ -186,7 +185,8 @@ WEEK = {
             },
             {
                 "h": "Cuándo: letztes Jahr, vor zwei Wochen",
-                "r": "Para contar, empezás muchas veces con el **cuándo**. El auxiliar sigue en la posición 2, el sujeto va detrás y el participio, al final.",
+                "r": "Podés empezar por el cuándo, y entonces enseguida va el verbo: *letztes Jahr **sind** wir nach Peru geflogen*, el año pasado volamos a Perú.",
+                "p": ["«Hace dos semanas» es *vor zwei Wochen*, con *vor* adelante."],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["gestern", "ayer"],
                     ["vorgestern", "anteayer"],
@@ -202,7 +202,6 @@ WEEK = {
                     ["Im Sommer *war* ich in den Bergen.", "En verano estuve en la montaña."],
                     ["Vor zwei Wochen *ist* sie nach Hamburg *gefahren*.", "Hace dos semanas se fue a Hamburgo."],
                 ],
-                "warn": "«hace dos semanas» es *vor zwei Wochen*: *vor* va **adelante**. Nada de «macht zwei Wochen». Con días: *vor drei Tagen* (esa *-n* es del dativo, semana 13: por ahora, fórmula).",
                 "tip": "*letzt-* cambia con el género: *letzte Woche* (die), *letzten Monat* (der), *letztes Jahr* (das). Aprendelas como bloques.",
                 "q": [
                     q("¿Qué oración es correcta?", "Letztes Jahr sind wir nach Peru geflogen.", ["Letztes Jahr sind wir nach Peru geflogen.", "Letztes Jahr wir sind nach Peru geflogen.", "Letztes Jahr sind wir geflogen nach Peru."],
@@ -233,7 +232,8 @@ WEEK = {
             },
             {
                 "h": "Primero cuándo, después dónde",
-                "r": "En el medio de la oración, el alemán pone el **tiempo antes que el lugar**: *Ich fahre **morgen nach Berlin***. El castellano suele hacer al revés («voy a Berlín mañana»). El lugar adónde vas queda bien pegado al final, justo antes del participio o del infinitivo.",
+                "r": "Cuándo va antes que dónde: *ich fahre **morgen nach Berlin***. Nosotros solemos decirlo al revés, «voy a Berlín mañana».",
+                "p": ["El lugar adonde vas queda bien al final, y solo lo pasa el verbo que cierra: *ich bin **gestern nach Berlin** gefahren*."],
                 "table": {"head": ["Castellano", "Alemán (cuándo → dónde)"], "rows": [
                     ["Voy a Berlín mañana.", "Ich fahre *morgen* *nach Berlin*."],
                     ["Fuimos a Perú el año pasado.", "Wir sind *letztes Jahr* *nach Peru* geflogen."],
@@ -245,7 +245,6 @@ WEEK = {
                     ["Sie ist *gestern nach Hause* gegangen.", "Ayer se fue a casa."],
                 ],
                 "warn": "«Ich fahre nach Berlin morgen» se entiende, pero suena a traducción. Lo natural: *Ich fahre morgen nach Berlin*. Y si el tiempo va adelante, el lugar sigue al final: *Morgen fahre ich nach Berlin*.",
-                "tip": "Regla corta: **cuándo → dónde** (y el participio cierra). Más adelante vas a sumar el «por qué» y el «cómo».",
                 "q": [
                     q("¿Cuál suena natural?", "Ich fliege im Juli nach Spanien.", ["Ich fliege im Juli nach Spanien.", "Ich fliege nach Spanien im Juli.", "Ich fliege nach im Juli Spanien."],
                       why="Primero cuándo, después adónde: *im Juli nach Spanien*. Al revés que en castellano."),
@@ -255,7 +254,8 @@ WEEK = {
             },
             {
                 "h": "jeden Tag, montags, eines Tages",
-                "r": "*letztes Jahr* no es una fórmula suelta: es un **acusativo de tiempo**. Sin preposición, «cuándo» o «cuánto tiempo» va en acusativo, con las terminaciones de siempre: *der → den, die → die, das → das*. Así armás todo: *jeden Tag, letzten Montag, nächste Woche, dieses Jahr, den ganzen Tag*.",
+                "r": "Cuándo y cuánto tiempo se dicen sin nada adelante, y el masculino lleva *-en*: *jeden Tag*, todos los días; *den ganzen Tag*, todo el día. Los demás, como siempre: *jede Woche*, *jedes Jahr*.",
+                "p": ["Lo que se repite todas las semanas tiene una forma corta, con *-s* y minúscula: *montags*, los lunes; *abends*, a la noche. *Am Montag* es un lunes en particular."],
                 "table": {"head": ["Género", "jed- (todos/as)", "letzt- / nächst- / dies-"], "rows": [
                     ["der Tag, der Montag", "jeden Tag, jeden Montag", "letzten Montag, nächsten Sommer"],
                     ["die Woche", "jede Woche", "letzte Woche, diese Woche"],
@@ -268,7 +268,7 @@ WEEK = {
                     ["*Am Montag* bin ich nach Rom geflogen.", "El lunes volé a Roma."],
                     ["*Eines Tages* fahre ich nach Patagonien.", "Algún día voy a ir a la Patagonia."],
                 ],
-                "warn": "Sin preposición: «in letztem Jahr» o «am nächsten Woche» están mal; es *letztes Jahr, nächste Woche*. Y ojo con la diferencia: *montags, morgens, abends* (con *-s* y minúscula) = **todos** los lunes, a la mañana como costumbre; *am Montag* = **un** lunes concreto.",
+                "warn": "*In letztem Jahr* sale por «en el último año». Es *letztes Jahr*, sin nada.",
                 "more": ["*eines Tages* (un día, algún día) es genitivo: queda como fórmula para contar o soñar. Igual *eines Abends* (una noche)."],
                 "q": [
                     q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"],

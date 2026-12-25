@@ -1,0 +1,171 @@
+{
+ "week": 40,
+ "level": "C1",
+ "lettura": {
+  "title": "Wenn das Paket nie ankommt",
+  "emoji": "📦",
+  "genre": "Ratgeber",
+  "grammar": "alternativas a la pasiva: lässt sich beweisen, ist zu melden, -bar",
+  "text": "Der Status hat sich seit neun Tagen nicht verändert: «Ihre Sendung befindet sich in der Zustellung.» Das Paket ist unauffindbar, der Fahrer nicht erreichbar, und der Händler schreibt, er habe seine Pflicht getan. Was jetzt? Vieles, was im Netz geraten wird, ist unbrauchbar. Dabei lässt sich die Lage meistens in wenigen Schritten klären.\n\nZunächst die wichtigste Frage: Wer trägt das Risiko? Wer als Privatperson bei einem Händler bestellt, hat in Deutschland gute Karten. Geht die Ware auf dem Weg verloren, ist das das Problem des Verkäufers und nicht des Käufers. Der Satz «Bitte wenden Sie sich an den Paketdienst» lässt sich also höflich zurückweisen. Ihr Vertragspartner ist der Händler. Anders liegt der Fall, wenn Sie von Privat an Privat kaufen: Dann reist die Ware in der Regel auf Ihr eigenes Risiko, und ein versicherter Versand ist dringend zu empfehlen.\n\nDer zweite Schritt ist unspektakulär, aber entscheidend: Schreiben Sie. Ein Telefonat lässt sich später kaum beweisen, eine Mail schon. Nennen Sie die Bestellnummer, das Datum und den Stand der Sendung. Vor allem aber setzen Sie eine Frist, und zwar mit einem Datum. «So bald wie möglich» ist keine Frist, sondern ein Wunsch. Zwei Wochen gelten im Allgemeinen als angemessen. Lässt der Händler die Frist verstreichen, können Sie vom Vertrag zurücktreten und Ihr Geld verlangen.\n\nDrittens: Lassen Sie sich nicht mit einem Gutschein abspeisen. Ein Gutschein ist ein Angebot, keine Lösung. Ob Sie ihn annehmen, ist allein Ihre Sache. Manche Kundendienste formulieren das so geschickt, dass der Unterschied fast unsichtbar wird. Lesen Sie solche Mails am besten zweimal.\n\nUnd wenn das Paket angeblich zugestellt wurde? Dann ist zu fragen: an wen? Der Händler muss beweisen, dass die Ware bei Ihnen angekommen ist. Eine unleserliche Unterschrift auf einem Bildschirm reicht dafür oft nicht aus. Hat der Bote das Paket ohne Ihre Erlaubnis einfach vor die Tür gestellt, und es verschwindet, so haften in der Regel nicht Sie. Eine Ausnahme gibt es allerdings: Wer dem Paketdienst selbst einen Ort genannt hat, etwa die Garage oder den Nachbarn, der übernimmt damit auch das Risiko.\n\nHäufig wird übrigens das Widerrufsrecht mit der Gewährleistung verwechselt. Das eine erlaubt Ihnen, die meisten online gekauften Waren innerhalb von vierzehn Tagen ohne Begründung zurückzugeben. Das andere schützt Sie zwei Jahre lang, falls die Ware schon beim Kauf einen Mangel hatte. Beides ist kostenlos, und auf beides lässt sich im Kleingedruckten nicht verzichten, auch wenn mancher Shop es versucht.\n\nBleibt der Händler stumm, so ist noch nicht alles verloren. Die Verbraucherzentralen beraten gegen eine kleine Gebühr, und wer mit Kreditkarte oder über einen Bezahldienst gezahlt hat, kann sich das Geld unter Umständen dort zurückholen. Eine Klage ist möglich, aber bei dreißig Euro kaum sinnvoll.\n\nZum Schluss ein Rat, der sich leicht befolgen lässt: Fragen Sie zuerst im Haus. Ein erstaunlich großer Teil der verlorenen Pakete liegt drei Stockwerke tiefer bei jemandem, der seit neun Tagen darauf wartet, dass es klingelt.",
+  "gloss": {
+   "sendung": "envío",
+   "zustellung": "reparto",
+   "unauffindbar": "imposible de encontrar",
+   "händler": "vendedor (comercio)",
+   "pflicht": "obligación",
+   "unbrauchbar": "inservible",
+   "klären": "aclarar",
+   "zurückweisen": "rechazar",
+   "vertragspartner": "la otra parte del contrato",
+   "versand": "envío",
+   "unspektakulär": "poco vistoso",
+   "entscheidend": "decisivo",
+   "frist": "plazo",
+   "angemessen": "razonable",
+   "verstreichen": "vencer, pasar",
+   "zurücktreten": "(vom Vertrag zurücktreten) rescindir el contrato",
+   "gutschein": "vale",
+   "abspeisen": "(sich abspeisen lassen) conformarse con migajas",
+   "unleserliche": "ilegible",
+   "bote": "cartero, repartidor",
+   "haften": "responder (legalmente)",
+   "widerrufsrecht": "derecho de arrepentimiento",
+   "gewährleistung": "garantía legal",
+   "mangel": "defecto",
+   "verbraucherzentralen": "oficinas de defensa del consumidor",
+   "gebühr": "arancel",
+   "umständen": "(unter Umständen) según el caso",
+   "klage": "demanda",
+   "befolgen": "seguir (un consejo)",
+   "stockwerke": "pisos"
+  },
+  "questions": [
+   [
+    "Wer ist verantwortlich, wenn ein bestelltes Paket unterwegs verschwindet?",
+    [
+     "Die Nachbarn im selben Haus",
+     "Der Paketdienst, der es verloren hat",
+     "Der Käufer, der bestellt hat",
+     "Der Händler, bei dem man gekauft hat"
+    ],
+    "Der Händler, bei dem man gekauft hat"
+   ],
+   [
+    "Warum soll man lieber schreiben als anrufen?",
+    [
+     "Man hat dann einen Beweis",
+     "Es kostet weniger Geld",
+     "Man bekommt schneller Antwort",
+     "Der Händler ist dann höflicher"
+    ],
+    "Man hat dann einen Beweis"
+   ],
+   [
+    "Was sagt der Text über Gutscheine?",
+    [
+     "Sie sind verboten",
+     "Sie sind besser als Geld",
+     "Man darf sie ablehnen",
+     "Man muss sie sofort einlösen"
+    ],
+    "Man darf sie ablehnen"
+   ],
+   [
+    "In welchem Fall trägt der Käufer selbst das Risiko?",
+    [
+     "Wenn er mit Karte bezahlt hat",
+     "Wenn die Unterschrift fehlt",
+     "Wenn er einen Abstellort genannt hat",
+     "Wenn er dem Händler eine Frist gesetzt hat"
+    ],
+    "Wenn er einen Abstellort genannt hat"
+   ],
+   [
+    "Welchen Unterschied macht der Text zwischen Widerruf und Gewährleistung?",
+    [
+     "Das eine braucht keinen Grund, das andere einen Mangel",
+     "Das eine gilt online, das andere nie",
+     "Das eine ist immer gratis, für das andere zahlt man Gebühren",
+     "Das eine dauert länger als zwei Jahre"
+    ],
+    "Das eine braucht keinen Grund, das andere einen Mangel"
+   ]
+  ],
+  "vf": [
+   [
+    "«So bald wie möglich» ist laut Text eine gültige Frist.",
+    "falsch",
+    "«So bald wie möglich» ist keine Frist, sondern ein Wunsch."
+   ],
+   [
+    "Die meisten Pakete gehen in der Weihnachtszeit verloren.",
+    "steht nicht im Text"
+   ],
+   [
+    "Beim Kauf von privat ist man genauso geschützt wie beim Händler.",
+    "falsch",
+    "Dann reist die Ware in der Regel auf Ihr eigenes Risiko"
+   ],
+   [
+    "Der Händler muss beweisen, dass die Ware angekommen ist.",
+    "richtig"
+   ],
+   [
+    "Bei kleinen Summen lohnt sich eine Klage selten.",
+    "richtig"
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá los adjetivos con -bar o -lich y «lässt» (lo que se puede o no se puede)",
+   "targets": [
+    "unauffindbar",
+    "erreichbar",
+    "unbrauchbar",
+    "lässt",
+    "unsichtbar",
+    "unleserliche",
+    "möglich"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "contar el caso",
+    [
+     "bestell",
+     "paket"
+    ]
+   ],
+   [
+    "quién responde",
+    [
+     "risiko",
+     "vertragspartner",
+     "verkäufer"
+    ]
+   ],
+   [
+    "rechazar el vale",
+    [
+     "gutschein"
+    ]
+   ],
+   [
+    "plazo y consecuencia",
+    [
+     "bis zum",
+     "vom vertrag"
+    ]
+   ]
+  ],
+  "genre": "formeller_brief",
+  "title": "Mein Paket ist verschwunden",
+  "fonte": "lettura",
+  "min": 162,
+  "max": 222,
+  "t": "Du hast vor drei Wochen in einem Online-Shop etwas bestellt, und das Paket ist nie angekommen. Der Händler hat dich an den Paketdienst verwiesen und dir einen Gutschein angeboten. Schreib eine formelle Mail: Schildere den Fall, weise beides mit Argumenten aus dem Text zurück, setz eine Frist und kündige an, was du sonst tun wirst.",
+  "es": "Mail formal al negocio: el caso, por qué no te corresponde hablar con el correo ni aceptar un vale (con los argumentos del texto), un plazo con fecha y qué vas a hacer si no contestan. Usá *lässt sich* o *ist zu*.",
+  "model": "Betreff: Bestellung 48-1207, Ware nicht erhalten\n\nSehr geehrte Damen und Herren,\n\nam 2. März habe ich bei Ihnen eine Schreibtischlampe zum Preis von 64 Euro bestellt und sofort bezahlt. Laut Sendungsnummer befindet sich das Paket seit dem 5. März «in der Zustellung». Bis heute ist es nicht angekommen.\n\nIn Ihrer Antwort vom 14. März verweisen Sie mich an den Paketdienst. Das ist nicht korrekt. Mein Vertragspartner sind Sie, und wenn die Ware auf dem Weg verloren geht, trägt der Verkäufer das Risiko. Ob das Paket gestohlen oder nur falsch abgegeben wurde, ist deshalb von Ihnen zu klären, nicht von mir.\n\nAußerdem bieten Sie mir einen Gutschein über 20 Euro an. Dieses Angebot nehme ich nicht an. Ich habe eine Lampe gekauft und keinen Gutschein.\n\nIch bitte Sie daher, mir die Ware bis zum 6. April zu liefern. Sollte sich das nicht machen lassen, trete ich nach Ablauf dieser Frist vom Vertrag zurück und erwarte, dass Sie mir den vollen Kaufpreis erstatten. Falls Sie auch darauf nicht reagieren, werde ich mich an die Verbraucherzentrale wenden und das Geld über meine Kreditkarte zurückfordern.\n\nIch hoffe jedoch, dass sich die Sache schneller klären lässt.\n\nMit freundlichen Grüßen\nCarolina Ferro"
+ }
+}

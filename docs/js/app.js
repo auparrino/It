@@ -332,11 +332,20 @@
   function pqNext() {
     var job = pq.shift();
     pqOn = !!job;
-    if (job) job();
+    if (job) job(); else if (window.Ambiente) Ambiente.apaga();
+  }
+  // «En un bar»: the murmur behind the recorded voices, made of six of them (ambiente.js)
+  function murmullo() {
+    if (!state.calle || !window.Ambiente || !adHave) return;
+    var ks = Object.keys(adHave), u = [];
+    for (var i = 0; i < 6 && ks.length; i++) { var k = ks[Math.floor(Math.random() * ks.length)]; u.push((LG.base || "") + AUDIO_DATA.dir + k + ".mp3?v=" + adHave[k]); }
+    Ambiente.cerca(u);
+    Ambiente.prende();
   }
   function pqStop() {
     pq = [];
     pqOn = false;
+    if (window.Ambiente) Ambiente.apaga();
     if (player) { player.onended = player.onerror = player.onplay = null; try { player.pause(); } catch (e) { /* */ } }
   }
   // a turn of the phone's voice inside the queue: when it ends, the next one
@@ -349,6 +358,7 @@
   function playFile(file, text, rate, opts) {
     if (!player) player = new Audio();
     var a = player, settled = false;
+    murmullo();
     a.onended = function () {
       if (settled) return;
       settled = true;
@@ -1467,7 +1477,7 @@
         go: 'id="heronext"', label: name + ": " + plainText(nx.title) + (st === "ya" ? ", hecho" : st === "ac" ? ", el que sigue" : "") };
     });
     return '<div class="cam">' +
-      '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night() }) +
+      '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night(), week: w.week }) +
         (o.top ? '<div class="over">' + o.top + "</div>" : "") +
         Camino.sendero(nodes, { w: trailWidth(), night: night() }) + "</div>" +
       '<div class="cam-side">' + todoHtml(w, o) + (o.side || "") + "</div></div>";
@@ -1745,7 +1755,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v4.7";
+  var APP_VERSION = "v5.0";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -2039,7 +2049,7 @@
     var asc = "", TD = window.TRAMO_DATA;
     if (TD && (TD.SETTIMANE || []).length) {
       var tasc = (state.tramo || {}).asc || {};
-      var aItems = TD.SETTIMANE.map(function (s) {
+      var aItems = TD.SETTIMANE.filter(function (s) { return s.ascolto; }).map(function (s) {
         var open = s.week <= week, d = tasc[s.week];
         return { week: s.week, done: !!d, html: '<button class="ep' + (d ? " done" : "") + '" data-trasc="' + s.week + '"' + (open ? "" : " disabled") + ">" +
           '<span class="e">' + (open ? "🎧" : "🔒") + '</span><span><b lang="' + LG.tts + '">' + esc(s.ascolto.title) + "</b>" +
@@ -2153,22 +2163,43 @@
   function leeEligiendo(ep) {
     return !!ep && (Eligiendo.activa(ep.id) || Eligiendo.sirve(ep, state.unlocked || 1) && !(state.letture || {})[ep.id] && !(state.eligiendo || {})[ep.id] && view.entera !== ep.id);
   }
+  /* The opening of a reading (5.0): the landscape of the language in a strip,
+     with the text's own sign on it, as the first page of a magazine. */
+  function portada(ep) {
+    if (!window.Camino || !Camino.franja || !window.ESCENA) return "";
+    return '<div class="portada">' + Camino.franja({ night: night(), week: ep.week || state.unlocked || 1 }) + '<span class="marca" aria-hidden="true">' + ep.emoji + "</span></div>";
+  }
+  // Minutes to read it: a hundred and twenty words a minute at first, a hundred and sixty later
+  function minLectura(ep) { return Math.max(1, Math.round(String(ep.text || "").split(/\s+/).length / ((ep.week || 1) < 27 ? 120 : 160))); }
+  /* The sheet one writes on (5.0): lines, a stamp of the language's own
+     landscape and the ink that fills as the words come. */
+  function pliego(week, area) {
+    if (!window.Camino || !Camino.sello || !window.ESCENA) return area;
+    return '<div class="pliego">' + Camino.sello({ week: week, pais: UI.sello || "", arriba: "SEM." }) + area + '<div class="tinta" aria-hidden="true"><i></i></div></div>';
+  }
+  function tinta(box, min) {
+    var i = box && box.parentNode && box.parentNode.querySelector(".tinta i");
+    if (!i) return;
+    var n = (box.value.match(/[^\s]*\p{L}[^\s]*/gu) || []).length, p = Math.min(100, Math.round(n / (min || 1) * 100));
+    i.style.width = p + "%"; i.parentNode.classList.toggle("llena", p >= 100);
+  }
   function renderLettura(ep) {
     stopKaraoke();
     var rate = view.karRate || 1, enh = !!view.enh && !!ep.flood;
     if (!readClock || readClock.id !== ep.id) readClock = { id: ep.id, t0: Date.now(), hid: 0, hidAt: 0, kar: false };
     var best = Letture.speedStore ? Letture.speedStore(state).best[ep.id] : 0;
     return '<button class="btn ghost" id="lback">' + (view.epFrom === "briefing" ? "← a la semana" : view.epFrom === "hoy" ? "← a " + UI.today : view.epFrom === "biblio" ? "← a " + TABS[1][2] : "← a " + UI.read) + "</button>" +
-      "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
+      portada(ep) +
+      "<h1>" + (window.Camino && window.ESCENA ? "" : ep.emoji + " ") + esc(ep.title) + "</h1>" +
       '<p class="lead">' + (ep.area ? esc(ep.area) + " · " : ep.series === "flood" ? UI.series.flood + " · " + esc(ep.grammar) + " · " :
         ep.series === "settimana" ? UI.series.settimana + " · " + esc(ep.grammar) + " · " :
         ep.series !== "martin" && ep.series !== "lunga" ? esc(UI.series[ep.series] || "") + (ep.grammar ? " · " + esc(ep.grammar) : "") + " · " :
         ep.series === "lunga" ? '<span lang="' + LG.tts + '">' + esc(ep.genre) + "</span> · " + esc(ep.grammar) + " · " : UI.series.main + " · episodio " + ep.n + " · ") +
-        esc(ep.level) + "</p>" +
+        esc(ep.level) + " · " + minLectura(ep) + " min</p>" +
       (enh ? '<div class="note flood">🌊 Segunda lectura: <b>' + esc(ep.flood.es) + "</b> Mirá cada forma resaltada y preguntate por qué está así. " +
         '<button class="tab" id="enhoff">sin marcas</button></div>' : "") +
       Hilo.antes(ep) +
-      '<div class="card">' + renderText(ep, "read", enh) +
+      '<div class="card">' + renderText(ep, "read", enh).replace('<div class="text', '<div class="text lee') +
         '<p class="muted small">Las palabras <span class="w mcg">así</span> te las pregunto: tocalas y elegí qué significan por el contexto. Las <span class="w gl">subrayadas</span> te las digo.</p>' +
         '<div class="karbar">' +
           '<button class="btn" id="karplay">🎧 ' + UI.karaoke + "</button>" +
@@ -2678,6 +2709,14 @@
 
   var sayIndex = {};
 
+  /* «¿Por qué?» (5.0): the reason behind the rule, written by hand
+     (lang/<código>/razones_data.js: { "10|Directo o indirecto": "…" }); what
+     only adds facts is «Más detalle». */
+  function razonHtml(b, week) {
+    var t = b && b.h ? (window.RAZONES_DATA || {})[week + "|" + b.h] : "";
+    return t ? '<div class="call razon"><b>¿Por qué?</b><p>' + mk(t) + "</p></div>" : "";
+  }
+
   /* part: undefined = el bloque entero (teoría completa); "a" = título,
      regla y tabla; "b" = ejemplos, trampa, atajo y detalle (lección jugada). */
   function renderBlock(b, i, part) {
@@ -2727,8 +2766,9 @@
       "<p>" + mk(b.warn) + "</p></div>";
     if (b.tip) html += '<div class="call tip"><b>El atajo</b>' +
       "<p>" + mk(b.tip) + "</p></div>";
+    html += razonHtml(b, les && les.w ? les.w.week : view.week);
     if (b.more && b.more.length) {
-      html += '<details class="more"><summary>¿Por qué? Más detalle</summary>' +
+      html += '<details class="more"><summary>Más detalle</summary>' +
         b.more.map(function (par) { return "<p>" + mk(par) + "</p>"; }).join("") + "</details>";
     }
     if (window.Referencia) html += Referencia.blockLink(b);   // usos reales y estado (referencia.js)
@@ -2829,8 +2869,11 @@
         var cls = !done ? "" : o === n.answer ? " right" : o === st.pick ? " wrong" : "";
         return '<button class="opt' + cls + '" data-ln="' + k + '"' + (done ? " disabled" : "") + ">" + esc(o) + "</button>";
       }).join("") + "</div>" +
-      '<p class="muted small">' + (!done ? "Arriesgá antes de ver la regla: equivocarse acá no cuenta." :
-        st.got ? "¡Bien visto! La regla, en la pantalla siguiente." : "No era esa. En la regla, la diferencia.") + "</p></section>";
+      (!done ? '<p class="muted small">Arriesgá antes de ver la regla: equivocarse acá no cuenta.</p>' :
+        st.got ? '<p class="muted small">¡Bien visto! La regla, en la pantalla siguiente.</p>' :
+        // why the one picked is not, with the examples in sight, and it stays there
+        '<div class="notice-pq"><p>' + mk((n.pq || {})[st.pick] || n.no || "") + "</p></div>" +
+        iaDe({ id: "not:" + les.w.week + ":" + i, prompt: n.q, stem: n.ex.map(function (e) { return Lezione.strip(e[0]); }).join(" · "), given: st.pick, answer: n.answer, why: Lezione.strip(((n.pq || {})[st.pick] || "") + " " + (n.no || "")) })) + "</section>";
   }
   function noticeAnswer(btn) {
     var st = les && les.steps[les.i];
@@ -2846,7 +2889,7 @@
     var st = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (!st || st.pick == null) return "";
     return st.got ? '<p class="notice-res ok"><b>¡Eso!</b> ' + esc(st.n.answer) + ".</p>"
-      : '<p class="notice-res no">Elegiste «' + esc(st.pick) + "», pero es «<b>" + esc(st.n.answer) + "</b>». " + mk(st.n.no || "") + "</p>" + iaDe({ id: "not:" + les.w.week + ":" + i, prompt: st.n.q || st.n.stem || "¿Qué notás?", stem: ((les.w.lesson.blocks[i] || {}).ex || []).slice(0, 4).map(function (e) { return e[0] + " = " + e[1]; }).join(" · "), options: st.n.options, answer: st.n.answer, given: st.pick, note: st.n.no, block: les.w.lesson.blocks[i] });
+      : '<p class="notice-res no">Era: <b>' + esc(st.n.answer) + "</b>.</p>";
   }
   // 📐 The rule, alone (with its table when it is small).
   // The rule in pieces (Lezione.partes): the idea in its box, short paragraphs, the words as a list.
@@ -2872,6 +2915,7 @@
     var nst = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (nst && nst.n.own && b.ex && b.ex.length) html += '<details class="more"><summary>Los ejemplos de la lección</summary>' + lookList(b, b.ex, String(i)) + "</details>";
     // the «why» of a block without a trap or a shortcut of its own
+    if (!b.warn && !b.tip) html += razonHtml(b, les && les.w ? les.w.week : view.week);
     if (b.more && b.more.length && !b.warn && !b.tip) html += renderBlock({ more: b.more }, i).replace(/^<section class="blk">|<\/section>$/g, "");
     return html + "</section>";
   }
@@ -3229,8 +3273,12 @@
   var IDEAS = /^(historia|filosof|pol[ií]tica|sociolog|ideas|sociedad)/i;
   function lecturaDe(week) {
     if (!window.Letture) return "";
+    // from the 27th on, the long one: it is what takes the reading to a C1 (5.0)
+    var larga = Letture.EPISODI.filter(function (e) { return e.series === "lunga" && readingWeek(e) === week; })[0];
     var l = Letture.EPISODI.filter(function (e) { return (e.series === "idee" || e.series === "cultura" || e.series === "settimana") && readingWeek(e) === week; });
     var hecha = l.filter(function (e) { var d = (state.letture || {})[e.id]; return d && Engine.passed(d, 70, d.n || 1); })[0];
+    // a week already behind that was closed with another text stays closed
+    if (larga && !(hecha && week < (state.unlocked || 1) && !(state.letture || {})[larga.id])) return larga.id;
     var peso = function (e) { return e.series === "idee" ? 4 : e.series === "cultura" ? 3 : IDEAS.test(e.tema || "") ? 2 : 1; };
     var e = hecha || l.slice().sort(function (a, b) { return peso(b) - peso(a) || l.indexOf(a) - l.indexOf(b); })[0];
     return e ? e.id : "";
@@ -3294,6 +3342,14 @@
       m({ kind: "vocab", done: doneV, half: seenV >= w.vocab.length && !doneV, ico: "📚", title: "Palabras de la semana",
           sub: (doneV ? "" : seenV >= w.vocab.length ? "te falta escribir " + (needV - prodV) + " · " : "tanda " + tanda + " de " + tandas + " · ") +
             seenV + " de " + w.vocab.length + " vistas, " + prodV + " escritas" });
+    }
+    /* «Más palabras» (4.8): the second set, only to be recognised.  It is what
+       takes the vocabulary to an advanced level; a week already behind keeps it
+       as an extra, so nobody finds an old week open again. */
+    if (w.mas && w.mas.length) {
+      var faltan = Drills.masLeft(w, state).length, vistas = w.mas.length - faltan;
+      m({ kind: "vocab2", done: !faltan, ico: "🧺", opt: w.week < (state.unlocked || 1) || undefined, title: "Más palabras",
+          sub: vistas + " de " + w.mas.length + " vistas · alcanza con reconocerlas" });
     }
     // the practice: three rounds, each with its job, its count and its end (rondas.js)
     var pr = Rondas.plan(state, w.week), rn = pr.next;
@@ -3439,8 +3495,13 @@
     /* What a week asks, and nothing else: its lessons, its words, the three
        rounds of the practice, its duel, its reading and Dominala.  The rest
        is all there, optional: a week of twenty compulsory missions was a debt
-       from its first day (audit, December 2026). */
+       from its first day (audit, December 2026).  Since 5.0, also a text of
+       one's own: reading and writing up to C1 is what the course is for, and
+       nobody learns to write by choosing.  A week already behind keeps it as
+       an extra. */
+    var tarea = out.some(function (x) { return x.kind === "tr-scr"; }), pasada = w.week < (state.unlocked || 1);
     out.forEach(function (x) {
+      if ((x.kind === "tr-scr" || x.kind === "scrivi" && !tarea && w.week >= 5) && (x.done || !pasada)) { x.opt = false; return; }
       if (CORE[x.kind] || (x.kind === "ep" && x.arg === lectura)) return;
       if (!x.opt) { x.opt = true; if (!x.done && !/^Opcional/.test(x.sub || "")) x.sub = "Opcional · " + x.sub; }
     });
@@ -3457,7 +3518,7 @@
     }
     return out;
   }
-  var CORE = { lez: 1, vocab: 1, play: 1, play2: 1, duello: 1 };
+  var CORE = { lez: 1, vocab: 1, vocab2: 1, play: 1, play2: 1, duello: 1 };
   // From this week on, Dominala opens the next one (before, the lesson and
   // the twenty right answers, so as not to scare anyone off).
   var DOMINA_GATE = 5;
@@ -3496,7 +3557,7 @@
     if (pd && pd.type === "round" && pd.week === view.week && ((kind === "play" && pd.round.kind === "practica") || (pd.round.kind === kind && String(pd.round.arg || "") === String(arg || "")))) return resumePending();
     var w = course.weeks[view.week - 1];
     if (kind === "lez") startLezione(arg != null ? +arg : undefined);
-    else if (kind === "vocab") startRound("vocab");
+    else if (kind === "vocab" || kind === "vocab2") startRound(kind);
     else if (kind === "play") {
       if (w.week === 52 && window.EsameData) { view.screen = "esame"; render(); window.scrollTo(0, 0); }
       else if (w.boss) startRound("boss");
@@ -3666,7 +3727,7 @@
      in half teaches nothing).  Phrase sessions have none: they are for flow. */
   var WITH_LIVES = { round: 1, boss: 1, gym: 1 };
   // Only these rounds count towards unlocking the next grammar week.
-  var WEEK_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, vocab: 1, giorno: 1, debil: 1, domina: 1 };
+  var WEEK_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, vocab: 1, vocab2: 1, giorno: 1, debil: 1, domina: 1 };
   // Rounds whose answers count as the week's progress (review mixes weeks).
   var COUNT_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, boss: 1, vocab: 1, giorno: 1, debil: 1, domina: 1 };
 
@@ -3761,9 +3822,10 @@
         } catch (e) { /* salta */ }
       }
       items = Drills.firstRecognize(items, state, w.week);
-    } else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state), state);
+    } else if (kind === "vocab2") items = Drills.withWordIntros(Drills.masSession(course, w, state), state);
+    else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state), state);
     else if (kind === "ponte") items = Lab.ponteSession(state.cards, arg);
-    else if (kind === "falsi") items = Lab.falsiSession(state.cards);
+    else if (kind === "falsi") items = Lab.falsiSession(state.cards, state.unlocked || 1);
     else if (kind === "capire") items = Lab.capireSession(state.cards, arg, state.unlocked);
     else if (kind === "lettura") {
       var epL = Letture.byId(arg);
@@ -4997,7 +5059,7 @@
       var b = window.Porque && Porque.blockFor ? Porque.blockFor(it, { course: course, unlocked: state.unlocked, week: view.week }) : null;
       var w = b && course.weeks[b.week - 1], bl = w && w.lesson && w.lesson.blocks[b.i];
       if (!bl) return "";
-      return [bl.h, bl.r, bl.warn, bl.tip].filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900);
+      return [bl.h, bl.r].concat(bl.p || [], [bl.warn, bl.tip]).filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900);
     } catch (e) { return ""; }
   }
   function explainAgainPrompt(x, q) {
@@ -5039,7 +5101,7 @@
     var c = window.Errores ? Errores.cacheGet("explain2", [id, x.given]) : null;
     if (c) return done(out(c, null), true);
     var y = { prompt: li(x.prompt), stem: li(x.stem), options: x.options, given: li(x.given), answer: li(x.answer), note: li(x.note), feedback: li(x.note),
-              theory: x.theory || (bl ? [bl.h, bl.r, bl.warn, bl.tip].filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900) : ""), ctx: aiCtx({}) };
+              theory: x.theory || (bl ? [bl.h, bl.r].concat(bl.p || [], [bl.warn, bl.tip]).filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900) : ""), ctx: aiCtx({}) };
     IA.llm(explainAgainPrompt(y, 0), aiKeys(), function (err, data, meta) {
       if (err || !data) return done('<p class="muted small">No pude usar la IA (' + esc(String((err && err.message) || err || "respuesta vacía")) + ").</p>", false);
       var k = { explicacion: String(data.explicacion || "").slice(0, 1600), tambien_correcta: !!data.tambien_correcta, app_equivocada: !!data.app_equivocada };
@@ -5652,7 +5714,7 @@
     } catch (e) { return null; }
   }
   var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
-                    scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
+                    scene: "Frases", vocab: "Palabras de la semana", vocab2: "Más palabras", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
                     ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", enredo: "Enredo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
@@ -6474,7 +6536,9 @@
         (window.Estrategia ? '<label class="set"><span>Estrategia de la semana 💡<small>una táctica corta antes de la misión donde sirve, una vez por semana, con 👍/👎 para el cierre</small></span>' +
           '<input type="checkbox" id="stratset"' + ((state.strat || {}).off ? "" : " checked") + "></label>" : "") +
         (window.AUDIO_DATA ? '<label class="set"><span>Voz del teléfono<small>apagado: la radio, las escuchas largas, los diálogos y los dictados suenan con voces grabadas (Piper), menos robóticas; prendido: con la voz que tenga el teléfono</small></span>' +
-          '<input type="checkbox" id="phonevoice"' + (state.phoneVoice ? " checked" : "") + "></label>" : "") +
+          '<input type="checkbox" id="phonevoice"' + (state.phoneVoice ? " checked" : "") + "></label>" +
+        '<label class="set"><span>Escuchar en un bar 🍻<small>las voces grabadas suenan con gente hablando atrás, en el mismo idioma: más difícil, y más parecido a la calle</small></span>' +
+          '<input type="checkbox" id="calle"' + (state.calle ? " checked" : "") + "></label>" : "") +
         '<label class="set"><span>Modo sobrio<small>prendido: sin racha, escudos, cofre, niveles, xp ni confeti a la vista; al terminar, lo que aprendiste. El repaso y las misiones no cambian</small></span>' +
           '<input type="checkbox" id="sobrio"' + (sob() ? " checked" : "") + "></label>" +
         '<label class="set"><span>Modo silencioso 🤫<small>nada suena solo y los ejercicios de escuchar se cambian por otros escritos; el 🔊 sigue andando si lo tocás</small></span>' +
@@ -7258,7 +7322,7 @@
       // shrinks it for a moment and the browser scrolls the page)
       var fit = function () {
         var y = window.scrollY;
-        t.style.height = "auto"; t.style.height = Math.min(t.scrollHeight + 2, 220) + "px";
+        t.style.height = "auto"; t.style.height = (t.closest(".pliego") ? t.scrollHeight + 2 : Math.min(t.scrollHeight + 2, 220)) + "px";
         if (window.scrollY !== y) window.scrollTo(0, y);
       };
       t.addEventListener("input", fit);
@@ -8844,7 +8908,7 @@
   function scriviLexicon() {
     if (!window.Scrivi || !Scrivi.learnCourse) return;
     Scrivi.learnCourse({ items: course.items, bank: Banca.loaded() ? Banca.bank() : null,
-      phrases: window.Frasi ? Frasi.ALL : [], readings: window.Letture ? Letture.EPISODI : [], glossario: glossario || {},
+      phrases: window.Frasi ? Frasi.ALL : [], readings: window.Letture ? Letture.EPISODI : [], glossario: glossario || {}, weeks: course.weeks, genders: course.genders,
       extra: window.Tramo ? Tramo.lexTexts() : [] });
   }
 
@@ -8866,7 +8930,7 @@
     // from week 14, the grid in view and the self-assessment (grilla.js)
     var grid = window.Grilla && Grilla.active(w.week, task);
     return '<button class="btn ghost" id="sback">← a la semana</button>' +
-      plate(UI.scrivi + " · " + UI.week + " " + weekNum(w.week), esc(w.fare || w.title)) +
+      plate(UI.scrivi + " · " + UI.week + " " + weekNum(w.week), esc(w.fare && w.fare.length <= 48 ? w.fare : w.title)) +
       '<div class="card"><p>' + mk(task.t) + "</p>" +
       // the input of an integrated task (the audio the text answers)
       (task.ouvir ? '<div class="row"><button class="tab" id="souvir">🔊 Escuchá el audio</button>' +
@@ -8874,7 +8938,7 @@
       '<ul class="reqs" id="sreqs">' + reqsHtml(r) + "</ul>" +
       '<p class="muted small">Escribí sin traductor: lo que te equivoques es lo que más vas a aprender. Podés dejarlo a medias y volver.</p></div>' +
       (grid ? Grilla.gridHtml(w.week) : "") +
-      '<textarea id="stext" class="grow scrivi" rows="7" spellcheck="false" autocapitalize="sentences" placeholder="' + UI.scriviIn + '">' + esc(draft) + "</textarea>" +
+      pliego(w.week, '<textarea id="stext" class="grow scrivi" rows="7" spellcheck="false" autocapitalize="sentences" placeholder="' + UI.scriviIn + '">' + esc(draft) + "</textarea>") +
       (grid ? Grilla.selfHtml(w.week, state) : "") +
       '<div class="row" style="margin-top:10px"><button class="btn" id="scheck">🔎 Revisar</button>' +
       '<button class="tab" id="smodel">👀 Ver un modelo</button></div>' +
@@ -9012,7 +9076,9 @@
       on("#ep" + m, function () { EscrituraPlus.start(m, w.week); view.screen = "eplus"; render(); window.scrollTo(0, 0); });
     });
     if (!box) return;
+    tinta(box, (Scrivi.TASKS[w.week] || {}).min);
     box.addEventListener("input", function () {
+      tinta(box, (Scrivi.TASKS[w.week] || {}).min);
       clearTimeout(scriviTimer);
       scriviTimer = setTimeout(function () {
         var r = Scrivi.check(box.value, w.week), ul = $("#sreqs");
@@ -9183,7 +9249,12 @@
       var list = major.map(item).join("");
       var minorList = minor.map(function (f, k) { return item(f, major.length + k); }).join("");
       var missing = r.reqs.filter(function (q) { return !q.ok; });
-      var busy = r.ai === "…";
+      var busy = r.ai === "…", v2 = "";
+      // the second version of the week's text: what got fixed since the first check (tramo.js)
+      if (!busy && ltState !== "…" && window.Tramo && Tramo.segunda) {
+        if (r.v2 === undefined) { r.v2 = Tramo.segunda("s" + w.week, text, { n: r.words, check: { findings: hard } }); persist(); }
+        v2 = Tramo.segundaHtml({ v2: r.v2, ok: !missing.length, check: { findings: hard } });
+      }
       out.innerHTML = '<div class="card">' +
         (busy ? (r.aiStage === "review" ? '<p>⏳ Un segundo profesor está revisando la corrección…</p>' : '<p>⏳ La IA está corrigiendo tu texto…</p>') +
                 '<p class="muted small">Corrige y después revisa: suele tardar menos de 30 segundos. Mientras, lo que ya marcó el corrector de la app:</p>' : "") +
@@ -9209,7 +9280,7 @@
           : ltState === "ok" ? '<p class="muted small">✓ Revisado también por LanguageTool.</p>' : "") : "") +
         (busy ? "" : missing.length ? '<p class="muted">Todavía falta: ' + missing.map(function (q) { return esc(q.label) + " (" + q.n + " / " + q.need + ")"; }).join(" · ") + ".</p>"
                         : '<p>Cumple la consigna.' + (hard.length ? " Corregí lo marcado si querés, o entregalo así: los errores quedan anotados para la clínica." : "") + "</p>" +
-                          '<button class="btn" id="sdone">✓ Entregar el texto</button>') +
+                          '<button class="btn" id="sdone">✓ Entregar el texto</button>') + v2 +
         "</div>";
       // the grid, row by row: what the program can see next to what was ticked (grilla.js)
       var grOut = $("#sgrid");
@@ -9635,6 +9706,8 @@
     var kbm = $("#kbmode");
     if (kbm) kbm.onchange = function () { Teclado.setMode(kbm.value); toast(kbm.value === "app" ? "Respondés con el teclado de la app." : "Respondés con el teclado del teléfono."); };
     var pvo = $("#phonevoice");
+    var cal = $("#calle");
+    if (cal) cal.onchange = function () { state.calle = cal.checked; persist(); if (!state.calle && window.Ambiente) Ambiente.apaga(); speak(UI.hi || "Ciao", true); };
     if (pvo) pvo.onchange = function () { state.phoneVoice = pvo.checked; persist(); speak(UI.hi || "Ciao", true); };
     var sa = $("#soundaid");
     if (sa) sa.onchange = function () { state.soundAid = !!sa.checked; persist(); toast(sa.checked ? "Ayuda de lectura prendida." : "Ayuda de lectura apagada."); };
@@ -10086,7 +10159,7 @@
   // Tramo C1 (tramo.js): la escucha larga y la tarea integrada de las semanas 27-51.
   if (window.Tramo) Tramo.attach({
     state: function () { return state; }, persist: persist, render: render, go: go, toast: toast,
-    esc: esc, mk: mk, plate: plate, speak: speak, cast: castVoices, listened: noteListening, shuffle: Drills.shuffle, lexicon: scriviLexicon,
+    esc: esc, mk: mk, plate: plate, pliego: pliego, tinta: tinta, speak: speak, cast: castVoices, listened: noteListening, shuffle: Drills.shuffle, lexicon: scriviLexicon,
     gain: function (n, strand) { gain(n); if (strand && n) Engine.addStrand(state, strand, n); renderHeader(); },
     aiKey: aiKey, aiKeys: aiKeys, ui: function () { return UI; }, langName: function () { return UI.langEs; },
     screen: function () { return view.screen; },
@@ -10102,7 +10175,7 @@
     },
     show: function (sc) { view.screen = sc; render(); window.scrollTo(0, 0); },
     toWeek: function () { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); },
-    openReading: function (id) { view.ep = id; view.epFrom = "briefing"; view.screen = "lettura"; render(); window.scrollTo(0, 0); }
+    openReading: function (id) { view.ep = id; view.entera = id; view.epFrom = "briefing"; view.screen = "lettura"; render(); window.scrollTo(0, 0); }
   });
 
   // Mediación (mediacion.js): contar en castellano lo escuchado o leído.

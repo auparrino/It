@@ -25,11 +25,14 @@ if (process.argv[3] === "--lecturas") {
   var eps = ctx.Puntate.eps(), out = [];
   ctx.Letture.EPISODI.concat(eps).forEach(function (e) {
     if (!e.text) return;
-    ctx.Letture.paragraphs(e).forEach(function (p) { if (/\S/.test(p)) out.push(p); });
+    // un lector por texto, y el mismo en todas las entregas de una historia: «a» o «b»
+    var h = 0, id = String(e.id || e.title).replace(/^(w-\d+)$/, "$1a").replace(/^(pu-|ep)\d+$/, "$1");
+    for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+    ctx.Letture.paragraphs(e).forEach(function (p) { if (/\S/.test(p)) out.push([p, "ab"[h % 2]]); });
   });
   // los papeles de los casos, enteros, y las dos oraciones de cada par del oído
-  ctx.Expediente.DATA.forEach(function (c) { c.docs.forEach(function (d) { out.push(d.text); }); });
-  ctx.Finos.OIDO.forEach(function (o) { out.push(o.a, o.b); });
+  ctx.Expediente.DATA.forEach(function (c) { c.docs.forEach(function (d) { out.push([d.text, "a"]); }); });
+  ctx.Finos.OIDO.forEach(function (o) { out.push([o.a, "a"], [o.b, "a"]); });
   require("fs").writeFileSync(1, JSON.stringify(out));      // sync: exit() would cut a long output short
   process.exit(0);
 }

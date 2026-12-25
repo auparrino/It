@@ -1,0 +1,165 @@
+{
+ "week": 27,
+ "level": "B2",
+ "lettura": {
+  "title": "Hier wird nichts weggeworfen",
+  "emoji": "🔧",
+  "genre": "Reportage",
+  "grammar": "pasiva: wird repariert, wurde gefunden",
+  "text": "Samstag, kurz vor zehn, vor einer alten Schule in Leipzig. Die Tür ist noch zu, aber die Schlange reicht schon bis zur Straße. Eine Frau trägt einen Toaster im Arm wie ein Baby. Hinter ihr steht ein Junge mit einem Roboter, dem ein Bein fehlt. Um Punkt zehn wird aufgeschlossen.\n\nIm Repair-Café von Ingrid Paulsen wird seit neun Jahren einmal im Monat repariert, was sonst im Müll landen würde. Bezahlt wird nichts, aber auf der Theke steht eine Kaffeekasse. «Wir sind keine Werkstatt», sagt Paulsen, 71, früher Physiklehrerin. «Bei uns wird nicht für die Leute gearbeitet, sondern mit ihnen.» Wer etwas bringt, bleibt am Tisch sitzen, hält die Lampe und lernt, wie eine Schraube heißt.\n\nAn Tisch drei wird gerade der Toaster geöffnet. Daran sitzt Karim, 24, der Maschinenbau studiert. Er findet das Problem in zwei Minuten: ein Kabel, kaum länger als ein Finger. Es kostet vierzig Cent. «Das Schwierige ist nicht die Reparatur», sagt er. «Das Schwierige ist, das Ding aufzubekommen.» Viele Geräte werden heute geklebt statt geschraubt. Oft werden auch Schrauben benutzt, für die man einen besonderen Schlüssel braucht. Karim hat inzwischen einen ganzen Koffer davon.\n\nNicht alles kann gerettet werden. Auf einer Liste an der Wand wird genau notiert, was gebracht und was repariert wurde. Im letzten Jahr waren es 412 Geräte, 268 davon funktionieren wieder. Die anderen werden zerlegt, und was noch gut ist, kommt in bunte Kisten. Aus einem toten Mixer ist so schon der Motor für eine kleine Eisenbahn geworden.\n\nDer Junge mit dem Roboter muss lange warten. Dann wird das fehlende Bein mit einem 3D-Drucker neu gemacht, in Grün, weil es kein Grau mehr gibt. Er findet das Grün besser. Seine Mutter hatte ihm eigentlich schon einen neuen Roboter versprochen. «Den brauche ich jetzt nicht», sagt er, und es klingt fast ein bisschen enttäuscht.\n\nUm eins wird abgeschlossen und der Boden gefegt. Hat das alles einen Sinn, wenn jeden Tag Tonnen von neuen Geräten verkauft werden? Paulsen zuckt mit den Schultern. «Die Welt wird hier nicht gerettet», sagt sie. «Aber der Toaster schon.»",
+  "gloss": {
+   "schlange": "fila, cola de gente",
+   "aufgeschlossen": "abierto con llave",
+   "landen": "(im Müll landen) terminar en la basura",
+   "theke": "mostrador",
+   "kaffeekasse": "la lata para dejar plata del café",
+   "werkstatt": "taller",
+   "schraube": "tornillo",
+   "maschinenbau": "ingeniería mecánica",
+   "geklebt": "pegados",
+   "geschraubt": "atornillados",
+   "notiert": "anotado",
+   "gerettet": "salvado",
+   "zerlegt": "desarmados",
+   "kisten": "cajas",
+   "mixer": "licuadora",
+   "fehlende": "que falta",
+   "versprochen": "prometido",
+   "enttäuscht": "decepcionado",
+   "abgeschlossen": "cerrado con llave",
+   "gefegt": "barrido",
+   "zuckt": "(mit den Schultern zucken) encogerse de hombros"
+  },
+  "questions": [
+   [
+    "Was ist im Repair-Café anders als in einer Werkstatt?",
+    [
+     "Es gibt nur neue Teile",
+     "Die Besucher helfen selbst mit",
+     "Die Reparatur dauert mehrere Wochen",
+     "Man muss vorher anrufen"
+    ],
+    "Die Besucher helfen selbst mit"
+   ],
+   [
+    "Was findet Karim am schwierigsten?",
+    [
+     "Die Geräte zu öffnen",
+     "Die Teile zu bezahlen",
+     "Das Problem zu finden",
+     "Mit den Leuten zu sprechen"
+    ],
+    "Die Geräte zu öffnen"
+   ],
+   [
+    "Was passiert mit Geräten, die nicht mehr zu retten sind?",
+    [
+     "Man nimmt sie auseinander",
+     "Man verbrennt sie",
+     "Man verkauft sie billig an Studenten",
+     "Man schickt sie zurück"
+    ],
+    "Man nimmt sie auseinander"
+   ],
+   [
+    "Warum ist der Junge «fast ein bisschen enttäuscht»?",
+    [
+     "Niemand konnte ihm helfen",
+     "Er bekommt nun keinen neuen Roboter",
+     "Er musste zu lange warten",
+     "Das neue Bein hat die falsche Farbe"
+    ],
+    "Er bekommt nun keinen neuen Roboter"
+   ],
+   [
+    "Was will Paulsen mit ihrem letzten Satz sagen?",
+    [
+     "Toaster sind das größte Problem im Müll",
+     "Kleine Schritte sind auch etwas wert",
+     "Sie will die ganze Welt retten",
+     "Ihre Arbeit ist sinnlos"
+    ],
+    "Kleine Schritte sind auch etwas wert"
+   ]
+  ],
+  "vf": [
+   [
+    "Mehr als die Hälfte der Geräte konnte repariert werden.",
+    "richtig"
+   ],
+   [
+    "Die Reparatur kostet die Besucher nichts.",
+    "richtig"
+   ],
+   [
+    "Das neue Bein des Roboters ist grau.",
+    "falsch",
+    "in Grün, weil es kein Grau mehr gibt"
+   ],
+   [
+    "Karim ist in Leipzig geboren.",
+    "steht nicht im Text"
+   ],
+   [
+    "Ingrid Paulsen war früher Lehrerin.",
+    "richtig"
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá los participios de la voz pasiva (wird repariert, wurde gebracht)",
+   "targets": [
+    "repariert",
+    "geöffnet",
+    "geklebt",
+    "gerettet",
+    "notiert",
+    "zerlegt",
+    "abgeschlossen",
+    "gefegt"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "contar la idea del Repair-Café",
+    [
+     "repariert",
+     "reparatur"
+    ]
+   ],
+   [
+    "dar una razón",
+    [
+     "müll",
+     "umwelt",
+     "geld"
+    ]
+   ],
+   [
+    "reconocer un problema",
+    [
+     "zwar",
+     "problem",
+     "nicht alles"
+    ]
+   ],
+   [
+    "proponer algo concreto",
+    [
+     "vorschlag",
+     "könnte",
+     "schule"
+    ]
+   ]
+  ],
+  "genre": "leserbrief",
+  "title": "Brauchen wir ein Repair-Café?",
+  "fonte": "lettura",
+  "min": 120,
+  "max": 180,
+  "t": "In deiner Stadt gibt es noch kein Repair-Café. Schreib einen Leserbrief an die Zeitung: Beschreib kurz die Idee aus der Reportage, sag, warum sie sinnvoll ist, nenn auch ein Problem und mach einen konkreten Vorschlag.",
+  "es": "Carta al diario: contás la idea del texto, das una razón, reconocés un problema y proponés algo concreto. Usá la pasiva: *es wird repariert*.",
+  "model": "Sehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Reportage über das Repair-Café in Leipzig gelesen. Dort werden einmal im Monat kaputte Geräte repariert, und zwar gemeinsam mit den Besuchern. Bezahlt wird nichts.\n\nIch finde diese Idee ausgezeichnet. Erstens wird weniger Müll produziert, zweitens sparen die Leute Geld. Außerdem lernt man etwas dabei: Wer einmal einen Toaster geöffnet hat, wirft den nächsten nicht so schnell weg. Zwar kann nicht alles gerettet werden, denn viele Geräte werden heute geklebt. Trotzdem ist jeder Versuch besser als die Mülltonne.\n\nDeshalb habe ich einen Vorschlag. Unsere Schule in der Lindenstraße steht am Samstag leer. Dort könnte man einmal im Monat ein paar Tische aufstellen. Freiwillige findet man sicher, zum Beispiel unter den Rentnern und Studenten. Was fehlt, ist nur jemand, der anfängt. Ich wäre dabei.\n\nMit freundlichen Grüßen\nLaura Benítez"
+ }
+}

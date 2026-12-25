@@ -1,0 +1,188 @@
+{
+ "week": 50,
+ "level": "C1",
+ "lettura": {
+  "title": "Haben wir das Lesen verlernt?",
+  "emoji": "📖",
+  "genre": "Populärwissenschaftlicher Artikel",
+  "grammar": "estilo nominal y resumen: das Verschwinden, die Fähigkeit zum, laut, zufolge",
+  "text": "Die älteste bekannte Klage über ein neues Medium stammt aus dem vierten Jahrhundert vor Christus, und sie richtet sich gegen die Schrift. In Platons Dialog «Phaidros» erzählt Sokrates von einem ägyptischen Gott, der einem König stolz die Buchstaben vorstellt. Der König ist nicht begeistert. Diese Erfindung, sagt er, werde in den Seelen Vergessen erzeugen. Die Menschen würden sich auf äußere Zeichen verlassen, statt sich von innen heraus zu erinnern, und sie würden weise erscheinen, ohne es zu sein. Wir wissen von dieser Warnung nur deshalb, weil Platon sie aufgeschrieben hat.\n\nWer heute vor dem Verschwinden des Lesens warnt, sollte diese Geschichte kennen. Sie mahnt zur Bescheidenheit. Zugleich beweist sie nicht, dass jede Warnung unbegründet wäre. Der König hatte ja nicht unrecht: Lange Gedichte trägt heute kaum noch jemand im Kopf. Mit jedem Medium gewinnen wir eine Fähigkeit und geben dafür eine andere her. Die Frage ist also nicht, ob wir etwas verlieren, sondern was, und ob wir es bemerken.\n\nZunächst eine Tatsache, die oft überrascht: Zum Lesen ist der Mensch nicht geboren. Sprechen lernt ein Kind von selbst, sofern man mit ihm spricht. Die Schrift dagegen ist gerade einmal gut fünftausend Jahre alt, viel zu jung, als dass sich dafür ein eigenes Organ hätte entwickeln können. Beim Lesenlernen muss das Gehirn deshalb Regionen verbinden, die ursprünglich für anderes zuständig waren, für das Erkennen von Formen etwa und für die gesprochene Sprache. Die amerikanische Forscherin Maryanne Wolf beschreibt das als einen Schaltkreis, der bei jedem Menschen neu gebaut wird. Was gebaut wird, kann verschieden ausfallen, und was nicht benutzt wird, verkümmert.\n\nWolf unterscheidet das schnelle Erfassen von Informationen von dem, was sie «tiefes Lesen» nennt. Gemeint ist jener Zustand, in dem man einen Gedanken nicht nur versteht, sondern mit dem eigenen Wissen verknüpft, ihn prüft und sich in einen fremden Menschen hineinversetzt. Dafür braucht es Zeit, wenn auch nur Bruchteile von Sekunden. Genau diese Zeit fehlt, wenn das Auge über den Bildschirm springt, den Anfang liest, die Mitte überfliegt und am Ende nach dem nächsten Reiz sucht. Untersuchungen zufolge verstehen Leser längere Sachtexte auf Papier im Durchschnitt etwas besser als am Bildschirm, vor allem unter Zeitdruck. Der Unterschied ist nicht riesig. Bemerkenswert ist allerdings etwas anderes: Am Bildschirm überschätzen viele, wie viel sie verstanden haben.\n\nDie Gegenseite hat ebenfalls gute Argumente. Noch nie wurde so viel geschrieben und gelesen wie heute, nur eben in anderer Form. Wer den ganzen Tag Nachrichten tippt, übt immerhin den Umgang mit der Schrift. Auch war das versunkene Lesen dicker Romane nie eine Sache der Mehrheit. Im 18. Jahrhundert galt es sogar als Gefahr: Man warnte vor der «Lesesucht», von der angeblich besonders junge Frauen befallen würden. Es ist also Vorsicht geboten, wenn die Vergangenheit als ein Land voller stiller Leser geschildert wird.\n\nWas folgt daraus? Vermutlich nichts Dramatisches, aber etwas Praktisches. Wolf berichtet von sich selbst, sie habe eines Abends einen geliebten Roman von Hermann Hesse wieder zur Hand genommen und sei daran gescheitert. Die Sätze seien ihr zu lang vorgekommen, die Handlung zu langsam. Sie gab nicht auf, sondern las jeden Tag zwanzig Minuten, mit Absicht zu langsam. Nach etwa zwei Wochen war die Fähigkeit zurück. Der Schaltkreis war nicht zerstört gewesen, nur eingerostet.\n\nDas ist, wenn man will, die gute Nachricht. Tiefes Lesen ist kein Talent und kein Zeichen von Bildung, sondern eine Gewohnheit. Gewohnheiten gehen verloren, und man kann sie sich wieder aneignen. Einen Text dieser Länge ohne Unterbrechung bis hierher gelesen zu haben, noch dazu in einer fremden Sprache, ist übrigens ein ziemlich deutliches Lebenszeichen.",
+  "gloss": {
+   "klage": "queja",
+   "richtet": "(sich richten gegen) va dirigida contra",
+   "erfindung": "invento",
+   "seelen": "almas",
+   "vergessen": "olvido",
+   "weise": "sabios",
+   "mahnt": "(mahnen zu) invita a",
+   "bescheidenheit": "modestia",
+   "unbegründet": "infundada",
+   "tatsache": "hecho",
+   "ursprünglich": "originalmente",
+   "zuständig": "(zuständig für) encargadas de",
+   "schaltkreis": "circuito",
+   "ausfallen": "resultar",
+   "verkümmert": "se atrofia",
+   "erfassen": "captar",
+   "verknüpft": "enlaza",
+   "hineinversetzt": "(sich hineinversetzen in) ponerse en el lugar de",
+   "bruchteile": "fracciones",
+   "überfliegt": "lee por arriba",
+   "reiz": "estímulo",
+   "zufolge": "según",
+   "zeitdruck": "presión de tiempo",
+   "überschätzen": "sobreestiman",
+   "tippt": "teclea",
+   "versunkene": "absorta",
+   "lesesucht": "adicción a la lectura",
+   "befallen": "atacadas (por un mal)",
+   "geboten": "(Vorsicht ist geboten) conviene ser prudente",
+   "geschildert": "descripto",
+   "gescheitert": "fracasado",
+   "eingerostet": "oxidado",
+   "gewohnheit": "hábito",
+   "aneignen": "(sich aneignen) adquirir",
+   "unterbrechung": "interrupción",
+   "lebenszeichen": "señal de vida"
+  },
+  "questions": [
+   [
+    "Welche Ironie steckt in der Geschichte aus dem «Phaidros»?",
+    [
+     "Der ägyptische Gott wollte die Buchstaben lieber für sich behalten",
+     "Der König konnte selbst nicht lesen",
+     "Platon war gegen Sokrates",
+     "Die Kritik an der Schrift kennen wir nur durch die Schrift"
+    ],
+    "Die Kritik an der Schrift kennen wir nur durch die Schrift"
+   ],
+   [
+    "Warum muss jedes Gehirn das Lesen neu «bauen»?",
+    [
+     "Kinder sprechen heute weniger",
+     "Die Schulen fangen mit dem Unterricht viel zu spät an",
+     "Jede Sprache hat andere Buchstaben",
+     "Die Schrift ist zu jung für ein eigenes Organ"
+    ],
+    "Die Schrift ist zu jung für ein eigenes Organ"
+   ],
+   [
+    "Was versteht Wolf unter «tiefem Lesen»?",
+    [
+     "Möglichst viele Bücher lesen",
+     "Gedanken verstehen, prüfen und verbinden",
+     "Einen Text mehrmals laut lesen",
+     "In kurzer Zeit das Wichtigste in einem Text finden"
+    ],
+    "Gedanken verstehen, prüfen und verbinden"
+   ],
+   [
+    "Was ist beim Lesen am Bildschirm besonders auffällig?",
+    [
+     "Viele halten sich für bessere Leser, als sie sind",
+     "Man liest dort sehr viel langsamer als auf Papier",
+     "Man versteht fast gar nichts mehr",
+     "Junge Leute lesen gar nicht mehr"
+    ],
+    "Viele halten sich für bessere Leser, als sie sind"
+   ],
+   [
+    "Was zeigt Wolfs Erfahrung mit dem Roman?",
+    [
+     "Man kann die Fähigkeit zurückgewinnen",
+     "Man soll nur kurze Texte lesen",
+     "Der Schaltkreis war zerstört",
+     "Alte Romane sind schlecht geschrieben"
+    ],
+    "Man kann die Fähigkeit zurückgewinnen"
+   ]
+  ],
+  "vf": [
+   [
+    "Maryanne Wolf liest nur noch auf Papier.",
+    "steht nicht im Text"
+   ],
+   [
+    "Der Unterschied zwischen Papier und Bildschirm ist sehr groß.",
+    "falsch",
+    "Der Unterschied ist nicht riesig."
+   ],
+   [
+    "Nach Ansicht des Autors ist tiefes Lesen eine Sache der Übung.",
+    "richtig"
+   ],
+   [
+    "Im 18. Jahrhundert gab es Warnungen vor zu viel Lesen.",
+    "richtig"
+   ],
+   [
+    "Der Autor hält die Warnungen vor neuen Medien für völlig grundlos.",
+    "falsch",
+    "Zugleich beweist sie nicht, dass jede Warnung unbegründet wäre."
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá los verbos hechos sustantivo (das Lesen, das Verschwinden)",
+   "targets": [
+    "vergessen",
+    "verschwinden",
+    "lesens",
+    "lesen",
+    "erkennen",
+    "erfassen",
+    "lesenlernen"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "el tema",
+    [
+     "artikel",
+     "lesen"
+    ]
+   ],
+   [
+    "la historia antigua",
+    [
+     "platon",
+     "sokrates",
+     "antike"
+    ]
+   ],
+   [
+    "la investigación",
+    [
+     "wolf",
+     "forsch"
+    ]
+   ],
+   [
+    "las objeciones",
+    [
+     "gegen",
+     "dagegen",
+     "einwand",
+     "allerdings"
+    ]
+   ],
+   [
+    "la conclusión",
+    [
+     "schluss",
+     "fazit",
+     "zusammenfassend"
+    ]
+   ]
+  ],
+  "genre": "zusammenfassung",
+  "title": "Was mit dem Lesen geschieht",
+  "fonte": "lettura",
+  "min": 197,
+  "max": 257,
+  "t": "Schreib für eine Schulzeitschrift eine Zusammenfassung des Artikels: worum es geht, welche Rolle die Geschichte aus der Antike spielt, was die Forschung sagt, welche Gegenargumente genannt werden und zu welchem Schluss der Text kommt. Sachlich, mit eigenen Worten, mit Verweisen wie «laut» oder «zufolge».",
+  "es": "Resumen del artículo para una revista escolar: tema, para qué sirve la historia de la Antigüedad, qué dice la investigación, qué se responde y a qué conclusión llega. Con tus palabras, sin opinar, usando *laut*, *zufolge* y sustantivos en vez de verbos.",
+  "model": "Der Artikel geht der Frage nach, ob die digitalen Medien unsere Fähigkeit zum Lesen verändern. Zu Beginn erinnert der Autor an einen Dialog von Platon, in dem bereits die Schrift als Gefahr für das Gedächtnis dargestellt wird. Diese Geschichte aus der Antike dient als Warnung vor voreiligen Urteilen: Neue Medien wurden schon immer kritisiert, und dennoch war die Kritik nicht ganz falsch, denn jeder Gewinn bringt auch einen Verlust mit sich.\n\nAnschließend wird erklärt, dass das Lesen im Unterschied zum Sprechen nicht angeboren ist. Laut der Forscherin Maryanne Wolf muss das Gehirn dafür verschiedene Bereiche neu miteinander verbinden. Beim «tiefen Lesen» nimmt man nicht nur Informationen auf, sondern denkt mit und fühlt sich in andere ein. Am Bildschirm fehlt dafür häufig die Zeit. Studien zufolge ist das Verständnis längerer Texte auf Papier etwas besser, und viele Menschen merken nicht, wie wenig sie digital behalten.\n\nAllerdings nennt der Autor auch Gegenargumente. Insgesamt wird heute mehr gelesen als früher, und die konzentrierte Lektüre langer Romane war nie der Normalfall. Im 18. Jahrhundert hielt man sie sogar für schädlich.\n\nDer Artikel kommt zu dem Schluss, dass die Fähigkeit nicht verschwindet, sondern nur aus der Übung gerät. Als Beleg dient ein Versuch von Wolf mit sich selbst: Durch tägliches, bewusst langsames Lesen gewann sie innerhalb von zwei Wochen ihre Konzentration zurück. Tiefes Lesen ist demnach eine Gewohnheit, die sich jeder wieder aneignen kann."
+ }
+}

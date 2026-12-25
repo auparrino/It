@@ -1,0 +1,48 @@
+{
+ "week": 49,
+ "level": "C1",
+ "fuente": "w-49",
+ "compito": {
+  "punti": [
+   [
+    "presentar el concepto",
+    [
+     "aura",
+     "benjamin"
+    ]
+   ],
+   [
+    "aplicarlo al caso",
+    [
+     "maschine",
+     "künstliche intelligenz",
+     "algorithmus"
+    ]
+   ],
+   [
+    "una objeción",
+    [
+     "einwand",
+     "einwenden",
+     "mona lisa"
+    ]
+   ],
+   [
+    "tu posición",
+    [
+     "meiner ansicht",
+     "daraus folgt",
+     "zusammenfassend"
+    ]
+   ]
+  ],
+  "genre": "eroerterung",
+  "title": "Hat ein Bild der Maschine eine Aura?",
+  "fonte": "lettura",
+  "min": 193,
+  "max": 253,
+  "t": "Eine künstliche Intelligenz malt ein Bild, das wie von Rembrandt aussieht. Fehlt ihm etwas? Schreib eine Erörterung: Führ Benjamins Begriff der Aura ein, wende ihn auf den Fall an, nenn einen Einwand (zum Beispiel mit der «Mona Lisa») und formulier am Ende deine Position.",
+  "es": "Texto argumentativo: presentá el concepto de aura, aplicalo a un cuadro hecho por una IA, una objeción y tu posición. Registro académico: *es ist davon auszugehen, es sei darauf hingewiesen, in Betracht ziehen*.",
+  "model": "Ein Computerprogramm hat Tausende Gemälde verglichen und daraus ein neues Bild erzeugt, das selbst Kenner an Rembrandt erinnert. Fehlt diesem Bild etwas? Die Frage lässt sich mit einem Begriff von Walter Benjamin genauer stellen.\n\nBenjamin nannte «Aura» das, was einem Werk durch seine einmalige Existenz an einem bestimmten Ort zukommt. Eine Kopie besitzt sie nicht. Auf den ersten Blick scheint der Fall also klar zu sein. Es sei jedoch darauf hingewiesen, dass die Maschine gar nichts kopiert. Ein Original, das man danebenlegen könnte, existiert nicht. Man hat es mit etwas Neuem zu tun, das alt aussieht.\n\nDagegen lässt sich einwenden, dass die Aura offenbar nicht nur im Werk steckt, sondern auch in den Köpfen der Betrachter. Vor der «Mona Lisa» stehen die Menschen Schlange, weil sie berühmt ist. Ebenso ist in Betracht zu ziehen, dass eines Tages auch ein Bild der künstlichen Intelligenz im Museum hängt und bewundert wird.\n\nMeiner Ansicht nach fehlt dem Bild dennoch etwas Entscheidendes. Nicht die Schönheit, sondern der Anlass. Ein Mensch malt, weil er etwas gesehen, verloren oder gehofft hat. Danach kann man fragen, auch wenn man keine Antwort bekommt. Das Programm dagegen hatte keinen Grund.\n\nDaraus folgt nicht, dass solche Bilder wertlos wären. Es folgt nur, dass man sie anders betrachten sollte: nicht als Zeugnis eines Lebens, sondern als Spiegel unserer Gewohnheiten."
+ }
+}

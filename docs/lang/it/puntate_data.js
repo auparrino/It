@@ -84,7 +84,7 @@
           "Bruno racconta ai giudici una storia vera. Dieci anni prima è a Parigi: è un maestro straniero, ma le sue lezioni sono famose. Il re Enrico III è curioso, e un giorno Bruno è davanti al re. Quella memoria straordinaria è naturale o è magica?\n\n" +
           "Bruno mostra al re l'arte della memoria. È un'arte antica: nella mente ci sono dei luoghi ordinati e delle immagini strane, belle o brutte. Ogni immagine è una parola o un'idea. Non è magia, è scienza. Il re è contento, e Bruno ha un buon lavoro a Parigi.\n\n" +
           "È una bella storia. Ma nella lettera c'è anche un'altra accusa, breve e strana: per Bruno i mondi sono infiniti.",
-        gloss: { cella: "celda", davanti: "delante", giudici: "jueces", accuse: "acusaciones", gravi: "graves", pericolosa: "peligrosa", racconta: "cuenta",
+        gloss: { "antica": "antigua", "magia": "magia", "magica": "mágica", cella: "celda", davanti: "delante", giudici: "jueces", accuse: "acusaciones", gravi: "graves", pericolosa: "peligrosa", racconta: "cuenta",
                  prima: "antes", straniero: "extranjero", mostra: "muestra", mente: "mente", luoghi: "lugares", ordinati: "ordenados", brutte: "feas",
                  ogni: "cada", scienza: "ciencia", altra: "otra", accusa: "acusación", infiniti: "infinitos" },
         questions: [
@@ -140,7 +140,7 @@
           "Ma l'accusa è debole. C'è un testimone solo, Mocenigo, ed è un nemico. I librai parlano con i giudici e non confermano le accuse: con loro Bruno parla sempre come un buon cristiano.\n\n" +
           "Passano le settimane. Il 30 luglio i giudici chiamano Bruno ancora una volta. Per loro, dopo tanti anni nei paesi degli eretici, ci sono sicuramente altri errori. Insistono, ma Bruno risponde di no.\n\n" +
           "I giudici aspettano. Allora Bruno prende una decisione.",
-        gloss: { giudici: "jueces", domandano: "preguntan", notaio: "escribano", spesso: "a menudo", fede: "fe", nasconde: "esconde", infiniti: "infinitos",
+        gloss: { "ragione": "razón", "filosofo": "filósofo", "infinito": "infinito", giudici: "jueces", domandano: "preguntan", notaio: "escribano", spesso: "a menudo", fede: "fe", nasconde: "esconde", infiniti: "infinitos",
                  spiega: "explica", ammette: "reconoce", dubbi: "dudas", accusa: "acusación", accuse: "acusaciones", debole: "débil", testimone: "testigo",
                  nemico: "enemigo", librai: "libreros", settimane: "semanas", luglio: "julio", volta: "vez", eretici: "herejes" },
         questions: [

@@ -320,7 +320,7 @@ cl(23, None, IN, "Me dá ___ (otro) pão de queijo?", "outro",
 cl(26, None, TT, "Ele acha que sabe ___, mas não sabe nada.", "tudo",
    "Sin sustantivo, *tudo*. Igual que *nada*, es invariable.")
 tr(26, None, TT, "Como acá todos los días.",
-   _x(["Eu como", "Como"], " aqui ", ["todo dia", "todos os dias"]) + _x(["Todo dia", "Todos os dias"], ["", " eu"], " como aqui"),
+   _x(["Eu como", "Como"], " aqui ", ["todo dia", "todos os dias"]) + _x(["Almoço", "Eu almoço"], " aqui ", ["todo dia", "todos os dias"]) + _x(["Todo dia", "Todos os dias"], ["", " eu"], " como aqui"),
    "«Todos los días» = *todo dia* (habla) o *todos os dias*. Ojo: *todo o dia* es «el día entero».")
 fx(26, None, IN, "Visitei vários cidades do Nordeste.", "vários", "várias", "concordancia",
    "*cidade* es femenino: *várias cidades*. *vários* concuerda como cualquier adjetivo.")

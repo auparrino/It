@@ -1,0 +1,166 @@
+{
+ "week": 37,
+ "level": "B2",
+ "lettura": {
+  "title": "Die Geige im Schrank",
+  "emoji": "🎻",
+  "genre": "Kriminalgeschichte",
+  "grammar": "modales subjetivos: er soll reich sein, sie will nichts gesehen haben, das dürfte stimmen",
+  "text": "Kommissarin Adler mochte keine Fälle, in denen alle höflich waren. In der Villa der Familie von Hardt waren alle sehr höflich.\n\nVerschwunden war eine Geige. Sie soll um 1780 in Mittenwald gebaut worden sein, und sie dürfte, so der Versicherungsmann, mindestens achtzigtausend Euro wert sein. Am Sonntag hatte sie noch in ihrem Kasten im Musikzimmer gelegen. Am Montagmorgen war der Kasten zu, und als ihn der alte Herr von Hardt öffnete, lag darin ein Kochbuch.\n\n«Ein Kochbuch», wiederholte Adler. «Welches?» Der alte Herr sah sie an, als hätte sie nach dem Wetter gefragt. «Bayerische Mehlspeisen», sagte er.\n\nDie Tochter, Klara, will um elf ins Bett gegangen sein. Ihr Bruder Moritz will bis Mitternacht telefoniert haben, mit wem, daran könne er sich leider nicht erinnern. Er soll Schulden haben, das hatte der Versicherungsmann im Flur geflüstert. Die Haushälterin, Frau Berger, war die Einzige, die nichts Besonderes behauptete. Sie habe geschlafen, sagte sie, wie jeder vernünftige Mensch.\n\nAdler ging durch das Zimmer. Kein Fenster war beschädigt, kein Schloss aufgebrochen. Der Dieb musste einen Schlüssel gehabt haben. Oder er musste gar keinen gebraucht haben, weil er im Haus wohnte. Sie nahm das Kochbuch in die Hand. Es wog ungefähr so viel wie eine Geige. Wer es in den Kasten gelegt hatte, wollte, dass niemand den Unterschied bemerkte, wenn er ihn hochhob. Und wer hebt morgens einen Geigenkasten hoch, ohne ihn zu öffnen? Nur jemand, der Staub wischt.\n\n«Wer spielt hier eigentlich?», fragte sie. Alle schwiegen, höflich. Dann sagte der alte Herr: «Niemand mehr. Meine Frau hat gespielt. Seit ihrem Tod liegt die Geige da.» «Seit wann?» «Seit elf Jahren.» Eine Geige, dachte Adler, die elf Jahre in einem trockenen, geheizten Zimmer liegt, kann nicht mehr gut klingen. Man müsste sie spielen, oder man müsste sie wenigstens zu einem Geigenbauer bringen. Ihre eigene Großmutter hatte das immer gesagt.\n\nIn der Küche roch es nach Zimt. Frau Berger rollte einen Teig aus und sah nicht auf. «Sie vermissen ein Kochbuch», sagte Adler. Die Rolle blieb stehen. «Das kann ich mir nicht vorstellen», sagte Frau Berger. «Ich kann das alles auswendig.» «Eben», sagte Adler. «Darum konnten Sie es entbehren.»\n\nLange war nur die Uhr zu hören. Dann wischte sich Frau Berger die Hände an der Schürze ab. Die Geige sei bei einem Geigenbauer in der Altstadt, sagte sie. Das Holz habe schon einen Riss gehabt, so lang wie ein kleiner Finger. Sie habe es dem Herrn dreimal gesagt, und dreimal habe er geantwortet, das könne nicht sein. Er habe den Kasten in all den Jahren kein einziges Mal geöffnet. Am Freitag wäre die Geige wieder da gewesen. Sie habe die Reparatur von ihrem eigenen Geld bezahlt. «Die gnädige Frau hat sie mir jeden Abend vorgespielt», sagte sie leise. «Beim Abwasch.»\n\nAdler schrieb nichts auf. Im Musikzimmer warteten die höflichen Gesichter. «Die Geige dürfte am Freitag wieder auftauchen», sagte sie. Der Versicherungsmann wollte wissen, woher sie das wissen könne. «Erfahrung», sagte Adler. Und zu dem alten Herrn: «Machen Sie den Kasten ab und zu auf. Es könnte etwas darin sein, das Sie vermissen.»",
+  "gloss": {
+   "geige": "violín",
+   "höflich": "educado, cortés",
+   "versicherungsmann": "el hombre del seguro",
+   "kasten": "estuche",
+   "mehlspeisen": "postres de masa (cocina bávara y austríaca)",
+   "schulden": "deudas",
+   "geflüstert": "susurrado",
+   "haushälterin": "ama de llaves",
+   "vernünftige": "sensata",
+   "beschädigt": "dañada",
+   "aufgebrochen": "forzada",
+   "dieb": "ladrón",
+   "wog": "pesaba",
+   "hochhob": "levantaba",
+   "staub": "(Staub wischen) sacar el polvo",
+   "geigenbauer": "lutier",
+   "zimt": "canela",
+   "teig": "masa",
+   "auswendig": "de memoria",
+   "entbehren": "prescindir de",
+   "schürze": "delantal",
+   "riss": "rajadura",
+   "gnädige": "(die gnädige Frau) la señora (trato antiguo)",
+   "abwasch": "(beim Abwasch) mientras se lavan los platos",
+   "auftauchen": "aparecer"
+  },
+  "questions": [
+   [
+    "Warum lag gerade ein Kochbuch im Kasten?",
+    [
+     "Es hat ungefähr das Gewicht einer Geige",
+     "Es war sehr wertvoll",
+     "Moritz wollte mit dem Buch einen Scherz machen",
+     "Der alte Herr hatte es gesucht"
+    ],
+    "Es hat ungefähr das Gewicht einer Geige"
+   ],
+   [
+    "Was erfährt man über Moritz?",
+    [
+     "Man sagt, dass er Schulden hat",
+     "Er spielt selbst Geige",
+     "Er hat die Geige verkauft",
+     "Er hat Frau Berger in der Nacht gesehen"
+    ],
+    "Man sagt, dass er Schulden hat"
+   ],
+   [
+    "Wodurch kommt Adler auf Frau Berger?",
+    [
+     "Sie hat als Einzige erzählt, was in der Nacht geschehen ist",
+     "Sie hat ein Fenster geöffnet",
+     "Nur sie hebt den Kasten hoch, ohne ihn zu öffnen",
+     "Sie hat keinen Schlüssel"
+    ],
+    "Nur sie hebt den Kasten hoch, ohne ihn zu öffnen"
+   ],
+   [
+    "Warum hat Frau Berger die Geige weggebracht?",
+    [
+     "Klara hatte sie darum gebeten",
+     "Sie wollte sie vor dem Verfall retten",
+     "Sie wollte endlich selbst Geige spielen lernen",
+     "Sie brauchte dringend Geld"
+    ],
+    "Sie wollte sie vor dem Verfall retten"
+   ],
+   [
+    "Was meint Adler mit ihrem letzten Satz?",
+    [
+     "Er soll besser auf Diebe achten",
+     "Der alte Herr hat mehr verloren als eine Geige",
+     "Er soll der Haushälterin das Kochbuch zurückgeben",
+     "Im Kasten liegt noch Geld"
+    ],
+    "Der alte Herr hat mehr verloren als eine Geige"
+   ]
+  ],
+  "vf": [
+   [
+    "Die Frau des alten Herrn ist seit elf Jahren tot.",
+    "richtig"
+   ],
+   [
+    "Es gab keine Spuren eines Einbruchs.",
+    "richtig"
+   ],
+   [
+    "Klara hat gelogen.",
+    "steht nicht im Text"
+   ],
+   [
+    "Frau Berger hat die Reparatur mit dem Geld der Familie bezahlt.",
+    "falsch",
+    "Sie habe die Reparatur von ihrem eigenen Geld bezahlt."
+   ],
+   [
+    "Adler verrät der Familie, wer die Geige genommen hat.",
+    "falsch",
+    "Der Versicherungsmann wollte wissen, woher sie das wissen könne. «Erfahrung», sagte Adler."
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá los modales que suponen o cuentan lo que otro dice (soll, will, dürfte, musste, könnte)",
+   "targets": [
+    "soll",
+    "dürfte",
+    "will",
+    "musste",
+    "kann",
+    "könnte"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "qué había desaparecido",
+    [
+     "geige"
+    ]
+   ],
+   [
+    "de quién sospechaste",
+    [
+     "moritz",
+     "bruder",
+     "sohn"
+    ]
+   ],
+   [
+    "cómo te diste cuenta",
+    [
+     "kochbuch",
+     "staub"
+    ]
+   ],
+   [
+    "qué te conmovió",
+    [
+     "berührt",
+     "traurig",
+     "schön"
+    ]
+   ]
+  ],
+  "genre": "mail_informell",
+  "title": "Der Fall mit der Geige",
+  "fonte": "lettura",
+  "min": 155,
+  "max": 215,
+  "t": "Du bist Kommissarin Adler (oder ein Kollege, eine Kollegin von ihr) und schreibst einer Freundin von dem Fall: Was war verschwunden, wen hast du zuerst verdächtigt, wie bist du auf die Lösung gekommen, und was hast du der Familie gesagt? Sag am Ende, was dich berührt hat.",
+  "es": "Mail a una amiga: qué faltaba, de quién sospechaste primero, cómo te diste cuenta, qué le dijiste a la familia y qué te conmovió. Usá *soll, will, dürfte, muss … haben*. Registro informal.",
+  "model": "Liebe Jana,\n\ndu glaubst nicht, was ich heute erlebt habe! In einer Villa war eine alte Geige verschwunden. Sie soll achtzigtausend Euro wert sein. Im Kasten lag statt der Geige ein Kochbuch.\n\nZuerst habe ich an den Sohn gedacht. Moritz soll Schulden haben, und er will bis Mitternacht telefoniert haben, aber er wusste nicht mehr, mit wem. Komisch, oder? Dann habe ich das Kochbuch in die Hand genommen und gemerkt, dass es so schwer ist wie eine Geige. Wer hebt denn einen Kasten hoch, ohne ihn aufzumachen? Doch nur jemand, der Staub wischt. Es musste also die Haushälterin gewesen sein.\n\nUnd jetzt kommt das Schöne: Sie hat die Geige gar nicht gestohlen, sie hat sie reparieren lassen, und zwar mit ihrem eigenen Geld! Der alte Herr hatte den Kasten seit dem Tod seiner Frau nie geöffnet. Ich habe der Familie nichts verraten. Ich habe nur gesagt, dass die Geige am Freitag wieder da sein dürfte.\n\nAm meisten hat mich berührt, dass die Frau früher jeden Abend in der Küche gespielt hat, beim Abwasch. Seitdem denke ich an die Geige meiner Oma. Wo ist die eigentlich?\n\nRuf mich an, ja?\nDeine Vera"
+ }
+}

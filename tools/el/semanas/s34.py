@@ -28,6 +28,7 @@ WEEK = {
             {"h": "Neutros en -ος y en -μα, femeninos en -η: el acento que se mueve", "blocks": [0, 1, 2]},
             {"h": "Masculinos en -έας y en -ής, femeninos en -ος", "blocks": [3, 4]},
             {"h": "Adjetivos cultos: ακριβής y βαθύς", "blocks": [5, 6, 7]},
+            {"h": "Palabras griegas que ya usás", "blocks": [8]},
         ],
         "blocks": [
             {
@@ -307,6 +308,31 @@ WEEK = {
               }
              ]
             },
+            {
+                "h": "Palabras griegas que ya usás, y allá son otra cosa",
+                "r": "El castellano y el inglés están llenos de palabras griegas, y casi siempre ayudan: *η δημοκρατία, το πρόβλημα*. Pero algunas cambiaron de sentido en el viaje.",
+                "table": {"head": ["Griego", "Es", "Te hace pensar en", "Eso se dice"], "rows": [
+                    ["η εμπάθεια", "el rencor", "empatía", "η ενσυναίσθηση"],
+                    ["ο ιδιώτης", "el particular", "idiota", "ο ηλίθιος"],
+                    ["η απολογία", "la defensa del acusado", "apology (disculpa)", "η συγγνώμη"],
+                    ["το γυμνάσιο", "la secundaria", "gimnasio", "το γυμναστήριο"],
+                    ["το περιοδικό", "la revista", "periódico", "η εφημερίδα"],
+                    ["η αγωνία", "la angustia, el suspenso", "agonía", "το ψυχορράγημα"],
+                ]},
+                "ex": [
+                    ["Μιλάει γι' αυτόν με *εμπάθεια*.", "Habla de él con rencor."],
+                    ["Το σπίτι ανήκει σε *ιδιώτη*.", "La casa es de un particular."],
+                    ["Ο γιος μου πάει στο *γυμνάσιο*.", "Mi hijo va a la secundaria."],
+                    ["Περιμέναμε τα αποτελέσματα με *αγωνία*.", "Esperábamos los resultados con angustia."],
+                ],
+                "tip": "*Ιδιώτης* viene de *ίδιος*, «propio»: el que se ocupaba de lo suyo y no de la ciudad. Para los atenienses eso no era un elogio, y de ahí salió nuestro insulto.",
+                "q": [
+                    q("*Ο γιατρός είναι ιδιώτης* quiere decir que…", "atiende en forma privada", ["atiende en forma privada", "no sabe nada", "es de otro país"],
+                      why="*Ιδιώτης* es un particular, alguien que no trabaja para el Estado."),
+                    q("«Compré una revista» es…", "Αγόρασα ένα περιοδικό.", ["Αγόρασα ένα περιοδικό.", "Αγόρασα μια εφημερίδα.", "Αγόρασα ένα βιβλίο."],
+                      why="*Το περιοδικό* sale cada tanto: es la revista. El diario, de todos los días, es *η εφημερίδα*: ahí está *ημέρα*, «día»."),
+                ],
+            },
         ],
     },
     "vocab": [
@@ -413,6 +439,11 @@ WEEK = {
         bl(7, cz(2, "Completá.", "Οι μαθητές δεν είναι ___, διαβάζουν πολύ. (τεμπέλης)", "τεμπέληδες", note="Ellos → *τεμπέλ**ηδες***.")),
         bl(7, cz(2, "Completá.", "Φοράει μια ___ φούστα. (καφετής)", "καφετιά", note="*Η φούστα* es femenina → *-ιά*.")),
         bl(7, fx(2, "Η Μαρία είναι λίγο τεμπέλης.", "τεμπέλης", "τεμπέλα", "genero", "Es ella: *τεμπέλα*.")),
+        # palabras griegas que ya usás (4.8)
+        bl(8, ch(3, "¿Qué quiere decir?", "Ο δικαστής άκουσε την απολογία.", "la defensa del acusado", ["la defensa del acusado", "el pedido de disculpas", "el elogio"], "Delante de un juez: lo que dice el acusado para defenderse. La disculpa es *η συγγνώμη*.")),
+        bl(8, ch(3, "¿Qué quiere decir?", "Μιλάει για όλους με εμπάθεια.", "con rencor", ["con rencor", "con comprensión", "con indiferencia"], "Al revés que nuestra «empatía»: es mala voluntad.")),
+        bl(8, ch(3, "Elegí la palabra que va. (el gimnasio)", "Κάθε πρωί πάω στο ___ και τρέχω.", "γυμναστήριο", ["γυμναστήριο", "γυμνάσιο", "σχολείο"], "Donde se hace ejercicio: *το γυμναστήριο*. *Το γυμνάσιο* es la secundaria.")),
+        bl(8, ch(3, "Elegí la palabra que va.", "Διαβάζω την ___ κάθε μέρα. (el diario)", "εφημερίδα", ["εφημερίδα", "ταινία", "ιστορία"], "De todos los días: *η εφημερίδα*, con *ημέρα* adentro. *Το περιοδικό* es la revista.")),
     ],
     "lecturas": [
         {

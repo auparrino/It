@@ -154,7 +154,7 @@ WEEK = {
             },
             {
                 "h": "¿A qué hora? – στις",
-                "r": "«¿A qué hora?» es *Τι ώρα;* y «¿cuándo?» es *Πότε;* Para contestar «a las…» se usa **στις** + la hora: *στις πέντε*, *στις οκτώ και μισή*. Hay una sola excepción: «a la una» es *στη μία*.",
+                "r": "«A las cinco» es *στις πέντε*, y «a la una», *στη μία*. Para preguntar, *τι ώρα;*, ¿a qué hora?, o *πότε;*, ¿cuándo?",
                 "ex": [
                     ["Τι ώρα πάμε στο λιμάνι; – *Στις επτά*.", "¿A qué hora vamos al puerto? – A las siete."],
                     ["Το μάθημα είναι *στις έξι και μισή*.", "La clase es a las seis y media."],
@@ -162,7 +162,7 @@ WEEK = {
                     ["Πότε έχεις μάθημα; – *Στις δέκα παρά τέταρτο*.", "¿Cuándo tenés clase? – A las diez menos cuarto."],
                     ["Έχω *ραντεβού* στις τρεις.", "Tengo una cita a las tres."],
                 ],
-                "warn": "*στις* es «a las», no «son las». *Είναι πέντε* = son las cinco; *στις πέντε* = a las cinco. Y con la una, *στη μία*, nunca «στις μία».",
+                "warn": "*Είναι πέντε* es «son las cinco», y *στις πέντε*, «a las cinco». La primera dice la hora; la segunda, cuándo pasa algo.",
                 "tip": "*στις* es de la familia de *στον, στην, στο*: es *σε* + el artículo femenino en plural (las horas son varias; la una, una sola). El plural llega en la semana 8 y ese artículo, *τις*, en la 9; por ahora, aprendelo pegado a la hora.",
                 "more": [
                     "*το ραντεβού* es la cita o el turno: con un amigo, con el médico, en el banco. Es neutro y no cambia nunca: *Έχω ραντεβού στις πέντε*.",
@@ -177,7 +177,8 @@ WEEK = {
             },
             {
                 "h": "Las partes del día, hoy y mañana",
-                "r": "*το πρωί* (la mañana), *το μεσημέρι* (el mediodía), *το απόγευμα* (la tarde) y *το βράδυ* (la noche, hasta irse a dormir) son los cuatro **neutros**. Para decir «a la mañana» o «a la noche» van así nomás, **sin preposición**: *Το πρωί πίνω καφέ*. Con la hora, van atrás: *στις οκτώ το πρωί*.",
+                "r": "«A la mañana» es *το πρωί*, «al mediodía», *το μεσημέρι*, «a la tarde», *το απόγευμα*, «a la noche», *το βράδυ*. Van así, sin nada adelante: *το πρωί πίνω καφέ*, a la mañana tomo café.",
+                "p": ["Con una hora van atrás: *στις οκτώ το πρωί*, a las ocho de la mañana."],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["το πρωί", "la mañana; a la mañana", "Το πρωί δουλεύω."],
                     ["το μεσημέρι", "el mediodía; al mediodía", "Το μεσημέρι τρώμε στην ταβέρνα."],
@@ -206,7 +207,8 @@ WEEK = {
             },
             {
                 "h": "Los días de la semana",
-                "r": "Los días se escriben con **mayúscula**. Seis son femeninos y uno es neutro: *το Σάββατο*. Para decir **cuándo** («el lunes voy…»), el día va en **acusativo y sin preposición**: *τη Δευτέρα, την Τρίτη, το Σάββατο*. Para decir qué día es, sin artículo: *Σήμερα είναι Δευτέρα*.",
+                "r": "«El lunes voy» es *τη Δευτέρα πάω*: el día con *τη* o *την*, sin nada más. El sábado, que es neutro, va con *το*: *το Σάββατο*.",
+                "p": ["Para decir qué día es hoy, sin artículo: *σήμερα είναι Δευτέρα*. Se escriben siempre con mayúscula."],
                 "table": {"head": ["Día", "Griego", "«El…» (cuándo)"], "rows": [
                     ["lunes", "η Δευτέρα", "τη Δευτέρα"],
                     ["martes", "η Τρίτη", "την Τρίτη"],
@@ -223,7 +225,7 @@ WEEK = {
                     ["*Το Σάββατο* δεν δουλεύω.", "El sábado no trabajo."],
                     ["*Τι μέρα* είναι σήμερα;", "¿Qué día es hoy?"],
                 ],
-                "warn": "No es «στην Τρίτη» ni «η Τρίτη πάω»: para decir cuándo, el acusativo solo, *την Τρίτη*. Y la cuenta empieza en el domingo: por eso el lunes es «el segundo» y no «el primero».",
+                "warn": "No uses *στην*, aunque te suene a «en el lunes». Los días no lo llevan.",
                 "tip": "Cuatro días son números: *Δευτέρα* (segunda), *Τρίτη* (tercera), *Τετάρτη* (cuarta), *Πέμπτη* (quinta). *Παρασκευή* es «preparación» (del sábado) y *Κυριακή*, «el día del Señor».",
                 "more": ["*η εβδομάδα* (la semana) tiene adentro el siete, igual que *εβδομήντα* (70). «Esta semana» se dice *αυτή την εβδομάδα*, también en acusativo y sin preposición."],
                 "q": [
