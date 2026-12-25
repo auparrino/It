@@ -223,11 +223,12 @@
     vf.forEach(function (y) {
       var x = y[0], i = y[1];
       var a = (VF.hasOwnProperty(String(x[1]).toLowerCase()) && VF[String(x[1]).toLowerCase()]) || x[1];
+      var dice = x[2] || ((root.CITAS_VF || {})[ep.id] || {})[i] || "";      // where the text says so
       out.push({ id: "lettura:" + ep.id + ":vf" + i, src: "lettura", ep: ep.id, type: "choice",
                  prompt: VF_CFG.prompt || "¿Verdadero, falso o no se dice?", stem: x[0], options: VF_OPTIONS.slice(),
                  answer: a, accept: [a], withText: true,
-                 // x[2], in a false one: the piece of the text that says otherwise
-                 note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : x[2] ? "El texto dice: «" + x[2] + "»." : "" });
+                 // the piece of the text that says so, or that says otherwise (x[2], in a false one)
+                 note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : dice ? "El texto dice: «" + dice + "»." : "" });
     });
     out.push({ id: "caccia:" + ep.id, src: "lettura", ep: ep.id, type: "hunt",
                // (without naming the forms: ep.grammar lists some of the ones to find)

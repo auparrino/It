@@ -49,7 +49,8 @@
       '<div class="cr-q"><span>1. ¿' + L(x.antes) + " pide <i lang=\"" + esc(H.tts()) + '">a</i>?</span>' + sino("p", S.p, x.pide, true) + "</div>" +
       '<div class="cr-q' + (S.p == null ? " wait" : "") + '"><span>2. ¿' + L(x.despues) + " lleva artículo <i lang=\"" + esc(H.tts()) + '">' + pl + "</i>?</span>" + sino("l", S.l, x.lleva, S.p != null) + "</div>" +
       (fin ? '<p class="fus-r"><b class="pz' + (x.pide ? "" : " cr-x") + '">a</b><i>+</i><b class="pz' + (x.lleva ? "" : " cr-x") + '">' + pl + '</b><i>=</i><b class="pz un">' + esc(x.w) + "</b></p>" +
-        '<div class="call' + (good ? "" : " warn") + '" aria-live="polite"><p>' + H.mk(x.why) + '</p></div><button class="btn wide" id="crnext">Seguir</button>' : "") + "</div>";
+        '<div class="call' + (good ? "" : " warn") + '" aria-live="polite"><p>' + H.mk(x.why) + '</p></div>' + (good || !root.Explicame ? "" : root.Explicame.boton({ id: "cr:" + x.s, prompt: "La crase: decidir si va a, à, as o às", stem: x.s + " (" + x.es + ")", options: ["a", "à", "as", "às"], answer: x.w,
+          given: (S.p && S.l ? (pl === "as" ? "às" : "à") : S.l ? pl : "a") + " (dijo que «" + x.antes + "» " + (S.p ? "" : "no ") + "pide a, y que «" + x.despues + "» " + (S.l ? "" : "no ") + "lleva artículo)", note: x.why })) + '<button class="btn wide" id="crnext">Seguir</button>' : "") + "</div>";
   }
   function wire(screen) {
     if (screen !== "crase") return;

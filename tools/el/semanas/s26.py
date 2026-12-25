@@ -121,7 +121,7 @@ WEEK = {
                       why="A uno solo, de vos: *Έλα*; *Ελάτε* es para varios o para usted."),
                     q("«No digas nada» es…", "Μην πεις τίποτα.", ["Μην πεις τίποτα.", "Δεν πες τίποτα.", "Μην πες τίποτα."],
                       why="Para prohibir va *μην* y la forma de *να*, *πεις*; *πες* es la orden."),
-                    q("¿Dónde va el pronombre en «decime»?", "detrás: *πες μου*", ["detrás: *πες μου*", "delante: *μου πες*", "no lleva pronombre"],
+                    q("¿Dónde va el pronombre en «decime»?", "detrás: πες μου", ["detrás: πες μου", "delante: μου πες", "no lleva pronombre"],
                       why="En la orden va detrás del verbo: *πες μου*, como «decime»."),
                 ],
             },

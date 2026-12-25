@@ -88,7 +88,7 @@ const NEEDS_DAYS = { scene: 1 };
     async function finishScreen(screen, W) {
       if (screen === "lettura") {
         // the first time it is read choosing: every place, and on to the questions; or whole
-        for (let k = 0; k < 12 && (await page.$(".el-h.now button")); k++) { await click(".el-h.now button"); await page.waitForTimeout(30); }
+        for (let k = 0; k < 24 && (await page.$(".el-h.now button, #elsig")); k++) { await click("#elsig") || await click(".el-h.now button"); await page.waitForTimeout(30); }
         if (await click("#elfin") || await click("#lquiz")) { await page.waitForTimeout(60); await playOut(); return true; } return false; }
       if (screen === "dictogloss") {
         await click("#dgwrite"); await page.waitForTimeout(60);

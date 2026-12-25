@@ -14,6 +14,8 @@
 (function (root) {
   "use strict";
   root.ESCRITOS_DATA = {
+    // «se»: only the one of a condition (at the start, after a comma or a conjunction), not «ele se chama»
+    antes: { se: /^$|[,;:—(]$|^(que|e|mas|só|mesmo|como|não|saber|sabe|sei|perguntou|ver)$/i },
     conn: ["e", "mas", "porque", "quando", "depois", "então", "também", "porém", "ou", "se", "enquanto",
            "portanto", "embora", "contudo", "entretanto", "aliás", "pois", "assim", "afinal", "inclusive",
            "todavia", "nem", "antes", "logo"],

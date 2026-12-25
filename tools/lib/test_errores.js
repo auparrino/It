@@ -182,7 +182,7 @@ var CTX = {};
   ok((read("escritura_plus.js").match(/h\.recordFindings\(/g) || []).length >= 2, "Escritura plus (tres vueltas y reformulación) anota");
   ok(/\.fromDiag\(d, given, o\)/.test(app), "las respuestas cerradas pasan por el objeto común");
   ok(/r\.local\.concat\(Scrivi\.fromAI\(text, data, r\.local\)\)/.test(app) && !/r\.findings = \[\]; r\.hard = 0; runAI\(\)/.test(app), "Scrivi con clave suma la IA a lo local (no lo tira)");
-  ok(/id="aihint">🤖 Explicame/.test(app) && /id="aiexp">🤔 No lo entiendo/.test(app), "«Explicame» antes de la solución y «No lo entiendo» en la hoja final");
+  ok(/id="aihint">🤖 Explicame/.test(app) && /id="aiexp">' \+ \(q < 2 \? "🤖 Explicame este error" : "🤔 No lo entiendo"\)/.test(app), "«Explicame» antes de la solución y «No lo entiendo» en la hoja final");
   // «No lo entiendo»: on every sheet (right too), the AI reads what the app said and the theory, and explains it another way
   ok(/function explainAgainPrompt/.test(app) && /Lo que la app le mostró en pantalla/.test(app) && /La teoría de la app sobre esto/.test(app) &&
      /forma NUEVA: no repitas/.test(app), "«No lo entiendo»: el prompt lee la corrección y la teoría y pide otra explicación");

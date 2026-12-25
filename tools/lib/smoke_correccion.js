@@ -115,7 +115,7 @@ function aiAnswer(body) {
   if (!(await page.$("#claim"))) fail("la hoja de error no tiene «🙋 Mi respuesta es válida»");
   // la corrección llega breve: lo demás está en «Ver más»
   if (!(await page.$(".feedback.brief .fb-why"))) fail("la corrección breve no dice el porqué en una línea");
-  if (await page.isVisible("#aiexp")) fail("en la corrección breve, las herramientas van plegadas");
+  if (!(await page.isVisible("#aiexp"))) fail("en un error, «Explicame este error» va a la vista");
   await page.click("#fbmore");
   await page.click("#aiexp");
   await page.waitForSelector("#aiexpout .aiout", { timeout: 8000 }).catch(() => fail("«Explicame más» no llega"));

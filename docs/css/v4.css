@@ -230,7 +230,11 @@ ul.exs.fic .es { font-size: .92rem; } ul.exs.fic .es .it { font-size: inherit; c
 .el-ok { border: 0; background: color-mix(in srgb, var(--bien) 16%, transparent); color: var(--bien); font: inherit; font-weight: 700; border-radius: 8px; padding: 1px 7px; }
 .el-ok.mal { background: color-mix(in srgb, var(--mal) 13%, transparent); color: var(--tin); } .el-ok s { color: var(--mal); font-weight: 400; margin-right: 4px; }
 .el-why { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 5; margin-top: 14px; padding: 14px 18px; border-radius: 20px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil), 0 10px 30px rgba(10, 30, 60, .18); min-height: 56px; display: grid; gap: 10px; }
-.el-why p { margin: 0; line-height: 1.42; } .el-why .si b { color: var(--bien); } .el-why .no b { color: var(--mal); }
+.el-why p, .el-una p { margin: 0; line-height: 1.42; } .el-why .si b, .el-dif b, .el-fr b { color: var(--bien); }
+/* a mistake: the sheet says it, and waits */
+.el-why.no { background: color-mix(in srgb, var(--mal) 9%, var(--hoja)); box-shadow: 0 0 0 2px var(--mal), 0 10px 30px rgba(10, 30, 60, .22); }
+.el-t { font-weight: 700; color: var(--mal); } .el-dif { font-size: 1.25rem; } .el-dif s { color: var(--mal); text-decoration-thickness: 2px; }
+.el-rep { margin-top: 14px; display: grid; gap: 16px; scroll-margin-top: 80px; } .el-rep h2 { margin: 0; } .el-una { display: grid; gap: 4px; padding-top: 14px; border-top: 1.5px solid var(--fil); }
 .w.co-un, .co-un { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .text .w.co-un:not([class*="co-m"]):not([class*="co-f"]):not([class*="co-n"]):not([class*="co-pl"]):not([class*="co-ter"]):not([class*="co-dur"]) { font-weight: inherit; }
 .co-k-nom { color: #0f7a6e; } .co-k-ak { color: #b3541e; } .co-k-dat { color: #7b3f9e; } .co-k-gen { color: #7a5200; }
@@ -499,3 +503,10 @@ table.gram .say { border: 0; background: none; padding: 6px 4px; color: var(--gr
 ol.rondas li:has(> .ronda-ir) { position: relative; } .ronda-ir { font: inherit; color: var(--prim); background: none; border: 0; padding: 0; cursor: pointer; } .ronda-ir::after { content: ""; position: absolute; inset: 0; }
 /* encontrá el error: cada palabra se ve como algo que se toca */
 .text.hunt.fixerr { line-height: 2.5; } .text.hunt.fixerr .w { padding: 6px 9px; margin: 0 1px; border-radius: 10px; box-shadow: inset 0 0 0 1.5px var(--fil); background: color-mix(in srgb, var(--prim) 5%, transparent); }
+/* «🤖 Explicame este error» (explicame.js), and where a text says it */
+.exia { margin-top: 10px; } .exia-o:empty { display: none; } .exia-o { margin-top: 8px; } .exia-b { white-space: normal; }
+.exia-k input { width: 100%; margin: 6px 0 10px; min-height: 46px; } .exia-k p { margin: 0 0 8px; }
+.el-why .exia { margin-top: 0; } .el-why { max-height: 62vh; overflow-y: auto; }
+.pu-ev { margin: 10px 0 0; line-height: 1.45; }
+.trf { display: grid; gap: 2px; text-align: left; } .trf-1 { padding: 10px 0; border-top: 1.5px solid var(--fil); } .trf-1.si { color: var(--gri); } .trf-1 p { margin: 5px 0 0; }
+.esc-rep .falta { color: var(--mal); }

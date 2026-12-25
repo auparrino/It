@@ -54,7 +54,7 @@ WEEK = {
                       why="Describe al libro: *που*; *ότι* va después de decir, saber o creer."),
                     q("¿Cuál pregunta «¿dónde?»?", "πού, con acento", ["πού, con acento", "που, sin acento", "las dos"],
                       why="El acento es lo que pregunta: *Πού μένεις;* Sin acento, *που* es «que»."),
-                    q("«Las amigas que viven acá»: ¿cómo cambia *που* en plural?", "no cambia", ["no cambia", "pasa a *πού*, con acento", "pasa a *ποιες*"],
+                    q("«Las amigas que viven acá»: ¿cómo cambia *που* en plural?", "no cambia", ["no cambia", "pasa a πού, con acento", "pasa a ποιες"],
                       why="*Που* es fijo: ni género ni número. *Ποιες* pregunta «¿cuáles?»."),
                 ],
             },

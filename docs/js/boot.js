@@ -89,7 +89,7 @@
     { lang: "desglose_data.js" },
     { core: "voci.js" }, { core: "rivales.js" }, { core: "drills.js" }, { core: "rondas.js" }, { core: "desglose.js" },
     { core: "referencia.js" },
-    { core: "reglas.js" }, { core: "cual.js" }, { core: "unamas.js" }, { core: "estacion.js" }, { core: "esencial.js" }, { core: "puedo.js" },
+    { core: "reglas.js" }, { core: "cual.js" }, { core: "explicame.js" }, { core: "porque_hueco.js" }, { core: "unamas.js" }, { core: "estacion.js" }, { core: "esencial.js" }, { core: "puedo.js" },
     { lang: "biblioteca_data.js" }, { core: "biblioteca.js" },
     { shared: "tres_lenguas_data.js" }, { core: "tres_lenguas.js" },
     { lang: "radio_data.js" }, { core: "radio.js" },

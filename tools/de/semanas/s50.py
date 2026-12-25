@@ -244,7 +244,7 @@ WEEK = {
         ch(0, "Elegí la palabra.", "Die Zahl der Unfälle hat sich halbiert. ___ zeigt, dass die Maßnahmen wirken.", "Dies", ["Dies", "Dieser", "Welches"], "*Dies* retoma la afirmación entera."),
         cz(0, "Escribí el pronombre (lo cual).", "Er kam zwei Stunden zu spät, ___ mich sehr geärgert hat.", "was", note="«lo cual» = *was*, nunca *das*."),
         cz(0, "Escribí el pronombre (con lo cual, causa).", "Die Firma hat 200 Stellen gestrichen, ___ die Arbeitslosigkeit in der Region stieg.", "wodurch", ["wodurch", "weshalb", "weswegen"], "*wodurch* (o *weshalb*): la segunda parte es consecuencia de la primera."),
-        cz(0, "Escribí el adjetivo.", "Eines ist ___: So kann es nicht weitergehen.", "klar", ["klar", "sicher", "gewiss"], "*Eines ist klar:* anuncia lo que viene."),
+        cz(0, "Escribí el adjetivo.", "Eines ist ___: So kann es nicht weitergehen.", "klar", ["klar", "sicher", "gewiss"], "Después de *ist*, el adjetivo va sin terminación: *klar*. *Eines ist klar:* anuncia lo que viene."),
         cz(0, "Escribí el da-compuesto.", "Ich möchte ___ hinweisen, dass die Frist morgen endet.", "darauf", note="*hinweisen auf* → *darauf hinweisen, dass*."),
         cz(0, "Escribí el da-compuesto (con eso).", "Die Regierung hat das Gesetz verabschiedet. ___ ist die Debatte vorerst beendet.", "Damit", note="*Damit* retoma lo anterior y ocupa la posición 1: verbo segundo."),
         ty(0, "Uní las dos oraciones con *was*.", "Er hat sich entschuldigt. Das hat mich überrascht.", "Er hat sich entschuldigt, was mich überrascht hat.", V("Er hat sich entschuldigt, was mich überrascht hat.", "Er hat sich entschuldigt, was mich überraschte."), "*was* retoma toda la oración; verbo al final."),

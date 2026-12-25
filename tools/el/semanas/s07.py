@@ -260,7 +260,7 @@ WEEK = {
                       why="En estos verbos *εσύ* es *-άς*: *μιλάς*; *μιλάει* es «él habla»."),
                     q("Completá: *Εμείς ___ ισπανικά.*", "μιλάμε", ["μιλάμε", "μιλάτε", "μιλάνε"],
                       why="*εμείς* es *-άμε*: *μιλάμε*; *μιλάνε* es «hablan»."),
-                    q("¿Dónde va el acento en estos verbos?", "siempre en la *ά* de la terminación", ["siempre en la *ά* de la terminación", "en la primera sílaba", "cambia según la persona"],
+                    q("¿Dónde va el acento en estos verbos?", "siempre en la ά de la terminación", ["siempre en la ά de la terminación", "en la primera sílaba", "cambia según la persona"],
                       why="La *ά* lo lleva en todas las personas: *μιλάω, μιλάς, μιλάει, μιλάμε*."),
                 ],
             },

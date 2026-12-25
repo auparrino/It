@@ -1563,7 +1563,7 @@ WEEKS.append({
         ["kosten", "costar", "Was kostet das?"],
         ["teuer", "caro", "Das ist teuer!"],
         ["billig", "barato", "Die Bananen sind billig."],
-        ["geboren", "nacido: *Ich bin … geboren* = nací", "Ich bin 1990 geboren."],
+        ["geboren", "nacido: Ich bin … geboren = nací", "Ich bin 1990 geboren."],
     ],
     "items": [
         # parte 0 — números

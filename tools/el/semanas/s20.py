@@ -56,7 +56,7 @@ WEEK = {
                 "q": [
                     q("¿Qué significa *έγραφα*?", "escribía", ["escribía", "escribí", "voy a escribir"],
                       why="La φ del presente más *-α*: escribía. «Escribí» es *έγραψα*, con ψ."),
-                    q("¿De qué tema sale el imperfecto?", "del tema del presente", ["del tema del presente", "del tema de *θα*", "de un tema nuevo"],
+                    q("¿De qué tema sale el imperfecto?", "del tema del presente", ["del tema del presente", "del tema de θα", "de un tema nuevo"],
                       why="*Γράφω* da *έγραφα*: el mismo tema, otro final. El de *θα* da el aoristo, *έγραψα*."),
                     q("«Jugábamos» es…", "παίζαμε", ["παίζαμε", "έπαιζαν", "παίξαμε"],
                       why="*παίζαμε* sale del presente, *παίζ-*; *παίξαμε* es «jugamos», una vez."),
@@ -169,7 +169,7 @@ WEEK = {
                 "tip": "*παλιός* (viejo, de antes) es el «paleo-» de «paleolítico»; *αρχαίος* (antiguo, de la Antigüedad) es el de «arqueología». Una casa es *παλιό σπίτι*; el Partenón es *αρχαίος ναός*. Y *το ζώο* (animal) está en «zoológico».",
                 "more": ["La semana que viene se ven los dos pasados juntos en la misma oración («leía cuando sonó el teléfono»). Por ahora: lo de siempre, imperfecto; lo de una vez, aoristo."],
                 "q": [
-                    q("«Todos los domingos comíamos en lo de mi abuela»: ¿qué pasado va?", "imperfecto: *τρώγαμε*", ["imperfecto: *τρώγαμε*", "aoristo: *φάγαμε*", "cualquiera de los dos"],
+                    q("«Todos los domingos comíamos en lo de mi abuela»: ¿qué pasado va?", "imperfecto: τρώγαμε", ["imperfecto: τρώγαμε", "aoristo: φάγαμε", "cualquiera de los dos"],
                       why="Se repetía: imperfecto. *Φάγαμε* sería un domingo solo. El castellano hace lo mismo: comíamos."),
                     q("«Ayer fui al museo» es…", "Χθες πήγα στο μουσείο.", ["Χθες πήγα στο μουσείο.", "Χθες πήγαινα στο μουσείο.", "Χθες πάω στο μουσείο."],
                       why="Ayer, una vez, y se terminó: aoristo, *πήγα*. *Πήγαινα* sería «iba»."),

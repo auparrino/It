@@ -199,21 +199,21 @@ ty(17, T_SEG, "Una señora mayor te agradece que le abriste la puerta. Contestal
    "y *signora* al final lo hace más amable.")
 
 # --- 18: mica ---------------------------------------------------------------
-ty(18, T_SEG, "Pasalo al italiano con *mica*: ¡No es nada fácil, eh!",
+ty(18, T_SEG, "Pasalo al italiano con «mica»: ¡No es nada fácil, eh!",
    ["Non è mica facile, eh!", "Non è mica facile!", "Mica è facile, eh!", "Mica è facile!"],
    "*mica* refuerza el *non* al hablar: *non è mica facile* (para nada). Va después del verbo, donde iría "
    "*niente* o *affatto*. Al principio de la frase va sin *non*.")
-ty(18, T_SEG, "Probás la comida de tu amigo y te sorprende. Decí con *mica*: ¡Nada mal!",
+ty(18, T_SEG, "Probás la comida de tu amigo y te sorprende. Decí con «mica»: ¡Nada mal!",
    ["Mica male!", "Non è mica male!", "Mica male, eh!"],
    "*Mica male!* es el «¡nada mal!» de todos los días. Al principio, *mica* va solo; con el verbo, "
    "vuelve el *non*: *non è mica male*.")
 
 # --- 28: mica ---------------------------------------------------------------
-ty(28, T_SEG, "Preguntale a un compañero, con *mica*: ¿No tendrás una lapicera, por casualidad?",
+ty(28, T_SEG, "Preguntale a un compañero, con «mica»: ¿No tendrás una lapicera, por casualidad?",
    ["Non hai mica una penna?", "Non avresti mica una penna?", "Hai mica una penna?"],
    "En una pregunta negativa *mica* suaviza el pedido: «¿no tendrás…, por casualidad?». "
    "Va entre el verbo y lo que pedís: *non hai mica una penna?*")
-ty(28, T_SEG, "Te tratan como si no entendieras nada. Contestá con *mica*: ¡No soy ningún tonto, eh!",
+ty(28, T_SEG, "Te tratan como si no entendieras nada. Contestá con «mica»: ¡No soy ningún tonto, eh!",
    ["Non sono mica stupido, eh!", "Non sono mica stupido!", "Non sono mica stupida, eh!",
     "Non sono mica stupida!", "Mica sono stupido!", "Mica sono stupida!", "Non sono mica scemo!",
     "Non sono mica scema!"],
@@ -225,7 +225,7 @@ ty(30, T_SEG, "Te preguntan si te ganaste la lotería. Contestá: ¡Ojalá!",
    ["Magari!", "Magari fosse vero!"],
    "*Magari!* solo es «¡ojalá!»: deseo de algo que no pasó. Si sigue un verbo, va en congiuntivo imperfetto: "
    "*magari fosse vero!*")
-ty(30, T_SEG, "Pasalo al italiano con *magari*: ¡Ojalá tuviera más tiempo!",
+ty(30, T_SEG, "Pasalo al italiano con «magari»: ¡Ojalá tuviera más tiempo!",
    ["Magari avessi più tempo!"],
    "*magari* + congiuntivo imperfetto: un deseo que hoy no se cumple. "
    "✗ «magari ho più tempo» sería «capaz que tengo más tiempo», otra cosa.")
@@ -236,11 +236,11 @@ ty(30, T_SEG, "Te invitan al cine y no podés. Rechazá sin cerrar la puerta: Lo
    "Acá *magari* es «quizás», no «ojalá».")
 
 # --- 39: magari -------------------------------------------------------------
-ty(39, T_SEG, "Pasalo al italiano con *magari*: Capaz que mañana llueve.",
+ty(39, T_SEG, "Pasalo al italiano con «magari»: Capaz que mañana llueve.",
    ["Magari domani piove.", "Magari domani pioverà.", "Magari piove domani.", "Domani magari piove."],
    "*magari* + indicativo es «a lo mejor, capaz que»: *magari domani piove*. Con congiuntivo imperfetto "
    "sería un deseo (*magari piovesse*, ¡ojalá lloviera!).")
-ty(39, T_SEG, "Pasalo al italiano con *magari*: ¡Ojalá lo hubiera sabido antes!",
+ty(39, T_SEG, "Pasalo al italiano con «magari»: ¡Ojalá lo hubiera sabido antes!",
    ["Magari l'avessi saputo prima!", "Magari lo avessi saputo prima!"],
    "Para el deseo sobre el pasado, *magari* + congiuntivo trapassato: *magari l'avessi saputo*. "
    "El *lo* suele apostrofarse ante *avessi*: *l'avessi*.")
