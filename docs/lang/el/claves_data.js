@@ -607,7 +607,7 @@
     { id: "te-deseo-que-no-se-dice", week: 38, b: { "38.5": "Καλή όρεξη" },
       clave: "Adelante hay un «te deseo» que no se dice. Por eso el mes va como lo que pedís en el bar: *θέλω ένα**ν** καφέ*, *καλ**ό** μήν**α**!*" },
     { id: "alegria-o-pena", week: 38, b: { "38.7": "Συγχαρητήρια" }, d: ["sygcharsyllyp"], pide: "¿Es una alegría, o es una pena?",
-      g: [["συγχαρητήρια", "una alegría: felicitaciones", "lo-atrae"], ["συλλυπητήρια", "una pena: el pésame", "da-pena"]],
+      g: [["συγχαρητήρια", "una alegría: felicitaciones", "alegria"], ["συλλυπητήρια", "una pena: el pésame", "da-pena"]],
       clave: "Mirá el medio de la palabra: *συγ**χαρ**ητήρια* tiene *χαρά*, alegría; *συλ**λυπ**ητήρια* tiene *λύπη*, pena." },
     { id: "interesante", week: 40, b: { "40.5": "Ο ισχύων" },
       clave: "Es nuestro «-nte»: *ενδιαφέρ**ων***, interesa**nte**; *το παρ**όν***, el prese**nte**. La «nt» aparece en cuanto decís «del»: *του παρό**ντ**ος*." },
