@@ -72,7 +72,7 @@ WEEK = {
                     ["Ο Βενιζέλος *δεν* ήταν *μόνο* πολιτικός *αλλά και* δικηγόρος.", "Venizelos no solo era político sino también abogado."],
                     ["Το σχέδιο *όχι μόνο* είναι ακριβό *αλλά και* δεν θα λύσει το πρόβλημα.", "El plan no solo es caro sino que además no va a resolver el problema."],
                 ],
-                "warn": "No te olvides del *και*. Sin él dice otra cosa: «no los jóvenes, sino los grandes».",
+                "warn": "No te olvides del *και*. Sin él la frase queda a medio decir.",
                 "q": [
                     q("«No solo él sino también ella» es…", "Όχι μόνο αυτός αλλά και αυτή.", ["Όχι μόνο αυτός αλλά και αυτή.", "Όχι μόνο αυτός αλλά αυτή.", "Όχι μόνο αυτός και αυτή."],
                       why="La segunda mitad lleva las dos palabras, *αλλά και*: «sino también»."),

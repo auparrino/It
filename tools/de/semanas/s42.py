@@ -36,7 +36,7 @@ WEEK = {
             {
                 "h": "während y wohingegen: contraste con verbo al final",
                 "r": "*Während* también es «mientras que», para comparar dos cosas: ***während** er **spart**, gibt sie viel aus*, mientras que él ahorra, ella gasta mucho. El verbo va al final.",
-                "p": ["*Wohingegen* es lo mismo, más formal, y va siempre en la segunda parte: *er spricht gern, **wohingegen** sie lieber **zuhört***."],
+                "p": ["*Wohingegen* es lo mismo, más formal, y va casi siempre en la segunda parte: *er spricht gern, **wohingegen** sie lieber **zuhört***."],
                 "table": {"head": ["Conector", "Tipo", "Ejemplo"], "rows": [
                     ["während", "subordinante: verbo al final", "…, während die Löhne kaum steigen."],
                     ["wohingegen", "subordinante: verbo al final (solo contraste, formal)", "…, wohingegen die Löhne kaum steigen."],
