@@ -66,6 +66,8 @@
     "duel:legetaianam": [42, "Λέγεται ότι, αναμένεται να: el «se dice» de la prensa"],
     "duel:treistria": [[43, "Χίλιοι, χίλιες, χίλια: el mil que concuerda"], [43, "Εκατομμύρια και δισεκατομμύρια: millones y mil millones"]],
     "duel:ofeileidik": [44, "Οφείλει να, δικαιούται να: el deber y el derecho"],
+    "duel:synantao": [25, "Qué dice cada uno y con qué se arma"],
+    "duel:otianplagios": [39, "Είπε ότι, ρώτησε αν, μας είπε να: lo que dijo otro"],
     "duel:sikosa": [19, "Σηκώθηκα: el -μαι se va y entra -θηκα"],
     "duel:akrivis": [34, "Ακριβής, ακριβές: adjetivos en -ής"],
     "duel:poiotita": [36, "Η ποιότητα: la «-dad» del castellano"],

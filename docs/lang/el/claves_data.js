@@ -269,7 +269,7 @@
       g: [["ξέρω ότι θέλεις", "sé que querés", "=sé **que** querés pan"], ["ξέρω ό,τι θέλεις", "sé todo lo que querés", "=sé **lo que** querés"]],
       clave: "La coma parte la palabra en dos, como en castellano: «que» es una sola, *ότι*; «**lo que**» son dos, *ό**,**τι*." },
 
-    { id: "cruzarse-quedar", week: 25, b: { "25.1": "Qué dice cada uno" }, pide: "¿Te lo cruzaste, o quedaron en verse?",
+    { id: "cruzarse-quedar", week: 25, b: { "25.1": "Qué dice cada uno" }, d: ["synantao"], pide: "¿Te lo cruzaste, o quedaron en verse?",
       g: [["συναντάω", "me lo cruzo", "=**me lo crucé** en la calle"], ["συναντιέμαι με", "quedamos en vernos", "=**quedamos** a las ocho"]],
       clave: "Para quedar hacen falta dos, y por eso aparece «**con**»: *συναντιέμαι **με** τον Νίκο*. Cruzártelo lo hacés vos solo, y él va directo: *συναντάω τον Νίκο*." },
     { id: "perdon-pena", week: 25, b: { "25.6": "El ánimo" }, pide: "¿Pedís perdón, o te da pena?",
@@ -664,6 +664,11 @@
       clave: "Mirá lo que sigue. Detrás de *ρώτησε* hay una pregunta: *αν, πού, τι*. Detrás de *ζήτησε*, una cosa o un *να*." },
     { id: "cuentan-o-esperan", week: 42, b: {}, d: ["legetaianam"], pide: "¿Cuentan cómo es, o esperan que pase?",
       g: [["λέγεται ότι", "cuentan cómo es", "=**se dice que** renunció"], ["αναμένεται να", "esperan que pase", "=**se espera que** llueva"]],
-      clave: "*Ότι* trae lo que alguien da por cierto, aunque sea un rumor. *Να* trae lo que todavía no pasó: se espera, se pide, se quiere." }
+      clave: "*Ότι* trae lo que alguien da por cierto, aunque sea un rumor. *Να* trae lo que todavía no pasó: se espera, se pide, se quiere." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "dijo-que-pregunto-si", week: 39, b: {}, d: ["otianplagios"], pide: "¿Contó algo, o preguntó algo?",
+      g: [["είπε ότι, εξήγησε ότι", "contó algo: que", "=dijo **que** viene"], ["ρώτησε αν, δεν ξέρω αν", "preguntó, o no se sabe: si", "=preguntó **si** viene"]],
+      clave: "Volvé a la frase original. Si tenía signo de pregunta, *αν*: «¿Quieren desayuno?», *ρώτησε **αν** θέλουμε πρωινό*. Si no, *ότι*. Es el mismo «si» que en castellano." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

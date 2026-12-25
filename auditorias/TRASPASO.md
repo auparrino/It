@@ -32,6 +32,7 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
   símbolos para evaluar»): dos evaluadores los miraron a ciegas. En la primera pasaron 41 de 100; lo abstracto pasó a un ejemplo en castellano con la palabra
   que decide marcada (`"=aunque **llueve**"`), se rehicieron los que son un lugar y se borraron unos 130. En la segunda pasaron 35 de 42, y los otros 7 se
   rehicieron o salieron. `check_claves.js` tiene la lista cerrada de los que se pueden usar y no deja mezclar dibujo y ejemplo.
+- **Seis duelos de intermedio y avanzado** (de 39, 40, 44 y 47; el 25 y 39) y pantallas que nadie había mirado: mapas con tarjetas vacías, mayúsculas griegas con tilde, asteriscos a la vista (`test_marcas.js`).
 - **Portugués sin preguntas regionales** («es al pedo, que sean de aprender portugués»): `tools/pt/regional.py` saca 46 ejercicios de la semana 46 y
   deja «Sotaque da semana» y esa lección solo para leer. El alemán de Austria y Suiza (semana 51) sigue con sus preguntas: no lo dijo de ése.
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).

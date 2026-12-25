@@ -177,7 +177,7 @@
     { id: "listacorta", week: 13, b: { "13.4": "Verbos que piden dativo" }, d: ["verbocaso"], pide: "¿Lo veo, lo busco, le pregunto? ¿O le doy, le gusta, lo ayudo?",
       g: [["den Mann, den Lehrer", "lo veo, lo llamo, le pregunto", "=lo **veo**, le **pregunto**"], ["dem Mann, dem Lehrer", "le doy, le contesto, lo ayudo", "=le **doy**, lo **ayudo**"]],
       clave: "Las cuatro que más engañan: *helfen* y *gratulieren* van con *de**m***, y nosotros decimos «**lo** ayudo, **lo** felicito»; *fragen* y *anrufen* van con *de**n***, y decimos «**le** pregunto, **le** hablo»." },
-    { id: "cortolargo", week: 13, b: { "47.0": "Dos objetos", "13.7": "Con pronombres" }, d: [], pide: "¿La cosa va dicha entera, o es un «lo», un «la»?",
+    { id: "cortolargo", week: 13, b: { "47.0": "Dos objetos", "13.7": "Con pronombres" }, d: ["esihmihmdas"], pide: "¿La cosa va dicha entera, o es un «lo», un «la»?",
       g: [["meiner Mutter ein Buch", "entera: primero la persona", "=le doy a mamá **un libro**"], ["es meiner Mutter, es ihr", "es «lo»: va primero", "=**lo** doy a mamá"]],
       clave: "Lo corto va antes que lo largo. Y entre dos cortos, al revés que «**se lo** doy»: primero la cosa, *ich gebe **es ihm***." },
     { id: "coladelcolega", week: 13, b: { "13.8": "der Kollege" }, d: ["kollegekollegen"], pide: "¿Es el que hace, o está en cualquier otro papel?",
@@ -484,7 +484,7 @@
       clave: "«A menos que **llueva**»: el castellano pone el modo raro en la lluvia. El alemán ya lo gastó en *sei*, y la lluvia va como todos los días: *es **sei** denn, es **regnet***." },
 
     // ------------------------------------------------------------ semana 44
-    { id: "cualquieraque", week: 44, b: { "44.8": "Wer …" }, d: [], pide: "¿«El que» es cualquiera, o uno que ya nombré?",
+    { id: "cualquieraque", week: 44, b: { "44.8": "Wer …" }, d: ["werder"], pide: "¿«El que» es cualquiera, o uno que ya nombré?",
       g: [["Wer zuletzt lacht, …", "cualquiera que…", "=**el que** ríe último…"], ["der Mann, der lacht", "ese que ya nombré", "=**ese hombre** que ríe"]],
       clave: "Este *wer* es el «**quien**» de los refranes: «**quien** mal anda, mal acaba». No viene detrás de nadie: arranca la frase." },
 
@@ -750,6 +750,14 @@
       clave: "Los puntos son globitos: lo que está en el aire. *Konnte*, pudo; *k**ö**nnte*, podría. Un *gestern* los pincha; un *vielleicht* o un *gern* los infla." },
     { id: "preguntaopedido", week: 46, b: {}, d: ["dennmal"], pide: "¿Es una pregunta, o es un pedido?",
       g: [["Was machst du denn?", "una pregunta", "=¿**y** qué hacés?"], ["Komm mal her!", "un pedido", "=vení **un cachito**"]],
-      clave: "*Denn* es la «**y**» de «¿**y** qué hacés?»; *mal*, el «un cachito» de «vení **un cachito**». Una vive en las preguntas; la otra, en los pedidos." }
+      clave: "*Denn* es la «**y**» de «¿**y** qué hacés?»; *mal*, el «un cachito» de «vení **un cachito**». Una vive en las preguntas; la otra, en los pedidos." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "meperdi", week: 39, b: {}, d: ["verlaufengelaufen"], pide: "¿Te salió mal, o lo hiciste y listo?",
+      g: [["ich habe mich verwählt, verlaufen", "salió mal: *sich* + *ver-*", "=marqué **mal** el número"], ["ich habe gewählt, bin gelaufen", "se hizo, y listo", "=**marqué** el número"]],
+      clave: "Hacen falta los dos juntos, el *sich* y el *ver-*. Es nuestro «**me** equivoqué» metido en el verbo: *ich habe **mich ver**schrieben*, **me** equivoqué al escribir." },
+    { id: "sepuedeconzu", week: 40, b: { "40.0": "Cinco maneras" }, d: ["laesstsichistzu"], pide: "¿El otro verbo va solo, o lleva un *zu*?",
+      g: [["lässt sich … reparieren", "el verbo va solo", "=**se deja** arreglar"], ["ist … zu reparieren", "el verbo lleva *zu*", "=es fácil **de** arreglar"]],
+      clave: "El *zu* es nuestro «**de**»: «es fácil **de** arreglar», *ist leicht **zu** reparieren*. «Se deja arreglar» no lleva nada, y *lässt sich reparieren* tampoco. A veces el *zu* va metido: *auf**zu**bewahren*." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

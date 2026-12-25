@@ -74,6 +74,10 @@
     "duel:darfmuss": [31, "Instrucciones, carteles y normas"],
     "duel:ausserdemtrotzdem": [42, "außerdem, zudem, darüber hinaus: sumar argumentos"],
     "duel:dennmal": [[18, "denn, mal, doch: hacer amable el alemán"], [46, "denn y eigentlich: preguntar con interés"], [46, "mal (y doch mal)"]],
+    "duel:verlaufengelaufen": [[12, "Los participios del viaje"], [39, "ver-, zer-, be-"]],
+    "duel:laesstsichistzu": [[40, "sich lassen + infinitivo"], [40, "sein + zu + infinitivo"]],
+    "duel:werder": [44, "Wer …, (der) …: el que…"],
+    "duel:esihmihmdas": [47, "Dos objetos: ¿quién va primero?"],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],
