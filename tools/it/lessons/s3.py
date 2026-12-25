@@ -4,10 +4,9 @@
 LESSONS = {
 
 27: {
-"intro": "Primero, un repaso rápido de los adverbios. Después, lo que "
-         "separa un B1 de un B2: decir qué tan seguro estás (*forse*, *può "
-         "darsi che*, *sarà*, *dovrebbe*) y opinar con *mica*, *appunto* o "
-         "*eppure*.",
+"intro": ("Empezás la tercera estación con las palabras que dicen cómo y cuánto: *lentamente*, "
+   "*volentieri*, *ormai*. Y con las que muestran qué tan seguro estás, *forse*, *può "
+   "darsi*, que son las que hacen que una charla suene natural."),
 "parts": [
  {"h": "Adverbios: repaso exprés", "blocks": [0, 1, 2, 3, 4, 5, 6], "match": r"\S"},
  {"h": "¿Qué tan seguro estás?", "blocks": [8, 9], "match": r"(?!)", "prefix": ["t4it27-27-e"]},
@@ -15,184 +14,221 @@ LESSONS = {
   "prefix": ["t4it27-27-j"]},
 ],
 "blocks": [
- {"h": "Formación en -mente",
-  "q": [{"prompt": "Completá: «Normalmente ceno a las ocho.»", "stem": "___ ceno alle otto.", "answer": "Normalmente", "options": ["Normalmente", "Normale", "Normalità"], "why": "Hace falta el adverbio, y *normale* pierde la *e* delante de *-mente*."}, {"prompt": "Completá: «Abrió la puerta lentamente.»", "stem": "Ha aperto la porta ___.", "answer": "lentamente", "options": ["lentamente", "lenta", "lentezza"], "why": "Decís cómo la abrió: adverbio, el femenino *lenta* + *-mente*."}],
-  "r": "Femenino singular del adjetivo + *-mente*: *lento → lentamente*. Si "
-       "termina en *-e*, se agrega directo: *veloce → velocemente*.",
+ {"h": "Lentamente, facilmente",
+  "q": [{"prompt": "Completá: «Normalmente ceno a las ocho.»",
+    "stem": "___ ceno alle otto.",
+    "answer": "Normalmente",
+    "options": ["Normalmente", "Normale", "Normalità"],
+    "why": "Hace falta el adverbio, y *normale* pierde la *e* delante de *-mente*."},
+   {"prompt": "Completá: «Abrió la puerta lentamente.»",
+    "stem": "Ha aperto la porta ___.",
+    "answer": "lentamente",
+    "options": ["lentamente", "lenta", "lentezza"],
+    "why": "Decís cómo la abrió: adverbio, el femenino *lenta* + *-mente*."}],
+  "r": ("Nuestro «-mente» es igual, y se agrega al femenino: *lenta*, *lentamente*. Si la palabra"
+   " termina en *-e*, se pega directo: *veloce*, *velocemente*."),
+  "p": [("Las que terminan en *-le* o *-re* pierden esa *e*: *facile*, *facilmente*; *regolare*, "
+    "*regolarmente*.")],
   "ex": [["Guida *lentamente*, per favore.", "Manejá despacio, por favor."],
-         ["È un film *veramente* bello.", "Es una película realmente linda."],
-         ["L'ho trovato *facilmente*.", "Lo encontré fácilmente."],
-         ["Te lo spiego *semplicemente*.", "Te lo explico de forma simple."]],
-  "warn": "Vocal + *-le* o *-re* pierde la *e*: *facile → facilmente*, "
-          "*normale → normalmente*, *regolare → regolarmente*. «facilemente» "
-          "es falta segura.",
-  "more": ["Excepciones que se usan mucho: *leggero → leggermente* "
-           "(apenas, un poco: *è leggermente corto*, es un poco corto), "
-           "*violento → violentemente* y *altro → altrimenti* (si no, de otro "
-           "modo: *sbrigati, altrimenti perdiamo il treno*). Aplicar la regla "
-           "sin pensar da «leggeramente» y «violentamente»."]},
+   ["È un film *veramente* bello.", "Es una película realmente linda."],
+   ["L'ho trovato *facilmente*.", "Lo encontré fácilmente."],
+   ["Te lo spiego *semplicemente*.", "Te lo explico de forma simple."]],
+  "more": [("Excepciones que se usan mucho: *leggero → leggermente* (apenas, un poco: *è leggermente "
+    "corto*, es un poco corto), *violento → violentemente* y *altro → altrimenti* (si no, de "
+    "otro modo: *sbrigati, altrimenti perdiamo il treno*). Aplicar la regla sin pensar da "
+    "«leggeramente» y «violentamente».")]},
 
- {"h": "Los que no llevan -mente",
-  "q": [{"prompt": "¿Cuál está bien? «Lo hace bien.»", "answer": "Lo fa bene.", "options": ["Lo fa bene.", "Lo fa buono.", "Lo fa bravo."], "why": "El adverbio de *buono* es *bene*: dice cómo lo hace. *Buono* y *bravo* son adjetivos."}, {"prompt": "¿Cuál está bien? «Voy con gusto.»", "answer": "Vengo volentieri.", "options": ["Vengo volentieri.", "Vengo volutamente.", "Vengo volontario."], "why": "«Con gusto» es *volentieri*, que no cambia. *Volutamente* es «a propósito»."}, {"prompt": "¿Cuál está bien? «Llega siempre tarde.»", "answer": "Arriva sempre tardi.", "options": ["Arriva sempre tardi.", "Arriva sempre tarde.", "Arriva sempre tardo."], "why": "*Tardi* es el adverbio, fijo en *-i*. *Tardo* es un adjetivo, «lento» o «tardío»."}],
-  "r": "Los más usados son formas propias, sin *-mente*: *bene, male, "
-       "presto, tardi, spesso, sempre, subito, insieme, volentieri*.",
-  "ex": [["Arrivo *subito*.", "Llego enseguida."],
-         ["Vengo *volentieri*.", "Voy con gusto."],
-         ["Parla *piano*!", "¡Hablá despacio!"],
-         ["Ci vediamo *presto*.", "Nos vemos pronto."],
-         ["Sono *appena* arrivato.", "Recién llego."]],
+ {"h": "Presto, spesso, subito, ormai",
+  "q": [{"prompt": "¿Cuál está bien? «Lo hace bien.»",
+    "answer": "Lo fa bene.",
+    "options": ["Lo fa bene.", "Lo fa buono.", "Lo fa bravo."],
+    "why": "El adverbio de *buono* es *bene*: dice cómo lo hace. *Buono* y *bravo* son adjetivos."},
+   {"prompt": "¿Cuál está bien? «Voy con gusto.»",
+    "answer": "Vengo volentieri.",
+    "options": ["Vengo volentieri.", "Vengo volutamente.", "Vengo volontario."],
+    "why": "«Con gusto» es *volentieri*, que no cambia. *Volutamente* es «a propósito»."},
+   {"prompt": "¿Cuál está bien? «Llega siempre tarde.»",
+    "answer": "Arriva sempre tardi.",
+    "options": ["Arriva sempre tardi.", "Arriva sempre tarde.", "Arriva sempre tardo."],
+    "why": "*Tardi* es el adverbio, fijo en *-i*. *Tardo* es un adjetivo, «lento» o «tardío»."}],
+  "r": ("Los más usados tienen forma propia. Los que menos se adivinan son *spesso* (seguido, a "
+   "menudo), *subito* (enseguida), *presto* (pronto, temprano), *volentieri* (con gusto), "
+   "*ormai* (ya, a esta altura) y *purtroppo* (lamentablemente)."),
+  "p": [("*Piano* y *forte* sirven para la voz y para la velocidad: *parla piano*, hablá bajito; "
+    "*vai piano*, andá despacio.")],
   "table": {"head": ["Adverbio", "Significa", "Ejemplo"],
-            "rows": [["bene", "bien", "Canta *bene*."],
-                     ["male", "mal", "Scrive *male*."],
-                     ["meglio", "mejor (de bene)", "Oggi sto *meglio*."],
-                     ["peggio", "peor (de male)", "Sto *peggio* di ieri."],
-                     ["presto", "pronto, temprano", "Mi alzo *presto*."],
-                     ["tardi", "tarde", "Arriva sempre *tardi*."],
-                     ["spesso", "seguido, a menudo", "Vado *spesso* al cinema."],
-                     ["subito", "enseguida", "Torno *subito*."],
-                     ["insieme", "juntos", "Studiamo *insieme*."],
-                     ["volentieri", "con gusto", "Lo faccio *volentieri*."],
-                     ["piano", "despacio, bajito", "Parla *piano*, dorme."],
-                     ["forte", "fuerte, rápido", "Parla più *forte*!"],
-                     ["appena", "recién (con pasado); apenas", "È *appena* uscito."],
-                     ["ormai", "ya (a esta altura)", "*Ormai* è tardi."],
-                     ["purtroppo", "lamentablemente", "*Purtroppo* non posso."],
-                     ["soprattutto", "sobre todo", "Studio *soprattutto* di notte."]]},
-  "more": ["*meglio* y *peggio* son el comparativo de *bene* y *male*: *sto "
-           "meglio*, nunca «più bene». *vicino* (cerca) y *lontano* (lejos) "
-           "no cambian: *abita qui vicino*, *abitano lontano*."]},
+   "rows": [["bene", "bien", "Canta *bene*."],
+    ["male", "mal", "Scrive *male*."],
+    ["meglio", "mejor (de bene)", "Oggi sto *meglio*."],
+    ["peggio", "peor (de male)", "Sto *peggio* di ieri."],
+    ["presto", "pronto, temprano", "Mi alzo *presto*."],
+    ["tardi", "tarde", "Arriva sempre *tardi*."],
+    ["spesso", "seguido, a menudo", "Vado *spesso* al cinema."],
+    ["subito", "enseguida", "Torno *subito*."],
+    ["insieme", "juntos", "Studiamo *insieme*."],
+    ["volentieri", "con gusto", "Lo faccio *volentieri*."],
+    ["piano", "despacio, bajito", "Parla *piano*, dorme."],
+    ["forte", "fuerte, rápido", "Parla più *forte*!"],
+    ["appena", "recién (con pasado); apenas", "È *appena* uscito."],
+    ["ormai", "ya (a esta altura)", "*Ormai* è tardi."],
+    ["purtroppo", "lamentablemente", "*Purtroppo* non posso."],
+    ["soprattutto", "sobre todo", "Studio *soprattutto* di notte."]]},
+  "ex": [["Arrivo *subito*.", "Llego enseguida."],
+   ["Vengo *volentieri*.", "Voy con gusto."],
+   ["Parla *piano*!", "¡Hablá despacio!"],
+   ["Ci vediamo *presto*.", "Nos vemos pronto."],
+   ["Sono *appena* arrivato.", "Recién llego."]],
+  "more": [("*meglio* y *peggio* son el comparativo de *bene* y *male*: *sto meglio*, nunca «più "
+    "bene». *vicino* (cerca) y *lontano* (lejos) no cambian: *abita qui vicino*, *abitano "
+    "lontano*.")]},
 
- {"h": "Adjetivo o adverbio",
-  "r": "El adjetivo acompaña al sustantivo (*un buon libro*); el adverbio, "
-       "al verbo (*scrive bene*). De salud, *sto bene*, no «sto buono».",
-  "more": ["*Stai buono!* existe, pero significa otra cosa: «quedate quieto», "
-          "«portate bien»."],
+ {"h": "Buono o bene",
+  "r": ("Es la diferencia entre «bueno» y «bien». Si describís una cosa, *buono*: *questo vino è "
+   "buono*. Si decís cómo se hace algo, o cómo estás, *bene*: *scrive bene*, *sto bene*."),
   "ex": [["Questo vino è *buono*.", "Este vino es bueno."],
-         ["Oggi sto *bene*.", "Hoy estoy bien."],
-         ["È un *buon* libro, scritto *bene*.", "Es un buen libro, bien escrito."],
-         ["Il caffè è *cattivo*: l'hanno fatto *male*.", "El café está feo: lo hicieron mal."]],
-  "warn": "El castellano distingue igual «bueno / bien», pero hablando "
-          "rápido se mezcla. En italiano el error se nota enseguida."},
+   ["Oggi sto *bene*.", "Hoy estoy bien."],
+   ["È un *buon* libro, scritto *bene*.", "Es un buen libro, bien escrito."],
+   ["Il caffè è *cattivo*: l'hanno fatto *male*.", "El café está feo: lo hicieron mal."]],
+  "more": ["*Stai buono!* existe, pero significa otra cosa: «quedate quieto», «portate bien»."]},
 
- {"h": "Dónde se coloca",
-  "r": "Va después del verbo: *parla lentamente*. En la negación, *non* va "
-       "delante y *mai*, *più* o *ancora*, detrás.",
+ {"h": "Parla lentamente, non mangio mai",
+  "r": ("Van detrás del verbo, también donde nosotros las pondríamos antes: *mangio **sempre** "
+   "qui*, siempre como acá; *non mangio **mai** carne*, nunca como carne."),
   "ex": [["Parla *lentamente*.", "Habla despacio."],
-         ["Mangio *sempre* qui.", "Siempre como acá."],
-         ["*Non* mangio *mai* carne.", "Nunca como carne."],
-         ["*Non* sono *ancora* pronto.", "Todavía no estoy listo."]],
-  "tip": "En los tiempos compuestos, los cortos (*già, mai, ancora, sempre*) "
-         "van entre auxiliar y participio: *ho già mangiato*; los largos, "
-         "después: *ho parlato chiaramente*."},
+   ["Mangio *sempre* qui.", "Siempre como acá."],
+   ["*Non* mangio *mai* carne.", "Nunca como carne."],
+   ["*Non* sono *ancora* pronto.", "Todavía no estoy listo."]],
+  "tip": "En pasado, las cortas van en el medio: *ho **già** mangiato*."},
 
- {"h": "Adverbios con dos sentidos",
-  "r": "Ojo con *ancora* (todavía, otra vez), *mai* (nunca, alguna vez) y "
-       "*più* (más, ya no): deciden el contexto y el *non*.",
-  "ex": [["Non è *ancora* arrivato.", "Todavía no llegó."],
-         ["Me lo ripeti *ancora*?", "¿Me lo repetís otra vez?"],
-         ["Sei *mai* stato a Roma?", "¿Estuviste alguna vez en Roma?"],
-         ["Non fumo *più*.", "Ya no fumo."]],
+ {"h": "Ancora, mai, più: según el non",
+  "qq": [{"prompt": "¿Qué significa «Non fumo più»?",
+    "answer": "Ya no fumo.",
+    "options": ["Ya no fumo.", "No fumo más que eso.", "Todavía no fumo."],
+    "why": "*Non… più* es «ya no»: antes fumaba. «Todavía no» es *non ancora*."},
+   {"prompt": "¿Qué significa «Sei mai stato a Roma?»",
+    "answer": "¿Estuviste alguna vez en Roma?",
+    "options": ["¿Estuviste alguna vez en Roma?", "¿Nunca estuviste en Roma?", "¿Ya estuviste en Roma?"],
+    "why": "*Mai* en una pregunta es «alguna vez». «Nunca» necesita *non*: *non sei mai stato*."}],
+  "r": ("Tres palabras cambian con *non*. *Più* es «más», y *non più*, «ya no». *Mai* es «nunca» "
+   "con *non*, y «alguna vez» en una pregunta: *sei mai stato a Roma?* *Ancora* es "
+   "«todavía», y también «otra vez»."),
+  "p": ["La frase casi siempre aclara cuál es: *me lo ripeti ancora?*, ¿me lo repetís otra vez?"],
   "table": {"head": ["Italiano", "Significa", "Ejemplo"],
-            "rows": [["ancora", "todavía; otra vez (non ancora = todavía no)", "Non è *ancora* pronto."],
-                     ["già", "ya; en preguntas, ¿ya?", "Hai *già* mangiato?"],
-                     ["mai", "nunca (con non); alguna vez", "Vai *mai* a teatro?"],
-                     ["più", "más; ya no (con non)", "Non ci vado *più*."],
-                     ["qui, qua", "acá (son iguales)", "Vieni *qui*!"],
-                     ["lì, là", "ahí, allá (son iguales)", "Mettilo *lì*."],
-                     ["magari", "ojalá; quizás", "*Magari* domani piove."],
-                     ["addirittura", "incluso, hasta; nada menos que", "È venuto *addirittura* il sindaco."]]},
-  "qq": [{"prompt": "¿Qué significa «Non fumo più»?", "answer": "Ya no fumo.", "options": ["Ya no fumo.", "No fumo más que eso.", "Todavía no fumo."], "why": "*Non… più* es «ya no»: antes fumaba. «Todavía no» es *non ancora*."},
-         {"prompt": "¿Qué significa «Sei mai stato a Roma?»", "answer": "¿Estuviste alguna vez en Roma?", "options": ["¿Estuviste alguna vez en Roma?", "¿Nunca estuviste en Roma?", "¿Ya estuviste en Roma?"], "why": "*Mai* en una pregunta es «alguna vez». «Nunca» necesita *non*: *non sei mai stato*."}]},
+   "rows": [["ancora", "todavía; otra vez (non ancora = todavía no)", "Non è *ancora* pronto."],
+    ["già", "ya; en preguntas, ¿ya?", "Hai *già* mangiato?"],
+    ["mai", "nunca (con non); alguna vez", "Vai *mai* a teatro?"],
+    ["più", "más; ya no (con non)", "Non ci vado *più*."],
+    ["qui, qua", "acá (son iguales)", "Vieni *qui*!"],
+    ["lì, là", "ahí, allá (son iguales)", "Mettilo *lì*."],
+    ["magari", "ojalá; quizás", "*Magari* domani piove."],
+    ["addirittura", "incluso, hasta; nada menos que", "È venuto *addirittura* il sindaco."]]},
+  "ex": [["Non è *ancora* arrivato.", "Todavía no llegó."],
+   ["Me lo ripeti *ancora*?", "¿Me lo repetís otra vez?"],
+   ["Sei *mai* stato a Roma?", "¿Estuviste alguna vez en Roma?"],
+   ["Non fumo *più*.", "Ya no fumo."]]},
 
- {"h": "Adjetivos que hacen de adverbio",
-  "r": "Con algunos verbos, el adjetivo masculino singular hace de adverbio y no cambia: *parlare chiaro*, *andare piano*.",
+ {"h": "Parla chiaro, costa caro",
+  "r": ("Con algunos verbos se dice como en castellano, sin «-mente»: *parla chiaro*, hablá "
+   "claro; *costa caro*, sale caro; *vai piano*, andá despacio. No cambian con el género."),
   "ex": [["Parla *chiaro*, per favore.", "Hablá claro, por favor."],
-         ["Vai *piano*: la strada è bagnata.", "Andá despacio: la calle está mojada."],
-         ["Questa borsa costa *caro*.", "Esta cartera sale cara."],
-         ["Non parlare così *forte*.", "No hables tan fuerte."]],
-  "warn": "Es un uso fijo con pocos verbos (*costare caro*, *pagare caro*, *andare forte*). No lo extiendas: *sto bene*, nunca «sto buono»."},
+   ["Vai *piano*: la strada è bagnata.", "Andá despacio: la calle está mojada."],
+   ["Questa borsa costa *caro*.", "Esta cartera sale cara."],
+   ["Non parlare così *forte*.", "No hables tan fuerte."]]},
 
- {"h": "Meglio, peggio y benissimo",
-  "r": "*bene* y *male* comparan con *meglio* y *peggio*; con *-issimo* dan *benissimo* y *malissimo*. Nunca «più bene».",
+ {"h": "Meglio, peggio, benissimo: repaso",
+  "r": ("«Mejor» y «peor», cuando dicen cómo estás o cómo se hace algo, son *meglio* y *peggio*: "
+   "*oggi sto meglio*. «Muy bien» es *benissimo*."),
   "ex": [["Oggi sto *meglio* di ieri.", "Hoy estoy mejor que ayer."],
-         ["Ha giocato *peggio* del solito.", "Jugó peor que de costumbre."],
-         ["Com'è andata? — *Benissimo*!", "¿Cómo te fue? — ¡Muy bien!"],
-         ["Cucina *malissimo*.", "Cocina malísimo."]],
-  "warn": "*migliore* y *peggiore* son adjetivos y acompañan sustantivos (*il miglior vino*); con un verbo va el adverbio: *sta meglio*."},
+   ["Ha giocato *peggio* del solito.", "Jugó peor que de costumbre."],
+   ["Com'è andata? — *Benissimo*!", "¿Cómo te fue? — ¡Muy bien!"],
+   ["Cucina *malissimo*.", "Cocina malísimo."]],
+  "warn": "Con una cosa va *migliore*: *il miglior vino*, el mejor vino."},
 
- {"h": "Marcadores para conversar",
-  "r": "Palabras cortas que ordenan la charla: retomar (*dunque*), resumir "
-       "(*insomma*), sumar (*tra l'altro*), confirmar (*in effetti*).",
-  "ex": [["*Dunque*, dove eravamo rimasti?", "Bueno, ¿dónde habíamos quedado?"],
-         ["Com'è andata? — *Insomma*, non benissimo.", "¿Cómo te fue? — Más o menos, no muy bien."],
-         ["È caro. — *In effetti*, costa troppo.", "Es caro. — La verdad que sí, sale demasiado."],
-         ["Ti è piaciuto? — *Altro che*!", "¿Te gustó? — ¡Y cómo!"]],
+ {"h": "Dunque, insomma, in effetti",
+  "qq": [{"prompt": "¿Qué significa «tutt'al più»?",
+    "answer": "a lo sumo",
+    "options": ["a lo sumo", "sobre todo", "más que nada"],
+    "why": "*Al più* es «como máximo»: a lo sumo. «Sobre todo» es *soprattutto*."},
+   {"prompt": "Elegí el marcador (en todo caso).",
+    "stem": "Non sono io che devo scusarmi: ___ sei tu.",
+    "answer": "semmai",
+    "options": ["semmai", "insomma", "dunque"],
+    "why": "*Semmai* da vuelta la cosa: «en todo caso, vos». *Insomma* resume y *dunque* concluye."}],
+  "r": ("Estas palabras no agregan información, ordenan la charla. *Dunque* arranca o retoma, "
+   "«bueno»; *insomma* resume, «en fin»; *in effetti* te da la razón, «la verdad que sí»; "
+   "*tra l'altro* suma algo, «además»."),
+  "p": ["No hace falta que las uses todas. Elegí dos y probalas esta semana."],
   "table": {"head": ["Marcador", "Significa", "Ejemplo"],
-            "rows": [["dunque", "bueno, entonces (para retomar)", "*Dunque*, cominciamo."],
-                     ["insomma", "en fin, en resumen; más o menos", "*Insomma*, una giornata orribile."],
-                     ["in effetti", "la verdad que sí, efectivamente", "*In effetti* hai ragione."],
-                     ["tra l'altro", "además, entre otras cosas", "È lungo e *tra l'altro* noioso."],
-                     ["oltretutto", "encima, para colmo", "*Oltretutto* piove."],
-                     ["altro che", "¡y cómo!, ¡ya lo creo!", "Bello? *Altro che*!"],
-                     ["semmai", "en todo caso", "*Semmai* ti chiamo io."],
-                     ["tutt'al più", "a lo sumo, como mucho", "Ci vuole *tutt'al più* un'ora."],
-                     ["per carità", "¡por favor, no!, ¡ni loco!", "Ancora torta? *Per carità*!"]]},
-  "tip": "*insomma* solo, con tono dudoso, es «más o menos, no tanto»: "
-         "*Ti piace? — Insomma...*",
-  "qq": [{"prompt": "¿Qué significa «tutt'al più»?", "answer": "a lo sumo", "options": ["a lo sumo", "sobre todo", "más que nada"], "why": "*Al più* es «como máximo»: a lo sumo. «Sobre todo» es *soprattutto*."},
-         {"prompt": "Elegí el marcador (en todo caso).", "stem": "Non sono io che devo scusarmi: ___ sei tu.", "answer": "semmai", "options": ["semmai", "insomma", "dunque"], "why": "*Semmai* da vuelta la cosa: «en todo caso, vos». *Insomma* resume y *dunque* concluye."}]},
+   "rows": [["dunque", "bueno, entonces (para retomar)", "*Dunque*, cominciamo."],
+    ["insomma", "en fin, en resumen; más o menos", "*Insomma*, una giornata orribile."],
+    ["in effetti", "la verdad que sí, efectivamente", "*In effetti* hai ragione."],
+    ["tra l'altro", "además, entre otras cosas", "È lungo e *tra l'altro* noioso."],
+    ["oltretutto", "encima, para colmo", "*Oltretutto* piove."],
+    ["altro che", "¡y cómo!, ¡ya lo creo!", "Bello? *Altro che*!"],
+    ["semmai", "en todo caso", "*Semmai* ti chiamo io."],
+    ["tutt'al più", "a lo sumo, como mucho", "Ci vuole *tutt'al più* un'ora."],
+    ["per carità", "¡por favor, no!, ¡ni loco!", "Ancora torta? *Per carità*!"]]},
+  "ex": [["*Dunque*, dove eravamo rimasti?", "Bueno, ¿dónde habíamos quedado?"],
+   ["Com'è andata? — *Insomma*, non benissimo.", "¿Cómo te fue? — Más o menos, no muy bien."],
+   ["È caro. — *In effetti*, costa troppo.", "Es caro. — La verdad que sí, sale demasiado."],
+   ["Ti è piaciuto? — *Altro che*!", "¿Te gustó? — ¡Y cómo!"]],
+  "tip": "*insomma* solo, con tono dudoso, es «más o menos, no tanto»: *Ti piace? — Insomma...*"},
 
- {"h": "forse o può darsi che",
-  "q": [{"prompt": "Elegí la que va.", "stem": "Forse Anna ___ a casa.", "answer": "è", "options": ["è", "sia", "stia"], "why": "*Forse* va con indicativo: *forse è*. El castellano «quizás esté» tienta a poner *sia*, que pide un *che*."},
-        {"prompt": "Elegí la que va.", "stem": "Può darsi che Anna ___ a casa.", "answer": "sia", "options": ["sia", "è", "sarà"], "why": "*Può darsi che* pide congiuntivo, por el *che*: *sia*. Con *forse* sería *è*."}],
-  "r": "*forse* va con **indicativo** (*forse è a casa*); *può darsi che* y "
-       "*è probabile che*, con **congiuntivo** (*può darsi che sia*).",
-  "ex": [["*Forse* Marco *è* già a casa.", "Quizás Marco ya esté en casa."],
-         ["*Può darsi che* Marco *sia* già a casa.", "Puede ser que Marco ya esté en casa."],
-         ["*Forse* domani *piove*.", "Capaz que mañana llueve."],
-         ["*È probabile che* domani *piova*.", "Es probable que mañana llueva."]],
+ {"h": "Forse è a casa; può darsi che sia a casa",
+  "q": [{"prompt": "Elegí la que va.",
+    "stem": "Forse Anna ___ a casa.",
+    "answer": "è",
+    "options": ["è", "sia", "stia"],
+    "why": ("*Forse* va con indicativo: *forse è*. El castellano «quizás esté» tienta a poner *sia*, "
+     "que pide un *che*.")},
+   {"prompt": "Elegí la que va.",
+    "stem": "Può darsi che Anna ___ a casa.",
+    "answer": "sia",
+    "options": ["sia", "è", "sarà"],
+    "why": "*Può darsi che* pide congiuntivo, por el *che*: *sia*. Con *forse* sería *è*."}],
+  "r": ("Las dos son «puede ser». Con *forse* el verbo no cambia: *forse **è** a casa*. Con *può "
+   "darsi che* sí: *può darsi che **sia** a casa*."),
+  "p": ["La señal es el *che*. Donde hay un *che* y una duda, el verbo cambia. *Forse* va suelto."],
   "table": {"head": ["Qué tan seguro", "Italiano", "Modo"],
-            "rows": [["casi seguro", "sicuramente, di sicuro, senz'altro", "indicativo"],
-                     ["probable", "probabilmente / è probabile che", "indicativo / congiuntivo"],
-                     ["posible", "forse, magari / può darsi che, è possibile che", "indicativo / congiuntivo"],
-                     ["poco probable", "non è detto che, dubito che", "congiuntivo"]]},
-  "warn": "El castellano suele poner subjuntivo después de «quizás» (quizás "
-          "esté); el italiano, no: *forse è*. «Forse sia» es el error típico."},
+   "rows": [["casi seguro", "sicuramente, di sicuro, senz'altro", "indicativo"],
+    ["probable", "probabilmente / è probabile che", "indicativo / congiuntivo"],
+    ["posible", "forse, magari / può darsi che, è possibile che", "indicativo / congiuntivo"],
+    ["poco probable", "non è detto che, dubito che", "congiuntivo"]]},
+  "ex": [["*Forse* Marco *è* già a casa.", "Quizás Marco ya esté en casa."],
+   ["*Può darsi che* Marco *sia* già a casa.", "Puede ser que Marco ya esté en casa."],
+   ["*Forse* domani *piove*.", "Capaz que mañana llueve."],
+   ["*È probabile che* domani *piova*.", "Es probable que mañana llueva."]],
+  "warn": "Nosotros decimos «quizás **esté**», y por eso sale *forse sia*."},
 
- {"h": "Suponer con el verbo: sarà, avrà perso, dovrebbe",
-  "r": "Para suponer se usa el **futuro** (*sarà a casa*: debe de estar) y, "
-       "sobre el pasado, el **futuro anteriore** (*avrà perso*).",
+ {"h": "Sarà in riunione, dovrebbe arrivare",
+  "r": ("Para suponer lo que pasa ahora, el futuro: *non risponde, **sarà** in riunione*, debe "
+   "estar en una reunión. Para lo que ya pasó: *avrà perso il treno*, habrá perdido el tren."),
+  "p": [("Si tenés un dato, un horario o un plan, va *dovrebbe*: *il pacco dovrebbe arrivare "
+    "domani*, el paquete debería llegar mañana.")],
   "ex": [["Non risponde: *sarà* in riunione.", "No contesta: debe de estar en una reunión."],
-         ["Che ore sono? — *Saranno* le tre.", "¿Qué hora es? — Serán las tres."],
-         ["È in ritardo: *avrà perso* il treno.", "Llega tarde: habrá perdido el tren."],
-         ["Il pacco *dovrebbe arrivare* domani.", "El paquete debería llegar mañana."],
-         ["A quest'ora *dovrebbe aver finito*.", "A esta hora ya debería haber terminado."]],
-  "tip": "*dovrebbe* + infinitivo es la suposición con datos (un horario, un "
-         "plan): *il treno dovrebbe arrivare alle sei*. *sarà* es la de "
-         "sentido común.",
-  "more": ["En el Río de la Plata casi no se dice «serán las tres»: decimos "
-           "«deben ser las tres» o «capaz que son las tres». En italiano el "
-           "futuro de suposición es de todos los días: *Chi sarà a "
-           "quest'ora?* (¿quién será a esta hora?)."]},
+   ["Che ore sono? — *Saranno* le tre.", "¿Qué hora es? — Serán las tres."],
+   ["È in ritardo: *avrà perso* il treno.", "Llega tarde: habrá perdido el tren."],
+   ["Il pacco *dovrebbe arrivare* domani.", "El paquete debería llegar mañana."],
+   ["A quest'ora *dovrebbe aver finito*.", "A esta hora ya debería haber terminado."]],
+  "more": [("En el Río de la Plata casi no se dice «serán las tres»: decimos «deben ser las tres» o "
+    "«capaz que son las tres». En italiano el futuro de suposición es de todos los días: *Chi"
+    " sarà a quest'ora?* (¿quién será a esta hora?).")]},
 
- {"h": "Adverbios de juicio: mica, appunto, eppure, magari",
-  "r": "Algunos adverbios no dicen cómo se hace algo sino **qué pensás** de "
-       "lo que decís: *sicuramente*, *probabilmente*, *magari*, *mica*, "
-       "*appunto*, *eppure*.",
-  "ex": [["Non sono *mica* arrabbiato!", "¡Pero no estoy enojado!"],
-         ["È già tardi. — *Appunto*: andiamo!", "Ya es tarde. — Justamente: vámonos."],
-         ["Ha studiato tanto, *eppure* non ha passato l'esame.", "Estudió mucho y, sin embargo, no aprobó."],
-         ["*Magari* ci vediamo sabato.", "Capaz que nos vemos el sábado."]],
+ {"h": "Appunto, eppure, magari: qué pensás",
+  "r": ("No dicen cómo se hace algo, sino qué pensás. *Appunto* es «justamente»; *eppure*, «y sin"
+   " embargo»; *magari*, «capaz que»; *mica*, «para nada»."),
+  "p": ["*Magari* solo es otra cosa: *magari!*, ¡ojalá!"],
   "table": {"head": ["Adverbio", "Qué hace", "Ejemplo"],
-            "rows": [["sicuramente", "lo das por seguro", "*Sicuramente* ha ragione lei."],
-                     ["probabilmente", "lo ves probable", "*Probabilmente* arriva tardi."],
-                     ["magari", "«capaz que»; solo, «¡ojalá!»", "*Magari* passo stasera."],
-                     ["mica", "refuerza el no (oral)", "Non è *mica* stupido."],
-                     ["appunto", "justamente, eso mismo", "È *appunto* quello che dicevo."],
-                     ["eppure", "y sin embargo", "È tardi, *eppure* c'è ancora gente."]]},
-  "warn": "*mica* suele ir con *non* y es de la charla: en un mail formal, "
-          "*affatto* (*non è affatto vero*). Y *magari* + indicativo es "
-          "«capaz que»: *magari vengo*."},
+   "rows": [["sicuramente", "lo das por seguro", "*Sicuramente* ha ragione lei."],
+    ["probabilmente", "lo ves probable", "*Probabilmente* arriva tardi."],
+    ["magari", "«capaz que»; solo, «¡ojalá!»", "*Magari* passo stasera."],
+    ["mica", "refuerza el no (oral)", "Non è *mica* stupido."],
+    ["appunto", "justamente, eso mismo", "È *appunto* quello che dicevo."],
+    ["eppure", "y sin embargo", "È tardi, *eppure* c'è ancora gente."]]},
+  "ex": [["Non sono *mica* arrabbiato!", "¡Pero no estoy enojado!"],
+   ["È già tardi. — *Appunto*: andiamo!", "Ya es tarde. — Justamente: vámonos."],
+   ["Ha studiato tanto, *eppure* non ha passato l'esame.", "Estudió mucho y, sin embargo, no aprobó."],
+   ["*Magari* ci vediamo sabato.", "Capaz que nos vemos el sábado."]]},
 ]},
 
 28: {

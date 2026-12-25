@@ -1550,9 +1550,9 @@ LESSONS = {
 ]},
 
 24: {
-"intro": "Llega el congiuntivo. Esta semana, solo la forma del presente: "
-         "regulares, irregulares y la trampa de la vocal. El uso, la semana "
-         "que viene.",
+"intro": ("«Quiero que **vengas**», «espero que **sea** cierto»: esa forma del verbo existe también"
+   " en italiano y se llama *congiuntivo*. Esta semana aprendés solamente a armarla. Cuándo "
+   "se usa, que es donde el castellano nos hace tropezar, lo ves en la próxima."),
 "parts": [
  {"h": "Cómo se arma el congiuntivo", "blocks": [0, 1, 2, 5],
   "match": r"^(?!.*(irregular|prefieren|registro cuidado)).*(congiuntivo|subjuntivo)"},
@@ -1560,257 +1560,312 @@ LESSONS = {
   "match": r"irregular|prefieren"},
 ],
 "blocks": [
- {"h": "Cómo se arma",
-  "r": "Tomá el *io* del presente, sacale la *-o* y sumá las terminaciones: "
-       "*vengo → venga*, *faccio → faccia*.",
+ {"h": "Vengo, venga: cómo se arma",
+  "r": ("Tomá la forma de *io*, sacale la *-o* y poné la vocal cruzada. Los verbos en *-are* "
+   "terminan en *-i*: *parlo*, *che parli*. Todos los demás, en *-a*: *prendo*, *che "
+   "prenda*; *vengo*, *che venga*."),
+  "p": [("Como sale de *io*, los irregulares se arman solos: *faccio*, *faccia*; *dico*, *dica*. "
+    "Es lo mismo que «digo», «diga».")],
   "table": {"head": ["", "-are (parlare)", "-ere (prendere)", "-ire (dormire)", "-isc (finire)"],
-            "rows": [["io", "parli", "prenda", "dorma", "finisca"],
-                     ["tu", "parli", "prenda", "dorma", "finisca"],
-                     ["lui/lei", "parli", "prenda", "dorma", "finisca"],
-                     ["noi", "parliamo", "prendiamo", "dormiamo", "finiamo"],
-                     ["voi", "parliate", "prendiate", "dormiate", "finiate"],
-                     ["loro", "parlino", "prendano", "dormano", "finiscano"]]},
+   "rows": [["io", "parli", "prenda", "dorma", "finisca"],
+    ["tu", "parli", "prenda", "dorma", "finisca"],
+    ["lui/lei", "parli", "prenda", "dorma", "finisca"],
+    ["noi", "parliamo", "prendiamo", "dormiamo", "finiamo"],
+    ["voi", "parliate", "prendiate", "dormiate", "finiate"],
+    ["loro", "parlino", "prendano", "dormano", "finiscano"]]},
   "ex": [["Spero che *venga* anche Marco.", "Espero que venga también Marco."],
-         ["Voglio che tu *faccia* i compiti.", "Quiero que hagas la tarea."],
-         ["Spero che *finiscano* presto.", "Espero que terminen pronto."]],
-  "more": ["El mismo mecanismo, con otros irregulares del presente: *esco → "
-           "esca*, *dico → dica*, *bevo → beva*, *rimango → rimanga*, "
-           "*scelgo → scelga*. Los verbos en *-isc* (*finire*) conservan el "
-           "*-isc-* en el singular y en *loro*, igual que en el presente.",
-           "La ortografía de siempre: *pagare → paghi*, *cercare → cerchi* "
-           "(con h); *cominciare → cominci*, *mangiare → mangi* (una sola i). "
-           "Y las familias siguen a su verbo: *tengo → tenga* (y *contenga*), "
-           "*riesco → riesca*, *produco → produca*, *propongo → proponga*."]},
+   ["Voglio che tu *faccia* i compiti.", "Quiero que hagas la tarea."],
+   ["Spero che *finiscano* presto.", "Espero que terminen pronto."]],
+  "more": [("El mismo mecanismo, con otros irregulares del presente: *esco → esca*, *dico → dica*, "
+    "*bevo → beva*, *rimango → rimanga*, *scelgo → scelga*. Los verbos en *-isc* (*finire*) "
+    "conservan el *-isc-* en el singular y en *loro*, igual que en el presente."),
+   ("La ortografía de siempre: *pagare → paghi*, *cercare → cerchi* (con h); *cominciare → "
+    "cominci*, *mangiare → mangi* (una sola i). Y las familias siguen a su verbo: *tengo → "
+    "tenga* (y *contenga*), *riesco → riesca*, *produco → produca*, *propongo → proponga*.")]},
 
- {"h": "Singular idéntico: poné el pronombre",
-  "r": "*io*, *tu* y *lui/lei* tienen **la misma forma**. Si no queda claro "
-       "quién es el sujeto, poné el pronombre.",
+ {"h": "Che io venga, che tu venga: decí quién",
+  "r": ("Con *io*, *tu* y *lui* la forma es la misma, *venga*. Si no se entiende de quién hablás,"
+   " decilo: *penso che **lui** venga*, *vuole che **io** parta*."),
   "ex": [["Credo che *tu abbia* ragione.", "Creo que tenés razón."],
-         ["Penso che *lui venga*.", "Creo que viene él."],
-         ["Vuole che *io parta*.", "Quiere que yo me vaya."]],
-  "warn": "En castellano la terminación ya dice quién («que vengas»), así "
-          "que el pronombre se te va a olvidar. *che venga* puede ser yo, "
-          "vos o él."},
+   ["Penso che *lui venga*.", "Creo que viene él."],
+   ["Vuole che *io parta*.", "Quiere que yo me vaya."]],
+  "warn": ("En castellano «vengas» ya dice que sos vos, y por eso uno se olvida. En italiano, *che "
+   "venga* puede ser cualquiera de los tres.")},
 
- {"h": "La vocal que confunde",
-  "r": "*-are* hace **-i** (*che parli*), no *-e*. *-ere* e *-ire* hacen "
-       "**-a**, como en castellano (*che prenda*, *che dorma*).",
+ {"h": "Che parli, y no «che parle»",
+  "r": ("Con los verbos en *-ere* y en *-ire* el castellano ayuda: «que tome», «que duerma», *che"
+   " dorma*. Con los que terminan en *-are* no: decimos «que habl**e**», y en italiano es "
+   "*che parl**i***."),
+  "p": ["Cuando dudes, acordate de que esa *e* no aparece nunca."],
   "ex": [["Credo che lui *parli* bene.", "Creo que él habla bien."],
-         ["Credo che lui *prenda* il treno.", "Creo que toma el tren."],
-         ["Spero che tu *dorma* bene.", "Espero que duermas bien."],
-         ["Spero che *arrivino* presto.", "Espero que lleguen pronto."]],
-  "warn": "Como el indicativo es *parla*, el instinto produce «che parla»: "
-          "indicativo, error. Otro error típico es la *-e* castellana: «che parle».",
-  "more": ["En castellano, *-ar* usa *e* (que hable) y *-er/-ir* usan *a* "
-           "(que coma, que viva). El italiano coincide en *-ere/-ire*, pero "
-           "en *-are* usa *i*, no *e*."]},
+   ["Credo che lui *prenda* il treno.", "Creo que toma el tren."],
+   ["Spero che tu *dorma* bene.", "Espero que duermas bien."],
+   ["Spero che *arrivino* presto.", "Espero que lleguen pronto."]],
+  "warn": ("El otro error es dejar el verbo como estaba: *credo che parla*. Se entiende, pero le "
+   "falta el cambio.")},
 
- {"h": "Los irregulares de memoria",
-  "r": "Muchos salen del *io* del presente (*vado → vada*). Otros van de "
-       "memoria: *sia*, *abbia*, *sappia*, *dia*, *stia*.",
+ {"h": "Sia, abbia, vada: los irregulares",
+  "r": ("Cinco no salen de *io* y hay que aprenderlos: *sia* (sea), *abbia* (tenga), *sappia* "
+   "(sepa), *dia* (dé), *stia* (esté). Los demás sí: *vado*, *vada*; *posso*, *possa*."),
+  "p": [("Con *noi* no hay nada nuevo, es igual que siempre: *che andiamo*. Con *voi* cambia el "
+    "final, *-iate*: *che andiate*.")],
   "table": {"head": ["Verbo", "io/tu/lui", "noi", "voi", "loro"],
-            "rows": [["essere", "sia", "siamo", "siate", "siano"],
-                     ["avere", "abbia", "abbiamo", "abbiate", "abbiano"],
-                     ["andare", "vada", "andiamo", "andiate", "vadano"],
-                     ["fare", "faccia", "facciamo", "facciate", "facciano"],
-                     ["dare", "dia", "diamo", "diate", "diano"],
-                     ["stare", "stia", "stiamo", "stiate", "stiano"],
-                     ["potere", "possa", "possiamo", "possiate", "possano"],
-                     ["volere", "voglia", "vogliamo", "vogliate", "vogliano"],
-                     ["dovere", "debba", "dobbiamo", "dobbiate", "debbano"],
-                     ["sapere", "sappia", "sappiamo", "sappiate", "sappiano"],
-                     ["venire", "venga", "veniamo", "veniate", "vengano"],
-                     ["uscire", "esca", "usciamo", "usciate", "escano"],
-                     ["dire", "dica", "diciamo", "diciate", "dicano"],
-                     ["bere", "beva", "beviamo", "beviate", "bevano"],
-                     ["scegliere", "scelga", "scegliamo", "scegliate", "scelgano"],
-                     ["rimanere", "rimanga", "rimaniamo", "rimaniate", "rimangano"]]},
+   "rows": [["essere", "sia", "siamo", "siate", "siano"],
+    ["avere", "abbia", "abbiamo", "abbiate", "abbiano"],
+    ["andare", "vada", "andiamo", "andiate", "vadano"],
+    ["fare", "faccia", "facciamo", "facciate", "facciano"],
+    ["dare", "dia", "diamo", "diate", "diano"],
+    ["stare", "stia", "stiamo", "stiate", "stiano"],
+    ["potere", "possa", "possiamo", "possiate", "possano"],
+    ["volere", "voglia", "vogliamo", "vogliate", "vogliano"],
+    ["dovere", "debba", "dobbiamo", "dobbiate", "debbano"],
+    ["sapere", "sappia", "sappiamo", "sappiate", "sappiano"],
+    ["venire", "venga", "veniamo", "veniate", "vengano"],
+    ["uscire", "esca", "usciamo", "usciate", "escano"],
+    ["dire", "dica", "diciamo", "diciate", "dicano"],
+    ["bere", "beva", "beviamo", "beviate", "bevano"],
+    ["scegliere", "scelga", "scegliamo", "scegliate", "scelgano"],
+    ["rimanere", "rimanga", "rimaniamo", "rimaniate", "rimangano"]]},
   "ex": [["Spero che *sia* vero.", "Espero que sea verdad."],
-         ["Spero che tu *stia* bene.", "Espero que estés bien."],
-         ["Credo che *vada* a Roma.", "Creo que va a Roma."],
-         ["Spero che *possano* venire.", "Espero que puedan venir."]],
-  "tip": "*noi* es igual al indicativo (*parliamo*) y *voi* sale de *noi* "
-         "(*-iamo → -iate*). Solo aprendés dos formas: la del singular y la "
-         "de *loro*."},
+   ["Spero che tu *stia* bene.", "Espero que estés bien."],
+   ["Credo che *vada* a Roma.", "Creo que va a Roma."],
+   ["Spero che *possano* venire.", "Espero que puedan venir."]]},
 
- {"h": "Ya lo venías usando",
-  "r": "El imperativo formal de la semana 12 **es congiuntivo**: *Scusi!*, "
-       "*Senta!*, *Venga!*. Media forma ya la sabés.",
+ {"h": "Scusi, senta: ya lo venías usando",
+  "r": ("Lo usás desde la semana 12. *Scusi!*, *senta!*, *venga!* son la misma forma: «que usted "
+   "disculpe», «que usted venga»."),
   "ex": [["*Scusi*, dov'è la stazione?", "Disculpe, ¿dónde está la estación?"],
-         ["Mi *dica*!", "¡Dígame!"],
-         ["*Prenda* pure!", "¡Tome nomás! (usted)"],
-         ["Si *accomodi*!", "¡Pase! / ¡Siéntese!"]]},
+   ["Mi *dica*!", "¡Dígame!"],
+   ["*Prenda* pure!", "¡Tome nomás! (usted)"],
+   ["Si *accomodi*!", "¡Pase! / ¡Siéntese!"]]},
 
- {"h": "Ortografía: la h y la i que sobra",
-  "r": "**-care / -gare** ponen *h* antes de *i*. **-ciare / -giare** "
-       "y casi todos los **-iare** no repiten la *i*.",
+ {"h": "Che paghi, che mangi: que suene igual",
+  "r": ("Pasa lo mismo que en el presente. *Pagare* y *cercare* ponen una *h*: *che paghi*, *che "
+   "cerchi*. *Mangiare* y *cominciare* no repiten la *i*: *che mangi*."),
   "table": {"head": ["Infinitivo", "io/tu/lui", "noi", "loro"],
-            "rows": [["cercare", "cerchi", "cerchiamo", "cerchino"],
-                     ["pagare", "paghi", "paghiamo", "paghino"],
-                     ["cominciare", "cominci", "cominciamo", "comincino"],
-                     ["mangiare", "mangi", "mangiamo", "mangino"],
-                     ["studiare", "studi", "studiamo", "studino"]]},
+   "rows": [["cercare", "cerchi", "cerchiamo", "cerchino"],
+    ["pagare", "paghi", "paghiamo", "paghino"],
+    ["cominciare", "cominci", "cominciamo", "comincino"],
+    ["mangiare", "mangi", "mangiamo", "mangino"],
+    ["studiare", "studi", "studiamo", "studino"]]},
   "ex": [["Spero che tu *paghi* con la carta.", "Espero que pagues con tarjeta."],
-         ["Credo che *cerchino* un'altra casa.", "Creo que buscan otra casa."],
-         ["Voglio che *mangi* qualcosa.", "Quiero que coma algo."]],
-  "warn": "El castellano cambia la letra (*busque*, *pague*); el italiano "
-          "agrega la *h*: *cerchi*, *paghi*. Y nunca «mangii»: una sola *i* "
-          "(salvo *inviare* → *invii*, con *i* tónica)."},
+   ["Credo che *cerchino* un'altra casa.", "Creo que buscan otra casa."],
+   ["Voglio che *mangi* qualcosa.", "Quiero que coma algo."]]},
 
- {"h": "Disparadores mínimos",
-  "r": "Para practicar las formas alcanza con la señal: tras *spero che*, "
-       "*voglio che*, *credo che* y *è meglio che* usamos congiuntivo.",
+ {"h": "Spero che, voglio che, credo che",
+  "r": ("Para practicar, por ahora alcanza con cuatro comienzos que siempre lo piden: *spero che*"
+   " (espero que), *voglio che* (quiero que), *credo che* (creo que) y *è meglio che* (es "
+   "mejor que)."),
   "table": {"head": ["Señal", "Ejemplo"],
-            "rows": [["spero che", "Spero che tu *stia* meglio."],
-                     ["voglio che", "Voglio che *vengano* anche loro."],
-                     ["credo che", "Credo che *abbia* ragione."],
-                     ["è meglio che", "È meglio che *paghi* tu."]]},
+   "rows": [["spero che", "Spero che tu *stia* meglio."],
+    ["voglio che", "Voglio che *vengano* anche loro."],
+    ["credo che", "Credo che *abbia* ragione."],
+    ["è meglio che", "È meglio che *paghi* tu."]]},
   "ex": [["Spero che *finisca* presto.", "Espero que termine pronto."],
-         ["È meglio che *tu esca* prima.", "Es mejor que salgas antes."]],
-  "tip": "Por ahora la señal viene dada en cada ejercicio: tu trabajo es "
-         "armar bien la forma. Cuándo usarlo y cuándo no, en la semana 25."},
+   ["È meglio che *tu esca* prima.", "Es mejor que salgas antes."]]},
 ]},
 
 25: {
-"intro": "Ahora, el uso. El gran choque con el castellano son los verbos de "
-         "opinión: «creo que es tarde» va con indicativo en castellano y con "
-         "congiuntivo en italiano.",
+"intro": ("Ya sabés armar *che venga* y *che sia*. Falta saber cuándo. Casi siempre coincide con el"
+   " castellano, «quiero que vengas». La gran diferencia es una sola: nosotros decimos «creo"
+   " que **es** tarde», y el italiano, *credo che **sia** tardi*."),
 "blocks": [
- {"h": "La regla madre",
-  "r": "Congiuntivo después de *che* cuando el principal expresa **algo no "
-       "constatado** —opinión, duda, deseo, emoción— y los sujetos son "
-       "**distintos**.",
+ {"h": "Un hecho o algo que pasa por la cabeza",
+  "r": ("El verbo cambia cuando lo que decís no es un hecho sino algo que querés, dudás, sentís u"
+   " opinás: *voglio che tu venga*, *dubito che venga*, *ho paura che sia tardi*."),
+  "p": [("En casi todos esos casos el castellano hace lo mismo, así que podés confiar en lo que te"
+    " sale. La excepción son las opiniones, y tiene su propia pantalla.")],
   "table": {"head": ["Categoría", "Verbos", "Ejemplo"],
-            "rows": [["opinión", "credere (creer), pensare, ritenere (considerar), immaginare, mi sembra (me parece), ho l'impressione", "Credo che sia tardi. (Creo que es tarde.)"],
-                     ["duda", "dubitare (dudar), non sapere se, non è detto (no es seguro)", "Dubito che venga. (Dudo que venga.)"],
-                     ["deseo/voluntad", "volere, desiderare, preferire, sperare (esperar), lasciare, permettere", "Voglio che tu venga. (Quiero que vengas.)"],
-                     ["emoción", "essere contento, temere (temer), avere paura, mi dispiace, mi fa piacere, che peccato", "Sono contento che tu stia bene. (Me alegra que estés bien.)"],
-                     ["espera", "aspettare che (esperar a que)", "Aspetto che finisca. (Espero a que termine.)"],
-                     ["impersonales", "è necessario, è possibile, è difficile (es poco probable), bisogna (hace falta), può darsi (puede ser)", "È possibile che piova. (Puede que llueva.)"]]},
+   "rows": [["opinión",
+     ("credere (creer), pensare, ritenere (considerar), immaginare, mi sembra (me parece), ho "
+      "l'impressione"),
+     "Credo che sia tardi. (Creo que es tarde.)"],
+    ["duda", "dubitare (dudar), non sapere se, non è detto (no es seguro)", "Dubito che venga. (Dudo que venga.)"],
+    ["deseo/voluntad",
+     "volere, desiderare, preferire, sperare (esperar), lasciare, permettere",
+     "Voglio che tu venga. (Quiero que vengas.)"],
+    ["emoción",
+     "essere contento, temere (temer), avere paura, mi dispiace, mi fa piacere, che peccato",
+     "Sono contento che tu stia bene. (Me alegra que estés bien.)"],
+    ["espera", "aspettare che (esperar a que)", "Aspetto che finisca. (Espero a que termine.)"],
+    ["impersonales",
+     ("è necessario, è possibile, è difficile (es poco probable), bisogna (hace falta), può "
+      "darsi (puede ser)"),
+     "È possibile che piova. (Puede que llueva.)"]]},
   "ex": [["Spero che tu *stia* bene.", "Espero que estés bien."],
-         ["Voglio che tu *venga*.", "Quiero que vengas."],
-         ["Ho paura che *sia* tardi.", "Tengo miedo de que sea tarde."],
-         ["È possibile che *piova*.", "Puede que llueva."]]},
+   ["Voglio che tu *venga*.", "Quiero que vengas."],
+   ["Ho paura che *sia* tardi.", "Tengo miedo de que sea tarde."],
+   ["È possibile che *piova*.", "Puede que llueva."]]},
 
- {"h": "«Creo que es»: congiuntivo",
-  "q": [{"prompt": "¿Cuál está bien? «Creo que tiene razón.»", "answer": "Credo che abbia ragione.", "options": ["Credo che abbia ragione.", "Credo che ha ragione.", "Credo che avrà ragione."], "why": "*Credo che* es una opinión: congiuntivo, *abbia*. *Ha* lo daría por hecho."}, {"prompt": "Elegí la que va", "stem": "Penso che ___ una buona idea.", "answer": "sia", "options": ["sia", "è", "siano"], "why": "*Penso che* pide congiuntivo, y *una buona idea* es una sola: *sia*."}, {"prompt": "Elegí la que va", "stem": "Mi sembra che Marco ___ stanco.", "answer": "sia", "options": ["sia", "è", "sta"], "why": "*Mi sembra che* pide congiuntivo, y los estados van con *essere*: *sia stanco*."}],
-  "r": "*credere*, *pensare*, *sembrare* piden **congiuntivo**, aunque en "
-       "castellano vayan con indicativo: *Credo che sia tardi*.",
+ {"h": "Credo che sia: creo que es",
+  "q": [{"prompt": "¿Cuál está bien? «Creo que tiene razón.»",
+    "answer": "Credo che abbia ragione.",
+    "options": ["Credo che abbia ragione.", "Credo che ha ragione.", "Credo che avrà ragione."],
+    "why": "*Credo che* es una opinión: congiuntivo, *abbia*. *Ha* lo daría por hecho."},
+   {"prompt": "Elegí la que va",
+    "stem": "Penso che ___ una buona idea.",
+    "answer": "sia",
+    "options": ["sia", "è", "siano"],
+    "why": "*Penso che* pide congiuntivo, y *una buona idea* es una sola: *sia*."},
+   {"prompt": "Elegí la que va",
+    "stem": "Mi sembra che Marco ___ stanco.",
+    "answer": "sia",
+    "options": ["sia", "è", "sta"],
+    "why": "*Mi sembra che* pide congiuntivo, y los estados van con *essere*: *sia stanco*."}],
+  "r": ("Acá el castellano engaña. Nosotros decimos «creo que **es** tarde». En italiano una "
+   "opinión no es un hecho, y el verbo cambia: *credo che **sia** tardi*."),
+  "p": [("Pasa con *credo*, *penso*, *mi sembra* (me parece) e *immagino*. Son verbos que usás "
+    "todo el día, así que vale la pena practicarlos hasta que salgan solos.")],
   "ex": [["Credo che *abbia* ragione.", "Creo que tiene razón."],
-         ["Penso che *sia* una buona idea.", "Pienso que es una buena idea."],
-         ["Mi sembra che *sia* in ritardo.", "Me parece que está atrasado."],
-         ["Immagino che tu *sia* stanco.", "Imagino que estás cansado."]],
-  "warn": "En el italiano hablado se oye también *credo che è*; para "
-          "escribir y en un examen, se espera el congiuntivo.",
-  "tip": "*sperare* admite futuro: *spero che verrà* es correcto."},
+   ["Penso che *sia* una buona idea.", "Pienso que es una buena idea."],
+   ["Mi sembra che *sia* in ritardo.", "Me parece que está atrasado."],
+   ["Immagino che tu *sia* stanco.", "Imagino que estás cansado."]],
+  "warn": "Al hablar, muchos italianos dicen *credo che è*. Al escribir, queda mal."},
 
  {"h": "Adelanto: opinar sobre el pasado",
-  "q": [{"prompt": "«Creo que ya se fue.»", "stem": "Credo che ___ già partito.", "answer": "sia", "options": ["sia", "è", "abbia"], "why": "*Partire* va con *essere*, y *credo che* lo quiere en congiuntivo: *sia partito*."}],
-  "r": "Para opinar sobre algo que **ya pasó**: *sia* o *abbia* + participio. "
-       "Es el passato prossimo con el auxiliar en congiuntivo.",
+  "q": [{"prompt": "«Creo que ya se fue.»",
+    "stem": "Credo che ___ già partito.",
+    "answer": "sia",
+    "options": ["sia", "è", "abbia"],
+    "why": "*Partire* va con *essere*, y *credo che* lo quiere en congiuntivo: *sia partito*."}],
+  "r": ("Para opinar sobre algo que ya pasó, cambiás solo la primera pieza: *è andato a casa* da "
+   "*credo che **sia** andato a casa*, creo que se fue; *ha capito* da *penso che **abbia** "
+   "capito*."),
   "ex": [["Credo che *sia andato* a casa.", "Creo que se fue a casa."],
-         ["Penso che *abbia capito*.", "Creo que entendió."],
-         ["Spero che *siano arrivati* bene.", "Espero que hayan llegado bien."],
-         ["Mi sembra che *abbiano* già *mangiato*.", "Me parece que ya comieron."]],
-  "warn": "El auxiliar es el del passato prossimo: *è andato* → *sia andato*, "
-          "*ha capito* → *abbia capito*. Nada de «abbia andato».",
-  "tip": "Por ahora, como fórmula para opinar. El congiuntivo passato completo "
-         "llega en la semana 29."},
+   ["Penso che *abbia capito*.", "Creo que entendió."],
+   ["Spero che *siano arrivati* bene.", "Espero que hayan llegado bien."],
+   ["Mi sembra che *abbiano* già *mangiato*.", "Me parece que ya comieron."]]},
 
- {"h": "Cuándo NO va congiuntivo",
-  "q": [{"prompt": "¿Cuál está bien? «Es verdad que tiene razón.»", "answer": "È vero che ha ragione.", "options": ["È vero che ha ragione.", "È vero che abbia ragione.", "È vero che avesse ragione."], "why": "*È vero che* da algo por hecho: indicativo. El congiuntivo es para opinar o dudar."}, {"prompt": "Elegí la que va", "stem": "So che ___ tardi.", "answer": "è", "options": ["è", "sia", "fosse"], "why": "*So che*: lo sabés, es un hecho. Indicativo, *è*."}, {"prompt": "Elegí la que va", "stem": "Secondo me, ___ una buona idea.", "answer": "è", "options": ["è", "sia", "che sia"], "why": "*Secondo me* no lleva *che*, así que no pide congiuntivo: *è*."}],
-  "r": "Si el principal presenta **un hecho** (*so che*, *è vero che*, *vedo "
-       "che*) o hay *secondo me*: **indicativo**.",
+ {"h": "So che è tardi: cuando es un hecho",
+  "q": [{"prompt": "¿Cuál está bien? «Es verdad que tiene razón.»",
+    "answer": "È vero che ha ragione.",
+    "options": ["È vero che ha ragione.", "È vero che abbia ragione.", "È vero che avesse ragione."],
+    "why": "*È vero che* da algo por hecho: indicativo. El congiuntivo es para opinar o dudar."},
+   {"prompt": "Elegí la que va",
+    "stem": "So che ___ tardi.",
+    "answer": "è",
+    "options": ["è", "sia", "fosse"],
+    "why": "*So che*: lo sabés, es un hecho. Indicativo, *è*."},
+   {"prompt": "Elegí la que va",
+    "stem": "Secondo me, ___ una buona idea.",
+    "answer": "è",
+    "options": ["è", "sia", "che sia"],
+    "why": "*Secondo me* no lleva *che*, así que no pide congiuntivo: *è*."}],
+  "r": ("Si lo contás como un dato, el verbo queda como siempre: *so che è tardi*, sé que es "
+   "tarde; *vedo che sei stanco*, *è vero che ha ragione*."),
+  "p": [("También después de *secondo me*, aunque sea una opinión: *secondo me è una buona idea*. "
+    "No hay un *che*, así que no hay nada que cambiar. Es la manera más fácil de opinar sin "
+    "pensar en el verbo.")],
   "ex": [["*So che è* tardi.", "Sé que es tarde."],
-         ["*È vero che ha* ragione.", "Es verdad que tiene razón."],
-         ["*Vedo che sei* stanco.", "Veo que estás cansado."],
-         ["*Secondo me, è* una buona idea.", "Para mí, es una buena idea."]],
-  "tip": "Si la información se da como dato, indicativo. Si pasa por la "
-         "cabeza de alguien —creo, espero, temo, quiero, dudo—, congiuntivo.",
-  "more": ["Otros que presentan hechos y van con indicativo: *è certo che*, "
-           "*è chiaro che*, *dico che*, *sono sicuro che*."]},
+   ["*È vero che ha* ragione.", "Es verdad que tiene razón."],
+   ["*Vedo che sei* stanco.", "Veo que estás cansado."],
+   ["*Secondo me, è* una buona idea.", "Para mí, es una buena idea."]],
+  "more": [("Otros que presentan hechos y van con indicativo: *è certo che*, *è chiaro che*, *dico "
+    "che*, *sono sicuro che*.")]},
 
- {"h": "Mismo sujeto: infinitivo",
-  "q": [{"prompt": "¿Cuál está bien? «Creo que tengo razón.»", "answer": "Credo di avere ragione.", "options": ["Credo di avere ragione.", "Credo che io abbia ragione.", "Credo avere ragione."], "why": "El que cree y el que tiene razón es el mismo: *di* + infinitivo, *credo di avere*."}, {"prompt": "¿Cuál está bien? «Quiero irme mañana.»", "answer": "Voglio partire domani.", "options": ["Voglio partire domani.", "Voglio di partire domani.", "Voglio che parta domani."], "why": "El que quiere y el que se va es el mismo: infinitivo, y *volere* va sin *di*."}, {"prompt": "«Espero llegar a tiempo.» (yo)", "stem": "Spero ___ in tempo.", "answer": "di arrivare", "options": ["di arrivare", "che arrivi", "arrivare"], "why": "Mismo sujeto en los dos: *spero di* + infinitivo."}],
-  "r": "Si el sujeto es **el mismo**, nada de *che*: *di* + infinitivo. "
-       "Castellano: «creo que tengo»; italiano: *credo di avere*.",
+ {"h": "Credo di avere ragione: el mismo que piensa",
+  "q": [{"prompt": "¿Cuál está bien? «Creo que tengo razón.»",
+    "answer": "Credo di avere ragione.",
+    "options": ["Credo di avere ragione.", "Credo che io abbia ragione.", "Credo avere ragione."],
+    "why": "El que cree y el que tiene razón es el mismo: *di* + infinitivo, *credo di avere*."},
+   {"prompt": "¿Cuál está bien? «Quiero irme mañana.»",
+    "answer": "Voglio partire domani.",
+    "options": ["Voglio partire domani.", "Voglio di partire domani.", "Voglio che parta domani."],
+    "why": "El que quiere y el que se va es el mismo: infinitivo, y *volere* va sin *di*."},
+   {"prompt": "«Espero llegar a tiempo.» (yo)",
+    "stem": "Spero ___ in tempo.",
+    "answer": "di arrivare",
+    "options": ["di arrivare", "che arrivi", "arrivare"],
+    "why": "Mismo sujeto en los dos: *spero di* + infinitivo."}],
+  "r": ("Si el que piensa y el que hace son la misma persona, no va *che*. Va *di* y el verbo sin"
+   " cambiar: *credo **di avere** ragione*, creo que tengo razón; *spero **di arrivare** in "
+   "tempo*."),
+  "p": ["Con *volere* y *preferire* ni siquiera va *di*, igual que en castellano: *voglio partire*."],
   "ex": [["Credo *di avere* ragione.", "Creo que tengo razón. (mismo sujeto)"],
-         ["Spero *di arrivare* in tempo.", "Espero llegar a tiempo."],
-         ["Voglio *partire* domani.", "Quiero irme mañana. (sin di)"],
-         ["Voglio che tu *parta* domani.", "Quiero que te vayas mañana."]],
-  "warn": "*volere*, *potere*, *dovere*, *preferire*, *desiderare* van con "
-          "infinitivo **sin** *di*: *voglio partire*. *sperare*, *credere*, "
-          "*pensare* piden *di*: *spero di partire*."},
- {"h": "Conjunciones con congiuntivo",
-  "r": "Algunas conjunciones piden **siempre** congiuntivo: *benché*, "
-       "*sebbene*, *affinché*, *purché*, *prima che*, *senza che*, *a meno che*.",
+   ["Spero *di arrivare* in tempo.", "Espero llegar a tiempo."],
+   ["Voglio *partire* domani.", "Quiero irme mañana. (sin di)"],
+   ["Voglio che tu *parta* domani.", "Quiero que te vayas mañana."]],
+  "warn": "*Credo che ho ragione* sale solo, porque es palabra por palabra lo que decimos nosotros."},
+ {"h": "Benché, prima che, a meno che",
+  "qq": [{"prompt": "Elegí la que va",
+    "stem": "Ti chiamo prima che tu ___.",
+    "answer": "parta",
+    "options": ["parta", "parti", "partire"],
+    "why": "*Prima che* pide siempre congiuntivo. *Partire* solo iría con *prima di*."},
+   {"prompt": "Elegí la que va",
+    "stem": "Anche se ___, esco.",
+    "answer": "piove",
+    "options": ["piove", "piova", "piovere"],
+    "why": "*Anche se* va con indicativo: *piove*. El que pide congiuntivo es *benché*."},
+   {"prompt": "Elegí la que va",
+    "stem": "Esco, benché ___ freddo.",
+    "answer": "faccia",
+    "options": ["faccia", "fa", "fare"],
+    "why": "*Benché* pide siempre congiuntivo: *faccia*. Con *anche se* iría *fa*."}],
+  "r": ("Algunas palabras para unir frases lo piden siempre: *prima che sia tardi*, antes de que "
+   "sea tarde; *senza che*, sin que; *a meno che*, a menos que; *purché*, con tal de que."),
+  "p": [("Con *benché* (aunque) no importa si es un hecho: *benché **sia** stanco, lavora*, aunque"
+    " está cansado, trabaja.")],
   "table": {"head": ["Conjunción", "Significa", "Ejemplo"],
-            "rows": [["benché / sebbene", "aunque", "Esco, benché piova."],
-                     ["affinché", "para que", "Te lo dico affinché tu capisca."],
-                     ["perché + congiuntivo", "para que (con indicativo: porque)", "Te lo dico perché tu capisca."],
-                     ["purché", "con tal de que", "Vengo purché ci sia posto."],
-                     ["prima che", "antes de que", "Parto prima che sia buio."],
-                     ["senza che", "sin que", "Esce senza che nessuno lo veda."],
-                     ["a meno che (non)", "a menos que", "Vengo, a meno che non piova."]]},
+   "rows": [["benché / sebbene", "aunque", "Esco, benché piova."],
+    ["affinché", "para que", "Te lo dico affinché tu capisca."],
+    ["perché + congiuntivo", "para que (con indicativo: porque)", "Te lo dico perché tu capisca."],
+    ["purché", "con tal de que", "Vengo purché ci sia posto."],
+    ["prima che", "antes de que", "Parto prima che sia buio."],
+    ["senza che", "sin que", "Esce senza che nessuno lo veda."],
+    ["a meno che (non)", "a menos que", "Vengo, a meno che non piova."]]},
   "ex": [["*Benché sia* stanco, lavora.", "Aunque está cansado, trabaja."],
-         ["Te lo ripeto *affinché tu capisca*.", "Te lo repito para que entiendas."],
-         ["Ti presto l'auto *purché tu la usi* con cura.", "Te presto el auto con tal de que lo uses con cuidado."],
-         ["Chiamami *prima che sia* tardi.", "Llamame antes de que sea tarde."]],
-  "warn": "*anche se* va con **indicativo**: *anche se è stanco, lavora*. "
-          "Con el mismo sujeto y *prima*, *senza*: infinitivo (*prima di "
-          "partire*, *senza dire nulla*).",
+   ["Te lo ripeto *affinché tu capisca*.", "Te lo repito para que entiendas."],
+   ["Ti presto l'auto *purché tu la usi* con cura.", "Te presto el auto con tal de que lo uses con cuidado."],
+   ["Chiamami *prima che sia* tardi.", "Llamame antes de que sea tarde."]],
+  "warn": ("Hay otro «aunque», *anche se*, que hace lo contrario y nunca cambia el verbo: *anche se "
+   "**è** stanco, lavora*."),
   "more": ["Tras *a meno che*, el *non* no niega: *a meno che non piova*.",
-           "*perché* tiene dos caras y el modo decide: *te lo ripeto perché "
-           "non capisci* (porque no entendés: causa, indicativo) / *te lo "
-           "ripeto perché tu capisca* (para que entiendas: fin, congiuntivo)."],
-  "qq": [{"prompt": "Elegí la que va", "stem": "Ti chiamo prima che tu ___.", "answer": "parta", "options": ["parta", "parti", "partire"], "why": "*Prima che* pide siempre congiuntivo. *Partire* solo iría con *prima di*."},
-         {"prompt": "Elegí la que va", "stem": "Anche se ___, esco.", "answer": "piove", "options": ["piove", "piova", "piovere"], "why": "*Anche se* va con indicativo: *piove*. El que pide congiuntivo es *benché*."},
-         {"prompt": "Elegí la que va", "stem": "Esco, benché ___ freddo.", "answer": "faccia", "options": ["faccia", "fa", "fare"], "why": "*Benché* pide siempre congiuntivo: *faccia*. Con *anche se* iría *fa*."}]},
+   ("*perché* tiene dos caras y el modo decide: *te lo ripeto perché non capisci* (porque no "
+    "entendés: causa, indicativo) / *te lo ripeto perché tu capisca* (para que entiendas: "
+    "fin, congiuntivo).")]},
 
 
- {"h": "Negar un verbo declarativo",
-  "r": "*dire*, *sapere*, *vedere* dan un hecho (indicativo); en **negativo** "
-       "o con duda pasan a congiuntivo: *non dico che sia*.",
+ {"h": "Non dico che sia: cuando negás",
+  "r": ("*Dico che è stanco* cuenta un hecho. Si lo negás, deja de serlo y el verbo cambia: *non "
+   "dico che **sia** stanco*, no digo que esté cansado. En castellano pasa igual."),
   "ex": [["Dico che *è* stanco.", "Digo que está cansado."],
-         ["*Non dico che sia* stanco.", "No digo que esté cansado."],
-         ["*Non penso che* tu *abbia* torto.", "No creo que te equivoques."],
-         ["Non so se *viene*.", "No sé si viene."]],
-  "warn": "Tras *non so se* valen los dos: indicativo al hablar (*non so se "
-          "viene*), congiuntivo en registro cuidado (*non so se venga*). "
-          "*Non sono sicuro che*: congiuntivo."},
+   ["*Non dico che sia* stanco.", "No digo que esté cansado."],
+   ["*Non penso che* tu *abbia* torto.", "No creo que te equivoques."],
+   ["Non so se *viene*.", "No sé si viene."]],
+  "warn": ("Con *non so se*, no sé si, al hablar no cambia: *non so se viene*. Al escribir vas a ver"
+   " también *non so se venga*.")},
 
- {"h": "Relativas y superlativos",
-  "r": "Con un antecedente **buscado o indefinido**, o tras un superlativo, la "
-       "relativa lleva congiuntivo: *cerco un posto che sia tranquillo*.",
+ {"h": "Cerco un posto che sia tranquillo",
+  "r": ("Si buscás algo que no sabés si existe, cambia, como en castellano: *cerco un ristorante "
+   "che **serva** cucina vegana*. Si ya lo conocés, no: *conosco un ristorante che **serve**"
+   " cucina vegana*."),
   "ex": [["Cerco un ristorante che *serva* cucina vegana.", "Busco un restaurante que sirva cocina vegana."],
-         ["Conosco un ristorante che *serve* cucina vegana.", "Conozco un restaurante que sirve cocina vegana."],
-         ["È la persona più simpatica che *io conosca*.", "Es la persona más simpática que conozco."],
-         ["Chiunque *venga* è benvenuto.", "Quien venga es bienvenido."]],
-  "tip": "Si el antecedente **existe y lo conocés**, indicativo. Si lo "
-         "**buscás o no sabés si existe**, congiuntivo.",
-  "warn": "Ojo: en castellano decís «la más linda que vi» (indicativo); en "
-          "italiano, *la più bella che abbia mai visto*. Hablando se oye *che "
-          "ho visto*; escrito, congiuntivo."},
+   ["Conosco un ristorante che *serve* cucina vegana.", "Conozco un restaurante que sirve cocina vegana."],
+   ["È la persona più simpatica che *io conosca*.", "Es la persona más simpática que conozco."],
+   ["Chiunque *venga* è benvenuto.", "Quien venga es bienvenido."]],
+  "warn": ("Una diferencia. Nosotros decimos «la más linda que **vi**», y el italiano escrito, *la "
+   "più bella che **abbia** mai visto*.")},
 
  {"h": "Opinar y matizar sin imponer",
-  "r": "La opinión se **presenta como tuya**: *secondo me* (+ indicativo), *mi "
-       "sembra che* (+ congiuntivo). *Forse* y *non so se* matizan.",
+  "r": ("Para dar tu opinión sin que suene a orden, presentala como tuya: *secondo me è troppo "
+   "caro*, para mí es demasiado caro; *mi sembra che sia una buona idea*."),
+  "p": ["Para no estar de acuerdo, primero reconocé algo del otro: *capisco, però…*, entiendo, pero…"],
   "ex": [["*Secondo me* è troppo caro.", "Para mí es demasiado caro."],
-         ["*Mi sembra che* sia una buona idea.", "Me parece que es una buena idea."],
-         ["*Mi sa che* ha ragione lei.", "Me da que tiene razón ella."],
-         ["*Non so se* sia la soluzione giusta.", "No sé si es la solución correcta."]],
-  "warn": "*Hai torto* o *è così e basta* cierran la charla. Para disentir, primero "
-          "concedé algo: *capisco, però…*, *può darsi, ma secondo me…*.",
-  "tip": "*Mi sa che* (me da que) es coloquial y va con indicativo; *direi che* "
-         "(diría que) sirve en cualquier registro.",
-  "more": ["Pasarse de matices también confunde: *forse, non so, magari, può "
-           "darsi…* todo junto parece que no tenés opinión. Uno o dos alcanzan."]},
+   ["*Mi sembra che* sia una buona idea.", "Me parece que es una buena idea."],
+   ["*Mi sa che* ha ragione lei.", "Me da que tiene razón ella."],
+   ["*Non so se* sia la soluzione giusta.", "No sé si es la solución correcta."]],
+  "warn": "*Hai torto*, estás equivocado, cierra la charla.",
+  "tip": ("Entre amigos se oye mucho *mi sa che*, «me da que», y ahí el verbo no cambia: *mi sa che"
+   " ha ragione lei*."),
+  "more": [("Pasarse de matices también confunde: *forse, non so, magari, può darsi…* todo junto "
+    "parece que no tenés opinión. Uno o dos alcanzan.")]},
 ]},
 
 26: {
-"intro": "Cierre de la segunda estación: pasados y futuros ordenados, el "
-         "trapassato prossimo, los pronombres combinados con *ne* y *ci*, y "
-         "el congiuntivo presente.",
+"intro": ("Cierre de la segunda estación, sin teoría nueva. Repasás los tiempos que ya sabés, las "
+   "palabritas como *glielo* y *ne*, y el congiuntivo. Si algo no te suena, volvé a su "
+   "semana antes de entrar al examen."),
 "parts": [
  {"h": "Repaso: los tiempos del pasado y del futuro", "blocks": [0, 1, 2, 3],
   "match": r"^(?!.*piac).*(futuro|condicional|condizionale|imperfetto|passato|trapassato|tiempo|auxiliar|reflexivo)"},
@@ -1823,108 +1878,103 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "El mapa de los tiempos",
-  "r": "Dos mecanismos: terminación sobre la raíz (presente, imperfetto, "
-       "futuro, condizionale) o auxiliar + participio (tiempos compuestos).",
+  "r": ("Todos los tiempos se arman de una de estas dos maneras. O le cambiás el final al verbo, "
+   "*lavoro*, *lavoravo*, *lavorerò*. O usás dos piezas, *avere* o *essere* y el verbo, *ho "
+   "lavorato*, *avevo lavorato*."),
   "table": {"head": ["Tiempo", "Se forma", "Sirve para", "Ejemplo"],
-            "rows": [["presente", "raíz + terminación", "ahora, habitual, futuro cercano", "lavoro (trabajo)"],
-                     ["passato prossimo", "avere/essere + participio", "hecho pasado y terminado", "ho lavorato (trabajé)"],
-                     ["imperfetto", "raíz + -avo/-evo/-ivo", "fondo, costumbre, descripción", "lavoravo (trabajaba)"],
-                     ["trapassato prossimo", "avevo/ero + participio", "pasado anterior a otro pasado", "avevo lavorato (había trabajado)"],
-                     ["futuro semplice", "raíz de futuro + -ò, -ai, -à", "porvenir y suposición", "lavorerò (voy a trabajar)"],
-                     ["futuro anteriore", "avrò/sarò + participio", "terminado antes de un futuro", "avrò lavorato (habré trabajado)"],
-                     ["condizionale", "raíz de futuro + -ei, -esti, -ebbe", "cortesía, deseo, noticia no confirmada", "lavorerei (trabajaría)"]]},
+   "rows": [["presente", "raíz + terminación", "ahora, habitual, futuro cercano", "lavoro (trabajo)"],
+    ["passato prossimo", "avere/essere + participio", "hecho pasado y terminado", "ho lavorato (trabajé)"],
+    ["imperfetto", "raíz + -avo/-evo/-ivo", "fondo, costumbre, descripción", "lavoravo (trabajaba)"],
+    ["trapassato prossimo", "avevo/ero + participio", "pasado anterior a otro pasado", "avevo lavorato (había trabajado)"],
+    ["futuro semplice", "raíz de futuro + -ò, -ai, -à", "porvenir y suposición", "lavorerò (voy a trabajar)"],
+    ["futuro anteriore", "avrò/sarò + participio", "terminado antes de un futuro", "avrò lavorato (habré trabajado)"],
+    ["condizionale", "raíz de futuro + -ei, -esti, -ebbe", "cortesía, deseo, noticia no confirmada", "lavorerei (trabajaría)"]]},
   "ex": [["Ieri *ho lavorato* tanto.", "Ayer trabajé mucho."],
-         ["Da ragazzo *lavoravo* in un bar.", "De joven trabajaba en un bar."],
-         ["Domani *lavorerò* da casa.", "Mañana voy a trabajar desde casa."],
-         ["*Lavorerei* volentieri con te.", "Trabajaría con gusto con vos."]]},
+   ["Da ragazzo *lavoravo* in un bar.", "De joven trabajaba en un bar."],
+   ["Domani *lavorerò* da casa.", "Mañana voy a trabajar desde casa."],
+   ["*Lavorerei* volentieri con te.", "Trabajaría con gusto con vos."]]},
 
  {"h": "El trapassato prossimo (repaso de la semana 16)",
-  "r": "Imperfetto de *avere* o *essere* + participio: lo que pasó **antes** "
-       "de otro hecho pasado.",
+  "r": ("*Avevo* o *ero* y el verbo, para lo que ya había pasado antes de otra cosa: *quando sono"
+   " arrivato, il film era già cominciato*."),
   "ex": [["*Avevo* già *mangiato*.", "Ya había comido."],
-         ["Non *avevo* mai *visto* Roma.", "Nunca había visto Roma."],
-         ["Quando sono arrivato, il film *era* già *cominciato*.", "Cuando llegué, la película ya había empezado."]],
-  "warn": "Al hablar decimos «cuando llegué, la película ya empezó». En "
-          "italiano, el hecho anterior va en trapassato: *era già "
-          "cominciato*.",
-  "tip": "El auxiliar se elige como en el passato prossimo: *avevo "
-         "mangiato*, *ero uscito*."},
+   ["Non *avevo* mai *visto* Roma.", "Nunca había visto Roma."],
+   ["Quando sono arrivato, il film *era* già *cominciato*.", "Cuando llegué, la película ya había empezado."]],
+  "warn": ("Al hablar decimos «cuando llegué, la película ya empezó». En italiano, el hecho anterior"
+   " va en trapassato: *era già cominciato*.")},
 
- {"h": "Auxiliar: la decisión de cada frase",
-  "r": "*essere*: desplazamiento (*andare*), permanencia (*stare, "
-       "rimanere, essere*), cambio de estado, reflexivos y familia de "
-       "*piacere*. *avere*: casi todo lo demás.",
+ {"h": "Ho o sono: repaso",
+  "r": ("Va *sono* si la persona terminó en otro lugar o en otro estado, *sono uscito*, *sono "
+   "diventato papà*; si el verbo lleva *mi*, *ti*, *si*; y con *piacere* y su familia. Para "
+   "todo lo demás, *ho*."),
+  "p": ["*Camminare*, *viaggiare* y *nuotare* son de moverse, pero cuentan la actividad y van con *ho*."],
   "ex": [["Anna *è uscita* presto.", "Ana salió temprano."],
-         ["*Sono diventato* papà.", "Me convertí en papá."],
-         ["*Ho camminato* tanto.", "Caminé mucho."],
-         ["Mi *è piaciuta* la cena.", "Me gustó la cena."]],
-  "warn": "Con *avere*, el participio concuerda con *lo, la, li, le, ne* "
-          "delante (*le ho viste, ne ho comprate due*); con *mi, ti, ci, vi* "
-          "es opcional.",
-  "tip": "Moverse no alcanza: *camminare*, *viaggiare* y *nuotare* van con "
-         "*avere*.",
-  "more": ["Con *essere*, el participio concuerda con el sujeto: *Anna è "
-           "uscita*, *i ragazzi sono arrivati*. También van con *essere* "
-           "los pronominales (*mi sono accorto*) y los impersonales (*è "
-           "successo*)."]},
+   ["*Sono diventato* papà.", "Me convertí en papá."],
+   ["*Ho camminato* tanto.", "Caminé mucho."],
+   ["Mi *è piaciuta* la cena.", "Me gustó la cena."]],
+  "warn": "Con *ho*, el final cambia solo si delante hay *lo, la, li, le* o *ne*: *le ho vist**e***.",
+  "more": [("Con *essere*, el participio concuerda con el sujeto: *Anna è uscita*, *i ragazzi sono "
+    "arrivati*. También van con *essere* los pronominales (*mi sono accorto*) y los "
+    "impersonales (*è successo*).")]},
 
  {"h": "Raíces de futuro y condizionale",
-  "r": "La raíz irregular del futuro es la misma del condizionale: *sarò / "
-       "sarei*, *vorrò / vorrei*.",
+  "r": ("El futuro y el condizionale empiezan igual, así que se aprenden juntos: *sarò*, *sarei*;"
+   " *vorrò*, *vorrei*; *dovrò*, *dovrei*."),
   "table": {"head": ["Verbo", "Raíz", "Verbo", "Raíz"],
-            "rows": [["essere", "sar-", "avere", "avr-"],
-                     ["andare", "andr-", "potere", "potr-"],
-                     ["volere", "vorr-", "venire", "verr-"],
-                     ["dovere", "dovr-", "sapere", "sapr-"],
-                     ["vedere", "vedr-", "rimanere", "rimarr-"],
-                     ["tenere", "terr-", "bere", "berr-"],
-                     ["fare", "far-", "dare", "dar-"]]},
+   "rows": [["essere", "sar-", "avere", "avr-"],
+    ["andare", "andr-", "potere", "potr-"],
+    ["volere", "vorr-", "venire", "verr-"],
+    ["dovere", "dovr-", "sapere", "sapr-"],
+    ["vedere", "vedr-", "rimanere", "rimarr-"],
+    ["tenere", "terr-", "bere", "berr-"],
+    ["fare", "far-", "dare", "dar-"]]},
   "ex": [["*Verrò* alla festa.", "Voy a ir a la fiesta."],
-         ["*Verrei*, ma non posso.", "Iría, pero no puedo."],
-         ["Domani *dovrò* lavorare.", "Mañana voy a tener que trabajar."],
-         ["*Dovresti* riposarti.", "Deberías descansar."]]},
+   ["*Verrei*, ma non posso.", "Iría, pero no puedo."],
+   ["Domani *dovrò* lavorare.", "Mañana voy a tener que trabajar."],
+   ["*Dovresti* riposarti.", "Deberías descansar."]]},
 
  {"h": "Pronombres combinados, ne y ci",
-  "r": "Indirecto primero y *-i* → **-e**: *me lo*; *gli* + *lo* → "
-       "**glielo**. *ne*: cantidad o «de eso». *ci*: lugar.",
+  "r": ("Cuando van dos juntas, *mi* se vuelve *me*: *me lo dai?* «Se lo» es *glielo*. *Ne* es "
+   "«de eso» o la cantidad, *ne ho tre*. *Ci* es «ahí» o «en eso», *ci vado*, *ci penso*."),
   "ex": [["*Me lo* dai?", "¿Me lo das?"],
-         ["*Glielo* dico io.", "Se lo digo yo."],
-         ["Quanti libri hai? *Ne* ho tre.", "¿Cuántos libros tenés? Tengo tres."],
-         ["Vai a Roma? Sì, *ci* vado domani.", "¿Vas a Roma? Sí, voy mañana."]]},
+   ["*Glielo* dico io.", "Se lo digo yo."],
+   ["Quanti libri hai? *Ne* ho tre.", "¿Cuántos libros tenés? Tengo tres."],
+   ["Vai a Roma? Sì, *ci* vado domani.", "¿Vas a Roma? Sí, voy mañana."]]},
 
  {"h": "Congiuntivo presente",
-  "r": "Después de *penso che, credo che, voglio che, spero che*: "
-       "**congiuntivo**. Con *so che* y *è vero che*, indicativo.",
+  "r": ("Después de *voglio che*, *spero che*, *credo che* y *penso che*, el verbo cambia: *penso"
+   " che **sia** tardi*. Después de *so che* o *vedo che* no, porque es un hecho: *so che "
+   "**è** tardi*."),
   "table": {"head": ["", "parlare", "prendere", "essere", "avere"],
-            "rows": [["io/tu/lui", "parli", "prenda", "sia", "abbia"],
-                     ["noi", "parliamo", "prendiamo", "siamo", "abbiamo"],
-                     ["voi", "parliate", "prendiate", "siate", "abbiate"],
-                     ["loro", "parlino", "prendano", "siano", "abbiano"]]},
+   "rows": [["io/tu/lui", "parli", "prenda", "sia", "abbia"],
+    ["noi", "parliamo", "prendiamo", "siamo", "abbiamo"],
+    ["voi", "parliate", "prendiate", "siate", "abbiate"],
+    ["loro", "parlino", "prendano", "siano", "abbiano"]]},
   "ex": [["Penso che *sia* tardi.", "Creo que es tarde."],
-         ["Voglio che tu *venga*.", "Quiero que vengas."],
-         ["So che *è* tardi.", "Sé que es tarde. (dato: indicativo)"]],
-  "warn": "*Credo che sia tardi*, nunca «credo che è tardi». Y con el mismo "
-          "sujeto, *di* + infinitivo: *credo di avere ragione*."},
+   ["Voglio che tu *venga*.", "Quiero que vengas."],
+   ["So che *è* tardi.", "Sé que es tarde. (dato: indicativo)"]],
+  "warn": ("*Credo che sia tardi*, nunca «credo che è tardi». Y con el mismo sujeto, *di* + "
+   "infinitivo: *credo di avere ragione*.")},
 
- {"h": "Repaso: trampas de los verbos",
-  "r": "1. *mi sono lavato*, jamás «mi ho lavato». 2. *parleremo* ≠ "
-       "*parleremmo*. 3. Futuro después de *quando*.",
+ {"h": "Tres errores con los verbos",
+  "r": ("Tres cosas para revisar. Es *mi **sono** lavato*, nunca con *ho*. *Parleremo* es "
+   "«hablaremos» y *parleremmo*, «hablaríamos». Y después de *quando* va futuro: *quando "
+   "arriverai*."),
   "ex": [["Stamattina *mi sono alzato* tardi.", "Hoy a la mañana me levanté tarde."],
-         ["Domani *parleremo* con lui.", "Mañana vamos a hablar con él."],
-         ["*Parleremmo* volentieri con lui.", "Hablaríamos con gusto con él."],
-         ["Quando *arriverai*, ti chiamerò.", "Cuando llegues, te llamo."]],
-  "tip": "Y detrás de *se* hipotético, nunca condizionale: «se avrei» no "
-         "existe."},
+   ["Domani *parleremo* con lui.", "Mañana vamos a hablar con él."],
+   ["*Parleremmo* volentieri con lui.", "Hablaríamos con gusto con él."],
+   ["Quando *arriverai*, ti chiamerò.", "Cuando llegues, te llamo."]]},
 
- {"h": "Repaso: trampas de la frase",
-  "r": "4. *migliore* adjetivo, *meglio* adverbio. 5. *più alto di Luca*, "
-       "pero *più simpatico che bello*. 6. *qualche* + singular.",
+ {"h": "Tres errores con las palabras",
+  "r": ("Tres más. *Migliore* acompaña a una cosa y *meglio*, a un verbo. «Que» es *di* si "
+   "comparás dos personas, y *che* si comparás dos cualidades. Y *qualche* va siempre en "
+   "singular: *qualche amico*."),
   "ex": [["È il mio *migliore* amico.", "Es mi mejor amigo."],
-         ["Canta *meglio* di me.", "Canta mejor que yo."],
-         ["È più simpatico *che* bello.", "Es más simpático que lindo."],
-         ["Ho *qualche* amico a Roma.", "Tengo algunos amigos en Roma."]],
-  "tip": "7. *mio padre*, sin artículo; pero *il loro padre* y *i miei "
-         "fratelli*, con artículo."},
+   ["Canta *meglio* di me.", "Canta mejor que yo."],
+   ["È più simpatico *che* bello.", "Es más simpático que lindo."],
+   ["Ho *qualche* amico a Roma.", "Tengo algunos amigos en Roma."]],
+  "tip": ("Y con la familia: *mio padre* va sin artículo, pero *i miei fratelli* y *il loro padre* "
+   "lo llevan.")},
 
  {"h": "Las tres Italias: cómo suena cada región",
   "r": "Italia tiene **tres grandes zonas** de habla: norte, centro y sur. El "

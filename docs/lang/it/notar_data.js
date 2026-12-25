@@ -153,7 +153,7 @@
       }
     },
     24: {
-      "Cómo se arma": {
+      "Vengo, venga: cómo se arma": {
         ex: [["vengo → che io *venga*", "vengo → que yo venga"],
              ["faccio → che tu *faccia*", "hago → que vos hagas"],
              ["finisco → che lui *finisca*", "termino → que él termine"],
@@ -166,7 +166,7 @@
       }
     },
     25: {
-      "«Creo que es»: congiuntivo": {
+      "Credo che sia: creo que es": {
         ex: [["Credo che *abbia* ragione.", "Creo que tiene razón."],
              ["Penso che *sia* una buona idea.", "Pienso que es una buena idea."],
              ["Mi sembra che *sia* in ritardo.", "Me parece que está atrasado."],
@@ -177,7 +177,7 @@
         pq: ["Es el instinto del castellano, «creo que tiene». Pero ninguno de los ejemplos dice *ha*: dicen *abbia*, *sia*, *parta*.", "*Penso che sia una buona idea* no duda nada, y va en congiuntivo igual. Alcanza con que sea una opinión."],
         no: "«Creo que es» → *credo che sia*. En italiano, opinar no es afirmar: pide congiuntivo."
       },
-      "Mismo sujeto: infinitivo": {
+      "Credo di avere ragione: el mismo que piensa": {
         ex: [["Credo *di avere* ragione.", "Creo que tengo razón."],
              ["Spero *di arrivare* in tempo.", "Espero llegar a tiempo."],
              ["Spero che tu *arrivi* in tempo.", "Espero que llegues a tiempo."],
