@@ -545,3 +545,4 @@ html[data-lang="it"] .text.lee::after { background: var(--cenefa) repeat-x 0 0 /
 .v2 { margin: 16px 0 0; padding: 14px 16px; border-radius: 16px; background: color-mix(in srgb, var(--prim) 8%, transparent); }
 .v2 h3 { margin: 0 0 6px; } .v2 p { margin: 0 0 4px; } .v2 s { color: var(--gri); }
 html[data-theme="dark"] .pliego .sello { filter: brightness(.86); }
+@media (min-width: 760px) { .portada .franja { height: 220px; } }
