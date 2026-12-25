@@ -406,7 +406,7 @@
         "di motori non ne capisco niente": "de motores no entiendo nada",
         "apparecchiare la tavola": "poner la mesa",
         "arrangiarsi": "arreglárselas, rebuscárselas",
-        "me ne sono pentito": "me arrepentí (pentirsi = arrepentirse)"
+        "ne ho pagato le conseguenze": "pagué las consecuencias (de eso)"
       } },
 
     { week: 41, level: "C1", title: "Dalla finestra",

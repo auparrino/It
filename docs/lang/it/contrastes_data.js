@@ -124,7 +124,7 @@
     },
     {
       id: "modos", tipo: "modo", week: 25, t: "è · sia · sarebbe · fosse", sub: "Indicativo, congiuntivo y condizionale",
-      por: "«Creo que **está** en casa», pero *credo che **sia** a casa*. El italiano separa lo que **es** de lo que alguien **piensa, quiere o imagina**. Preguntate cuál de los cuatro dibujos es.",
+      por: "«Creo que **está** en casa», pero *credo che **sia** a casa*. El italiano separa lo que **es** de lo que alguien **piensa, quiere o imagina**. Preguntate qué está haciendo el que habla.",
       pide: "¿Qué hace el que habla?",
       g: [
         { n: "indicativo", op: "Dice que es así", es: "es así, lo digo yo", corto: "es así", aca: "se dice que es así", vin: "=**está** en casa", week: 5 },

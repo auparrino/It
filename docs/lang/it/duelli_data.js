@@ -605,7 +605,7 @@
       { s: "___ in macchina, ascolto sempre la radio.", a: "Guidando", b: "Guidato", cue: "ascolto sempre", why: "Las dos cosas a la vez: gerundio.", k: 0 },
       { s: "Ogni mattina beveva il caffè ___ il giornale.", a: "leggendo", b: "letto", cue: "beveva il caffè", why: "A la vez (mientras tomaba el café): gerundio.", k: 0 },
       { s: "Sono caduto ___ le scale di casa.", a: "scendendo", b: "sceso", cue: "Sono caduto", why: "Te caíste mientras bajabas: gerundio.", k: 0 },
-      { s: "___ di più, avresti già finito.", a: "Lavorando", b: "Lavorato", cue: "avresti", why: "Una condición (si trabajaras más): gerundio.", k: 0 },
+      { s: "___ di più, avresti già finito.", a: "Lavorando", b: "Lavorato", cue: "avresti", why: "Una condición (si hubieras trabajado más): gerundio.", k: 0 },
       { s: "___ la strada, guarda sempre a destra e a sinistra.", a: "Attraversando", b: "Attraversata", cue: "guarda sempre", why: "Mientras cruzás: gerundio.", k: 0 },
       { s: "___ la cena, siamo usciti a fare due passi.", a: "Finita", b: "Finendo", cue: "siamo usciti", why: "Primero terminó la cena, después salieron: participio absoluto, que concuerda (finita).", k: 1 },
       { s: "___ la lettera, l'ha rimessa nella busta.", a: "Letta", b: "Leggendo", cue: "l'ha rimessa", why: "Primero la leyó, después la guardó: letta.", k: 1 },
