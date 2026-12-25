@@ -488,6 +488,7 @@ LESSONS = {
  {"h": "Pedidos, pronombres y adverbios", "blocks": [2, 3]},
  {"h": "Preguntas y verbos de decir", "blocks": [4, 5]},
  {"h": "Atribuir y resumir", "blocks": [6]},
+ {"h": "Quedar: los verbos", "blocks": [7]},
 ],
 "blocks": [
  {"h": "Ele disse que ia",
@@ -591,6 +592,85 @@ LESSONS = {
   "warn": "«según» es *segundo* (nunca «según»). Con pronombre: *segundo ele*, *segundo ela*.",
   "tip": "En un resumo no opinás: nada de *eu acho*. Presente y tercera persona. Más verbos para citar, en la semana 48."},
 
+ {
+  "h": "Quedar: ficar, sobrar, combinar",
+  "r": "*Ficar* hace casi todo: quedarse, quedar lindo, quedar lejos. Lo que sobra, *sobra*. Y quedar con alguien es *combinar*.",
+  "table": {
+   "head": [
+    "Castellano",
+    "Portugués",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "quedarse",
+     "ficar",
+     "Fiquei em casa."
+    ],
+    [
+     "quedar lindo",
+     "ficar bem",
+     "Azul fica bem em você."
+    ],
+    [
+     "quedar en un lugar",
+     "ficar",
+     "O hotel fica no centro."
+    ],
+    [
+     "quedar, sobrar",
+     "sobrar",
+     "Sobrou bolo de ontem."
+    ],
+    [
+     "quedar con alguien",
+     "combinar",
+     "Combinamos às oito."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "*Fiquei* em casa no domingo.",
+    "Me quedé en casa el domingo."
+   ],
+   [
+    "Onde *fica* o museu?",
+    "¿Dónde queda el museo?"
+   ],
+   [
+    "Não *sobrou* nada!",
+    "¡No quedó nada!"
+   ],
+   [
+    "*Combinamos* de jantar na sexta.",
+    "Quedamos en cenar el viernes."
+   ]
+  ],
+  "warn": "«Acordamos vernos» es una trampa: hablando, *acordar* es **despertarse**. *Acordei às seis*, me desperté a las seis. Para un plan, *combinar*.",
+  "q": [
+   {
+    "prompt": "«Quedamos a las ocho.»",
+    "answer": "Combinamos às oito.",
+    "options": [
+     "Combinamos às oito.",
+     "Ficamos às oito.",
+     "Sobramos às oito."
+    ],
+    "why": "Arreglaron un encuentro: *combinar*. *Ficar* es quedarse en un lugar."
+   },
+   {
+    "prompt": "«Quedó torta de ayer.»",
+    "answer": "Sobrou bolo de ontem.",
+    "options": [
+     "Sobrou bolo de ontem.",
+     "Combinou bolo de ontem.",
+     "Marcou bolo de ontem."
+    ],
+    "why": "Es lo que sobra: *sobrar*."
+   }
+  ]
+ },
 ]},
 
 32: {

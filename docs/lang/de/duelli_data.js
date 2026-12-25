@@ -1856,6 +1856,52 @@
       B("Wir haben das ganze Papier ___, ich muss neues kaufen.", "verbraucht", "ausgegeben", "Papier", "El papel se acabó → *verbraucht*."),
       A("Für Bücher hat sie immer gern Geld ___.", "ausgegeben", "verbraucht", "Geld", "Es plata → *ausgegeben*."),
       B("Diese Waschmaschine hat mehr Wasser ___ als die alte.", "verbraucht", "ausgegeben", "Wasser", "El agua se acaba al usarla → *verbraucht*.")
+    ] },
+
+    { id: "hochlaut", week: 31, title: "hoch o laut", sub: "«alto»: ¿se mide con un número (hoch) o se oye (laut)?", items: [
+      A("Die Mieten in München sind sehr ___.", "hoch", "laut", "Die Mieten", "Un alquiler es un número → *hoch*."),
+      B("Die Musik ist zu ___, ich kann nicht schlafen.", "laut", "hoch", "Die Musik", "Se oye → *laut*."),
+      A("Das Fieber ist ___, wir rufen den Arzt.", "hoch", "laut", "Das Fieber", "Cuarenta de fiebre: un número → *hoch*."),
+      B("Sprich bitte nicht so ___, das Baby schläft.", "laut", "hoch", "Sprich", "La voz se oye → *laut*."),
+      A("Der Turm ist hundert Meter ___.", "hoch", "laut", "hundert Meter", "Cien metros: un número → *hoch*."),
+      B("Die Straße ist den ganzen Tag ___.", "laut", "hoch", "Die Straße", "El ruido se oye → *laut*."),
+      A("Die Zahl der Unfälle ist leider sehr ___.", "hoch", "laut", "Die Zahl", "Es una cantidad → *hoch*."),
+      B("Unsere Nachbarn streiten immer so ___!", "laut", "hoch", "streiten", "Los gritos se oyen → *laut*."),
+      A("Der Preis war mir zu ___, ich habe es nicht gekauft.", "hoch", "laut", "Der Preis", "Un precio es un número → *hoch*."),
+      B("Er hat so ___ gelacht, dass alle ihn ansahen.", "laut", "hoch", "gelacht", "La risa se oye → *laut*."),
+      A("Die Temperatur ist heute sehr ___.", "hoch", "laut", "Die Temperatur", "Se mide en grados → *hoch*."),
+      B("Kannst du das Radio bitte leiser machen? Es ist zu ___.", "laut", "hoch", "das Radio", "Se oye → *laut*."),
+      A("Der Berg ist fast dreitausend Meter ___.", "hoch", "laut", "dreitausend Meter", "Tres mil metros → *hoch*."),
+      B("Die Lehrerin liest den Text ___ vor.", "laut", "hoch", "liest", "La voz se oye → *laut*."),
+      A("In dieser Firma sind die Löhne ziemlich ___.", "hoch", "laut", "die Löhne", "Un sueldo es un número → *hoch*."),
+      B("Der alte Kühlschrank ist furchtbar ___.", "laut", "hoch", "Der alte Kühlschrank", "Hace ruido: se oye → *laut*."),
+      A("Mein Blutdruck ist zu ___, sagt der Arzt.", "hoch", "laut", "Blutdruck", "La presión se mide → *hoch*."),
+      B("Im Restaurant war es so ___, dass wir uns nicht verstanden haben.", "laut", "hoch", "verstanden", "El ruido se oye → *laut*."),
+      A("Die Kosten sind viel zu ___, das können wir nicht bezahlen.", "hoch", "laut", "Die Kosten", "Los costos son un número → *hoch*."),
+      B("Der Hund bellt sehr ___, wenn jemand klingelt.", "laut", "hoch", "bellt", "El ladrido se oye → *laut*.")
+    ] },
+
+    { id: "denkenueberlegen", week: 32, title: "denken o überlegen", sub: "«pensar»: ¿en alguien o en algo (denken an) o estás por decidir (überlegen)?", items: [
+      A("Ich muss oft an dich ___.", "denken", "überlegen", "an dich", "Pensar **en** alguien: *an* → *denken*."),
+      B("Ich muss noch ___, ob ich mitkomme.", "überlegen", "denken", "ob", "Todavía hay un sí y un no: *ob* → *überlegen*."),
+      A("Kannst du bitte daran ___, Milch zu kaufen?", "denken", "überlegen", "daran", "Tenerlo en la cabeza: *daran* → *denken*."),
+      B("Das ist eine schwere Frage. Lass mich kurz ___!", "überlegen", "denken", "eine schwere Frage", "Estás buscando la respuesta → *überlegen*."),
+      A("Sie hat den ganzen Tag an ihre Prüfung ___.", "gedacht", "überlegt", "an ihre Prüfung", "Pensar **en** algo: *an* → *gedacht*."),
+      B("Hast du dir schon ___, was du studieren willst?", "überlegt", "gedacht", "was du studieren willst", "Todavía hay que elegir → *überlegt*."),
+      A("Im Urlaub will ich nicht an die Arbeit ___.", "denken", "überlegen", "an die Arbeit", "Pensar **en** algo: *an* → *denken*."),
+      B("Wir ___, ob wir das Haus verkaufen.", "überlegen", "denken", "ob", "Todavía no decidieron: *ob* → *überlegen*."),
+      A("Alte Leute ___ gern an ihre Jugend.", "denken", "überlegen", "an ihre Jugend", "Pensar **en** algo: *an* → *denken*."),
+      B("Er hat lange ___, bevor er den Vertrag unterschrieben hat.", "überlegt", "gedacht", "bevor", "Lo evaluó antes de decidir → *überlegt*."),
+      A("Hast du heute Morgen an den Schlüssel ___?", "gedacht", "überlegt", "an den Schlüssel", "Tenerlo en la cabeza: *an* → *gedacht*."),
+      B("Du musst dir gut ___, welchen Beruf du lernst.", "überlegen", "denken", "welchen Beruf", "Hay que elegir → *überlegen*."),
+      A("Beim Kochen muss man auch an die Allergien ___.", "denken", "überlegen", "an die Allergien", "Pensar **en** algo: *an* → *denken*."),
+      B("Ich will es mir noch ___, ich sage dir morgen Bescheid.", "überlegen", "denken", "morgen", "«Lo voy a pensar»: decidís mañana → *überlegen*."),
+      A("Woran ___ Sie, wenn Sie dieses Lied hören?", "denken", "überlegen", "Woran", "¿**En** qué?: *woran* → *denken*."),
+      B("Wir haben uns ___, wie wir Geld sparen können.", "überlegt", "gedacht", "wie", "Buscaron una solución → *überlegt*."),
+      A("Er kann nur an Fußball ___.", "denken", "überlegen", "an Fußball", "Pensar **en** algo: *an* → *denken*."),
+      B("Wollen Sie noch kurz ___, oder nehmen Sie die Jacke?", "überlegen", "denken", "oder nehmen Sie", "Está por decidir → *überlegen*."),
+      A("Danke, dass du an meinen Geburtstag ___ hast!", "gedacht", "überlegt", "an meinen Geburtstag", "Lo tuvo en la cabeza: *an* → *gedacht*."),
+      B("Vor einer Operation sollte man genau ___, was besser ist.", "überlegen", "denken", "was besser ist", "Hay que elegir → *überlegen*.")
     ] }
   ];
 

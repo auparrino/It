@@ -26,7 +26,7 @@ WEEK = {
         "parts": [
             {"h": "La pasiva en presente", "blocks": [0, 1, 2]},
             {"h": "La pasiva en imperfecto: cómo funcionaba", "blocks": [3, 4]},
-            {"h": "Carteles e impersonales", "blocks": [5, 6]},
+            {"h": "Carteles e impersonales", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -235,6 +235,86 @@ WEEK = {
                       why="*αξίζει* es «vale la pena»; *αρκεί* es «alcanza con»."),
                 ],
             },
+            {
+             "h": "Μένω, μου πάει, κανονίζω: los tres «quedar»",
+             "r": "Quedarse en un lugar es **μένω**, el mismo de «vivir»: *Έμεινα στο σπίτι.* La ropa que te queda lindo te **πάει**: *Σου πάει το μπλε!* Y quedar con alguien es **κανονίζω**, arreglar: *Κανονίσαμε να βρεθούμε στις οκτώ.*",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "μένω",
+                "quedarse; vivir",
+                "Μείνε λίγο ακόμα!"
+               ],
+               [
+                "μένει, έμεινε",
+                "queda, quedó algo",
+                "Έμεινε λίγο ψωμί."
+               ],
+               [
+                "μου πάει",
+                "me queda lindo",
+                "Σου πάει αυτό το φόρεμα."
+               ],
+               [
+                "κανονίζω να",
+                "quedar en",
+                "Κανονίσαμε να φάμε μαζί."
+               ],
+               [
+                "είναι, βρίσκεται",
+                "quedar, estar en un lugar",
+                "Πού είναι το ξενοδοχείο;"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Χθες *έμεινα* στο σπίτι.",
+               "Ayer me quedé en casa."
+              ],
+              [
+               "Δεν *έμεινε* τίποτα.",
+               "No quedó nada."
+              ],
+              [
+               "Το κόκκινο σου *πάει* πολύ.",
+               "El rojo te queda muy bien."
+              ],
+              [
+               "*Κανονίσαμε* να συναντηθούμε το Σάββατο.",
+               "Quedamos en encontrarnos el sábado."
+              ]
+             ],
+             "warn": "«Me quedé» no lleva «me»: *έμεινα*, y nada más. Y «me queda lindo» es el verbo de «ir», en singular: *μου πάει*, «me va», como cuando decimos «no me va».",
+             "tip": "*μένω* es quedarse, y por eso también es vivir: uno vive donde se queda.",
+             "q": [
+              {
+               "prompt": "«Ese vestido te queda lindo» es…",
+               "answer": "Σου πάει αυτό το φόρεμα.",
+               "options": [
+                "Σου πάει αυτό το φόρεμα.",
+                "Σου μένει αυτό το φόρεμα.",
+                "Σου είναι αυτό το φόρεμα."
+               ],
+               "why": "La ropa te «va»: *σου πάει*."
+              },
+              {
+               "prompt": "«Quedamos en vernos a las ocho» es…",
+               "answer": "Κανονίσαμε να βρεθούμε στις οκτώ.",
+               "options": [
+                "Κανονίσαμε να βρεθούμε στις οκτώ.",
+                "Μείναμε να βρεθούμε στις οκτώ.",
+                "Πήγαμε να βρεθούμε στις οκτώ."
+               ],
+               "why": "Arreglaron un encuentro: *κανονίζω να*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -339,6 +419,12 @@ WEEK = {
         ty(2, "Escribí el cartel con *απαγορεύεται να*, hablándole a «ustedes»: «Prohibido estacionar frente a la entrada».", "(μπροστά σε: frente a)", "Απαγορεύεται να παρκάρετε μπροστά στην είσοδο.", ["Μπροστά στην είσοδο απαγορεύεται να παρκάρετε."], "*απαγορεύεται να* + el verbo con su persona: *να παρκάρετε*. Y *μπροστά στην είσοδο*, con la ν delante de vocal."),
         fx(2, "Απαγορεύεται την είσοδο μετά τις δέκα.", "την είσοδο", "η είσοδος", "caso", "Lo prohibido no es objeto: es el sujeto, en nominativo, *η είσοδος*."),
         di(2, "Αξίζει να δεις τη Νάξο.", note="*αξίζει* con ξ y ει; *δεις* con ει, como *να δει*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Το μπλε σου ___ πολύ!", "πάει", ["πάει", "μένει", "είναι"], "La ropa te «va» → *σου πάει*."),
+        ch(2, "Elegí la forma correcta.", "___ να φάμε μαζί το Σάββατο.", "Κανονίσαμε", ["Κανονίσαμε", "Μείναμε", "Πήγαμε"], "Arreglaron un plan → *κανονίζω να*."),
+        cz(2, "Completá.", "Χθες ___ στο σπίτι όλη μέρα. (me quedé)", "έμεινα", note="*Μένω*, aoristo *έμεινα*, y sin «me»."),
+        cz(2, "Completá.", "Δεν ___ ψωμί, πρέπει να αγοράσουμε. (quedó)", "έμεινε", note="Lo que queda *μένει*: *έμεινε*."),
+        tr(2, "No quedó nada.", "Δεν έμεινε τίποτα", note="Lo que queda → *μένει*, *έμεινε*."),
     ],
     "lecturas": [
         {

@@ -34,7 +34,7 @@ WEEK = {
         "parts": [
             {"h": "Pasiva con modales", "blocks": [0, 1, 2]},
             {"h": "Pasiva en Perfekt: ist … worden", "blocks": [3, 4]},
-            {"h": "Zustandspassiv: ist geöffnet", "blocks": [5, 6, 7]},
+            {"h": "Zustandspassiv: ist geöffnet", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -203,6 +203,81 @@ WEEK = {
                       why="«Hay que cambiarla» es modal + participio + *werden*: *ausgetauscht werden*. Con *austauschen* no hay pasiva."),
                 ],
             },
+            {
+             "h": "Alto y bajo: groß, hoch, laut",
+             "r": "«Alto» y «bajo» se reparten en tres pares. Una **persona**: ***groß* / *klein***. Una **medida** (un precio, una montaña, la fiebre): ***hoch* / *niedrig***. La **voz** o la música: ***laut* / *leise***.",
+             "table": {
+              "head": [
+               "Qué",
+               "Alto",
+               "Bajo"
+              ],
+              "rows": [
+               [
+                "una persona",
+                "groß",
+                "klein"
+               ],
+               [
+                "un precio, una montaña, la fiebre",
+                "hoch",
+                "niedrig"
+               ],
+               [
+                "la voz, la música",
+                "laut",
+                "leise"
+               ],
+               [
+                "el sol, un vuelo",
+                "hoch",
+                "tief"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Mein Bruder ist *groß*, ich bin *klein*.",
+               "Mi hermano es alto, yo soy bajo."
+              ],
+              [
+               "Die Preise sind zu *hoch*.",
+               "Los precios son demasiado altos."
+              ],
+              [
+               "Der Lohn ist sehr *niedrig*.",
+               "El sueldo es muy bajo."
+              ],
+              [
+               "Sprich bitte *leise*, das Baby schläft.",
+               "Hablá bajo, por favor, que el bebé duerme."
+              ]
+             ],
+             "warn": "*hoch* pierde la *c* cuando lleva terminación: *der Berg ist hoch*, pero *ein **hoher** Berg*. Y una persona no es *hoch*: es *groß*.",
+             "tip": "Si se puede escribir con un número (un precio, una altura, la fiebre), es *hoch* o *niedrig*. Si se oye, *laut* o *leise*.",
+             "q": [
+              {
+               "prompt": "«Hablá más bajo.»",
+               "answer": "Sprich leiser!",
+               "options": [
+                "Sprich leiser!",
+                "Sprich niedriger!",
+                "Sprich kleiner!"
+               ],
+               "why": "Es la voz: *leise*, y al comparar, *leiser*."
+              },
+              {
+               "prompt": "«Mi hermana es alta.»",
+               "answer": "Meine Schwester ist groß.",
+               "options": [
+                "Meine Schwester ist groß.",
+                "Meine Schwester ist hoch.",
+                "Meine Schwester ist laut."
+               ],
+               "why": "Una persona es *groß*. *Hoch* es una torre, y *laut*, que grita."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -288,5 +363,12 @@ WEEK = {
         cz(2, "Escribí el pronombre (a mí).", "Kannst du ___ bitte die Anleitung geben?", "mir", note="Repaso de la semana 13: a quién se le da algo va en dativo: *mir*. *mich* sería acusativo, y con *geben* el acusativo ya es *die Anleitung*."),
         cz(2, "Escribí la forma de *werden* que falta.", "Ich ___ den Wasserhahn gern selbst reparieren, aber ich habe keine Zeit.", "würde", note="Repaso de la semana 25: lo que harías → *würde* + infinitivo, con ü. *wurde* (sin ü) es el pasado."),
         cz(2, "Escribí *als* o *wie*.", "Der neue Drucker ist genauso laut ___ der alte.", "wie", note="Repaso de la semana 16: igualdad (*so*, *genauso* + adjetivo) → *wie*. *als* solo después de un comparativo: *lauter als*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Mein Vater ist sehr ___, fast zwei Meter.", "groß", ["groß", "hoch", "laut"], "Una persona es *groß*, aunque mida dos metros."),
+        ch(2, "Elegí la forma correcta.", "Der Lohn ist hier leider sehr ___.", "niedrig", ["niedrig", "klein", "leise"], "Un sueldo es un número → *niedrig*."),
+        ch(2, "Elegí la forma correcta.", "Sprich bitte ___, wir sind in der Bibliothek!", "leiser", ["leiser", "niedriger", "kleiner"], "La voz → *leise*, *leiser*."),
+        cz(2, "Completá.", "Die Preise sind zu ___. (altos)", "hoch", note="Un precio es un número → *hoch*."),
+        cz(2, "Completá.", "Mach die Musik aus, sie ist zu ___! (alta)", "laut", note="La música se oye → *laut*."),
+        fx(2, "Meine Schwester ist höher als ich.", "höher", "größer", "adjetivo", "Entre personas se compara con *größer*. *Höher* es una torre."),
     ],
 }

@@ -673,6 +673,17 @@
       clave: "*Chiedere* no te dice nada: mirá la palabrita de atrás. *Se* es nuestro «**si**» de preguntar; *di*, con el verbo sin conjugar, es «pedir **que**»." },
     { id: "se-mueve-o-pasa-el-tiempo", week: 33, b: { "33.7": "Llevar y traer" }, pide: "¿Movés algo, tardás, o venís haciéndolo desde hace rato?",
       g: [["portare", "movés algo", "=**llevo** el vino"], ["metterci", "tardás", "=me **llevó** una hora"], ["presente + da", "desde hace rato", "=**llevo** un año acá"]],
-      clave: "El tiempo no se carga en la espalda: con horas y años, nada de *portare*. *Studio **da** un anno* es «estudio **desde hace** un año»." }
+      clave: "El tiempo no se carga en la espalda: con horas y años, nada de *portare*. *Studio **da** un anno* es «estudio **desde hace** un año»." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "vuelvo-otra-vez-me-vuelvo", week: 19, b: { "19.5": "Volver" }, pide: "¿Regresás, lo hacés otra vez, o te convertís en algo?",
+      g: [["tornare", "regresás", "=**vuelvo** a casa"], ["ri-, di nuovo", "otra vez", "=lo **vuelvo a** leer"], ["diventare", "te convertís", "=se **volvió** famoso"]],
+      clave: "El *ri-* es el «re-» de «**re**leer» y «**re**hacer»: *rileggere, rifare*. En italiano se usa todo el tiempo, donde acá decimos «volver **a**»." },
+    { id: "regresa-o-cambia", week: 19, b: {}, d: ["tornarediventare"], pide: "¿Regresa a un lugar, o se convierte en algo?",
+      g: [["tornare", "regresa", "=volvió **a casa**"], ["diventare", "se convierte", "=se volvió **famoso**"]],
+      clave: "Mirá qué viene detrás: un lugar o una hora, *tornare*; cómo es o qué es ahora, *diventare*. Los dos van con *essere*: *è tornato, è diventato*." },
+    { id: "me-quedo-me-queda-quedamos", week: 29, b: { "29.6": "Quedar" }, pide: "¿Seguís ahí, te queda lindo, o arreglaron algo?",
+      g: [["rimanere", "seguís ahí", "=me **quedé** en casa"], ["stare bene", "te queda lindo", "=te **queda** bien"], ["mettersi d'accordo", "arreglaron algo", "=**quedamos** a las ocho"]],
+      clave: "*Mettersi d'accordo* es «ponerse **de acuerdo**», ni más ni menos. Y lo que sobra en la olla *avanza*: lo de ayer son *gli avanzi*, las sobras." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

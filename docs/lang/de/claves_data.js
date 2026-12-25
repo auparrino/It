@@ -845,6 +845,23 @@
       clave: "Mirá qué viene después: *ob, wie, wann* o *nach* van con *fragen*; *um* o un *zu* + verbo, con *bitten*. Es «preguntar **si**» contra «pedir **que**»." },
     { id: "plata-o-nafta", week: 30, b: { "30.8": "Gastar" }, d: ["ausgebenverbrauchen"], pide: "¿Se gasta plata, o algo que se acaba al usarlo?",
       g: [["ausgeben", "plata", "=gasté **cien pesos**"], ["verbrauchen", "nafta, luz, agua", "=gasta mucha **nafta**"]],
-      clave: "*Aus-geben* es «dar afuera»: la plata pasa a la mano de otro. Lo que se *verbraucht* no pasa a nadie: se acaba. Y al divino botón, *verschwenden*." }
+      clave: "*Aus-geben* es «dar afuera»: la plata pasa a la mano de otro. Lo que se *verbraucht* no pasa a nadie: se acaba. Y al divino botón, *verschwenden*." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "quedarse-sobrar-arreglar", week: 24, b: { "24.8": "Quedar" }, pide: "¿Seguís ahí, algo sobró, o arreglaste verte?",
+      g: [["bleiben", "seguís ahí", "=me **quedé** en casa"], ["übrig bleiben", "algo sobró", "=**quedó** torta"], ["verabredet", "arreglaste verte", "=**quedamos** a las ocho"]],
+      clave: "*Übrig* es «lo que sobra»: si en la olla quedó algo, *übrig geblieben*. Y nada de «se»: «**me** quedo» es *ich bleibe*, solo." },
+    { id: "persona-numero-oido", week: 31, b: { "31.8": "Alto y bajo" }, pide: "¿Es una persona, un número, o se oye?",
+      g: [["groß / klein", "una persona", "=Ana es **alta**"], ["hoch / niedrig", "un número: precio, fiebre", "=un precio **bajo**"], ["laut / leise", "se oye", "=hablá más **bajo**"]],
+      clave: "Preguntate cómo lo medirías. Con un número, *hoch* o *niedrig*: cien euros, mil metros, cuarenta de fiebre. Con el oído, *laut* o *leise*." },
+    { id: "numero-u-oido", week: 31, b: {}, d: ["hochlaut"], pide: "¿Se mide con un número, o se oye?",
+      g: [["hoch, zu hoch", "un número: precio, fiebre", "=un **precio** alto"], ["laut, zu laut", "se oye", "=la **música** alta"]],
+      clave: "Si podés contestar «¿cuánto?» con una cifra, *hoch*: mil metros, cuarenta de fiebre. Si te tapás los oídos, *laut*." },
+    { id: "me-parece-lo-pienso-en-vos", week: 32, b: { "32.7": "Pensar y creer" }, pide: "¿Te parece, lo estás evaluando, o pensás en alguien?",
+      g: [["glauben", "te parece", "=**creo que** sí"], ["überlegen", "lo evaluás", "=dejame **pensarlo**"], ["denken an", "pensás en alguien", "=**pienso en** vos"]],
+      clave: "*Überlegen* es el de «lo voy a pensar»: todavía no decidiste, y por eso va con *ob*. *Denken **an*** es el de los enamorados: «pienso **en** vos»." },
+    { id: "ya-esta-en-la-cabeza", week: 32, b: {}, d: ["denkenueberlegen"], pide: "¿Pensás en alguien o en algo, o estás por decidir?",
+      g: [["denken an", "en alguien, en algo", "=**pienso en** vos"], ["überlegen", "estás por decidir", "=lo voy a **pensar**"]],
+      clave: "Mirá qué hay cerca: un *an* o un *daran* pide *denken*; un *ob*, un *was* o un *mir* suelto, *überlegen*, porque falta elegir." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

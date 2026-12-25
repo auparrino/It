@@ -626,6 +626,11 @@
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
     { id: "sabes-donde-esta", week: 21, b: { "21.7": "Llevar, traer" }, d: ["buscarprocurar"], pide: "¿Sabés dónde está, o no aparece?",
       g: [["buscar", "sabés: vas y volvés con eso", "=te **paso a buscar**"], ["procurar", "no aparece, o no sabés cuál", "=**busco** mis llaves"]],
-      clave: "*Buscar* es nuestro «**ir a** buscar»: a los chicos a la escuela, el pan. *Procurar* es dar vuelta la casa: las llaves, trabajo, departamento." }
+      clave: "*Buscar* es nuestro «**ir a** buscar»: a los chicos a la escuela, el pan. *Procurar* es dar vuelta la casa: las llaves, trabajo, departamento." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "sigue-sobra-arreglan", week: 31, b: { "31.7": "Quedar" }, pide: "¿Sigue ahí, sobró, o arreglaron algo?",
+      g: [["ficar", "sigue o está ahí", "=me **quedé** en casa"], ["sobrar", "sobró", "=**quedó** torta"], ["combinar", "arreglaron algo", "=**quedamos** a las ocho"]],
+      clave: "*Combinar* es hacer que dos cosas peguen: dos colores o dos agendas. *Tá combinado!* es nuestro «¡**quedamos** así!»." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

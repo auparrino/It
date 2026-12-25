@@ -83,6 +83,8 @@
     "duel:mitbringenmitnehmen": [19, "Llevar y traer: mitbringen, mitnehmen, tragen, holen"],
     "duel:fragenbitten": [29, "Pedir: bitten, bestellen, verlangen"],
     "duel:ausgebenverbrauchen": [30, "Gastar: ausgeben, verbrauchen, verschwenden"],
+    "duel:hochlaut": [31, "Alto y bajo: groß, hoch, laut"],
+    "duel:denkenueberlegen": [32, "Pensar y creer: glauben, denken an, überlegen"],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],

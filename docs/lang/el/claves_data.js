@@ -714,6 +714,14 @@
       clave: "«Pedir **que**» es *ζητάω **να***: *μου ζήτησε να περιμένω*, me pidió que esperara. Y *παρακαλώ*, «por favor», es literalmente «te ruego»." },
     { id: "plata-luz-divino-boton", week: 36, b: { "36.8": "Ξοδεύω" }, pide: "¿Plata, algo que se acaba al usarlo, o al divino botón?",
       g: [["ξοδεύω", "plata", "=gasté **cien pesos**"], ["καταναλώνω", "luz, agua, nafta", "=gasta mucha **luz**"], ["σπαταλάω", "al divino botón", "=**tiré** la plata"]],
-      clave: "*Καταναλώνω* es «**consumir**», el de la boleta de la luz. *Ξοδεύω* es el de la billetera. Y *σπαταλάω* siempre es una queja." }
+      clave: "*Καταναλώνω* es «**consumir**», el de la boleta de la luz. *Ξοδεύω* es el de la billetera. Y *σπαταλάω* siempre es una queja." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "calendario-ventana-reloj", week: 21, b: { "21.7": "Χρόνος" }, pide: "¿Es el del calendario, el de la ventana, o se puede contar?",
+      g: [["ο χρόνος", "el del calendario", "=el **tiempo** vuela"], ["ο καιρός", "el de la ventana", "=lindo **tiempo**, con sol"], ["η φορά", "una, dos, tres veces", "=la primera **vez**"]],
+      clave: "*Χρόνος* está en «**crono**grama» y en «**cróni**co». *Καιρός* se mira por la ventana. Y *ώρα* es la hora, y también «un buen rato»: *πολλή ώρα*." },
+    { id: "me-quedo-me-va-quedamos", week: 28, b: { "28.7": "Μένω" }, pide: "¿Seguís ahí, te queda lindo, o arreglaron algo?",
+      g: [["μένω, έμεινα", "seguís ahí", "=me **quedé** en casa"], ["μου πάει", "te queda lindo", "=te **queda** bien el azul"], ["κανονίζω", "arreglaron algo", "=**quedamos** a las ocho"]],
+      clave: "*Μου πάει* es nuestro «no **me va**»: la ropa te «va» o no te «va». Y *μένω* es quedarse y también vivir: uno vive donde se queda." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

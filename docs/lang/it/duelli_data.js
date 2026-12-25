@@ -1158,6 +1158,29 @@
       { s: "Il medico le ha chiesto ___ dormiva bene.", a: "se", b: "di", cue: "dormiva", why: "Le **preguntó si** dormía → *se*.", k: 1 },
       { s: "Vi prego, vi chiedo solo ___ ascoltarmi.", a: "di", b: "se", cue: "ascoltarmi", why: "Les **pido que** me escuchen → *di*.", k: 0 },
       { s: "Un turista mi ha chiesto ___ conoscevo un buon albergo.", a: "se", b: "di", cue: "conoscevo", why: "Me **preguntó si** conocía → *se*.", k: 1 }
+    ] },
+
+    { id: "tornarediventare", week: 19, title: "tornare o diventare", sub: "«volver»: ¿regresa (tornare) o se convierte en algo (diventare)?", items: [
+      { s: "Mio padre è ___ a casa tardi.", a: "tornato", b: "diventato", cue: "a casa", why: "Regresó a un lugar → *tornare*.", k: 0 },
+      { s: "Con gli anni è ___ molto paziente.", a: "diventato", b: "tornato", cue: "paziente", why: "Así es ahora: cambió → *diventare*.", k: 1 },
+      { s: "Quando sei ___ dalle vacanze?", a: "tornato", b: "diventato", cue: "dalle vacanze", why: "Regresó de un lugar → *tornare*.", k: 0 },
+      { s: "Quel cantante è ___ famoso in un mese.", a: "diventato", b: "tornato", cue: "famoso", why: "Se convirtió en eso → *diventare*.", k: 1 },
+      { s: "Il gatto era sparito, ma è ___ dopo tre giorni.", a: "tornato", b: "diventato", cue: "dopo tre giorni", why: "Se había ido y regresó → *tornare*.", k: 0 },
+      { s: "Il mio vicino è ___ medico a cinquant'anni.", a: "diventato", b: "tornato", cue: "medico", why: "Eso es ahora → *diventare*.", k: 1 },
+      { s: "Marco è uscito alle due e non è ancora ___.", a: "tornato", b: "diventato", cue: "è uscito", why: "Salió y falta que regrese → *tornare*.", k: 0 },
+      { s: "Dopo la lite è ___ tutto rosso.", a: "diventato", b: "tornato", cue: "rosso", why: "Se puso colorado: cambió → *diventare*.", k: 1 },
+      { s: "Luca è ___ in Argentina per Natale.", a: "tornato", b: "diventato", cue: "in Argentina", why: "Regresó a un lugar → *tornare*.", k: 0 },
+      { s: "Con questo caldo il latte è ___ acido.", a: "diventato", b: "tornato", cue: "acido", why: "Se puso agrio: cambió → *diventare*.", k: 1 },
+      { s: "Il treno è già ___ in stazione.", a: "tornato", b: "diventato", cue: "in stazione", why: "Regresó a un lugar → *tornare*.", k: 0 },
+      { s: "Il quartiere è ___ troppo caro.", a: "diventato", b: "tornato", cue: "caro", why: "Así es ahora → *diventare*.", k: 1 },
+      { s: "Mio nonno è ___ dalla guerra nel 1945.", a: "tornato", b: "diventato", cue: "dalla guerra", why: "Regresó de un lugar → *tornare*.", k: 0 },
+      { s: "Suo figlio è ___ altissimo!", a: "diventato", b: "tornato", cue: "altissimo", why: "Así es ahora: creció → *diventare*.", k: 1 },
+      { s: "Sei ___ presto dal lavoro oggi!", a: "tornato", b: "diventato", cue: "dal lavoro", why: "Regresó de un lugar → *tornare*.", k: 0 },
+      { s: "Il cielo è ___ nero all'improvviso.", a: "diventato", b: "tornato", cue: "nero", why: "Cambió de color → *diventare*.", k: 1 },
+      { s: "Paolo è ___ al mare anche quest'anno.", a: "tornato", b: "diventato", cue: "al mare", why: "Fue otra vez a un lugar → *tornare*.", k: 0 },
+      { s: "Mio fratello è ___ padre a trent'anni.", a: "diventato", b: "tornato", cue: "padre", why: "Eso es ahora → *diventare*.", k: 1 },
+      { s: "L'idraulico è ___ ieri per finire il lavoro.", a: "tornato", b: "diventato", cue: "ieri", why: "Vino otra vez → *tornare*.", k: 0 },
+      { s: "Il suo sogno è ___ realtà.", a: "diventato", b: "tornato", cue: "realtà", why: "El sueño se convirtió en realidad → *diventare*.", k: 1 }
     ] }
   ];
 
