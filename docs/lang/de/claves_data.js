@@ -884,6 +884,11 @@
       clave: "Hacé la cuenta de los «no». En castellano pueden ir dos, «**no** vino **nadie**»; en alemán, si ponés dos, se anulan: *nicht unwichtig*, importante." },
 
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "letras-del-ingles", week: 16, b: { "16.8": "Si sabés inglés: las letras" }, d: [], pide: "¿Qué letra tenía en inglés?",
+      clave: "Mirá *Pfeffer* y sacale las efes: **p**e**pp**er. Mirá *Zunge* y ponele una te: **t**ongue. Son la misma palabra, separada hace mil quinientos años." },
+    { id: "ingles-que-engana", es: ["casi", "pronto", "entonces", "recibir"], week: 16, b: { "16.9": "Si sabés inglés: las que te" }, d: [], pide: "¿Falta poco para algo, falta poco tiempo, o saco una conclusión?",
+      g: [["fast", "poco para llegar", "=está **casi** lleno"], ["bald", "poco tiempo", "=vuelvo **pronto**"], ["also", "saco una conclusión", "=llueve, **así que** me quedo"]],
+      clave: "*Fast* también es el *fast* de *to hold fast*, agarrar firme: bien pegado a algo, o sea, «casi». Y *also* es *all so*, «así todo»: de ahí «entonces»." },
     { id: "hago-encargo-clima", es: ["hacer", "hace frío", "doler"], week: 32, b: { "32.8": "Hacer" }, pide: "¿Lo hacés vos, se lo encargás a otro, o es el clima?",
       g: [["machen", "lo hacés vos", "=**hago** café"], ["lassen", "se lo encargás", "=me **hago** cortar el pelo"], ["es ist", "es el clima", "=**hace** frío"]],
       clave: "*Tun* quedó para frases hechas: *es **tut** weh*, me duele; *es **tut** mir leid*, lo siento; *ich habe viel zu **tun***, tengo mucho que hacer." }

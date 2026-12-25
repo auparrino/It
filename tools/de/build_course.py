@@ -22,6 +22,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
 import puedo  # noqa: E402
 import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
+from mehr import MEHR  # noqa: E402
 
 OUT = os.path.join(ROOT, "docs", "lang", "de", "data", "course.json")
 TYPES = {"choice", "cloze", "translate", "listen", "typed", "fixerr", "dictation"}
@@ -135,6 +136,17 @@ def build():
             "parts": parts,
             "vocab": [list(v) for v in w.get("vocab", [])],
         })
+    # «Más palabras»: el segundo juego de la semana, para reconocer (mehr.py)
+    given = {v[0].lower() for w in weeks for v in w["vocab"]}
+    for w in weeks:
+        for v in MEHR.get(w["week"], []):
+            if v[0].lower() in given:
+                raise SystemExit("mehr.py repite una palabra de la semana: %s" % v[0])
+            late = sillabo.min_week({"type": "cloze", "stem": "", "answer": v[2]}, w["week"])[0]
+            if late > w["week"]:
+                raise SystemExit("semana %d: el ejemplo de «%s» (mehr.py) usa gramática de la semana %d: %s" % (w["week"], v[0], late, v[2]))
+        if w["week"] in MEHR:
+            w["mas"] = [list(v) for v in MEHR[w["week"]]]
     early(weeks, items)
     course = {"title": "La Via — alemán", "lang": "de", "seasons": curso.SEASONS,
               "weeks": weeks, "items": items, "challenges": [], "sources": []}

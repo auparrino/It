@@ -138,7 +138,17 @@ Duelli.DUELLI.forEach(function (d) {
   });
   ok(Math.abs(sides[0] - sides[1]) <= 2, "duelo " + d.id + ": lados desparejos " + sides);
 });
-ok(Lab && Lab.CAPIRE.length >= 8 && !Lab.RULES.length && !Lab.FALSI.length, "Capire sí; Ponte y falsos amigos todavía no");
+ok(Lab && Lab.CAPIRE.length >= 8 && !Lab.RULES.length, "Capire sí; Ponte todavía no");
+// los falsos amigos (4.8): cada uno, desde la semana que enseña la palabra
+(function () {
+  var wk = {};
+  course.weeks.forEach(function (w) { (w.vocab || []).concat(w.mas || []).forEach(function (v) { if (!wk[v[0]]) wk[v[0]] = w.week; }); });
+  Lab.FALSI.forEach(function (f, i) {
+    var n = Lab.falsoWeek("falso:" + i);
+    ok(f.length === 4 && f[1] !== f[2], "falso amigo con significado, trampa y nota: " + f[0]);
+    ok(n >= (wk[f[0]] || 1) && (wk[f[0]] || n === 16 || n === 51), "falso amigo antes de su palabra: " + f[0] + " (" + n + ", se enseña en la " + wk[f[0]] + ")");
+  });
+})();
 Lab.CAPIRE.forEach(function (c) {
   ok(c.items.length >= 12 && c.week >= 1 && c.week <= 52, "Capire " + c.id + ": 12 ítems y su semana");
   c.items.forEach(function (x) { ok(c.opts.indexOf(x[1]) >= 0 && (!x[2] || x[2] >= c.week), "Capire " + c.id + ": " + x[0]); });

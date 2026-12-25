@@ -1611,7 +1611,7 @@ WEEKS.append({
         tr(1, "Es caro.", "Das ist teuer.", ["Das ist teuer.", "Es ist teuer.", "Der ist teuer.", "Die ist teuer."], "Sin nombrar la cosa, «es» se dice *Das ist*: *Das ist teuer*."),
         tr(1, "Tomo agua.", "Ich trinke Wasser.", note="«Tomar» una bebida = *trinken*."),
         tr(1, "Las manzanas son baratas.", "Die Äpfel sind billig.", ["Die Äpfel sind billig.", "Die Äpfel sind günstig."], note="*die Äpfel* son varias, «ellas»: *sind*. *seid* es para «ustedes». Y después de *sein* el adjetivo no cambia."),
-        tr(1, "Tomamos café con leche.", "Wir trinken Kaffee mit Milch.", note="*mit* es «con»; *von*, «de». Y sin artículo, para hablar en general."),
+        tr(1, "Tomamos café con leche.", "Wir trinken Kaffee mit Milch.", ["Wir trinken Kaffee mit Milch.", "Wir trinken Milchkaffee."], note="*mit* es «con»; *von*, «de». Y sin artículo, para hablar en general."),
         # parte 2 — café, mercado
         ch(2, "Elegí la respuesta.", "Was möchten Sie? – …", "Ich hätte gern einen Tee.", ["Ich hätte gern einen Tee.", "Ich habe gern einen Tee.", "Ich hätte gern ein Tee."], "Fórmula fija *Ich hätte gern* + acusativo: *einen Tee*."),
         ch(2, "Elegí el artículo.", "Ich nehme ___ Kuchen.", "einen", ["einen", "ein", "eine"], "*der Kuchen* como objeto → *einen*."),
