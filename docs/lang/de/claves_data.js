@@ -831,6 +831,20 @@
       clave: "«Dejar **de**» es siempre *aufhören*. De los otros dos, *verlassen* es un *lassen* con portazo: el que lo hace, se va." },
     { id: "lassen-con-portazo", week: 36, b: {}, d: ["lassenverlassen"], pide: "¿Lo permitís o no lo tocás, o te vas de ahí?",
       g: [["lassen", "permitir, no tocar", "=**dejame** dormir"], ["verlassen", "irse, abandonar", "=**dejó** la ciudad"]],
-      clave: "*Verlassen* es un *lassen* con portazo: el que lo hace, se va. Si nadie se va, *lassen*: lo permitís, o lo dejás como está." }
+      clave: "*Verlassen* es un *lassen* con portazo: el que lo hace, se va. Si nadie se va, *lassen*: lo permitís, o lo dejás como está." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "llega-o-se-va", week: 19, b: { "19.8": "Llevar y traer" }, d: ["mitbringenmitnehmen"], pide: "¿Alguien llega con la cosa, o se va con ella?",
+      g: [["mitbringen", "llega con la cosa", "=**vino** con una torta"], ["mitnehmen", "se va con la cosa", "=**se fue** con el paraguas"]],
+      clave: "*Nehmen* es agarrar y *bringen*, entregar: el que agarra, se va; el que entrega, llega. A una fiesta el regalo se *bringt mit*: allá te ven llegar." },
+    { id: "favor-cafe-exigencia", week: 29, b: { "29.8": "Pedir" }, pide: "¿Es un favor, un café, o una exigencia?",
+      g: [["bitten um", "un favor", "=**¿me ayudás**, por favor?"], ["bestellen", "un café, un paquete", "=mozo, **dos cafés**"], ["verlangen", "una exigencia", "=¡**exijo** una respuesta!"]],
+      clave: "*Bitte*, «por favor», sale de *bitten*. Si a tu pedido le queda bien un «por favor», es *bitten **um***; si es del menú, *bestellen*." },
+    { id: "saber-o-que-lo-haga", week: 29, b: {}, d: ["fragenbitten"], pide: "¿Querés saber algo, o querés que te lo den o que lo hagan?",
+      g: [["fragen, gefragt", "querés saber", "=**preguntó** la hora"], ["bitten, gebeten", "que lo den o lo hagan", "=**pidió** ayuda"]],
+      clave: "Mirá qué viene después: *ob, wie, wann* o *nach* van con *fragen*; *um* o un *zu* + verbo, con *bitten*. Es «preguntar **si**» contra «pedir **que**»." },
+    { id: "plata-o-nafta", week: 30, b: { "30.8": "Gastar" }, d: ["ausgebenverbrauchen"], pide: "¿Se gasta plata, o algo que se acaba al usarlo?",
+      g: [["ausgeben", "plata", "=gasté **cien pesos**"], ["verbrauchen", "nafta, luz, agua", "=gasta mucha **nafta**"]],
+      clave: "*Aus-geben* es «dar afuera»: la plata pasa a la mano de otro. Lo que se *verbraucht* no pasa a nadie: se acaba. Y al divino botón, *verschwenden*." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

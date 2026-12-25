@@ -22,7 +22,7 @@ WEEK = {
         "parts": [
             {"h": "Profesiones y lugares de trabajo", "blocks": [0, 1]},
             {"h": "El adjetivo después de ein, kein, mein", "blocks": [2, 3, 4]},
-            {"h": "Sin artículo: los avisos de empleo", "blocks": [5, 6, 7]},
+            {"h": "Sin artículo: los avisos de empleo", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -222,6 +222,91 @@ WEEK = {
                       why="Es una mujer: *meine Verwandte*, como *meine neue Freundin*. *Verwandter* es un varón."),
                 ],
             },
+            {
+             "h": "Llevar y traer: mitbringen, mitnehmen, tragen, holen",
+             "r": "El alemán mira si alguien llega o se va. ***mitbringen***: **llega** con algo (*Ich bringe Wein mit*). ***mitnehmen***: **se va** con algo (*Nimm die Jacke mit!*). ***tragen*** es cargarlo, o llevarlo puesto. Y ***holen***, ir a buscarlo y volver.",
+             "table": {
+              "head": [
+               "Verbo",
+               "Qué pasa",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "mitbringen",
+                "llega con la cosa",
+                "Bring deine Freunde mit!"
+               ],
+               [
+                "mitnehmen",
+                "se va con la cosa",
+                "Nimm den Hund mit!"
+               ],
+               [
+                "bringen",
+                "la alcanza, la acompaña",
+                "Ich bringe dich nach Hause."
+               ],
+               [
+                "tragen",
+                "la carga, o la lleva puesta",
+                "Er trägt eine Brille."
+               ],
+               [
+                "holen",
+                "va, la agarra y vuelve",
+                "Ich hole Brot."
+               ],
+               [
+                "abholen",
+                "pasa a buscar",
+                "Ich hole dich um acht ab."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Hast du Hunger? Ich habe Pizza *mitgebracht*.",
+               "¿Tenés hambre? Traje pizza."
+              ],
+              [
+               "Darf ich die Zeitung *mitnehmen*?",
+               "¿Me puedo llevar el diario?"
+              ],
+              [
+               "Kannst du meinen Koffer *tragen*?",
+               "¿Me podés llevar la valija?"
+              ],
+              [
+               "Warte, ich *hole* ein Glas Wasser.",
+               "Esperá, voy a buscar un vaso de agua."
+              ]
+             ],
+             "warn": "Acá decimos «**llevo** un vino a la fiesta», pero el que te espera te ve **llegar** con el vino: *Ich bringe Wein mit*. Con *mitnehmen* te lo estarías llevando de la fiesta.",
+             "tip": "*nehmen* es agarrar y *bringen*, entregar: el que agarra se va; el que entrega, llega.",
+             "q": [
+              {
+               "prompt": "Vas a la fiesta de Anna con una torta. ¿Qué le escribís?",
+               "answer": "Ich bringe einen Kuchen mit.",
+               "options": [
+                "Ich bringe einen Kuchen mit.",
+                "Ich nehme einen Kuchen mit.",
+                "Ich hole einen Kuchen ab."
+               ],
+               "why": "Vas a **llegar** con la torta: *mitbringen*, aunque acá digamos «llevo»."
+              },
+              {
+               "prompt": "Llueve y tu amigo sale. ¿Qué le decís?",
+               "answer": "Nimm den Schirm mit!",
+               "options": [
+                "Nimm den Schirm mit!",
+                "Bring den Schirm mit!",
+                "Hol den Schirm ab!"
+               ],
+               "why": "**Se va** con el paraguas: *mitnehmen*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -337,5 +422,13 @@ WEEK = {
            [a + " " + b for a in ("Ich bin Koch und arbeite in einem kleinen Restaurant.", "Ich bin Köchin und arbeite in einem kleinen Restaurant.", "Ich arbeite als Koch in einem kleinen Restaurant.", "Ich arbeite als Köchin in einem kleinen Restaurant.", "Ich bin Koch. Ich arbeite in einem kleinen Restaurant.", "Ich bin Köchin. Ich arbeite in einem kleinen Restaurant.")
             for b in ("Ich habe viel Erfahrung.", "Ich habe sehr viel Erfahrung.")],
            "La profesión va sin artículo (*Ich bin Koch*, *als Köchin*). *in einem kleinen Restaurant*: dativo neutro con *einem*, adjetivo en *-en*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Kommst du heute Abend zu uns? Kannst du Brot ___?", "mitbringen", ["mitbringen", "mitnehmen", "tragen"], "**Llega** a casa con pan → *mitbringen*."),
+        ch(2, "Elegí la forma correcta.", "Es ist kalt draußen. Du musst eine Jacke ___!", "mitnehmen", ["mitnehmen", "mitbringen", "abholen"], "**Se va** con la campera → *mitnehmen*."),
+        ch(2, "Elegí la forma correcta.", "Mein Bruder ___ seit drei Jahren eine Brille.", "trägt", ["trägt", "bringt", "holt"], "Lo lleva puesto → *tragen*."),
+        ch(2, "Elegí la forma correcta.", "Bleib sitzen, ich ___ dir ein Glas Wasser aus der Küche.", "hole", ["hole", "trage", "nehme"], "Va, lo agarra y vuelve → *holen*."),
+        cz(2, "Completá.", "Was hast du mir aus Berlin ___? (traer)", "mitgebracht", note="**Llegó** con algo para vos → *mitgebracht*."),
+        cz(2, "Completá.", "Der Koffer ist schwer. Kannst du ihn ___? (llevar, cargar)", "tragen", note="Cargarlo con los brazos → *tragen*."),
+        tr(2, "¿Me puedo llevar el diario?", "Darf ich die Zeitung mitnehmen?", note="Te vas con el diario → *mitnehmen*."),
     ],
 }

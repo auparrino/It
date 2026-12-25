@@ -406,7 +406,7 @@ WEEK = {
         # lo que la lección explicaba y casi no se practicaba
         ch(2, "Elegí la forma correcta.", "___ να καπνίζω πριν από έναν χρόνο. (dejé de)", "Σταμάτησα", ["Σταμάτησα", "Άφησα", "Παράτησα"], "«Dejar **de**» → *σταματάω να*."),
         ch(2, "Elegí la forma correcta.", "___ την τσάντα μου στο λεωφορείο! (dejé)", "Άφησα", ["Άφησα", "Σταμάτησα", "Έμεινα"], "Quedó en un lugar → *αφήνω*."),
-        cz(2, "Completá.", "___ με να κοιμηθώ! (dejame)", "Άσε/Άφησε", note="Hablando, *άφησε* se acorta a *άσε*."),
+        cz(2, "Completá.", "___ με να κοιμηθώ! (dejame)", "Άσε", ["Άσε", "Άφησε"], note="Hablando, *άφησε* se acorta a *άσε*."),
         cz(2, "Completá.", "Επιτέλους ___ να βρέχει. (dejó de)", "σταμάτησε", note="«Dejó **de** llover» → *σταμάτησε να*, con el tema del presente."),
         tr(2, "Dejé las llaves en casa.", "Άφησα τα κλειδιά στο σπίτι", note="Las pusiste en un lugar y te fuiste → *αφήνω*."),
     ],

@@ -1485,6 +1485,29 @@
       B("Finalmente ___ a famosa feijoada da sua mãe.", "experimentei", "tentei", "feijoada", "Comida → *experimentar*."),
       A("Eu ___ lembrar o nome dela e não consegui.", "tentei", "experimentei", "lembrar", "Hiciste el intento → *tentar*."),
       B("Ontem à noite eu ___ a cama nova: é ótima.", "experimentei", "tentei", "a cama nova", "A ver qué tal → *experimentar*.")
+    ] },
+
+    { id: "buscarprocurar", week: 21, title: "buscar o procurar", sub: "«buscar»: ¿sabés dónde está (buscar) o no aparece (procurar)?", items: [
+      A("Vou ___ as crianças na escola às cinco.", "buscar", "procurar", "na escola", "Sabés dónde están: vas y volvés con ellos → *buscar*."),
+      B("Perdi o celular e não paro de ___.", "procurar", "buscar", "Perdi", "No aparece → *procurar*."),
+      A("Você pode ___ o pão na padaria?", "buscar", "procurar", "na padaria", "Sabés dónde está → *buscar*."),
+      B("Ele está desempregado e precisa ___ trabalho.", "procurar", "buscar", "desempregado", "No sabe dónde hay → *procurar*."),
+      A("Meu pai vem me ___ na rodoviária.", "buscar", "procurar", "na rodoviária", "Sabe dónde estás: te pasa a buscar → *buscar*."),
+      B("Não sei onde deixei os óculos. Você me ajuda a ___?", "procurar", "buscar", "Não sei onde", "No aparecen → *procurar*."),
+      A("Espera, vou ___ um copo de água na cozinha para você.", "buscar", "procurar", "na cozinha", "Vas y volvés con el vaso → *buscar*."),
+      B("A polícia ainda está sem pistas, mas continua a ___ o ladrão.", "procurar", "buscar", "sem pistas", "No aparece → *procurar*."),
+      A("Preciso ___ a roupa na lavanderia antes das seis.", "buscar", "procurar", "na lavanderia", "Sabés dónde está → *buscar*."),
+      B("O cachorro sumiu e todos saíram para ___.", "procurar", "buscar", "sumiu", "No aparece → *procurar*."),
+      A("Passo na sua casa para ___ os livros.", "buscar", "procurar", "na sua casa", "Sabés dónde están → *buscar*."),
+      B("Não adianta ___: a chave não está aqui.", "procurar", "buscar", "não está aqui", "No aparece → *procurar*."),
+      A("Ela foi ___ o casaco no carro e já volta.", "buscar", "procurar", "já volta", "Va y vuelve con el saco → *buscar*."),
+      B("Estamos sem casa e temos que ___ um apartamento.", "procurar", "buscar", "um apartamento", "Todavía no saben cuál → *procurar*."),
+      A("Vou ao correio ___ uma encomenda.", "buscar", "procurar", "ao correio", "Sabés dónde está → *buscar*."),
+      B("Um documento sumiu e tive que ___ a manhã toda.", "procurar", "buscar", "sumiu", "No aparecía → *procurar*."),
+      A("A que horas você vem me ___ no hotel?", "buscar", "procurar", "no hotel", "Sabe dónde estás → *buscar*."),
+      B("Cansei de ___ essa rua: ninguém conhece.", "procurar", "buscar", "ninguém conhece", "No aparece → *procurar*."),
+      A("Fique aqui, eu vou ___ o carro na garagem.", "buscar", "procurar", "na garagem", "Vas y volvés con el auto → *buscar*."),
+      B("Perdemos o gato ontem. Vamos ___ outra vez no jardim?", "procurar", "buscar", "Perdemos", "No aparece → *procurar*.")
     ] }
   ];
   root.DUELLI_DATA = { DUELLI: DUELLI };

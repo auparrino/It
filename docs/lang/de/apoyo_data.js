@@ -80,6 +80,9 @@
     "duel:esihmihmdas": [47, "Dos objetos: ¿quién va primero?"],
     "duel:aendernwechseln": [28, "Cambiar: ändern, wechseln, tauschen"],
     "duel:lassenverlassen": [36, "Dejar: lassen, verlassen, aufhören"],
+    "duel:mitbringenmitnehmen": [19, "Llevar y traer: mitbringen, mitnehmen, tragen, holen"],
+    "duel:fragenbitten": [29, "Pedir: bitten, bestellen, verlangen"],
+    "duel:ausgebenverbrauchen": [30, "Gastar: ausgeben, verbrauchen, verschwenden"],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],

@@ -64,6 +64,8 @@
     "duel:fosseavesse": [30, "Trapassato del congiuntivo"],
     "duel:domanigiornodopo": [38, "Personas, lugares y tiempos"],
     "duel:suonaretoccare": [23, "Probar y tocar: assaggiare, provare, toccare, suonare"],
+    "duel:spendereconsumare": [30, "Gastar: spendere, consumare, sprecare"],
+    "duel:chiederedise": [32, "Pedir o preguntar: chiedere di, chiedere se, ordinare"],
     // La misma frase
     "sent:se-01": [3, "Otras maneras: un po' di, qualche, alcuni"],
     "sent:se-02": [4, "Delante o detrás: cambia el sentido"],

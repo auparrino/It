@@ -621,6 +621,11 @@
       clave: "*Trocar* es nuestro «**trueque**»: una cosa por otra. *Mudar* es «**mudar**» de piel: la víbora es la misma, y se ve distinta." },
     { id: "intento-o-que-tal", week: 25, b: { "25.8": "Probar" }, d: ["tentarexperimentar"], pide: "¿Hiciste el intento, o querías ver qué tal?",
       g: [["tentar", "hiciste el intento", "=**traté de** abrir"], ["experimentar", "a ver qué tal", "=**probé** el dulce"]],
-      clave: "*Tentar* lleva un verbo pegado, *tentei **abrir***; *experimentar*, casi siempre una cosa, *experimentei **o bolo***. Y *provar que* es demostrar, como un abogado." }
+      clave: "*Tentar* lleva un verbo pegado, *tentei **abrir***; *experimentar*, casi siempre una cosa, *experimentei **o bolo***. Y *provar que* es demostrar, como un abogado." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "sabes-donde-esta", week: 21, b: { "21.7": "Llevar, traer" }, d: ["buscarprocurar"], pide: "¿Sabés dónde está, o no aparece?",
+      g: [["buscar", "sabés: vas y volvés con eso", "=te **paso a buscar**"], ["procurar", "no aparece, o no sabés cuál", "=**busco** mis llaves"]],
+      clave: "*Buscar* es nuestro «**ir a** buscar»: a los chicos a la escuela, el pan. *Procurar* es dar vuelta la casa: las llaves, trabajo, departamento." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

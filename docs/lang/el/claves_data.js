@@ -703,6 +703,17 @@
       clave: "El «**de**» te avisa: dejar **de** es *σταματάω να*, y como es algo que hacías siempre, va con el tema del presente: *να καπνίζω*." },
     { id: "en-vez-de-que", week: 35, b: { "35.8": "Αντί να" }, d: ["antina"], pide: "¿Reemplaza algo que hacés, o una cosa?",
       g: [["αντί να πάρει ταξί", "algo que hacés: un verbo", "=en vez de **caminar**"], ["αντί για καφέ", "una cosa", "=en vez de **café**"]],
-      clave: "*Να* es la puerta de los verbos y *για*, la de las cosas: *αντί **να** φάω*, en vez de comer; *αντί **για** ψωμί*, en vez de pan." }
+      clave: "*Να* es la puerta de los verbos y *για*, la de las cosas: *αντί **να** φάω*, en vez de comer; *αντί **για** ψωμί*, en vez de pan." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "viene-o-se-va", week: 17, b: { "17.7": "Φέρνω" }, d: ["fernopairno"], pide: "¿Alguien viene con la cosa, o se va con ella?",
+      g: [["φέρνω, φέρε", "viene con la cosa", "=**traeme** el libro"], ["παίρνω, πάρε", "se va con la cosa", "=**llevate** el saco"]],
+      clave: "Es «**traé**» contra «**llevate**», igual que acá: *φέρε*, traé; *πάρε*, agarrá y llevate. Y a una persona se la lleva a un lugar con *πηγαίνω*." },
+    { id: "pido-encargo-ruego", week: 32, b: { "32.8": "Ζητάω" }, pide: "¿Pedís algo, lo encargás, o rogás?",
+      g: [["ζητάω", "pedís algo a alguien", "=**pedí** ayuda"], ["παραγγέλνω", "lo encargás: bar, internet", "=mozo, **dos cafés**"], ["παρακαλάω", "rogás", "=**te ruego** que no te vayas"]],
+      clave: "«Pedir **que**» es *ζητάω **να***: *μου ζήτησε να περιμένω*, me pidió que esperara. Y *παρακαλώ*, «por favor», es literalmente «te ruego»." },
+    { id: "plata-luz-divino-boton", week: 36, b: { "36.8": "Ξοδεύω" }, pide: "¿Plata, algo que se acaba al usarlo, o al divino botón?",
+      g: [["ξοδεύω", "plata", "=gasté **cien pesos**"], ["καταναλώνω", "luz, agua, nafta", "=gasta mucha **luz**"], ["σπαταλάω", "al divino botón", "=**tiré** la plata"]],
+      clave: "*Καταναλώνω* es «**consumir**», el de la boleta de la luz. *Ξοδεύω* es el de la billetera. Y *σπαταλάω* siempre es una queja." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

@@ -924,6 +924,7 @@ LESSONS = {
  {"h": "La forma y los participios", "blocks": [0, 1]},
  {"h": "tenho feito ≠ he hecho", "blocks": [2, 3, 4, 6]},
  {"h": "tinha feito: el pasado del pasado", "blocks": [5]},
+ {"h": "Llevar, traer, buscar: los verbos", "blocks": [7]},
 ],
 "blocks": [
  {"h": "ter + participio",
@@ -1029,6 +1030,91 @@ LESSONS = {
   "tip": "«Desde hace» es solo *há* o *faz*: *não vejo a Bia há um mês*.",
   "q": [{"prompt": "«Recién llegué.»", "stem": "___ de chegar.",
          "answer": "Acabei", "options": ["Acabei", "Terminei", "Recém"], "why": "«Recién llegué» es *acabei de chegar*; *terminei de* es terminar algo que llevó su tiempo."}]},
+
+ {
+  "h": "Llevar, traer, buscar: levar, trazer, buscar, procurar",
+  "r": "*Levar* y *trazer* son los nuestros. La trampa es *buscar*: ir, agarrarlo y volver. Si algo no aparece, se *procura*.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "levar",
+     "llevar",
+     "Vou levar o guarda-chuva."
+    ],
+    [
+     "trazer",
+     "traer",
+     "Ele trouxe um bolo."
+    ],
+    [
+     "buscar",
+     "ir o pasar a buscar",
+     "Vou buscar a Bia às seis."
+    ],
+    [
+     "procurar",
+     "buscar lo que no aparece",
+     "Estou procurando as chaves."
+    ],
+    [
+     "levar + tempo",
+     "llevar tiempo, tardar",
+     "Levei uma hora."
+    ],
+    [
+     "há, faz … que",
+     "llevar tiempo haciendo",
+     "Faz um ano que estudo."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "Você pode me *buscar* na rodoviária?",
+    "¿Me podés ir a buscar a la terminal?"
+   ],
+   [
+    "Estou *procurando* os meus óculos.",
+    "Estoy buscando mis anteojos."
+   ],
+   [
+    "A viagem *levou* três horas.",
+    "El viaje llevó tres horas."
+   ],
+   [
+    "*Faz* dois anos *que* moro aqui.",
+    "Llevo dos años viviendo acá."
+   ]
+  ],
+  "warn": "«Llevo dos años viviendo acá» no va con *levar*: *moro aqui **há** dois anos*, o ***faz** dois anos que moro aqui*.",
+  "q": [
+   {
+    "prompt": "«Busco mis llaves, ¿las viste?»",
+    "answer": "Estou procurando as chaves.",
+    "options": [
+     "Estou procurando as chaves.",
+     "Vou buscar as chaves.",
+     "Estou levando as chaves."
+    ],
+    "why": "No aparecen: *procurar*. *Vou buscar* es que ya sabés dónde están."
+   },
+   {
+    "prompt": "«Te paso a buscar a las ocho.»",
+    "answer": "Vou te buscar às oito.",
+    "options": [
+     "Vou te buscar às oito.",
+     "Vou te procurar às oito.",
+     "Vou te trazer às oito."
+    ],
+    "why": "Sabés dónde está: vas, y volvés con esa persona → *buscar*."
+   }
+  ]
+ },
 ]},
 
 22: {

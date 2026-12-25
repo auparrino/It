@@ -15,6 +15,11 @@ pack.LANGS.forEach(function (l) {
     c.docs.forEach(function (d) { plano(d.q, l + " caso " + c.id); (d.nota || []).forEach(function (n) { plano(n, l + " caso " + c.id); }); }); });
   var il = (x.LANG || {}).interlang;
   if (il) (typeof il.list === "function" ? [] : il.list).forEach(function (r) { plano(r[1], l + " cuaderno " + r[0]); });
+  // dos respuestas buenas van en la lista, no pegadas con una barra: nadie escribe «Άσε/Άφησε»
+  pack.data(l, "course.json").items.forEach(function (i) {
+    checks++;
+    if (/[^\s\d]\/[^\s\d]/.test(i.answer || "") && ["cloze", "typed", "translate", "dictation", "fixerr"].indexOf(i.type) >= 0) { fails++; console.log("FAIL " + l + " " + i.id + ": dos respuestas en una: " + i.answer); }
+  });
   var sc = (x.MAPAS_DATA || {}).scenes || {};
   Object.keys(sc).forEach(function (k) { checks++; if (sc[k].prep && !(sc[k].cap && sc[k].es)) { fails++; console.log("FAIL " + l + " mapa " + k + ": sin frase o sin explicación"); } });
 });

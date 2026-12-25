@@ -39,8 +39,9 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
   guarda el lugar del ejercicio que se sacó.
 - **Lecciones que explicaban y no practicaban** (`tools/*/authored/lagunas.py` y al final de las semanas de alemán y griego): eran 43 con menos de dos ejercicios.
 - **Una palabra nuestra, varias allá** («profundizalas»): nueve lecciones nuevas al final de su semana, con clave, ejercicios y duelo si el contraste es de dos:
-  cambiar (de 28, pt 22), lugar (de 33), dejar (de 36, el 22), probar y tocar (it 23), probar (pt 25), en vez de (el 35), verbo + via/su/giù (it 42). Quedan sin
-  explicar: pedir y gastar (de, it, el), llevar y traer (de), bajo (de), tiempo (el).
+  cambiar (de 28, pt 22), lugar (de 33), dejar (de 36, el 22), probar y tocar (it 23), probar (pt 25), en vez de (el 35), verbo + via/su/giù (it 42). Después,
+  diez más: llevar y traer (de 19, el 17, it 33), buscar/procurar (pt 21), pedir (de 29, it 32: chiedere di o se, el 32) y gastar (de 30, it 30, el 36; en griego
+  sin duelo, porque hablando los dos verbos se cruzan). Quedan sin explicar: bajo (de: klein, niedrig, leise), tiempo (el: χρόνος, καιρός, ώρα), pensar y creer (de).
 - **Portugués sin preguntas regionales** («es al pedo, que sean de aprender portugués»): `tools/pt/regional.py` saca 46 ejercicios de la semana 46 y
   deja «Sotaque da semana» y esa lección solo para leer. El alemán de Austria y Suiza (semana 51) sigue con sus preguntas: no lo dijo de ése.
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).

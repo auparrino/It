@@ -662,6 +662,17 @@
       g: [["suonare", "suena: música, timbre", "=**toca** la guitarra"], ["toccare", "una mano, o un turno", "=no lo **toques**; te **toca**"]],
       clave: "*Suonare* es «**sonar**»: si hace ruido, va ése. Y *assaggiare* es pariente de «ensayar»: un bocado de prueba. Todo lo demás se *prova*." },
     { id: "la-palabrita-manda", week: 42, b: { "42.10": "Via, su" },
-      clave: "Decimos «salir **para afuera**» y el «para afuera» sobra. Acá la palabrita manda: *butto la palla*, tiro la pelota; *butto **via** la palla*, la tiro a la basura." }
+      clave: "Decimos «salir **para afuera**» y el «para afuera» sobra. Acá la palabrita manda: *butto la palla*, tiro la pelota; *butto **via** la palla*, la tiro a la basura." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "billetera-o-tanque", week: 30, b: { "30.7": "Gastar" }, d: ["spendereconsumare"], pide: "¿Sale de la billetera, o se acaba al usarlo?",
+      g: [["spendere, ho speso", "de la billetera", "=gasté **cien pesos**"], ["consumare", "nafta, luz, agua", "=gasta mucha **nafta**"]],
+      clave: "*Consumare* es «**consumir**», el de la boleta de la luz. *Spendere* es el de la billetera, pariente de «ex**pend**io». Y al divino botón, *sprecare*." },
+    { id: "que-lo-haga-o-saber", week: 32, b: { "32.6": "Pedir o preguntar" }, d: ["chiederedise"], pide: "¿Querés que lo haga, o querés saber?",
+      g: [["chiedere di venire", "que lo haga: pedir", "=le pedí **que viniera**"], ["chiedere se viene", "saber: preguntar", "=le pregunté **si venía**"]],
+      clave: "*Chiedere* no te dice nada: mirá la palabrita de atrás. *Se* es nuestro «**si**» de preguntar; *di*, con el verbo sin conjugar, es «pedir **que**»." },
+    { id: "se-mueve-o-pasa-el-tiempo", week: 33, b: { "33.7": "Llevar y traer" }, pide: "¿Movés algo, tardás, o venís haciéndolo desde hace rato?",
+      g: [["portare", "movés algo", "=**llevo** el vino"], ["metterci", "tardás", "=me **llevó** una hora"], ["presente + da", "desde hace rato", "=**llevo** un año acá"]],
+      clave: "El tiempo no se carga en la espalda: con horas y años, nada de *portare*. *Studio **da** un anno* es «estudio **desde hace** un año»." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

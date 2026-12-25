@@ -35,7 +35,9 @@
   }
   function dibujo(x) { return root.Vinetas ? root.Vinetas.verbo(x[2]) : ""; }
   function grupos(c) {
-    return '<div class="cl-g n' + c.g.length + '">' + c.g.map(function (x) { return "<figure>" + dibujo(x) + "<figcaption><b>" + lang(x[0]) + "</b><span>" + mk(x[1]) + "</span></figcaption></figure>"; }).join("") + "</div>";
+    // three in a row leave some 85 px each: with a long word (παραγγέλνω, verschwenden) they go one under the other, never cut
+    var largo = c.g.length === 3 && c.g.some(function (x) { return (x[0] + " " + String(x[2]).replace(/[=*,.]/g, "")).split(/[\s/]+/).some(function (w) { return w.length > 9; }); });
+    return '<div class="cl-g n' + c.g.length + (largo ? " fila" : "") + '">' + c.g.map(function (x) { return "<figure>" + dibujo(x) + "<figcaption><b>" + lang(x[0]) + "</b><span>" + mk(x[1]) + "</span></figcaption></figure>"; }).join("") + "</div>";
   }
   // The card: in the lesson, over the explanation; in a duel, folded.
   function tarjeta(c, plegada) {

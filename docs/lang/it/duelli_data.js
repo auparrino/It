@@ -1112,6 +1112,52 @@
       { s: "L'albero è cresciuto e ormai ___ la finestra.", a: "tocca", b: "suona", cue: "la finestra", why: "Hay contacto → *toccare*.", k: 1 },
       { s: "Quando ___ la campanella, i ragazzi escono.", a: "suona", b: "tocca", cue: "la campanella", why: "Hace ruido → *suonare*.", k: 0 },
       { s: "Tiro io, poi ___ a te.", a: "tocca", b: "suona", cue: "a te", why: "Es un turno → *toccare*.", k: 1 }
+    ] },
+
+    { id: "spendereconsumare", week: 30, title: "spendere o consumare", sub: "«gastar»: ¿sale de la billetera (spendere) o se acaba al usarlo (consumare)?", items: [
+      { s: "Quanti soldi hai ___ per quelle scarpe?", a: "speso", b: "consumato", cue: "soldi", why: "Es plata → *spendere*, *speso*.", k: 0 },
+      { s: "La macchina vecchia ___ troppa benzina.", a: "consuma", b: "spende", cue: "benzina", why: "La nafta se acaba al usarla → *consumare*.", k: 1 },
+      { s: "Non voglio ___ più di venti euro.", a: "spendere", b: "consumare", cue: "euro", why: "Es plata → *spendere*.", k: 0 },
+      { s: "Il frigorifero ___ molta corrente.", a: "consuma", b: "spende", cue: "corrente", why: "La luz se acaba al usarla → *consumare*.", k: 1 },
+      { s: "Mio figlio ___ tutti i soldi in videogiochi.", a: "spende", b: "consuma", cue: "soldi", why: "Es plata → *spendere*.", k: 0 },
+      { s: "Vi siete fatti la doccia e avete ___ tutta l'acqua calda.", a: "consumato", b: "speso", cue: "l'acqua calda", why: "El agua se acabó → *consumare*.", k: 1 },
+      { s: "Al ristorante abbiamo ___ cinquanta euro a testa.", a: "speso", b: "consumato", cue: "euro", why: "Es plata → *speso*.", k: 0 },
+      { s: "Le lampadine nuove ___ poca energia.", a: "consumano", b: "spendono", cue: "energia", why: "La energía se acaba al usarla → *consumare*.", k: 1 },
+      { s: "Il Comune vuole ___ più soldi per le scuole.", a: "spendere", b: "consumare", cue: "soldi", why: "Es plata → *spendere*.", k: 0 },
+      { s: "Quando corri, ___ molte calorie.", a: "consumi", b: "spendi", cue: "calorie", why: "Se queman, nadie las cobra → *consumare*.", k: 1 },
+      { s: "Preferisco ___ i miei soldi in viaggi.", a: "spendere", b: "consumare", cue: "soldi", why: "Es plata → *spendere*.", k: 0 },
+      { s: "D'inverno ___ molto gas per scaldare la casa.", a: "consumiamo", b: "spendiamo", cue: "gas", why: "El gas se acaba al usarlo → *consumare*.", k: 1 },
+      { s: "Per l'affitto ___ metà del mio stipendio.", a: "spendo", b: "consumo", cue: "stipendio", why: "El sueldo es plata → *spendere*.", k: 0 },
+      { s: "Gli italiani ___ molto caffè.", a: "consumano", b: "spendono", cue: "caffè", why: "Lo toman, y se acaba → *consumare*.", k: 1 },
+      { s: "In vacanza abbiamo ___ troppo denaro.", a: "speso", b: "consumato", cue: "denaro", why: "Es plata → *speso*.", k: 0 },
+      { s: "La stampante ha già ___ tutto l'inchiostro.", a: "consumato", b: "speso", cue: "l'inchiostro", why: "La tinta se acabó → *consumare*.", k: 1 },
+      { s: "Quanti euro ___ al mese per il telefono?", a: "spendi", b: "consumi", cue: "euro", why: "Es plata → *spendere*.", k: 0 },
+      { s: "Questo forno ___ meno elettricità di quello vecchio.", a: "consuma", b: "spende", cue: "elettricità", why: "La luz se acaba al usarla → *consumare*.", k: 1 },
+      { s: "Hanno ___ un milione di euro per la nuova piazza.", a: "speso", b: "consumato", cue: "euro", why: "Es plata → *speso*.", k: 0 },
+      { s: "Camminando tanto ho ___ le scarpe.", a: "consumato", b: "speso", cue: "le scarpe", why: "Se gastaron de usarlas → *consumare*.", k: 1 }
+    ] },
+
+    { id: "chiederedise", week: 32, title: "chiedere di o chiedere se", sub: "¿querés que lo haga (di: pedir) o querés saber (se: preguntar)?", items: [
+      { s: "Le ho chiesto ___ chiudere la finestra.", a: "di", b: "se", cue: "chiudere", why: "Verbo sin conjugar: le **pedí que** cerrara → *di*.", k: 0 },
+      { s: "Le ho chiesto ___ aveva fame.", a: "se", b: "di", cue: "aveva", why: "Verbo conjugado: le **pregunté si** tenía → *se*.", k: 1 },
+      { s: "Mi ha chiesto ___ aiutarlo con la valigia.", a: "di", b: "se", cue: "aiutarlo", why: "Me **pidió que** lo ayudara → *di*.", k: 0 },
+      { s: "Mi ha chiesto ___ avevo sonno.", a: "se", b: "di", cue: "avevo", why: "Me **preguntó si** tenía sueño → *se*.", k: 1 },
+      { s: "Chiedi a Luca ___ comprare il pane.", a: "di", b: "se", cue: "comprare", why: "**Pedile que** compre → *di*.", k: 0 },
+      { s: "Chiedi a Luca ___ viene a cena.", a: "se", b: "di", cue: "viene", why: "**Preguntale si** viene → *se*.", k: 1 },
+      { s: "Ci hanno chiesto ___ non fumare.", a: "di", b: "se", cue: "fumare", why: "Nos **pidieron que** no fumáramos → *di*.", k: 0 },
+      { s: "Ci hanno chiesto ___ eravamo italiani.", a: "se", b: "di", cue: "eravamo", why: "Nos **preguntaron si** éramos → *se*.", k: 1 },
+      { s: "Vi chiedo ___ arrivare puntuali.", a: "di", b: "se", cue: "arrivare", why: "Les **pido que** lleguen → *di*.", k: 0 },
+      { s: "Vi chiedo ___ siete d'accordo.", a: "se", b: "di", cue: "siete", why: "Les **pregunto si** están → *se*.", k: 1 },
+      { s: "Ho chiesto al cameriere ___ portare il conto.", a: "di", b: "se", cue: "portare", why: "Le **pedí que** trajera → *di*.", k: 0 },
+      { s: "Ho chiesto al cameriere ___ c'era un tavolo libero.", a: "se", b: "di", cue: "c'era", why: "Le **pregunté si** había → *se*.", k: 1 },
+      { s: "La maestra chiede ai bambini ___ fare silenzio.", a: "di", b: "se", cue: "fare", why: "Les **pide que** hagan → *di*.", k: 0 },
+      { s: "La maestra chiede ai bambini ___ hanno capito.", a: "se", b: "di", cue: "hanno", why: "Les **pregunta si** entendieron → *se*.", k: 1 },
+      { s: "Mia madre mi ha chiesto ___ telefonarle ogni domenica.", a: "di", b: "se", cue: "telefonarle", why: "Me **pidió que** la llamara → *di*.", k: 0 },
+      { s: "Mia madre mi ha chiesto ___ mangio bene.", a: "se", b: "di", cue: "mangio", why: "Me **preguntó si** como bien → *se*.", k: 1 },
+      { s: "Il medico le ha chiesto ___ respirare forte.", a: "di", b: "se", cue: "respirare", why: "Le **pidió que** respirara → *di*.", k: 0 },
+      { s: "Il medico le ha chiesto ___ dormiva bene.", a: "se", b: "di", cue: "dormiva", why: "Le **preguntó si** dormía → *se*.", k: 1 },
+      { s: "Vi prego, vi chiedo solo ___ ascoltarmi.", a: "di", b: "se", cue: "ascoltarmi", why: "Les **pido que** me escuchen → *di*.", k: 0 },
+      { s: "Un turista mi ha chiesto ___ conoscevo un buon albergo.", a: "se", b: "di", cue: "conoscevo", why: "Me **preguntó si** conocía → *se*.", k: 1 }
     ] }
   ];
 
