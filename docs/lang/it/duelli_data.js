@@ -1045,7 +1045,7 @@
       { s: "I nuovi studenti sono ___: imparano in fretta.", a: "bravi", b: "buoni", cue: "imparano in fretta", why: "Aprenden rápido: les **sale bien** → *bravi*.", k: 1 }
     ] },
 
-    { id: "fosseavesse", week: 30, title: "fosse o avesse", sub: "«creía que había…»: ¿el verbo va con *essere* (fosse arrivato) o con *avere* (avesse capito)?", items: [
+    { id: "fosseavesse", week: 30, title: "fosse o avesse", sub: "«creía que había…»: ¿el verbo va con «essere» (fosse arrivato) o con «avere» (avesse capito)?", items: [
       { s: "Credevo che Marco ___ già arrivato.", a: "fosse", b: "avesse", cue: "arrivato", why: "*È arrivato* → *fosse arrivato*.", k: 0 },
       { s: "Credevo che Marco ___ già mangiato.", a: "avesse", b: "fosse", cue: "mangiato", why: "*Ha mangiato* → *avesse mangiato*.", k: 1 },
       { s: "Pensavo che il treno ___ partito.", a: "fosse", b: "avesse", cue: "partito", why: "*È partito* → *fosse partito*.", k: 0 },

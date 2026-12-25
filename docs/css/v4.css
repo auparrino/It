@@ -103,7 +103,7 @@ html .hero h1.xs { font-size: 1.32rem; max-width: 22rem; }
 html[data-theme="dark"] .paso.locked .dot svg { filter: saturate(.4) brightness(.62); }
 .paso.locked .eti { opacity: .72; }
 .season { margin: 34px 0 0; }
-.season .banner { border-radius: 18px; }
+.season .banner { border-radius: 18px; position: relative; z-index: 2; }   /* the road comes out from under the card, never over its text */
 .season .sendero { margin-top: 14px; }
 
 /* ------------------------------------------------ todo lo de esta semana */
@@ -120,6 +120,9 @@ details.capa > summary::after, details.mas > summary::after { content: ""; posit
 details.capa[open] > summary::after, details.mas[open] > summary::after { transform: rotate(225deg); margin-top: -2px; }
 .capa-t, .mas-t { font-size: 1.1rem; font-weight: 700; }
 .capa-m { margin-left: auto; color: var(--gri); font-size: .92rem; text-align: right; }
+details.capa > summary { flex-wrap: nowrap; }
+.capa-t { flex: 1 1 auto; min-width: 0; }
+details.capa .capa-m { flex: none; white-space: nowrap; }
 .capa-b { padding: 0 0 16px; }
 .todo .capa-b > .card { box-shadow: none; background: none; padding: 0; margin: 0 0 14px; border-radius: 0; }
 .todo .mis > h2, .todo .wwords > h2, .todo .wextras > h2 { display: none; }

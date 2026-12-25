@@ -916,7 +916,7 @@
     list.slice().sort(function (a, b) { return (desc ? b.week - a.week : a.week - b.week) || a.i - b.i; }).forEach(function (b) {
       if (b.week !== last) {
         if (last) out += "</div>";
-        out += '<h3 class="ref-wk">Semana ' + b.week + " · " + esc(b.weekTitle) + '</h3><div class="ref-group">';
+        out += '<h3 class="ref-wk">Semana ' + b.week + ' · <span lang="' + esc((root.LANG || {}).tts || "") + '">' + esc(b.weekTitle) + '</span></h3><div class="ref-group">';
         last = b.week;
       }
       out += itemHtml(b, s, gramState.focus === b.id);

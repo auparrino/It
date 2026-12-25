@@ -120,7 +120,7 @@
       g: [["θέλω να πάω", "quiero ir yo", "=quiero **ir**"], ["θέλω να πας", "quiero que vayas vos", "=quiero **que vayas**"]],
       clave: "Mirá quién está en cada verbo. *Θέλ**ω** να πά**ω***: yo y yo, «quiero ir». *Θέλ**ω** να πα**ς***: yo y vos, «quiero que vayas». El castellano cambia la frase; el griego, solo el final." },
     { id: "solo-una-vez", week: 11, b: { "11.1": "Los dos temas" }, pide: "¿Muchas veces, o una sola?",
-      g: [["αγοράζω", "dura o se repite", "=compro pan **siempre**"], ["να αγοράσω", "entero, una vez", "=quiero comprar **uno**"]],
+      g: [["αγοράζω", "dura o se repite", "=compro pan **todos los días**"], ["να αγοράσω", "entero, una vez", "=quiero comprar pan **ahora**"]],
       clave: "La **σ** es la **s** de «**s**olo una vez»: *να αγορά**σ**ω*. En *να γρά**ψ**ω* y *να ανοί**ξ**ω* va escondida: ψ es p**s** y ξ es k**s**. Los irregulares, de memoria." },
     { id: "decir-tomar-ver", week: 11, b: { "11.5": "Los irregulares" }, pide: "¿Decís algo, tomás algo o ves algo?",
       g: [["να πω", "decir", "decir"], ["να πιω", "tomar", "beber"], ["να δω", "ver", "ver"]], letra: "pio",
@@ -393,7 +393,7 @@
       clave: "Pensá *ο εαυτός* como «**el yo**»: es masculino aunque sea el yo de María. *Αγαπάει **τον** εαυτό **της***, quiere a su yo." },
 
     { id: "quien-vive", week: 38, b: { "38.1": "Να ζήσεις" }, pide: "¿Quién tiene que vivir: el que te escucha, o su hijo?",
-      g: [["να ζήσεις, να ζήσετε", "el que te escucha", "=¡que **vivas** muchos años!"], ["να σας ζήσει", "su hijo", "=¡que viva **tu hijo**!"]],
+      g: [["να ζήσεις, να ζήσετε", "el que te escucha", "=¡que **vivas** muchos años!"], ["να σας ζήσει", "su hijo", "=¡que **tu hijo** viva muchos años!"]],
       clave: "*Να **σας** ζήσ**ει***: «que **les** viv**a**». El que vive es el bebé, *ζήσει*; los padres son los que lo disfrutan, *σας*." },
 
     // ---------------------------------------------------------------- semanas 40 a 52
@@ -410,7 +410,7 @@
       clave: "Riman, pero escuchá el acento. En la **ό**, todavía pasa: *εργαζ**ό**μενος*, *ερχ**ό**μενος*. En la **έ**, ya está hecho: *γραμμ**έ**νος*, *κλεισμ**έ**νος*." },
 
     { id: "pese-a-que-pese-a-eso", week: 41, b: { "41.2": "Ωστόσο", "52.2": "Καταρχάς, ωστόσο" }, pide: "¿Falta decir a pesar de qué, o ya lo dijiste?",
-      g: [["παρόλο που", "a pesar de que… (+ verbo)", "=**a pesar de que** llueve"], ["παρ' όλα αυτά", "a pesar de todo eso", "=**a pesar de eso**"]],
+      g: [["παρόλο που", "a pesar de que… (+ verbo)", "=**a pesar de que** llueve, voy"], ["παρ' όλα αυτά", "a pesar de todo eso", "=llueve; **a pesar de eso**, voy"]],
       clave: "*Παρόλο **που***, «a pesar de **que**»: el «que» pide un verbo. *Παρ' όλα **αυτά***, «a pesar de todo **eso**»: el «eso» ya es lo que dijiste, y va solo." },
     { id: "dudo-si", week: 41, b: { "41.7": "Προφανώς" },
       clave: "La prueba del «**o no**»: «dudo si viene **o no**» pasa, y va *αν*, como en *δεν ξέρω αν*. Olvidate del «dudo **que** venga»." },
@@ -443,7 +443,7 @@
       clave: "Con un pasaporte vencido, *άκυρο*, nadie te mete preso: no te dejan pasar, y listo. Con uno falso, *παράνομο*, sí: ahí te saliste del *νόμος*, la ley." },
 
     { id: "la-embarre", week: 45, b: { "45.3": "Μου τη δίνει" }, d: ["taekana"], pide: "¿Cómo te van las cosas, o te vas, te hartan, te embocan?",
-      g: [["τα καταφέρνω, τα κάνω θάλασσα", "las cosas: cómo te van", "=**me las** arreglo"], ["την κάνω, μου τη δίνει", "irse, hartarse, que te emboquen", "=**me** harta"]],
+      g: [["τα καταφέρνω, τα κάνω θάλασσα", "las cosas: cómo te van", "=**las cosas** me salen bien"], ["την κάνω, μου τη δίνει", "irse, hartarse, que te emboquen", "=me voy, o **me harto**"]],
       clave: "*Τα* son «las cosas»: **las** arreglás, **las** arruinás, te salen bien. *Την* es el «la» de «me **la** jugaron», *την πάτησα*; me las tomé, *την έκανα*; me saca, *μου τη δίνει*." },
     { id: "arriba-abajo", week: 45, b: { "45.4": "Του κουτιού" }, pide: "¿Un lío, o un número redondo?",
       clave: "*Πάνω κάτω δέκα ευρώ*: un poco para arriba, un poco para abajo, unos diez. *Άνω κάτω*, sin la **π**: lo de arriba quedó abajo, un lío." },
