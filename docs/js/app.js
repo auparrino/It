@@ -5059,7 +5059,7 @@
       var b = window.Porque && Porque.blockFor ? Porque.blockFor(it, { course: course, unlocked: state.unlocked, week: view.week }) : null;
       var w = b && course.weeks[b.week - 1], bl = w && w.lesson && w.lesson.blocks[b.i];
       if (!bl) return "";
-      return [bl.h, bl.r, bl.warn, bl.tip].filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900);
+      return [bl.h, bl.r].concat(bl.p || [], [bl.warn, bl.tip]).filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900);
     } catch (e) { return ""; }
   }
   function explainAgainPrompt(x, q) {
@@ -5101,7 +5101,7 @@
     var c = window.Errores ? Errores.cacheGet("explain2", [id, x.given]) : null;
     if (c) return done(out(c, null), true);
     var y = { prompt: li(x.prompt), stem: li(x.stem), options: x.options, given: li(x.given), answer: li(x.answer), note: li(x.note), feedback: li(x.note),
-              theory: x.theory || (bl ? [bl.h, bl.r, bl.warn, bl.tip].filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900) : ""), ctx: aiCtx({}) };
+              theory: x.theory || (bl ? [bl.h, bl.r].concat(bl.p || [], [bl.warn, bl.tip]).filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900) : ""), ctx: aiCtx({}) };
     IA.llm(explainAgainPrompt(y, 0), aiKeys(), function (err, data, meta) {
       if (err || !data) return done('<p class="muted small">No pude usar la IA (' + esc(String((err && err.message) || err || "respuesta vacía")) + ").</p>", false);
       var k = { explicacion: String(data.explicacion || "").slice(0, 1600), tambien_correcta: !!data.tambien_correcta, app_equivocada: !!data.app_equivocada };

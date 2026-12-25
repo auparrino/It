@@ -39,7 +39,7 @@
       if (t) out.push({ k: k, t: t, d: d, w: w || 1, go: go, a: norma(t), b: norma(d + " " + (mas || "")), c: texto || "" });
     };
     ((course && course.weeks) || []).forEach(function (w) {
-      ((w.lesson && w.lesson.blocks) || []).forEach(function (b, i) { add("leccion", b.h || w.title, w.title, w.week, ["bloque", String(i)], b.r + " " + (b.warn || "") + " " + w.focus); });
+      ((w.lesson && w.lesson.blocks) || []).forEach(function (b, i) { add("leccion", b.h || w.title, w.title, w.week, ["bloque", String(i)], b.r + " " + (b.p || []).join(" ") + " " + (b.warn || "") + " " + w.focus); });
       (w.vocab || []).forEach(function (v) { add("palabra", v[0], v[1], w.week, ["palabra", v[0]], v[2]); });
     });
     var L = P.Letture, ser = {};
