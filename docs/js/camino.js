@@ -8,6 +8,12 @@
  *   Camino.toca(pasos)           el índice del paso que sigue, o -1
  *   Camino.sendero(nodos, o)     el dibujo: el camino con sus pasos (html)
  *   Camino.hero(o)               el paisaje con el título de la semana (html)
+ *   Camino.franja(o)             el mismo paisaje, en una tira: la portada de una lectura
+ *   Camino.sello(o)              el paisaje en una estampilla, con el matasellos de la semana
+ *
+ * Desde la 5.0 el paisaje cambia con el curso y con el día: cada etapa de
+ * trece semanas le suma lo suyo (ESCENA.etapas) y al amanecer y al caer la
+ * tarde cambia la luz.
  *
  * Lo que cambia de un idioma a otro (el paisaje, de qué está hecho el
  * camino, la forma de cada paso) es de su paquete: docs/lang/<código>/escena.js.
@@ -74,6 +80,19 @@
     },
     estrellas: function (rnd) {
       for (var q = "", i = 0; i < 46; i++) q += kit.C((rnd() * 430).toFixed(0), (14 + rnd() * 170).toFixed(0), (0.6 + rnd() * 1.1).toFixed(1), "#fff", 'opacity="' + (0.35 + rnd() * 0.6).toFixed(2) + '"');
+      return q;
+    },
+    // seagulls, storks or parrots, far away
+    pajaro: function (x, y, s, f) {
+      return '<path d="M' + -8 * s + " " + -3 * s + "Q" + -3 * s + " " + -6 * s + " 0 0Q" + 3 * s + " " + -6 * s + " " + 8 * s + " " + -3 * s + '" transform="translate(' + x + " " + y + ')" fill="none" stroke="' + f + '" stroke-width="' + 1.8 * s + '" stroke-linecap="round" stroke-linejoin="round"/>';
+    },
+    // a string with something hanging from it (lights, pennants), from a to b, sagging
+    cuerda: function (a, b, cae, n, hilo, f) {
+      var m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + cae * 2], q = '<path d="M' + a.join(" ") + "Q" + m.join(" ") + " " + b.join(" ") + '" fill="none" stroke="' + hilo + '" stroke-width="1.4"/>';
+      for (var i = 1; i < n; i++) {
+        var t = i / n, u = 1 - t;
+        q += '<g transform="translate(' + (u * u * a[0] + 2 * u * t * m[0] + t * t * b[0]).toFixed(1) + " " + (u * u * a[1] + 2 * u * t * m[1] + t * t * b[1]).toFixed(1) + ')">' + f(i) + "</g>";
+      }
       return q;
     },
     rueda: function (r, n, f) {
@@ -151,15 +170,45 @@
     return html + "</ol></div>";
   }
 
-  /* o: { kick: html (the line above), title, night, extra: html } */
+  /* The light of the hour, only by day (at night the scene is another one):
+     from five to eight, pink; from six to eight in the evening, golden. */
+  function luz(h) { return h >= 5 && h < 8 ? "alba" : h >= 18 && h < 21 ? "tarde" : ""; }
+  var LUZ = { alba: ["#e6def6", "#ffdbe4", "#ffcfd0", "#f3dbe0"], tarde: ["#cfc3ec", "#ffc9b4", "#ffb98a", "#f2c3a4"] };
+  function etapa(week) { return Math.max(0, Math.min(3, Math.floor(((week || 1) - 1) / 13))); }
+  function paisaje(o) {
+    var Es = root.ESCENA, N = o.night, e = etapa(o.week), h = o.hora == null ? new Date().getHours() : o.hora, l = N ? "" : luz(h);
+    return Es.hero(kit, N) + (Es.etapas && Es.etapas[e] ? '<g class="etapa e' + e + '">' + Es.etapas[e](kit, N) + "</g>" : "") +
+      (l ? '<defs><linearGradient id="luz" x1="0" y1="0" x2="0" y2="1">' + LUZ[l].map(function (c, i) { return '<stop offset="' + [0, 0.5, 0.72, 1][i] + '" stop-color="' + c + '"/>'; }).join("") + '</linearGradient></defs><rect class="luz" width="430" height="342" fill="url(#luz)"/>' : "");
+  }
+
+  // The top of a long reading: a strip of the landscape (o: { night, week })
+  function franja(o) {
+    var Es = root.ESCENA;
+    if (!Es) return "";
+    return '<svg class="franja" viewBox="0 ' + (Es.franja || 190) + ' 430 116" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + paisaje(o) + "</svg>";
+  }
+  // The stamp of the sheet one writes on
+  function sello(o) {
+    var Es = root.ESCENA, q = "", i, v = Es && Es.vista || [210, 180, 150];
+    if (!Es) return "";
+    for (i = 0; i < 8; i++) q += kit.C(4 + i * 11.7, 0, 3, "#000") + kit.C(4 + i * 11.7, 104, 3, "#000");
+    for (i = 0; i < 9; i++) q += kit.C(0, 6 + i * 11.5, 3, "#000") + kit.C(90, 6 + i * 11.5, 3, "#000");
+    return '<svg class="sello" viewBox="-26 -4 124 114" aria-hidden="true"><defs><mask id="dientes"><rect x="0" y="0" width="90" height="104" fill="#fff"/>' + q + "</mask></defs>" +
+      '<g transform="rotate(3 45 52)"><g mask="url(#dientes)"><rect width="90" height="104" fill="#efe4cb"/><rect x="5" y="5" width="80" height="94" fill="#fffdf6"/><svg x="8" y="8" width="74" height="74" viewBox="' + v[0] + " " + v[1] + " " + v[2] + " " + v[2] + '">' + paisaje({ night: false, week: o.week, hora: 12 }) + "</svg>" +
+      '<text x="45" y="95" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d2b3f">' + esc(o.pais || "") + "</text></g></g>" +
+      '<g class="matasellos" fill="none" stroke="#1d2b3f" stroke-width="1.6" opacity=".62"><circle cx="4" cy="66" r="25"/><circle cx="4" cy="66" r="17"/>' +
+      '<path d="M29 58q12-5 24 0t24 0M30 66q12-5 24 0t24 0M29 74q12-5 24 0t24 0"/></g><text x="4" y="64" text-anchor="middle" font-size="7" font-weight="700" fill="#1d2b3f" opacity=".75">' + esc(o.arriba || "") + '</text><text x="4" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#1d2b3f" opacity=".75">' + (o.week || "") + "</text></svg>";
+  }
+
+  /* o: { kick: html (the line above), title, night, week, extra: html } */
   function hero(o) {
     var Es = root.ESCENA, t = String(o.title || ""), n = t.length;
     return '<section class="hero' + (o.low ? " low" : "") + '">' +
-      (Es ? '<svg viewBox="0 0 430 342" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><clipPath id="borde"><path d="' + Es.borde + '"/></clipPath></defs><g clip-path="url(#borde)">' + Es.hero(kit, o.night) + "</g></svg>" : "") +
+      (Es ? '<svg viewBox="0 0 430 342" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><clipPath id="borde"><path d="' + Es.borde + '"/></clipPath></defs><g clip-path="url(#borde)">' + paisaje(o) + "</g></svg>" : "") +
       '<div class="tit">' + (o.kick || "") + '<h1 class="' + (n > 44 ? "xs" : n > 26 ? "sm" : "") + '">' + esc(t) + "</h1></div></section>";
   }
 
-  var api = { PASOS: PASOS, paso: paso, pasos: pasos, toca: toca, curva: curva, sendero: sendero, hero: hero, nodo: nodo, kit: kit };
+  var api = { PASOS: PASOS, paso: paso, pasos: pasos, toca: toca, curva: curva, sendero: sendero, hero: hero, franja: franja, sello: sello, etapa: etapa, luz: luz, nodo: nodo, kit: kit };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Camino = api;
 })(typeof window !== "undefined" ? window : globalThis);

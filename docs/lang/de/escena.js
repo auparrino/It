@@ -5,6 +5,7 @@
  * toca, un corazón de Lebkuchen.
  *
  *   ESCENA.hero(K, N)        el paisaje, de día o de noche (N)
+ *   ESCENA.etapas[e](K, N)   lo que suma cada etapa del curso (trece semanas)
  *   ESCENA.nodo(K, k, st)    un paso: st «ya» (hecho), «ac» (el que toca) o ""
  *   ESCENA.via(K, V, N)      el camino por una curva V (K.curva)
  *
@@ -15,6 +16,29 @@
   root.ESCENA = {
     borde: "M0 0H430V322q-90 22-215 12T0 328z",
     desde: 0.5,
+    franja: 200,
+    vista: [140, 150, 170],
+    /* Lo que suma cada etapa: 1 primavera (el paisaje solo), 2 verano, 3 otoño, 4 Adviento */
+    etapas: [
+      null,
+      function (K, N) {   // un globo y las cigüeñas
+        var g = '<g transform="translate(62 200) scale(.9)">' + K.C(0, 0, 24, N ? "#8c2f2a" : "#d8392f") + K.p("M-9-22Q-17 0-8 23H8Q17 0 9-22Q0-26-9-22z", N ? "#c4a24a" : "#f7c948") + K.p("M-3-24Q-7 0-3 24H3Q7 0 3-24z", N ? "#8c2f2a" : "#d8392f") + K.p("M-15 18L-5 34H5L15 18Q0 28-15 18z", N ? "#6f2622" : "#b32c24") + K.R(-5, 37, 10, 8, "#7a5230", 'rx="1.5"') + '<path d="M-5 33V37M5 33V37" stroke="#5a3b22" stroke-width="1"/></g>';
+        return g + '<g transform="translate(262 150) scale(.42)" opacity=".92">' + K.C(0, 0, 24, N ? "#2c4f86" : "#2f6db5") + K.p("M-7-23Q-13 0-7 23H7Q13 0 7-23Q0-26-7-23z", N ? "#b8c4d8" : "#fff") + K.R(-5, 34, 10, 8, "#7a5230") + "</g>" + K.pajaro(140, 192, 0.9, N ? "#8fa3c4" : "#fff") + K.pajaro(210, 196, 0.7, N ? "#8fa3c4" : "#fff");
+      },
+      function (K, N) {   // otoño: copas doradas, barriletes y hojas en el prado
+        var r = K.azar(909), o = "", c = N ? ["#8a5a24", "#7a3f22", "#94702c"] : ["#e8922a", "#c9542a", "#f0b93a"], i;
+        [[14, 262, 15], [40, 256, 12], [318, 262, 13], [420, 258, 16]].forEach(function (q, k) { o += K.R(q[0] - 1.6, q[1], 3.2, 24, N ? "#33261c" : "#6b4a2e") + K.C(q[0], q[1] - 3, q[2], c[k % 3]) + K.C(q[0] + q[2] * 0.5, q[1] + 4, q[2] * 0.66, c[(k + 2) % 3]); });
+        for (i = 0; i < 34; i++) o += K.p("M0-3Q4 0 0 4Q-4 0 0-3z", c[i % 3], 'transform="translate(' + (r() * 430).toFixed(0) + " " + (302 + r() * 24).toFixed(0) + ") rotate(" + (r() * 360).toFixed(0) + ')"');
+        return o + '<g transform="translate(84 196) rotate(20)"><path d="M0 16q9 9 0 20t2 24" fill="none" stroke="' + (N ? "#8fa3c4" : "#5b6b80") + '" stroke-width="1.3"/>' + K.p("M0-20L13-3 0 16-13-3z", N ? "#8c2f2a" : "#d8392f") + K.p("M0-20L13-3H-13z", N ? "#c4a24a" : "#f7c948") + "</g>";
+      },
+      function (K, N) {   // Adviento: nieve en el prado, luces y la estrella
+        var r = K.azar(2412), o = K.p("M0 300q110-22 215-8t215-6V342H0z", N ? "#8fa3c4" : "#f4f8fd") + K.p("M0 318q120-16 230-4t200-6V342H0z", N ? "#a9bad6" : "#fff"), i;
+        o += K.cuerda([-6, 236], [160, 226], 10, 13, N ? "#93a5c6" : "#4a5a4c", function () { return K.C(0, 3, 2.7, "#ffd37a", N ? "" : 'stroke="#b57a1c" stroke-width=".7"') + (N ? K.C(0, 3, 7, "#ffd37a", 'opacity=".3"') : ""); });
+        o += '<g transform="translate(230 186)">' + K.rueda(1, 8, function (a, u, v) { var s = 17, w = 4.6; return K.p("M" + (u * s).toFixed(1) + " " + (v * s).toFixed(1) + "L" + (-v * w).toFixed(1) + " " + (u * w).toFixed(1) + "L" + (v * w).toFixed(1) + " " + (-u * w).toFixed(1) + "z", N ? "#ffe39a" : "#f0a92a"); }) + K.C(0, 0, 4.4, N ? "#fff3d0" : "#ffd96b") + (N ? K.C(0, 0, 26, "#ffd37a", 'opacity=".2"') : "") + "</g>";
+        for (i = 0; i < 60; i++) o += K.C((r() * 430).toFixed(0), (150 + r() * 184).toFixed(0), (1 + r() * 1.4).toFixed(1), "#fff", 'opacity="' + (0.6 + r() * 0.4).toFixed(2) + '"');
+        return o;
+      }
+    ],
     hero: function (K, N) {
       var R = K.R,
         p = K.p,

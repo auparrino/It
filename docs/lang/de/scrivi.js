@@ -190,7 +190,7 @@
       // haben con un verbo de movimiento
       if (HABEN.test(a)) {
         for (var j = i + 1; j < tk.length && !tk[j].p && !HABEN.test(w(j)) && !SEIN.test(w(j)); j++) {
-          if (/^(?:gegangen|gekommen|geblieben|aufgestanden|umgezogen|angekommen|ausgestiegen|eingestiegen|gewesen|gestorben|eingeschlafen)$/.test(w(j))) {
+          if (/^(?:gegangen|gekommen|geblieben|aufgestanden|umgezogen|angekommen|ausgestiegen|eingestiegen|gewesen|gestorben|eingeschlafen)$/.test(w(j)) || /^(?:gefahren|geflogen|gereist|gelaufen)$/.test(w(j)) && /^(?:nach|zum|zur|zu)$/.test(w(j - 2)) && !/^(?:den|das|die|ihn|es|sie|mein|meine|meinen)$/.test(w(i + 1))) {
             var AU = { habe: "bin", hab: "bin", hast: "bist", hat: "ist", haben: "sind", habt: "seid" };
             c.marca(i, 1, "auxiliar", AU[a], "*" + tk[j].o + "* va con *sein*: moverse, quedarse o cambiar de estado."); break;
           }

@@ -510,3 +510,38 @@ ol.rondas li:has(> .ronda-ir) { position: relative; } .ronda-ir { font: inherit;
 .pu-ev { margin: 10px 0 0; line-height: 1.45; }
 .trf { display: grid; gap: 2px; text-align: left; } .trf-1 { padding: 10px 0; border-top: 1.5px solid var(--fil); } .trf-1.si { color: var(--gri); } .trf-1 p { margin: 5px 0 0; }
 .esc-rep .falta { color: var(--mal); }
+
+/* ------------------------------------------- 5.0: la luz, la portada y el pliego */
+
+/* el paisaje a la hora que es: rosa al amanecer, dorado al caer la tarde */
+.luz { mix-blend-mode: multiply; pointer-events: none; }
+.hero .etapa { animation: llega .7s ease-out both; }
+@keyframes llega { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .hero .etapa { animation: none; } }
+
+/* una lectura abre como la primera página de una revista */
+.portada { position: relative; margin: 12px 0 30px; }
+.portada .franja { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: inset 0 0 0 1.5px var(--fil); }
+.portada .marca { position: absolute; left: 18px; bottom: -22px; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-size: 1.7rem;
+  background: var(--hoja); color: var(--prim); box-shadow: 0 0 0 4px var(--suelo), 0 0 0 5.5px var(--fil); }
+.portada + h1 { margin-top: 0; }
+.karbar ~ p { margin-bottom: 0; }
+.text.lee > p:first-child::first-letter { font-family: var(--serif); font-size: 3.5em; line-height: .8; float: left; padding: .07em .1em 0 0; color: var(--ac); font-weight: 700; }
+html[data-lang="el"] .text.lee > p:first-child::first-letter { font-weight: 400; }
+html[data-lang="de"] .text.lee > p:first-child::first-letter { font-size: 3.9em; line-height: .72; }
+.text.lee > p { text-wrap: pretty; }
+.text.lee::after { content: ""; display: block; width: 76px; height: 9px; margin: 22px auto 6px; background: var(--calcadao); border-radius: 3px; }
+html[data-lang="it"] .text.lee::after { background: var(--cenefa) repeat-x 0 0 / 32px 9px; } html[data-lang="pt"] .text.lee::after { background: var(--calcadao) repeat-x 0 0 / 40px 9px; border-radius: 0; }
+
+/* la hoja donde se escribe: renglones, estampilla y la tinta que sube */
+.pliego { position: relative; margin: 16px 0 6px; border-radius: 6px 18px 18px 18px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil), 0 10px 26px rgba(20, 30, 60, .08); overflow: hidden; }
+.pliego .sello { position: absolute; right: 12px; top: 10px; width: 118px; height: 109px; }
+.pliego textarea.scrivi { display: block; width: 100%; border: 0; border-radius: 0; box-shadow: none; outline: none; background-color: transparent; padding: 118px 20px 26px; font-size: 1.16rem; line-height: 34px; min-height: 390px;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 32.5px, color-mix(in srgb, var(--prim) 20%, transparent) 32.5px 34px); background-position: 0 112px; background-repeat: no-repeat; background-origin: border-box; }
+.pliego:focus-within { box-shadow: 0 0 0 2.5px var(--prim), 0 10px 26px rgba(20, 30, 60, .08); }
+.tinta { height: 7px; background: color-mix(in srgb, var(--prim) 12%, transparent); }
+.tinta i { display: block; height: 100%; width: 0; background: var(--prim); border-radius: 0 7px 7px 0; transition: width .35s ease-out; }
+.tinta.llena i { background: var(--verde, var(--mata, #1d6e33)); border-radius: 0; }
+.v2 { margin: 16px 0 0; padding: 14px 16px; border-radius: 16px; background: color-mix(in srgb, var(--prim) 8%, transparent); }
+.v2 h3 { margin: 0 0 6px; } .v2 p { margin: 0 0 4px; } .v2 s { color: var(--gri); }
+html[data-theme="dark"] .pliego .sello { filter: brightness(.86); }

@@ -4,6 +4,7 @@
  * el calçadão de Copacabana, y cada paso, una sombrilla vista desde arriba.
  *
  *   ESCENA.hero(K, N)        el paisaje, de día o de noche (N)
+ *   ESCENA.etapas[e](K, N)   lo que suma cada etapa del curso (trece semanas)
  *   ESCENA.nodo(K, k, st)    un paso: st «ya» (hecho), «ac» (el que toca) o ""
  *   ESCENA.via(K, V, N)      el camino por una curva V (K.curva)
  *
@@ -14,6 +15,26 @@
   root.ESCENA = {
     borde: "M0 0H430V342H0z",
     desde: 0.5,
+    franja: 208,
+    vista: [200, 176, 150],
+    /* Lo que suma cada etapa: 1 el paisaje solo, 2 las pipas, 3 los ipês en flor, 4 el réveillon */
+    etapas: [
+      null,
+      function (K, N) {   // pipas (barriletes) sobre la playa
+        var pipa = function (x, y, a, b, r) { return '<g transform="translate(' + x + " " + y + ") rotate(" + r + ')"><path d="M0 17q8 10 0 20t0 20" fill="none" stroke="' + (N ? "#9fb4bb" : "#51636a") + '" stroke-width="1.3"/>' + K.p("M0-18L12 0 0 17-12 0z", a) + K.p("M0-18L12 0H-12z", b) + K.p("M-4 32l4 3 4-3v6l-4-3-4 3zM-4 48l4 3 4-3v6l-4-3-4 3z", a) + "</g>"; };
+        return pipa(158, 200, "#f05a28", "#ffd23f", 18) + pipa(222, 196, "#0a8f8a", "#fff3d6", -14) + pipa(388, 150, "#7b3f9e", "#f2a6c8", 26);
+      },
+      function (K, N) {   // la rama de ipê amarillo y sus flores en la arena
+        var r = K.azar(515), o = K.p("M438 132q-48 6-86 34 34-16 88-22z", N ? "#3a2f28" : "#6b4a33") + K.p("M392 146q-22 18-28 34l3 1q10-18 30-30z", N ? "#3a2f28" : "#6b4a33"), am = N ? ["#c9a227", "#a8861c"] : ["#ffc91f", "#f2a900"];
+        for (var i = 0; i < 26; i++) { var x = 352 + r() * 84, y = 128 + r() * 46 + (430 - x) * 0.12; o += '<g transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (r() * 360).toFixed(0) + ')">' + K.rueda(4.6, 5, function (a, u, v) { return K.C(u.toFixed(1), v.toFixed(1), 4.2, am[i % 2]); }) + K.C(0, 0, 2, N ? "#7a4a12" : "#c4661f") + "</g>"; }
+        for (i = 0; i < 15; i++) o += K.C((150 + r() * 270).toFixed(0), (298 + r() * 14).toFixed(0), 2.4, am[i % 2]);
+        return o;
+      },
+      function (K, N) {   // fuegos artificiales de fin de año
+        var f = function (x, y, R, c, n) { return '<g transform="translate(' + x + " " + y + ')" stroke="' + c + '" stroke-width="2" stroke-linecap="round" opacity="' + (N ? 0.95 : 0.85) + '">' + K.rueda(1, n, function (a, u, v) { return '<path d="M' + (u * R * 0.35).toFixed(1) + " " + (v * R * 0.35).toFixed(1) + "L" + (u * R).toFixed(1) + " " + (v * R).toFixed(1) + '"/>' + K.C((u * R * 1.22).toFixed(1), (v * R * 1.22).toFixed(1), 1.7, c, 'stroke="none"'); }) + "</g>"; };
+        return f(150, 204, 21, N ? "#ffd23f" : "#f05a28", 14) + f(214, 194, 15, N ? "#ff8a5c" : "#0a8f8a", 11) + f(386, 158, 23, N ? "#8fe3d6" : "#c23a78", 13) + f(250, 222, 10, N ? "#f2a6c8" : "#7b3f9e", 9);
+      }
+    ],
     hero: function (K, N) {
       var R = K.R,
         p = K.p,

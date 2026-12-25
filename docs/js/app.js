@@ -1467,7 +1467,7 @@
         go: 'id="heronext"', label: name + ": " + plainText(nx.title) + (st === "ya" ? ", hecho" : st === "ac" ? ", el que sigue" : "") };
     });
     return '<div class="cam">' +
-      '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night() }) +
+      '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night(), week: w.week }) +
         (o.top ? '<div class="over">' + o.top + "</div>" : "") +
         Camino.sendero(nodes, { w: trailWidth(), night: night() }) + "</div>" +
       '<div class="cam-side">' + todoHtml(w, o) + (o.side || "") + "</div></div>";
@@ -2153,22 +2153,43 @@
   function leeEligiendo(ep) {
     return !!ep && (Eligiendo.activa(ep.id) || Eligiendo.sirve(ep, state.unlocked || 1) && !(state.letture || {})[ep.id] && !(state.eligiendo || {})[ep.id] && view.entera !== ep.id);
   }
+  /* The opening of a reading (5.0): the landscape of the language in a strip,
+     with the text's own sign on it, as the first page of a magazine. */
+  function portada(ep) {
+    if (!window.Camino || !Camino.franja || !window.ESCENA) return "";
+    return '<div class="portada">' + Camino.franja({ night: night(), week: ep.week || state.unlocked || 1 }) + '<span class="marca" aria-hidden="true">' + ep.emoji + "</span></div>";
+  }
+  // Minutes to read it: a hundred and twenty words a minute at first, a hundred and sixty later
+  function minLectura(ep) { return Math.max(1, Math.round(String(ep.text || "").split(/\s+/).length / ((ep.week || 1) < 27 ? 120 : 160))); }
+  /* The sheet one writes on (5.0): lines, a stamp of the language's own
+     landscape and the ink that fills as the words come. */
+  function pliego(week, area) {
+    if (!window.Camino || !Camino.sello || !window.ESCENA) return area;
+    return '<div class="pliego">' + Camino.sello({ week: week, pais: UI.sello || "", arriba: "SEM." }) + area + '<div class="tinta" aria-hidden="true"><i></i></div></div>';
+  }
+  function tinta(box, min) {
+    var i = box && box.parentNode && box.parentNode.querySelector(".tinta i");
+    if (!i) return;
+    var n = (box.value.match(/[^\s]*\p{L}[^\s]*/gu) || []).length, p = Math.min(100, Math.round(n / (min || 1) * 100));
+    i.style.width = p + "%"; i.parentNode.classList.toggle("llena", p >= 100);
+  }
   function renderLettura(ep) {
     stopKaraoke();
     var rate = view.karRate || 1, enh = !!view.enh && !!ep.flood;
     if (!readClock || readClock.id !== ep.id) readClock = { id: ep.id, t0: Date.now(), hid: 0, hidAt: 0, kar: false };
     var best = Letture.speedStore ? Letture.speedStore(state).best[ep.id] : 0;
     return '<button class="btn ghost" id="lback">' + (view.epFrom === "briefing" ? "← a la semana" : view.epFrom === "hoy" ? "← a " + UI.today : view.epFrom === "biblio" ? "← a " + TABS[1][2] : "← a " + UI.read) + "</button>" +
-      "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
+      portada(ep) +
+      "<h1>" + (window.Camino && window.ESCENA ? "" : ep.emoji + " ") + esc(ep.title) + "</h1>" +
       '<p class="lead">' + (ep.area ? esc(ep.area) + " · " : ep.series === "flood" ? UI.series.flood + " · " + esc(ep.grammar) + " · " :
         ep.series === "settimana" ? UI.series.settimana + " · " + esc(ep.grammar) + " · " :
         ep.series !== "martin" && ep.series !== "lunga" ? esc(UI.series[ep.series] || "") + (ep.grammar ? " · " + esc(ep.grammar) : "") + " · " :
         ep.series === "lunga" ? '<span lang="' + LG.tts + '">' + esc(ep.genre) + "</span> · " + esc(ep.grammar) + " · " : UI.series.main + " · episodio " + ep.n + " · ") +
-        esc(ep.level) + "</p>" +
+        esc(ep.level) + " · " + minLectura(ep) + " min</p>" +
       (enh ? '<div class="note flood">🌊 Segunda lectura: <b>' + esc(ep.flood.es) + "</b> Mirá cada forma resaltada y preguntate por qué está así. " +
         '<button class="tab" id="enhoff">sin marcas</button></div>' : "") +
       Hilo.antes(ep) +
-      '<div class="card">' + renderText(ep, "read", enh) +
+      '<div class="card">' + renderText(ep, "read", enh).replace('<div class="text', '<div class="text lee') +
         '<p class="muted small">Las palabras <span class="w mcg">así</span> te las pregunto: tocalas y elegí qué significan por el contexto. Las <span class="w gl">subrayadas</span> te las digo.</p>' +
         '<div class="karbar">' +
           '<button class="btn" id="karplay">🎧 ' + UI.karaoke + "</button>" +
@@ -7276,7 +7297,7 @@
       // shrinks it for a moment and the browser scrolls the page)
       var fit = function () {
         var y = window.scrollY;
-        t.style.height = "auto"; t.style.height = Math.min(t.scrollHeight + 2, 220) + "px";
+        t.style.height = "auto"; t.style.height = (t.closest(".pliego") ? t.scrollHeight + 2 : Math.min(t.scrollHeight + 2, 220)) + "px";
         if (window.scrollY !== y) window.scrollTo(0, y);
       };
       t.addEventListener("input", fit);
@@ -8884,7 +8905,7 @@
     // from week 14, the grid in view and the self-assessment (grilla.js)
     var grid = window.Grilla && Grilla.active(w.week, task);
     return '<button class="btn ghost" id="sback">← a la semana</button>' +
-      plate(UI.scrivi + " · " + UI.week + " " + weekNum(w.week), esc(w.fare || w.title)) +
+      plate(UI.scrivi + " · " + UI.week + " " + weekNum(w.week), esc(w.fare && w.fare.length <= 48 ? w.fare : w.title)) +
       '<div class="card"><p>' + mk(task.t) + "</p>" +
       // the input of an integrated task (the audio the text answers)
       (task.ouvir ? '<div class="row"><button class="tab" id="souvir">🔊 Escuchá el audio</button>' +
@@ -8892,7 +8913,7 @@
       '<ul class="reqs" id="sreqs">' + reqsHtml(r) + "</ul>" +
       '<p class="muted small">Escribí sin traductor: lo que te equivoques es lo que más vas a aprender. Podés dejarlo a medias y volver.</p></div>' +
       (grid ? Grilla.gridHtml(w.week) : "") +
-      '<textarea id="stext" class="grow scrivi" rows="7" spellcheck="false" autocapitalize="sentences" placeholder="' + UI.scriviIn + '">' + esc(draft) + "</textarea>" +
+      pliego(w.week, '<textarea id="stext" class="grow scrivi" rows="7" spellcheck="false" autocapitalize="sentences" placeholder="' + UI.scriviIn + '">' + esc(draft) + "</textarea>") +
       (grid ? Grilla.selfHtml(w.week, state) : "") +
       '<div class="row" style="margin-top:10px"><button class="btn" id="scheck">🔎 Revisar</button>' +
       '<button class="tab" id="smodel">👀 Ver un modelo</button></div>' +
@@ -9030,7 +9051,9 @@
       on("#ep" + m, function () { EscrituraPlus.start(m, w.week); view.screen = "eplus"; render(); window.scrollTo(0, 0); });
     });
     if (!box) return;
+    tinta(box, (Scrivi.TASKS[w.week] || {}).min);
     box.addEventListener("input", function () {
+      tinta(box, (Scrivi.TASKS[w.week] || {}).min);
       clearTimeout(scriviTimer);
       scriviTimer = setTimeout(function () {
         var r = Scrivi.check(box.value, w.week), ul = $("#sreqs");
@@ -9201,7 +9224,12 @@
       var list = major.map(item).join("");
       var minorList = minor.map(function (f, k) { return item(f, major.length + k); }).join("");
       var missing = r.reqs.filter(function (q) { return !q.ok; });
-      var busy = r.ai === "…";
+      var busy = r.ai === "…", v2 = "";
+      // the second version of the week's text: what got fixed since the first check (tramo.js)
+      if (!busy && ltState !== "…" && window.Tramo && Tramo.segunda) {
+        if (r.v2 === undefined) { r.v2 = Tramo.segunda("s" + w.week, text, { n: r.words, check: { findings: hard } }); persist(); }
+        v2 = Tramo.segundaHtml({ v2: r.v2, ok: !missing.length, check: { findings: hard } });
+      }
       out.innerHTML = '<div class="card">' +
         (busy ? (r.aiStage === "review" ? '<p>⏳ Un segundo profesor está revisando la corrección…</p>' : '<p>⏳ La IA está corrigiendo tu texto…</p>') +
                 '<p class="muted small">Corrige y después revisa: suele tardar menos de 30 segundos. Mientras, lo que ya marcó el corrector de la app:</p>' : "") +
@@ -9227,7 +9255,7 @@
           : ltState === "ok" ? '<p class="muted small">✓ Revisado también por LanguageTool.</p>' : "") : "") +
         (busy ? "" : missing.length ? '<p class="muted">Todavía falta: ' + missing.map(function (q) { return esc(q.label) + " (" + q.n + " / " + q.need + ")"; }).join(" · ") + ".</p>"
                         : '<p>Cumple la consigna.' + (hard.length ? " Corregí lo marcado si querés, o entregalo así: los errores quedan anotados para la clínica." : "") + "</p>" +
-                          '<button class="btn" id="sdone">✓ Entregar el texto</button>') +
+                          '<button class="btn" id="sdone">✓ Entregar el texto</button>') + v2 +
         "</div>";
       // the grid, row by row: what the program can see next to what was ticked (grilla.js)
       var grOut = $("#sgrid");
@@ -10104,7 +10132,7 @@
   // Tramo C1 (tramo.js): la escucha larga y la tarea integrada de las semanas 27-51.
   if (window.Tramo) Tramo.attach({
     state: function () { return state; }, persist: persist, render: render, go: go, toast: toast,
-    esc: esc, mk: mk, plate: plate, speak: speak, cast: castVoices, listened: noteListening, shuffle: Drills.shuffle, lexicon: scriviLexicon,
+    esc: esc, mk: mk, plate: plate, pliego: pliego, tinta: tinta, speak: speak, cast: castVoices, listened: noteListening, shuffle: Drills.shuffle, lexicon: scriviLexicon,
     gain: function (n, strand) { gain(n); if (strand && n) Engine.addStrand(state, strand, n); renderHeader(); },
     aiKey: aiKey, aiKeys: aiKeys, ui: function () { return UI; }, langName: function () { return UI.langEs; },
     screen: function () { return view.screen; },

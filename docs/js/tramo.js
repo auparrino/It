@@ -689,12 +689,12 @@
     if (!f) return "";
     i = Math.max(0, Math.min(f.length - 1, i || 0));
     var x = f[i], html = '<div class="card ficha"><p class="muted small">📐 Ficha del género · ' + (i + 1) + " de " + f.length + "</p>" +
-      "<h2" + langAttr() + ">" + esc(x.h) + "</h2>" + (x.p ? "<p>" + esc(x.p) + "</p>" : "");
+      "<h2" + langAttr() + ">" + esc(x.h) + "</h2>" + (x.p ? "<p>" + H.mk(x.p) + "</p>" : "");
     if (x.list && x.list.length) html += '<table class="res">' + x.list.map(function (r) {
-      return "<tr><td" + langAttr() + "><b>" + esc(r[0]) + "</b></td><td>" + esc(r[1] || "") + "</td></tr>";
+      return "<tr><td" + langAttr() + "><b>" + esc(r[0]) + "</b></td><td>" + H.mk(r[1] || "") + "</td></tr>";
     }).join("") + "</table>";
     if (x.model && x.model.length) html += x.model.map(function (r) {
-      return '<p class="model"' + langAttr() + ">" + esc(r[0]) + '</p><p class="muted small">↑ ' + esc(r[1] || "") + "</p>";
+      return '<p class="model"' + langAttr() + ">" + esc(r[0]) + '</p><p class="muted small">↑ ' + H.mk(r[1] || "") + "</p>";
     }).join("");
     return html + "</div>";
   }
@@ -727,12 +727,12 @@
       "<h1>🖋️ <span" + langAttr() + ">" + esc(c.title) + "</span></h1>" +
       '<p class="lead">Tarea · ' + esc(g.name || c.genre) + " · " + esc(s.level) + " · semana " + cur.week + "</p>" +
       '<div class="card"><p' + langAttr() + ">" + esc(c.t) + "</p>" +
-      '<p class="muted small">' + esc(c.es) + "</p>" +
+      '<p class="muted small">' + H.mk(c.es) + "</p>" +
       '<div class="row"><button class="tab" id="trsrc" data-src="' + fonte[0] + '">' + fonte[1] + "</button>" +
       (c.fonte === "entrambi" ? '<button class="tab" id="trsrc2">🎧 Volver a escuchar</button>' : "") +
       (fichaOf(g) ? '<button class="tab" id="trficha">📐 Ficha del género</button>' : "") + "</div>" +
-      (g.hint ? '<p class="muted small">📐 ' + esc(g.hint) + "</p>" : "") + structsLine(cur.week) + "</div>" +
-      '<textarea id="trtext" class="grow scrivi" rows="12" spellcheck="false" autocapitalize="sentences"' + langAttr() + ">" + esc(draft) + "</textarea>" +
+      (g.hint ? '<p class="muted small">📐 ' + H.mk(g.hint) + "</p>" : "") + structsLine(cur.week) + "</div>" +
+      (H.pliego || function (w, a) { return a; })(cur.week, '<textarea id="trtext" class="grow scrivi" rows="12" spellcheck="false" autocapitalize="sentences"' + langAttr() + ">" + esc(draft) + "</textarea>") +
       '<p class="muted small" id="trcount">' + countLine(draft) + "</p>" +
       '<div class="row" style="margin-top:10px"><button class="btn" id="trcheck">🔎 Revisar y entregar</button>' +
       '<button class="tab" id="trmodel">👀 Modelo</button></div>' +
@@ -804,7 +804,12 @@
       return null;
     }
     if (v.t === text) return null;
-    var hechas = v.f.filter(function (x) { return x[0] && low.indexOf(x[0].toLowerCase()) < 0; });
+    // fixed: what was wrong is gone, or the good form is there now and was not before
+    var antes = " " + v.t.toLowerCase() + " ";
+    var hechas = v.f.filter(function (x) {
+      var b = String(x[0]).toLowerCase(), g = String(x[1]).toLowerCase();
+      return b && (low.indexOf(b) < 0 || g && low.indexOf(g) >= 0 && antes.indexOf(g) < 0);
+    });
     return { hechas: hechas, quedan: v.f.length - hechas.length, de: v.f.length, dif: r.n - v.n };
   }
   function segundaHtml(r) {
@@ -946,7 +951,9 @@
     });
     var box = document.getElementById("trtext"), cnt = document.getElementById("trcount");
     if (box) {
+      if (H.tinta) H.tinta(box, cur.s.compito.min);
       box.addEventListener("input", function () {
+        if (H.tinta) H.tinta(box, cur.s.compito.min);
         if (cnt) cnt.textContent = countLine(box.value);
         clearTimeout(saveTimer);
         var text = box.value;
@@ -1005,7 +1012,7 @@
 
   function attach(host) { H = host; }
 
-  var api = { filas: filas, donde: donde, attach: attach, missions: missions, handles: handles, owns: owns, go: go, open: open, render: render, wire: wire,
+  var api = { filas: filas, donde: donde, segunda: segunda, segundaHtml: segundaHtml, attach: attach, missions: missions, handles: handles, owns: owns, go: go, open: open, render: render, wire: wire,
               leggiHtml: leggiHtml, episodes: episodes, lexTexts: lexTexts, evaluate: evaluate, variety: variety, connectors: connectors,
               fichaHtml: fichaHtml, sourceUse: sourceUse, countList: countList, fichaOf: fichaOf,
               week: week, weeks: weeks, words: words, copied: copied, readAI: readAI, stop: stop, busy: function () { return !!cur; }, registroOf: registroOf,
