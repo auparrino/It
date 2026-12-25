@@ -190,7 +190,7 @@
       }
     },
     36: {
-      "Si passivante: concuerda": {
+      "Si vendono libri: se venden": {
         ex: [["Qui *si parla* italiano.", "Acá se habla italiano."],
              ["*Si vendono* libri usati.", "Se venden libros usados."],
              ["*Si affitta* una camera.", "Se alquila una habitación."],
