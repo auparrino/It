@@ -364,7 +364,7 @@ fx(17, None, PR, "Te vou mandar a foto amanhã.", "Te vou mandar", "Vou te manda
    "Con *vou* + infinitivo, en Brasil el pronombre va entre los dos: *vou te mandar*. «Te vou» no se "
    "oye en Brasil. *vou mandar-te* es de Portugal.", goodAlt=["Vou mandar-te"])
 ch(17, None, PR, "___ esperando na portaria.", ["Estou te", "Te estou", "Estou-te"], "Estou te",
-   "*estou te esperando*: el pronombre, entre el auxiliar y el gerundio, sin guion. «Estou-te» es de "
+   "*estou te esperando*: el pronombre va entre *estou* y *esperando*, sin guion. «Estou-te» es de "
    "Portugal.", prompt=HB)
 tr(21, None, PR, "Ya te había dicho que iba a llover.",
    _x(["Eu já ", "Já "], ["tinha te dito", "tinha te falado", "te tinha dito", "te tinha falado"],

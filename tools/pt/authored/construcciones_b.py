@@ -288,7 +288,7 @@ tr(43, 2, IP, "Agradecemos que nos hayan respondido tan rápido.",
       [" tão rápido", " tão rapidamente", " com tanta rapidez"])
    + ["Agradecemos a resposta tão rápida", "Agradecemos a rapidez da resposta"],
    "*Agradecer por* + infinitivo pessoal compuesto: *por terem respondido* (= que hayan respondido). "
-   "Lo más elegante en un mail es nominalizar: *agradecemos a rapidez da resposta*.", prompt=TRF)
+   "Lo más elegante en un mail es usar un nombre en vez del verbo: *agradecemos a rapidez da resposta*.", prompt=TRF)
 
 tr(47, 0, IP, "Es fundamental que las escuelas tengan acceso a internet.",
    _x("É fundamental ", ["as escolas terem", "que as escolas tenham"], " acesso à internet"),

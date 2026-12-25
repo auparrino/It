@@ -348,7 +348,7 @@ fx(2, "Se eu tivera mais tempo, estudaria mais.", "tivera", "tivesse",
    "El «si tuviera» español se dice se eu tivesse. «Tivera» es el pluscuamperfecto literario (= tinha tido).")
 fx(0, "Se nós fossemos mais organizados, não perderíamos tanto tempo.", "fossemos", "fôssemos",
    "Se nós fôssemos mais organizados, não perderíamos tanto tempo.", "ortografia",
-   "La 1.ª plural del imperfeito do subjuntivo es esdrújula y lleva tilde: fôssemos, tivéssemos, falássemos.")
+   "En la forma de *nós* la fuerza cae tres sílabas antes del final, y eso siempre lleva tilde: *fôssemos, tivéssemos, falássemos*.")
 
 _L28 = [["falar", "falássemos"], ["comer", "comêssemos"], ["partir", "partíssemos"]]
 _GP28 = "Mirá los tres ejemplos (se nós…, imperfeito do subjuntivo) y completá el cuarto."
@@ -677,7 +677,7 @@ sc(1, ["Espero que tenham gostado.", "Talvez ele tenha saído.", "Esperava que t
     "tenha con principal en pasado; tivesse con principal en presente; tiver tras espero / duvido.",
     "tenha en el texto formal; tivesse y tiver en la charla, siempre con el mismo sentido."],
    "tenha con principal en presente; tivesse con principal en pasado; tiver tras quando / se con futuro.",
-   "Regla: es la misma correlación de los tiempos simples (seja / fosse / for), con ter como auxiliar.")
+   "Regla: es la misma correlación de los tiempos simples (seja / fosse / for), con *ter* delante.")
 
 ty(0, "Escribí el participio de «abrir».", "Se eu tivesse ___ a janela, o gato não teria fugido.", "aberto",
    "abrir → aberto, irregular como en español.")
@@ -1026,7 +1026,7 @@ ch(2, "«¿Me das un café?»", ["Me dá um café?", "Dá-me um café?", "Me dá
    "En el habla de Brasil, el pronombre va antes del verbo: me dá. «Dá-me» es escrito o europeo.",
    prompt="Elegí cómo se dice en el habla de Brasil.")
 ch(2, "«Lo vi ayer en la playa.»", ["Vi ele ontem na praia.", "Vi-lo ontem na praia.", "Lhe vi ontem na praia."], "Vi ele ontem na praia.",
-   "En el habla, «ele» como objeto directo: vi ele. En la escritura, vi-o. «Lhe» es objeto indirecto.",
+   "Al hablar, «lo vi» es *vi ele*. Por escrito, *vi-o*. *Lhe* es «le», no «lo».",
    prompt="Elegí cómo se dice en el habla de Brasil.")
 
 _CF = "Uní verbo y pronombre en registro formal."
@@ -1064,7 +1064,7 @@ cl(2, "Eu ___ (estou + te) esperando no calçadão.", "estou te",
    "En Brasil, en las perífrasis el pronombre va delante del verbo principal, sin guion: estou te esperando.",
    alt=["tô te"], prompt="Completá como en el habla de Brasil.")
 cl(2, "Não ___ (tinha + lhe) dito nada.", "lhe tinha",
-   "Con atractor (não), el pronombre va antes del auxiliar: não lhe tinha dito. En Brasil también não tinha lhe dito.",
+   "*Não* llama al pronombre a su lado, antes de los dos verbos: *não lhe tinha dito*. En Brasil también não tinha lhe dito.",
    alt=["tinha lhe"], prompt=_CF)
 
 trv(0, "(Texto formal) Me dijo la verdad.",
@@ -1171,7 +1171,7 @@ ch(0, "En portugués, «todavia» significa…", ["sin embargo", "todavía", "mi
    prompt="Elegí el significado.")
 ch(0, "A Constituição de 1988 garante o direito à moradia; ___, milhões ainda vivem em áreas precárias.",
    ["no entanto", "portanto", "inclusive"], "no entanto",
-   "Contraste entre la ley y la realidad: adversativo, no entanto (= sin embargo).", prompt=_CC)
+   "La ley dice una cosa y la realidad, otra: eso pide un «sin embargo», *no entanto*.", prompt=_CC)
 ch(0, "O projeto era bom. O plano, ___, falhou.", ["porém", "mas", "nem"], "porém",
    "«porém» puede ir entre comas en medio de la oración; «mas» va siempre al principio.", prompt=_CC)
 ch(0, "«Todavía no llegó.» → ___ não chegou.", ["Ainda", "Todavia", "Entretanto"], "Ainda",
@@ -1194,10 +1194,10 @@ ch(2, "___ esteja cansado, vou ao debate.", ["Embora", "Apesar de", "Mesmo"], "E
 
 _CO34 = "Completá con el conector adecuado (en paréntesis, el sentido)."
 cl(0, "O bairro é caro; ___ (sin embargo), vale a pena.", "no entanto",
-   "Adversativo formal: no entanto, porém, contudo, todavia o entretanto.",
+   "«Sin embargo», en lo formal: *no entanto, porém, contudo, todavia* o *entretanto*.",
    alt=["porém", "contudo", "todavia", "entretanto"], prompt=_CO34)
 cl(0, "Freyre valorizou a mistura cultural; ___ (sin embargo), seus críticos dizem que suavizou a violência da escravidão.", "contudo",
-   "Adversativo formal. «Casa-Grande & Senzala» (1933), de Gilberto Freyre, sigue siendo tan leído como discutido.",
+   "*Contudo* es un «sin embargo» formal. «Casa-Grande & Senzala» (1933), de Gilberto Freyre, sigue siendo tan leído como discutido.",
    alt=["no entanto", "porém", "todavia", "entretanto"], prompt=_CO34)
 cl(0, "Queria ir ao show, ___ (pero) não consegui ingresso.", "mas",
    "«Pero» es *mas*, sin *i* (se opone a lo anterior); *mais* es «más». Ojo: en el habla suenan parecido.", alt=["porém"], prompt=_CO34)
@@ -1295,7 +1295,7 @@ ty(2, "Escribí en portugués «por cierto / es más» en una palabra.", "por ci
    "aliás, con tilde en la a: por cierto, a propósito, es más.")
 
 cb(0, "O projeto é bom. Custa muito. (no entanto)", "O projeto é bom; no entanto, custa muito.",
-   "Adversativo formal entre dos oraciones: punto y coma o coma antes, coma después.",
+   "*No entanto* es «sin embargo». Entre dos oraciones lleva punto y coma (o coma) antes y coma después.",
    alt=["O projeto é bom, no entanto custa muito.", "O projeto é bom, no entanto, custa muito.",
         "O projeto é bom; custa, no entanto, muito."])
 cb(1, "Choveu três dias. Houve enchente. (por isso)", "Choveu três dias, por isso houve enchente.",
@@ -1348,7 +1348,7 @@ cl(0, "Assisti ___ uma palestra sobre Paulo Freire.", "a",
 cl(0, "Assistimos ___ desfile das escolas de samba na Sapucaí.", "ao",
    "*Assistir* con el sentido de «ver un espectáculo» pide *a*: *assistir ao desfile*. Sin preposición (*assistir o paciente*) es «asistir, atender».", prompt=_CP)
 cl(0, "Os filhos devem obedecer ___ pais?", "aos",
-   "*Obedecer* pide *a* (objeto indirecto), que se contrae con el artículo: *obedecer aos pais*. En español también «obedecer a los padres».", prompt=_CP)
+   "*Obedecer* pide *a*, que se junta con el artículo: *obedecer aos pais*. En español también «obedecer a los padres».", prompt=_CP)
 cl(0, "Prefiro o cinema ___ teatro.", "ao",
    "preferir X a Y: o cinema lleva artículo, o teatro también: a + o = ao teatro.", prompt=_CP)
 cl(0, "Clarice Lispector casou ___ um diplomata e morou anos fora do Brasil.", "com",

@@ -386,7 +386,7 @@ rb(46, "Il gattino del vicino",
 # ===========================================================================
 T_CHI = "chi e quanto"
 ch(47, "q", T_CHI, CE, "___ rompe paga.", ["Chi", "Che", "Quale"],
-   "*chi* = el que, quien: ya trae el antecedente. *che* necesita un sustantivo delante (*la persona che "
+   "*chi* es «el que», todo en una palabra. *che* necesita un sustantivo delante (*la persona che "
    "rompe*).")
 fx(47, "q", T_CHI, "accordo", "Chi hanno finito può uscire.", "hanno", "ha",
    "*chi* relativo va con verbo en singular, aunque pienses en varios: *chi ha finito può uscire*.")
@@ -479,7 +479,7 @@ rb(48, "Il barista Gino",
 # 49: por propósito — causa y concesión
 # ===========================================================================
 T_PP = "per scopo"
-P_IMP = "Reescribí con la forma implícita que se pide: escribí solo lo que falta."
+P_IMP = "Decí lo mismo de la forma más corta: escribí solo lo que falta."
 P_ESP = "Reescribí con conector y verbo conjugado: escribí solo lo que falta."
 # causa
 ty(49, "p", T_PP, "Siccome era stanco, è andato a letto presto. → ___ stanco, è andato a letto presto.",
@@ -672,7 +672,7 @@ ty(51, "p", T_PP, "Mentre tornavo a casa, ho incontrato Luca. → ___ a casa, ho
    alt=["Nel tornare", "Rientrando"], prompt=P_IMP)
 # limitativas, pur di, a costo di, salvo
 ty(51, "p", T_PP, "Secondo lui è tutto facile, ma non ci credo. → ___ lui, è tutto facile.", "A sentire",
-   "*a sentire lui* = según él (y no le creo del todo): *a* + infinitivo limitativo.", alt=["A sentir"],
+   "*a sentire lui* = según él (y no le creo del todo): *a* + infinitivo, para avisar que es la opinión de otro.", alt=["A sentir"],
    prompt=P_IMP)
 ty(51, "p", T_PP, "Per dire la verità, non mi è piaciuto. → ___ il vero, non mi è piaciuto.", "A dire",
    "Limita lo que decís: *a dire il vero* (o *a dir la verità*), «a decir verdad», con *a* + infinitivo.", alt=["A dir"], prompt=P_IMP)

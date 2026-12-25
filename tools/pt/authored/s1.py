@@ -286,7 +286,7 @@ tr(W, 1, "El puente es nuevo.", "A ponte é nova.", [],
    "Ponte es femenino: a ponte é nova.")
 tr(W, 2, "Hay una farmacia aquí.", "Tem uma farmácia aqui.",
    ["Há uma farmácia aqui.", "Aqui tem uma farmácia.", "Aqui há uma farmácia."],
-   "«Hay» se dice *tem* en el habla y *há* en la escritura formal; los dos van en singular. *Farmácia* lleva tilde porque termina en diptongo.")
+   "«Hay» se dice *tem* en el habla y *há* en la escritura formal; los dos van en singular. *Farmácia* lleva tilde en la segunda *a*, como en castellano.")
 tr(W, 2, "Hay mensajes nuevos.", "Tem mensagens novas.", ["Há mensagens novas.", "Tem novas mensagens.", "Há novas mensagens."],
    "Mensagem es femenino: mensagens novas. Plural -m → -ns.")
 
@@ -500,7 +500,7 @@ cz(W, 1, "Eles são ___. (alemão)", "alemães", "alemão → alemães (como ale
    prompt="Completá con la forma correcta del adjetivo.")
 cz(W, 2, "Ela é ___ simpática. (muy)", "muito", "Ante adjetivo, muito no cambia: muito simpática.")
 cz(W, 2, "Tem ___ turistas em Ipanema. (muchos)", "muitos", "Ante sustantivo, muito concuerda: muitos turistas.")
-cz(W, 2, "Ele ___ olhos verdes. (ter)", "tem", "El aspecto físico se describe con ter: tem olhos verdes.")
+cz(W, 2, "Ele ___ olhos verdes. (ter)", "tem", "Cómo es alguien por fuera se dice con *ter*: tem olhos verdes.")
 cz(W, 2, "Hoje ela ___ cansada. (estar)", "está", "Un estado pasajero va con estar: está cansada.")
 
 tr(W, 0, "Las playas son lindas.", "As praias são lindas.", ["As praias são bonitas."],
@@ -518,7 +518,7 @@ tr(W, 2, "Es muy linda.", "É muito linda.", ["Ela é muito linda.", "É muito b
 tr(W, 2, "Tengo muchos amigos.", "Tenho muitos amigos.", ["Eu tenho muitos amigos."],
    "Ante sustantivo, muito concuerda: muitos amigos.")
 tr(W, 2, "Tiene ojos azules.", "Tem olhos azuis.", ["Ele tem olhos azuis.", "Ela tem olhos azuis.", "Você tem olhos azuis."],
-   "El aspecto va con ter; azul → azuis.")
+   "Cómo es alguien por fuera se dice con *ter*; *azul → azuis*.")
 
 fx(W, 2, "muito", "A praia é muy bonita.", "muy", "muito",
    "«Muy» no existe en portugués: muito bonita.")

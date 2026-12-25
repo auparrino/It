@@ -92,7 +92,7 @@ tf(29, 5, "È arrivato ieri, credo. → Credo che ___ ieri.", "sia arrivato",
 tf(29, 6, "Forse Giulia ha perso il treno. → È possibile che Giulia ___ il treno.", "abbia perso",
    "*È possibile che* + congiuntivo. Hecho pasado → congiuntivo passato: *abbia perso*.")
 tf(29, 7, "Probabilmente hanno chiuso il negozio. → Può darsi che ___ il negozio.", "abbiano chiuso",
-   "*Può darsi che* («puede ser que») rige congiuntivo: *abbiano chiuso*.")
+   "*Può darsi che* («puede ser que») pide congiuntivo: *abbiano chiuso*.")
 tf(29, 8, "Non ho finito in tempo e mi dispiace. → Mi dispiace di non ___ in tempo.", "aver finito",
    "Mismo sujeto: *di* + infinitivo compuesto (*aver finito*), que marca que el hecho es anterior.",
    alt=["avere finito"], prompt=P_IMP)
@@ -652,9 +652,9 @@ er(19, 48, "pronome", "È qui dove abito da dieci anni.", "dove", "che",
 er(20, 48, "persona_verbale", "Sono stata io che ha rotto il vaso.", "ha", "ho",
    "En la escindida con *che*, el verbo concuerda con el foco: *sono stata io che ho rotto* (o *io a rompere*).")
 er(21, 49, "congiuntivo", "Ti lascio le chiavi affinché tu puoi entrare quando vuoi.", "puoi", "possa",
-   "*Affinché* (= *perché* final) rige congiuntivo: *affinché tu possa entrare*.")
+   "*Affinché* («para que») pide congiuntivo: *affinché tu possa entrare*.")
 er(22, 49, "congiuntivo", "Qualora avete bisogno di aiuto, chiamate questo numero.", "avete", "abbiate",
-   "*Qualora* («en caso de que») rige congiuntivo: *qualora abbiate bisogno* (o *aveste*).", goodAlt=["aveste"])
+   "*Qualora* («en caso de que») pide congiuntivo: *qualora abbiate bisogno* (o *aveste*).", goodAlt=["aveste"])
 er(23, 50, "falso_amico", "Sono imbarazzata: aspetto un bambino!", "imbarazzata", "incinta",
    "Falso amigo: *imbarazzata* es «avergonzada, incómoda»; «embarazada» se dice *incinta*.")
 er(24, 50, "falso_amico", "Il suo discorso è stato troppo largo e noioso.", "largo", "lungo",

@@ -9605,7 +9605,10 @@
           if (go.length < it.good.split(/\s+/).length) goods.push(go.join(" "));
           goods.push(it.answer);
         }
-        var right = !it.good ? val === "" || Engine.grade(val, { answer: it.answer, accept: [it.answer] }) === Engine.VERDICT.RIGHT : window.Diagnosi ?
+        // the error sent back as it was is never the correction (the diagnosis lets «Passa-me» stand for «Me passa»)
+        var liso = function (s) { return String(s || "").trim().replace(/\s+/g, " "); };
+        var sinTocar = liso(val) === liso(it.bad) || liso(val) === liso(it.stem);
+        var right = sinTocar ? false : !it.good ? val === "" || Engine.grade(val, { answer: it.answer, accept: [it.answer] }) === Engine.VERDICT.RIGHT : window.Diagnosi ?
           Diagnosi.diagnose(val, goods, { registro: "formal" }).verdict === Engine.VERDICT.RIGHT :
           Engine.grade(val, { answer: it.good, accept: goods }) === Engine.VERDICT.RIGHT;
         if (right) {
@@ -9617,7 +9620,7 @@
         tries++;
         if (tries === 1) {
           recordError(fixErr(), it.stem);
-          var d = it.good && window.Diagnosi ? Diagnosi.diagnose(val || "—", [it.good], { registro: "formal" }) : null;
+          var d = !sinTocar && it.good && window.Diagnosi ? Diagnosi.diagnose(val || "—", [it.good], { registro: "formal" }) : null;
           if (d && DV) DV.tidy(d);
           var closeTo = !DV || !it.good || !val || DV.near(val, goods, d);
           $("#fb").innerHTML = '<div class="feedback prompt"><div class="verdict">' + (closeTo ? "🔎 Casi." : "🔎 Todavía no.") + "</div><p>" +

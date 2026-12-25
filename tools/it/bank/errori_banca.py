@@ -679,7 +679,7 @@ _RAW = [
     ("A1", "ortografia", "Vorrei un bicchiere d'aqua.", "d'aqua", "d'acqua",
      "Acqua se escribe con cq. Es una grafía especial del italiano, como acquistare, acquario."),
     ("A2", "ortografia", "Qual'è il tuo numero di telefono?", "Qual'è", "Qual è",
-     "Qual è se escribe sin apóstrofo: qual es un truncamiento que existe también ante consonante (qual buon vento), no una elisión."),
+     "Qual è se escribe sin apóstrofo: qual ya es una palabra entera (qual buon vento), y no se cayó ninguna letra."),
     ("A1", "ortografia", "Domani andiamo in montaña.", "montaña", "montagna",
      "La ñ no existe en italiano: ese sonido se escribe gn. Montagna, Spagna, bagno."),
     ("A1", "ortografia", "La mia famillia è molto grande.", "famillia", "famiglia",

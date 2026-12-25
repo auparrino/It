@@ -167,8 +167,8 @@ tr(W, "En cuanto terminemos el informe, te lo mandamos.",
           ["a gente te manda", "te mandamos", "nós te mandamos", "mandamos para você",
            "a gente manda para você", "a gente manda pra você", "enviamos para você", "te enviamos"]),
    "«En cuanto terminemos» → *assim que terminarmos* (o *a gente terminar*): futuro do "
-   "subjuntivo. La forma *terminarmos* es igual al infinitivo pessoal de esta semana (*para "
-   "terminarmos*), pero acá la pide *assim que*. Nunca «assim que terminemos».")
+   "subjuntivo. La forma *terminarmos* es igual a la de *para "
+   "terminarmos* (semana 29), pero acá la pide *assim que*. Nunca «assim que terminemos».")
 cl(W, "Os alunos só vão receber o diploma depois que ___ (fazer) a prova final.", "fizerem",
    "*Depois que* + algo futuro: futuro do subjuntivo, *fizerem* (*fizeram → fizer + -em*). Con "
    "*depois de* iría el infinitivo pessoal: *depois de fazerem a prova*.")

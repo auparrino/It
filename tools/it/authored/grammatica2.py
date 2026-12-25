@@ -199,7 +199,7 @@ ITEMS += [
          lead=[["(le escribo a Marco)", "scrivo a Marco"], ["(le respondo a Marco)", "rispondo a Marco"], ["(le telefoneo a Marco)", "telefono a Marco"]],
          stem="(veo a Marco) → ___", answer="vedo Marco", alt=[], trap="vedo a Marco",
          note="En italiano no existe la «a» personal: el objeto directo va sin preposición, aunque sea una persona: vedo Marco, conosco Anna, aspetto Luca. "
-              "La «a» aparece solo con verbos que rigen objeto indirecto (scrivere a, telefonare a)."),
+              "La «a» aparece solo cuando podés decir «le» (*scrivere a, telefonare a*)."),
     dict(id="g2-gd-40", type="garden", topic="garden", level="A2", w=10, prompt=_GP,
          lead=[["(pienso en Anna)", "penso a Anna"], ["(le pregunto a Anna)", "chiedo a Anna"], ["(le hablo a Anna)", "parlo a Anna"]],
          stem="(conozco a Anna) → ___", answer="conosco Anna", alt=[], trap="conosco a Anna",
@@ -1520,7 +1520,7 @@ ITEMS += [
     dict(id="g2-cb-25", type="combina", topic="combina", level="B2", w=34, prompt=_CB,
          stem="Alcune persone arrivano tardi. Queste persone non entrano. (chi)", answer="Chi arriva tardi non entra.",
          alt=["Chi arriva in ritardo non entra.", "Non entra chi arriva tardi."],
-         note="Chi = quien, el que: relativo sin antecedente, siempre singular: chi arriva."),
+         note="*Chi* es «el que, quien», sin un nombre delante, y va siempre en singular: *chi arriva*."),
     dict(id="g2-cb-26", type="combina", topic="combina", level="B2", w=36, prompt=_CB,
          stem="Ha finito il lavoro. È uscito. (dopo che)", answer="Dopo che aveva finito il lavoro, è uscito.",
          alt=["Dopo che ha finito il lavoro, è uscito.", "È uscito dopo che aveva finito il lavoro.", "Dopo che aveva finito il lavoro è uscito."],

@@ -319,7 +319,7 @@ WEEK = {
         ch(0, "¿obwohl o auch wenn?", "___ es morgen regnet, machen wir das Fest. (no sabemos si va a llover)", "Auch wenn", ["Auch wenn", "Obwohl", "Trotzdem"], "Hipótesis, no hecho: *auch wenn*."),
         cz(0, "Escribí el conector.", "___ er seit zehn Jahren hier lebt, spricht er kaum Deutsch.", "Obwohl", note="Subordinada al principio, verbo *lebt* al final: *Obwohl*."),
         cz(0, "Escribí la forma de *haben*.", "Obwohl sie keine Zeit ___, hilft sie uns.", "hat", note="Con *obwohl*, el verbo conjugado al final."),
-        cz(0, "Escribí el conector.", "Die Wohnung ist teuer. Wir nehmen sie ___.", "trotzdem", ["trotzdem", "dennoch"], note="Adverbio en el campo medio: «igual»."),
+        cz(0, "Escribí el conector.", "Die Wohnung ist teuer. Wir nehmen sie ___.", "trotzdem", ["trotzdem", "dennoch"], note="Acá es «igual», y va después del verbo y del pronombre: *Wir nehmen sie trotzdem*."),
         cz(0, "Escribí el artículo definido (el, la, los) en genitivo.", "Trotz ___ Kritik hält die Regierung an dem Plan fest.", "der", note="*die Kritik* → genitivo *der Kritik*."),
         cz(0, "Escribí la forma de *sein* en pasado.", "Er ging zur Arbeit, obwohl er krank ___.", "war", note="Präteritum de *sein*, al final por *obwohl*."),
         tr(0, "Aunque está cansada, trabaja.", "Obwohl sie müde ist, arbeitet sie.", _nc("Obwohl sie müde ist, arbeitet sie.", "Sie arbeitet, obwohl sie müde ist."), "Verbo al final en la subordinada; verbo, coma, verbo."),
@@ -349,7 +349,7 @@ WEEK = {
         ty(1, "Uní con *so … dass*.", "Die Wohnung war sehr teuer. Wir konnten sie nicht mieten.", "Die Wohnung war so teuer, dass wir sie nicht mieten konnten.", _nc("Die Wohnung war so teuer, dass wir sie nicht mieten konnten."), "*so* reemplaza a *sehr* en la principal; *dass* manda *konnten* al final, detrás del infinitivo."),
         # parte 2 — el verbo según el conector
         ch(2, "¿Cuál es correcta?", "(… porque está enfermo.)", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."], "*denn* es de posición 0: orden normal."),
-        ch(2, "¿Cuál es correcta?", "(… pero igual viene.)", "…, aber er kommt trotzdem.", ["…, aber er kommt trotzdem.", "…, aber kommt er trotzdem.", "…, aber trotzdem er kommt."], "*aber* no cuenta; *trotzdem* puede ir en el campo medio."),
+        ch(2, "¿Cuál es correcta?", "(… pero igual viene.)", "…, aber er kommt trotzdem.", ["…, aber er kommt trotzdem.", "…, aber kommt er trotzdem.", "…, aber trotzdem er kommt."], "*aber* no ocupa lugar: después va *er* y enseguida el verbo. *trotzdem* puede ir más atrás, como nuestro «igual»."),
         ch(2, "¿Qué tipo de conector es?", "folglich", "un adverbio: verbo detrás", ["un adverbio: verbo detrás", "un subordinante: verbo al final", "de posición 0: no cuenta"], "Como *deshalb*: *Folglich nehmen viele teil.*"),
         ch(2, "Elegí el conector.", "Viele Zuwanderer sprechen gut Deutsch. ___ finden sie oft keine Wohnung.", "Trotzdem", ["Trotzdem", "Deshalb", "Obwohl"], "El dato contradice lo esperable: *trotzdem*."),
         ch(2, "Elegí el conector.", "Das Viertel ist sehr vielfältig, ___ gibt es jedes Jahr ein Straßenfest.", "deshalb", ["deshalb", "trotzdem", "obwohl"], "Consecuencia lógica: *deshalb*."),

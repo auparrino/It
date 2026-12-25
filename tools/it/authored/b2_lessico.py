@@ -117,7 +117,7 @@ ITEMS = [
          stem="Loro ___ (dovere) partire presto.",
          answer="hanno dovuto",
          alt=["sono dovuti", "sono dovute"],
-         note="Los modales toman el auxiliar del verbo que rigen; con «partire» "
+         note="*Dovere* solo va con *avere*. Seguido de *partire*, que va con *essere*, "
               "también es correcto «sono dovuti partire»."),
     dict(id="b2-pass-05", type="translate", topic="passato",
          prompt="Traducí al italiano.",

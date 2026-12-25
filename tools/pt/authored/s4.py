@@ -103,13 +103,13 @@ ch(W, 1, "Durante a ditadura, ___ censura prévia aos jornais.",
    prompt="Elegí la forma de la norma escrita.")
 ch(W, 1, "A comissão procedeu ___ exame dos documentos.",
    ["ao", "o", "no"], "ao",
-   "proceder a (dar comienzo a) rige «a»: a + o = ao exame; ante femenino, à análise.")
+   "*proceder* (dar comienzo a) pide «a»: a + o = *ao exame*; ante femenino, à análise.")
 ch(W, 1, "A audiência pública foi ___ no Palácio Tiradentes.",
    ["realizada", "realizado", "feito"], "realizada",
    "En la pasiva el participio concuerda con el sujeto: a audiência foi realizada. «Realizar» es el verbo del informe para eventos.")
 ch(W, 1, "Pode ___ atrasos na entrega do relatório.",
    ["haver", "haverem", "havendo"], "haver",
-   "Con haver existencial, el auxiliar queda en singular y haver en infinitivo: pode haver atrasos.")
+   "*Haver* con el sentido de «hay» no tiene plural, y contagia al verbo de adelante: *pode haver atrasos*, como «puede haber demoras».")
 ch(W, 2, "Freyre publicou Casa-Grande & Senzala em 1933; Sérgio Buarque, Raízes do Brasil em 1936. ___ era pernambucano; este, paulista.",
    ["Aquele", "Este", "Esse"], "Aquele",
    "aquele retoma lo nombrado primero (Freyre, de Recife); este, lo último (Sérgio Buarque, de São Paulo).")
@@ -228,7 +228,7 @@ ty(W, 1, "Escribí la forma de «haver» de la norma culta.", "Ontem ___ (haver)
 cb(W, 0, "Os preços aumentaram. Isso preocupa os comerciantes. (o aumento de)",
    "O aumento dos preços preocupa os comerciantes.",
    ["O aumento de preços preocupa os comerciantes"],
-   "La nominalización condensa: os preços aumentaram → o aumento dos preços.")
+   "El verbo se vuelve nombre y las dos frases entran en una: *os preços aumentaram → o aumento dos preços*.")
 cb(W, 2, "O governo publicou os dados. O governo analisou os dados. (e + pronombre)",
    "O governo publicou os dados e os analisou.",
    ["O governo publicou os dados e analisou-os"],
@@ -952,7 +952,7 @@ cb(W, 0, "Vargas criou a CLT em 1943. Isso mudou o trabalho no Brasil. (a criaç
    ["A criação da CLT por Vargas, em 1943, mudou o trabalho no Brasil",
     "Em 1943, a criação da CLT por Vargas mudou o trabalho no Brasil",
     "A criação da CLT, em 1943, por Vargas, mudou o trabalho no Brasil"],
-   "Nominalización: criar → a criação. La Consolidação das Leis do Trabalho es de 1943.")
+   "El verbo se vuelve nombre: *criar → a criação*. La Consolidação das Leis do Trabalho es de 1943.")
 cb(W, 1, "Vou dar uma olhada no mapa. Depois a gente sai. (antes de)",
    "Vou dar uma olhada no mapa antes de a gente sair.",
    ["Antes de a gente sair, vou dar uma olhada no mapa",
@@ -1155,9 +1155,9 @@ ch(W, 1, "«Tu vai na festa hoje, guri? Bah, vai ser tri legal!» De onde é ess
    "*Tu* no es solo de Portugal: en el Sur de Brasil se usa, y con el verbo en 3.ª persona (*tu vai*), "
    "que en Portugal no se oye (allá: *tu vais à festa?*). *Guri*, *bah* y *tri* (muy) son de Rio Grande "
    "do Sul.", prompt="Leia e responda.")
-ch(W, 0, "(BR, habla) ___ o sal, por favor.",
+ch(W, 0, "(entre amigos) ___ o sal, por favor.",
    ["Me passa", "Passa-me", "Passe-me"], "Me passa",
-   "En el habla de Brasil el pronombre va antes: me passa. Passa-me es europeo.",
+   "Al hablar, el pronombre va delante del verbo, como en castellano «me pasás»: *me passa*.",
    prompt="Elegí la forma más natural en Brasil.")
 ch(W, 0, "«A gente pegou um ônibus lotado pra Belém e chegou atrasado.» De onde é essa fala?",
    ["do Brasil", "de Portugal", "de Angola"], "do Brasil",
@@ -1167,9 +1167,9 @@ ch(W, 0, "«A gente pegou um ônibus lotado pra Belém e chegou atrasado.» De o
 cl(W, 0, "(PT) «Liga-me para o telemóvel.» → (BR) «Me liga no ___.»", "celular",
    "El celular es *telemóvel* en Portugal y *celular* en Brasil. Y cambia todo alrededor: *liga-me* (PT) "
    "→ *me liga* (BR), *ligar para o* → *ligar no*.")
-ch(W, 0, "No Brasil, a primeira refeição do dia é o ___.",
-   ["café da manhã", "pequeno-almoço", "almoço"], "café da manhã",
-   "El desayuno es *café da manhã* en Brasil y *pequeno-almoço* en Portugal; *almoço* es el almuerzo en los dos.")
+ch(W, 0, "Às sete, antes de sair para o trabalho, eu tomo o ___.",
+   ["café da manhã", "almoço", "jantar"], "café da manhã",
+   "El desayuno es *o café da manhã*, y se toma: *tomar café da manhã*. *O almoço* es el almuerzo y *o jantar*, la cena.")
 cl(W, 0, "(PT) «Ela disse-me que já tinha jantado.» → (BR, fala) «Ela ___ que já tinha jantado.»", "me disse",
    "En Portugal el pronombre va después del verbo en la frase afirmativa (*disse-me*); en la charla de "
    "Brasil, antes: *me disse*.",
@@ -1275,7 +1275,7 @@ ch(W, 2, "«Ontem o kota apanhou um candongueiro cheio até ao Kinaxixi.» De on
    "Kinaxixi, un barrio de Luanda: es Angola. *Apanhar* y *até ao* los comparte con Portugal. En Brasil: "
    "*o coroa pegou uma van lotada até…*", prompt="Leia e responda.")
 fx(W, 2, "Tive uma idéia ótima para a viagem.", "idéia", "ideia", "ortografia",
-   "Desde el Acuerdo Ortográfico (en Brasil, vigente desde 2009 y obligatorio desde 2016), ideia sin tilde: los diptongos abiertos éi, ói de las llanas la perdieron.")
+   "Desde el Acuerdo Ortográfico (en Brasil, vigente desde 2009 y obligatorio desde 2016), *ideia* va sin tilde. La perdieron todas las palabras con *ei* u *oi* en la anteúltima sílaba: *ideia, europeia, heroico*.")
 fx(W, 2, "O meu vôo para Lisboa sai às dez.", "vôo", "voo", "ortografia",
    "Desde el Acuerdo Ortográfico (en Brasil, vigente desde 2009 y obligatorio desde 2016), voo sin circunflejo.")
 fx(W, 1, "Tu vai receber a resposta amanhã.", "Tu vai", "Você vai", "persona",
@@ -1529,7 +1529,7 @@ ch(W, 1, "Segundo ___, a obra termina em maio.",
    ["ele", "dele", "lhe"], "ele",
    "segundo + pronombre sujeto: segundo ele, segundo ela.")
 cl(W, 1, "A inflação caiu 0,1%, ___, quase nada. (o sea)", "ou seja",
-   "«O sea» es *ou seja*: la conjunción «o» en portugués se escribe *ou*, y el verbo es *seja*. También *isto é* o *quer dizer*.",
+   "«O sea» es *ou seja*: nuestro «o» en portugués se escribe *ou*, y «sea» es *seja*. También *isto é* o *quer dizer*.",
    alt=["isto é", "quer dizer"])
 cl(W, 1, "___ o relatório, a água está própria para banho. (según)", "Conforme",
    alt=["Segundo", "De acordo com", "Consoante"], note=
@@ -1602,7 +1602,7 @@ tr(W, 2, "El ministro habría mentido.", "O ministro teria mentido.", [],
 fx(W, 1, "Según o autor, o Brasil é um país cordial.", "Según", "Segundo", "espanol",
    "«Según» se dice *segundo*: *segundo o autor*. *Según* no existe en portugués.")
 fx(W, 1, "O seja, a proposta não mudou nada.", "O seja", "Ou seja", "espanol",
-   "«O sea» es *ou seja*: la conjunción disyuntiva se escribe *ou*, no «o».")
+   "«O sea» es *ou seja*: nuestro «o» en portugués se escribe *ou*. *O* solo es el artículo «el».")
 fx(W, 0, "O artigo se refere a crise da água no Rio.", "a crise", "à crise", "crase",
    "*Referir-se a* + *a crise* lleva *crase*: *se refere à crise*. Sin acento, faltaría la preposición.")
 fx(W, 1, "Segundo dele, o prazo acabou.", "Segundo dele", "Segundo ele", "pronome",
@@ -2033,7 +2033,7 @@ cl(W, 0, "Quando vocês ___ (ir) a Salvador, provem o acarajé.", "forem",
 cl(W, 0, "Se ___ (fazer) sol, vamos à praia.", "fizer",
    "fizeram → fizer.")
 cl(W, 2, "A ___ (aprovar) da Lei de Cotas, em 2012, mudou o perfil das universidades federais.", "aprovação",
-   "Nominalización: aprovar → a aprovação (-ção, femenino). La Lei de Cotas (Lei 12.711) es de agosto de 2012.",
+   "El verbo se vuelve nombre: *aprovar → a aprovação*, femenino como «la aprobación». La Lei de Cotas (Lei 12.711) es de agosto de 2012.",
    prompt="Completá con la forma correcta de la palabra entre paréntesis.")
 cl(W, 0, "É importante eles ___ (saber) a verdade.", "saberem",
    "Infinitivo pessoal con sujeto propio: eles saberem.")

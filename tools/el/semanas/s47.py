@@ -369,7 +369,7 @@ WEEK = {
         ch(1, "Elegí: «Cada vez que viene a Atenas, nos trae dulces».", "___ έρχεται στην Αθήνα, μας φέρνει γλυκά.", "Όποτε", ["Όποτε", "Πότε", "Ποτέ"],
            "*όποτε* une dos frases: «cada vez que». *Πότε;* pregunta «¿cuándo?» y *ποτέ* es «nunca»: un acento cambia todo."),
         ch(1, "¿Qué significa?", "Όπως και να 'χει, εγώ θα ψηφίσω.", "Sea como sea, yo voy a votar.", ["Sea como sea, yo voy a votar.", "Como siempre, yo voy a votar.", "Si me lo piden, voy a votar."],
-           "*Όπως και να 'χει* es «sea como sea, de todos modos»: cierra la discusión. *'χει* es *έχει* con elisión."),
+           "*Όπως και να 'χει* es «sea como sea, de todos modos»: cierra la discusión. *'χει* es *έχει*, que perdió la primera vocal."),
         cz(1, "Completá con la forma de οποιοσδήποτε: «No le doy mi llave a cualquiera».", "Δεν δίνω το κλειδί μου σε ___.", "οποιονδήποτε",
            note="Después de *σε* va acusativo: *οποιονδήποτε*, como *όποιον*. Con negación es «no a cualquiera»; «a nadie» sería *σε κανέναν*."),
         cz(1, "Completá: «Llamame en cualquier momento».", "Πάρε με τηλέφωνο ___.", "οποτεδήποτε",

@@ -294,7 +294,7 @@ WEEK = {
         tr(0, "Te escribo un mensaje.", "Σου γράφω ένα μήνυμα.", ["Εγώ σου γράφω ένα μήνυμα.", "Σου γράφω μήνυμα."], "«Te» = *σου*, delante del verbo. *το μήνυμα* es neutro: *ένα μήνυμα*."),
         tr(0, "Le di las llaves a Nikos.", "Έδωσα τα κλειδιά στον Νίκο.", ["Του Νίκου του έδωσα τα κλειδιά.", "Έδωσα στον Νίκο τα κλειδιά.", "Στον Νίκο έδωσα τα κλειδιά.", "Εγώ έδωσα τα κλειδιά στον Νίκο."], "El castellano repite («le… a Nikos»); el griego no: con el nombre alcanza *στον Νίκο*. *δίνω* → *έδωσα*, con ω."),
         tr(0, "¿Qué te dijo María?", "Τι σου είπε η Μαρία;", ["Η Μαρία τι σου είπε;"], "*σου είπε*: «te dijo». El sujeto con su artículo: *η Μαρία*. Y la pregunta termina en «;»."),
-        fx(0, "Χθες έγραψα ένα μήνυμα την Άννα.", "την", "στην", "preposicion", "«A Anna» es a quién: lleva *σε*, *στην Άννα*. *την Άννα* sola sería el objeto directo («la vi a Anna»)."),
+        fx(0, "Χθες έγραψα ένα μήνυμα την Άννα.", "την", "στην", "preposicion", "«A Anna» es a quién: lleva *σε*, *στην Άννα*. *την Άννα* sola sería para «la vi a Anna»."),
         di(0, "Τι σου έφερε ο Πέτρος;", note="*έφερε*, de *φέρνω*, sin ν en el pasado; y la pregunta con «;»."),
         # parte 1 — los dos juntos: μου το έδωσε (18-35)
         ch(1, "¿Qué significa?", "Μου το έδωσε η Άννα.", "Me lo dio Anna.", ["Me lo dio Anna.", "Se lo di a Anna.", "Te lo dio Anna."], "*μου το*: «me lo», en el mismo orden que el castellano. *η Άννα*, en nominativo, es quien lo dio."),

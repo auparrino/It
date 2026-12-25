@@ -459,7 +459,7 @@ W = 21
 li(W, 1, T_LI, "Ela tem estudado muito.",
    ["Viene estudiando mucho (estos días).", "Había estudiado mucho (antes de algo)."],
    "Viene estudiando mucho (estos días).",
-   "*Tem estudado*: algo que se repite hasta hoy. *Tinha estudado*: el pasado del pasado. Escuchá el auxiliar: *tem* o *tinha*.")
+   "*Tem estudado*: algo que se repite hasta hoy. *Tinha estudado*: el pasado del pasado. Escuchá el primer verbo: *tem* o *tinha*.")
 li(W, 2, T_LI, "Ela tinha estudado muito.",
    ["Viene estudiando mucho (estos días).", "Había estudiado mucho (antes de algo)."],
    "Había estudiado mucho (antes de algo).",
@@ -604,7 +604,7 @@ li(W, 1, T_LI, "Esse é o cara de quem eu te falei.", ["de quem", "que"], "de qu
    "*Falar de* alguien: *o cara de quem eu te falei*. Al hablar a veces se oye *o cara que eu te falei*; "
    "por escrito, con *de quem*.", prompt="Escuchá: ¿qué oíste antes de «eu te falei»?")
 di(W, 0, "A rua onde eu moro tem um sobrado azul.",
-   "*Onde* = en el que: el relativo de lugar, como «donde». Un *sobrado* es una casa de dos plantas.")
+   "*Onde* es nuestro «donde»: la calle en la que vivo. Un *sobrado* es una casa de dos plantas.")
 tr(W, None, T_FA, "Vivimos en un dúplex cerca de la playa.",
    _x(["A gente mora", "Nós moramos", "Moramos"], [" num sobrado", " em um sobrado", " num duplex", " num dúplex"], [" perto da praia"]),
    "Una casa de dos plantas es *sobrado*; no tiene nada que ver con «sobrar» (*sobra*). *Em* + *um* = *num*.")

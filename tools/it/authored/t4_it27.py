@@ -478,8 +478,8 @@ fx(34, "r", T_RE, "preposizione", "Non c'è niente che fare.", "che", "da",
    "«nada que hacer».")
 
 li(34, "l", OIDO, "Non so a chi scrivere.", ["Non so a chi scrivere.", "È la persona a cui scrivo."],
-   "*chi* (quién) no tiene antecedente: *non so a chi*. *cui* va después de una preposición y de un "
-   "antecedente: *la persona a cui*.")
+   "*chi* es «quién», y no necesita un nombre delante: *non so a chi*. *cui* sí "
+   "lo necesita: *la persona a cui*.")
 di(34, "d", "È il film più bello che abbia mai visto.",
    "Superlativo + relativa en congiuntivo passato: *che abbia mai visto*.")
 cz(34, "r", T_RE, "Es la lectura de la semana («La mia libreria»): completá con el relativo que va.",

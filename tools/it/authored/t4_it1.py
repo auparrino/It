@@ -270,11 +270,11 @@ li(8, "q", INTERR, "Che cosa fai domani?", ["che cosa", "chi", "come"],
 li(8, "q", OIDO, "Di dove sei?", ["Di dove sei?", "Dove sei?", "Da dove sei?"],
    "*Di dove sei?* pregunta el origen (¿de dónde sos?); *Dove sei?*, dónde estás ahora. La respuesta: *sono di Rosario*.")
 li(8, "q", IGUAL, "Qual è il tuo numero?", ["Qual è il tuo numero?", "Qual'è il tuo numero?"],
-   "*qual è* se oye como una sola palabra, pero se escribe sin apóstrofo: es un truncamiento (*qual* existe solo, "
-   "como en *qual buon vento*), no una elisión.")
+   "*qual è* se oye como una sola palabra, pero se escribe sin apóstrofo: *qual* ya es una palabra "
+   "entera (*qual buon vento*), y no se cayó ninguna letra.")
 li(8, "q", "Escuchá: ¿pregunta o afirmación? Elegí la frase.", "Marco è a casa?",
    ["Marco è a casa?", "Marco è a casa."],
-   "Sin inversión ni auxiliar: solo la entonación que sube al final (y el *?* escrito) dice que es una pregunta.")
+   "Las palabras no cambian de lugar: solo la entonación que sube al final (y el *?* escrito) dice que es una pregunta.")
 di(8, "d", "Scusi, dov'è la stazione?",
    "*scusi* (usted) para hablarle a un desconocido; *dov'è* con apóstrofo.")
 di(8, "d", "A che ora comincia il film?",

@@ -159,7 +159,7 @@ tr(W, 0, "¿Qué vas a hacer el sábado? (con «é que»)",
    E_QUE + "Nunca «o que vai você fazer»: el sujeto va delante del verbo.")
 cl(W, 1, "— Você vai à praia amanhã? — ___. (que sí, con el verbo)", "Vou",
    SI_VERBO + "A *você vai?* se contesta *vou*, aunque la pregunta sea *ir* + infinitivo "
-   "(*você vai nadar? — vou*): basta con el auxiliar." + REGLA_20,
+   "(*você vai nadar? — vou*): alcanza con el primer verbo." + REGLA_20,
    ["Vou, sim", "Vou sim", "Eu vou", "Sim, vou"])
 cl(W, 2, "— Você está trabalhando agora? — ___. (que no, con el verbo)", "Não estou",
    "Con *estar* + gerúndio, la respuesta repite solo *estar*: *estou* o *não estou*. En el "
@@ -219,7 +219,7 @@ tr(W, 1, "Nos encontramos a las ocho, ¿dale?",
 tr(W, 1, "Bia dijo que viene. (dejá claro que viene ella)",
    _x(["A Bia disse", "Bia disse"], " que ela vem"),
    "*Disse que vem* no dice quién viene: puede ser ella, él, vos o nosotros. El brasileño "
-   "repite el sujeto en la subordinada: *a Bia disse que ela vem*. En castellano «ella» "
+   "lo dice otra vez después del *que*: *a Bia disse que ela vem*. En castellano «ella» "
    "sobraría; acá aclara.",
    topic=T_GENTE)
 
@@ -276,7 +276,7 @@ tr(W, 2, "Bia nos llamó ayer. (en el habla, con «a gente»)",
 # ===========================================================================
 # Semana 18 · Cortesía en el restaurante: «pois não» = cómo no
 # ===========================================================================
-cl(18, 1, "— — Garçom, a conta, por favor. — ___, senhor. Já trago. (¡cómo no!: la fórmula de dos palabras con «não»)", "Pois não",
+cl(18, 1, "— Garçom, a conta, por favor. — ___, senhor. Já trago. (¡cómo no!: la fórmula de dos palabras con «não»)", "Pois não",
    "Ante un pedido, *pois não* es «¡cómo no!», «enseguida»: dice que sí, aunque tenga *não*. "
    "Es la respuesta típica de quien atiende (mozo, recepción, farmacia).",
    ["Pois não!"])

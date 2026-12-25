@@ -15,7 +15,7 @@ ITEMS = [
          note="Acción en curso: stare + gerundio. Leggere es -ere, entonces -endo: leggendo."),
     dict(id="mj-06-02", type="choice", topic="stare + gerundio", level="A1", w=6, prompt=CE,
          stem="Cosa ___ facendo, ragazzi?", options=["state", "siete", "avete"], answer="state",
-         note="El auxiliar del gerundio es stare, no essere: voi state facendo."),
+         note="Delante del gerundio va *stare*, como nuestro «estar», y no *essere*: *voi state facendo*."),
     dict(id="mj-06-03", type="cloze", topic="stare + gerundio", level="A1", w=6, prompt=CL,
          stem="Noi ___ (stare + studiare) in biblioteca.", answer="stiamo studiando",
          note="stare en noi (stiamo) + gerundio en -ando: stiamo studiando."),

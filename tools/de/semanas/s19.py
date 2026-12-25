@@ -364,7 +364,7 @@ WEEK = {
         tr(1, "Es una profesión interesante.", "Das ist ein interessanter Beruf.", ["Das ist ein interessanter Beruf.", "Es ist ein interessanter Beruf."], "*der Beruf* → *ein interessanter*."),
         cz(1, "Escribí el comparativo de *gut* con su terminación.", "Sie sucht eine ___ Stelle.", "bessere", note="Comparativo *besser-* + femenino acusativo *-e*: *eine bessere Stelle* (semana 16)."),
         cz(1, "Escribí el comparativo de *groß* con su terminación.", "Wir brauchen ein ___ Büro.", "größeres", ["größeres", "groesseres"], "Con *ein* el neutro muestra *-es*: *größer-* + *-es* = *ein größeres Büro*."),
-        tr(1, "Mis compañeros nuevos son simpáticos.", "Meine neuen Kollegen sind nett.", ["Meine neuen Kollegen sind nett.", "Meine neuen Kollegen sind sympathisch.", "Meine neuen Kolleginnen sind nett.", "Meine neuen Kolleginnen sind sympathisch."], "Plural con *meine*: *-en*; el predicativo no se declina."),
+        tr(1, "Mis compañeros nuevos son simpáticos.", "Meine neuen Kollegen sind nett.", ["Meine neuen Kollegen sind nett.", "Meine neuen Kollegen sind sympathisch.", "Meine neuen Kolleginnen sind nett.", "Meine neuen Kolleginnen sind sympathisch."], "Delante del sustantivo, con *meine* en plural: *-en*. Después de *sind* el adjetivo queda como está: *nett*."),
         # parte 2 — sin artículo, avisos y postulación
         ch(2, "Elegí la terminación.", "Ich trinke gern schwarz___ Tee.", "schwarzen", ["schwarzen", "schwarzer", "schwarze"], "Sin artículo, acusativo masculino (*den*): *-en*."),
         ch(2, "Elegí la terminación.", "Kalt___ Wasser ist gesund.", "Kaltes", ["Kaltes", "Kalte", "Kalten"], "Sin artículo, neutro (*das*): *-es*."),
@@ -387,7 +387,7 @@ WEEK = {
         ch(2, "Elegí la terminación.", "Ich habe mit vielen nett___ Kunden gesprochen.", "netten", ["netten", "nette", "nettem"], "Dativo plural: *vielen* y el adjetivo, los dos con *-en*."),
         ch(2, "Elegí el cierre de una carta formal.", "Mit ___ Grüßen", "freundlichen", ["freundlichen", "freundliche", "freundlicher"], "*mit* + dativo plural sin artículo → *-en*: *mit freundlichen Grüßen*."),
         # parte 2 — adjetivos sustantivados
-        cz(2, "Escribí la nacionalidad como sustantivo.", "Er kommt aus Hamburg. Er ist ___.", "Deutscher", note="Adjetivo sustantivado, sin artículo, masculino → *-er*: *Er ist Deutscher*. Una mujer: *Sie ist Deutsche*. " + MAY),
+        cz(2, "Escribí la nacionalidad como sustantivo.", "Er kommt aus Hamburg. Er ist ___.", "Deutscher", note="*Deutscher* es un adjetivo usado como sustantivo, y conserva su terminación. Sin artículo y para un varón, *-er*: *Er ist Deutscher*. Una mujer: *Sie ist Deutsche*. " + MAY),
         cz(2, "Escribí *neu* como sustantivo.", "Gibt es etwas ___?", "Neues", note="Después de *etwas*: mayúscula y *-es*: *etwas Neues*. «etwas neu» es el calco de «algo nuevo». " + MAY),
         cz(2, "Escribí *besonder-* como sustantivo.", "Im Urlaub haben wir nichts ___ gemacht.", "Besonderes", note="*nichts* + adjetivo con mayúscula y *-es*: *nichts Besonderes* (nada especial). " + MAY),
         ch(2, "Elegí la forma.", "Das ist ein ___ von mir. (conocido)", "Bekannter", ["Bekannter", "Bekannte", "Bekannten"], "Se declina como adjetivo: con *ein*, masculino nominativo *-er*: *ein Bekannter*."),
