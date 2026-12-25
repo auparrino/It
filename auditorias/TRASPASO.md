@@ -20,8 +20,11 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - De las partidas de la ronda 3 se verificó cada error contra el código: lo que quedaba vivo está arreglado.
 - **Las lecciones** (prioridad 2, empezada): la regla larga va en trozos (`Lezione.partes`: la idea, párrafos cortos, listas; `test_partes.js`);
   28 claves más en alemán; en las claves, la letra marcada va con resaltador; las tablas que no entran a lo ancho van como tarjetas
-  (`tools/audit/jugar/lecciones_ancho.js` recorre todas las pantallas). Sigue: claves para los bloques que no tienen (italiano, portugués y griego,
-  y alemán desde la 35), y las reglas griegas de la 40 en adelante, que son largas.
+  (`tools/audit/jugar/lecciones_ancho.js` recorre todas las pantallas). Después, 114 claves más en los cuatro idiomas: más de la
+  mitad de los bloques tiene la suya (lo que queda sin clave son listas de vocabulario, colocaciones y temas sin nada que elegir).
+- **Las preguntas de tabla** son una pregunta («¿Qué quiere decir?», «¿Cómo suena?») o la ficha de la fila con un hueco (`q.par`), y al fallar
+  la fila sale con el nombre de cada columna; `test_tablas.js` lo controla.
+- **Las reglas largas** (sobre todo del griego) van en dos pantallas, cortadas donde termina una idea (`Lezione.pantallas`; `test_partes.js`).
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).
 
 ## Qué es

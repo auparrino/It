@@ -611,7 +611,9 @@
       var nt = notice(b, week);
       if (nt) out.push({ kind: "notice", i: i, n: nt });
       else if (b.ex && b.ex.length) out.push({ kind: "look", i: i });
-      out.push({ kind: "rule", i: i });
+      // a long rule in two screens, cut where an idea ends
+      var pt = pantallas(b);
+      pt.forEach(function (x, k) { out.push(pt.length > 1 ? { kind: "rule", i: i, desde: x[0], hasta: x[1], chunk: k, chunks: pt.length } : { kind: "rule", i: i }); });
       // A long table in screens of three or four rows, one under the other,
       // with a quick check on each group before the next one.
       if (b.table && !smallTable(b.table)) {
@@ -751,7 +753,26 @@
     return out;
   }
 
-  var api = { partes: partes, reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  // The screens of a rule: [from, to) over its partes().  One while it fits
+  // on a phone; two when it does not (its clave, with drawings, counts too).
+  var ENTRA = 720;
+  function pantallas(b) {
+    var ps = partes(b.r), c = b.clave;
+    var largo = ps.map(function (x) { return strip((x.t || "") + (x.items || []).map(function (y) { return [].concat(y).join(" ") + "    "; }).join("")).length + 30; });
+    var base = c ? (c.g ? 330 : 40) + strip(c.clave || "").length : 0, total = base + largo.reduce(function (a, n) { return a + n; }, 0);
+    if (ps.length < 3 || total <= ENTRA) return [[0, ps.length]];
+    var mejor = null, izq = base;
+    for (var k = 1; k < ps.length; k++) {
+      izq += largo[k - 1];
+      // «Pero ojo con cuatro trampas.» stays with its list
+      var suelta = /:\s*\**$/.test(ps[k - 1].t || "") && !ps[k - 1].items || !!ps[k].items && ps[k - 1].k === "p" && largo[k - 1] < 90;
+      if (total - izq < 150 || suelta) continue;
+      var d = Math.abs(total - 2 * izq); if (!mejor || d < mejor.d) mejor = { k: k, d: d };
+    }
+    return mejor ? [[0, mejor.k], [mejor.k, ps.length]] : [[0, ps.length]];
+  }
+
+  var api = { partes: partes, pantallas: pantallas, reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

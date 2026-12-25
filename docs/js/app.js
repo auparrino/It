@@ -2815,18 +2815,20 @@
   }
   // 📐 The rule, alone (with its table when it is small).
   // The rule in pieces (Lezione.partes): the idea in its box, short paragraphs, the words as a list.
-  function reglaHtml(r, cls) {
+  function reglaHtml(r, cls, desde, hasta) {
     if (!r) return "";
-    return Lezione.partes(r).map(function (x) {
+    return Lezione.partes(r).slice(desde || 0, hasta).map(function (x) {
       return x.k === "idea" ? '<p class="rule' + (cls ? " " + cls : "") + '">' + mk(x.t) + "</p>"
         : x.k === "p" ? '<p class="rule-p">' + mk(x.t) + "</p>"
         : (x.t ? '<p class="rule-c">' + mk(x.t) + "</p>" : "") + (x.k === "puntos" ? '<ul class="rule-u">' + x.items.map(function (y) { return "<li>" + mk(y) + "</li>"; }).join("") + "</ul>" : '<dl class="rule-l">' + x.items.map(function (y) { return "<div><dt>" + mk(y[0]) + "</dt><dd>" + mk(y[1]) + "</dd></div>"; }).join("") + "</dl>");
     }).join("");
   }
-  function renderRule(b, i) {
-    var nh = noticeHead(i);
-    var html = '<section class="blk">' + stepBadge("📐", "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
-      reglaHtml(b.r, "solo");
+  function renderRule(b, i, st) {
+    var dos = st && st.chunks > 1, primera = !dos || !st.chunk, ultima = !dos || st.chunk === st.chunks - 1;
+    var nh = primera ? noticeHead(i) : "";
+    var html = '<section class="blk">' + stepBadge("📐", dos ? "La regla · " + (st.chunk + 1) + " de " + st.chunks : "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (primera && b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
+      reglaHtml(b.r, "solo", dos ? st.desde : 0, dos ? st.hasta : undefined);
+    if (!ultima) return html + "</section>";
     (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (b.fig && window.Mapas) html += Mapas.figure(b.fig);
     if (b.table && Lezione.smallTable(b.table) && noEntra(b.table)) html += tarjetasDe(b, i, 0, b.table.rows.length);
@@ -2996,7 +2998,7 @@
     }
     if (st.kind === "look" || st.kind === "rule" || st.kind === "table" || st.kind === "trap") {
       var bk = w.lesson.blocks[st.i];
-      var body = st.kind === "look" ? renderLook(bk, st.i) : st.kind === "rule" ? renderRule(bk, st.i)
+      var body = st.kind === "look" ? renderLook(bk, st.i) : st.kind === "rule" ? renderRule(bk, st.i, st)
                : st.kind === "table" ? renderTableCards(bk, st.i, st) : renderTrap(bk, st.i);
       return hudH +
         '<div class="card lescard lesson step-' + st.kind + '">' + donde + body +
