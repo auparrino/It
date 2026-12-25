@@ -18,6 +18,10 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - **La corrección, probada con errores típicos** (`2026-12-tropiezos.md`): en alemán y griego ahora dice la regla
   (caso, orden del verbo, terminación, parejas); en italiano y portugués se sacaron explicaciones falsas.
 - De las partidas de la ronda 3 se verificó cada error contra el código: lo que quedaba vivo está arreglado.
+- **Las lecciones** (prioridad 2, empezada): la regla larga va en trozos (`Lezione.partes`: la idea, párrafos cortos, listas; `test_partes.js`);
+  28 claves más en alemán; en las claves, la letra marcada va con resaltador; las tablas que no entran a lo ancho van como tarjetas
+  (`tools/audit/jugar/lecciones_ancho.js` recorre todas las pantallas). Sigue: claves para los bloques que no tienen (italiano, portugués y griego,
+  y alemán desde la 35), y las reglas griegas de la 40 en adelante, que son largas.
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).
 
 ## Qué es

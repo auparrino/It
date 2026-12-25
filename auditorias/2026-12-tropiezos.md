@@ -34,5 +34,5 @@ Lo controlan `tools/lib/test_tropiezos.js` y los casos nuevos de `tools/lib/test
 
 ## Lo que queda
 
-- Dos errores a la vez en la misma oración: en alemán y griego se dice «mirá las palabras marcadas» y nada más.
+- Dos o tres errores en la misma oración se explican de a uno si cada palabra está en su lugar; si además cambia el orden o falta algo, solo se marcan.
 - Los cambios de preposición detrás de un verbo que no está en los contrastes solo dicen qué es cada una.

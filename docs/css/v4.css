@@ -453,3 +453,8 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .rule-u { margin: 12px 0 0; padding: 0; list-style: none; }
 .rule-u li { padding: 9px 0 9px 12px; border-left: 3px solid color-mix(in srgb, var(--prim) 35%, transparent); margin: 0 0 6px; line-height: 1.5; }
 .rule-u + .rule-p, .rule-l + .rule-p { margin-top: 16px; }
+/* en una clave, la letra o la palabra marcada adentro de una en el idioma (que ya va en negrita): con resaltador */
+.cl .it b { color: var(--tin); background: color-mix(in srgb, #f2b63c 42%, transparent); border-radius: 3px; padding: 0 1px; }
+/* neunzehnhundertfünfundachtzig: una palabra más ancha que el botón se parte, no se sale */
+.opt { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.opt > span, .rc-h, .rc-v, .rowcard span, .lescard h2, .lescard .stem { overflow-wrap: anywhere; min-width: 0; }

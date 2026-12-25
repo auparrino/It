@@ -2829,7 +2829,8 @@
       reglaHtml(b.r, "solo");
     (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (b.fig && window.Mapas) html += Mapas.figure(b.fig);
-    if (b.table && Lezione.smallTable(b.table)) html += renderBlock({ table: b.table }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "");
+    if (b.table && Lezione.smallTable(b.table) && noEntra(b.table)) html += tarjetasDe(b, i, 0, b.table.rows.length);
+    else if (b.table && Lezione.smallTable(b.table)) html += renderBlock({ table: b.table }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "");
     // «¿Qué notás?» with its own examples took the place of «Mirá»: the block's, here
     var nst = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (nst && nst.n.own && b.ex && b.ex.length) html += '<details class="more"><summary>Los ejemplos de la lección</summary>' + lookList(b, b.ex, String(i)) + "</details>";
@@ -2837,13 +2838,9 @@
     if (b.more && b.more.length && !b.warn && !b.tip) html += renderBlock({ more: b.more }, i).replace(/^<section class="blk">|<\/section>$/g, "");
     return html + "</section>";
   }
-  // 🗂️ A big table as cards, one row each, to swipe.
-  // 🗂️ A long table, three or four rows per screen, one under the other.
-  function renderTableCards(b, i, st) {
-    var t = b.table, head = t.head || [], rows = t.rows || [];
-    var from = st && st.from != null ? st.from : 0, to = st && st.to != null ? st.to : rows.length;
-    var chunks = (st && st.chunks) || 1, chunk = (st && st.chunk) || 0;
-    var cards = rows.slice(from, to).map(function (r, k) {
+  function tarjetasDe(b, i, from, to) {
+    var head = b.table.head || [], rows = b.table.rows || [];
+    return rows.slice(from, to).map(function (r, k) {
       var ri = from + k;
       var lines = r.slice(1).map(function (c, j) {
         var label = strip(head[j + 1] || ""), isEx = /ejemplo/i.test(label);
@@ -2855,6 +2852,19 @@
       return '<div class="rowcard">' + (strip(head[0] || "") ? '<span class="rc-k">' + mk(head[0]) + "</span>" : "") +
         '<div class="rc-h">' + mk(r[0]) + "</div>" + lines + "</div>";
     }).join("");
+  }
+  // A table of three rows whose cells do not fit side by side on a phone.
+  function noEntra(t) {
+    var c = []; [t.head || []].concat(t.rows || []).forEach(function (f) { f.forEach(function (x, j) { c[j] = Math.max(c[j] || 0, strip(x || "").length); }); });
+    return c.reduce(function (a, x) { return a + x + 2; }, 0) > 42;
+  }
+  // 🗂️ A big table as cards, one row each, to swipe.
+  // 🗂️ A long table, three or four rows per screen, one under the other.
+  function renderTableCards(b, i, st) {
+    var t = b.table, head = t.head || [], rows = t.rows || [];
+    var from = st && st.from != null ? st.from : 0, to = st && st.to != null ? st.to : rows.length;
+    var chunks = (st && st.chunks) || 1, chunk = (st && st.chunk) || 0;
+    var cards = tarjetasDe(b, i, from, to);
     return '<section class="blk">' + stepBadge("🗂️", chunks > 1 ? "La tabla · " + (chunk + 1) + " de " + chunks : "La tabla") +
       (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") +
       '<div class="rowcards">' + cards + "</div>" +
