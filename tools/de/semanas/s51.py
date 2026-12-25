@@ -135,7 +135,7 @@ WEEK = {
             },
             {
                 "h": "Gramática del sur y de Austria",
-                "r": "En Austria, en Suiza y en el sur de Alemania algunas cosas de la gramática también cambian. Las más útiles para entender: *stehen, sitzen, liegen* hacen el Perfekt con **sein**; el diminutivo austríaco y bávaro es **-erl** (*Sackerl, Packerl*), el suabo **-le** (*Häusle*) y el suizo **-li** (*Rüebli*); y la hora con **Viertel / dreiviertel** se cuenta hacia la hora siguiente.",
+                "r": "En Austria y en el sur vas a oír *ich **bin** gestanden* y *ich **bin** gesessen*, con *sein* donde aprendiste *haben*. Y el «-ito» cambia de forma: *Sacker**l*** en Austria, *Häus**le*** en Suabia, *Rüeb**li*** en Suiza.",
                 "table": {"head": ["Sur / Austria", "Norte / estándar de Alemania", "Castellano"], "rows": [
                     ["Ich bin lange gesessen.", "Ich habe lange gesessen.", "Estuve sentado mucho tiempo."],
                     ["Wir sind an der Haltestelle gestanden.", "Wir haben an der Haltestelle gestanden.", "Estuvimos parados en la parada."],
@@ -178,7 +178,8 @@ WEEK = {
             },
             {
                 "h": "Schweizerdeutsch: dos lenguas en una",
-                "r": "En la Suiza alemana hay **diglosia**: el **dialecto** (*Schweizerdeutsch*, *Mundart*) se habla en casi todas las situaciones orales, en todas las clases sociales, también en la radio y en el trabajo; el **estándar** se escribe y se usa en la escuela, en las noticias y con extranjeros. Muchos suizos hablan el estándar como una lengua aprendida, despacio y con cuidado.",
+                "r": "En Suiza se escribe un alemán y se habla otro. En la calle, en el trabajo y hasta en la radio se habla *Schweizerdeutsch*. El que vos aprendés se usa en la escuela, en las noticias y con la gente de afuera.",
+                "p": ["Muchos suizos hablan ese segundo alemán despacio y con cuidado, como una lengua que aprendieron en la escuela. Para vos es una ventaja."],
                 "table": {"head": ["Schweizerdeutsch", "Estándar", "Qué cambia"], "rows": [
                     ["Chind, Chäs, Chuchi", "Kind, Käse, Küche", "k inicial → ch"],
                     ["I bi, mir sind", "ich bin, wir sind", "pronombres y verbos"],
@@ -189,7 +190,7 @@ WEEK = {
                 "ex": [
                     ["*Chönd Sie Hochdütsch rede?* → Können Sie Hochdeutsch sprechen?", "¿Puede hablar en alemán estándar?"],
                 ],
-                "warn": "No imites el dialecto suizo para caer simpático: suele sonar a burla. Hablá en estándar; si no entendés, pedí con amabilidad *Können Sie bitte Hochdeutsch sprechen?*",
+                "warn": "No imites el suizo para caer bien, porque suena a burla. Si no entendés, *können Sie bitte Hochdeutsch sprechen?*",
                 "more": ["El dialecto suizo no tiene Präteritum ni genitivo; en su lugar usa Perfekt y construcciones con *vo* (*von*). Cada cantón tiene su variante: el de Berna suena muy distinto del de Zúrich o de Basilea."],
                 "leer": True,
             },

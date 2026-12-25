@@ -269,7 +269,7 @@ WEEK = {
         # parte 1 — der, die, das como pronombre
         cz(1, "Escribí el pronombre (der, den, dem…).", "Wie findest du den Rock? – ___ finde ich zu kurz.", "Den", note="*der Rock* es el objeto de *finden* → *den*, adelante y sin sustantivo."),
         cz(1, "Escribí el pronombre (der, die, das…).", "Die Schuhe? ___ sind super!", "Die", note="Plural sujeto: *die*. Reemplaza a *sie* en la charla."),
-        cz(1, "Escribí el pronombre demostrativo (der, die, das…, en dativo).", "Die Kollegen? Mit ___ arbeite ich gern.", "denen", note="Dativo plural del pronombre: *denen* (no *den*, que es el artículo)."),
+        cz(1, "Escribí la palabra corta que reemplaza al nombre (der, die, das…, en dativo).", "Die Kollegen? Mit ___ arbeite ich gern.", "denen", note="Dativo plural del pronombre: *denen* (no *den*, que es el artículo)."),
         ch(1, "Elegí el pronombre.", "Kennst du Lisa? – Ja, ___ kenne ich gut.", "die", ["die", "der", "den"], "Lisa es el objeto (acusativo femenino): *die*, igual que el artículo."),
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Den ich kenne nicht.", ["Den ich kenne nicht.", "Den kenne ich nicht.", "Ich kenne den nicht."], "Con el pronombre adelante, el verbo sigue segundo: *Den kenne ich nicht*."),
         tr(1, "¿La campera? Me la llevo.", "Die Jacke? Die nehme ich.", ["Die Jacke? Die nehme ich.", "Die Jacke? Ich nehme sie.", "Die Jacke? Die kaufe ich.", "Die Jacke? Ich kaufe sie."], "En la charla, *die* adelante (= «esa»); *ich nehme sie* también vale. Sin «me»: *nehmen* no es reflexivo."),

@@ -308,11 +308,11 @@ WEEK = {
         ty(0, "Pasá a pasiva con el modal.", "Man soll den Filter einmal im Jahr wechseln.", "Der Filter soll einmal im Jahr gewechselt werden.", ["Der Filter soll einmal im Jahr gewechselt werden.", "Einmal im Jahr soll der Filter gewechselt werden."], "*den Filter* → *der Filter*; *soll* + *gewechselt werden*."),
         li(0, "Steckdose", ["Steckdose", "Stecknadel", "Spraydose"], "*die Steckdose* = el enchufe de la pared."),
         # parte 1 — Perfekt pasivo, worden / geworden
-        ch(1, "Elegí el auxiliar.", "Die Heizung ___ gestern repariert worden.", "ist", ["ist", "hat", "wird"], "Perfekt pasivo: siempre *sein*."),
+        ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Die Heizung ___ gestern repariert worden.", "ist", ["ist", "hat", "wird"], "Perfekt pasivo: siempre *sein*."),
         ch(1, "Elegí la forma.", "Der Brief ist schon geschickt ___.", "worden", ["worden", "geworden", "werden"], "Hay otro participio (*geschickt*): *worden*."),
         ch(1, "Elegí la forma.", "Er ist Arzt ___.", "geworden", ["geworden", "worden", "werden"], "*werden* solo («llegar a ser»): *geworden*."),
         ch(1, "¿Qué significa?", "Er ist gestern operiert worden.", "Lo operaron ayer.", ["Lo operaron ayer.", "Operó ayer.", "Se volvió cirujano ayer."], "*ist operiert worden* = pasiva en Perfekt."),
-        ch(1, "Elegí el auxiliar.", "Die Rechnungen ___ noch nicht bezahlt worden.", "sind", ["sind", "ist", "haben"], "Sujeto plural + *sein*: *sind … worden*."),
+        ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Die Rechnungen ___ noch nicht bezahlt worden.", "sind", ["sind", "ist", "haben"], "Sujeto plural + *sein*: *sind … worden*."),
         ch(1, "Elegí el final.", "Ich weiß, dass der Fehler schon ___.", "korrigiert worden ist", ["korrigiert worden ist", "korrigiert ist worden", "ist korrigiert worden"], "Subordinada: *ist* al final de todo."),
         cz(1, "Escribí *worden* o *geworden*.", "Es ist plötzlich kalt ___.", "geworden", note="Sin otro participio: *geworden* («se puso frío»)."),
         cz(1, "Escribí *worden* o *geworden*.", "Das Paket ist beim Transport beschädigt ___.", "worden", note="Pasiva: *beschädigt worden*."),

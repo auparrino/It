@@ -232,7 +232,7 @@ WEEK = {
         ch(0, "¿Cuál es el registro académico?", "(A continuación muestro que…)", "Im Folgenden wird gezeigt, dass …", ["Im Folgenden wird gezeigt, dass …", "Im Folgenden zeige ich euch mal, dass …", "Jetzt wird mal gezeigt, dass …"], "Sin «yo», con pasiva y *im Folgenden*; *mal*, *jetzt* y *euch* son de la lengua oral."),
         ch(0, "¿Cuál es correcta?", "(La novela trata de una familia.)", "Der Roman handelt von einer Familie.", ["Der Roman handelt von einer Familie.", "Der Roman handelt sich um eine Familie.", "Der Roman handelt es um eine Familie."], "*handeln von* con sujeto; *sich handeln um* solo con *es*."),
         cz(0, "Escribí el auxiliar en Präteritum.", "In der Studie ___ untersucht, wie Kinder Sprachen lernen.", "wurde", note="Pasiva impersonal en Präteritum: *wurde untersucht*."),
-        cz(0, "Escribí el auxiliar.", "Es ___ sich gezeigt, dass die Methode funktioniert.", "hat", note="*sich zeigen* hace el Perfekt con *haben*."),
+        cz(0, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "Es ___ sich gezeigt, dass die Methode funktioniert.", "hat", note="*sich zeigen* hace el Perfekt con *haben*."),
         cz(0, "Escribí la palabra.", "Bei den Teilnehmern handelte ___ sich um Studierende.", "es", note="*sich handeln um*: el sujeto es siempre *es*."),
         cz(0, "Escribí el participio (erwähnen).", "Wie bereits ___, ist die Datenlage dünn.", "erwähnt", note="*wie bereits erwähnt* = como ya se dijo."),
         cz(0, "Escribí el Konjunktiv I de *beachten*.", "Man ___ den Unterschied zwischen beiden Gruppen.", "beachte", note="*Man beachte* = obsérvese (Konjunktiv I, tercera persona: *-e*)."),

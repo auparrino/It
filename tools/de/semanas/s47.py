@@ -151,8 +151,8 @@ WEEK = {
                 "q": [
                     q("¿Qué es lo nuevo en *Ich habe das Geld gestern meiner Schwester gegeben*?", "a quién se la di", ["a quién se la di", "qué di", "cuándo la di"],
                       why="Lo nuevo va al final: *meiner Schwester*. *das Geld* va temprano porque ya se sabía."),
-                    q("¿Dónde va el foco en el campo medio?", "al final, antes del verbo final", ["al final, antes del verbo final", "justo después del verbo conjugado", "siempre en el Vorfeld"],
-                      why="Lo conocido va adelante y lo nuevo, al final. El Vorfeld suele llevar lo que ya se nombró."),
+                    q("¿Dónde va lo nuevo, lo que más importa?", "al final, antes del verbo final", ["al final, antes del verbo final", "justo después del verbo conjugado", "siempre al principio"],
+                      why="Lo conocido va adelante y lo nuevo, al final. El primer lugar suele ser para lo que ya se nombró."),
                 ],
             },
             {

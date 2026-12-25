@@ -28,8 +28,8 @@ semana y tools/it/sillabo.py controla que no pida nada que se enseñe después.
 import re
 
 P_TR ="Reescribí la frase manteniendo el sentido: escribí solo lo que falta en el hueco."
-P_SOG = "La subordinada tiene ahora otro sujeto: pasala a la forma explícita y escribí solo lo que falta."
-P_IMP = "Mismo sujeto: pasá la subordinada a la forma implícita y escribí solo lo que falta."
+P_SOG = "Ahora el segundo verbo lo hace otro: va con *che*. Escribí solo lo que falta."
+P_IMP = "Las dos cosas las hace el mismo: va con *di*. Escribí solo lo que falta."
 P_PASS = "Pasá de activa a pasiva (o al revés) sin cambiar el tiempo: escribí solo lo que falta."
 P_REM = "Pasá al passato remoto, el tiempo de la narración escrita: escribí solo lo que falta."
 P_IND = "Pasá del discurso directo al indirecto (o al revés): escribí solo lo que falta."
@@ -150,7 +150,7 @@ tf(31, 9, "Secondo alcune fonti, il ministro ha dato le dimissioni. → Il minis
 # --------------------------------------------------------------------------
 # 32 · concordanza dei tempi: la principal pasa al pasado
 # --------------------------------------------------------------------------
-_P32 = "Poné la principal en pasado y ajustá la subordinada: escribí solo lo que falta."
+_P32 = "El primer verbo pasó al pasado: ajustá el segundo. Escribí solo lo que falta."
 tf(32, 1, "Penso che sia giusto. → Pensavo che ___ giusto.", "fosse",
    "Principal en pasado + hecho simultáneo → congiuntivo imperfetto: *fosse*.", prompt=_P32)
 tf(32, 2, "Credo che abbia già firmato. → Credevo che ___ già firmato.", "avesse",

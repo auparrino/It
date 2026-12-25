@@ -324,7 +324,7 @@ WEEK = {
         tr(2, "Si tenés tiempo, vení.", "Wenn du Zeit hast, komm.", ["Wenn du Zeit hast, komm.", "Wenn du Zeit hast, komm!", "Komm, wenn du Zeit hast.", "Wenn du Zeit hast, komm vorbei.", "Komm vorbei, wenn du Zeit hast."], "*wenn* + verbo al final; imperativo después."),
         tr(2, "Te llamo cuando esté en casa.", "Ich rufe dich an, wenn ich zu Hause bin.", ["Ich rufe dich an, wenn ich zu Hause bin.", "Wenn ich zu Hause bin, rufe ich dich an.", "Ich rufe dich an, wenn ich daheim bin."], "Subjuntivo castellano → presente alemán: *wenn ich … bin*."),
         tr(2, "Si hace lindo, vamos al parque.", "Wenn das Wetter schön ist, gehen wir in den Park.", ["Wenn das Wetter schön ist, gehen wir in den Park.", "Wenn das Wetter gut ist, gehen wir in den Park.", "Wir gehen in den Park, wenn das Wetter schön ist.", "Wir gehen in den Park, wenn das Wetter gut ist.", "Wenn es schön ist, gehen wir in den Park.", "Bei schönem Wetter gehen wir in den Park."], "Subordinada primero → *…ist, gehen wir…*."),
-        ty(2, "Escribí la conjunción alemana.", "«si» (condición: si llueve…)", "wenn", note="*Wenn es regnet…*"),
+        ty(2, "Escribí en alemán la palabra que une.", "«si» (condición: si llueve…)", "wenn", note="*Wenn es regnet…*"),
         li(2, "weil", ["weil", "wenn", "will"], "*weil* = porque; *will* es de *wollen*."),
         # parte 0 — denn, mal, doch como partículas
         cz(0, "Escribí la partícula de cuatro letras que hace más amable la pregunta.", "Wie heißt du ___?", "denn", note="En preguntas, *denn* sin acento suaviza: «¿y cómo te llamás?». No es el *denn* = porque."),

@@ -315,7 +315,7 @@ WEEK = {
         ch(1, "Elegí el reflexivo.", "Ihr müsst ___ beeilen.", "euch", ["euch", "sich", "uns"], "*ihr* → *euch*."),
         ch(1, "Elegí el reflexivo.", "Ich wasche ___ die Hände.", "mir", ["mir", "mich", "sich"], "Hay otro objeto (*die Hände*): dativo, *mir*."),
         ch(1, "Elegí el reflexivo.", "Ich wasche ___.", "mich", ["mich", "mir", "sich"], "Sin otro objeto: *mich*."),
-        ch(1, "Elegí el auxiliar.", "Ich ___ mich erkältet.", "habe", ["habe", "bin", "werde"], "Los reflexivos van con *haben* en el Perfekt."),
+        ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Ich ___ mich erkältet.", "habe", ["habe", "bin", "werde"], "Los reflexivos van con *haben* en el Perfekt."),
         ch(1, "¿Cuál es correcta?", "(Me quedo en casa.)", "Ich bleibe zu Hause.", ["Ich bleibe zu Hause.", "Ich bleibe mich zu Hause.", "Ich bleibe mir zu Hause."], "*bleiben* no es reflexivo en alemán."),
         ch(1, "¿Cuál es correcta?", "(Descansá.)", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"], "*sich ausruhen* sí es reflexivo: *Ruh dich aus!*"),
         cz(1, "Escribí el reflexivo.", "Wir fühlen ___ heute gut.", "uns", note="*wir* → *uns*."),

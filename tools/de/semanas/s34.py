@@ -168,8 +168,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál es correcta?", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."],
                       why="*denn* no ocupa lugar: sigue una oración común, *er ist krank*. Con *weil*, sí, *ist* al final."),
-                    q("¿Qué tipo de conector es *trotzdem*?", "un adverbio", ["un adverbio", "un subordinante", "de posición 0"],
-                      why="Ocupa el primer lugar y el verbo le sigue: *trotzdem kommt er*. Un subordinante lo mandaría al final."),
+                    q("Detrás de *trotzdem*, ¿dónde va el verbo?", "enseguida", ["enseguida", "al final de todo", "donde estaba, no se mueve"],
+                      why="Ocupa el primer lugar y el verbo le sigue: *trotzdem kommt er*. *Obwohl* lo mandaría al final."),
                 ],
             },
             {

@@ -301,9 +301,9 @@ WEEK = {
     ],
     "items": [
         # parte 0 — Plusquamperfekt
-        ch(0, "Elegí el auxiliar (Plusquamperfekt).", "Ich ___ schon gegessen.", "hatte", ["hatte", "war", "wurde"], "*essen* va con *haben*: *ich hatte gegessen*."),
-        ch(0, "Elegí el auxiliar (Plusquamperfekt).", "Wir ___ schon nach Hause gegangen.", "waren", ["waren", "hatten", "wurden"], "Movimiento → *sein*: *wir waren gegangen*."),
-        ch(0, "Elegí el auxiliar (Plusquamperfekt).", "Der Zug ___ schon abgefahren.", "war", ["war", "hatte", "wurde"], "*abfahren* va con *sein*: *war abgefahren*."),
+        ch(0, "Elegí el verbo que falta (Plusquamperfekt).", "Ich ___ schon gegessen.", "hatte", ["hatte", "war", "wurde"], "*essen* va con *haben*: *ich hatte gegessen*."),
+        ch(0, "Elegí el verbo que falta (Plusquamperfekt).", "Wir ___ schon nach Hause gegangen.", "waren", ["waren", "hatten", "wurden"], "Movimiento → *sein*: *wir waren gegangen*."),
+        ch(0, "Elegí el verbo que falta (Plusquamperfekt).", "Der Zug ___ schon abgefahren.", "war", ["war", "hatte", "wurde"], "*abfahren* va con *sein*: *war abgefahren*."),
         ch(0, "¿Qué tiempo es?", "Sie hatte das Buch gelesen.", "Plusquamperfekt", ["Plusquamperfekt", "Perfekt", "Präteritum"], "*hatte* + participio = Plusquamperfekt («había leído»)."),
         ch(0, "Elegí el participio.", "Er war in Italien ___.", "aufgewachsen", ["aufgewachsen", "aufwachsen", "aufwuchs"], "*aufwachsen* → *aufgewachsen*, con *ge* en el medio."),
         ch(0, "¿Qué pasó primero?", "Als ich ankam, war Paul schon gegangen.", "Paul se fue.", ["Paul se fue.", "Yo llegué.", "Las dos cosas a la vez."], "El Plusquamperfekt (*war gegangen*) marca lo anterior."),
@@ -360,8 +360,8 @@ WEEK = {
         ch(2, "Elegí la oración correcta (Präteritum).", "(Lo pensó mucho y después cerró la empresa.)", "Er dachte lange nach und schloss dann die Firma.", ["Er dachte lange nach und schloss dann die Firma.", "Er denkt lange nach und schließt dann die Firma.", "Er dächte lange nach und schlösse dann die Firma."], "*denken* es mixto: *dachte* (no «denkte»). *schließen* es irregular: *schloss* (no «schließte»)."),
         ty(2, "Escribí en alemán, con artículo.", "«el escritor»", "der Schriftsteller", note="*die Schrift* (el escrito) + *stellen*: antes, «eine Schrift stellen» era redactar un escrito. " + MAY),
         # repaso (semana 23): um … zu / damit, zu / dass
-        ch(2, "Elegí la conjunción.", "Sie zog nach Paris, ___ Malerei zu studieren.", "um", ["um", "damit", "dass"], "Mismo sujeto (ella se muda, ella estudia) e infinitivo con *zu*: *um … zu*."),
-        ch(2, "Elegí la conjunción.", "Die Eltern arbeiteten hart, ___ die Kinder studieren konnten.", "damit", ["damit", "um"], "Otro sujeto (los padres trabajan, los hijos estudian) → *damit* + verbo al final, en indicativo (nuestro «para que pudieran» va en subjuntivo)."),
+        ch(2, "Elegí la palabra que une las dos partes.", "Sie zog nach Paris, ___ Malerei zu studieren.", "um", ["um", "damit", "dass"], "Mismo sujeto (ella se muda, ella estudia) e infinitivo con *zu*: *um … zu*."),
+        ch(2, "Elegí la palabra que une las dos partes.", "Die Eltern arbeiteten hart, ___ die Kinder studieren konnten.", "damit", ["damit", "um"], "Otro sujeto (los padres trabajan, los hijos estudian) → *damit* + verbo al final, en indicativo (nuestro «para que pudieran» va en subjuntivo)."),
         ty(2, "Uní con *damit* o *um … zu* (lo que corresponda).", "Er schrieb ihr jeden Tag. Sie sollte ihn nicht vergessen.", "Er schrieb ihr jeden Tag, damit sie ihn nicht vergaß.", ["Er schrieb ihr jeden Tag, damit sie ihn nicht vergaß.", "Er schrieb ihr jeden Tag, damit sie ihn nicht vergisst.", "Er schrieb ihr jeden Tag, damit sie ihn nicht vergessen würde."], "Sujetos distintos (él escribe, ella no olvida) → *damit*. El *sollte* desaparece: *damit* ya dice la finalidad."),
         tr(2, "Ella esperaba que él volviera.", "Sie hoffte, dass er zurückkam.", ["Sie hoffte, dass er zurückkam.", "Sie hoffte, dass er zurückkommt.", "Sie hoffte, dass er zurückkommen würde.", "Sie hoffte, er würde zurückkommen.", "Sie hoffte, dass er wiederkam.", "Sie hoffte, dass er wiederkommen würde.", "Sie hoffte, er käme zurück.", "Sie hoffte, dass er zurückkäme.", "Sie hoffte, dass er zurückkehrte.", "Sie hoffte, dass er zurückkehren würde."], "Otro sujeto → *dass*, sin subjuntivo como nuestro «volviera». *zurückzukommen* sería «esperaba volver» (ella misma)."),
         # parte 2 — repaso: als, wenn, wann en una biografía

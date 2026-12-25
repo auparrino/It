@@ -152,7 +152,7 @@ WEEK = {
                     q("¿Qué orden es correcto?", "…, dass ich hätte anrufen sollen.", ["…, dass ich hätte anrufen sollen.", "…, dass ich anrufen sollen hätte.", "…, dass ich hätte angerufen sollen."],
                       why="Con dos infinitivos al final, *hätte* se pone delante de ellos: *hätte anrufen sollen*."),
                     q("Completá: *Er ärgert sich, weil er die Wohnung ___ kaufen können.*", "hätte", ["hätte", "wäre", "würde"],
-                      why="Terminan dos infinitivos, *kaufen können*: el auxiliar es *hätte*, delante de los dos."),
+                      why="Terminan dos infinitivos, *kaufen können*: va *hätte*, delante de los dos."),
                 ],
             },
             {

@@ -300,7 +300,7 @@ WEEK = {
         ch(2, "Elegí la pregunta.", "___ stellen wir den Schrank? – Ins Schlafzimmer.", "Wohin", ["Wohin", "Wo", "Woher"], "Hay destino: *Wohin?*"),
         ch(2, "Elegí la pregunta.", "___ ist der Spiegel? – Im Bad.", "Wo", ["Wo", "Wohin", "Wann"], "Lugar quieto: *Wo?*"),
         ch(2, "Elegí la respuesta.", "Wohin legst du den Teppich?", "In den Flur.", ["In den Flur.", "Im Flur.", "In dem Flur."], "*Wohin?* → acusativo."),
-        ch(2, "Elegí el auxiliar.", "Wir ___ letzten Monat umgezogen.", "sind", ["sind", "haben", "hatten"], "*umziehen* va con *sein*."),
+        ch(2, "Elegí el verbo que falta: *haben* o *sein*.", "Wir ___ letzten Monat umgezogen.", "sind", ["sind", "haben", "hatten"], "*umziehen* va con *sein*."),
         ch(2, "Elegí el participio.", "Ich habe die Bücher ins Regal ___.", "gestellt", ["gestellt", "gestanden", "gelegen"], "Acción: *stellen → gestellt*."),
         ch(2, "Elegí el participio.", "Die Kartons haben eine Woche im Flur ___.", "gestanden", ["gestanden", "gestellt", "gesteht"], "Estado: *stehen → gestanden*."),
         cz(2, "Escribí el participio de *legen*.", "Ich habe den Schlüssel auf den Tisch ___.", "gelegt", note="*legen* es regular: *gelegt*."),

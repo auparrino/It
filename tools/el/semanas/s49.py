@@ -176,7 +176,9 @@ WEEK = {
             },
             {
                 "h": "Ίντα κάμνεις; El griego de Chipre (solo reconocer)",
-                "r": "En Chipre se escribe y se enseña el griego estándar (el de las noticias y de la escuela), pero en la calle se habla **το κυπριακό ιδίωμα**, el habla de Chipre, con su propia **προφορά**. Si escuchás una entrevista a un grecochipriota (*ο Ελληνοκύπριος*), vas a reconocer el griego, pero con estas diferencias. **ίντα** es *τι*: *Ίντα κάμνεις;* (Τι κάνεις;); y *κάμνω* es *κάνω*. **έν** es *είναι*: *Πού έν ο Γιώργος;* (Πού είναι ο Γιώργος;); y también se oye *εν* por *δεν*: *Εν ξέρω* (Δεν ξέρω). La κ delante de ε, ι suena como nuestra «ch», y se escribe **τζ**: *τζαι* es *και*. Las consonantes dobles se pronuncian dobles, como en italiano: *θάλασσα* con una σ larga. Y *λαλώ* es *λέω*: *Ίντα λαλείς;* (Τι λες;). No hace falta que lo hables; alcanza con no perderte.",
+                "r": "En Chipre se escribe el mismo griego, pero en la calle se habla otro, *το κυπριακό ιδίωμα*. No hace falta que lo hables. Alcanza con no perderte si escuchás a *ένας Ελληνοκύπριος*, un grecochipriota.",
+                "p": ["Cuatro palabras te salvan. ***Ίντα*** es *τι*: *ίντα κάμνεις;* es *τι κάνεις;*. ***Έν*** es *είναι*: *πού έν ο Γιώργος;*. ***Εν*** es también *δεν*: *εν ξέρω*. Y ***λαλώ*** es *λέω*.",
+                 "También cambia cómo suena, *η προφορά*. *Και* suena «che» y se escribe ***τζαι***, y las letras dobles se oyen largas, como en italiano."],
                 "table": {"head": ["Chipre", "Griego de Atenas", "Castellano"], "rows": [
                     ["Ίντα κάμνεις;", "Τι κάνεις;", "¿Qué hacés?, ¿cómo estás?"],
                     ["Πού έν ο Γιώργος;", "Πού είναι ο Γιώργος;", "¿Dónde está Yorgos?"],
@@ -190,8 +192,7 @@ WEEK = {
                     ["Εγώ *τζαι* η Άννα πάμε στη Λεμεσό.", "Ana y yo vamos a Limasol. (και)"],
                     ["*Εν ξέρω*, ρώτα τον Νίκο.", "No sé, preguntale a Nikos. (Δεν ξέρω)"],
                 ],
-                "warn": "Estas formas no son errores: son otra variedad del griego, con siglos de historia. Pero son **para reconocer**: en un examen o en un mail escribís *τι, είναι, και, δεν*. Y no confundas el *έν* chipriota (es) con el *εν* culto de la semana 40 (*εν τω μεταξύ*), que es «en».",
-                "tip": "El chipriota conserva cosas que el griego de Atenas perdió: las consonantes dobles pronunciadas, como en el griego antiguo, y muchas ν finales (*να φάμεν*). Por eso a un ateniense le suena antiguo y rural a la vez. *το ιδίωμα* viene de *ίδιος*, «propio»: el habla propia de un lugar, como el «idioma» y el «idiotismo» del castellano.",
+                "warn": "No son errores: es otra manera de hablar griego, con siglos de historia. En un mail o en un examen, *τι*, *είναι*, *και*.",
                 "leer": True,
             },
             {

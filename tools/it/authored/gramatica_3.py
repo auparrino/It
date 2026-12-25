@@ -485,7 +485,7 @@ ch(50, T_CHE, "¿Cuál es solo de la charla?",
 # 11. Locuciones del estilo nominal (bloque nuevo en la 49)
 # ===========================================================================
 T_NOM = "stile nominale"
-NOM_P = "Reescribí en estilo nominal con la locución entre paréntesis."
+NOM_P = "Reescribí con la expresión entre paréntesis: en lugar del verbo va una cosa."
 NOM = ("El estilo nominal cambia una oración entera («después de que pasó el accidente») por "
        "preposición + sustantivo: *a seguito dell'incidente*.")
 
