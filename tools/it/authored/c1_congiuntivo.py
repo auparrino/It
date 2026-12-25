@@ -197,5 +197,5 @@ ITEMS = [
          prompt="Elegí la forma correcta.",
          stem="Verrò, a meno che non ___ troppo tardi.",
          options=["sia", "è", "sarà"], answer="sia",
-         note="El «non» de «a meno che non» es expletivo: no niega nada."),
+         note="El «non» de «a meno che non» no niega nada: va por costumbre."),
 ]

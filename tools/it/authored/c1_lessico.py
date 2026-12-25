@@ -486,7 +486,7 @@ ce(45, 9, "Se chiedi a un chirurgo di ___ come va col bisturi…", ["fama", "fam
 # ------------------------------------------------------------------ 46
 fp(46, 1, "gatto → ___ (diminutivo)", "gattino", "*-ino*: *gattino* (y no «gattetto»).")
 fp(46, 2, "porta → ___ (la porta grande di un palazzo)", "portone", "*-one* vuelve masculino al femenino: *il portone*.")
-fp(46, 3, "palla → ___ (la palla del calcio)", "pallone", "*Il pallone*: alterado lexicalizado.")
+fp(46, 3, "palla → ___ (la palla del calcio)", "pallone", "*Il pallone* viene de *palla*, pero ya es una palabra propia: la pelota de fútbol.")
 fp(46, 4, "giallo → ___ (un colore sporco, poco gradevole)", "giallastro", "*-astro* con colores = aproximado y poco agradable.", alt=["giallognolo", "gialliccio"])
 fp(46, 5, "dolce → ___ (un sapore dolce e sgradevole)", "dolciastro", "*Dolciastro* = empalagoso, dulzón.")
 fp(46, 6, "poeta → ___ (un cattivo poeta)", "poetastro", "*-astro* con personas = despectivo.")

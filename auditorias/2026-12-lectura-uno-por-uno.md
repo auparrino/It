@@ -10,7 +10,7 @@ Leídas todas: italiano 314, portugués 381, alemán 935, griego 1.099.
 
 | Idioma | Semanas leídas | Leídos | Total | Sin leer |
 |---|---|---|---|---|
-| Italiano | 10 a 20 | 1.812 | 6.184 | 1 a 9 (parte) y 21 a 52, más el examen |
+| Italiano | 10 a 20 | 1.807 | 6.184 | 1 a 9 (parte) y 21 a 52, más el examen |
 | Alemán | 1 a 13 | 969 | 3.838 | 14 a 52 |
 | Griego | 1 a 13 | 750 | 2.771 | 14 a 52 |
 | Portugués | ninguna | 0 | 3.809 | todas |

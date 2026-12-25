@@ -182,5 +182,5 @@ ITEMS = [
          stem="Che tempaccio!",
          options=["desprecio", "cariño", "tamaño grande"], answer="desprecio",
          note="Sufijos: -ino/-etto (cariño), -one (aumentativo), -accio "
-              "(peyorativo). Cap. 6 del Soluzioni."),
+              "(peyorativo)."),
 ]

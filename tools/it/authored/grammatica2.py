@@ -716,7 +716,7 @@ ITEMS += [
          note="Objeto directo, sin preposición: che."),
     dict(id="g2-sc-19-c", type="cloze", topic="scopri-app", level="B2", w=34, set="g2-sc-19",
          prompt="Aplicá la regla.", stem="La persona ___ ho telefonato non ha risposto.", answer="a cui", alt=["cui"],
-         note="Telefonare a → a cui (también «cui» solo, en el dativo)."),
+         note="Telefonare a → a cui. También se dice «cui» solo, sin la *a*."),
 
     # --- 20 si impersonale / passivante (semana 36) ---
     dict(id="g2-sc-20", type="scopri", topic="scopri", level="B2", w=36, prompt=_SP,
@@ -1486,7 +1486,7 @@ ITEMS += [
     dict(id="g2-cb-17", type="combina", topic="combina", level="B2", w=33, prompt=_CB,
          stem="Andiamo al mare. Piove. (a meno che)", answer="Andiamo al mare, a meno che non piova.",
          alt=["Andiamo al mare a meno che non piova.", "A meno che non piova, andiamo al mare."],
-         note="A meno che = a menos que; lleva un «non» expletivo y congiuntivo: a meno che non piova."),
+         note="A meno che = a menos que; lleva un «non» que no niega, y congiuntivo: a meno che non piova."),
     dict(id="g2-cb-18", type="combina", topic="combina", level="B2", w=33, prompt=_CB,
          stem="Parla. Sa tutto. (come se)", answer="Parla come se sapesse tutto.",
          alt=["Lui parla come se sapesse tutto.", "Parla come se sapesse tutto lui."],
