@@ -19,7 +19,7 @@ LESSONS = {
     "options": ["Muito prazer!", "Muita prazer!", "Muitos prazer!"],
     "why": "*Muito* sirve para «muy» y para «mucho», y *prazer* es masculino singular: *muito prazer*."}],
   "r": ("*Oi* es «hola». Casi siempre viene seguido de *tudo bem?*, ¿todo bien?, y se contesta "
-   "con las mismas palabras: *tudo bem*."),
+   "con las mismas palabras, *tudo bem*, o con *tudo ótimo*, todo bárbaro."),
   "p": [("Para decir tu nombre, *eu me chamo Ana* o *meu nome é Ana*. Cuando te presentan a "
     "alguien, *muito prazer*, mucho gusto."),
    "Según la hora, *bom dia*, *boa tarde* o *boa noite*. Para irte, *tchau*, que se dice «chau»."],
@@ -299,7 +299,7 @@ LESSONS = {
  {"h": "Animais, flores: plurales en -l, -r, -z",
   "r": ("Las palabras en *-l* pierden la *l* y ponen *-is*: *animal*, *animais*; *jornal*, "
    "*jornais* (diarios). Las que terminan en *-r* o en *-z* agregan *-es*, como en "
-   "castellano: *flor*, *flores*; *luz*, *luzes*."),
+   "castellano: *flor*, *flores*; *mar*, *mares*; *luz*, *luzes*."),
   "p": ["Con *-el* y *-ol* aparece una tilde: *papel*, *papéis*; *lençol*, *lençóis* (sábanas).",
    ("Las que terminan en *-s* cambian solo si la fuerza va al final: *mês*, *meses*. Si no, "
     "quedan igual: *o ônibus*, *os ônibus* (colectivos).")],
@@ -352,7 +352,7 @@ LESSONS = {
   "r": ("Varias palabras de todos los días tienen el género al revés que en castellano. La leche "
    "es *o leite*, el árbol es *a árvore*, el color es *a cor*."),
   "p": [("No hay una regla que lo avise. Son pocas y muy usadas, así que conviene aprenderlas de "
-    "memoria con el artículo.")],
+    "memoria con el artículo. Si no, son las que más puntos te hacen perder.")],
   "table": {"head": ["Portugués", "Español"],
    "rows": [["o leite, o sangue, o sal, o mel", "la leche, la sangre, la sal, la miel"],
     ["o nariz, o paradoxo", "la nariz, la paradoja"],
@@ -457,8 +457,8 @@ LESSONS = {
    ["Ela está *na* praia.", "Ella está en la playa."],
    ["*Nos* fins de semana tem feira.", "Los fines de semana hay feria."],
    ["Tem um bar *num* prédio antigo.", "Hay un bar en un edificio viejo."]],
-  "warn": ("*No* no es «no». *Estou no hotel* quiere decir que sí estás: «estoy en el hotel». Para "
-   "negar va *não*."),
+  "warn": ("*No* parece la negación y no lo es. *Estou no hotel* quiere decir que sí estás: «estoy "
+   "en el hotel». Para negar va *não*."),
   "more": [("*No* o *num*: *no hotel* es uno que ya se sabe cuál es, o el único (*no centro*); *num "
     "hotel* es uno cualquiera, o uno que se nombra por primera vez. Lo mismo que «en el» y "
     "«en un».")]},
@@ -527,7 +527,8 @@ LESSONS = {
    ["um passeio *à* praia", "un paseo a la playa (a + a = à)"],
    ["um passeio *pelo* calçadão", "un paseo por la rambla"],
    ["*pela* manhã", "por la mañana"]],
-  "warn": "*Por o* y *por a* no existen, ni al hablar ni al escribir.",
+  "warn": ("*Por o* y *por a* no existen, ni al hablar ni al escribir. Y la tilde de *à* va para el "
+   "otro lado que la de siempre, la de *já* (ya) o *lá* (allá)."),
   "more": [("El acento grave de *à* se llama *crase* y marca la fusión de la preposición *a* con el "
     "artículo *a*. Vas a verla a fondo en la semana 36; por ahora alcanza con *vou à praia*, "
     "*às duas* y *à noite*.")]},
@@ -955,7 +956,8 @@ LESSONS = {
     "why": "*Você* lleva la forma de *ele*, *pode*, sin el «ue» del castellano; *podes* es de *tu*."}],
   "r": ("Con *eu* hay que aprenderlos: *posso* (puedo), *quero* (quiero), *sei* (sé). Con *você*:"
    " *pode*, *quer*, *sabe*."),
-  "p": ["La vocal no se parte nunca. No busques un «ue» ni un «ie»: *posso*, *pode*; *quero*, *quer*."],
+  "p": [("La vocal no se parte nunca. No busques un «ue» ni un «ie»: *posso*, *pode*; *quero*, "
+    "*quer*. El resto de las personas es regular: *podemos*, *querem*.")],
   "table": {"head": ["", "poder", "querer", "saber"],
    "rows": [["eu", "posso", "quero", "sei"],
     ["tu", "podes", "queres", "sabes"],
@@ -1537,7 +1539,8 @@ LESSONS = {
   "r": ("*Por* y *para* se usan casi igual que en castellano. Cambia la forma, porque *por* se "
    "junta con el artículo: gracias por la ayuda es *obrigado **pela** ajuda*."),
   "p": [("Hay dos frases hechas que conviene aprender enteras: *por volta das oito*, a eso de las "
-    "ocho, y *pelo menos*, por lo menos.")],
+    "ocho, y *pelo menos*, por lo menos."),
+   "Con las personas, *para* funciona como en castellano: *para você*, para vos; *para mim*, para mí."],
   "table": {"head": ["Español", "Portugués"],
    "rows": [["gracias por la ayuda / por el regalo", "obrigado pela ajuda / pelo presente"],
     ["a eso de las ocho", "por volta das oito"],
@@ -1861,7 +1864,7 @@ LESSONS = {
    ["*Aí* começou a chover.", "Ahí empezó a llover."],
    ["*No fim*, voltamos de Uber.", "Al final, volvimos en Uber."]],
   "more": [("«Hace dos semanas» se dice *há duas semanas* o *faz duas semanas*, y las dos van bien: "
-    "*cheguei há duas semanas*.")]},
+    "*cheguei há duas semanas*; *faz três dias que voltei*, hace tres días que volví.")]},
 ]},
 
 12: {
@@ -1929,7 +1932,8 @@ LESSONS = {
    ["*Vem* cá!", "¡Vení para acá!"],
    ["*Fala* sério!", "¡No te puedo creer! / ¡Hablá en serio!"],
    ["*Senta* aí.", "Sentate ahí."],
-   ["*Me passa* o sal? *Me liga* amanhã.", "¿Me pasás la sal? Llamame mañana."]]},
+   ["*Me passa* o sal? *Me liga* amanhã.", "¿Me pasás la sal? Llamame mañana."]],
+  "tip": "Con un amigo, *fala*. Con un cliente o una persona mayor, *fale*."},
 
  {"h": "Não fale, não faça",
   "q": [{"prompt": "«¡No hagas eso!» (formal, escrito)",

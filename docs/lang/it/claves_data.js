@@ -178,7 +178,7 @@
     { id: "non-fumare", week: 12, b: { "12.3": "Non parlare! Decirle que no a un amigo" }, d: ["impneg"], pide: "¿Le pido que no lo haga, o cuento que otro no lo hace?",
       g: [["non parlare, non bere", "le pido que no lo haga", "=¡**no hables**!"], ["non parla, non beve", "cuento que no lo hace", "=él **no habla**"]],
       clave: "Es nuestro cartel de «**no fumar**», dicho a un amigo: *non fum**are**!* *Non fum**a*** es «no fuma», y no le prohíbe nada a nadie." },
-    { id: "parla-parli", week: 12, b: { "12.4": "Scusi, senta, prenda: pedirle algo a un desconocido" }, d: ["imptulei"], pide: "¿Se lo digo a un amigo, o de usted?",
+    { id: "parla-parli", week: 12, b: { "12.4": "Adelanto: scusi, senta, prenda, para un desconocido" }, d: ["imptulei"], pide: "¿Se lo digo a un amigo, o de usted?",
       g: [["prendi, vieni, parla!", "a un amigo", "=**vení**, **tomá**"], ["prenda, venga, parli!", "de usted", "=**venga**, **tome**"]],
       clave: "De usted suena a castellano: «**venga**», *venga*; «**diga**», *dica*. En los de *-are* se dan vuelta las vocales del presente: *parl**a**!* es «¡hablá!» y *parl**i**!*, «¡hable!»." },
     { id: "dammi", week: 12, b: { "12.5": "Dimmi, dammi, fammi" }, d: [],

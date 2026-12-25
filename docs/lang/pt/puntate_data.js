@@ -144,7 +144,7 @@
           "Início de março. Os soldados marcham desde cedo. O plano é descansar no caminho e atacar no outro dia. Mas o coronel reúne os oficiais e muda o plano: hoje eles almoçam em Canudos! Os soldados gritam, felizes, e jogam as mochilas no chão. Depois, dois tiros de canhão. São «dois cartões de visita» para o Conselheiro, brinca o coronel.\n\n" +
           "No alto do morro da Favela, todos param. Lá embaixo aparece Canudos: milhares de casas, uma igreja velha, uma igreja nova. Os canhões atacam. A poeira esconde tudo. Ninguém responde.\n\n" +
           "Então, embaixo da poeira, toca o sino.",
-        gloss: { luta: "pelea", vila: "pueblo chico", feridos: "heridos", soldados: "soldados", marcham: "marchan", coronel: "coronel", canhões: "cañones",
+        gloss: { "milhares": "miles", "mochilas": "mochilas", luta: "pelea", vila: "pueblo chico", feridos: "heridos", soldados: "soldados", marcham: "marchan", coronel: "coronel", canhões: "cañones",
                  canhão: "cañón", descansar: "descansar", caminho: "camino", atacar: "atacar", gritam: "gritan", jogam: "tiran", chão: "suelo",
                  tiros: "tiros", cartões: "tarjetas", brinca: "bromea", param: "paran", poeira: "polvo", esconde: "esconde", sino: "campana" },
         questions: [
@@ -172,7 +172,7 @@
           "A notícia chega ao Rio de Janeiro. Como explicar a derrota? Os jornais acusam os monarquistas: Canudos é um plano contra a República. Na rua do Ouvidor, muita gente invade os jornais monarquistas, joga livros e móveis na rua e queima tudo. De novo, uma fogueira.\n\n" +
           "Em São Paulo, um engenheiro de 31 anos também acredita no plano. Ele estuda um mapa e publica um artigo sobre a guerra. O nome dele é Euclides da Cunha.\n\n" +
           "Só há um problema: ele não conhece Canudos.",
-        gloss: { soldados: "soldados", becos: "callejones", estreitos: "angostos", esconde: "esconde", arma: "arma", canhões: "cañones", coronel: "coronel",
+        gloss: { "notícia": "noticia", "invade": "invade", soldados: "soldados", becos: "callejones", estreitos: "angostos", esconde: "esconde", arma: "arma", canhões: "cañones", coronel: "coronel",
                  desce: "baja", bala: "bala", garante: "asegura", madrugada: "madrugada", abandonam: "abandonan", graça: "(de graça) gratis", inimigo: "enemigo",
                  derrota: "derrota", acusam: "acusan", joga: "tira", móveis: "muebles", queima: "quema", fogueira: "fogata", acredita: "cree",
                  guerra: "guerra" },
@@ -259,7 +259,7 @@
           "Terça-feira, cinco de outubro, fim da tarde. Segundo Euclides, só ficam quatro: um velho, dois homens e uma criança. Na frente deles há cinco mil soldados. Canudos não se rende: acaba. O exército conta cinco mil e duzentas casas e queima tudo. Os mortos são milhares, dos dois lados. O número certo, ninguém sabe.\n\n" +
           "Nos textos para o jornal, Euclides repete que a República é imortal. Sobre o destino dos presos, não escreve uma palavra.\n\n" +
           "Mas ele não viaja sozinho. Com ele vai um menino de sete anos, de Canudos.",
-        gloss: { armas: "armas", promessa: "promesa", presos: "presos", febre: "fiebre", embora: "(vai embora) se va", segundo: "según", soldados: "soldados",
+        gloss: { "trezentas": "trescientas", "repete": "repite", armas: "armas", promessa: "promesa", presos: "presos", febre: "fiebre", embora: "(vai embora) se va", segundo: "según", soldados: "soldados",
                  rende: "(não se rende) no se rinde", acaba: "se termina", exército: "ejército", queima: "quema", mortos: "muertos", milhares: "miles", imortal: "inmortal",
                  palavra: "palabra", sozinho: "solo" },
         questions: [

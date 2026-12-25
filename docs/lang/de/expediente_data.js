@@ -360,7 +360,7 @@
           why: "*erst um elf* es «recién a las once», más tarde de lo esperado. «Primero» sería *zuerst* o *als Erster*." },
         { tipo: "Carta de la madre de Willi a una amiga, miércoles 14",
           text: "Liebe Grete, wir heizen jetzt mit Geld, denn Kohle ist teurer. Lach nicht! Willi verdient wenig, aber er denkt immer an seine Mutter. Er weiß, dass ich am Samstag aufs Land fahre, um Kartoffeln zu holen, und dass unser alter Korb kaputt ist. Ich freue mich so über den Korb! Er ist groß und stabil. Das Geld ist morgen nur noch Papier, aber ein Korb bleibt ein Korb. Deine Frieda",
-          gloss: { "heizen": "calentamos la casa", "Kohle": "carbón", "Lach nicht": "no te rías", "aufs Land": "al campo", "holen": "buscar, traer", "Kartoffeln": "papas", "Korb": "canasto", "kaputt": "roto", "stabil": "firme, resistente" },
+          gloss: { "Frieda": "Frieda (nombre de mujer)", "heizen": "calentamos la casa", "Kohle": "carbón", "Lach nicht": "no te rías", "aufs Land": "al campo", "holen": "buscar, traer", "Kartoffeln": "papas", "Korb": "canasto", "kaputt": "roto", "stabil": "firme, resistente" },
           q: "Cuando escribe la carta, ¿la madre ya tiene el canasto?",
           o: ["No, lo está esperando", "Sí, ya se lo dio Willi"], a: 1,
           nota: ["El miércoles, la madre de Willi todavía esperaba su canasto", "El miércoles, la madre de Willi ya tenía su canasto"],

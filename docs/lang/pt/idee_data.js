@@ -208,7 +208,7 @@
         "Como ele ensina? Não começa com frases de livros para crianças. Começa com uma conversa: O que vocês fazem? Onde moram? O que é um salário justo? Depois, com palavras da vida dos alunos, como «tijolo», o grupo descobre as sílabas e forma palavras novas.\n\n" +
         "Para Freire, ler não é só juntar letras. Quem lê a palavra também está lendo o mundo. E quem lê o mundo vai querer mudar o mundo.\n\n" +
         "Em quarenta horas, os alunos estão lendo e escrevendo. O governo vai levar o método para todo o país. Mas em 1964 chega um golpe militar, e Freire vai para a prisão e depois para o exílio. No Chile, ele escreve a «Pedagogia do Oprimido», hoje um clássico da educação no mundo inteiro.",
-      gloss: { sertão: "sertón (interior seco del nordeste)", trabalhadores: "trabajadores", aprendendo: "aprendiendo",
+      gloss: { "letras": "letras", "palavra": "palabra", sertão: "sertón (interior seco del nordeste)", trabalhadores: "trabajadores", aprendendo: "aprendiendo",
                ensina: "enseña", começa: "empieza", crianças: "niños", moram: "viven", salário: "salario",
                tijolo: "ladrillo", descobre: "descubre", sílabas: "sílabas", juntar: "juntar", lendo: "leyendo",
                mudar: "cambiar", escrevendo: "escribiendo", levar: "llevar", golpe: "golpe", prisão: "prisión",
@@ -256,7 +256,7 @@
       text: "Em 1808 a cidade do Rio de Janeiro recebe uma visita que ninguém espera: o príncipe regente de Portugal (o futuro rei Dom João), sua família e toda a sua corte. Eles fogem de Napoleão, que invade o seu país.\n\n" +
         "Este fato muda a história do Brasil. Naquele tempo o Brasil é uma colônia e não pode ter fábricas, jornais nem universidades. Agora o príncipe mora aqui, e esta cidade é a capital do império português. Dom João abre os portos aos navios de outros países, cria um banco, uma biblioteca e um jardim botânico.\n\n" +
         "Muitos brasileiros pensam: «Esta terra é nossa. Por que as decisões vêm de Lisboa?» Em 1821 o rei volta para Portugal, mas seu filho Pedro fica. Um ano depois, o Brasil é um país independente, e aquele filho é o seu primeiro imperador.",
-      gloss: { ninguém: "nadie", rei: "rey", príncipe: "príncipe", regente: "regente (gobierna en nombre de su madre, la reina)", corte: "corte (la gente que vive con el rey)", fogem: "huyen", fato: "hecho",
+      gloss: { "colônia": "colonia", "império": "imperio", "invade": "invade", ninguém: "nadie", rei: "rey", príncipe: "príncipe", regente: "regente (gobierna en nombre de su madre, la reina)", corte: "corte (la gente que vive con el rey)", fogem: "huyen", fato: "hecho",
                jornais: "diarios", portos: "puertos", navios: "barcos", cria: "crea", terra: "tierra", fica: "se queda",
                muda: "cambia", mora: "vive", vêm: "vienen", imperador: "emperador", fábricas: "fábricas", espera: "espera" },
       questions: [

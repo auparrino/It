@@ -161,8 +161,8 @@ LESSONS = {
   "warn": ("*È* con tilde es «es»; *e* sin tilde es «y». Y la *h* de *ho, hai, ha, hanno* no suena: "
    "*ho* se lee «o»."),
   "tip": ("Lo que en castellano «tenés», en italiano también: *ho fame* (tengo hambre), *ho sete* "
-   "(sed), *ho freddo* (frío), *ho sonno* (sueño), *ho paura* (miedo). Suma una más: «estoy "
-   "apurado» es *ho fretta*, tengo apuro."),
+   "(sed), *ho freddo* (frío), *ho sonno* (sueño), *ho paura* (miedo), *ho ragione* (tengo "
+   "razón). Suma una más: «estoy apurado» es *ho fretta*, tengo apuro."),
   "more": [("*Sono* sirve para «yo soy» y para «ellos son». Por el resto de la frase se sabe cuál es:"
     " *sono Marco*, *sono i miei amici* (son mis amigos)."),
    "Si hay dos personas, sumalas: *tu e Paola* es *voi*, ustedes, y *io e Marco* es *noi*, nosotros."]},
@@ -2414,7 +2414,7 @@ LESSONS = {
   "tip": ("La palabrita puede ir pegada o adelante, y las dos están bien: *non toccarlo!* y *non lo"
    " toccare!*, ¡no lo toques!")},
 
- {"h": "Scusi, senta, prenda: pedirle algo a un desconocido",
+ {"h": "Adelanto: scusi, senta, prenda, para un desconocido",
   "qq": [{"prompt": "Imperativo de Lei",
     "stem": "___ più piano, per favore! (parlare)",
     "answer": "Parli",

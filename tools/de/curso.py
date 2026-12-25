@@ -1740,6 +1740,7 @@ WEEKS.append({
             {
                 "h": "Los días de la semana",
                 "r": "«El lunes», cuando decís cuándo pasa algo, es *am Montag*: *ich arbeite am Montag*, trabajo el lunes. Igual con todos los días y con *am Wochenende*, el fin de semana.",
+                "tip": "En el norte, al sábado también le dicen *Sonnabend*, la víspera del domingo: *Samstag* y *Sonnabend* son el mismo día.",
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["der Montag", "lunes"],
                     ["der Dienstag", "martes"],

@@ -1,8 +1,8 @@
 # Casos que test_coherencia.js marca y no son contradicciones: leídos uno por uno.
 # id que la da por mala o que la rechaza | la oración | por qué no se contradicen
-s8 b5 «Pedir con cortesía: mi scusi, per caso, un attimo» | Dov'è la stazione? | la consigna es la calle y una desconocida: ahí hace falta el trato de usted
-s11 b2 «Con essere, el participio concuerda» | Sono andato a Roma. | habla Ana, una mujer: andata; «Sono andato» lo dice un hombre
-s12 b4 «Adelanto: el formal es un congiuntivo» | Parla più piano, per favore! | la consigna pide el imperativo de Lei; parla es la orden a un amigo
+s8 b5 «Pedir bien: mi scusi, scusa, per favore» | Dov'è la stazione? | la consigna es la calle y una desconocida: ahí hace falta el trato de usted
+s11 b2 «Marco è andato, Anna è andata» | Sono andato a Roma. | habla Ana, una mujer: andata; «Sono andato» lo dice un hombre
+s12 b4 «Adelanto: scusi, senta, prenda, para un desconocido» | Parla più piano, per favore! | la consigna pide el imperativo de Lei; parla es la orden a un amigo
 s20 b2 «Raíces irregulares» | Andremo al mare. | la consigna dice «iríamos», condizionale; andremo es «vamos a ir»
 a2-pr-01 | Dante ha scritto la Divina Commedia. | la consigna pide el passato remoto; en la semana 11 el remoto no se vio y el passato prossimo está bien dicho
 c1-ipot-04 | Se fossi ricco, comprerei una casa al mare. | la consigna pide cuál es la INCORRECTA: la buena y la mala están dadas vuelta a propósito

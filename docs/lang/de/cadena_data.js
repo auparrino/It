@@ -36,7 +36,7 @@
 
     { id: "cd-06", week: 19, t: "ein guter Freund", es: "un buen amigo", f: ["ein guter Freund", "einen guten Freund", "einem guten Freund"],
       text: "Ich habe viele Kollegen, aber nur *einen guten Freund*. Wenn du *einen guten Freund* hast, brauchst du keinen Arzt. Natürlich sagt dir *ein guter Freund* auch, dass du nicht recht hast. Und mit *einem guten Freund* musst du nicht immer sprechen: Ihr könnt auch ruhig sein. Das habe ich gestern *einem guten Freund* erklärt, zwei Stunden lang. Er hat gesagt: «Jetzt möchte *ein guter Freund* bitte ruhig sein.»",
-      gloss: { "Natürlich": "por supuesto" },
+      gloss: { "erklärt": "explica", "Natürlich": "por supuesto" },
       why: ["lo que tengo: objeto", "lo que tenés: objeto", "el que te lo dice: sujeto", "*mit* pide dativo", "a quién se lo expliqué: dativo", "el que quiere: sujeto"] },
 
     { id: "cd-07", week: 20, t: "dieser Brief", es: "esta carta", f: ["dieser Brief", "diesen Brief", "diesem Brief"],
