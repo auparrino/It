@@ -31,7 +31,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Τον, την, το: «lo» y «la»",
-                "r": "En castellano decís «lo veo», «la conozco»: una palabrita delante del verbo, en lugar del nombre. El griego hace lo mismo, y la palabrita ya la sabés: es **igual al artículo en acusativo**. *Βλέπω τον Νίκο* → *Τον βλέπω*. *Ξέρω τη Μαρία* → *Την ξέρω*. *Έχω το κλειδί* → *Το έχω*.",
+                "r": "«Lo conozco» es *τον ξέρω*, y «la conozco», *την ξέρω*. La palabrita va delante del verbo, como en castellano, y es igual al artículo: *βλέπω **τον** Νίκο*, ***τον** βλέπω*.",
+                "p": ["Si es una cosa, mandá la palabra griega. La llave es *το κλειδί*, así que «la tengo» es ***το** έχω*. El bolso es *η τσάντα*, y «lo tengo» es ***την** έχω*."],
                 "table": {"head": ["Con el nombre", "Con el pronombre", "En castellano"], "rows": [
                     ["Βλέπω τον Νίκο.", "Τον βλέπω.", "Lo veo."],
                     ["Ξέρω τη Μαρία.", "Την ξέρω.", "La conozco."],
@@ -45,8 +46,8 @@ WEEK = {
                     ["Πού είναι το κινητό μου; – *Το* έχω εγώ.", "¿Dónde está mi celular? – Lo tengo yo."],
                     ["Ωραίο το πορτοφόλι! Πού *το* αγόρασες;", "¡Linda la billetera! ¿Dónde la compraste?"],
                 ],
-                "warn": "El género es el de la palabra **griega**, no el de la castellana. «La llave» es *το κλειδί* y «la billetera» es *το πορτοφόλι*, neutros: *το έχασα* (la perdí). Y «el bolso» es *η τσάντα*: *την έχασα*.",
-                "tip": "Estos pronombres no llevan acento y se dicen pegados al verbo, como si fueran una sola palabra con él. La pregunta de la semana: *Τον ξέρεις;* (¿lo conocés?).",
+                "warn": "«La billetera» es *το πορτοφόλι*: «la perdí» es ***το** έχασα*, aunque en castellano sea femenina.",
+                "tip": "La pregunta de la semana: *τον ξέρεις;*, ¿lo conocés?",
                 "more": ["*την* pierde la *ν* delante de las mismas consonantes que el artículo: *τη βλέπω*, *τη θέλω*. Si escribís *την*, también está bien. *τον* la lleva siempre."],
                 "q": [
                     q("¿Qué significa *Την ξέρω*?", "La conozco.", ["La conozco.", "Lo conozco.", "Me conoce."],
@@ -59,7 +60,8 @@ WEEK = {
             },
             {
                 "h": "La serie completa: με, σε, μας, σας, τους, τις, τα",
-                "r": "En plural pasa lo mismo: *τους* (los), *τις* (las), *τα* (los, las de un neutro). Y para «me», «te», «nos»: *με, σε, μας*. Para «a ustedes» (o «a usted», de respeto), *σας*. Dos ya los usabas sin saberlo: en *με λένε Νίκο* y *σε λένε Άννα*, *με* y *σε* son estos pronombres: «me llaman», «te llaman».",
+                "r": "«Me» es *με*, «te» es *σε*, «nos» es *μας*, y «los» o «las», *τους*, *τις* o *τα*. Dos ya los usabas: ***με** λένε Νίκο* es «me llaman Nikos».",
+                "p": ["*Σας* es «los» cuando hablás con varios, y también «lo» o «la» de usted."],
                 "table": {"head": ["Pronombre", "Castellano", "Ejemplo", "Traducción"], "rows": [
                     ["με", "me", "Με ξέρει.", "Me conoce."],
                     ["σε", "te", "Σε βλέπω.", "Te veo."],
@@ -79,8 +81,8 @@ WEEK = {
                     ["Οι φίλες μου έρχονται σήμερα. *Τις* περιμένω.", "Mis amigas vienen hoy. Las espero."],
                     ["Πού είναι τα γυαλιά μου; Δεν *τα* βρίσκω.", "¿Dónde están mis anteojos? No los encuentro."],
                 ],
-                "warn": "*τα παιδιά*, *τα κλειδιά* y *τα γυαλιά* son neutros: el pronombre es *τα*, no *τους*. Y *μας, σας, τους* son las mismas palabras que los posesivos, pero cambian de lugar: detrás del nombre son «nuestro, su» (*ο φίλος μας*) y delante del verbo, «nos, los» (*μας ξέρει*).",
-                "tip": "No hay que aprender diez palabras: son *με, σε, μας, σας* más el artículo en acusativo, que usás desde la semana 5.",
+                "warn": "*Μας* detrás de una cosa es «nuestro», *ο φίλος **μας***. Delante del verbo es «nos», ***μας** ξέρει*.",
+                "tip": "Con *τα παιδιά* o *τα κλειδιά*, «los» y «las» es siempre *τα*.",
                 "q": [
                     q("¿Qué significa *Μας περιμένουν*?", "Nos esperan.", ["Nos esperan.", "Los esperamos.", "Me esperan."],
                       why="*Μας* es «nos» y *-ουν*, «ellos»: ellos nos esperan."),
@@ -92,7 +94,7 @@ WEEK = {
             },
             {
                 "h": "Dónde va: con δεν, θα y να",
-                "r": "El pronombre va **justo delante del verbo**, y nada se mete entre los dos. Las palabritas *δεν*, *θα* y *να* quedan antes: *δεν τον ξέρω*, *θα το πάρω*, *θέλω να το δω*. Si hay dos, primero *δεν* y después *θα*: *δεν θα το πάρω*. En el pasado es igual: *το βρήκα*, *δεν το βρήκα*.",
+                "r": "La palabrita va pegada delante del verbo, y nada se mete en el medio. *Δεν*, *θα* y *να* van antes: *δεν **τον** ξέρω*, *θα **το** πάρω*, *θέλω να **το** δω*.",
                 "table": {"head": ["Castellano", "Griego", "El orden"], "rows": [
                     ["Lo conozco.", "Τον ξέρω.", "pronombre + verbo"],
                     ["No lo conozco.", "Δεν τον ξέρω.", "δεν + pronombre + verbo"],
@@ -108,8 +110,7 @@ WEEK = {
                     ["Το βιβλίο είναι ωραίο. Θέλω *να το* διαβάσω.", "El libro es lindo. Quiero leerlo."],
                     ["Τα εισιτήρια; *Δεν τα* αγόρασα ακόμα.", "¿Los pasajes? Todavía no los compré."],
                 ],
-                "warn": "El castellano dice «quiero verlo» o «lo quiero ver». El griego no hace ninguna de las dos cosas: no pega el pronombre detrás (*θέλω να δω το* está mal) ni lo sube al primer verbo (*το θέλω να δω* está mal). Va entre *να* y su verbo: *θέλω να το δω*.",
-                "tip": "Pensá en *να το δω* como un bloque que no se abre. Lo mismo *θα το δω* y *δεν το είδα*.",
+                "warn": "Nosotros decimos «quiero ver**lo**» o «**lo** quiero ver». En griego, ninguna de las dos: *θέλω να **το** δω*.",
                 "more": [
                     "Cuando ponés el nombre adelante para hablar de él, el pronombre lo repite, igual que en castellano: *Τον Νίκο τον ξέρω* (a Nikos lo conozco), *Τα κλειδιά τα έχω εγώ* (las llaves las tengo yo). Sin pronombre lo remarcás, como en la semana 5: *Τον Γιώργο ξέρει η Άννα* (a Yorgos, y no a otro).",
                     "Con las órdenes («¡tomalo!») el pronombre va detrás del verbo. Se ve en la semana 17.",
@@ -125,7 +126,7 @@ WEEK = {
             },
             {
                 "h": "Εμένα, εσένα: para resaltar",
-                "r": "Los pronombres débiles no se pueden decir solos ni con fuerza. Para resaltar o contrastar («a mí», «a vos») hay formas fuertes: *εμένα* y *εσένα*. Muchas veces van junto con la débil, igual que en castellano «a mí me…»: *Εμένα με ξέρει* (a mí me conoce). Por ahora alcanza con reconocerlas.",
+                "r": "Para decir «a mí» o «a vos» con fuerza, *εμένα* y *εσένα*: ***εμένα** με ξέρει*, a mí me conoce. Van junto con la palabrita corta, como en castellano.",
                 "table": {"head": ["Débil", "Fuerte", "Ejemplo", "Traducción"], "rows": [
                     ["με", "εμένα", "Εμένα με λένε Νίκο.", "A mí me dicen Nikos (yo me llamo Nikos)."],
                     ["σε", "εσένα", "Εσένα πώς σε λένε;", "¿Y vos cómo te llamás?"],
@@ -138,8 +139,8 @@ WEEK = {
                     ["*Εμένα* δεν με ρώτησε.", "A mí no me preguntó."],
                     ["Θέλεις καφέ; – Ναι! *Εμένα* μου αρέσει πολύ.", "¿Querés café? – ¡Sí! A mí me gusta mucho."],
                 ],
-                "warn": "*εγώ* es el que hace la acción y *εμένα*, el que la recibe: como «yo» y «a mí». Con *με λένε* va *εμένα*: *Εμένα με λένε Νίκο*. Decir *Εγώ με λένε* es el mismo error que «yo me dicen».",
-                "tip": "*εμένα* y *εσένα* sí se pueden decir solas, como respuesta: *Εσένα;* (¿y a vos?) – *Εμένα;* (¿a mí?).",
+                "warn": "*Εγώ* es el que hace algo, y *εμένα*, al que le pasa. «Yo me llamo», con fuerza, es ***εμένα** με λένε Νίκο*.",
+                "tip": "También sirven solas, para contestar: *Εμένα;*, ¿a mí?",
                 "q": [
                     q("¿Qué significa *Εσένα σε ξέρει*?", "A vos te conoce.", ["A vos te conoce.", "Vos lo conocés.", "A mí me conoce."],
                       why="*σε* es «te», y *εσένα* lo repite para remarcar: el que conoce es otro."),
@@ -149,7 +150,8 @@ WEEK = {
             },
             {
                 "h": "Αυτός ο άνθρωπος, εκείνη η τσάντα",
-                "r": "«Este» es *αυτός, αυτή, αυτό* y «aquel», *εκείνος, εκείνη, εκείνο* (cambian como *καλός, καλή, καλό*). El castellano dice «este hombre», sin artículo. El griego **deja el artículo**: *αυτός ο άνθρωπος*, palabra por palabra «este el hombre». En acusativo cambian los dos: *Ξέρω αυτόν τον άνθρωπο*.",
+                "r": "«Este hombre» es *αυτός **ο** άνθρωπος*, y «aquella casa», *εκείνο **το** σπίτι*. El griego deja el artículo en el medio, como si dijera «este el hombre».",
+                "p": ["Cambian igual que *καλός, καλή, καλό*. Si es al que ves o buscás, cambian los dos: *ξέρω **αυτόν τον** άνθρωπο*."],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["este (sujeto)", "αυτός ο άνθρωπος", "αυτή η τσάντα", "αυτό το πράγμα"],
                     ["este (acusativo)", "αυτόν τον άνθρωπο", "αυτή την τσάντα", "αυτό το πράγμα"],
@@ -163,8 +165,8 @@ WEEK = {
                     ["Θέλω *αυτή την* τσάντα, όχι *εκείνη*.", "Quiero esta cartera, no aquella."],
                     ["Ξέρεις *εκείνον τον* άντρα;", "¿Conocés a aquel hombre?"],
                 ],
-                "warn": "El error del hispanohablante es comerse el artículo: *αυτός άνθρωπος* no se dice. Van las dos palabras: *αυτός ο άνθρωπος*. Solos, sin nombre detrás, no llevan artículo: *Τι είναι αυτό;*",
-                "tip": "*εκείνος* sale de *εκεί* (allá): es el que está allá. Y de *άνθρωπος* vienen «antropología» y «filántropo», el amigo (*φίλος*) de la gente.",
+                "warn": "*Αυτός άνθρωπος*, sin el artículo, no se dice. Solo, sin cosa detrás, sí va pelado: *τι είναι **αυτό**;*",
+                "tip": "*Εκείνος* sale de *εκεί*, allá: es el que está allá.",
                 "more": [
                     "En plural es igual: *αυτοί οι φίλοι*, *εκείνες οι τσάντες*, *αυτά τα κλειδιά*.",
                     "*αυτή την τσάντα* se escribe también *αυτήν την τσάντα*: valen las dos.",
@@ -180,7 +182,9 @@ WEEK = {
             },
             {
                 "h": "Ocho aoristos de memoria: βγήκα, μπήκα…",
-                "r": "Ocho verbos muy usados tienen un aoristo que no se arma con la regla. Los cuatro de movimiento terminan en *-ηκα*: *βγαίνω* → *βγήκα* (salí), *μπαίνω* → *μπήκα* (entré), *ανεβαίνω* → *ανέβηκα* (subí), *κατεβαίνω* → *κατέβηκα* (bajé). Los otros pierden el *-αίν-* del presente: *μαθαίνω* → *έμαθα*, *καταλαβαίνω* → *κατάλαβα*; y *βάζω* → *έβαλα*, *βρίσκω* → *βρήκα*. Las terminaciones son las de siempre.",
+                "r": "Cuatro verbos de moverse terminan igual: *βγήκα*, salí; *μπήκα*, entré; *ανέβηκα*, subí; *κατέβηκα*, bajé. Aprendelos de a dos, con su contrario.",
+                "p": ["Otros tres pierden un pedacito del presente: *μαθαίνω*, *έμαθα*; *καταλαβαίνω*, *κατάλαβα*; *πηγαίνω*, *πήγα*.",
+                 "Se entra y se sube con *σε*, *μπαίνω **στο** σπίτι*. Se sale y se baja con *από*, *βγαίνω **από το** σπίτι*. Con *θα* y *να* van cortos: *θέλω να **μπω***."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["βγαίνω", "βγήκα", "βγήκαμε", "να βγω", "salí"],
                     ["μπαίνω", "μπήκα", "μπήκαμε", "να μπω", "entré"],
@@ -198,8 +202,7 @@ WEEK = {
                     ["Πού *έβαλες* τα κλειδιά;", "¿Dónde pusiste las llaves?"],
                     ["Συγγνώμη, δεν *κατάλαβα*. Θέλω να *καταλάβω*!", "Perdón, no entendí. ¡Quiero entender!"],
                 ],
-                "warn": "*βγήκα* (salí) y *βρήκα* (encontré) se distinguen por una letra, γ o ρ. Y ojo con «salir»: *βγαίνω* es salir de un lugar o salir a pasear (*βγαίνω από το σπίτι*, *βγαίνω με φίλους*); *φεύγω* es irse (*φεύγω για την Κρήτη*).",
-                "tip": "Los temas cortos *βγω, μπω, βρω* van como *δω* y *πω*: *βγω, βγεις, βγει, βγούμε, βγείτε, βγουν*. Y fijate en las preposiciones: se entra y se sube *σε* (*μπαίνω στο σπίτι*, *ανεβαίνω στο λεωφορείο*); se sale y se baja *από* (*βγαίνω από το σπίτι*, *κατεβαίνω από το λεωφορείο*).",
+                "warn": "*Βγήκα* es «salí», y *βρήκα*, «encontré». Cambia una letra.",
                 "more": [
                     "*ανεβαίνω* y *κατεβαίνω* son el mismo verbo con dos comienzos: *ανα-* (arriba) y *κατα-* (abajo). El castellano los tiene en «ánodo» y «cátodo», el camino de subida y el de bajada; y el verbo de base, que es «andar», está en «acróbata», el que anda en puntas de pie.",
                     "*έμαθα* es «aprendí» y también «me enteré»: *Το έμαθες;* (¿te enteraste?).",
@@ -215,7 +218,8 @@ WEEK = {
             },
             {
                 "h": "Buscar, perder, encontrar",
-                "r": "Los otros seis verbos de la semana son regulares. Fijate en el tema: *ψάχνω* → *έψαξα* (busqué), *κοιτάζω* → *κοίταξα* (miré), *γνωρίζω* → *γνώρισα* (conocí), *αφήνω* → *άφησα* (dejé), *κρατάω* → *κράτησα* (sostuve) y *ξεχνάω* → *ξέχασα* (me olvidé), con *-ασα* y no *-ησα*. Con los pronombres ya podés contar una búsqueda entera: *Το έψαξα παντού. Δεν το βρήκα.*",
+                "r": "Con estos verbos contás una búsqueda entera: *το **έχασα***, lo perdí; *το **έψαξα***, lo busqué; *το **βρήκα***, lo encontré. Y *ξέχασα*, me olvidé.",
+                "p": ["Buscar a alguien y olvidarse de algo van directo, sin «a» ni «de»: *ψάχνω **τον** Νίκο*, *ξέχασα **τα** κλειδιά*."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Con να / θα", "Castellano"], "rows": [
                     ["ψάχνω", "έψαξα", "να ψάξω", "buscar"],
                     ["κοιτάζω", "κοίταξα", "να κοιτάξω", "mirar"],
@@ -231,8 +235,7 @@ WEEK = {
                     ["Τη Μαρία τη *γνώρισα* πέρσι σε ένα πάρτι.", "A María la conocí el año pasado en una fiesta."],
                     ["Τι *κρατάς*; – Τα κλειδιά σου.", "¿Qué tenés en la mano? – Tus llaves."],
                 ],
-                "warn": "«Buscar a alguien» y «olvidarse de algo» no llevan preposición en griego: *ψάχνω τον Νίκο*, *ξέχασα τα κλειδιά*. Y hay dos «conocer»: *τον ξέρω* es «lo conozco» (ya sé quién es); *τον γνώρισα* es «lo conocí» (ese día lo vi por primera vez).",
-                "tip": "De la raíz de *γνωρίζω* vienen «diagnóstico» y «agnóstico»; de *κόσμος*, «cosmos» y «cosmopolita»; de *αρχή* (principio), «arcaico» y «arqueología»; de *πρώτος*, «protagonista»; de *αριθμός*, «aritmética». Y *φιλόσοφος* es *φίλος* + *σοφός*: el amigo de la sabiduría.",
+                "warn": "Hay dos «conocer». *Τον **ξέρω*** es «lo conozco», ya sé quién es. *Τον **γνώρισα*** es «lo conocí», ese día lo vi por primera vez.",
                 "more": [
                     "*ο κόσμος* es «el mundo» y también «la gente»: *Στην αγορά έχει πολύ κόσμο* (en el mercado hay mucha gente).",
                     "*ξεχνάω να* + tema es «olvidarse de» hacer algo: *Ξέχασα να πάρω ψωμί* (me olvidé de comprar pan).",

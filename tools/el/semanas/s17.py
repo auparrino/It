@@ -31,7 +31,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Γράψε: el imperativo para «vos»",
-                "r": "Mirá estos pares: *θα γράψω* → *γράψε!* (¡escribí!), *θα διαβάσω* → *διάβασε!* (¡leé!), *θα ανοίξω* → *άνοιξε!* (¡abrí!). Para pedirle a alguien que haga algo **una vez**, tomás el tema de *θα* y le ponés una **-ε**. El acento sube a la antepenúltima sílaba si la palabra tiene tres o más (*διάβασε, αγόρασε*); si tiene dos, queda en la primera (*γράψε, κόψε*). No lleva aumento.",
+                "r": "Para pedirle algo a alguien, tomá la forma de *θα* y cambiá el final por *-ε*: *θα γράψω*, ***γράψε!***, ¡escribí!; *θα ανοίξω*, ***άνοιξε!***, ¡abrí!",
+                "p": ["La fuerza se va lo más atrás que puede: *θα δια**βά**σω*, ***διά**βασε!*"],
                 "table": {"head": ["Presente", "Con θα", "Imperativo (εσύ)", "Castellano"], "rows": [
                     ["γράφω", "θα γράψω", "γράψε", "escribí"],
                     ["κόβω", "θα κόψω", "κόψε", "cortá"],
@@ -50,8 +51,8 @@ WEEK = {
                     ["*Κόψε* το ψωμί με το μαχαίρι.", "Cortá el pan con el cuchillo."],
                     ["*Δοκίμασε* τη σαλάτα.", "Probá la ensalada."],
                 ],
-                "warn": "*γράψε* no lleva la έ- del pasado: *έγραψε* es «escribió» y *γράψε* es «¡escribí!». En muchos verbos largos las dos formas se escriben igual: *αγόρασε* es «compró» y también «¡comprá!». Lo aclara la situación: si te están hablando a vos, es una orden.",
-                "tip": "El castellano rioplatense te ayuda: «escribí», «cortá», «probá» son una sola palabra corta, igual que *γράψε, κόψε, δοκίμασε*. Y *κόβω* viene del antiguo *κόπτω*: de ahí «síncopa» y «apócope», palabras «cortadas».",
+                "warn": "*Έγραψε*, con *έ-*, es «escribió». *Γράψε* es la orden. En los verbos largos las dos se escriben igual, y lo aclara la situación.",
+                "tip": "Se parece al nuestro: «escribí», «cortá», «probá», una sola palabra corta.",
                 "q": [
                     q("¿Cuál es el imperativo de *διαβάζω* (vos, una vez)?", "διάβασε", ["διάβασε", "διάβασα", "διαβάσεις"],
                       why="Es el tema de *θα*, *διαβάσ-*, con *-ε* y el acento bien atrás: *διάβασε*."),
@@ -63,7 +64,7 @@ WEEK = {
             },
             {
                 "h": "Γράψτε: «ustedes» y «usted»",
-                "r": "Para hablarle a varias personas, o a una de usted, el mismo tema lleva **-τε**: *γράψτε, διαβάστε, ανοίξτε*. El acento va en la sílaba de antes de -τε. Si el tema no termina en σ, ψ o ξ, muchas veces la terminación es **-ετε**: *περιμένετε, μείνετε, φύγετε*.",
+                "r": "Para varios, o para alguien de usted, lo mismo con *-τε*: ***γράψτε***, ***διαβάστε***, ***ανοίξτε***. Algunos llevan *-ετε*: ***περιμένετε***, esperen; ***φύγετε***, váyanse.",
                 "table": {"head": ["Con θα", "εσύ", "εσείς", "Castellano"], "rows": [
                     ["θα γράψω", "γράψε", "γράψτε", "escriban; escriba"],
                     ["θα διαβάσω", "διάβασε", "διαβάστε", "lean; lea"],
@@ -80,8 +81,8 @@ WEEK = {
                     ["*Κόψτε* τις ντομάτες και *προσθέστε* αλάτι.", "Corten los tomates y agreguen sal."],
                     ["*Γράψτε* τον αριθμό σας εδώ.", "Escriba su número acá."],
                 ],
-                "warn": "El acento cambia de lugar entre las dos formas: *διάβασε*, pero *διαβάστε*; *άνοιξε*, pero *ανοίξτε*. Y ojo con *περιμένετε*: es igual al presente («ustedes esperan»). Otra vez, lo aclara la situación.",
-                "tip": "En griego una orden a secas no suena mal educada, pero con *παρακαλώ* queda mejor: *Περιμένετε, παρακαλώ*. Muchas recetas escritas y muchos carteles usan esta forma, la de *εσείς*.",
+                "warn": "La fuerza se corre: ***διά**βασε* a uno, *δια**βάσ**τε* a varios.",
+                "tip": "Con *παρακαλώ* queda más amable: *περιμένετε, παρακαλώ*.",
                 "q": [
                     q("«Abran» es…", "ανοίξτε", ["ανοίξτε", "άνοιξε", "ανοίξουν"],
                       why="«Ustedes» es *-τε*: *ανοίξτε*; *άνοιξε* es para uno solo, de vos."),
@@ -93,7 +94,8 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: έλα, πάρε, πες…",
-                "r": "Los verbos de todos los días tienen un imperativo corto que hay que saber de memoria. Casi todos se parecen al tema que ya conocés: *να πω* → *πες*, *να δω* → *δες*, *να πιω* → *πιες*, *να βγω* → *βγες*, *να μπω* → *μπες*. Los raros son tres: *έλα* (de *έρχομαι*), *κάτσε* (de *κάθομαι*) y *πήγαινε* (de *πάω*).",
+                "r": "Los de todos los días son cortos y se saben de memoria: ***πες***, decí; ***δες***, mirá; ***πάρε***, tomá; ***μπες***, entrá; ***βγες***, salí.",
+                "p": ["Tres no se parecen a su verbo: ***έλα***, vení; ***κάτσε***, sentate; ***πήγαινε***, andá. A varios, ***ελάτε***."],
                 "table": {"head": ["Verbo", "εσύ", "εσείς", "Castellano"], "rows": [
                     ["έρχομαι", "έλα", "ελάτε", "vení"],
                     ["πάω", "πήγαινε", "πηγαίνετε", "andá"],
@@ -116,8 +118,8 @@ WEEK = {
                     ["*Ελάτε* στο σπίτι μας το Σάββατο.", "Vengan a casa el sábado."],
                     ["*Βγες* από την κουζίνα!", "¡Salí de la cocina!"],
                 ],
-                "warn": "El castellano te hace buscar un «vení» que salga de *έρχομαι*: no existe. Es *έλα*, y en plural *ελάτε*, con el acento al final. Tampoco confundas *πιες* (tomá) con *πες* (decí): una ι de diferencia, como entre *ήπια* y *είπα*.",
-                "tip": "*έλα* es de las palabras que más vas a oír en Grecia: sirve para «vení», para «dale» y hasta para atender el teléfono (*Έλα, Νίκο!*). Y con *πάμε* («vamos») ya tenés el imperativo de «nosotros».",
+                "warn": "*Πες* es «decí», y *πιες*, con *ι*, «tomá» algo para beber.",
+                "tip": "*Έλα* se oye todo el día. Es «vení», es «dale», y es lo que se dice al atender el teléfono.",
                 "more": [
                     "En plural vas a oír también *πέστε, δέστε, πιέστε* y *κάτσετε*: son las mismas formas, más coloquiales.",
                     "Otros que conviene reconocer: *ανέβα* (subí), *κατέβα* (bajá), *βρες* (encontrá), *μάθε* (aprendé), *κάνε* (hacé) y *άσε* (dejá), el corto de *άφησε*.",
@@ -133,7 +135,8 @@ WEEK = {
             },
             {
                 "h": "El pronombre va detrás: πες μου, πάρ' το",
-                "r": "En la semana 14 viste que el pronombre va delante del verbo: *το παίρνω*. Con el imperativo es al revés, y acá el castellano te lo regala: «tomalo», «decime», «traémelo». En griego igual, pero en palabras separadas: *πάρε το*, *πες μου*, *φέρε μου το*. Delante de *το, τον, την, τα* los imperativos de dos sílabas suelen perder la -ε y se escribe un apóstrofo: **πάρ' το, φέρ' το, βάλ' το, κόψ' το, δώσ' το**.",
+                "r": "En una orden, la palabrita va detrás, igual que en castellano: ***πες μου***, decime; ***πάρε το***, tomalo; ***φέρε μου το***, traémelo. Se escribe separada.",
+                "p": ["Al hablar, los cortos pierden la *-ε* delante de *το*, *τον* o *την*, y se pone un apóstrofo: ***πάρ' το***."],
                 "table": {"head": ["Castellano", "Griego", "Qué pasa"], "rows": [
                     ["decime", "πες μου", "a quién: μου, σου, του, της, μας, τους"],
                     ["tomalo", "πάρ' το", "πάρε + το"],
@@ -150,8 +153,7 @@ WEEK = {
                     ["Ωραίο βιβλίο! *Διάβασέ το*.", "¡Lindo libro! Leelo."],
                     ["Δεν ξέρω τον δρόμο. *Δείξε μου* τον χάρτη.", "No conozco el camino. Mostrame el mapa."],
                 ],
-                "warn": "Con el imperativo no pongas el pronombre adelante: *το πάρε* no existe. Y cuando el verbo lleva el acento en la antepenúltima (*διάβασε, άνοιξε, περίμενε*), el pronombre le suma un segundo acento en la última, igual que *το όνομά μου* en la semana 8: *διάβασέ το, άνοιξέ το, περίμενέ με*.",
-                "tip": "El pronombre se elige como en las semanas 14 y 16: lo que tomás o ves, *το, τον, την, τα*; a quién le das o le decís, *μου, σου, του, της*. El género es el de la palabra griega: *το κλειδί* → *πάρ' το*.",
+                "warn": "Si la palabra es larga, aparece una segunda fuerza al final: *άνοιξ**έ** το*, *περίμεν**έ** με*.",
                 "more": [
                     "Con dos pronombres vas a oír los dos órdenes: *φέρ' μου το* y *φέρ' το μου*. Están bien los dos.",
                     "Sin apóstrofo también se entiende: *πάρε το, φέρε το*. Si escribís entero *φέρε μου το*, la norma pide un acento en *μου*: *φέρε μού το*.",
@@ -167,7 +169,8 @@ WEEK = {
             },
             {
                 "h": "Prohibir: μην + lo que ya sabés",
-                "r": "Para decir que no, el griego no usa el imperativo. Usa *μην* y la forma que va con *να*, la de la semana 11: *να πας* → **μην πας** (no vayas), *να φύγεις* → **μην φύγεις** (no te vayas). El castellano hace lo mismo: «andá», pero «no vayas». Y el pronombre vuelve adelante del verbo, como en castellano: *πες το* → *μην το πεις* («decilo» → «no lo digas»).",
+                "r": "Para prohibir, *μην* y la forma que va con *να*: *να πας*, ***μην πας!***, ¡no vayas! El castellano también cambia: «andá», pero «no vayas».",
+                "p": ["La palabrita vuelve adelante: *πες το*, decilo; *μην **το** πεις*, no lo digas."],
                 "table": {"head": ["Sí", "No (εσύ)", "No (εσείς)", "Castellano"], "rows": [
                     ["πήγαινε", "μην πας", "μην πάτε", "no vayas"],
                     ["έλα", "μην έρθεις", "μην έρθετε", "no vengas"],
@@ -184,8 +187,7 @@ WEEK = {
                     ["Παιδιά, *μην φύγετε* ακόμα.", "Chicos, no se vayan todavía."],
                     ["*Μην βάλεις* πολύ αλάτι.", "No pongas mucha sal."],
                 ],
-                "warn": "Dos errores del hispanohablante: negar el imperativo (*μην πες*, *μην έλα* no existen: es *μην πεις*, *μην έρθεις*) y negar con *δεν* (*δεν πας* es «no vas», no «no vayas»). La prohibición lleva *μην*.",
-                "tip": "Es el mismo *να μην* de la semana 11 sin el *να*: *πρέπει να μην φύγεις* → *Μην φύγεις!*",
+                "warn": "*Μην πες* no existe. Y con *δεν* no es una orden: *δεν πας* es «no vas».",
                 "more": [
                     "La ν de *μην* sigue la regla de *την*: se queda delante de vocal y de κ, π, τ, ξ, ψ (*μην πας, μην ανοίξεις, μην το πεις*); delante de las otras consonantes vas a ver también *μη*: *μη φύγεις, μη βάλεις*. La app acepta las dos.",
                     "Con el presente, *μην* dice «dejá de…» o «no … nunca»: *Μη μιλάς!* (¡no hables!), *Μη φοβάσαι* (no tengas miedo). Se trabaja más adelante.",
@@ -201,7 +203,8 @@ WEEK = {
             },
             {
                 "h": "Γράφε: el imperativo de todos los días",
-                "r": "Compará: *Γράψε το όνομά σου εδώ* (ahora, una vez) y *Γράφε μου κάθε εβδομάδα* (seguido). El castellano dice «escribí» en los dos casos; el griego tiene dos imperativos. El que viste hasta acá sale del tema de *θα* y es para **una vez**. El otro sale del **presente** y es para lo que se repite o no tiene final: *γράφε, διάβαζε, πρόσεχε*. Los verbos en -άω terminan en -α: *μίλα, ρώτα, περπάτα*. El plural es igual al presente: *γράφετε, μιλάτε*.",
+                "r": "Nuestro «escribí» sirve para una vez y para siempre. El griego tiene dos. Una vez, ***γράψε** το όνομά σου*. Seguido, ***γράφε** μου κάθε εβδομάδα*.",
+                "p": ["El de siempre sale del presente: *γράφω*, *γράφε*; *διαβάζω*, *διάβαζε*. Si en la frase hay *κάθε μέρα*, *πάντα* o *συχνά*, va ese."],
                 "table": {"head": ["Verbo", "Una vez (εσύ / εσείς)", "Seguido (εσύ / εσείς)"], "rows": [
                     ["γράφω", "γράψε / γράψτε", "γράφε / γράφετε"],
                     ["διαβάζω", "διάβασε / διαβάστε", "διάβαζε / διαβάζετε"],
@@ -219,8 +222,7 @@ WEEK = {
                     ["*Μίλα* ελληνικά με τους φίλους σου.", "Hablá griego con tus amigos."],
                     ["*Πίνε* πολύ νερό το καλοκαίρι.", "Tomá mucha agua en verano."],
                 ],
-                "warn": "No uses el de una vez con *κάθε μέρα*, *πάντα* o *συχνά*: ahí va el de presente, *διάβαζε κάθε μέρα*. Y al revés: para un pedido puntual («cerrá la puerta»), el normal es el otro, *κλείσε την πόρτα*. Si dudás en un pedido de ahora, elegí el de una vez.",
-                "tip": "Las pistas son las palabras de la semana 10: *κάθε μέρα, πάντα, συχνά* piden *γράφε*; *τώρα, αύριο, μια φορά* (una vez) piden *γράψε*.",
+                "tip": "Si dudás con algo para ahora, usá el de una vez: *κλείσε την πόρτα*.",
                 "more": [
                     "Con algunos verbos el de presente se usa también para un pedido de ahora: *πήγαινε* (andá), *μίλα* (hablá), *κοίτα* (mirá), *περίμενε* (esperá).",
                 ],
@@ -235,7 +237,7 @@ WEEK = {
             },
             {
                 "h": "En la cocina: la receta y el consejo",
-                "r": "Una receta (*η συνταγή*) es una fila de imperativos: *πάρε, κόψε, βάλε, πρόσθεσε, ανακάτεψε, βράσε, ψήσε, δοκίμασε*. Para ordenar los pasos: *πρώτα* (primero), *μετά* (después), *στο τέλος* (al final). Muchas recetas escritas van con *εσείς*; a un amigo se la contás con *εσύ*.",
+                "r": "Una receta es una fila de órdenes: *πάρε*, *κόψε*, *βάλε*, *ανακάτεψε*, *ψήσε*. Los pasos se ordenan con *πρώτα*, primero; *μετά*, después; *στο τέλος*, al final.",
                 "table": {"head": ["Verbo", "εσύ", "εσείς", "Castellano"], "rows": [
                     ["κόβω", "κόψε", "κόψτε", "cortá"],
                     ["προσθέτω", "πρόσθεσε", "προσθέστε", "agregá"],
@@ -253,8 +255,7 @@ WEEK = {
                     ["*Στο τέλος* ψήσε το ψάρι στον φούρνο.", "Al final asá el pescado en el horno."],
                     ["Μια συμβουλή: πρώτα δοκίμασε το φαγητό και μετά βάλε αλάτι.", "Un consejo: primero probá la comida y después poné sal."],
                 ],
-                "warn": "*ο φούρνος* es el horno de la cocina y también la panadería: *πάω στον φούρνο* es «voy a la panadería». Y *η φέτα* es el queso, pero también una rodaja: *μια φέτα ψωμί* es una rodaja de pan, sin «de».",
-                "tip": "Varias palabras de la cocina tienen parientes en castellano: *το μαχαίρι* se suele emparentar con *μάχη*, «batalla» (tauromaquia); de *προσθέτω* sale «prótesis», lo que se agrega; de *ο θεός*, «teología» y «ateo»; de *ο τρόπος*, «tropo»; y *γρήγορα* es pariente del nombre Gregorio, «el que está despierto».",
+                "warn": "*Ο φούρνος* es el horno, y también la panadería: *πάω στον φούρνο*. *Η φέτα* es el queso, y también una rodaja.",
                 "more": [
                     "Un consejo más suave se da con *να*: *Να προσέχεις!* (cuidate), *Να μου γράψεις* (escribime, ¿eh?). Es la forma de la semana 11, usada sola.",
                     "*το φαγητό* es «la comida»; *καλή όρεξη!* es «¡buen provecho!».",
@@ -270,7 +271,7 @@ WEEK = {
             },
             {
              "h": "Φέρνω, παίρνω, πηγαίνω: traer, llevarse, llevar",
-             "r": "**φέρνω** es traer: alguien viene con la cosa. *Φέρε μου το βιβλίο!* **παίρνω** es agarrarla y llevársela: alguien se va con ella. *Πάρε το παλτό σου!* Y **πηγαίνω**, con una persona o una cosa detrás, es llevarla a un lugar: *Πηγαίνω τα παιδιά στο σχολείο.*",
+             "r": "Si alguien viene con la cosa, *φέρνω*: ***φέρε** μου το βιβλίο!* Si se va con ella, *παίρνω*: ***πάρε** το παλτό σου!* Y llevar a alguien a un lugar es *πηγαίνω*: ***πηγαίνω** τα παιδιά στο σχολείο*.",
              "table": {
               "head": [
                "Griego",
@@ -318,8 +319,7 @@ WEEK = {
                "Anna lleva una pollera roja."
               ]
              ],
-             "warn": "**παίρνω** hace muchas cosas más: tomar un colectivo, comprar, llamar por teléfono. Con **μαζί μου**, «conmigo», es llevarse: *Παίρνω τον σκύλο μαζί μου.*",
-             "tip": "Mirá hacia dónde camina: si viene, *φέρνω*; si se va, *παίρνω*.",
+             "warn": "*Παίρνω* hace mucho más: tomar un colectivo, comprar, llamar por teléfono.",
              "q": [
               {
                "prompt": "«¡Traeme el libro!» es…",
