@@ -66,9 +66,10 @@ WEEK = {
             },
             {
                 "h": "Dativo y plural: siempre -en",
-                "r": ("En dativo y en plural no hay nada que pensar, porque el adjetivo termina siempre en "
-    "*-en*. «Con la campera roja» es *mit der rot**en** Jacke*. «A la nena» es *dem "
-    "klein**en** Mädchen*. «Los zapatos nuevos» son *die neu**en** Schuhe*."),
+                "r": ("Detrás de *der*, *die* y *das*, en dativo y en plural no hay nada que pensar, porque el "
+    "adjetivo termina siempre en *-en*. «Con la campera roja» es *mit der rot**en** Jacke*. "
+    "«A la nena» es *dem klein**en** Mädchen*. «Los zapatos nuevos» son *die neu**en** "
+    "Schuhe*."),
                 "p": [("Entonces alcanza con recordar dónde va la *-e*. Son los tres casos de la pantalla "
      "anterior: *der*, *die* y *das* cuando el artículo no cambió. En todo lo demás va *-en*.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
@@ -188,8 +189,9 @@ WEEK = {
                 "r": ("Al hablar, *der*, *die* y *das* pueden ir solos, como nuestro «ese» y «esa». Te "
     "preguntan por una peli, *der Film*, y contestás ***den** finde ich langweilig*, esa me "
     "parece aburrida."),
-                "p": [("Van adelante, y el verbo sigue segundo. Cambian igual que el artículo. Si es lo que "
-     "mirás o comprás, va *den*, y después de *mit*, va *dem*."),
+                "p": [("Van adelante, y el verbo sigue segundo. Cambian igual que el artículo. Con una palabra "
+     "de *der*, si es lo que mirás o comprás, va *den*, y después de *mit*, va *dem*. Con una "
+     "de *die* queda *die*, y después de *mit*, *der*."),
     ("Hay una sola forma nueva, *denen*. Es para varios y va después de *mit*: *die Nachbarn? "
      "Mit **denen** rede ich nicht*, ¿los vecinos? Con esos no hablo.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [

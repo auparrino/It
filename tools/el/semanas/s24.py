@@ -74,7 +74,8 @@ WEEK = {
                     ["Έχω έναν φίλο που η αδελφή *του* δουλεύει σε εφημερίδα.", "Tengo un amigo cuya hermana trabaja en un diario."],
                     ["Το σπίτι *που* μένω είναι κοντά στη θάλασσα.", "La casa donde vivo queda cerca del mar."],
                 ],
-                "warn": "«Con la que» no se traduce palabra por palabra. Delante de *που* no puede ir nada.",
+                "warn": ("«Con la que» no se traduce palabra por palabra. Delante de *που* no van ni *με* ni "
+    "*σε*: lo que falta se dice después, con *μαζί της* o con *του*."),
                 "q": [
                     q("«La amiga con la que vivo» es *η φίλη που μένω…*", "μαζί της", ["μαζί της", "μαζί του", "με που"],
                       why="El *που* no lleva preposición: la repetís atrás, *μαζί της*, «con ella»."),

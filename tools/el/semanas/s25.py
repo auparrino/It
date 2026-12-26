@@ -186,8 +186,8 @@ WEEK = {
             {
                 "h": "Θεωρώ, θεωρείται, αποτελείται, εξαρτάται",
                 "r": ("Con estos verbos hablás de ideas. *Θεωρώ* es «considero» y *θεωρείται* es «se lo "
-    "considera». *Αποτελείται **από*** es «está hecho de» y *εξαρτάται **από*** es «depende "
-    "de». Solo, ***Εξαρτάται*** es «depende»."),
+    "considera». *Αποτελείται **από*** es «está formado por» y *εξαρτάται **από*** es "
+    "«depende de». Solo, ***Εξαρτάται*** es «depende»."),
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["θεωρώ + acusativo", "considerar", "Τον θεωρώ καλό γιατρό."],
                     ["θεωρώ ότι", "considerar que", "Θεωρώ ότι έχεις δίκιο."],

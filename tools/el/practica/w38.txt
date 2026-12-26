@@ -9,7 +9,7 @@ T | ¡Que la pases bien! | Να περάσεις καλά! ~ Να περάσει
 T | ¡Que te pongas bien pronto! (con «να»; pronto: γρήγορα) | Να γίνεις γρήγορα καλά! ~ Να γίνεις καλά γρήγορα! ~ Να γίνεις σύντομα καλά! | «Que te pongas bien»: *να γίνεις καλά*.
 # 1
 P | ¿A quién se le dice? | Να ζήσετε! | a los novios / al que cumple años / a un enfermo | «¡Que vivan!»: en el casamiento.
-P | ¿A quién se le dice? | Να τα εκατοστήσεις! | al que cumple años / a los que se casan / al que se muda | «¡Que llegues a los cien!».
+P | ¿A quién se le dice? | Να τα εκατοστίσεις! | al que cumple años / a los que se casan / al que se muda | «¡Que llegues a los cien!».
 P | ¿A quién se le dice? | Να σας ζήσει! | a los padres de un bebé / al que cumple años hoy / al que se va de viaje | «Que les viva»: el bebé.
 H | Χρόνια πολλά! Να ___! (ζω, vos) | ζήσεις | «¡Que vivas!»: *να ζήσεις*.
 # 2
@@ -59,7 +59,7 @@ D | Να περάσεις καλά! | *Να* y la forma de una vez: *περάσ�
 H | Να ___ καλό ταξίδι! (έχω, vos) | έχεις | «Que tengas buen viaje»: *να έχεις*.
 T | Gracias, ¡que estés bien! | Ευχαριστώ, να είσαι καλά! ~ Ευχαριστώ, να 'σαι καλά! ~ Ευχαριστώ, να είσαι καλά. ~ Ευχαριστώ! Να είσαι καλά! | *Να είσαι καλά* también agradece.
 # 1
-E | Στους νέους γονείς λέμε: ___ | Να σας ζήσει! / Να ζήσετε! / Να τα εκατοστήσεις! | A los padres de un bebé: *να σας ζήσει*.
+E | Στους νέους γονείς λέμε: ___ | Να σας ζήσει! / Να ζήσετε! / Να τα εκατοστίσεις! | A los padres de un bebé: *να σας ζήσει*.
 E | Στον γάμο λέμε στο ζευγάρι: ___ (pareja) | Να ζήσετε! / Να σας ζήσει! / Περαστικά! | A los novios: *να ζήσετε*.
 # 2
 E | ___ να κάνουμε; Θα περιμένουμε. (qué le vamos a hacer) | Τι / Πού / Πώς | «¿Qué le vamos a hacer?»: *τι να κάνουμε;*

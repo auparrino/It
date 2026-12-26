@@ -259,8 +259,10 @@ WEEK = {
               ]
              ],
              "warn": "«Cambiarse de ropa» es ***sich** umziehen*. Sin *sich*, *umziehen* es «mudarse».",
-             "tip": ("El «de» del castellano te avisa. «Cambiar **el** plan» es *den Plan ändern*. «Cambiar "
-    "**de** médico» es *den Arzt wechseln*."),
+             "tip": ("Preguntate si al final hay otra cosa o la misma. «Cambié el plan»: es el mismo, con "
+    "arreglos, y va *ändern*. «Cambié de médico» o «cambié la lamparita»: ahora hay otro, y "
+    "va *wechseln*. El «de» solo no alcanza, porque «cambiar de opinión» es *seine Meinung "
+    "**ändern***."),
              "q": [
               {
                "prompt": "Dejaste a tu médico y ahora vas a otro.",

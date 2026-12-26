@@ -272,7 +272,8 @@ WEEK = {
     "Jahr*, todos los años."),
                 "p": [("Lo que se repite todas las semanas tiene una forma corta, con *-s* y en minúscula. "
      "*Montags* es «los lunes» y *abends*, «a la noche». En cambio, *am Montag* es un lunes "
-     "en particular.")],
+     "en particular."),
+    "«Algún día» se dice *eines Tages*. Aprendelo entero, como una sola pieza."],
                 "table": {"head": ["Género", "jed- (todos/as)", "letzt- / nächst- / dies-"], "rows": [
                     ["der Tag, der Montag", "jeden Tag, jeden Montag", "letzten Montag, nächsten Sommer"],
                     ["die Woche", "jede Woche", "letzte Woche, diese Woche"],
@@ -285,7 +286,8 @@ WEEK = {
                     ["*Am Montag* bin ich nach Rom geflogen.", "El lunes volé a Roma."],
                     ["*Eines Tages* fahre ich nach Patagonien.", "Algún día voy a ir a la Patagonia."],
                 ],
-                "warn": "«En el último año» tienta a decir *in letztem Jahr*. Se dice *letztes Jahr*, sin nada adelante.",
+                "warn": ("«El año pasado» es *letztes Jahr*, sin nada adelante. También se dice *im letzten "
+    "Jahr*, pero siempre con *im*. Lo que no existe es *in letztem Jahr*."),
                 "more": ["*eines Tages* (un día, algún día) es una frase hecha, para contar o para soñar: aprendela entera. Igual *eines Abends* (una noche)."],
                 "q": [
                     q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"],

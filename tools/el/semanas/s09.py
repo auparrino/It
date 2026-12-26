@@ -190,7 +190,7 @@ WEEK = {
                 "r": ("Los colores cambian como *μεγάλος*, con un final para cada género. El tomate rojo es *η "
     "**κόκκινη** ντομάτα*. La manzana verde es *το **πράσινο** μήλο*. Las aceitunas negras "
     "son *οι **μαύρες** ελιές*."),
-                "p": ["Hay uno que no cambia nunca, *μπλε*, azul: *η μπλε πόρτα*, *το μπλε παράθυρο*."],
+                "p": ["De los colores de la tabla, hay uno que no cambia nunca, *μπλε*, azul: *η μπλε πόρτα*, *το μπλε παράθυρο*."],
                 "table": {"head": ["Color", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["rojo", "κόκκινος", "κόκκινη", "κόκκινο"],
                     ["verde", "πράσινος", "πράσινη", "πράσινο"],
@@ -222,7 +222,9 @@ WEEK = {
                 "r": ("El adjetivo va delante de la cosa y cambia junto con ella: *οι κόκκινες ντομάτες*, los "
     "tomates rojos. Con un masculino también pierde la *ς* cuando es lo que querés: *ο "
     "φρέσκος χυμός* es «el jugo fresco», pero decís *θέλω έναν φρέσκο χυμό*."),
-                "p": ["En la práctica alcanza con mirar el final de la palabra y ponerle al adjetivo el que hace juego."],
+                "p": [("En la práctica alcanza con mirar el artículo. Con *ο* el adjetivo termina en *-ος*, con "
+     "*η* en *-η* o en *-α*, y con *το* en *-ο*. No importa cómo termine la cosa: *ο "
+     "φτην**ός** καφές*, *η φρέσκ**ια** σαλάτα*, *το άσπρ**ο** τυρί*.")],
                 "table": {"head": ["", "Nominativo", "Acusativo"], "rows": [
                     ["masculino singular", "ο φτηνός καφές", "τον φτηνό καφέ"],
                     ["femenino singular", "η φρέσκια σαλάτα", "τη φρέσκια σαλάτα"],

@@ -208,9 +208,10 @@ WEEK = {
             },
             {
                 "h": "mir o mich: más reflexivos en dativo",
-                "r": ("Es la cuenta de la semana 17: si además de vos hay otra cosa, va *mir*. *Ich wünsche "
-    "**mir** ein Handy* es «quiero que me regalen un celular». *Ich sehe **mir** den Film "
-    "an* es «me miro la película»."),
+                "r": ("Es la cuenta de la semana 17: si además de vos hay otra cosa, y va directa, sin una "
+    "palabrita adelante, va *mir*. *Ich wünsche **mir** ein Handy* es «quiero que me regalen "
+    "un celular». *Ich sehe **mir** den Film an* es «me miro la película». En cambio, en "
+    "*ich freue **mich** auf den Film* hay un *auf*, y va *mich*."),
                 "p": [("También van así *sich vorstellen*, imaginarse, *sich merken*, retener algo en la "
      "cabeza, y *sich leisten*, darse un gusto. En los tres hay otra cosa: lo que imaginás, "
      "lo que retenés, lo que pagás."),

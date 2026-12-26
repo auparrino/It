@@ -402,7 +402,7 @@ PALABRAS = {
         ["ο αφρός", "la espuma", "Ο αφρός έφτανε μέχρι τα πόδια της.", "De la espuma del mar nació, en el mito, *η Αφροδίτη*."],
         ["το σημάδι", "la señal, la marca", "Ο αφηγητής είχε ένα σημάδι στο πρόσωπο.", ""],
         ["το πανί", "la tela, el trapo; la vela (de un barco)", "Το πλοίο γύρισε με μαύρα πανιά.", "La vela que se prende es *το κερί*."],
-        ["η κάμαρα", "el cuarto", "Έκλεισε την πόρτα της κάμαρας και έκλαψε.", "Es de los cuentos viejos. Hoy se dice *το δωμάτιο*. La de fotos es *η κάμερα*."],
+        ["η κάμαρα", "el cuarto", "Έκλεισε την πόρτα της κάμαρας και έκλαψε.", "Es de los cuentos viejos. Hoy se dice *το δωμάτιο*. No es *η κάμερα*, que es la cámara de filmar."],
         ["λησμονώ", "olvidar", "Δεν λησμόνησε ποτέ την πατρίδα του.", "Es de la literatura. Hablando se dice *ξεχνάω*."],
         ["θαμπός", "opaco, borroso", "Στην κάμαρα το φως ήταν θαμπό.", ""],
         ["αλίμονο", "¡ay!, pobre de", "Αλίμονο σε όποιον χάσει τη μνήμη του.", "*Αλίμονό μου!* es ¡pobre de mí!"],

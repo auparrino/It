@@ -126,7 +126,10 @@ WEEK = {
             {
                 "h": "¿Parado o acostado?",
                 "r": "Mirá cómo queda la cosa. Si queda parada, como una botella o un auto, *stellen* y *stehen*. Si queda acostada, como un celular o una alfombra, *legen* y *liegen*.",
-                "p": ["El mismo libro cambia de verbo. En la biblioteca está parado, *das Buch **steht** im Regal*. Tirado en la mesa, *das Buch **liegt** auf dem Tisch*."],
+                "p": [("El mismo libro cambia de verbo. En la biblioteca está parado, *das Buch **steht** im "
+     "Regal*. Tirado en la mesa, *das Buch **liegt** auf dem Tisch*."),
+    ("El plato engaña. Es chato, pero tiene una base y se apoya en ella, así que está parado: "
+     "*der Teller **steht** auf dem Tisch*.")],
                 "ex": [
                     ["Die Flasche *steht* im Kühlschrank.", "La botella está (parada) en la heladera."],
                     ["Die Flasche *liegt* im Kühlschrank.", "La botella está (acostada) en la heladera."],

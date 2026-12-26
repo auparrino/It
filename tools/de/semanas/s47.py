@@ -179,7 +179,11 @@ WEEK = {
             },
             {
                 "h": "El Nachfeld: lo que va después del verbo final",
-                "r": "Casi nada va detrás del último verbo, salvo dos cosas. Una comparación, *ich habe ihn öfter angerufen **als dich***. Y una parte larga con «que», *ich habe einen Mann getroffen, **der dich kennt***. Ese último lugar se llama *Nachfeld*.",
+                "r": ("Casi nada va detrás del último verbo, salvo dos cosas. Una comparación, *ich habe ihn "
+    "öfter angerufen **als dich***. Y una parte larga con «que», *ich habe einen Mann "
+    "getroffen, **der dich kennt***. Al hablar, a veces también se agrega ahí un detalle "
+    "largo: *wir haben lange diskutiert **über die Zukunft des Projekts***. Ese último lugar "
+    "se llama *Nachfeld*."),
                 "ex": [
                     ["Er hat mehr gearbeitet *als ich*.", "Trabajó más que yo."],
                     ["Ich habe gestern einen Mann getroffen, *der dich kennt*.", "Ayer me crucé con un hombre que te conoce."],

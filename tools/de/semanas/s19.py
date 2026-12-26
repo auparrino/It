@@ -160,7 +160,8 @@ WEEK = {
     "Kaffee* sale *gute**r** Kaffee*, buen café. De *di**e** Kollegen* sale *nett**e** "
     "Kollegen*, compañeros simpáticos. De *mit de**m** Wein* sale *mit gute**m** Wein*, con "
     "buen vino."),
-                "p": ["Para armarlo, decí primero el artículo en tu cabeza y pasale la última letra al adjetivo."],
+                "p": [("Para armarlo, decí primero el artículo en tu cabeza y pasale la última letra al "
+     "adjetivo, con una *e* antes si hace falta: de *da**s** Wasser* sale *kalt**es** Wasser*.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativo", "guter Kaffee", "frische Milch", "kaltes Wasser", "nette Kollegen"],
                     ["Acusativo", "guten Kaffee", "frische Milch", "kaltes Wasser", "nette Kollegen"],

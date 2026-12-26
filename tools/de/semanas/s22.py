@@ -56,9 +56,10 @@ WEEK = {
                 "h": "Verbo + preposición + dativo",
                 "r": ("*Von*, *mit*, *nach* y *zu* llevan siempre dativo, y con estos verbos también. «Sueño "
     "con un viaje» es *ich träume **von einer** Reise*."),
-                "p": [("Con *an* y *vor* no hay manera de deducirlo. *Teilnehmen an*, participar en, y *Angst "
-     "haben vor*, tener miedo de, llevan dativo. Aprendelos con un ejemplo entero: *Angst "
-     "**vor der** Prüfung*, miedo al examen.")],
+                "p": [("*Vor*, con estos verbos, también lleva dativo: *Angst haben vor*, tener miedo de. Con "
+     "*an* no hay manera de deducirlo: *teilnehmen an*, participar en, lleva dativo, y "
+     "*denken an*, acusativo. Aprendelos con un ejemplo entero: *Angst **vor der** Prüfung*, "
+     "miedo al examen.")],
                 "table": {"head": ["Verbo", "Caso", "Castellano"], "rows": [
                     ["träumen von", "dativo", "soñar con"],
                     ["sich beschäftigen mit", "dativo", "ocuparse de, dedicarse a"],

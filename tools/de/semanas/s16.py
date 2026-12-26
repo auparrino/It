@@ -214,7 +214,9 @@ WEEK = {
             },
             {
                 "h": "Si sabés inglés: las letras que se cambian",
-                "r": "El alemán y el inglés son parientes, y algunas letras cambian siempre igual: donde el inglés tiene **d**, el alemán tiene **t** (*day*, *Tag*). Con cinco cambios adivinás cientos de palabras.",
+                "r": ("El alemán y el inglés son parientes, y algunas letras cambian casi siempre igual: donde "
+    "el inglés tiene **d**, el alemán suele tener **t** (*day*, *Tag*). Con los seis cambios "
+    "de la tabla adivinás cientos de palabras."),
                 "table": {"head": ["Inglés → alemán", "Ejemplos", "Es"], "rows": [
                     ["t → z (al principio)", "ten → zehn · tongue → die Zunge", "diez, la lengua"],
                     ["t → ss", "water → das Wasser · eat → essen", "el agua, comer"],

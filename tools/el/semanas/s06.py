@@ -36,10 +36,10 @@ WEEK = {
     "cuando decimos «al»."),
                 "p": [("Detrás, la palabra va como cuando pedís algo, y el masculino pierde la *ς*. *Ο σταθμός* "
      "es «la estación» y *στον σταθμό*, «en la estación»."),
-    ("Al escribir, la *-ν* de *την* a veces se cae. Queda delante de una vocal y de *κ, π, τ, "
-     "ξ, ψ*: ***την** Αθήνα*, ***την** πόλη*. Delante de las demás se va: ***τη** Μαρία*, "
-     "***στη** θάλασσα*. Con *τον* conviene dejarla siempre. Vas a ver gente que la deja "
-     "también en *την*.")],
+    ("Al escribir, la *-ν* de *την* a veces se cae. Queda delante de una vocal, de *κ, π, τ, "
+     "ξ, ψ* y de los pares *μπ, ντ, γκ*: ***την** Αθήνα*, ***την** πόλη*, ***την** μπίρα*. "
+     "Delante de las demás se va: ***τη** Μαρία*, ***στη** θάλασσα*. Con *τον* conviene "
+     "dejarla siempre. Vas a ver gente que la deja también en *την*.")],
                 "table": {"head": ["Género", "Cómo se arma", "Ejemplo", "En castellano"], "rows": [
                     ["masculino", "σε + τον → στον", "στον σταθμό", "en la estación, a la estación"],
                     ["femenino", "σε + την → στην", "στην τράπεζα", "en el banco, al banco"],
@@ -53,7 +53,7 @@ WEEK = {
                 ],
                 "tip": ("Ya lo usabas como fórmula desde la semana 4: *μένω στην Αθήνα*, vivo en Atenas. Ahora "
     "sabés de dónde sale ese *στην*: es *σε* más *την*."),
-                "more": ["El masculino *στον* lleva siempre la *ν*. El femenino la pierde delante de algunas consonantes: *στη θάλασσα*, *στη δουλειά*, *στη Θεσσαλονίκη*. Se mantiene delante de vocal y de *κ, π, τ, ξ, ψ*: *στην Αθήνα, στην πλατεία, στην τράπεζα*. Si escribís siempre *στην*, se entiende igual."],
+                "more": ["El masculino *στον* lleva siempre la *ν*. El femenino la pierde delante de algunas consonantes: *στη θάλασσα*, *στη δουλειά*, *στη Θεσσαλονίκη*. Se mantiene delante de vocal, de *κ, π, τ, ξ, ψ* y de *μπ, ντ, γκ*: *στην Αθήνα, στην πλατεία, στην τράπεζα*. Si escribís siempre *στην*, se entiende igual."],
                 "q": [
                     q("¿Cómo se dice «en la estación»? (ο σταθμός)", "στον σταθμό", ["στον σταθμό", "στην σταθμό", "σε ο σταθμός"],
                       why="*σταθμός* es masculino: *σε + τον* es *στον*, y el nombre pierde la *-ς*."),
@@ -197,7 +197,8 @@ WEEK = {
                     ["Πάτε *ευθεία* και *δεξιά*.", "Vaya derecho y a la derecha."],
                     ["Το σούπερ μάρκετ είναι *εδώ κοντά*.", "El supermercado está acá cerca."],
                 ],
-                "warn": "«A la derecha» es una sola palabra, *δεξιά*. No le agregues nada adelante: *πάτε δεξιά*, vaya a la derecha.",
+                "warn": ("«A la derecha» es una sola palabra, *δεξιά*: *πάτε δεξιά*, vaya a la derecha. No hace "
+    "falta agregarle nada adelante. También vas a oír *στα δεξιά*, y quiere decir lo mismo."),
                 "tip": "*Ευθεία* se lee «efthía». El *ευ* suena igual que en *ευχαριστώ*.",
                 "q": [
                     q("¿Qué significa *αριστερά*?", "a la izquierda", ["a la izquierda", "a la derecha", "derecho"],

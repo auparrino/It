@@ -958,6 +958,50 @@
   },
   "el46-091": {
    "stem": "En fin, no pasa nada."
+  },
+  "el17-053": {
+   "stem": "Κάθε πρωί ___ τα παιδιά στο σχολείο. (yo)"
+  },
+  "el11-006": {
+   "stem": "Σήμερα η Άννα θέλει να ___ ψωμί. (ella misma)"
+  },
+  "el14-034": {
+   "stem": "Θέλω να ___ από το σπίτι. (βγαίνω, yo)"
+  },
+  "el09-039": {
+   "options": [
+    "ένα κιλό πατάτες",
+    "ένα κιλό από πατάτες",
+    "ένα κιλό οι πατάτες"
+   ]
+  },
+  "el22-020": {
+   "stem": "Σταμάτησα να ___ γλυκά. (dejé de comer: τρώω)"
+  },
+  "el39-012": {
+   "stem": "Τα εισιτήρια θα ___ αύριο στο κινητό σας."
+  },
+  "el23-063": {
+   "note": "«Mejor» es *καλύτερος*, y *ο καφές* es masculino."
+  },
+  "el23-064": {
+   "note": "«Peor» es *χειρότερος*, y *ο καιρός* es masculino."
+  },
+  "el28-063": {
+   "note": "*Εισιτήρια* son varios, y es ahora: *πουλιούνται*."
+  },
+  "el30-057": {
+   "note": "*Το πλυντήριο* es neutro: *-μένο*."
+  },
+  "el42-090": {
+   "prompt": "¿Qué clase de información es?",
+   "stem": "Η αστυνομία επιβεβαίωσε ότι δεν υπάρχουν τραυματίες."
+  },
+  "el51-094": {
+   "note": "En el presente, el «yo» de los verbos como *διορθώνω* termina en *-ω*."
+  },
+  "el51-088": {
+   "note": "Es una cosa y va con *η*: ese sonido «i» del final se escribe *-η*."
   }
  },
  "sacar": {
@@ -1351,7 +1395,7 @@
   },
   "el01-047": {
    "con el signo «?»": "Ese signo no se usa en griego para preguntar, y tampoco hay uno que abra la pregunta.",
-   "con un punto": "Con un punto dirías «hacen» o «andan», como quien cuenta algo, y acá estás preguntando."
+   "con un punto": "El punto cierra algo que contás. Acá preguntás «¿cómo anda?», y en griego eso se marca con el punto y coma."
   },
   "el01-057": {
    "«katí»": "La rayita está sobre la *ά*, la primera vocal. «Katí» la llevaría sobre la *ι*.",
@@ -1406,7 +1450,7 @@
    "«psáki»": "El comienzo está bien, pero la tercera letra es una *ρ*, una r, y no una *κ*."
   },
   "el01-078": {
-   "«demóni»": "La d es la *δ*, de panza redonda y cerrada. La *λ* es un palito con una pata.",
+   "«demóni»": "La d es la *δ*, de panza redonda y cerrada. La *λ* no tiene panza: son dos patas abiertas.",
    "«lemoní»": "Las letras están bien. Falla la fuerza: la rayita está sobre la *ό*, no sobre la *ι*."
   },
   "el01-079": {
@@ -1728,7 +1772,7 @@
   },
   "el03-059": {
    "ο": "Con *ο* la palabra terminaría en *-ς*. En ésta coinciden el griego y el castellano: «la silla».",
-   "το": "Solo las que terminan en *-μα* llevan *το* a pesar de la *α*. Ésta termina en *-λα*."
+   "το": "*Το* va con finales como *-ο*, *-ι* o *-μα*. *Καρέκλα* termina en *-α* y no en *-μα*: es femenina, como «la silla»."
   },
   "el03-060": {
    "ο": "«El celular» te lleva a *ο*. Pero esas palabras terminan en *-ς*, y ésta en *-ό*.",
@@ -1851,7 +1895,7 @@
   },
   "el04-092": {
    "Ο Νίκος δουλεύει δεν εδώ.": "El «no» quedó detrás del verbo: «trabaja no acá». Tiene que ir antes de *δουλεύει*.",
-   "Δεν ο Νίκος δουλεύει εδώ.": "El «no» quedó delante del nombre: «no Nikos trabaja». Entre él y el verbo no se mete nadie."
+   "Δεν ο Νίκος δουλεύει εδώ.": "El «no» quedó delante del nombre: «no Nikos trabaja». Primero va Nikos, y después *δεν* con su verbo, *δουλεύει*."
   },
   "el04-096": {
    "Τι": "«¿Qué vivís?» no se contesta con «en El Pireo». *Τι* pregunta por una cosa.",
@@ -1899,7 +1943,7 @@
    "café con leche": "*Ζάχαρη* es azúcar. La leche es *γάλα*, y acá no aparece."
   },
   "el05-025": {
-   "6": "Seis es *έξι*, que se parece a «sexto». Acá se oye el «sept» de «septiembre».",
+   "6": "Seis es *έξι*, que se parece a «sexto». En *επτά* se oye el «ept» de «séptimo» y de «septiembre».",
    "8": "Ocho es *οκτώ*, como en «octubre». Las dos llevan una *τ* cerca del final, y por eso se confunden."
   },
   "el05-026": {
@@ -2066,7 +2110,7 @@
   },
   "el07-006": {
    "10:15": "Diez y cuarto sería *δέκα και τέταρτο*. *Παρά* quita minutos, no los agrega.",
-   "10:45": "Es el error de nuestra forma de pensar: todavía no son las diez, así que la hora es nueve."
+   "10:45": "Las 10:45 serían *έντεκα παρά τέταρτο*, las once menos cuarto. Acá a las diez les faltan quince minutos."
   },
   "el07-007": {
    "12:40": "Sería *μία παρά είκοσι*, la una menos veinte. Con *και* los minutos se suman.",
@@ -2149,7 +2193,7 @@
   },
   "el08-001": {
    "tu padre": "«Tu» es *σου*. La *μ* de *μου* es la misma de «mi».",
-   "nuestro padre": "«Nuestro» es *μας*. *Μου* habla de una sola persona, vos."
+   "nuestro padre": "«Nuestro» es *μας*, de varios. *Μου* es «mi»: habla de una sola persona, la que lo dice."
   },
   "el08-002": {
    "μου αδελφή": "Es el orden del castellano: «mi hermana». Y además falta el artículo *η* adelante.",
@@ -2249,7 +2293,7 @@
    "μου το σπίτι": "El «mi» quedó adelante, como en castellano. En griego va detrás de la casa."
   },
   "el08-077": {
-   "Τα": "*Τα* es para las de *το*, como *τα παιδιά*. *Γονείς* termina en *-ς* y nombra a personas.",
+   "Τα": "*Τα* va con palabras que en plural terminan en *-α*, como *τα παιδιά*. *Γονείς* termina en *-εις*.",
    "Ο": "*Ο* es para uno solo. *Γονείς* nombra a los dos, papá y mamá."
   },
   "el08-078": {
@@ -2329,7 +2373,7 @@
   },
   "el09-039": {
    "ένα κιλό από πατάτες": "*Από* es el «de» de lugar, «desde». Quedaría algo como «un kilo desde papas».",
-   "ένα κιλό πατάτα": "Es nuestro «un kilo de papa», con *πατάτα* en singular. Te piden «papas», y son varias."
+   "ένα κιλό οι πατάτες": "Sobra el artículo. Es como decir «un kilo las papas»."
   },
   "el09-040": {
    "Πόσων χρονών είναι τα πορτοκάλια;": "Eso es «¿cuántos años tienen las naranjas?». Pregunta la edad, no el precio."
@@ -2456,8 +2500,8 @@
    "Θέλω πάω.": "Pegaste los dos verbos, como en «quiero ir». Quedó «quiero voy»: falta la palabrita que los une."
   },
   "el11-006": {
-   "αγοράσεις": "Con *-εις* el que compra sos vos: «Anna quiere que compres pan».",
-   "αγοράσουν": "Con *-ουν* compran otros: «Anna quiere que compren pan»."
+   "αγοράσεις": "Con *-εις* el que compra sos vos: «Anna quiere que compres pan». Acá el pan lo compra ella misma.",
+   "αγοράσουν": "Con *-ουν* compran otros: «Anna quiere que compren pan». Acá el pan lo compra ella misma."
   },
   "el11-018": {
    "βλέπω": "Ésa es la forma de todos los días. Para «quiero ver» una vez, el verbo cambia entero."
@@ -2504,7 +2548,8 @@
    "έχεις": "*Έχεις* es «vos tenés»: dirías «quiero que tengas una casa». La querés para vos."
   },
   "el11-106": {
-   "πληρώσουν": "*Πληρώσουν* es para «ellos»: «tienen que pagar». La frase empieza con *εμείς*, nosotros."
+   "πληρώσουν": "*Πληρώσουν* es para «ellos»: «tienen que pagar». La frase empieza con *εμείς*, nosotros.",
+   "πληρώσω": "*Πληρώσω* es para «yo»: «tengo que pagar». Acá pagan varios, y vos sos uno de ellos."
   },
   "el11-111": {
    "δεν": "*Δεν* niega un verbo suelto, como *δεν έρχομαι*. Con *να* adelante el «no» es otro.",
@@ -2606,7 +2651,7 @@
   },
   "el13-018": {
    "Pedimos un café.": "Pedir es otro verbo. *Ήπιαμε* dice que el café ya te lo tomaste.",
-   "Vamos a tomar un café.": "En castellano «tomamos» puede ser hoy o ayer. *Ήπιαμε* solo es de lo que ya pasó."
+   "Vamos a tomar un café.": "«Vamos a tomar» sería *θα πιούμε*, con *θα* adelante. *Ήπιαμε* cuenta un café que ya se tomó."
   },
   "el13-021": {
    "ήταν": "Con *ήταν* preguntás por otro: «¿dónde estaba él?». Acá le hablás a Nikos."
@@ -2763,7 +2808,7 @@
    "ο": "*Ο Νίκος* es Nikos cuando él hace algo. Acá es el dueño del auto."
   },
   "el15-004": {
-   "του άνθρωπος": "Las letras están bien, pero el acento quedó donde estaba en *άνθρωπος*. Al cambiar el final, tiene que correrse."
+   "του άνθρωπος": "Cambiaste el artículo, pero *άνθρωπος* quedó igual que con *ο*. Para decir «de la persona», el final pasa a *-ου* y la fuerza se corre: *ανθρώπου*."
   },
   "el15-005": {
    "του γείτονας": "Le cambiaste el artículo pero dejaste la palabra como en *ο γείτονας*. Para «del vecino» sobra la *ς*."
@@ -2795,7 +2840,7 @@
   },
   "el15-036": {
    "στις 25 Μάρτιος": "*Μάρτιος* es «marzo» a secas. En la fecha decís «de marzo», y ahí cambia el final.",
-   "στο 25 Μάρτιο": "Para el día 25 va *στις*, porque se piensa en los días. Y *Μάρτιο* no dice «de marzo»."
+   "στο 25 Μάρτιο": "Con el número del día va *στις*, porque «los días», *οι μέρες*, son femeninos en griego. Y *Μάρτιο* no dice «de marzo»."
   },
   "el15-037": {
    "στο": "*Στο* es «en el» o «a la». Con *κάτω* no alcanza para decir que está debajo de la mesa.",
@@ -2931,13 +2976,13 @@
    "Ήρθες": "*Ήρθες* cuenta que ya vino. Vos la estás llamando para que venga."
   },
   "el17-020": {
-   "Μου πες": "*Μου* quedó adelante, como en «me dice». Al pedir algo va pegado atrás, igual que en «decime»."
+   "Μου πες": "*Μου* quedó adelante, como en «me dice». Al pedir algo va atrás, como en «decime», pero en griego se escribe separado."
   },
   "el17-021": {
    "Διαβάσε το": "El acento se corrió a la *α* del medio. *Διάβασε* conserva el suyo y suma otro al final."
   },
   "el17-022": {
-   "Δεν πήγαινε": "*Πήγαινε* es «andá», una orden, y las órdenes no llevan «no» delante. Tampoco decimos «no andá»."
+   "Δεν πήγαινε": "*Δεν* sirve para contar que algo no pasa, no para prohibir. Para «no vayas», el «no» es *μην*, y el verbo es *πας*."
   },
   "el17-051": {
    "Πήγαινε": "*Πήγαινε* es «andá» o «llevá», alejándose. Vos querés que el vaso venga hacia vos.",
@@ -3078,7 +3123,7 @@
    "¿Qué es eso?": "«¿Qué es eso?» sería *Τι είναι αυτό;*. Acá preguntan por algo que pasó."
   },
   "el19-020": {
-   "Χάρισα": "*Χάρισα* es «regalé». Cambia una letra, *ι* por *η*, y suenan igual."
+   "Χάρισα": "*Χάρισα* es «regalé». Empieza igual que *Χάρηκα*, pero al final se oye una s en lugar de una k, y ya no habla de alegrarse."
   },
   "el19-022": {
    "Eleni se cansó mucho.": "«Se cansó» sería *κουράστηκε*. Acá *κουρασμένη* dice cómo se la veía, no qué le pasó.",
@@ -3172,7 +3217,7 @@
   },
   "el21-001": {
    "Cuando era chico, jugué en el patio.": "«Jugué» sería *έπαιξα*, con *ξ*. Con *ζ* no es una tarde sola: era lo habitual.",
-   "Cuando sea grande, voy a jugar en el patio.": "«Cuando sea grande» llevaría *θα* en la otra mitad. *Ήμουν* es «era», ya pasó."
+   "Cuando sea grande, voy a jugar en el patio.": "«Voy a jugar» llevaría *θα*. Acá *ήμουν* es «era» y *έπαιζα* es «jugaba»: las dos cosas ya pasaron."
   },
   "el21-003": {
    "θα πάμε": "*Θα πάμε* es «vamos a ir», más adelante. Acá contás de cuando eran chicos."
@@ -3283,7 +3328,7 @@
    "πάω": "*Θα πάω* sirve para un solo viaje. Acá empezás el lunes y seguís todos los días."
   },
   "el22-020": {
-   "φάω": "*Φάω* es comer una vez. Lo que dejaste es una costumbre, no un bocado.",
+   "φάω": "*Φάω* es comer una vez: quedaría «paré para comer dulces». Vos dejaste una costumbre.",
    "έφαγα": "*Έφαγα* es «comí». Para decir qué dejaste de hacer no sirve algo ya terminado."
   },
   "el22-023": {
@@ -3385,7 +3430,7 @@
    "πολλές": "*Πολλές* es «muchas», para varias. *Δουλειά* acá es una sola: «mucho trabajo»."
   },
   "el23-040": {
-   "όπως": "*Όπως* necesita un verbo detrás, como *όπως ξέρεις*. Acá detrás viene *παιδί*.",
+   "όπως": "*Όπως* va con un verbo detrás, como *όπως ξέρεις*. Acá detrás viene *παιδί*, solo.",
    "πώς": "*Πώς* es el «¿cómo?» de preguntar. Acá comparás, no preguntás."
   },
   "el23-041": {
@@ -3545,7 +3590,7 @@
    "που": "*Που* es el «que» de «la persona que». Acá la palabra es «si»."
   },
   "el24-082": {
-   "ότι": "*Ότι* sirve para contar una respuesta. Preguntar «que» no se puede: falta la duda.",
+   "ότι": "*Ότι* es para contar un dato, como «dijo que». Acá alguien pregunta: no sabe si hay tiempo.",
    "να": "*Να* serviría para pedir algo. Acá solo quiere saber si hay tiempo."
   },
   "el24-089": {
@@ -3561,7 +3606,7 @@
    "που": "*Που* necesita una cosa antes, como *το φαγητό που*. Acá falta el «lo»."
   },
   "el24-096": {
-   "Ό,τι": "*Ό,τι* es «lo que», para cosas. El que viene a la fiesta es una persona."
+   "Ό,τι": "*Ό,τι* es «lo que», para cosas. Acá el que puede venir es una persona."
   },
   "el24-105": {
    "ότι": "*Ότι* es para contar lo que sabés o creés. Acá contás lo que tenés ganas de hacer.",
@@ -3592,7 +3637,7 @@
    "στενοχωρήθηκα": "*Στενοχωρήθηκα* es «me puse mal», yo. La que se puso mal es Eleni."
   },
   "el25-021": {
-   "γεννιέται": "*Γεννιέται* es «nace». En una biografía a veces se cuenta así, pero el hecho ya pasó.",
+   "γεννιέται": "*Γεννιέται* es «nace». Entre paréntesis te piden «nació», que ya pasó.",
    "γέννησε": "*Γέννησε* es «parió», «tuvo un hijo». Sócrates es el bebé, no la madre."
   },
   "el25-035": {
@@ -3605,7 +3650,7 @@
    "του καιρού": "*Του καιρού* es «del tiempo» como dueño de algo. Con «depende» el «de» se dice de otra manera."
   },
   "el25-038": {
-   "Por lo menos va a llover.": "«Por lo menos» sería *τουλάχιστον*. Empiezan distinto y no tienen nada que ver.",
+   "Por lo menos va a llover.": "«Por lo menos» sería *τουλάχιστον*. *Μάλλον* dice que es lo más seguro, aunque no lo sabés del todo.",
    "Probablemente ya llovió.": "«Ya llovió» sería *έβρεξε*. *Θα βρέξει* todavía no pasó."
   },
   "el25-039": {
@@ -3621,7 +3666,7 @@
    "αν": "*Αν* es «si», como si no supieras que vino. Lo tenés adelante."
   },
   "el25-070": {
-   "με": "*Με* es «con». El clima no te acompaña en la queja: es de lo que te quejás.",
+   "με": "*Με* es «con». El clima no acompaña a nadie en la queja: es el tema de la queja.",
    "από": "*Από* traduce el «de» del castellano, pero acá el clima es el tema de la queja."
   },
   "el25-071": {
@@ -3648,7 +3693,7 @@
    "για": "*Για* es «para» o «sobre». El tiempo no es el tema: es lo que decide."
   },
   "el25-096": {
-   "que está cerrado de noche": "«Está cerrada» sería *είναι κλειστός*. *Επικίνδυνος* habla de peligro.",
+   "que está cerrado de noche": "«Está cerrado» sería *είναι κλειστός*. *Επικίνδυνος* habla de peligro.",
    "que es el más largo de todos": "«El más largo» sería *ο πιο μακρύς*. Acá opinan sobre el riesgo."
   },
   "el25-099": {
@@ -3870,7 +3915,7 @@
    "Prohibido estacionar.": "Prohibido estacionar sería *Απαγορεύεται η στάθμευση*. *Πωλείται* no prohíbe nada."
   },
   "el28-008": {
-   "για": "*Για* es «para» o el motivo. Dirías que votan a favor de algo, no quién vota.",
+   "για": "*Για* es «para» o el motivo. Dirías que las leyes se votan para el parlamento, no quién las vota.",
    "με": "*Με* es «con», una herramienta. El parlamento no es una herramienta: es el que vota."
   },
   "el28-009": {
@@ -3881,7 +3926,7 @@
    "γραφόταν": "*Γραφόταν* es para una sola cosa, «se escribía». *Τα γράμματα* son varias cartas."
   },
   "el28-021": {
-   "Santorini hoy se llama Thera.": "Es al revés: *παλιά* es «antes». Hoy se llama Santorini.",
+   "Santorini hoy se llama Thera.": "*Λεγόταν* es «se llamaba» y *παλιά* es «antes»: habla del pasado. «Hoy se llama» sería *σήμερα λέγεται*.",
    "En Santorini antes se hablaba de Thera.": "«Se hablaba de» sería *μιλούσαν για*. *Λεγόταν* acá da el nombre viejo."
   },
   "el28-022": {
@@ -4788,7 +4833,7 @@
    "για": "*Για* es «para». El castellano «excepto por Nikos» puede tentar, pero en griego no se arma así."
   },
   "el35-077": {
-   "ενώ": "*Ενώ* es «mientras que»: compara dos cosas. Acá la entrada es lo que te dejan pasar mostrando.",
+   "ενώ": "*Ενώ* es «mientras que»: compara dos cosas. Acá la entrada es la condición: sin ella no te dejan pasar.",
    "αν και": "*Αν και* es «aunque»: diría que la entrada molesta. Es justo lo que te hace falta."
   },
   "el35-078": {
@@ -4797,7 +4842,7 @@
   },
   "el35-080": {
    "ότι": "*Ότι* es el «que» de «dijo que». No dice con qué intención viniste.",
-   "αν και": "*Αν και* es «aunque». Verme no es un obstáculo, es el motivo del viaje."
+   "αν και": "*Αν και* es «aunque». Ver al otro no es un obstáculo: es para lo que viniste."
   },
   "el35-087": {
    "πιο": "*Πιο* es «más», para comparar con otro. Acá no hay otro, hay un resultado después de *ώστε*.",
@@ -5098,7 +5143,7 @@
    "a un enfermo": "A un enfermo se le dice *περαστικά*. Acá se festeja una vida juntos."
   },
   "el38-060": {
-   "a los que se casan": "A los que se casan se les dice *να ζήσετε*. *Εκατοστήσεις* le habla a uno solo, de sus años.",
+   "a los que se casan": "A los que se casan se les dice *να ζήσετε*. *Εκατοστίσεις* le habla a uno solo, de sus años.",
    "al que se muda": "La palabra esconde *εκατό*, cien: son años de vida. Una mudanza no tiene que ver."
   },
   "el38-061": {
@@ -5166,7 +5211,7 @@
   },
   "el38-102": {
    "Να ζήσετε!": "*Να ζήσετε!* es para los novios: les desea vida a ellos. Acá se desea por el bebé.",
-   "Να τα εκατοστήσεις!": "*Να τα εκατοστήσεις!* es para el que cumple años. Habla de llegar a cien, y a uno solo."
+   "Να τα εκατοστίσεις!": "*Να τα εκατοστίσεις!* es para el que cumple años. Habla de llegar a cien, y a uno solo."
   },
   "el38-103": {
    "Να σας ζήσει!": "*Να σας ζήσει!* desea que viva otro, el bebé. En la boda se les desea a ellos dos.",
@@ -5197,7 +5242,7 @@
   },
   "el39-012": {
    "στάλθηκαν": "*Στάλθηκαν* es «se mandaron», ya fue. Con *θα* el envío todavía está por venir.",
-   "στέλνονται": "*Στέλνονται* es «se mandan», como costumbre. Acá van a llegar una vez, a tu celular."
+   "στέλνονται": "*Θα στέλνονται* sería que se mandan siempre así, como costumbre. *Αύριο* es una sola vez."
   },
   "el39-014": {
    "γραμμένο": "*Γραμμένο* es para una sola cosa. *Τα ονόματα* son varios nombres.",
@@ -5220,7 +5265,7 @@
    "Η Άννα είπε να έρθει.": "*Είπε να έρθει* es «dijo que viniera otro». Anna no pidió nada: avisó que venía ella."
   },
   "el39-037": {
-   "του κράτος": "*Κράτος* no cambió nada, y después de *του* el final tiene que cambiar."
+   "του κράτος": "*Κράτος* quedó igual que en el diccionario. Después de *του* el final tiene que cambiar."
   },
   "el39-040": {
    "βαθύ": "*Βαθύ* va con palabras de *το*, como *το ποτάμι*. La cueva es de *η*.",
@@ -5399,7 +5444,7 @@
   },
   "el40-066": {
    "según la ley": "«Según» llevaría *τον*: *κατά τον νόμο*. Acá dice *του*, y va en contra.",
-   "durante la ley": "«Durante» también se dice con *κατά*, pero con cosas que duran, como *κατά τη διάρκεια*. Una ley no."
+   "durante la ley": "«Durante» también se dice con *κατά*, pero con *τον* o *τη*: *κατά τον πόλεμο*, «durante la guerra». Acá dice *του*, y con *του* es «contra»."
   },
   "el40-070": {
    "μέσω": "*Μέσω* es «por medio de»: la huelga sería el camino para cerrar. Es la causa.",
@@ -5432,7 +5477,7 @@
    "εργασίες": "*Εργασίες* son los trabajos, las tareas. Los aumentos los piden las personas."
   },
   "el40-095": {
-   "los empleados": "Los empleados son *οι υπάλληλοι*. Acá se llama a quien le interese, trabaje ahí o no.",
+   "los empleados": "Los empleados son *οι υπάλληλοι*. Acá tiene que llamar el que tenga interés, trabaje ahí o no.",
    "los vecinos": "Los vecinos son *οι γείτονες* o *οι κάτοικοι*. Acá no importa dónde viven, importa que les interese."
   },
   "el40-100": {
@@ -5671,7 +5716,7 @@
   },
   "el42-037": {
    "un dato confirmado": "Confirmado sería *επιβεβαιώθηκε*. *Φήμες* son cosas que se dicen por ahí.",
-   "una declaración del intendente": "El intendente aparece, pero no habla: hablan otros de él. Para eso haría falta *δήλωσε*."
+   "una declaración del intendente": "El intendente aparece, pero no habla: otros hablan de él. Para que fuera una declaración suya haría falta *δήλωσε ο δήμαρχος*."
   },
   "el42-038": {
    "un dato confirmado": "Lo confirmado es que habló. Si de verdad no sabía nada, solo lo dice él.",
@@ -5788,7 +5833,7 @@
    "είκοσι πέντε τοις εκατό": "*Είκοσι πέντε* es veinticinco: te comiste la coma. Es diez veces más."
   },
   "el43-020": {
-   "τέσσερις": "*Τέσσερις* va con cosas de *ο* o de *η*, como *τέσσερις μέρες*. Acá no contás cosas así.",
+   "τέσσερις": "*Τέσσερις* va con cosas de *ο* o de *η*, como *τέσσερις μέρες*. Delante de *τοις εκατό* no hay ninguna cosa: va el número como al contar, *τέσσερα*.",
    "τέταρτα": "*Τέταρτα* son «cuartos», como un cuarto de hora. Acá hace falta el cuatro."
   },
   "el43-022": {
@@ -5926,7 +5971,7 @@
   },
   "el44-018": {
    "απαιτείται": "Va con una sola cosa: *απαιτείται άδεια*. Acá los documentos son tres.",
-   "απαιτούν": "Es «ellos exigen»: los documentos estarían exigiendo algo. Acá son lo que se exige."
+   "απαιτούν": "Es «exigen»: hablarías de alguien que exige, como la oficina. La consigna dice «se requieren», sin nadie que lo pida, y para eso el verbo termina en *-νται*."
   },
   "el44-019": {
    "La solicitud fue presentada por internet.": "«Fue» cuenta algo que ya pasó. *Υποβάλλεται* dice cómo se hace siempre el trámite.",
@@ -5972,7 +6017,7 @@
    "Τα λέμε,": "Es «nos vemos» o «hablamos», para gente de confianza. Una carta formal no se despide así."
   },
   "el44-057": {
-   "εγκρίνει": "Es «él aprueba». Aprobar le toca a la oficina, y acá sos vos quien entrega el papel."
+   "εγκρίνει": "Acá sería «que apruebe», y lo haría la oficina. La consigna pide «presentar», y eso lo hace el que entrega el papel."
   },
   "el44-058": {
    "προθεσμία": "*Προθεσμία* es el plazo, la fecha límite. A una fecha no se le pone un sello.",
@@ -6166,7 +6211,7 @@
   },
   "el45-087": {
    "Μου τη δίνει αυτή η καθυστέρηση.": "*Μου τη δίνει* es «me revienta». Decírselo al banco por escrito suena a pelea.",
-   "Ρε παιδιά, τι καθυστέρηση είναι αυτή;": "*Ρε παιδιά* es «che, chicos». Así le hablás a tus amigos, no a un banco."
+   "Ρε παιδιά, τι καθυστέρηση είναι αυτή;": "*Ρε παιδιά* es «che, chicos». Así les hablás a tus amigos, no a un banco."
   },
   "el45-088": {
    "a un juez": "A un juez no le decís *φίλε*, «amigo», ni le contás así que la embarraste.",
@@ -6205,7 +6250,7 @@
   },
   "el46-001": {
    "Μάλιστα": "*Μάλιστα* le daría la razón al otro, «sí, claro», y acá le estás discutiendo.",
-   "Καν": "*Καν* necesita un «no» en la frase y va después del verbo. No sirve para arrancar una protesta."
+   "Καν": "*Καν* es «siquiera», y acompaña a un «no»: *δεν… καν*, *ούτε καν*. No sirve para arrancar una protesta."
   },
   "el46-002": {
    "μα": "*Μα* es «pero», y chocaría con el *και* de adelante. Acá no se opone nada: se agrega algo.",
@@ -6228,7 +6273,7 @@
    "Μάλιστα": "*Μάλιστα* es «sí, señor». Sirve para contestar, no para pedir."
   },
   "el46-008": {
-   "καν": "*Καν* necesita un «no» en la frase: *δεν θα έρθει καν*. Acá preguntás si viene.",
+   "καν": "*Καν* es «siquiera», y casi siempre va con un «no»: *δεν θα έρθει καν*. No dice que te lo preguntás a vos mismo.",
    "δα": "*Δα* se pega a palabras como *όχι* o *τώρα* para darles fuerza. No muestra que te lo preguntás."
   },
   "el46-009": {
@@ -6275,7 +6320,7 @@
    "Sí, pero despacio.": "«Despacio» sería *σιγά*. *Καλά* es «bien», y dicho con ese tono es una burla."
   },
   "el46-051": {
-   "Καν": "*Καν* es «siquiera», y no abre una frase. Va después del verbo, con un «no» adelante.",
+   "Καν": "*Καν* es «siquiera», y necesita un «no» cerca: *δεν… καν*. No sirve para protestar al principio de la frase.",
    "Άραγε": "*Άραγε* es «me pregunto». Acá no tenés dudas: decís que no es verdad."
   },
   "el46-052": {
@@ -6303,7 +6348,7 @@
    "μάλιστα": "*Μάλιστα* suma algo que sí pasa, «y encima». Para «ni eso» no sirve."
   },
   "el46-064": {
-   "καν": "*Καν* necesita un «no» en la frase. Acá preguntás si viene, y nadie negó nada.",
+   "καν": "*Καν* es «siquiera», y casi siempre va con un «no». La consigna pide «me pregunto», y eso no lo dice.",
    "μάλιστα": "*Μάλιστα* afirma, «sí, señor» o «y encima». No pega con algo que todavía te preguntás."
   },
   "el46-065": {
@@ -6464,7 +6509,7 @@
    "Ίσως ο Νίκος έφυγε ήδη.": "*Ίσως* es «quizás». Aunque diga «ya», *ήδη*, sigue siendo una duda."
   },
   "el47-051": {
-   "βρέξεις": "Termina en *-εις*, «vos». Sería «aunque llovieras vos», y la lluvia va siempre en *-ει*."
+   "βρέξεις": "Termina en *-εις*, la de «vos»: sería «aunque vos lluevas». Acá nadie llueve, cae la lluvia, y eso va con *-ει*: *βρέξει*."
   },
   "el47-052": {
    "Ακόμα κι αν": "Sería «aunque llueva»: no sabrías si llueve. Pero la consigna dice que es un hecho.",
@@ -6723,7 +6768,7 @@
    "Pide que le repitan.": "Pedir que repitan sería *μπορείτε να το επαναλάβετε;*. Acá busca el hilo para seguir él."
   },
   "el49-019": {
-   "ιός": "*Ιός* es «virus», y de eso habla la oración. Sin ella no sabrías qué es lo que cambia.",
+   "ιός": "*Ιός* es «virus», y de eso habla la oración. Sin esa palabra no sabrías qué es lo que cambia.",
    "γρήγορα": "*Γρήγορα* es «rápido», y es el dato: cómo cambia el virus. Eso sí se anota."
   },
   "el49-020": {
@@ -6772,7 +6817,7 @@
   },
   "el49-062": {
    "dice otra cosa": "La idea es la misma de antes. Lo que cambia son las palabras, y eso es *λόγια*.",
-   "da un número": "No hay ningún número. *Άλλα* es «otras», aunque suene parecido a algo que se cuenta."
+   "da un número": "No hay ningún número en la frase. *Άλλα* es «otras» y *λόγια*, «palabras»: «en otras palabras»."
   },
   "el49-063": {
    "la conclusión": "La conclusión se abre con *συνοψίζοντας* o *επομένως*. *Παράδειγμα* anuncia un caso concreto.",
@@ -6826,7 +6871,7 @@
   },
   "el49-094": {
    "διατροφή": "*Διατροφή* es la alimentación. Con ella no se habla, se come.",
-   "αναπνοή": "*Αναπνοή* es la respiración. Terminan parecido, pero acá se cuenta cómo suena su griego."
+   "αναπνοή": "*Αναπνοή* es la respiración, el aire que entra y sale. Acá se cuenta cómo suena su griego."
   },
   "el49-098": {
    "el número ocho": "Un ocho no tendría sentido adelante de «venís». Está puesto por cómo se ve, no por lo que vale.",
@@ -6913,8 +6958,8 @@
    "Se va a discutir el presupuesto.": "«Se va a discutir» sería *θα συζητηθεί*. Acá no hay *θα*: la reunión ya fue."
   },
   "el50-052": {
-   "αναφέρεται": "*Αναφέρεται* es «se refiere», y pide *σε*: *αναφέρεται σε αλλαγές*. Con *ότι* no va.",
-   "χωρίζεται": "*Χωρίζεται* es «se divide». Eso lo hace un texto en partes, no un autor."
+   "αναφέρεται": "*Αναφέρεται* es «se refiere», y siempre a algo: *αναφέρεται σε αλλαγές*. Acá atrás viene *ότι*, y el autor afirma algo.",
+   "χωρίζεται": "*Χωρίζεται* es «se divide». Un texto se divide en partes, un autor no."
   },
   "el50-053": {
    "Συμφωνώ με τον συγγραφέα σε όλα.": "Es «estoy de acuerdo con el autor en todo». Contás tu opinión, y no lo que dice el artículo.",
@@ -6925,7 +6970,7 @@
    "los pongo al final": "*Παραλείπω* no los cambia de lugar: los deja afuera. Ponerlos es *βάζω*."
   },
   "el50-060": {
-   "la copio tal cual está": "Copiar es *αντιγράφω*. Con *παρα-* la decís al lado, de otra manera.",
+   "la copio tal cual está": "Copiar es *αντιγράφω*. *Παραφράζω* es decir la misma idea con otras palabras.",
    "la borro del texto": "Borrar es *σβήνω*. La idea queda, lo que cambiás son las palabras."
   },
   "el50-064": {
@@ -6955,10 +7000,10 @@
   },
   "el50-082": {
    "ομιλία": "*Ομιλία* es la charla. Lo que cambia con los años es qué entendemos por libertad.",
-   "διαφάνεια": "*Διαφάνεια* es la diapositiva, o la transparencia. La libertad no tiene una que cambie sola."
+   "διαφάνεια": "*Διαφάνεια* es la diapositiva de una charla, o la transparencia. Lo que cambia con el tiempo es la idea que tenemos de la libertad."
   },
   "el50-083": {
-   "από": "*Από* con este verbo es «separarse de»: *χωρίζεται από τη χώρα*. Acá se cuentan las partes.",
+   "από": "*Από* con este verbo es «separarse de»: *το νησί χωρίζεται από τη στεριά*, «la isla está separada de la tierra firme». Acá se cuentan las partes.",
    "για": "*Για* es «para» o «por». Dirías que se divide a causa de las secciones, y son sus partes."
   },
   "el50-084": {
@@ -7013,7 +7058,7 @@
   },
   "el51-010": {
    "επιστολή": "*Επιστολή* es una carta. Se le manda a alguien, no se escribe para juzgar una novela.",
-   "παρένθεση": "*Παρένθεση* es el paréntesis, el signo ( ). No puede ser buena ni mala con una novela."
+   "παρένθεση": "*Παρένθεση* es el paréntesis, el signo ( ). Un signo no opina sobre una novela, y acá hace falta un texto que la elogie."
   },
   "el51-011": {
    "un texto de otro autor antes del tuyo": "Eso es el prólogo de un libro en castellano. Acá *παρουσιάζεις* te habla a vos: lo escribís vos.",
@@ -7137,7 +7182,7 @@
    "διορθώνεις": "Con la *-ς* es «vos corregís». El que corrige es el maestro, *ο δάσκαλος*."
   },
   "el51-088": {
-   "διορθώσει": "Suena igual, pero así es la forma que va con *θα* o *να*: *θα διορθώσει*, «va a corregir»."
+   "διορθώσει": "Al decirlas se nota: en *διόρθωση* la fuerza cae en *διό*, y en *διορθώσει*, en *θώ*. Ésta es la forma que va con *θα* o *να*: *θα διορθώσει*, «va a corregir»."
   },
   "el51-094": {
    "ο: la de una cosa": "La *ο* cierra palabras de *το*, como *το βιβλίο*. Corregir es algo que hacés, no una cosa.",
@@ -7152,7 +7197,7 @@
    "διορθώσω": "*Διορθώσω* es «corregir»: cambiarías la decisión. Vos la mantenés y das tus razones."
   },
   "el51-108": {
-   "el laicismo": "Suena parecidísimo, pero el laicismo es separar la Iglesia del Estado. Eso es *η κοσμικότητα*.",
+   "el laicismo": "Suena parecidísimo, pero el laicismo es separar la Iglesia del Estado. Acá se habla de decirle a la gente lo que quiere oír, y eso es el populismo.",
    "la corrupción": "La corrupción es *η διαφθορά*. Acá nadie roba: le dicen a la gente lo que le gusta."
   },
   "el51-109": {
@@ -7315,7 +7360,7 @@
    "δράση": "*Δράση* es lo que uno hace. *Μπαίνω σε δράση* es «entrar en acción», como un equipo de rescate."
   },
   "el-ex-031": {
-   "διάταξή": "Cambia una letra y queda «en su artículo de ley». Vos ofrecés tu ayuda.",
+   "διάταξή": "*Διάταξη* también se traduce «disposición», y por eso engaña. Pero es la disposición de una ley, lo que la ley manda. Vos ofrecés tu ayuda.",
    "διάλεξή": "Es «en su conferencia»: dirías que te quedás sentado escuchándola. Vos ofrecés tu ayuda."
   },
   "el-ex-032": {

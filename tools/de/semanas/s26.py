@@ -62,7 +62,8 @@ WEEK = {
                     ["Das Büro *des Kollegen* ist im zweiten Stock.", "La oficina del compañero está en el segundo piso."],
                     ["Die Meinung *des Kunden* ist wichtig.", "La opinión del cliente es importante."],
                 ],
-                "warn": "*Anna**'s*** es del inglés. En alemán va sin apóstrofo.",
+                "warn": ("*Anna**'s*** es del inglés. En alemán va sin apóstrofo. Solo se acepta en el nombre de "
+    "un negocio, como *Eva's Blumenladen*, y así lo vas a ver en carteles."),
                 "q": [
                     q("«la valija de Peter»", "Peters Koffer", ["Peters Koffer", "Peter's Koffer", "Peter Koffer"],
                       why="El dueño va adelante con una *-s* pegada y sin apóstrofo: *Peters Koffer*. *Peter's* es del inglés."),

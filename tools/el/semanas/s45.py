@@ -111,7 +111,8 @@ WEEK = {
     "***Την πάτησα*** es «caí como un gil» y ***την κάνω***, «me las tomo». ***Μου τη "
     "δίνει*** es «me saca», me pone de mal humor."),
   "p": [("Adelante va la persona que se enoja, y cambia: ***σου** τη δίνει* es «te saca» y "
-     "***της** τη δίνει*, «la saca a ella». El *τη* queda siempre igual.")],
+     "***της** τη δίνει*, «la saca a ella». El *τη* no cambia con la persona. Solo recupera "
+     "su *-ν* delante de una vocal: *μου **την** έδωσε*, me sacó.")],
                 "table": {"head": ["Expresión", "Quiere decir", "Ejemplo"], "rows": [
                     ["μου τη δίνει", "me saca", "Μου τη δίνει όταν αργείς."],
                     ["σου τη δίνει", "te saca", "Σου τη δίνει η κίνηση;"],

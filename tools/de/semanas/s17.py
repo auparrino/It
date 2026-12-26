@@ -72,7 +72,7 @@ WEEK = {
                     ["Ich habe *Fieber* und *Husten*.", "Tengo fiebre y tos."],
                     ["Seit gestern habe ich *Schnupfen*.", "Desde ayer estoy resfriado (con mocos)."],
                 ],
-                "warn": "No empieces con *ich*. «Me duele» es *mir tut … weh*.",
+                "warn": "Con *wehtun* no empieces con *ich*. «Me duele» es *mir tut … weh*.",
                 "tip": "*Fieber*, *Husten* y *Schnupfen* van sin artículo: *ich habe Fieber*.",
                 "q": [
                     q("¿Cómo decís «me duele la espalda»?", "Mir tut der Rücken weh.", ["Mir tut der Rücken weh.", "Ich tue der Rücken weh.", "Mich tut der Rücken weh."],
@@ -151,7 +151,9 @@ WEEK = {
     "qué te lavás, el «me» pasa a *mir*: *ich wasche **mir** die Hände*, me lavo las manos."),
                 "p": [("Contá las cosas. Si solo estás vos, va *mich*. Si hay algo más, como las manos, los "
      "dientes o la pierna, va *mir*. Con *du* pasa lo mismo: *dich* si estás solo, *dir* si "
-     "hay algo más. Las demás personas no cambian.")],
+     "hay algo más. Las demás personas no cambian."),
+    ("Esa otra cosa tiene que ir directa, sin una palabrita como *an* adelante. En *ich habe "
+     "**mich** am Knie verletzt*, me lastimé la rodilla, hay un *am*, y sigue *mich*.")],
                 "table": {"head": ["Persona", "Acusativo", "Dativo"], "rows": [
                     ["ich", "Ich wasche mich.", "Ich wasche mir die Hände."],
                     ["du", "Du wäschst dich.", "Du wäschst dir die Hände."],
@@ -247,10 +249,14 @@ WEEK = {
             },
             {
                 "h": "Mir ist kalt, das ist mir egal: el dativo de quien lo siente",
-                "r": ("Lo que sentís va con *mir*, no con *ich*. «Tengo frío» es ***mir** ist kalt*. «Me da "
-    "igual» es *das ist **mir** egal*, y «me da vergüenza», *das ist **mir** peinlich*."),
+                "r": ("Hay cosas que se sienten y que en alemán van con *mir*, no con *ich*. «Tengo frío» es "
+    "***mir** ist kalt*. «Me da igual» es *das ist **mir** egal*, y «me da vergüenza», *das "
+    "ist **mir** peinlich*."),
                 "p": [("En estas frases con *ist*, el «me» del castellano te avisa que va *mir*. Falla en "
-     "«tengo frío» y en «estoy aburrido», que no tienen «me» y en alemán igual llevan *mir*.")],
+     "«tengo frío», en «estoy aburrido» y en «estoy descompuesto», que no tienen «me» y en "
+     "alemán igual llevan *mir*."),
+    ("No todo lo que sentís va así. Con «cansado» y con «triste» se sigue usando *ich*: *ich "
+     "bin müde*, *ich bin traurig*.")],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Mir ist kalt / warm.", "Tengo frío / calor."],
                     ["Mir ist schlecht / schwindlig.", "Estoy descompuesto/a / mareado/a."],

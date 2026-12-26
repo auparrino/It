@@ -1707,6 +1707,177 @@
   },
   "de36-021": {
    "prompt": "Elegí el verbo que falta."
+  },
+  "de16-020": {
+   "stem": "Wer hat ___ Geld, Anna oder Paul? (quién de los dos tiene más)"
+  },
+  "de03-076": {
+   "note": "*-heit* y *-ung* son siempre *die*, y *-ion* casi siempre."
+  },
+  "de07-100": {
+   "note": "*Ich möchte gern* es «quisiera»: así se pide algo con amabilidad. *Ich will* suena brusco."
+  },
+  "de01-012": {
+   "note": "La *h* tras la vocal no suena: la alarga. En *Sohn* (hijo) la *o* se estira."
+  },
+  "de03-078": {
+   "note": "Aunque no te acuerdes de la palabra, termina en *-ung*: *die*."
+  },
+  "de10-099": {
+   "note": "*Der Schrank*: siempre con *der*, sea el ropero o la alacena."
+  },
+  "de24-096": {
+   "note": "Les escribimos **a ellos**: plural y dativo, *denen*. Con varios, *den* es solo el artículo: *den Gästen*."
+  },
+  "de24-042": {
+   "options": [
+    "was",
+    "dass",
+    "wo"
+   ]
+  },
+  "de24-038": {
+   "options": [
+    "was",
+    "dass",
+    "der"
+   ]
+  },
+  "de24-107": {
+   "options": [
+    "was",
+    "dass",
+    "der"
+   ]
+  },
+  "de27-104": {
+   "options": [
+    "Lass",
+    "Lassen",
+    "Mach"
+   ]
+  },
+  "de22-089": {
+   "options": [
+    "auf sie",
+    "darauf",
+    "auf ihr"
+   ]
+  },
+  "de23-017": {
+   "note": "Con *morgen* el presente alcanza. *Ich werde dich morgen anrufen* es correcto, pero suena a promesa formal. *Ich rufe dich morgen anrufen* mezcla las dos."
+  },
+  "de20-120": {
+   "options": [
+    "von der",
+    "bei der",
+    "von die"
+   ]
+  },
+  "de22-008": {
+   "prompt": "Le acaban de dar una buena noticia. Elegí la preposición.",
+   "stem": "Er freut sich ___ die gute Nachricht."
+  },
+  "de26-032": {
+   "stem": "___ der Fahrt habe ich geschlafen. (mientras viajaba)"
+  },
+  "de19-036": {
+   "stem": "Wir suchen freundlich___ Mitarbeiter. (varios)",
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de47-091": {
+   "note": "*Nicht* está pegado a *dich*: era otra persona, no vos."
+  },
+  "de47-005": {
+   "note": "*Mir* es una palabrita corta y se adelanta, incluso antes de *meine Nachbarin*, que es la que ayuda."
+  },
+  "de50-072": {
+   "note": "«Por lo cual», a causa de eso: *wodurch*."
+  },
+  "de48-023": {
+   "options": [
+    "zur",
+    "an der",
+    "von der"
+   ]
+  },
+  "de37-113": {
+   "options": [
+    "otros",
+    "el autor del delito mismo",
+    "nadie: es seguro"
+   ]
+  },
+  "de46-101": {
+   "answer": "Ya debe de estar en casa.",
+   "options": [
+    "Ya debe de estar en casa.",
+    "Está bien en casa.",
+    "Quiere irse a casa."
+   ]
+  },
+  "de17-019": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-016": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-017": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-018": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-019": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-020": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-021": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-034": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-035": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-037": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-038": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de19-051": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de20-050": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de21-063": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de25-056": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de26-019": {
+   "prompt": "Elegí cómo queda la palabra (el adjetivo sin artículo, con ein o con der)."
+  },
+  "de26-020": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de33-051": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de33-052": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de41-016": {
+   "prompt": "Elegí cómo queda la palabra."
+  },
+  "de45-018": {
+   "prompt": "Elegí cómo queda la palabra (saludo informal a un hombre)."
   }
  },
  "sacar": {
@@ -1865,7 +2036,7 @@
    "«tseit»": "La *ts* está bien, pero *ei* no se lee «ei» como en «reina»: suena «ai», como en «baile»."
   },
   "de01-012": {
-   "Sonne": "Las dos *n* juntas avisan que la vocal de antes es corta: *Sonne* se dice rápido, «zóne».",
+   "Sonne": "Las dos *n* juntas avisan que la vocal de antes es corta: la *o* de *Sonne* se dice de un golpe.",
    "Mutter": "Las dos *t* juntas acortan la vocal: la *u* de *Mutter* se dice de un golpe."
   },
   "de01-013": {
@@ -1970,7 +2141,7 @@
   },
   "de01-048": {
    "«beta»": "Se parece a la beta griega solo en el dibujo. No es una b ni se llama así.",
-   "«doble ese»": "«Doble ese» es como suena si no podés escribirla (*ss*), pero la letra tiene nombre propio."
+   "«doble ese»": "Si no tenés la letra en el teclado, escribís dos eses (*ss*). Pero la letra tiene su propio nombre, y no es ése."
   },
   "de01-049": {
    "Wie geht es Ihnen?": "Es «¿cómo está usted?». Es amable, pero no te ayuda a escribir el apellido.",
@@ -1998,7 +2169,7 @@
    "Wien": "En *Wien* las letras van al revés, primero la *i*. Por eso es Viena y no el vino, *Wein*."
   },
   "de01-064": {
-   "sei": "*Sei* tiene la *e* adelante, y entonces se dice «zai».",
+   "sei": "*Sei* tiene la *e* adelante de la *i*, y entonces suena «ai», como en *nein*.",
    "neu": "*Neu* lleva *eu*, que suena «oi», y quiere decir «nuevo»."
   },
   "de01-065": {
@@ -2017,7 +2188,7 @@
    "como una u": "La *v* no es una vocal ni se lee como la *w* inglesa. En *Vater* se oye el aire que sopla."
   },
   "de01-069": {
-   "«st», como en «estar»": "Así suena *st* en el medio o al final, como en *ist*. Al principio la *s* cambia.",
+   "«st», como en «estar»": "Así suena *st* al final, como en *ist*. Al principio de la palabra la *s* cambia y suena «sh».",
    "«es», con una e adelante": "Esa «e» la ponemos nosotros por costumbre. En alemán la palabra empieza directo con la *s*."
   },
   "de01-070": {
@@ -2167,7 +2338,7 @@
   },
   "de02-043": {
    "Was": "Es calcar el «what» del inglés. En alemán se pregunta «cómo», igual que en castellano.",
-   "Wer": "*Wer* es «quién»: con ese verbo no va. Preguntás el nombre de alguien que tenés enfrente."
+   "Wer": "*Wer* es «quién». Acá no preguntás quién es Ben: le preguntás cómo se llama."
   },
   "de02-044": {
    "In Berlin Paul wohnt.": "Quedó *Paul* segundo y el verbo último. En alemán nada más que una cosa puede ir antes del verbo."
@@ -2226,7 +2397,7 @@
   },
   "de02-101": {
    "Was": "Tienta por el «what» inglés. En alemán el nombre se pregunta con «cómo».",
-   "Wer": "*Wer* es «quién», y va con *sein*: *Wer bist du?*"
+   "Wer": "*Wer* es «quién». Con él preguntarías *Wer bist du?*, «¿quién sos?», que es otra pregunta y lleva otro verbo."
   },
   "de02-102": {
    "Was": "*Was* preguntaría por una cosa. Contestaron *Paul*, una persona.",
@@ -2365,11 +2536,11 @@
    "Der": "*Der* no va ni por la chica ni por la palabra."
   },
   "de03-076": {
-   "que van con «das»": "*Das* es la pista de otra terminación, *-chen*. Con estas tres no va nunca.",
+   "que van con «das»": "*Das* es la pista de otra terminación, *-chen*. Ninguna de estas tres palabras lo lleva.",
    "que van con «der»": "*Der* no va con ninguna de las tres. En castellano también son «la»: la libertad, la vivienda, la información."
   },
   "de03-077": {
-   "que van con «der»": "Que en castellano digas «el pancito» no cuenta. Ninguna palabra con ese *-chen* chiquito lleva *der*.",
+   "que van con «der»": "Que en castellano digas «el pancito» no cuenta. Cuando *-chen* quiere decir «-ito», la palabra nunca lleva *der*.",
    "que van con «die»": "La chica te hace pensar en *die*, pero fijate que el pancito termina igual y no es mujer."
   },
   "de03-078": {
@@ -2687,7 +2858,7 @@
    "Nein": "*Nein* le daría la razón: no dormís hasta tarde. Pero decís que dormís hasta las diez."
   },
   "de06-096": {
-   "In der": "*In der* es solo para la noche cerrada, *in der Nacht*. *Abend* es la tardecita, y es *der*."
+   "In der": "*In der* va con *Nacht*, que es *die*. *Abend* es *der*, y con las partes del día que son *der* se dice *am*."
   },
   "de06-097": {
    "Am": "*Am* va con *Morgen, Abend* y los días. *Nacht* no los sigue.",
@@ -2801,7 +2972,7 @@
    "kannst": "*Kannst nicht* es que no podés, por ejemplo por otro compromiso. Acá solo no hace falta."
   },
   "de07-100": {
-   "will": "*Will* es «quiero», seco. Con *gern* no combina, y pedir así queda brusco.",
+   "will": "*Will* es «quiero», seco. Se entiende, pero para pedir algo queda brusco. «Quisiera» es *ich möchte gern*.",
    "muss": "*Muss* es «tengo que». Nadie te obliga a tomar un café con gusto."
   },
   "de07-103": {
@@ -2971,7 +3142,7 @@
    "zum": "*Zum* es *zu dem*, y va con las de *der* y *das*, como *zum Bahnhof*. El correo es *die Post*."
   },
   "de09-041": {
-   "Doble a la derecha en el semáforo.": "«Doble a la derecha» llevaría *rechts*. Acá la palabra larga dice que no dobles.",
+   "Doble a la derecha en el semáforo.": "«Doble a la derecha» llevaría *rechts*. Acá dice *geradeaus*, que es seguir derecho, sin doblar.",
    "Siga derecho después del semáforo.": "*Bis* marca hasta dónde. «Después del semáforo» sería *nach der Ampel*."
   },
   "de09-042": {
@@ -3340,7 +3511,7 @@
    "schmeckst": "*Schmeckst* sería «vos tenés gusto a…». No le estás hablando a la torta."
   },
   "de13-033": {
-   "Ich gefalle die Stadt.": "Es calcar «yo gusto la ciudad». Ahí la que gustás sos vos, no la ciudad."
+   "Ich gefalle die Stadt.": "Es calcar «yo gusto de la ciudad». Pero *ich gefalle* quiere decir que vos le gustás a alguien, y acá lo que gusta es la ciudad."
   },
   "de13-034": {
    "sie": "*Sie* es para cuando ella hace algo o con verbos como *sehen*. *Helfen* pide otra forma."
@@ -3352,7 +3523,7 @@
    "er": "*Er* es Paul cuando hace algo, como en *er ist krank*. Acá el que va a verlo sos vos."
   },
   "de13-047": {
-   "seinem": "*Seinem* sería el novio de él. Te lo cruza *Freund*, pero la dueña del «su» es Lena."
+   "seinem": "*Seinem* sería «su» de él. *Freund* es un varón y por eso tienta, pero acá importa de quién es el amigo, y es de Lena."
   },
   "de13-050": {
    "Er hilft uns.": "Ésta está bien: *uns* sirve para «nos» y no cambia nunca, así que no hay error."
@@ -3483,7 +3654,7 @@
    "etwas": "*Etwas* es «algo». Contestaron *Paul*, y Paul es una persona."
   },
   "de14-055": {
-   "Wir ziehen nach Hamburg im März.": "Así, dicho normal, la ciudad quedó antes que el mes. En alemán primero va cuándo.",
+   "Wir ziehen nach Hamburg im März.": "La ciudad quedó antes que el mes. En alemán, dicho sin destacar nada, primero va cuándo y después adónde.",
    "Wir ziehen nach im März Hamburg.": "*Nach* y *Hamburg* van pegados. El mes no puede meterse entre los dos."
   },
   "de14-057": {
@@ -3764,7 +3935,7 @@
    "mehr gut": "«Más buena» tampoco lo decimos nosotros de una pizza. *Gut* no se arma con *mehr*: cambia de palabra."
   },
   "de16-020": {
-   "viel": "*Viel* pregunta quién tiene mucha. Con Anna y Paul comparados, querés saber cuál de los dos tiene más."
+   "viel": "*Viel* es «mucha»: preguntarías quién tiene mucha plata. Acá querés saber cuál de los dos tiene más."
   },
   "de16-021": {
    "die am größten": "*Am größten* va solo al final: *Berlin ist am größten*. Entre *die* y *Stadt* el *am* sobra.",
@@ -3916,7 +4087,7 @@
   },
   "de17-022": {
    "ihn": "*Ihn* es «a él», otra persona. Diría que resfrió a otro, no que se resfrió.",
-   "ihm": "*Ihm* es «a otro», como en *Ich helfe ihm*. Acá el resfriado es él mismo."
+   "ihm": "*Ihm* es «a él», pero a otra persona, como en *Ich helfe ihm*. Acá el resfriado es él mismo."
   },
   "de17-023": {
    "uns": "*Uns* va con *wir*: *Wir müssen uns beeilen*. Acá los apurados son ustedes."
@@ -3954,7 +4125,7 @@
    "Gute Verbesserung!": "*Verbesserung* es mejorar una cosa, como un texto o un aparato. A un enfermo no se le desea eso."
   },
   "de17-049": {
-   "Du sollst ausruhen dich.": "El «te» de «cuidarte» se pega atrás en castellano, pero en alemán no. *Ausruhen* tiene que cerrar la frase.",
+   "Du sollst ausruhen dich.": "*Dich* quedó último, pegado atrás como el «te» de «cuidate». En alemán va enseguida después de *sollst*, y *ausruhen* cierra la frase.",
    "Du dich sollst ausruhen.": "«Vos te…» empieza así en castellano. En alemán entre *du* y *sollst* no entra nada."
   },
   "de17-062": {
@@ -4058,7 +4229,7 @@
   },
   "de18-023": {
    "sondern": "*Sondern* es «sino»: pondría algo en lugar del auto, como *sondern ein Fahrrad*. Acá solo comentás.",
-   "deshalb": "Detrás de *deshalb* iría *ist das*, con el verbo primero. Y «por eso no es problema» no es la idea."
+   "deshalb": "Detrás de *deshalb* vendría enseguida el verbo: *ist das*. Y «por eso no es problema» no es la idea."
   },
   "de18-024": {
    "Ich trinke keinen Kaffee, sondern Tee.": "Está bien: el té ocupa el lugar del café que negaste. Es «sino».",
@@ -4068,7 +4239,7 @@
    "denn": "*Denn* da un motivo: «creo, porque tiene razón». Acá decís qué es lo que creés."
   },
   "de18-029": {
-   "weil": "*Weil* es «porque», y no puede ser el que «es cierto». Falta decir qué cosa es cierta."
+   "weil": "*Weil* es «porque». Con él falta decir qué cosa es cierta: «sé que **eso** es cierto»."
   },
   "de18-031": {
    "Ich finde, das Buch ist gut.": "Está bien: sin *dass*, la segunda parte es una oración común y *ist* queda en el medio."
@@ -4212,7 +4383,7 @@
   },
   "de19-035": {
    "Kalte": "*Kalte* va con *das* adelante: *das kalte Wasser*. Sin nada adelante, falta la *-s* que avisa que es de *das*.",
-   "Kalten": "*Kalten* iría con *der* o con *mit dem*. El agua es de *das*, y acá abre la frase."
+   "Kalten": "*Kalten* va detrás de *mit dem*: *mit dem kalten Wasser*. Acá el agua abre la frase y no tiene nada adelante."
   },
   "de19-036": {
    "freundlichen": "*Freundlichen* va si hay *die* adelante: *die freundlichen Mitarbeiter*. Acá no hay nada adelante."
@@ -4482,7 +4653,7 @@
   },
   "de20-113": {
    "zu": "*Zu Hause* contesta dónde estás. Con *gehe* contás hacia dónde vas.",
-   "in": "«Voy a casa» no lleva *in*. Con *Hause* solo hay dos frases hechas, una para ir y otra para estar."
+   "in": "«Voy a casa» no lleva *in*. Con *Hause* hay dos frases hechas, una para ir y otra para estar."
   },
   "de20-114": {
    "nach": "*Nach Hause* es ir para allá. Con *bleibe* no te movés de donde estás.",
@@ -4497,7 +4668,7 @@
    "bei": "*Bei der Tasche* es al lado del bolso. No cuenta que la saca de ahí."
   },
   "de20-120": {
-   "aus der": "*Aus* mira el lugar por dentro: *aus dem Haus*. Acá *Arbeit* es más la actividad que un edificio."
+   "bei der": "*Bei der Arbeit* es que todavía estás trabajando. Con *komme* ya saliste de ahí."
   },
   "de20-121": {
    "vor": "*Vor zwei Jahren* es un momento que ya pasó, como mudarte. Vivir acá todavía sigue.",
@@ -4633,7 +4804,7 @@
   },
   "de21-082": {
    "erst": "*Erst zehn Euro* diría que por ahora juntaste diez y vas a tener más. Acá es todo lo que hay.",
-   "noch nicht": "*Noch nicht* es «todavía no». Pero los diez euros los tenés: el problema es que son pocos."
+   "noch nicht": "*Noch nicht* es «todavía no», y dirías que ni a diez llegaste. Los diez los tenés: el problema es que son pocos."
   },
   "de21-086": {
    "Möchtest du noch einen Kaffee? – Nein, danke, keinen Kaffee mehr.": "Está bien: para rechazar una cosa se usa *keinen*, y el *mehr* cierra.",
@@ -4647,7 +4818,7 @@
    "Ob": "*Ob* es el «si» de la duda: *Ich weiß nicht, ob…* Acá no hay ninguna duda."
   },
   "de21-108": {
-   "Wenn": "*Wenn* en pasado es «cada vez que». Anoche llegaste a tu casa una sola vez.",
+   "Wenn": "*Wenn* en pasado es «cada vez que». Ayer llegaste a tu casa una sola vez.",
    "Weil": "*Weil* diría que no había nadie *porque* llegaste. Acá solo contás en qué momento fue."
   },
   "de21-109": {
@@ -4671,7 +4842,7 @@
    "an": "*An* va con *denken*, pensar en alguien. Con *warten* no se usa."
   },
   "de22-002": {
-   "von": "*Von* va con *träumen*, soñar con algo. *Denken* pide otra, aunque «pensar en» no te la avise."
+   "von": "*Von* va con *träumen*, soñar con algo. Para decir en qué o en quién pensás, *denken* pide otra."
   },
   "de22-003": {
    "an": "*An* aparece en *interessiert an*, con *sein*: *Sie ist an Musik interessiert*. Con *sich interessieren* no va.",
@@ -4690,7 +4861,7 @@
    "an": "*An* va con *denken*: *Ich denke an das Wochenende*. Alegrarse no se arma con *an*."
   },
   "de22-008": {
-   "auf": "*Auf* es esperar algo con ganas. La noticia ya te la dieron.",
+   "auf": "*Auf* es esperar algo con ganas. A él la noticia ya se la dieron.",
    "für": "*Sich freuen für* va con una persona: *Ich freue mich für dich*. Una noticia no es una persona."
   },
   "de22-024": {
@@ -4751,7 +4922,8 @@
    "auf es": "*Konzert* es de *das*, y por eso pensás en *es*. Pero *auf* y *es* no van uno al lado del otro."
   },
   "de22-089": {
-   "darauf": "*Darauf* sería esperar una cosa, como un paquete. Lena se merece su propio pronombre."
+   "darauf": "*Darauf* sería esperar una cosa, como un paquete. Lena se merece su propio pronombre.",
+   "auf ihr": "*Ihr* va con *mit*: *mit ihr*. Detrás de *warten auf*, «ella» se dice de otra manera."
   },
   "de22-106": {
    "über": "*Über die Reise* sería que ya viajaste y te gustó. Faltan dos semanas.",
@@ -4842,7 +5014,7 @@
    "um zu schwimmen": "Diría «voy *para* nadar», como si explicaras el motivo. Acá solo decís lo que vas a hacer."
   },
   "de23-058": {
-   "zur Party zu kommen": "Así el que iría a la fiesta sos vos. Falta decir quién viene, y es otro."
+   "zur Party zu kommen": "Así el que iría a la fiesta es el mismo que espera, *ich*. Acá el que viene es otro, y hay que nombrarlo: *du*."
   },
   "de23-059": {
    "dass sehe": "*Dass* necesita un *ich* detrás, y tendría que ir antes de *dich*. Así queda sin dueño."
@@ -4863,7 +5035,7 @@
    "…, um zu nicht es vergessen.": "*Zu* quedó lejos de *vergessen*, y no se separan. El «lo» y el «no» van antes."
   },
   "de23-093": {
-   "zu gehen": "«Ir *a*» no tiene nada que ver con este *zu*. *Möchten* se une directo, como «quisiéramos ir»."
+   "zu gehen": "*Zu gehen* va en frases como *Ich habe Lust, ins Kino zu gehen*. *Möchten* se une directo, como «quisiéramos ir»."
   },
   "de23-104": {
    "sein": "«Quiere *ser*» te lleva a *sein*, que es serlo ya. Todavía tiene que estudiar para llegar."
@@ -4911,7 +5083,8 @@
    "die": "*Die* serviría si la ciudad fuera lo que querés o visitás: *die Stadt, die ich liebe*. Nacer pasa *en* ella."
   },
   "de24-038": {
-   "der": "*Der* repite a un hombre o una cosa de *der*. *Nichts* no es nadie ni tiene artículo."
+   "der": "*Der* repite a un hombre o una cosa de *der*. *Nichts* no es nadie ni tiene artículo.",
+   "dass": "«Nada *que* le interese» te lleva a *dass*. Pero ése es el «que» de «creo que», y acá hay que repetir *nichts*."
   },
   "de24-040": {
    "was": "*Was* es para cosas sueltas, como *etwas* o *nichts*. Un panadero es una persona."
@@ -4921,7 +5094,8 @@
    "was": "*Mit was* se oye en preguntas. Acá repetís *Gerät*, que ya está nombrado y tiene artículo."
   },
   "de24-042": {
-   "wo": "*Wo* repite un lugar, como una ciudad. «Lo más lindo» no es un lugar, es lo que viste."
+   "wo": "*Wo* repite un lugar, como una ciudad. «Lo más lindo» no es un lugar, es lo que viste.",
+   "dass": "«Lo más lindo *que* vi» te lleva a *dass*. Pero ése es el «que» de «creo que», y acá hay que repetir lo que viste."
   },
   "de24-054": {
    "beim": "*Beim Zahnarzt* es que todavía estás ahí: *Ich bin beim Zahnarzt*. Con *komme* ya saliste.",
@@ -4956,7 +5130,7 @@
    "der Zug, der abfährt um acht": "Lo juntaste bien, pero se adelantó. La hora va antes y el verbo cierra."
   },
   "de24-096": {
-   "die": "Con *die*, los invitados serían lo que escribieron, como si fueran cartas. Ellos las recibieron."
+   "die": "Con *die*, los invitados serían lo que escribimos, como si fueran cartas. Las cartas les llegaron a ellos."
   },
   "de24-097": {
    "das": "Con *das*, regalarías al nene. El regalo es el libro."
@@ -4965,7 +5139,8 @@
    "die": "*In die* sería entrar a la ciudad. Nacer no es ir hacia un lugar, es estar ahí."
   },
   "de24-107": {
-   "der": "*Der* serviría con una comida de *der*, como *der Kuchen, der mir schmeckt*. «Nada» no tiene artículo."
+   "der": "*Der* serviría con una comida de *der*, como *der Kuchen, der mir schmeckt*. «Nada» no tiene artículo.",
+   "dass": "«Nada *que* me guste más» te lleva a *dass*. Pero ése es el «que» de «creo que», y acá hay que repetir *nichts*."
   },
   "de25-002": {
    "wurdet": "Sin puntitos es «se volvieron», algo que ya pasó. Acá opinás sobre lo que podrían lograr."
@@ -5236,8 +5411,8 @@
    "habe": "*Habe* pediría *geschnitten*, y dirías que te lo cortaste solo. Acá al final está *schneiden*."
   },
   "de27-104": {
-   "Lasse mir": "«Dejame» no te muestra la diferencia. Sos vos quien lo va a hacer, y para eso no va *mir*.",
-   "Mach": "*Mach!* es «¡hacé!». Acá no le pedís que haga algo, sino que te deje hacerlo a vos."
+   "Mach": "*Mach!* es «¡hacé!». Acá no le pedís que haga algo, sino que te deje hacerlo a vos.",
+   "Lassen": "*Lassen* es la forma entera, «dejar». Para pedírselo a uno solo, al que tratás de vos, queda más corta."
   },
   "de28-001": {
    "war": "*War* va con irse, llegar o quedarse, como *ich war gegangen*. Comer no es ir a ningún lado.",
@@ -5362,7 +5537,7 @@
    "O tengo hambre o tengo sed.": "Eso sería *entweder … oder*. *Weder* está escondido adentro de *entweder*, pero niega las dos."
   },
   "de29-004": {
-   "Ich habe nicht weder ein Auto noch ein Fahrrad.": "*Weder* ya es «ni». Con *nicht* adelante estarías negando dos veces, como «no tengo no tengo auto».",
+   "Ich habe nicht weder ein Auto noch ein Fahrrad.": "En castellano decís «*no* tengo *ni*…», con dos negaciones. En alemán *weder* ya niega solo, y *nicht* sobra.",
    "Ich habe weder kein Auto noch kein Fahrrad.": "*Kein* repite la negación que ya hicieron *weder* y *noch*. Con ellos el auto va con *ein*."
   },
   "de29-005": {
@@ -5426,7 +5601,7 @@
    "sowohl": "*Sowohl* suma los dos, y su pareja es *als auch*. Acá hay un *oder* y dice «pero no las dos cosas»."
   },
   "de29-076": {
-   "nicht": "Con *nicht* después iría *und auch kein*. El *noch* de «ni francés» necesita que la frase abra con «ni»."
+   "nicht": "*Nicht* niega una sola cosa y no tiene pareja. El *noch* de «ni francés» necesita que la frase abra con «ni»."
   },
   "de29-081": {
    "aber": "*Aber* sería «pero». Después de «no solo» también en castellano cambiás a «sino».",
@@ -5544,7 +5719,7 @@
    "wäre": "Oír hace *sie hat gehört*. El *wäre* serviría con *gegangen*, por ejemplo."
   },
   "de30-099": {
-   "hätte": "Caerse hace *ich bin hingefallen*. En castellano es «me he caído», con «haber», y por eso tienta *hätte*."
+   "hätte": "Caerse hace *ich bin hingefallen*. En castellano es «me había caído», con «haber», y por eso tienta *hätte*."
   },
   "de30-100": {
    "wäre": "Se dice *ich habe vergessen*. *Wäre* es para verbos de ir, venir o cambiar de estado.",
@@ -6374,7 +6549,7 @@
   },
   "de36-094": {
    "hat": "Con *hat* el mail habría escrito algo. La que escribe es ella.",
-   "werden": "*Werden* es para varios, y la mail es una sola. Además, ya pasó."
+   "werden": "*Werden* es para varios, y el mail es uno solo. Además, ya pasó."
   },
   "de36-097": {
    "wurde": "*Wurde* es que alguien se lo hizo. Desaparecer no te lo hacen: el perro se fue.",
@@ -6571,8 +6746,8 @@
    "la gente": "«La gente dice» es *soll*. Acá el que lo asegura es *der Zeuge*."
   },
   "de37-113": {
-   "el ladrón mismo": "Si lo dijera él, sería *will geflohen sein*. *Soll* pone las palabras en boca de los demás.",
-   "nadie: es seguro": "Si fuera seguro diría *Der Täter ist geflohen*. *Soll* te avisa que es algo que se cuenta."
+   "nadie: es seguro": "Si fuera seguro diría *Der Täter ist geflohen*. *Soll* te avisa que es algo que se cuenta.",
+   "el autor del delito mismo": "Si lo dijera él de sí mismo, iría *will*: *Er will unschuldig sein*. Con *soll* hablan los demás."
   },
   "de37-117": {
    "angeblich": "*Angeblich* es «supuestamente», lo que dicen otros. Acá te lo imaginás vos.",
@@ -6739,7 +6914,7 @@
    "überschlafen": "*Überschlafen* es consultar algo con la almohada antes de decidir. Acá no sonó el despertador."
   },
   "de39-006": {
-   "besprecht": "*Besprecht* es «ustedes charlan», en presente. Después de *haben* cambia la vocal: *sprechen, gesprochen*."
+   "besprecht": "*Besprecht* es «ustedes lo hablan», en presente. Para lo que ya pasó, la *e* se vuelve *o*, como en *helfen, geholfen*."
   },
   "de39-007": {
    "gelungen": "*Gelungen* es que salió bien. Con *leider*, «lamentablemente», tiene que ser al revés.",
@@ -6856,7 +7031,7 @@
    "zweiwöchentlichen": "*Zweiwöchentlich* sería un curso que se da cada dos semanas. Entre paréntesis dice cuánto dura."
   },
   "de40-001": {
-   "Das Fenster lässt nicht öffnen.": "Falta el *sich*. Sin él, la ventana sería la que no deja abrir algo a otro."
+   "Das Fenster lässt nicht öffnen.": "Falta el *sich*. Sin él, la ventana estaría impidiendo que alguien abra otra cosa."
   },
   "de40-002": {
    "ist": "Con *ist* no iría *sich*, y haría falta un *zu*: *ist leicht zu beheben*."
@@ -7013,7 +7188,7 @@
    "Der Kunde hat ein neues Angebot bekommen.": "Esta está bien: acá *der Kunde* es quien recibe la oferta, de él habla la frase, y queda sin *-n*."
   },
   "de41-016": {
-   "unerwartetes": "*Unerwartetes* iría sin nada delante o con *ein*. Acá *eines* ya trae la *-s*, y no se repite."
+   "unerwartetes": "*Unerwartetes* va con palabras de *das*, como *ein unerwartetes Geschenk*. Acá *eines* ya trae la *-s*, y no se repite."
   },
   "de41-022": {
    "Mittels": "*Mittels* es por medio de. La consulta no es una herramienta con la que avisan.",
@@ -7232,7 +7407,7 @@
    "saca la conclusión": "Para concluir usaría algo como *also* o *deshalb*. Acá anuncia que todavía hay algo más."
   },
   "de43-001": {
-   "weiß": "Con *weiß* lo contás como cierto: sabe todo. *Er tut so* avisa que solo lo aparenta.",
+   "weiß": "*Weiß* se oye en la charla, pero cuenta un hecho: «sabe». Él solo lo aparenta, y para «como si supiera» la forma cuidada es otra.",
    "wusste": "*Wusste* es «sabía», algo que pasó de verdad. Para «supiera» hacen falta los dos puntitos."
   },
   "de43-002": {
@@ -7240,7 +7415,7 @@
   },
   "de43-003": {
    "hätte": "Se dice *es ist passiert*, no *es hat passiert*. Por eso acá tampoco sirve *haben*.",
-   "ist": "Con *ist* contás que no pasó nada. Acá sí pasó, y se porta como si no."
+   "ist": "*Ist* se oye en la charla, pero cuenta un hecho: «pasó». Acá se porta como si no hubiera pasado nada, y la forma cuidada es otra."
   },
   "de43-004": {
    "als ob hätte er nichts gehört.": "Mezcla dos maneras. Con *ob*, *hätte* se va al final: *als ob er nichts gehört hätte*."
@@ -7312,7 +7487,7 @@
   },
   "de43-070": {
    "hätte": "*Passieren* no va con *haben*: se dice *es ist passiert*. Por eso *hätte* no pega.",
-   "sei gewesen": "*Passiert sei gewesen* amontona dos verbos de más. Con uno alcanza."
+   "sei gewesen": "*Passiert sei gewesen* junta dos verbos, *sei* y *gewesen*, donde alcanza con uno solo."
   },
   "de43-076": {
    "Wir hätten früher sollen losfahren.": "Los dos verbos del final están dados vuelta: *losfahren* va antes de *sollen*.",
@@ -7653,11 +7828,11 @@
   },
   "de45-070": {
    "geehrter": "La *-r* saluda a un hombre: *geehrter Herr*. Weber acá es *Frau*.",
-   "geehrten": "*Geehrten* no saluda a una sola persona. Es la forma que iría después de *die*, en plural."
+   "geehrten": "*Geehrten* no va en el saludo. Es la forma que iría después de *die*, en plural: *die geehrten Gäste*."
   },
   "de45-071": {
    "geehrte": "*Geehrte* saluda a una mujer: *geehrte Frau*. Klein es *Herr*.",
-   "geehrten": "*Geehrten* iría si fueran varios. Saludás a uno solo, y con *Herr* se tiene que notar la *-r*."
+   "geehrten": "*Geehrten* no va en este saludo, ni siquiera para varios: a varios les decís *geehrte Herren*. Con un solo *Herr* se tiene que notar la *-r*."
   },
   "de45-072": {
    "Frauen": "*Frauen* son mujeres en general. En un saludo se dice «señoras», y es otra palabra.",
@@ -7981,7 +8156,7 @@
    "keinen Mann": "Sería «no conozco a ningún hombre». Acá hablás de uno en particular."
   },
   "de47-020": {
-   "nicht dieses Jahr": "Así negás solo «este año», como si fueran otro. La frase entera necesita el *nicht* más adelante."
+   "nicht dieses Jahr": "Así negás solo «este año», como si fueran otro. Para negar la frase entera, el *nicht* va después de *dieses Jahr*."
   },
   "de47-021": {
    "nicht sich für die Stelle beworben": "*Sich* va enseguida después de *hat*, y el «no» recién detrás.",
@@ -8063,7 +8238,7 @@
    "quién lo dio": "Es *ich*, y está al principio, donde va lo ya sabido."
   },
   "de47-093": {
-   "Ich habe ein Buch meinem Bruder geschenkt.": "Está bien armada para «¿a quién se lo diste?». Acá preguntan **qué** regalaste.",
+   "Ich habe ein Buch meinem Bruder geschenkt.": "Contestaría «¿a quién le regalaste un libro?», porque lo último es *meinem Bruder*. Acá preguntan **qué** regalaste.",
    "Mein Bruder hat ein Buch geschenkt.": "Dice que tu hermano regaló un libro. Preguntan por lo que le regalaste vos."
   },
   "de47-096": {
@@ -8071,7 +8246,7 @@
    "no se sabe": "Sí se sabe: *den* y *der* son distintos y dicen quién es quién."
   },
   "de47-098": {
-   "Er mehr hat gearbeitet als ich.": "Es el orden del castellano, con «más» delante. En alemán el verbo va segundo, pegado a *er*."
+   "Er mehr hat gearbeitet als ich.": "El verbo va segundo, pegado a *er*. Acá *mehr* se metió en el medio y *hat* quedó tercero."
   },
   "de47-100": {
    "keineswegs": "*Keineswegs* es «de ninguna manera». Diría que no dormiste nada, no «casi nada».",
@@ -8086,7 +8261,7 @@
   },
   "de47-110": {
    "Sie hat mir, dass sie nach Wien zieht, erzählt.": "Lo largo quedó en el medio y *erzählt* llega tardísimo. Suena forzado.",
-   "Sie hat erzählt mir, dass sie nach Wien zieht.": "*Mir* tiene que ir pegado a *hat*. Nosotros decimos «contó», y el «me» no puede quedar detrás."
+   "Sie hat erzählt mir, dass sie nach Wien zieht.": "*Mir* va enseguida después de *hat*, y *erzählt* cierra: *Sie hat mir erzählt*. Acá los dos quedaron dados vuelta."
   },
   "de48-001": {
    "von": "Es la trampa de «orgulloso **de**». Con *stolz* el alemán no usa *von*.",
@@ -8109,7 +8284,7 @@
    "interessiert": "*Interessiert* iría con *an*: *am Ergebnis interessiert*. Acá está *mit*."
   },
   "de48-006": {
-   "des Projekts": "*Des* es «del», y tienta por «interesado en algo». Después de *an* nunca va *des*."
+   "des Projekts": "*Des Projekts* es «del proyecto». Después de *an* nunca va *des*: *interessiert an* pide la forma con *dem*."
   },
   "de48-007": {
    "des Lärms": "*Des* es «del». Después de *an* nunca va: al ruido te acostumbrás, y va *den*."
@@ -8138,7 +8313,7 @@
   },
   "de48-023": {
    "an der": "*An der* va con *Interesse* o *Freude*: *Freude an der Musik*. El amor pide otra.",
-   "für die": "Es nuestro «amor **por** la música», y se oye. Pero lo que se aprende junto con *Liebe* es *zu*."
+   "von der": "*Liebe von der Musik* sería el amor que da la música. Acá la que ama es ella, y a la música."
   },
   "de48-024": {
    "von": "Es la trampa de «falta **de**». *Mangel* no se junta con *von*.",
@@ -8213,7 +8388,7 @@
   },
   "de48-084": {
    "an": "*An* va con *Freude* o *Interesse*. Las ganas de comer algo piden otra.",
-   "für": "*Für* no va con *Lust*. Tienta por «ganas **para**», pero el alemán no lo dice así."
+   "für": "*Für* es «para» y no va con *Lust*. Las ganas apuntan hacia algo, como cuando esperás: *warten auf*."
   },
   "de48-085": {
    "auf": "*Auf* va con *Lust*, las ganas: *Lust auf Kunst*. El interés pide otra."
@@ -8458,7 +8633,7 @@
    "halt": "*Halt* es «y bueno, es así». El que se preocupa no se resigna."
   },
   "de50-062": {
-   "Dieser": "*Dieser* volvería a algo de *der*, y antes no hay nada así. Mostrás la idea completa.",
+   "Dieser": "*Dieser* volvería a una palabra de *der* en singular, y antes no hay ninguna. Lo que muestra el estudio es la idea completa.",
    "Diese": "*Diese* serían los precios: «a esos los muestra un estudio». Lo que se muestra es **que** suben."
   },
   "de50-063": {
@@ -8619,7 +8794,7 @@
   },
   "de51-098": {
    "Hatte er mal Zeit?": "*Hatte er* es «¿tenía él?». Acá te hablan a vos y ahora.",
-   "Hasst du die Zeit?": "*Hassen*, odiar, suena casi igual que *hast*. Pero nadie te pregunta si odiás la hora."
+   "Hasst du die Zeit?": "*Hasst*, de *hassen*, odiar, suena igual que *hast*. Pero nadie te pregunta si odiás el tiempo."
   },
   "de51-099": {
    "Ich habe mich hingelegt.": "*Mich hingelegt* es «me acosté». *Nich* no es *mich*: es *nicht* sin la última letra."
@@ -8674,7 +8849,7 @@
   },
   "de51-117": {
    "Ratten": "Con dos *t* pagarías con ratas. Una letra cambia todo.",
-   "Räten": "*Räten* sale de *Rat*, consejo. Con consejos no se paga un auto."
+   "Räten": "*Räten* sale de *der Rat*, pero en plural son concejos o concejales, no cuotas. Con eso no se paga un auto."
   },
   "de51-118": {
    "está furioso": "Suena a «bravo», pero es lo contrario: hace caso y no molesta.",
@@ -8724,7 +8899,7 @@
    "Karte": "*Karte* es una tarjeta, un mapa o una entrada. No sirve para guardar papeles."
   },
   "de51-140": {
-   "wütend": "*Wütend* es furioso. Le pedirías a los chicos justo lo que no querés.",
+   "wütend": "*Wütend* es furioso. Les pedirías a los chicos justo lo que no querés.",
    "tapfer": "*Tapfer* es valiente. Va antes de una vacuna, no para que se porten bien."
   },
   "de51-141": {
@@ -8764,7 +8939,7 @@
   },
   "de52-018": {
    "Trotzdem": "*Trotzdem* tendría el verbo enseguida: *trotzdem regnete es*. Acá *regnete* quedó al final.",
-   "Deshalb": "*Deshalb* es «por eso», y llevaría el verbo enseguida. No salieron a caminar por la lluvia."
+   "Deshalb": "*Deshalb* es «por eso», y llevaría el verbo enseguida: *deshalb regnete es*. Además salieron a caminar a pesar de la lluvia, no por ella."
   },
   "de52-019": {
    "Obwohl": "*Obwohl* mandaría *gingen* al final. Y va delante de la lluvia, no del paseo.",
@@ -8936,7 +9111,7 @@
    "Aufgabe": "*Aufgabe* es una tarea, y las tareas no se «juegan». El verbo es *spielt*."
   },
   "de-ex-063": {
-   "Fitnessstudio": "Es donde vas a hacer pesas. Suena al «gimnasio» nuestro, y la consigna dice secundaria.",
+   "Fitnessstudio": "Es el gimnasio nuestro, donde vas a hacer pesas. La consigna dice secundaria, y esa es la palabra que suena a «gimnasio».",
    "Kollegium": "Suena a «colegio», pero son los profesores juntos, no el lugar."
   },
   "de-ex-064": {

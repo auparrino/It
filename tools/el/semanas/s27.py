@@ -33,7 +33,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Έχω γράψει: cómo se arma",
-                "r": "«Ya lo tengo escrito» es ***έχω γράψει***: *έχω* cambia con la persona y lo otro queda igual. *Έχω γράψει*, *έχεις γράψει*, *έχουμε γράψει*.",
+                "r": ("Para decir «escribí» o «he escrito», sin decir qué día fue, hay una forma de dos "
+    "palabras: ***έχω γράψει***. La primera cambia con la persona y la segunda queda igual: "
+    "*έχω γράψει*, *έχεις γράψει*, *έχουμε γράψει*."),
                 "p": ["Lo que queda igual es la forma de *θα* para «él»: *θα **γράψει***, *έχω **γράψει***. Si dudás, decí primero esa frase.",
                  "Este tiempo se llama *perfecto*, y vas a ver el nombre en las consignas."],
                 "table": {"head": ["", "γράφω", "διαβάζω", "μιλάω", "En castellano"], "rows": [

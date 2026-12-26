@@ -193,7 +193,7 @@ WEEK = {
                 ],
                 "warn": "*Μην πες* no existe. Y con *δεν* no es una orden: *δεν πας* es «no vas».",
                 "more": [
-                    "La ν de *μην* sigue la regla de *την*: se queda delante de vocal y de κ, π, τ, ξ, ψ (*μην πας, μην ανοίξεις, μην το πεις*); delante de las otras consonantes vas a ver también *μη*: *μη φύγεις, μη βάλεις*. La app acepta las dos.",
+                    "La ν de *μην* sigue la regla de *την*: se queda delante de vocal, de κ, π, τ, ξ, ψ y de μπ, ντ, γκ (*μην πας, μην ανοίξεις, μην το πεις*); delante de las otras consonantes vas a ver también *μη*: *μη φύγεις, μη βάλεις*. La app acepta las dos.",
                     "Con el presente, *μην* dice «dejá de…» o «no … nunca»: *Μη μιλάς!* (¡no hables!), *Μη φοβάσαι* (no tengas miedo). Se trabaja más adelante.",
                 ],
                 "q": [

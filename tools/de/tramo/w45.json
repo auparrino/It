@@ -45,7 +45,7 @@
    ],
    [
     "B",
-    "Am Telefon? Eigentlich müssten Sie das schriftlich beantragen. Aber gut, weil Sie es sind. Moment, meine Brille. So. «Zwölfter Mai. Hecke einen Meter zweiundvierzig hoch. Erlaubt sind einen Meter fünfundzwanzig.»"
+    "Am Telefon? Eigentlich müssten Sie das schriftlich beantragen. Aber gut, weil Sie es sind. Moment, meine Brille. So. «Zwölfter Mai. Hecke einen Meter zweiundvierzig hoch. Erlaubt sind ein Meter fünfundzwanzig.»"
    ],
    [
     "A",
@@ -57,7 +57,7 @@
    ],
    [
     "A",
-    "Dann hat der Vorstand im Loch gestanden. Vom Weg aus gemessen sind es einen Meter dreißig. Ich bitte Sie, das zu korrigieren."
+    "Dann hat der Vorstand im Loch gestanden. Vom Weg aus gemessen sind es ein Meter dreißig. Ich bitte Sie, das zu korrigieren."
    ],
    [
     "B",
@@ -250,7 +250,7 @@
    [
     "Frau Lindner liest ihm die Einträge am Telefon vor.",
     "richtig",
-    "Aber gut, weil Sie es sind."
+    "Ich bitte Sie, mir die Einträge vorzulesen. […] Aber gut, weil Sie es sind."
    ],
    [
     "Die Hefte gibt es erst seit ein paar Jahren.",
@@ -281,7 +281,7 @@
     "das habe ich selbst geschrieben."
    ],
    "vf": [
-    "Aber gut, weil Sie es sind.",
+    "Ich bitte Sie, mir die Einträge vorzulesen. […] Aber gut, weil Sie es sind.",
     "diese Hefte gibt es schon seit fünfzig Jahren",
     "Sie senden mir bis Ende der Woche eine Kopie zu.",
     "",

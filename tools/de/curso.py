@@ -97,7 +97,9 @@ WEEKS.append({
             },
             {
                 "h": "Consonantes que engañan",
-                "r": "Casi todas las consonantes suenan como en castellano, menos tres. La *w* es una v con los dientes sobre el labio: *Wasser*, agua. La *v* suena f: *Vater*, padre. La *z* suena ts: *Zeit*, tiempo.",
+                "r": ("Muchas consonantes suenan como en castellano. Las que más engañan son tres. La *w* es "
+    "una v con los dientes sobre el labio: *Wasser*, agua. La *v* suena f: *Vater*, padre. "
+    "La *z* suena ts: *Zeit*, tiempo."),
                 "p": ["Al final de una palabra, *b*, *d* y *g* se endurecen y suenan p, t y k. *Tag* (día) se dice «tak».",
                  "Las letras *sch* juntas son un solo sonido, el de «show»: *Schule* (escuela) es «shúle»."],
                 "table": {"head": ["Se escribe", "Suena", "Ejemplo"], "rows": [
@@ -516,8 +518,11 @@ WEEKS.append({
             {
                 "h": "Preguntar de du o de Sie",
                 "r": "Al preguntar, el verbo cambia según trates de vos o de usted: *wie heißt **du**?*, ¿cómo te llamás?; *wie heißen **Sie**?*, ¿cómo se llama?",
-                "p": ["Con *du* el verbo termina en *-st*: *woher kommst du?* Con *Sie* termina en *-en*, igual que en el diccionario: *woher kommen Sie?*",
-                 "Para devolver la pregunta, *und du?* o *und Sie?* La excepción es *wie geht's?*, que ya conocés: ahí se devuelve con *und dir?* o *und Ihnen?*"],
+                "p": [("Con *du* el verbo termina en *-st*: *woher kommst du?* En *wie heißt du?* se oye solo "
+     "la *-t*, porque *heißen* ya tiene ese sonido. Con *Sie* termina en *-en*, igual que en "
+     "el diccionario: *woher kommen Sie?*"),
+    ("Para devolver la pregunta, *und du?* o *und Sie?* La excepción es *wie geht's?*, que ya "
+     "conocés: ahí se devuelve con *und dir?* o *und Ihnen?*")],
                 "table": {"head": ["", "du (vos)", "Sie (usted)"], "rows": [
                     ["nombre", "Wie heißt du?", "Wie heißen Sie?"],
                     ["origen", "Woher kommst du?", "Woher kommen Sie?"],
@@ -1219,9 +1224,10 @@ WEEKS.append({
     "frase. «No conozco al hombre» es *ich kenne den Mann **nicht***. «Hoy no trabajo» es "
     "*ich arbeite heute **nicht***."),
                 "p": [("Tres cosas se quedan detrás de *nicht*. Una es el lugar: *ich wohne **nicht** in "
-     "Berlin*. Otra es el adjetivo, la palabra que dice cómo es algo: *das ist **nicht** "
-     "gut*, eso no es bueno. La tercera es lo que empieza con una palabrita como *in* o "
-     "*aus*: *ich komme **nicht** aus Spanien*."),
+     "Berlin*. Otra es lo que viene después de *ist*, ya sea cómo es algo o qué es: *das ist "
+     "**nicht** gut*, eso no es bueno, y *das ist **nicht** Anna*, esa no es Anna. La tercera "
+     "es lo que empieza con una palabrita como *in* o *aus*: *ich komme **nicht** aus "
+     "Spanien*."),
     ("Para armarla, decí la frase que afirma y poné *nicht* al final. Si lo último es una de "
      "esas tres cosas, metelo justo antes.")],
                 "table": {"head": ["Afirmativa", "Negativa", "nicht va…"], "rows": [

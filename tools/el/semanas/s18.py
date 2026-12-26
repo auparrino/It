@@ -176,7 +176,9 @@ WEEK = {
             {
                 "h": "Uno, tres y cuatro cambian con el género",
                 "r": "Nosotros cambiamos «un» y «una». El griego cambia también el tres y el cuatro: ***τρεις** φορές*, tres veces, pero ***τρία** χάπια*, tres pastillas. Lo mismo ***τέσσερις*** y ***τέσσερα***.",
-                "p": ["*Τρεις* y *τέσσερις* van con las cosas de *ο* y de *η*. *Τρία* y *τέσσερα*, con las de *το*, y para contar. Los demás números no cambian."],
+                "p": [("*Τρεις* y *τέσσερις* van con las cosas de *ο* y de *η*. *Τρία* y *τέσσερα*, con las de "
+     "*το*, y para contar. Hasta el cien, los que no terminan en uno, tres o cuatro quedan "
+     "siempre igual.")],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["1", "ένας (acusativo: έναν)", "μία", "ένα"],
                     ["3", "τρεις", "τρεις", "τρία"],

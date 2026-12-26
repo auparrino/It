@@ -123,7 +123,8 @@ WEEK = {
             },
             {
                 "h": "Los doce meses",
-                "r": "Los meses son casi los nuestros, terminados en *-ιος*: *Μάρτιος*, *Απρίλιος*, *Ιούλιος*. «En julio» es ***τον Ιούλιο***, sin nada adelante.",
+                "r": ("Los meses son casi los nuestros, y casi todos terminan en *-ιος*: *Μάρτιος*, "
+    "*Απρίλιος*, *Ιούλιος*. «En julio» es ***τον Ιούλιο***, sin nada adelante."),
                 "p": ["Son todos masculinos, y por eso pasa lo de siempre: *ο* se vuelve *τον* y se cae la *-ς*.",
                  "Van con mayúscula, como los días."],
                 "table": {"head": ["Mes", "«en…»", "Castellano"], "rows": [

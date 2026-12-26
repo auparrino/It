@@ -147,7 +147,8 @@ WEEK = {
                     ["Η Μαρία *ήρθε* με το λεωφορείο.", "María vino en colectivo."],
                     ["*Ήπιαμε* έναν καφέ στο λιμάνι.", "Tomamos un café en el puerto."],
                 ],
-                "warn": "Tres pares se cruzan por una letra. *Πήγα* es fui y *πήρα*, agarré. *Είδα* es vi y *είπα*, dije. Y *ήπια*, tomé, suena casi como *είπα*.",
+                "warn": ("Hay tres pares que se confunden. *Πήγα* es fui y *πήρα*, agarré. *Είδα* es vi y *είπα*, "
+    "dije. Y *ήπια*, tomé, suena casi como *είπα*, dije."),
                 "q": [
                     q("¿Cómo se dice «fui»?", "πήγα", ["πήγα", "πήρα", "ήρθα"],
                       why="*Πήγα* es fui. *Πήρα*, con ρ, es tomé, y *ήρθα*, vine."),

@@ -1663,7 +1663,7 @@
       "steht nicht im Text"
      ],
      [
-      "Helga wohnte in einem anderen Teil Deutschlands.",
+      "Helga wohnte weit weg von Renates Wohnung.",
       "falsch"
      ],
      [
@@ -2008,7 +2008,7 @@
      ],
      [
       "B",
-      "Klar. Im Januar spürst du da oben weder Finger noch Füße. Aber um vier habe ich Feierabend, und ich verdiene schon Geld. Nicht viel, aber halt jeden Monat."
+      "Klar. An kalten Tagen spürst du da oben weder Finger noch Füße. Aber um vier habe ich Feierabend, und ich verdiene schon Geld. Nicht viel, aber halt jeden Monat."
      ],
      [
       "A",
@@ -2366,7 +2366,7 @@
      ],
      [
       "B",
-      "Er auch! Grete hat mir erzählt, er hat auf seinem Koffer gesessen, als wäre die Welt untergegangen."
+      "Hat er auch! Grete hat mir erzählt, er hat auf seinem Koffer gesessen, als wäre die Welt untergegangen."
      ],
      [
       "A",
@@ -4862,7 +4862,7 @@
      ],
      [
       "B",
-      "Drehen Sie den mal um. Bei einem Champignon werden die Lamellen hier unten rosa und später braun. Diese sind schneeweiß. Und sehen Sie die in der Erde versteckte Knolle? Das ist ein Knollenblätterpilz. Der ist tödlich."
+      "Drehen Sie den mal um. Bei einem Champignon werden die Lamellen hier unten rosa und später braun. Diese sind schneeweiß. Und sehen Sie die sonst in der Erde versteckte Knolle? Das ist ein Knollenblätterpilz. Der ist tödlich."
      ],
      [
       "A",
@@ -6413,7 +6413,7 @@
       "steht nicht im Text"
      ],
      [
-      "Den Raum im Erdgeschoss benutzt zurzeit niemand.",
+      "Den Raum unten im Haus benutzt zurzeit niemand.",
       "richtig",
       "Der ist abschließbar, und er steht leer."
      ]
@@ -7780,7 +7780,7 @@
     ],
     "tabella": [
      [
-      "Womit man im Saal schreiben darf",
+      "Womit man im Saal mit der Hand schreiben darf",
       "Bleistift",
       [
        "ein Bleistift",
@@ -8466,7 +8466,7 @@
      ],
      [
       "B",
-      "Am Telefon? Eigentlich müssten Sie das schriftlich beantragen. Aber gut, weil Sie es sind. Moment, meine Brille. So. «Zwölfter Mai. Hecke einen Meter zweiundvierzig hoch. Erlaubt sind einen Meter fünfundzwanzig.»"
+      "Am Telefon? Eigentlich müssten Sie das schriftlich beantragen. Aber gut, weil Sie es sind. Moment, meine Brille. So. «Zwölfter Mai. Hecke einen Meter zweiundvierzig hoch. Erlaubt sind ein Meter fünfundzwanzig.»"
      ],
      [
       "A",
@@ -8478,7 +8478,7 @@
      ],
      [
       "A",
-      "Dann hat der Vorstand im Loch gestanden. Vom Weg aus gemessen sind es einen Meter dreißig. Ich bitte Sie, das zu korrigieren."
+      "Dann hat der Vorstand im Loch gestanden. Vom Weg aus gemessen sind es ein Meter dreißig. Ich bitte Sie, das zu korrigieren."
      ],
      [
       "B",
@@ -8671,7 +8671,7 @@
      [
       "Frau Lindner liest ihm die Einträge am Telefon vor.",
       "richtig",
-      "Aber gut, weil Sie es sind."
+      "Ich bitte Sie, mir die Einträge vorzulesen. […] Aber gut, weil Sie es sind."
      ],
      [
       "Die Hefte gibt es erst seit ein paar Jahren.",
@@ -8702,7 +8702,7 @@
       "das habe ich selbst geschrieben."
      ],
      "vf": [
-      "Aber gut, weil Sie es sind.",
+      "Ich bitte Sie, mir die Einträge vorzulesen. […] Aber gut, weil Sie es sind.",
       "diese Hefte gibt es schon seit fünfzig Jahren",
       "Sie senden mir bis Ende der Woche eine Kopie zu.",
       "",
@@ -10429,7 +10429,7 @@
      ],
      [
       "C",
-      "Das Licht, ja. Sehen Sie, auf dem Original ist das zurzeit kaum zu erkennen. Der Lack ist im Laufe der Zeit ganz braun geworden, deshalb ist das Bild ja in der Werkstatt. Es ist also davon auszugehen, dass Sie das Licht vor dem Original gar nicht bemerkt hätten."
+      "Das Licht, ja. Sehen Sie, auf dem Original ist das zurzeit kaum zu erkennen. Der Firnis ist im Laufe der Zeit ganz braun geworden, deshalb ist das Bild ja in der Werkstatt. Es ist also davon auszugehen, dass Sie das Licht vor dem Original gar nicht bemerkt hätten."
      ],
      [
       "A",
@@ -10533,7 +10533,7 @@
      "zuständig": "(zuständig sein für) ser el encargado de",
      "Schild": "cartel, cartelito",
      "Werkstatt": "taller",
-     "Lack": "barniz",
+     "Firnis": "(der Firnis) barniz de un cuadro",
      "auszugehen": "(es ist davon auszugehen, dass) es de suponer que",
      "Pinsel": "pincel",
      "Seniorenpreis": "precio para jubilados",

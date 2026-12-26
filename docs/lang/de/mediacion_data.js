@@ -146,10 +146,10 @@
     letture: {
       "l-29": { pide: "¿Qué piensa el que escribe de que su sobrina no vaya a la universidad?",
                 claves: [["la sobrina aprende carpintería", ["carpinter"]],
-                         ["la familia la mira con lástima", ["lastima", "pena", "familia", "compadec", "tia"]],
+                         ["la familia compadece a la madre", ["lastima", "pena", "familia", "compadec", "tia"]],
                          ["la universidad no es el único camino: faltan oficios", ["oficio", "unico camino", "faltan", "abandon", "dejan"]],
                          ["la mesa que hizo ella no se mueve", ["mesa"]]],
-                modelo: "Le parece muy bien: la sobrina tiene notas buenísimas y aprende carpintería, y la familia le tiene lástima, pero él dice que faltan personas con oficio y que muchos dejan la carrera por la mitad. Escribe en una mesa que hizo ella, y no se mueve ni un poco." },
+                modelo: "Le parece muy bien: la sobrina tiene notas buenísimas y aprende carpintería, y la familia compadece a la madre, pero él dice que faltan personas con oficio y que muchos dejan la carrera por la mitad. Escribe en una mesa que hizo ella, y no se mueve ni un poco." },
       "l-31": { pide: "¿Qué le pasaba al lavarropas y cómo se arregló?",
                 claves: [["el lavarropas se paró", ["lavarropas", "lavadora"]],
                          ["el técnico quería cambiar la bomba, por 312 euros", ["tecnico", "bomba", "312", "presupuesto"]],

@@ -204,7 +204,11 @@ WEEK = {
                 "h": "Alguien, nada, uno: jemand, nichts, einen, welche",
                 "r": "*Jemand* es «alguien» y *niemand*, «nadie». *Etwas* es «algo» y *nichts*, «nada»: *ich sehe nichts*, no veo nada.",
                 "p": ["Se niega una sola vez. En castellano decimos «**no** veo **nada**»; en alemán, *nichts* ya alcanza.",
-                 "Para no repetir la cosa se usa *einen, eine, eins*, según su género: *hast du einen Stuhl? Ja, ich habe **einen***, sí, tengo uno. Si son varias, o algo que no se cuenta, *welche*: *ich habe welche*."],
+    ("Para no repetir la cosa que tenés o que ves se usa *einen, eine, eins*, según su "
+     "género: *hast du einen Stuhl? Ja, ich habe **einen***, sí, tengo uno. Si son varias, o "
+     "algo que no se cuenta, *welche*: *ich habe welche*."),
+    ("Si esa cosa es la que está en un lugar, el masculino es *einer*: *an der Ecke ist "
+     "**einer***, en la esquina hay uno.")],
                 "table": {"head": ["Pregunta", "Sí", "No"], "rows": [
                     ["Hast du einen Stuhl? (der)", "Ja, ich habe einen.", "Nein, ich habe keinen."],
                     ["Hast du eine Lampe? (die)", "Ja, ich habe eine.", "Nein, ich habe keine."],

@@ -185,14 +185,14 @@ WEEK = {
             {
                 "h": "Κάποιος y κανένας: alguien y nadie",
                 "r": ("Las que empiezan con *κά-* son las de «algún». *Κάποιος* es «alguien» y *κάτι* es "
-    "«algo». *Κάπου* es «en algún lado» y *κάποτε* es «alguna vez»."),
+    "«algo». *Κάπου* es «en algún lado» y *κάποτε* es «en otra época» o «algún día»."),
                 "p": [("Sus contrarios van con *δεν*: ***δεν** ήρθε **κανένας***, no vino nadie. Igual que "
      "*κανένας* van *τίποτα*, nada, *πουθενά*, en ningún lado, y *ποτέ*, nunca.")],
                 "table": {"head": ["Afirmativo", "Castellano", "Negativo (con δεν)", "Castellano"], "rows": [
                     ["κάποιος, κάποια, κάποιο", "alguien, alguno", "κανένας, καμία, κανένα", "nadie, ninguno"],
                     ["κάτι", "algo", "τίποτα", "nada"],
                     ["κάπου", "en algún lado", "πουθενά", "en ningún lado"],
-                    ["κάποτε", "alguna vez; en otro tiempo", "ποτέ", "nunca"],
+                    ["κάποτε", "en otro tiempo; algún día", "ποτέ", "nunca"],
                 ]},
                 "ex": [
                     ["*Κάποιος* χτύπησε την πόρτα.", "Alguien golpeó la puerta."],
@@ -356,7 +356,7 @@ WEEK = {
         ["κανένας", "nadie; ninguno", "Δεν ήρθε κανένας."],
         ["κάπου", "en algún lado", "Τα κλειδιά είναι κάπου εδώ."],
         ["πουθενά", "en ningún lado", "Δεν βρίσκω πουθενά το κινητό μου."],
-        ["κάποτε", "alguna vez; en otro tiempo", "Κάποτε έμενα στην Αθήνα."],
+        ["κάποτε", "en otro tiempo; algún día", "Κάποτε έμενα στην Αθήνα."],
         ["ούτε", "ni; tampoco", "Δεν θέλω ούτε καφέ ούτε τσάι."],
         ["όλος", "todo", "Όλος ο κόσμος ήταν στην πλατεία."],
         ["άλλος", "otro", "Θα έρθω μια άλλη μέρα."],

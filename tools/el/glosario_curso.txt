@@ -380,7 +380,7 @@
 ηρεμήσουμε = ηρεμώ | calmarse
 πλήγωσες = πληγώνω | lastimar, herir
 στενοχωρήσω = στενοχωρώ | poner mal a alguien, entristecer
-εκατοστήσεις = εκατοστίζω | llegar a los cien
+εκατοστίσεις = εκατοστίζω | llegar a los cien
 περάσετε = περνάω | pasar; pasarla
 ηλεκτρονικά = ηλεκτρονικά | por internet
 λήγει = λήγω | vencer (un plazo)

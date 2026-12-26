@@ -69,7 +69,7 @@ WEEK = {
      "**handelt von** einer Familie*, la novela trata de una familia. También *in dem Text "
      "**geht es um**…*, el texto trata de…")],
                 "ex": [
-                    ["*Bei* den Befragten *handelt es sich um* Studierende im ersten Semester.", "Los encuestados son estudiantes de primer año."],
+                    ["*Bei* den Befragten *handelt es sich um* Studierende im ersten Semester.", "Los encuestados son estudiantes del primer semestre."],
                     ["*Es zeigt sich*, dass die Methode in kleinen Gruppen besser funktioniert.", "Se observa que el método funciona mejor en grupos chicos."],
                     ["*Daraus ergibt sich*, dass weitere Studien nötig sind.", "De ahí resulta que hacen falta más estudios."],
                     ["*Es lässt sich feststellen*, dass die Kosten gesunken sind.", "Se puede constatar que los costos bajaron."],

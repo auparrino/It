@@ -139,7 +139,8 @@ WEEK = {
     "libertad. De *möglich*, posible, sale *die Möglich**keit***, la posibilidad. *-schaft* "
     "junta personas o las une: de *Freund* sale *die Freund**schaft***, la amistad."),
                 "p": [("*-keit* va detrás de *-ig*, *-lich*, *-bar* y *-sam*. Detrás de casi todas las demás va "
-     "*-heit*. Las palabras con estos tres finales son siempre femeninas."),
+     "*-heit*. Algunas llevan una forma más larga, *-igkeit*: de *müde* sale *die Müdigkeit*. "
+     "Las palabras con estos finales son siempre femeninas."),
     ("Dos finales sirven para decir que algo falta. *-los* es «sin»: *arbeitslos*, sin "
      "trabajo, y *kostenlos*, gratis. *-frei* es «libre de», y suena a ventaja: *zuckerfrei*, "
      "sin azúcar, y *autofrei*, sin autos.")],

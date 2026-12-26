@@ -134,8 +134,9 @@ WEEK = {
     "palabra de adelante. ***Όποιος κι αν** είναι* es «sea quien sea». ***Όσο κι αν** "
     "προσπαθώ* es «por más que lo intento»."),
   "p": ["Para un lugar va *όπου*: ***όπου κι αν** πας*, vayas donde vayas.",
-    ("*Όποτε* va sin *κι αν*, y es «cuando» o «cada vez que»: ***όποτε** έρχεται, μας φέρνει "
-     "γλυκά*, cada vez que viene, nos trae dulces.")],
+    ("*Όποτε* suele ir solo, sin *κι αν*, y es «cuando» o «cada vez que»: ***όποτε** έρχεται, "
+     "μας φέρνει γλυκά*, cada vez que viene, nos trae dulces. Con *κι αν* es «sea cuando "
+     "sea»: ***όποτε κι αν** έρθεις*, vengas cuando vengas.")],
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["hagas lo que hagas", "ό,τι κι αν κάνεις"],
                     ["pase lo que pase", "ό,τι κι αν γίνει"],

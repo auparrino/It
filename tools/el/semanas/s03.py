@@ -62,7 +62,9 @@ WEEK = {
     "masculina, como *ο δρόμος*. Si termina en *-α* o en *-η*, es femenina, como *η πόρτα*. "
     "Si termina en *-ο* o en *-ι*, es neutra, como *το σπίτι*."),
                 "p": [("Hay un grupo que engaña. Las que terminan en *-μα* parecen femeninas, por la *α* del "
-     "final, pero son neutras: *το πρόβλημα*, el problema, y *το όνομα*, el nombre.")],
+     "final, pero son neutras: *το πρόβλημα*, el problema, y *το όνομα*, el nombre."),
+    ("Más adelante vas a ver unas pocas en *-ος* que tampoco siguen la regla y van con *το*, "
+     "como *το λάθος*, el error.")],
                 "table": {"head": ["Género", "Termina en", "Ejemplos"], "rows": [
                     ["masculino (ο)", "-ος, -ας, -ης", "ο δρόμος, ο ήλιος · ο άντρας, ο ταμίας · ο χάρτης"],
                     ["femenino (η)", "-α, -η", "η πόρτα, η καρέκλα, η θάλασσα · η φίλη, η Αργεντινή"],
