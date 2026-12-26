@@ -31,7 +31,7 @@ var FIN = {
   if (fs.existsSync(mano)) fs.readFileSync(mano, "utf8").split("\n").forEach(function (l) {
     var m = /^\s*([^#=]+?)\s*=\s*(.*?)\s*$/.exec(l); if (!m) return;
     var p = m[2].split("|").map(function (s) { return s.trim(); });
-    if (m[2] === "-") fijas[low(m[1])] = fijas[cap(low(m[1]))] = null;
+    if (m[2] === "-") { fijas[cap(low(m[1]))] = null; if (m[1] === low(m[1])) fijas[m[1]] = null; }   // «Hast = -»: solo con mayúscula
     else fijas[llave(low(m[1]), p[0])] = [p.length > 1 ? p[0] : m[1], p[p.length - 1], 1];
   });
   // the words of each week: one word, its article aside
@@ -43,7 +43,9 @@ var FIN = {
   var B = path.join(pack.langDir(code), "biblioteca", "glosario.json"), bib = fs.existsSync(B) ? JSON.parse(fs.readFileSync(B, "utf8")) : {};
   Object.keys(bib).forEach(function (f) { if (/^[\p{L}]+$/u.test(f)) put(f, bib[f][0], bib[f][1], bib[f][2] || 99); });
   x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
-    Object.keys(e.gloss || {}).forEach(function (f) { if (/^[\p{L}]+$/u.test(f)) put(f, f, e.gloss[f], 99); });
+    // las lecturas glosan en minúscula: si en el texto es un sustantivo (*der Preis*), va con su mayúscula, y no tapa lo del curso
+    var tx = JSON.stringify(e), sust = function (f) { return code === "de" && !new RegExp("(^|[^\\p{L}\"])" + f + "(?!\\p{L})(?!\":)", "u").test(tx) && new RegExp("\\p{L},? " + cap(f) + "(?!\\p{L})", "u").test(tx); };
+    Object.keys(e.gloss || {}).forEach(function (f) { if (/^[\p{L}]+$/u.test(f)) { var g = sust(f) ? cap(f) : f; put(g, g, e.gloss[f], 99); } });
   });
   function forma(f) {
     var k = fold(f), hit = {};
@@ -79,6 +81,8 @@ var FIN = {
     });
     total += veces[f]; if (en) bien += veces[f];
   });
+  // lo corregido a mano entra siempre: también hace falta en las lecturas y en los casos
+  Object.keys(fijas).forEach(function (f) { if (fijas[f]) out[f] = fijas[f]; });
   /* The separable verbs, for the tap of the app («Sie lädt uns ein»): the infinitive,
      and the form with its prefix. */
   if (code === "de") {

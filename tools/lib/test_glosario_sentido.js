@@ -28,4 +28,11 @@ var P = pack.data("pt", "glossario.json"), I = pack.data("it", "glossario.json")
 [["leggermente", /ligeramente/], ["attualmente", /actualmente/], ["facilmente", /fácilmente/]].forEach(function (x) {
   if (I[x[0]]) ok(x[1].test(I[x[0]][1]), "it " + x[0] + ": dice «" + I[x[0]][1] + "»");
 });
+// alemán: con mayúscula, el sustantivo; y ninguna forma por su parecido sin la diéresis (drucken no es drücken)
+var A = pack.data("de", "toque.json");
+[["Preis", /^el precio/], ["Anschluss", /conexión/], ["Musiker", /músico/], ["Kritiker", /crítico/], ["Köche", /cocineros/], ["drucken", /imprimir/],
+ ["geschickt", /mandado/], ["gelassen", /dejado/], ["bestanden", /aprobado/], ["Weise", /manera/], ["Seiten", /páginas/], ["Stock", /^el piso/]].forEach(function (x) {
+  ok(A[x[0]] && x[1].test(A[x[0]][1]), "de " + x[0] + ": dice «" + (A[x[0]] || [])[1] + "»");
+});
+["Hast", "Wollen", "Wäre", "preis", "anschluss"].forEach(function (f) { ok(!A[f], "de «" + f + "»: dice «" + (A[f] || [])[1] + "», y ahí es otra cosa"); });
 T.done();

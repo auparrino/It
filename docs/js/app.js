@@ -2260,6 +2260,8 @@
       var min = t.toLowerCase(), g = D[min], N = t !== min && D[t], sep = toque && separable(raw, desde, t);   // German: Suche is not suche
       if (toque && /(^|[^\p{L}])(Herrn?|Frau|Familie)\s+$/u.test(raw.slice(0, desde))) return esc(t);              // Herr Müller is not a miller
       if (sep) { g = sep; N = null; }
+      // inside a sentence a German capital is a noun: «der Preis», never what *preis* also is
+      if (g && N && toque && LG.code === "de" && /[^\s.!?:…«»„“"(–—\/→_-]\s*$/.test(raw.slice(0, desde))) g = null;
       if (!g && !N) return esc(t);
       stemGloss.push((N && g ? [g, N] : [N || g]).map(nota).join(" · "));
       return '<span class="w gl' + (Math.min(N ? N[2] : 99, g ? g[2] : 99) > week ? " new" : "") + '" data-sg="' +

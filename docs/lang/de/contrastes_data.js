@@ -104,8 +104,8 @@
       id: "conosin", tipo: "con", week: 13, t: "ich helfe dir · ich warte auf dich", sub: "Los verbos con o sin preposición", lengua: "el alemán", frase: true,
       por: "«Ayudo **a** Ana», «espero **a** Ana», «llamo **a** Ana»: el castellano usa una sola «a» y el alemán hace tres cosas distintas. Se aprenden **con el verbo**.",
       g: [
-        { n: "acusativo", op: "sin nada, acusativo", marca: "Akk.", es: "acusativo", vin: "p-nada" },
-        { n: "dativo", op: "sin nada, dativo", marca: "Dat.", es: "dativo", cast: "a", vin: "p-dar" },
+        { n: "acusativo", op: "sin nada, acusativo", marca: "acusativo", es: "acusativo", vin: "p-nada" },
+        { n: "dativo", op: "sin nada, dativo", marca: "dativo", es: "dativo", cast: "a", vin: "p-dar" },
         { n: "auf", p: "auf", es: "sobre, a", vin: "p-sobre" },
         { n: "an", p: "an", es: "en, a", vin: "p-frente" },
         { n: "von", p: "von", es: "de", cast: "de", vin: "p-desde" },
