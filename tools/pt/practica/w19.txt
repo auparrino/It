@@ -12,13 +12,13 @@ Q | Decí que son iguales, con «tão … quanto». | a Bia (alta) – a Ana | A
 X | Ele tem {tão=tantos} amigos quanto você. | Con una cosa, «tantos»: *tantos amigos*.
 T | No es tan caro como el otro. | Não é tão caro quanto o outro. ~ Não é tão caro como o outro. | «Tan… como» es *tão… quanto*, con el adjetivo en el medio.
 # 2
-E | São Paulo é ___ do que o Rio. | maior / melhor / menor | «Más grande» es una sola palabra: *maior*.
+E | São Paulo é ___ do que o Rio. (más grande) | maior / melhor / menor | «Más grande» es una sola palabra: *maior*.
 E | Este vinho é ___ do que o outro. (peor) | pior / melhor / péssimo | *Pior*, una sola palabra.
 H | O meu quarto é ___ do que o seu. (más chico) | menor | «Más chico» es *menor*.
 H | O bolo de hoje está ___ do que o de ontem. (mejor) | melhor | *Melhor*, con *lh*.
 X | A minha irmã é {maior=mais velha} do que eu: tem dois anos a mais. | De edad, *mais velha*. *Maior* habla del tamaño.
 X | Este restaurante é {mais bom=melhor}. | «Más bueno» no se dice: *melhor*.
-T | Mi departamento es más grande que el tuyo. | O meu apartamento é maior do que o seu. ~ O meu apartamento é maior que o seu. ~ Meu apartamento é maior do que o seu. ~ Meu apartamento é maior que o seu. | *Maior do que*, y el tuyo es *o seu*.
+T | Mi departamento es más grande que el tuyo. | O meu apartamento é maior do que o seu. ~ O meu apartamento é maior que o seu. ~ Meu apartamento é maior do que o seu. ~ Meu apartamento é maior que o seu. ~ O meu apartamento é maior do que o teu. ~ Meu apartamento é maior do que o teu. ~ O meu apartamento é maior que o teu. ~ Meu apartamento é maior que o teu. | *Maior do que*, y el tuyo es *o seu*.
 P | *O meu irmão mais velho*. ¿Quién es? | O meu irmão mais velho. | el hermano mayor / un hermano viejo / el hermano más alto | *Mais velho* es «mayor», de edad.
 # 3
 Q | Decí que es la más linda. | a rua (bonita) – a cidade → É ___ | a rua mais bonita da cidade | *A rua mais bonita* + *de + a* = *da cidade*.

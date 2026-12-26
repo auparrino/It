@@ -8,7 +8,7 @@ E | O garçom ___ a conta. | traz / trás / atrás | Es el verbo *trazer*: con *
 E | Não olhe para ___! | trás / traz / trazer | «Para atrás»: *trás*, con *s* y tilde.
 E | Boa ___! | viagem / viajem / viajam | «¡Buen viaje!» es la cosa: con *g*.
 E | Espero que vocês ___ bem. | viajem / viagem / viajam | «Que viajen» es el verbo: con *j*, como *viajar*.
-E | O ___ do carro ficou caro. | conserto / concerto / assento | «El arreglo»: *conserto*, con *s*.
+E | O ___ do carro ficou caro. (el arreglo) | conserto / concerto / assento | «El arreglo»: *conserto*, con *s*.
 E | Fomos a um ___ de piano. | concerto / conserto / acento | De música: *concerto*, con *c*.
 E | A última ___ do cinema é às dez. | sessão / seção / seções | «La función»: *sessão*.
 E | Leia a ___ de esportes do jornal. | seção / sessão / sessões | «La sección»: *seção*, con *ç*.
@@ -43,7 +43,7 @@ X | {Senão=Se não} der certo, a gente tenta de novo. | «Si no sale bien»: se
 X | A ponte tem dois quilômetros de {cumprimento=comprimento}. | El largo, con *o*: *comprimento*.
 P | «A ideia veio de encontro ao que eu queria.» Gostou? | A ideia veio de encontro ao que eu queria. | no: choca con lo que quería / sí: es justo lo que quería / no se sabe: falta información | *De encontro a* es «contra». A favor sería *ao encontro de*.
 Q | Complete: «senão» ou «se não»? | ___ chover, a gente sai. Corre, ___ a gente se atrasa! | Se não || senão | «Si no llueve», separado; «de lo contrario», junto.
-T | Apurate, si no perdemos el tren. (apurarse: correr; con «a gente») | Corre, senão a gente perde o trem. ~ Corre, senão a gente perde o trem! ~ Corra, senão a gente perde o trem. | *Senão*, todo junto: «de lo contrario».
+T | Apurate, si no perdemos el tren. (apurarse: correr; con «a gente») | Corre, senão a gente perde o trem. ~ Corre, senão a gente perde o trem! ~ Corra, senão a gente perde o trem. ~ Corre, senão a gente vai perder o trem. | *Senão*, todo junto: «de lo contrario».
 T | Si no llueve, vamos a la playa. (con «a gente») | Se não chover, a gente vai à praia. ~ Se não chover, a gente vai para a praia. ~ Se não chover, a gente vai pra praia. | *Se não*, separado, y *chover*, que mira para adelante.
 # 2
 Q | Escreva como hoje, sem o acento que perdeu. | idéia → ___ | ideia | Desde el último acuerdo va sin tilde: *ideia*.

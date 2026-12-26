@@ -1,7 +1,7 @@
 # 0
-Q | Conte o que ela disse: comece com «Ela disse que». | «Moro no centro.» | Ela disse que morava no centro. | *Moro* pasa a *morava*: un paso atrás.
-Q | Conte o que ele disse: comece com «Ele disse que». | «Estou cansado.» | Ele disse que estava cansado. | *Estou* pasa a *estava*.
-Q | Conte o que eles disseram: comece com «Eles disseram que». | «Temos pressa.» | Eles disseram que tinham pressa. | *Temos* pasa a *tinham*, y cambia la persona.
+Q | Conte o que ela disse, um passo atrás: comece com «Ela disse que». | «Moro no centro.» | Ela disse que morava no centro. | *Moro* pasa a *morava*: un paso atrás.
+Q | Conte o que ele disse, um passo atrás: comece com «Ele disse que». | «Estou cansado.» | Ele disse que estava cansado. | *Estou* pasa a *estava*.
+Q | Conte o que eles disseram, um passo atrás: comece com «Eles disseram que». | «Temos pressa.» | Eles disseram que tinham pressa. | *Temos* pasa a *tinham*, y cambia la persona.
 E | Ela me contou que ___ de samba. | gostava / gostasse / gostará | *Gosto* contado después: *gostava*.
 X | Ela disse que {tenga=tinha} fome. | «Tengo hambre» contado: *tinha fome*.
 # 1
@@ -19,8 +19,8 @@ E | Ela me pediu para ___ não esquecer. | eu / mim / me | Vos hacés la acción
 X | Ele mandou que eu {saia=saísse}. | *Mandou* está en pasado: *saísse*.
 T | Me pidió que la ayudara. (ella; como se habla) | Ela me pediu para ajudar. ~ Ela pediu para eu ajudar. ~ Ela pediu pra eu ajudar. ~ Ela pediu para eu ajudar ela. ~ Ela me pediu para ajudar ela. ~ Ela me pediu para ajudá-la. ~ Ela pediu para eu ajudá-la. ~ Ela pediu que eu a ajudasse. ~ Ela me pediu que a ajudasse. ~ Ela me pediu ajuda. | *Pediu para eu ajudar*: así se cuenta en la calle.
 # 3
-E | «Volto amanhã.» → Disse que voltava ___. | no dia seguinte / amanhã / no dia anterior | «Mañana», contado después, es *no dia seguinte*.
-E | «Cheguei ontem.» → Disse que tinha chegado ___. | no dia anterior / no dia seguinte / ontem | «Ayer», contado después, es *no dia anterior* o *na véspera*.
+E | «Volto amanhã.» (contado meses depois) → Disse que voltava ___. | no dia seguinte / amanhã / no dia anterior | «Mañana», contado después, es *no dia seguinte*.
+E | «Cheguei ontem.» (contado meses depois) → Disse que tinha chegado ___. | no dia anterior / no dia seguinte / ontem | «Ayer», contado después, es *no dia anterior* o *na véspera*.
 Q | Conte mais tarde: comece com «Ele disse que». | «Estou aqui.» | Ele disse que estava lá. | *Estou* → *estava*, y *aqui* → *lá*.
 Q | Conte mais tarde: comece com «Ela disse que». | «Hoje não posso.» | Ela disse que naquele dia não podia. ~ Ela disse que não podia naquele dia. | *Hoje* → *naquele dia*, y *posso* → *podia*.
 # 4

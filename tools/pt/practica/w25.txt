@@ -3,11 +3,11 @@ Q | Uní las dos con «que». | Comprei um livro. O livro é ótimo. | O livro q
 Q | Uní las dos con «que». | Conheço uma moça. Ela toca violão. | Conheço uma moça que toca violão. ~ Eu conheço uma moça que toca violão. | *Ela* se vuelve *que*.
 T | La película que vi ayer era buenísima. | O filme que vi ontem era ótimo. ~ O filme que eu vi ontem era ótimo. ~ O filme que vi ontem foi ótimo. ~ O filme que eu vi ontem foi ótimo. | *O filme que vi*: película es masculino.
 # 1
-E | O amigo com ___ viajei é gaúcho. | quem / que / qual | Una persona, detrás de *com*: *quem*.
-E | ___ chega primeiro escolhe o lugar. | Quem / Que / O que | «El que llega primero»: *quem*.
+E | O amigo com ___ viajei é gaúcho. | quem / qual / onde | Una persona, detrás de *com*: *quem*.
+E | ___ chega primeiro escolhe o lugar. | Quem / Que / Qual | «El que llega primero»: *quem*.
 Q | Uní las dos con «com quem». | Aquela é a moça. Eu moro com ela. | Aquela é a moça com quem eu moro. ~ Aquela é a moça com quem moro. | *Com ela* pasa a *com quem*, adelante.
-X | A pessoa de {que=quem} te falei chegou. | Con una persona, *de quem*.
-T | El amigo con el que trabajo es brasileño. | O amigo com quem trabalho é brasileiro. ~ O amigo com quem eu trabalho é brasileiro. | *Com quem*, sin artículo.
+X | A pessoa {que=de quem} te falei chegou. (texto escrito) | *Falar de* alguien: con una persona, *de quem*.
+T | El amigo con el que trabajo es brasileño. | O amigo com quem trabalho é brasileiro. ~ O amigo com quem eu trabalho é brasileiro. ~ O amigo com o qual trabalho é brasileiro. ~ O amigo com o qual eu trabalho é brasileiro. | *Com quem*, sin artículo. También vale *com o qual*.
 # 2
 P | ¿Cuál va en un texto escrito? | (¿Adónde vas?) | Aonde você vai? / Onde você vai? / De onde você vai? | Vas **hacia** ahí: *aonde*. Al hablar, casi todos dicen *onde*.
 Q | Uní las dos con «onde». | Esta é a casa. Eu nasci nesta casa. | Esta é a casa onde eu nasci. ~ Esta é a casa onde nasci. ~ Esta é a casa em que eu nasci. ~ Esta é a casa em que nasci. | *Nesta casa* pasa a *onde*.
@@ -22,13 +22,13 @@ E | O filme ___ mais gostei foi esse. (texto escrito) | de que / que / o que | *
 E | A casa ___ moro tem varanda. (texto escrito) | em que / que / de que | *Morar em*: el *em* pasa adelante.
 Q | Uní las dos con «de que». | O livro é ótimo. Eu te falei do livro. | O livro de que te falei é ótimo. ~ O livro de que eu te falei é ótimo. | *Falar de*: *de que*.
 Q | Uní las dos con «em que». | O ônibus quebrou. Eu estava no ônibus. | O ônibus em que eu estava quebrou. ~ O ônibus em que estava quebrou. | *No ônibus* pasa a *em que*.
-X | A cidade {que moro=em que moro} é linda. | *Morar em*: ese *em* no se puede perder.
+Q | Corregila para un texto escrito. | A cidade que moro é linda. | A cidade em que moro é linda. ~ A cidade onde moro é linda. ~ A cidade em que eu moro é linda. ~ A cidade onde eu moro é linda. | *Morar em*: ese *em* no se puede perder: *em que*, o *onde*.
 # 5
 E | A rua ___ passamos é antiga. | pela qual / pelo qual / a qual | *Por + a rua* = *pela qual*.
 E | O projeto sobre ___ falei foi aprovado. | o qual / a qual / quem | *O projeto*: *o qual*.
 H | As pessoas sobre ___ quais escrevi são reais. | as | *As pessoas*: *as quais*.
 # 6
-E | O escritor ___ livro li é carioca. | cujo / cuja / cujos | Mira la cosa: *o livro* → *cujo*.
+E | O escritor ___ livro li é carioca. | cujo / cuja / cujos | Concuerda con la cosa: *o livro* → *cujo*.
 E | A cantora ___ músicas ouço é da Bahia. | cujas / cuja / cujos | *As músicas* → *cujas*.
 Q | Uní las dos con «cujo» o «cuja». | O menino está triste. A mãe do menino viajou. | O menino cuja mãe viajou está triste. | *A mãe* es femenina: *cuja mãe*, sin artículo.
 X | O amigo cujo {o carro=carro} quebrou veio de ônibus. | Detrás de *cujo* no va artículo.
@@ -39,7 +39,7 @@ Q | Decí que lo buscás y no sabés si existe. | Moro num apartamento que tem v
 T | Busco un hotel que esté cerca de la playa. | Procuro um hotel que esteja perto da praia. ~ Procuro um hotel que fique perto da praia. ~ Estou procurando um hotel que fique perto da praia. ~ Estou procurando um hotel que esteja perto da praia. ~ Procuro um hotel que seja perto da praia. | No sabés cuál: *fique*, *esteja*. Y «busco», *procuro*.
 X | Não tem ninguém que {sabe=saiba} a senha. | «No hay nadie que sepa»: *saiba*.
 # 8
-E | Você já ___ açaí? | experimentou / tentou / procurou | Probar una comida: *experimentar*.
+E | Você já ___ açaí? (probaste) | experimentou / tentou / procurou | Probar una comida: *experimentar*.
 E | ___ abrir a porta, mas não consegui. | Tentei / Provei / Experimentei | «Intenté»: *tentar* + infinitivo.
 P | *Ninguém provou nada.* En un juicio, ¿qué pasó? | Ninguém provou nada. | nadie demostró nada / nadie comió nada / nadie intentó nada | *Provar* es demostrar.
 T | Intenté llamarte. (llamar: ligar) | Tentei te ligar. ~ Tentei ligar para você. ~ Eu tentei te ligar. ~ Eu tentei ligar para você. ~ Tentei ligar pra você. | *Tentar* va pegado al verbo.

@@ -976,8 +976,8 @@ LESSONS = {
     "options": ["Qualquer dia desses.", "Quaisquer dia desses.", "Quais dia desses."],
     "why": "En singular va *qualquer*, delante de cualquier género; *quaisquer* es el plural."}],
   "r": ("*Cada* y *qualquer* no cambian con el género: ***cada** um*, ***qualquer** pessoa*. "
-   "*Outro* y *vários* sí: ***outra** vez*, ***várias** pessoas*. *Outro* va solo, sin «un»,"
-   " igual que en castellano."),
+   "*Outro* y *vários* sí: ***outra** vez*, ***várias** pessoas*. *Outro* va casi siempre solo,"
+   " como en castellano: *outro café*. También vas a oír *um outro café*."),
   "table": {"head": ["Portugués", "Español", "Ejemplo"],
    "rows": [["qualquer / quaisquer", "cualquier, cualquiera", "*qualquer* pessoa; *quaisquer* dúvidas (escrito)"],
     ["cada (invariable)", "cada", "*cada* dia, *cada* semana"],

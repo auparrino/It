@@ -6,7 +6,7 @@ H | Eu ___ um café de manhã. (beber) | bebo | Con *eu*, *-o*: *bebo*.
 H | Os meus pais ___ em Rosario. (morar) | moram | Son dos: *moram*, con *m*, no «n».
 X | Eles {trabalhan=trabalham} no centro. | En portugués «ellos» termina en *-m*: *trabalham*.
 X | A Bia {mora em=mora no} Rio. | *O Rio* lleva artículo: *em + o* = *no Rio*.
-T | Mis amigos viven en Copacabana. | Os meus amigos moram em Copacabana. ~ Meus amigos moram em Copacabana. | «Vivir» en un lugar es *morar*. *Viver* es estar vivo o llevar una vida.
+T | Mis amigos viven en Copacabana. | Os meus amigos moram em Copacabana. ~ Meus amigos moram em Copacabana. | «Vivir» en un lugar es, casi siempre, *morar*. *Viver* se usa más para la vida en general.
 D | Eles falam português muito bem. | *Falam* termina casi en «ãu», por la nariz.
 # 1
 E | Você ___ espanhol? | fala / falas / falam | *Você* lleva el verbo de «él»: *fala*.
@@ -34,19 +34,19 @@ H | Eu não ___ à noite. (dirigir: manejar) | dirijo | La *g* pasa a *j* delant
 T | No manejo. | Eu não dirijo. ~ Não dirijo. | Manejar es *dirigir*: *dirijo*, con *j*.
 T | Conozco a Pedro. | Eu conheço o Pedro. ~ Conheço o Pedro. ~ Eu conheço Pedro. ~ Conheço Pedro. | Sin «a» delante de la persona: *conheço o Pedro*.
 # 5
-E | O meu pai é ___. | médico / um médico / o médico | El oficio va sin artículo: *é médico*.
+P | «Mi papá es médico.» | O meu pai é ___. | médico / um médico / o médico | El oficio va sin artículo: *é médico*.
 E | Trabalho num ___. (oficina, con computadoras) | escritório / oficina / ofício | La oficina es *o escritório*. *A oficina* es el taller mecánico.
 P | *O carro está na oficina*. ¿Dónde está el auto? | O carro está na oficina. | en el taller / en la oficina / en el garaje de casa | *Oficina* es el taller mecánico.
 T | Él es mozo en un bar. | Ele é garçom num bar. ~ Ele é garçom em um bar. | Mozo es *garçom*, sin «un», y *em + um* = *num*.
-X | A Ana trabalha numa {oficina=empresa} de advogados. | *Oficina* es un taller de autos. Un estudio de abogados no lo es.
+X | A Ana trabalha {numa oficina=num escritório} de advogados. | *Oficina* es un taller de autos. Donde trabajan los abogados es *o escritório*.
 # 6
 E | ___ eu corro na praia. | De manhã / Na manhã / A manhã | «A la mañana» es *de manhã*.
-E | Trabalho ___ noite. | à / na / de | «A la noche» es *à noite*, con la tilde para el otro lado.
+E | Trabalho ___ noite. | à / na / em | «A la noche» es *à noite*, con la tilde para el otro lado.
 H | Eu ___ às sete. (me despierto) | acordo | *Acordar* es despertarse, y va sin *me*. No es «acordar».
 P | *Eu acordo às seis*. ¿Qué hace a las seis? | Eu acordo às seis. | se despierta / se acuerda de algo / llega a un acuerdo | *Acordar* es despertarse. «Acordarse» es *lembrar*.
 P | *A gente janta às nove*. ¿Qué hacen? | A gente janta às nove. | cenan / se juntan / almuerzan | *Jantar* es cenar.
 T | Almuerzo en el trabajo. | Eu almoço no trabalho. ~ Almoço no trabalho. | *Almoçar* da *almoço*, con *ç*.
-T | A veces trabajo el sábado. | Às vezes eu trabalho no sábado. ~ Às vezes trabalho no sábado. ~ Eu às vezes trabalho no sábado. | *Às vezes*, con la tilde al revés, y «el sábado» es *no sábado*.
+T | A veces trabajo el sábado. | Às vezes eu trabalho no sábado. ~ Às vezes trabalho no sábado. ~ Eu às vezes trabalho no sábado. ~ Às vezes eu trabalho aos sábados. ~ Às vezes trabalho aos sábados. | *Às vezes*, con la tilde al revés, y «el sábado» es *no sábado*.
 X | {En la mañana=De manhã} eu estudo. | «A la mañana» es *de manhã*, sin artículo.
 D | Todo dia eu acordo às sete. | *Dia* suena casi «yía».
 # 2

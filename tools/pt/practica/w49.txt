@@ -4,18 +4,18 @@ Q | Passe para o texto formal, com «se». | Você entra pela porta lateral. →
 # 1
 Q | Passe para o texto formal. | Encontrei ela no banco. | Encontrei-a no banco. ~ Eu a encontrei no banco. | *Ela* pasa a *a*, con guion detrás.
 Q | Passe para o texto formal. | Vou chamar eles. | Vou chamá-los. | La *-r* se cae y *eles* pasa a *los*.
-Q | Passe para o texto formal. | Dei o recado pra ela. | Dei-lhe o recado. ~ Eu lhe dei o recado. | *Pra ela* pasa a *lhe*.
+Q | Passe para o texto formal, com «lhe». | Dei o recado pra ela. | Dei-lhe o recado. ~ Eu lhe dei o recado. | *Pra ela* pasa a *lhe*.
 X | Vou {ajudar-lo=ajudá-lo}. | La *-r* se cae y la *a* lleva tilde.
 # 2
 Q | Junte num texto formal. | fazer + o → ___ | fazê-lo | La *-r* se cae: *fazê-lo*, con sombrerito.
 Q | Junte num texto formal. | põem + o → ___ | põem-no | Termina por la nariz: *no*.
 # 3
-Q | Passe para o texto formal. | Teve um acidente na ponte. | Houve um acidente na ponte. | *Teve* de «hubo» pasa a *houve*.
+Q | Passe para o texto formal. | Teve um acidente na ponte. | Houve um acidente na ponte. ~ Ocorreu um acidente na ponte. | *Teve* de «hubo» pasa a *houve*.
 Q | Passe para o texto formal. | Vai ter mudanças. | Haverá mudanças. ~ Vai haver mudanças. | *Vai ter* pasa a *haverá*, en singular.
 X | {Haverão=Haverá} três reuniões. | «Habrá» va siempre en singular.
 # 4
 Q | Passe para o texto formal. | Cadê os documentos? | Onde estão os documentos? | *Cadê* pasa a *onde estão*, porque son varios.
-Q | Passe para o texto formal. | Tô esperando a resposta. | Estou esperando a resposta. ~ Estou à espera da resposta. | *Tô* es *estou*.
+Q | Passe para o texto formal. | Tô esperando a resposta. | Estou esperando a resposta. ~ Estou à espera da resposta. ~ Estou aguardando a resposta. ~ Aguardo a resposta. | *Tô* es *estou*.
 # 5
 E | ___ que o prazo terminou. (e-mail formal) | Disseram-me / Me disseram / Me dizem | Un texto formal no empieza con *me*.
 Q | Coloque «não». | Disseram-me a data. | Não me disseram a data. | *Não* llama a *me* adelante.

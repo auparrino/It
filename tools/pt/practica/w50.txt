@@ -1,6 +1,6 @@
 # 0
 E | Faço questão ___ pagar. | de / em / a | *Fazer questão de*: insistir en.
-E | Tomara que ___ certo! | dê / faça / seja | «Que salga bien»: *dar certo*, *dê certo*.
+E | Tomara que ___ certo! (que salga bien) | dê / faça / seja | «Que salga bien»: *dar certo*, *dê certo*.
 E | Ninguém me ___ a sério. | leva / toma / dá | «Tomar en serio» es *levar a sério*.
 Q | Complete a expressão: «salió mal». | O plano ___. (ayer; con «dar») | deu errado | Lo contrario de *dar certo*: *dar errado*.
 P | Que quer dizer? | Vou tomar banho e já desço. | me ducho y bajo / tomo algo en el baño / me meto al mar | *Tomar banho* es bañarse.
@@ -36,10 +36,10 @@ P | Quando se diz isto? | De grão em grão, a galinha enche o papo. | cuando ju
 P | Quando se diz isto? | Quem não tem cão caça com gato. | cuando te arreglás con lo que hay / cuando perdiste algo que querías / cuando alguien no dice la verdad | Uno se arregla con lo que tiene.
 # 5
 E | A empresa vai ___ providências. | tomar / fazer / levar | *Tomar providências*: tomar medidas.
-E | É preciso ___ em conta o preço. | levar / ter / tomar | «Tener en cuenta» es *levar em conta*.
+E | É preciso ___ em conta o preço. | levar / fazer / pôr | «Tener en cuenta» es *levar em conta*.
 E | As partes chegaram ___ um acordo. | a / em / para | *Chegar a um acordo*, igual que en castellano.
-X | É bom {ter=levar} em conta o prazo. | *Levar em conta*, con *levar*.
-T | Hay que tener en cuenta el costo. (con «é preciso») | É preciso levar em conta o custo. ~ É preciso levar o custo em conta. | *Levar em conta*: «tener en cuenta».
+H | É bom levar ___ conta o prazo. (tener en cuenta) | em | *Levar em conta*, con *em* solo, sin artículo.
+T | Hay que tener en cuenta el costo. (con «é preciso») | É preciso levar em conta o custo. ~ É preciso levar o custo em conta. ~ É preciso ter em conta o custo. | *Levar em conta*: «tener en cuenta».
 # 6
 E | Custe o que ___, vou terminar. | custar / custe / custa | La segunda vez mira para adelante: *custar*.
 E | Venha o que ___! | vier / venha / vir | «Venga lo que venga»: *venha o que vier*.

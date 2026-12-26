@@ -294,7 +294,8 @@ LESSONS = {
     "why": "*É possível que* pide subjuntivo: *seja*."}],
   "r": ("Para opinar que sí, el verbo queda como siempre: ***acredito que** menos opções "
    "**ajudam***. Para dejar una duda, cambia: ***talvez** os jovens **precisem** de mais "
-   "tempo*."),
+   "tempo*. Con *acredito que* también vas a leer el verbo cambiado, *que ajudem*: suena un poco "
+   "menos seguro."),
   "ex": [["*Acredito que* menos opções *ajudam* a escolher.", "Creo que menos opciones ayudan a elegir."],
    ["*Talvez* os jovens *precisem* de mais tempo.", "Tal vez los jóvenes necesiten más tiempo."],
    ["*É possível que* o excesso *cause* ansiedade.", "Es posible que el exceso cause ansiedad."],

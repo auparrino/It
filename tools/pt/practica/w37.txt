@@ -11,7 +11,7 @@ T | Ella mantuvo la calma. | Ela manteve a calma. | *Teve* → *manteve*.
 # 1
 H | A polícia ___ na briga de ontem. (intervir) | interveio | *Veio* → *interveio*.
 H | Espero que ninguém ___. (intervir) | intervenha | *Venha* → *intervenha*.
-E | ___ chegar cedo ao aeroporto. | Convém / Convêm / Conveio | «Conviene»: *convém*, como *vem*.
+E | ___ chegar cedo ao aeroporto. (conviene) | Convém / Convêm / Conveio | «Conviene»: *convém*, como *vem*.
 Q | Passe para o plural. | O governo interveio. | Os governos intervieram. | *Vieram* → *intervieram*.
 X | O juiz {interviu=interveio} no jogo. | Sale de *vir*, no de *ver*: *veio*, *interveio*.
 T | Conviene reservar antes. | Convém reservar antes. ~ É bom reservar antes. | *Convém* + infinitivo, igual que «conviene».
@@ -54,4 +54,4 @@ X | Não {cupo=coube} tudo na geladeira. | «No cupo» es *não coube*.
 Q | Passe para «ele». | Eu meço 1,80. | Ele mede 1,80. | Solo *eu* cambia: *mede*, normal.
 T | Siempre pierdo el colectivo. | Sempre perco o ônibus. ~ Eu sempre perco o ônibus. | *Perco*: solo con *eu*.
 T | Mi valija no entra en el auto. (con «caber») | A minha mala não cabe no carro. ~ Minha mala não cabe no carro. | Con las cosas, normal: *cabe*.
-D | Eu perco o sono quando tomo café. | *Perco* tiene la *e* abierta: «pérco».
+D | Eu perco o sono quando tomo café. | *Perco* tiene la *e* cerrada: «pêrco». Se abre en *ele perde*.

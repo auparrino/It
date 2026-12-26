@@ -1,11 +1,11 @@
 # 0
 E | ___ Sra. Souza, | Prezada / Prezado / Oi | A una señora, formal: *prezada*.
 Q | Escreva a abertura formal, com «Prezado». | (a un grupo, no sabés quién lee) | Prezados senhores, ~ Prezados senhores ~ Prezados, ~ Prezadas senhoras e prezados senhores, | *Prezados senhores*: para un grupo.
-X | {Estimado=Prezado} Sr. Oliveira, | «Estimado» en un mail formal es *prezado*.
+X | {Querido=Prezado} Sr. Oliveira, (e-mail formal) | Para abrir un mail formal, *prezado*. *Querido* es para la familia y los amigos.
 # 1
 E | ___, Martín García (e-mail formal) | Atenciosamente / Beijos / Tchau | «Atentamente»: *atenciosamente*.
 E | Eu, desde já, ___ a atenção. | agradeço / agradece / agradecemos | «Desde ya, agradezco»: *agradeço*.
-X | {Atentamente=Atenciosamente}, Ana Lima | «Atentamente» es *atenciosamente*, de *atenção*.
+X | {Beijos=Atenciosamente}, Ana Lima (e-mail formal) | *Beijos* es para la familia y los amigos. Un mail formal se cierra con *atenciosamente*.
 # 2
 E | A senhora ___ confirmar o horário? | poderia / poderias / poderiam | *A senhora* va con el verbo de «ella».
 Q | Passe para o tratamento formal: «o senhor». | Você pode assinar aqui? | O senhor pode assinar aqui? ~ O senhor poderia assinar aqui? | *Você* pasa a *o senhor*, con el mismo verbo.

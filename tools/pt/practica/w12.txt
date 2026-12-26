@@ -11,18 +11,18 @@ T | ¡No te preocupes! (a alguien, con «você») | Não se preocupe! ~ Não se 
 X | Não {olvide=esqueça} a chave! | Olvidarse es *esquecer*: *não esqueça*, con *ç*.
 # 3
 E | Como você ___ chama? | se / te / me | Con *você*, el pronombre es *se*.
-X | {Levanto-me=Eu me levanto} às seis, disse o carioca ao amigo. | Al hablar, en Brasil, la palabrita va delante: *eu me levanto*.
+Q | Decilo como se habla en Brasil, empezando por «Eu». | Levanto-me às seis. | Eu me levanto às seis. | Al hablar, en Brasil, la palabrita va delante: *eu me levanto*.
 # 4
-E | Eu ___ às sete todo dia. | acordo / me acordo / me despierto | *Acordar* va solo, sin *me*.
+E | Eu ___ às sete todo dia. (me despierto) | acordo / me acordo / me lembro | *Acordar* va solo, sin *me*.
 X | Eu {me esqueci=esqueci} a chave. | *Esquecer* con la cosa directa va sin *me*: *esqueci a chave*.
 T | Ellos se casaron en marzo. | Eles casaram em março. ~ Eles se casaram em março. | *Casar* va mejor sin *se*.
 T | ¿Te acordás de mí? | Você lembra de mim? ~ Você se lembra de mim? ~ Lembra de mim? | Acordarse es *lembrar de*. *Acordar* es despertarse.
 # 5
 E | Eu ___ banho de manhã. | tomo / faço / dou | Ducharse o bañarse es *tomar banho*.
-T | Me cepillo los dientes a la noche. | Eu escovo os dentes à noite. ~ Escovo os dentes à noite. | *Escovar os dentes*, sin *me*.
+T | Me cepillo los dientes a la noche. | Eu escovo os dentes à noite. ~ Escovo os dentes à noite. ~ Eu escovo os dentes de noite. ~ Escovo os dentes de noite. | *Escovar os dentes*, sin *me*.
 # 6
 E | Estou ___ dor de cabeça. | com / de / em | Los dolores van con *estar com*.
-T | Me duele la garganta. | Estou com dor de garganta. ~ Eu estou com dor de garganta. ~ Tenho dor de garganta. ~ A minha garganta está doendo. ~ Minha garganta está doendo. ~ Dói a garganta. ~ A garganta dói. ~ Minha garganta dói. | «Estoy con dolor de garganta».
+T | Me duele la garganta. | Estou com dor de garganta. ~ Eu estou com dor de garganta. ~ Tenho dor de garganta. ~ A minha garganta está doendo. ~ Minha garganta está doendo. ~ Dói a garganta. ~ A garganta dói. ~ Minha garganta dói. ~ Estou com dor na garganta. | «Estoy con dolor de garganta».
 P | *As minhas costas doem*. ¿Qué le duele? | As minhas costas doem. | la espalda / las costillas / la costa | *Costas* es la espalda, siempre en plural.
 # 7
 P | Te agradecen y no fue nada. | ¿Qué decís? | Imagina! / Poxa! / Nossa! | *Imagina!* es «¡de nada, faltaba más!».
@@ -34,5 +34,5 @@ Q | Achicalo. | um café → um ___ | cafezinho | Termina con fuerza en la vocal
 Q | Achicalo. | uma casa → uma ___ | casinha | *-inha*, con *nh*: *casinha*.
 # 11
 T | Llamame mañana. (a un amigo; llamar: ligar) | Me liga amanhã. ~ Me liga amanhã! | Al hablar, *me* va primero: *me liga*.
-X | {Ligo-te=Eu te ligo} à noite, disse a Bia no bar. | En Brasil, al hablar, *te* va delante: *eu te ligo*.
+Q | Decilo como se habla en Brasil, empezando por «Eu». | Ligo-te à noite. | Eu te ligo à noite. | En Brasil, al hablar, *te* va delante: *eu te ligo*.
 D | Me passa o sal, por favor? | *Me* al principio: así se pide en Brasil.

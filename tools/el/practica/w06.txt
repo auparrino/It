@@ -55,3 +55,12 @@ Q | Preguntá en griego cómo vas a ese lugar. | (la plaza: η πλατεία) |
 T | Disculpe, ¿dónde está la farmacia? | Συγγνώμη, πού είναι το φαρμακείο; ~ Συγνώμη, πού είναι το φαρμακείο; | Hablás de la farmacia, así que va *το*, sin *σε*.
 D | Πάω στο λιμάνι με τα πόδια. | *Στο*, todo junto, y *με τα πόδια*.
 D | Η τράπεζα είναι δίπλα στην πλατεία. | *Στην πλατεία*: se oye casi «stin blatía».
+# 5
+T | Vaya derecho y a la derecha. (de usted) | Πάτε ευθεία και δεξιά. ~ Πάτε ευθεία και μετά δεξιά. | *Πάτε* es «va», de usted. *Ευθεία* es derecho.
+# 6
+X | Μένω μακριά {στο=από το} κέντρο. | Lo que está separado va con *από*: *μακριά από*.
+# 7
+T | No hay farmacia en el pueblo. | Δεν υπάρχει φαρμακείο στο χωριό. ~ Στο χωριό δεν υπάρχει φαρμακείο. ~ Δεν έχει φαρμακείο στο χωριό. | *Δεν υπάρχει* es «no hay», y *στο χωριό*.
+# 3
+# 8
+E | Συγγνώμη, ___ πάω στο λιμάνι; – Με το λεωφορείο. | πώς / πού / τι | Contestan en qué: preguntaste cómo, *πώς*.

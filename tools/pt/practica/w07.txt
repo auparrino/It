@@ -30,7 +30,7 @@ T | Hoy es lunes. | Hoje é segunda-feira. ~ Hoje é segunda. | Lunes es *segund
 X | {El=No} domingo tem feira. | Los días llevan *em + o*: *no domingo*.
 # 4
 E | Que horas ___? | são / é / tem | Se pregunta siempre en plural: *que horas são?*
-E | ___ uma hora. | É / São / Tem | Solo la una (y el mediodía) van en singular.
+E | ___ uma hora. | É / São / Tem | Solo la una, el mediodía y la medianoche van en singular.
 E | A aula começa ___ oito. | às / as / nas | «A las ocho» es *às oito*: *a + as*.
 Q | Escribí la hora. | 3:30 → são três e ___ | meia | «Y media» es *e meia*.
 Q | Escribí la hora con «para». | 7:45 → quinze para ___ oito | as | *Quinze para as oito*: «quince para las ocho».

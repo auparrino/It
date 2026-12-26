@@ -28,7 +28,7 @@ H | ___ o problema, a obra continuou. (resolver) | Resolvido | *O problema* es m
 X | {Resolvidas=Resolvidos} os problemas, a obra continuou. | *Problema* es masculino, como en castellano.
 # 5
 Q | Reformule com «tendo». | Como tinha estudado muito, ela passou. → ___ muito, ela passou. | Tendo estudado | Para lo que pasó antes: *tendo* + *-ado*.
-E | ___ lido o texto, ele respondeu. | Tendo / Sendo / Estando | «Habiendo leído»: con *ter*.
+E | ___ lido o texto, ele respondeu. (habiendo leído) | Tendo / Sendo / Estando | «Habiendo leído»: con *ter*.
 Q | Complete com «não». | Como não recebeu resposta, ela ligou. → Não ___ resposta, ela ligou. | tendo recebido ~ recebendo | *Não* adelante: *não tendo recebido*.
 X | {Habiendo=Tendo} chegado tarde, perdi o começo. | Se arma con *ter*: *tendo chegado*.
 # 6
@@ -41,7 +41,7 @@ P | Num jornal: «Pressionado, o prefeito recuou.» Quem foi pressionado? | Pres
 Q | Desmonte a manchete, com «porque». | Pressionado, o prefeito recuou. → O prefeito recuou porque foi ___. | pressionado | La misma palabra, con *foi*: «porque lo presionaron».
 # 8
 E | Os preços ___ subindo desde março. | vêm / vão / são | Viene de antes, *desde março*: *vêm subindo*.
-E | Aos poucos você ___ aprendendo. | vai / vem / é | Avanza de a poco: *vai aprendendo*.
+E | Continue assim, e aos poucos você ___ aprendendo. | vai / vem / é | Avanza de a poco: *vai aprendendo*.
 T | Las ventas vienen creciendo. | As vendas vêm crescendo. ~ As vendas têm crescido. | *Vêm*, con sombrerito: son varias.
 P | «Vai entrando!» O que a pessoa quer? | Vai entrando, já desço! | que entres sin esperarla / que la esperes afuera / que vuelvas más tarde | «Andá entrando»: es una invitación.
 D | Ao chegarmos, o samba já tinha começado. | *Chegarmos*: el infinitivo que dice «nosotros».

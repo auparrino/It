@@ -28,12 +28,12 @@ P | Que quer dizer «fi-lo»? | Fi-lo sem pensar. | lo hice / el filo / lo fui |
 # 4
 P | Que verbo está em «dir-lhe-ei»? | Dir-lhe-ei a verdade. | direi / darei / disse | *Lhe* metido adentro de *direi*: «le diré».
 Q | Desmonte: escreva sem meter no meio. | Dir-lhe-ei tudo. → Eu ___ tudo. | lhe direi | *Eu lhe direi*: lo mismo, para poder decirlo.
-Q | Desmonte: escreva com «isso» e «se» antes do verbo. | Far-se-ia a obra. → A obra ___. | se faria ~ seria feita | *Far-se-ia* es *se faria*.
+Q | Desmonte: escreva com «se» antes do verbo. | Far-se-ia a obra. → A obra ___. | se faria | *Far-se-ia* es *se faria*.
 # 5
 E | Vou ___ amanhã. (a você, na fala) | te ligar / lhe liga / ligá-lo | Entre los dos verbos, y sin guion.
 E | Estou ___ na praia. (a você, na fala) | te esperando / te esperar / me esperando | Entre los dos: *estou te esperando*.
 X | Vou {ligar te=te ligar} à noite. | En Brasil va en el medio: *vou te ligar*.
-T | Te estoy esperando. | Estou te esperando. ~ Eu estou te esperando. ~ Tô te esperando. | *Te* entre *estou* y *esperando*.
+T | Te estoy esperando. (con «te») | Estou te esperando. ~ Eu estou te esperando. ~ Tô te esperando. | *Te* entre *estou* y *esperando*.
 # 6
 Q | Passe para a fala do Brasil. | Dê-me um café, por favor. | Me dá um café, por favor. ~ Me dá um café, por favor? | *Dê-me* pasa a *me dá*.
 Q | Passe para a fala do Brasil. | Vi-o ontem. | Vi ele ontem. ~ Eu vi ele ontem. | *O* pasa a *ele*, detrás del verbo.

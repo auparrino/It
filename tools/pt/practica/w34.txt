@@ -20,11 +20,11 @@ E | ___ você está aqui, me ajuda. | Já que / Embora / Por isso | «Ya que est
 P | O que faz «uma vez que» aqui? | Uma vez que o metrô fechou, fomos a pé. | da la razón / dice «una sola vez» / dice «aunque» | «Dado que el subte cerró»: es una causa.
 Q | Troque «porque» por «já que», no começo. | Fomos a pé porque o metrô fechou. | Já que o metrô fechou, fomos a pé. ~ Já que o metrô fechou, nós fomos a pé. | *Já que* puede abrir la frase, igual que «ya que».
 # 4
-E | Ela é carioca, ___, nasceu no Rio. | ou seja / além disso / inclusive | Lo segundo explica lo primero: «o sea».
+E | Ela é carioca, ___, nasceu no Rio. | ou seja / além disso / no entanto | Lo segundo explica lo primero: «o sea».
 E | É barato e, ___, fica perto. | além disso / ou seja / no entanto | Suma otra ventaja: «además».
 E | Todo mundo foi, ___ o meu avô. | inclusive / aliás / ou seja | «Hasta mi abuelo»: *inclusive*.
 P | Que quer dizer «aliás»? | O show foi ótimo. Aliás, você viu a Bia lá? | por cierto / alias, apodo / sin embargo | *Aliás* agrega algo al pasar.
-X | É longe e, {ademais=além disso}, é caro. | «Además» se dice *além disso*. *Ademais* existe, pero es de textos muy formales.
+X | É longe e, {além=além disso}, é caro. | «Además» son dos palabras: *além disso*. *Além* solo es «más allá».
 T | Es barato y, además, está cerca. | É barato e, além disso, fica perto. ~ É barato e, além disso, é perto. ~ É barato e além disso fica perto. ~ É barato e, além disso, está perto. | «Está» para un lugar es *fica*.
 # 5
 E | ___ da chuva forte, o jogo continuou. | Apesar / Embora / Mesmo | Sigue *da* y una cosa, sin verbo: *apesar da chuva*.

@@ -35,8 +35,8 @@ Q | Uní las dos: lo primero, con «tinha». | Primeiro o ônibus passou. Depois
 T | Cuando llegué, ella ya se había ido. (irse: ir embora) | Quando cheguei, ela já tinha ido embora. ~ Quando eu cheguei, ela já tinha ido embora. ~ Quando cheguei, ela já havia ido embora. | *Tinha ido embora*: antes de que yo llegara.
 # 6
 E | A gente acabou ___ chegar. | de / a / por | «Recién llegamos»: *acabou de chegar*.
-T | Recién almorcé. | Acabei de almoçar. ~ Eu acabei de almoçar. | «Recién» se arma con *acabar de*, en pasado.
-Q | Decilo con «acabar de». | O João chegou agora mesmo. | O João acabou de chegar. | *Acabou de* + infinitivo.
+T | Recién almorcé. | Acabei de almoçar. ~ Eu acabei de almoçar. ~ Acabo de almoçar. ~ Eu acabo de almoçar. | «Recién» se arma con *acabar de*. En Brasil, casi siempre en pasado: *acabei de*.
+Q | Decilo con «acabar de». | O João chegou agora mesmo. | O João acabou de chegar. ~ O João acaba de chegar. | *Acabou de* + infinitivo.
 E | Moro aqui ___ dois anos. | há / em / desde | «Hace dos años»: *há dois anos*, o *faz dois anos*.
 # 7
 E | Estou ___ as minhas chaves. Não sei onde estão. | procurando / buscando / levando | No sabés dónde están: *procurar*. *Buscar* es ir a traer.

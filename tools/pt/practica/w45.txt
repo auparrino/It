@@ -26,7 +26,7 @@ E | Uma ___ de café. | xícara / taça / copo | «Taza» es *xícara*. *Taça* 
 X | Quero um {vaso=copo} d'água. | Un *vaso* es una maceta, o el inodoro.
 T | Una taza de té, por favor. | Uma xícara de chá, por favor. | *Xícara*, no *taça*.
 # 4
-E | Deixei o carro na ___. | oficina / escritório / delegacia | *Oficina* es el taller.
+E | O carro quebrou e está na ___. | oficina / escritório / delegacia | Un auto roto está en el taller: *oficina*.
 E | Trabalho num ___ no centro. (oficina) | escritório / oficina / balcão | «Oficina» es *escritório*.
 E | O ___ está na mesa! (la cena) | jantar / cena / almoço | «La cena» es *o jantar*.
 P | Onde você pede? | Pede no balcão. | en el mostrador / en el balcón / en la vereda | *Balcão* es el mostrador o la barra.

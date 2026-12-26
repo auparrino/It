@@ -1,18 +1,18 @@
 # 0
 E | Quando você ___ em casa, me liga. | chegar / chega / chegue | «Cuando llegues»: después de *quando*, si todavía no pasó, *chegar*. *Chegue* es el calco del castellano.
-E | Se você ___, a gente sai mais cedo. | quiser / quer / queira | «Si querés», mirando para adelante: *quiser*.
+E | Se amanhã você ___, a gente sai mais cedo. | quiser / quer / queira | «Si querés», mirando para adelante: *quiser*.
 T | Cuando llegue, te aviso. (yo) | Quando eu chegar, te aviso. ~ Quando eu chegar, eu te aviso. ~ Quando chegar, te aviso. ~ Quando eu chegar, aviso você. | «Llegue» acá es *chegar*, no *chegue*.
 X | Quando ela {volte=voltar}, a gente janta. | Después de *quando*, para lo que viene: *voltar*.
 # 1
-H | Quando nós ___, avisamos. (sair) | sairmos | Con *nós*, el infinitivo y *-mos*: *sairmos*.
-H | Se eles ___ cedo, comem com a gente. (chegar) | chegarem | Con *eles*, el infinitivo y *-em*: *chegarem*.
+H | Amanhã, quando nós ___, vamos avisar. (sair) | sairmos | Con *nós*, el infinitivo y *-mos*: *sairmos*.
+H | Se eles ___ cedo amanhã, vão comer com a gente. (chegar) | chegarem | Con *eles*, el infinitivo y *-em*: *chegarem*.
 Q | Passe para «vocês». | Quando você voltar, me avisa. | Quando vocês voltarem, me avisem. ~ Quando vocês voltarem, me avisa. | *Voltar* pasa a *voltarem*.
 # 2
-H | Quando eu ___ tempo, te ajudo. (ter) | tiver | *Tiveram* sin *-am*: *tiver*.
-H | Se ___ sol, vamos à praia. (fazer) | fizer | *Fizeram* sin *-am*: *fizer*.
-H | Assim que eu ___, te ligo. (poder) | puder | *Puderam* sin *-am*: *puder*.
-H | Se ___ certo, a gente comemora. (dar) | der | *Deram* sin *-am*: *der*.
-H | Enquanto você ___ aqui, a casa é sua. (estar) | estiver | *Estiveram* sin *-am*: *estiver*.
+H | Quando eu ___ tempo, vou te ajudar. (ter) | tiver | *Tiveram* sin *-am*: *tiver*.
+H | Se ___ sol amanhã, vamos à praia. (fazer) | fizer | *Fizeram* sin *-am*: *fizer*.
+H | Assim que eu ___, vou te ligar. (poder) | puder | *Puderam* sin *-am*: *puder*.
+H | Se ___ certo, a gente vai comemorar. (dar) | der | *Deram* sin *-am*: *der*.
+H | Enquanto você ___ aqui, a casa vai ser sua. (estar) | estiver | *Estiveram* sin *-am*: *estiver*.
 X | Se eu {tenha=tiver} tempo, passo aí. | *Tenha* va después de *espero que*. Después de *se*, *tiver*.
 X | Quando você {possa=puder}, me ajuda. | «Cuando puedas»: *puder*.
 T | Si tenés tiempo, llamame. | Se você tiver tempo, me liga. ~ Se tiver tempo, me liga. ~ Se você tiver tempo, me ligue. ~ Se tiver tempo, me ligue. | *Tiver*: el castellano dice «tenés», acá cambia.
@@ -31,7 +31,7 @@ E | Faça como você ___. | quiser / quer / queira | «Como quieras»: *como voc
 E | Quem ___ primeiro escolhe o lugar. | chegar / chegasse / chegue | «El que llegue primero»: *quem chegar*.
 T | Hacé como quieras. | Faz como você quiser. ~ Faça como você quiser. ~ Faz como quiser. ~ Faça como quiser. | *Como você quiser*, no *queira*.
 # 6
-Q | Complete com a forma certa. | (chover) Se ___, eu fico em casa. | chover | Regular: igual que el infinitivo.
+Q | Complete com a forma certa. | (chover) Se ___ amanhã, eu vou ficar em casa. | chover | Regular: igual que el infinitivo.
 X | Se {chove=chover} amanhã, não vou. | Mirando para adelante, después de *se*: *chover*.
 # 7
 T | Cuanto más leo, más aprendo. | Quanto mais leio, mais aprendo. ~ Quanto mais eu leio, mais eu aprendo. ~ Quanto mais eu leio, mais aprendo. | Pasa siempre: los dos en presente.

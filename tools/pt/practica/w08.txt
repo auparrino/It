@@ -1,5 +1,5 @@
 # 0
-E | ___ você quer comer? | O que / Que é / Qual | «Qué» delante del verbo: *o que*.
+P | «¿Qué querés comer?» | ___ você quer comer? | O que / Qual / Que é | «Qué» delante del verbo: *o que*.
 E | ___ é o seu nome? | Qual / O que / Quem | El nombre se pregunta con *qual*: «¿cuál es tu nombre?».
 E | ___ você mora? | Onde / De onde / Quando | Dónde vivís: *onde*.
 E | ___ você é? | De onde / Onde / Quem é | De dónde sos: *de onde*.
@@ -7,7 +7,7 @@ Q | Preguntá por lo que está entre paréntesis. | A festa é (no sábado). | Q
 Q | Preguntá por lo que está entre paréntesis. | Ela mora (em Botafogo). | Onde ela mora? ~ Ela mora onde? | *Ela* se queda delante del verbo.
 T | ¿Cuántos hermanos tenés? | Quantos irmãos você tem? ~ Você tem quantos irmãos? | *Quantos* concuerda con *irmãos*.
 T | ¿Quién es ella? | Quem é ela? | *Quem*, sin tilde.
-X | {Que=O que} você faz no domingo? | Delante del verbo, «qué» es *o que*.
+H | ___ você faz no domingo? (qué) | O que ~ Que | Delante del verbo, «qué» se dice casi siempre *o que*.
 # 1
 E | ___ você estuda português? | Por que / Porque / Porquê | Es una pregunta: separado, *por que*.
 E | Estudo português ___ gosto do Brasil. | porque / por que / porquê | Es la respuesta: junto, *porque*.
@@ -45,7 +45,7 @@ P | *Então, vamos?* ¿Qué hace *então*? | Então, vamos? | da por hecho y arr
 P | *Tá bom!* ¿Qué te contestan? | — Te ligo amanhã. — Tá bom! | que sí, dale / que está rico / que hace buen tiempo | *Tá bom* acepta, como «dale».
 # 8
 P | ¿Cómo pregunta un brasileño si venís? | (¿Venís mañana?) | Você vem amanhã? / Vem você amanhã? / Vem amanhã você? | *Você* queda adelante y la voz sube al final.
-X | Onde {mora você=você mora}? | En la pregunta, *você* va delante del verbo.
-X | O que {quer você=você quer}? | Primero *você* y después el verbo, también al preguntar.
+P | ¿Cómo lo pregunta un brasileño al hablar? | (¿Dónde vivís?) | Onde você mora? / Onde mora você? / Mora você onde? | En la pregunta, *você* va delante del verbo.
+Q | Decilo como se pregunta en Brasil, con «você». | (¿Qué querés?) | O que você quer? ~ Você quer o quê? | Primero *você* y después el verbo, también al preguntar.
 D | O que você vai fazer amanhã? | *Você* antes de *vai*, y nada de «a».
 D | Eu estou esperando o ônibus. | *Ônibus* tiene la fuerza en la *ô*.

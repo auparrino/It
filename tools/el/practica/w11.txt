@@ -1,0 +1,68 @@
+# 0
+E | Θέλω ___ πάω στη θάλασσα. | να / θα / και | «Quiero ir»: *θέλω να πάω*.
+E | Η Άννα θέλει να ___ στην Κρήτη. | πάει / πάω / πας | La que va es Anna: el segundo verbo también lo dice.
+E | Θέλεις να ___ στην παραλία; (ir, vos) | πας / πάει / πάω | «¿Querés que vas?»: los dos en «vos».
+Q | Pasá a «nosotros». | Θέλω να πάω στο νησί. | Θέλουμε να πάμε στο νησί. ~ Εμείς θέλουμε να πάμε στο νησί. | Cambian los dos verbos: *θέλουμε* y *πάμε*.
+X | Ο Νίκος θέλει να {πάω=πάει} στο λιμάνι. | El que va es Nikos: *πάει*.
+T | Quiero ir a la isla. | Θέλω να πάω στο νησί. ~ Εγώ θέλω να πάω στο νησί. | «Quiero que voy»: *θέλω να πάω*.
+T | Eleni quiere ir al mercado. | Η Ελένη θέλει να πάει στην αγορά. | Los dos verbos en «ella»: *θέλει να πάει*.
+# 1
+P | ¿Una vez o seguido? | Θέλω να διαβάζω κάθε βράδυ. | seguido / una vez / no se sabe | *Διαβάζω*, y *κάθε βράδυ*: se repite.
+P | ¿Una vez o seguido? | Θέλω να διαβάσω αυτό το βιβλίο. | una vez, entero / seguido / todas las noches | *Διαβάσω*, con *σ*: una vez y listo.
+E | Θέλω να ___ ψωμί τώρα. | αγοράσω / αγοράζω / αγοράζει | Una compra, una vez: la forma con *σ*.
+# 2
+Q | Escribí la forma que va después de «θέλω να». | αγοράζω → να ___ | αγοράσω | La *ζ* pasa a *σ*.
+Q | Escribí la forma que va después de «θέλω να». | πληρώνω → να ___ | πληρώσω | La *ν* pasa a *σ*.
+Q | Escribí la forma que va después de «θέλω να». | διαβάζω → να ___ | διαβάσω | La *ζ* pasa a *σ*.
+Q | Escribí la forma que va después de «θέλω να». | κλείνω → να ___ | κλείσω | La *ν* pasa a *σ*: cerrar.
+H | Θέλουμε να ___ δύο εισιτήρια. (αγοράζω) | αγοράσουμε | *Αγοράσω* con el final de «nosotros».
+H | Θέλεις να ___ εσύ; (πληρώνω) | πληρώσεις | *Πληρώσω* con el final de «vos».
+X | Θέλω να {πληρώνω=πληρώσω} τον λογαριασμό. | Vas a pagar una vez: *πληρώσω*.
+T | Quiero comprar un libro. | Θέλω να αγοράσω ένα βιβλίο. ~ Εγώ θέλω να αγοράσω ένα βιβλίο. ~ Θέλω ν' αγοράσω ένα βιβλίο. | *Να* y la forma con *σ*: *αγοράσω*.
+T | Queremos pagar. | Θέλουμε να πληρώσουμε. ~ Εμείς θέλουμε να πληρώσουμε. | Los dos en «nosotros»: *-ουμε*.
+# 3
+Q | Escribí la forma que va después de «θέλω να». | γράφω → να ___ | γράψω | *Φ* y *σ* se escriben juntas: *ψ*.
+Q | Escribí la forma que va después de «θέλω να». | ανοίγω → να ___ | ανοίξω | *Γ* y *σ* se escriben juntas: *ξ*.
+Q | Escribí la forma que va después de «θέλω να». | δουλεύω → να ___ | δουλέψω | *Ευ* y *σ* dan *εψ*: *δουλέψω*.
+Q | Escribí la forma que va después de «θέλω να». | παίζω → να ___ | παίξω | *Παίζω* es de los que van con *ξ*.
+H | Το παιδί θέλει να ___. (παίζω) | παίξει | *Παίξω* con el final de «él».
+X | Θέλω να {γράφω=γράψω} ένα μήνυμα τώρα. | Es un mensaje, una vez: *γράψω*.
+T | ¿Querés abrir la ventana? | Θέλεις να ανοίξεις το παράθυρο; ~ Θες να ανοίξεις το παράθυρο; ~ Θέλεις ν' ανοίξεις το παράθυρο; | *Ανοίξω* con el final de «vos».
+# 4
+Q | Escribí la forma que va después de «θέλω να». | μιλάω → να ___ | μιλήσω | Los en *-άω* hacen *-ήσω*.
+Q | Escribí la forma que va después de «θέλω να». | ρωτάω → να ___ | ρωτήσω | Los en *-άω* hacen *-ήσω*.
+Q | Escribí la forma que va después de «θέλω να». | μένω → να ___ | μείνω | No lleva *σ*: cambia *ε* por *ει*.
+H | Θέλουμε να ___ με τον Πέτρο. (μιλάω) | μιλήσουμε | *Μιλήσω* con el final de «nosotros».
+E | Θέλω να ___ ένα σπίτι στη θάλασσα. | έχω / έχει / έχεις | *Έχω* no cambia: tiene una sola forma.
+T | Quiero hablar con Nikos. | Θέλω να μιλήσω με τον Νίκο. ~ Θέλω να μιλήσω στον Νίκο. ~ Εγώ θέλω να μιλήσω με τον Νίκο. | *Μιλήσω*, y *με τον Νίκο*.
+T | Queremos quedarnos acá. | Θέλουμε να μείνουμε εδώ. ~ Εμείς θέλουμε να μείνουμε εδώ. | *Μένω* pasa a *μείνω*.
+# 5
+Q | Escribí la forma que va después de «θέλω να». | τρώω → να ___ | φάω | No se parece: *τρώω*, *φάω*.
+Q | Escribí la forma que va después de «θέλω να». | βλέπω → να ___ | δω | No se parece: *βλέπω*, *δω*, sin acento.
+Q | Escribí la forma que va después de «θέλω να». | λέω → να ___ | πω | No se parece: *λέω*, *πω*.
+Q | Escribí la forma que va después de «θέλω να». | έρχομαι → να ___ | έρθω | *Έρχομαι* pasa a *έρθω*, y pierde el *-μαι*.
+E | Θέλεις να ___ έναν καφέ; | πιεις / πίνεις / πιει | Un café, una vez, vos: *πιεις*.
+H | Τα παιδιά θέλουν να ___ παγωτό. (τρώω) | φάνε ~ φαν | *Φάω* con el final de «ellos»: *φάνε*.
+H | Η Άννα θέλει να ___ μια ταινία. (βλέπω) | δει | *Δω* con el final de «ella»: *δει*.
+X | Θέλω να {τρώω=φάω} κάτι τώρα. | Es ahora, una vez: *φάω*.
+T | Quiero comer pescado. | Θέλω να φάω ψάρι. ~ Εγώ θέλω να φάω ψάρι. | *Τρώω* pasa a *φάω* detrás de *να*.
+T | ¿Querés tomar un té? | Θέλεις να πιεις ένα τσάι; ~ Θες να πιεις ένα τσάι; ~ Θέλεις να πιεις τσάι; | *Πίνω* pasa a *πιω*, y «vos», *πιεις*.
+# 6
+E | Δεν ___ να έρθω αύριο. (yo) | μπορώ / μπορεί / μπορείς | «No puedo»: *δεν μπορώ*.
+E | ___ να βοηθήσεις τον παππού; | Μπορείς / Μπορεί / Μπορώ | *Βοηθήσεις* es de vos: *μπορείς*.
+H | Εμείς δεν ___ να περιμένουμε. (μπορώ) | μπορούμε | «Podemos»: *μπορούμε*.
+H | Αυτοί δεν ___ να έρθουν. (μπορώ) | μπορούν ~ μπορούνε | «Pueden»: *μπορούν*.
+T | No puedo ir. | Δεν μπορώ να πάω. ~ Εγώ δεν μπορώ να πάω. | *Μπορώ να* + el verbo en «yo».
+T | ¿Podés abrir la puerta? | Μπορείς να ανοίξεις την πόρτα; ~ Μπορείς ν' ανοίξεις την πόρτα; ~ Εσύ μπορείς να ανοίξεις την πόρτα; | Los dos en «vos»: *μπορείς να ανοίξεις*.
+# 7
+E | Εμείς πρέπει να ___. | πληρώσουμε / πληρώσω / πληρώσουν | *Πρέπει* no cambia: la persona la dice el otro verbo.
+X | Εσύ {πρέπεις=πρέπει} να πας. | *Πρέπει* no cambia nunca, ni con «vos».
+Q | Pasá a «ellos». | Πρέπει να δουλέψω. → Αυτοί ___. | πρέπει να δουλέψουν ~ πρέπει να δουλέψουνε | *Πρέπει* queda igual; cambia *δουλέψουν*.
+T | Tengo que trabajar. | Πρέπει να δουλέψω. ~ Εγώ πρέπει να δουλέψω. | *Πρέπει να* + *δουλέψω*.
+T | Tenés que esperar. | Πρέπει να περιμένεις. ~ Εσύ πρέπει να περιμένεις. | *Περιμένω* no cambia de forma: *περιμένεις*.
+# 8
+E | Μπορείς να ___ έρθεις. (podés no venir) | μην / δεν / όχι | Detrás de *να*, «no» es *μην*.
+X | Θέλω να {δεν=μην} πάω. | Detrás de *να* va *μην*, no *δεν*.
+T | ¿Querés que tomemos un café? | Θέλεις να πιούμε έναν καφέ; ~ Θες να πιούμε έναν καφέ; ~ Θέλεις να πιούμε καφέ; | «Que tomemos»: *να πιούμε*.
+D | Θέλω να φάω κάτι. | *Φάω* es la forma de *τρώω* detrás de *να*.
+D | Πρέπει να πληρώσουμε. | *Πρέπει*, igual para todos.

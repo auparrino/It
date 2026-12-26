@@ -1234,8 +1234,12 @@ LESSONS = {
    ["*Pode ser que* a praia *esteja* cheia.", "Puede ser que la playa esté llena."]]},
 
  {"h": "Acredito que, não acho que, a meu ver",
-  "r": ("Para opinar que sí, el verbo queda igual: ***acredito que é** necessária*. Para opinar "
-   "que no, cambia: ***não acho que seja** simples*. Y ***a meu ver*** es «a mi ver»."),
+  "r": ("Para opinar que sí, el verbo queda igual: ***acho que é** necessária*, ***acredito que "
+   "é** necessária*. Para opinar que no, cambia: ***não acho que seja** simples*. Y ***a meu ver*** "
+   "es «a mi ver»."),
+  "p": ["Con *acredito que*, en un texto, vas a encontrar también el verbo cambiado: *acredito que "
+   "seja necessária*. Es correcto y suena un poco menos seguro. Con *acho que*, en cambio, queda "
+   "siempre igual."],
   "ex": [["*Acredito que* a ciclovia *é* necessária.", "Creo que la ciclovía es necesaria."],
    ["*Não acho que* a solução *seja* simples.", "No creo que la solución sea simple."],
    ["*A meu ver*, o problema é o esgoto.", "A mi ver, el problema son las cloacas."],

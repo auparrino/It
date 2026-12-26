@@ -1,5 +1,5 @@
 # 0
-E | Comi ___! | tudo / todo / todos | Solo, sin cosa detrás: *tudo*.
+E | Comi ___! (comí todo) | tudo / todo / todos | Solo, sin cosa detrás: *tudo*.
 E | ___ a família veio. | Toda / Tudo / Todo | Con la cosa detrás concuerda: *toda a família*.
 E | Você entendeu ___? | tudo / todo / toda | No acompaña a nada: *tudo*.
 X | Eu trabalho {tudo=todo} dia. | «Todos los días» es *todo dia*. *Tudo* va siempre solo.
@@ -11,7 +11,7 @@ E | Você quer ___? – Não, nada. | alguma coisa / alguém / algum | «Algo»:
 X | Não conheço {nadie=ninguém} aqui. | «Nadie» es *ninguém*.
 T | ¿Hay alguien en casa? | Tem alguém em casa? ~ Há alguém em casa? | «Hay» es *tem*, y «alguien», *alguém*.
 # 2
-E | ___ vi ninguém na festa. | Não / Nem / Nada | Con *ninguém* detrás del verbo hace falta *não* adelante.
+E | ___ vi ninguém na festa. | Não / Nada / Nenhum | Con *ninguém* detrás del verbo hace falta *não* adelante.
 T | No comí nada. | Não comi nada. ~ Eu não comi nada. | Igual que en castellano: *não… nada*.
 # 3
 E | — Não gosto de frio. — Eu também ___. | não / nem / nada | «Yo tampoco»: *eu também não*.
@@ -23,8 +23,8 @@ E | Tem ___ pessoas aqui. | muitas / muito / muita | Con la cosa detrás concuer
 P | *Esse show foi bom demais!* ¿Le gustó? | Esse show foi bom demais! | sí, muchísimo / no, fue demasiado largo / más o menos | *Bom demais* es un gran elogio.
 # 9
 E | ___ um paga o seu. | Cada / Qualquer / Todo | «Cada uno»: *cada um*.
-E | Pode vir a ___ hora. | qualquer / cada / alguma | «A cualquier hora»: *qualquer hora*.
-X | Quero {um outro=outro} café, por favor. | «Otro» va solo: *outro café*. *Um outro* es «uno distinto».
+E | Pode vir a ___ hora. (cualquiera) | qualquer / cada / alguma | «A cualquier hora»: *qualquer hora*.
+T | Quiero otro café, por favor. | Quero outro café, por favor. ~ Eu quero outro café, por favor. ~ Quero mais um café, por favor. ~ Quero um outro café, por favor. | «Otro» va solo: *outro café*. También se dice *mais um café*.
 # 10
 E | Ela está ___ cansada. | meio / meia / metade | «Medio cansada»: delante de un adjetivo, *meio* no cambia.
 E | Espero há ___ hora. | meia / meio / metade | Con la cosa concuerda: *meia hora*.

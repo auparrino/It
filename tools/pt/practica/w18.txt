@@ -8,7 +8,7 @@ T | Me gustaría vivir en Río. | Eu gostaria de morar no Rio. ~ Gostaria de mor
 T | ¿Vivirías en Brasil? | Você moraria no Brasil? ~ Moraria no Brasil? | *Morar* entero + *-ia*, y *no Brasil*.
 # 1
 H | O que você ___ no meu lugar? (fazer) | faria | *Fazer* se acorta: *faria*.
-H | Eu nunca ___ isso. (dizer) | diria | *Dizer* se acorta: *diria*. *Dizia* es «decía».
+H | Eu nunca ___ isso. (dizer; «diría») | diria | *Dizer* se acorta: *diria*. *Dizia* es «decía».
 H | Ele ___ os filhos. (trazer; «traería») | traria | *Trazer* se acorta: *traria*.
 X | Eu {haría=faria} um churrasco. | *Fazer*: *faria*.
 X | Você {tendría=teria} um minuto? | *Ter* + *-ia*: *teria*, sin «d».
@@ -25,14 +25,14 @@ Q | Pedilo como se habla, con «Você podia». | Você poderia me passar o sal? 
 T | Quería una cerveza, por favor. | Eu queria uma cerveja, por favor. ~ Queria uma cerveja, por favor. | *Queria*: «quería», para pedir.
 # 4
 E | Você ___ descansar mais. (consejo) | deveria / devia ter / deverá | «Deberías»: *deveria*.
-E | ___ ir à praia hoje? | Que tal / Por que / Quanto | Para proponer: *que tal* + infinitivo.
+E | ___ ir à praia hoje? (lo proponés) | Que tal / Por que / Quanto | Para proponer: *que tal* + infinitivo.
 Q | Aconsejalo con «No seu lugar». | (yo tomaría un taxi: pegar um táxi) | No seu lugar, eu pegaria um táxi. ~ No seu lugar eu pegaria um táxi. | «En tu lugar»: *no seu lugar*.
 T | Deberías hablar con ella. | Você deveria falar com ela. ~ Você devia falar com ela. ~ Deveria falar com ela. | *Deveria* + infinitivo.
 T | Yo que vos, no iría. | No seu lugar, eu não iria. ~ No seu lugar eu não iria. ~ Se eu fosse você, não iria. ~ Se eu fosse você, eu não iria. ~ No seu lugar, eu não ia. | «Yo que vos» es *no seu lugar*.
 # 5
 Q | Contalo: empezá con «Ela disse que». | «Vou chegar tarde.» | Ela disse que chegaria tarde. ~ Ela disse que ia chegar tarde. | *Vou chegar* pasa a *chegaria* o *ia chegar*.
 Q | Contalo: empezá con «Eles disseram que». | «Vamos ajudar.» | Eles disseram que ajudariam. ~ Eles disseram que iam ajudar. | *Vamos* pasa a *iam*, o el verbo a *-iam*.
-E | Ele prometeu que ___ no sábado. | ligaria / ligou / ligava | Desde el pasado, el futuro es *ligaria*, o *ia ligar*.
+E | Ele prometeu que ___ no sábado. | ligaria / ligou / ligue | Desde el pasado, el futuro es *ligaria*, o *ia ligar*.
 T | Dijo que vendría. (él) | Ele disse que viria. ~ Ele disse que ia vir. ~ Ele falou que viria. ~ Ele falou que ia vir. ~ Ele disse que vinha. | *Vir* + *-ia* = *viria*, sin «d».
 # 6
 P | Te invitan y no podés. | ¿Cuál suena bien brasileño? | Poxa, adoraria, mas não vai dar. / Não posso, obrigado, tchau. / Não quero, estou cansado. | Lamentás, das una razón y dejás la puerta abierta.
@@ -42,7 +42,7 @@ D | Eu gostaria de fazer uma reserva. | *Gostaria de*: el *de* se pega, casi «g
 D | No seu lugar, eu pediria a moqueca. | *Pediria*: el verbo entero y *-ia*.
 # 0
 Q | Decilo con más cortesía, con «gostaria». | Eu quero falar com o médico. | Eu gostaria de falar com o médico. ~ Gostaria de falar com o médico. | *Quero falar* pasa a *gostaria **de** falar*.
-E | Eles ___ uma casa na praia, mas não têm dinheiro. | comprariam / compraram / comprarão | No la compran: «comprarían».
+E | Eles ___ uma casa na praia, mas não têm dinheiro. (no la compran) | comprariam / compraram / comprarão | No la compran: «comprarían».
 # 1
 H | Você ___ isso por mim? (fazer; «¿harías?») | faria | *Fazer* se acorta: *faria*.
 H | Eu ___ sair mais cedo? (poder; «¿podría?») | poderia | *Poder* entero + *-ia*.

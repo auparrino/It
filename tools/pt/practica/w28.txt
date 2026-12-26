@@ -38,7 +38,7 @@ T | Habla como si supiera todo. (ella) | Ela fala como se soubesse tudo. ~ Fala 
 T | Yo que vos, hablaría con él. | Se eu fosse você, falaria com ele. ~ Se eu fosse você, eu falaria com ele. ~ Se eu fosse você, falava com ele. ~ Se eu fosse você, eu falava com ele. ~ No seu lugar, eu falaria com ele. | *Se eu fosse você*: «si yo fuera vos».
 # 7
 E | Talvez os jovens ___ de mais tempo. | precisem / precisam / precisar | *Talvez* deja la duda: *precisem*.
-E | Acredito que isso ___ muito. | ajuda / ajude / ajudasse | Opinás que sí: el verbo queda como siempre.
+E | Acho que isso ___ muito. | ajuda / ajude / ajudasse | Opinás que sí: el verbo queda como siempre.
 # 3
 D | Se eu tivesse tempo, iria com você. | *Tivesse*, con doble *s*: suena fuerte, no zumba.
 D | Queria que vocês viessem mais. | *Viessem*: «que vinieran».

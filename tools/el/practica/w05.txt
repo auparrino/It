@@ -57,3 +57,9 @@ H | Τον ___, παρακαλώ. (la cuenta) | λογαριασμό | *Ο λο�
 T | ¿Cuánto sale la cerveza? | Πόσο κάνει η μπίρα; ~ Πόσο κάνει η μπύρα; ~ Πόσο έχει η μπίρα; | La cerveza es de lo que hablás: *η μπίρα*.
 T | Sale seis euros. | Κάνει έξι ευρώ. ~ Έξι ευρώ. ~ Κάνει έξι ευρώ | *Ευρώ* no cambia nunca.
 D | Έναν χυμό, παρακαλώ. | *Έναν* y *χυμό*, sin *-ς*: lo pedís.
+# 3
+T | Eleni conoce a Yannis. | Η Ελένη ξέρει τον Γιάννη. | La que conoce va con *η*; el conocido, con *τον* y sin *-ς*.
+# 7
+H | – Τι θέλετε; – ___ χυμό και μία σαλάτα, παρακαλώ. (un) | Έναν ~ έναν | *Ο χυμός* es masculina, y lo pedís: *έναν χυμό*.
+# 4
+H | Εσύ ___ καφέ με γάλα; (πίνω) | πίνεις | Con *εσύ*, el final es *-εις*.

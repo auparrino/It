@@ -5,7 +5,7 @@ Q | Pasalo al plural. | a praia bonita → ___ | as praias bonitas | Cambian las
 Q | Pasalo al plural. | o bar pequeno → ___ | os bares pequenos | *Bar* suma *-es*, y los otros dos, *-s*.
 X | {Los=Os} amigos estão aqui. | «Los» es *os*, sin la *l*.
 # 1
-E | Quero ___ água, por favor. | uma / um / a | *A água* es femenina: *uma água*. No cambia como «el agua».
+E | Quero ___ água, por favor. | uma / um / o | *A água* es femenina: *uma água*. No cambia como «el agua».
 E | Tem ___ hotel aqui? | um / uma / uns | *O hotel*: *um*, con *m* final.
 H | Moro com ___ amigos do trabalho. (unos) | uns | «Unos» es *uns*: la *m* de *um* pasa a *n*.
 H | Tem ___ lojas na praça. (unas) | umas | «Unas» es *umas*.
@@ -52,9 +52,9 @@ X | É {mi=a minha} casa. | «Mi» es *minha* con una cosa femenina: *(a) minha 
 T | Es la casa de Bia. | É a casa da Bia. | *Da Bia*: suena natural, no es vulgar como acá.
 # 6
 E | O hotel fica perto ___ praia. | da / na / a | *Perto de* + *a praia*: *perto da praia*.
-E | O banco fica em frente ___ hotel. | ao / do / no | *Em frente a* + *o*: *em frente ao*.
+E | O banco fica em frente ___ hotel. | ao / à / no | *Em frente a* + *o*: *em frente ao*.
 E | A chave está ___ da mesa. (arriba) | em cima / embaixo / atrás | «Arriba de» es *em cima de*.
-H | A loja fica ___ do banco. (al lado) | ao lado | «Al lado del»: *ao lado do*.
+H | A loja fica ___ do banco. (al lado) | ao lado ~ do lado | «Al lado del»: *ao lado do*. Al hablar también se oye *do lado do*.
 X | O bar está perto {de el=do} hotel. | *De + o* = *do*: *perto do hotel*.
 T | El bar está lejos del hotel. | O bar fica longe do hotel. ~ O bar está longe do hotel. ~ O bar é longe do hotel. | *Longe de* + *o* = *longe do*.
 T | La panadería está cerca de la plaza. | A padaria fica perto da praça. ~ A padaria está perto da praça. ~ A padaria é perto da praça. | *Perto de* + *a* = *perto da*.
@@ -63,7 +63,7 @@ D | O hotel fica em frente ao banco. | *Ao* suena «au».
 Q | Uní las dos partes. | Estou + em + o + centro. → Estou ___ centro. | no | *Em + o* = *no*, siempre en una palabra.
 E | Tem muita gente ___ ruas. | nas / nos / em as | *Em + as* = *nas*.
 # 5
-E | Estou na casa ___ Pedro. | do / da / de | *O Pedro*: *de + o* = *do*.
+E | Estou na casa ___ Pedro. | do / da / de o | *O Pedro*: *de + o* = *do*.
 # 6
 E | A escola fica longe ___ centro. | do / no / da | *Longe de* + *o centro* = *longe do centro*.
 T | El hotel está enfrente de la playa. | O hotel fica em frente à praia. ~ O hotel está em frente à praia. ~ O hotel é em frente à praia. ~ O hotel fica em frente da praia. ~ O hotel está em frente da praia. | *Em frente a* + *a* = *em frente à*.

@@ -28,12 +28,12 @@ E | Preciso ___ agora. | sair / de sair / a sair | Con un verbo va directo: *pre
 X | Preciso {um táxi=de um táxi}. | «Necesito un taxi» lleva *de*: *de um táxi*.
 X | Eu {necesito=preciso} trabalhar. | Lo que se dice es *preciso*, sin *de*, porque sigue un verbo.
 T | Necesito plata. | Preciso de dinheiro. ~ Eu preciso de dinheiro. ~ Preciso de grana. | *Precisar de* + cosa.
-T | No hace falta. | Não precisa. | *Não precisa!*, corto: así se dice.
+T | No hace falta. (con «precisar») | Não precisa. | *Não precisa!*, corto: así se dice.
 # 4
-E | Você lembra ___ meu irmão? | do / o / ao | Acordarse **de**: *lembrar de* + *o* = *do*.
-E | ___ a carteira em casa! | Esqueci / Me esqueci a / Olvidei | Con la cosa directa, *esqueci* solo, sin *me*.
+E | Você lembra ___ meu irmão? | do / no / ao | Acordarse **de**: *lembrar de* + *o* = *do*.
+E | ___ carteira em casa! | Esqueci a / Me esqueci a / Esqueci na | Con la cosa directa, *esqueci* solo, sin *me*.
 X | Não me {acordo=lembro} do nome dela. | *Acordar* es despertarse. Acordarse es *lembrar*.
-T | Me olvidé las llaves. | Esqueci as chaves. ~ Eu esqueci as chaves. ~ Esqueci das chaves. | *Esqueci*, sin *me*.
+T | Me olvidé las llaves. | Esqueci as chaves. ~ Eu esqueci as chaves. ~ Esqueci das chaves. ~ Eu me esqueci das chaves. ~ Me esqueci das chaves. ~ Esqueci as minhas chaves. ~ Esqueci minhas chaves. | *Esqueci as chaves*, sin *me*: es lo más usado.
 # 5
 E | Penso muito ___ você. | em / de / a | *Pensar em*, como «pensar en».
 E | Sonhei ___ a minha avó. | com / de / em | «Soñar **con**»: *sonhar com*.
@@ -42,7 +42,7 @@ H | Tudo depende ___ tempo. (de + o) | do | *Depender de* + *o* = *do tempo*.
 X | Eu votei {a ela=nela}. | En portugués se vota *em*: *em + ela* = *nela*.
 T | Pienso mucho en mi familia. | Penso muito na minha família. ~ Eu penso muito na minha família. ~ Penso muito em minha família. | *Pensar em* + *a* = *na*.
 # 6
-E | ___ que vai chover. | Acho / Gosto / Lembro | «Creo que»: *acho que*.
+E | ___ que vai chover. | Acho / Gosto / Preciso | «Creo que»: *acho que*.
 P | *Achei as chaves!* ¿Qué pasó? | Achei as chaves! | las encontró / las perdió / cree que son esas | *Achar* también es encontrar.
 P | *O que você acha?* ¿Qué te preguntan? | O que você acha? | tu opinión / qué encontraste en la calle / qué buscás | *Achar* es opinar, creer.
 T | Creo que ella no viene. | Acho que ela não vem. ~ Eu acho que ela não vem. ~ Acho que ela não vai vir. | *Achar que*: «me parece que».

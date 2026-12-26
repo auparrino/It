@@ -7,7 +7,7 @@ T | Las calles son lindas. | As ruas são lindas. ~ As ruas são bonitas. | *Rua
 Q | Escribí el plural. | fácil → ___ | fáceis | Sin la fuerza al final, *-il* pasa a *-eis*: *fáceis*.
 Q | Escribí el plural. | legal → ___ | legais | *-al* → *-ais*: *legais*.
 Q | Escribí el plural. | espanhol → ___ | espanhóis | *-ol* → *-óis*, con tilde.
-E | Os olhos dela são ___. | azuis / azules / azul | La *l* se va: *azul, azuis*.
+E | Os olhos dela são ___. | azuis / azul / azulado | La *l* se va: *azul, azuis*.
 # 2
 Q | Escribí la forma para una mujer. | inglês → ___ | inglesa | El sombrerito se va y entra *-a*: *inglesa*.
 Q | Escribí la forma para una mujer. | alemão → ___ | alemã | *-ão* → *-ã*: *alemã*.
@@ -34,7 +34,7 @@ X | Elas são {muitas=muito} altas. | «Muy» no cambia, aunque sean ellas: *mui
 T | La casa es muy linda. | A casa é muito linda. ~ A casa é muito bonita. | «Muy» = *muito*, sin cambiar a *muita*.
 T | Hay muchas playas lindas. | Tem muitas praias lindas. ~ Há muitas praias lindas. ~ Tem muitas praias bonitas. | «Muchas» = *muitas*.
 # 5
-E | O João ___ alto e magro. | é / está / tem | Cómo es alguien: *ser*.
+E | O João ___ alto e moreno. | é / está / tem | Cómo es alguien: *ser*.
 E | Hoje a Bia ___ triste. | está / é / tem | Cómo está hoy: *estar*.
 E | Ela ___ cabelo loiro. | tem / é / está | Lo que tiene: *tem cabelo loiro*.
 P | *Ele é esquisito*. ¿Qué te dicen de él? | Ele é esquisito. | que es raro / que es exquisito / que es elegante | *Esquisito* es raro. «Exquisito» es *delicioso*.

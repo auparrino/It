@@ -50,8 +50,8 @@ E | Tenho ___ mensagem para você. | uma / um / o | El mensaje es femenino: *uma
 X | {O=A} paisagem é linda. | *-agem*, femenino: *a paisagem*, el paisaje.
 T | El mensaje es largo. (largo: longo) | A mensagem é longa. | *A mensagem*, femenino, y *longa*.
 # 6
-E | ___ dois bares na praça. | Tem / Têm / São | «Hay» no cambia: *tem*, aunque sean dos.
-E | ___ um problema aqui. | Tem / Está / É | «Hay» es *tem*. *Está* sería «está».
+P | «Hay dos bares en la plaza.» | ___ dois bares na praça. | Tem / Têm / São | «Hay» no cambia: *tem*, aunque sean dos.
+P | «Hay un problema acá.» | ___ um problema aqui. | Tem / Está / É | «Hay» es *tem*. *Está* sería «está».
 X | {Têm=Tem} muitas praias no Rio. | «Hay» es siempre *tem*, sin sombrerito, aunque sean muchas.
 D | Tem dois hotéis na praia. | *Hotéis* suena «otéis», con la *e* abierta.
 D | O leite está na mesa. | *Leite* termina en «chi»: «léichi».

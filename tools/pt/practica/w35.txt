@@ -10,12 +10,12 @@ X | Prefiro {mais café=café} a chá. | *Preferir* ya quiere decir «gustar má
 E | Os motoristas devem obedecer ___ sinais. (texto escrito) | aos / os / nos | *Obedecer a* + *os sinais* = *aos sinais*.
 T | Prefiero caminar a tomar el colectivo. (tomar: pegar) | Prefiro andar a pegar o ônibus. ~ Prefiro caminhar a pegar o ônibus. ~ Prefiro andar a pegar ônibus. ~ Prefiro caminhar a pegar ônibus. ~ Prefiro ir a pé a pegar ônibus. ~ Prefiro ir a pé a pegar o ônibus. | *Prefiro* + verbo + *a* + verbo.
 # 2
-E | A Bia namora ___ Rafa. | o / com o / do | *Namorar* va sin nada en el medio.
+E | A Bia namora ___ Rafa. (texto escrito) | o / com o / do | *Namorar*, al escribir, va sin nada en el medio.
 E | Sonhei ___ você. | com / em / de | «Soñé **con** vos»: *sonhei com*.
 E | Sonho ___ morar na praia. | em / a / de | Con algo que querés hacer: *sonho em* + verbo.
 E | Penso ___ você todo dia. | em / a / para | «Pienso **en** vos»: *penso em*.
-X | A Ana namora {com o=o} Pedro há um ano. | Al escribir, *namorar* va sin *com*. Al hablar, muchos lo dicen con *com*.
-T | Él sale con mi prima. (con «namorar») | Ele namora a minha prima. ~ Ele namora minha prima. ~ Ele está namorando a minha prima. ~ Ele está namorando minha prima. | «Salir con» es *namorar*, sin «con».
+X | A Ana namora {com o=o} Pedro há um ano. (texto formal) | Al escribir, *namorar* va sin *com*. Al hablar, muchos lo dicen con *com*.
+T | Él sale con mi prima. (con «namorar»; texto escrito) | Ele namora a minha prima. ~ Ele namora minha prima. ~ Ele está namorando a minha prima. ~ Ele está namorando minha prima. | «Salir con» es *namorar*, sin «con».
 T | Soñé con mi abuela. | Sonhei com a minha avó. ~ Sonhei com minha avó. ~ Eu sonhei com a minha avó. ~ Eu sonhei com minha avó. | *Sonhar com* alguien, como en castellano.
 # 3
 E | Vou visitar ___ meus avós. | os / aos / nos | «Visitar **a** mis abuelos», sin esa «a».
@@ -29,7 +29,7 @@ E | Cheguei ___ casa tarde. (na fala) | em / a / na | Al hablar, *cheguei em cas
 E | Moro ___ rua da praia. | na / à / a | *Morar* lleva siempre *em*: *na rua*.
 Q | Passe para um texto escrito. | Cheguei no hotel às dez. | Cheguei ao hotel às dez. ~ Eu cheguei ao hotel às dez. | *No hotel* pasa a *ao hotel*: al escribir, *chegar a*.
 # 5
-E | Esqueci ___ senha. | a / da / na | Forma corta: sin *me* y sin *de*.
+E | Esqueci ___ senha. (texto escrito) | a / da / na | Forma corta: sin *me* y sin *de*.
 E | Esqueci-me ___ senha. | da / a / na | Con *me* va *de*: *esqueci-me da senha*.
 Q | Reformule com «me». | Lembrei o nome dela. → Lembrei-me ___ nome dela. | do | Con *me* va *de*: *de* + *o nome* = *do nome*.
 X | Paguei a conta {o=ao} garçom. | La cuenta va directa; la persona, con *a*: *ao garçom*.
@@ -42,7 +42,7 @@ Q | Junte as duas frases. | Este é o show. Assisti ao show. → Este é o show 
 Q | Junte as duas frases. | Esta é a moça. Casei com ela. → Esta é a moça com ___ casei. | quem | Una persona detrás de *com*: *quem*.
 # 7
 P | Que quer dizer? | Atualmente moro em Recife. | hoy en día vivo ahí / en realidad vivo ahí / al final viví ahí | *Atualmente* es «actualmente», no el *actually* inglés.
-E | Parece fácil, mas ___ é difícil. | na verdade / atualmente / eventualmente | «En realidad»: *na verdade*.
+E | Parece fácil, mas ___ é difícil. («en realidad») | na verdade / atualmente / eventualmente | «En realidad»: *na verdade*. *Atualmente* es «hoy en día».
 P | Que quer dizer? | Pretendo viajar em julho. | tengo pensado viajar / hago como que viajo / me obligan a viajar | *Pretender* es tener la intención, no el *pretend* inglés.
 X | {Atualmente=Na verdade}, não era ela: era a irmã. | Corrige lo que se creía: «en realidad», *na verdade*.
 D | Eu assisti ao filme ontem. | *Ao*, bien pegado: «au filme».

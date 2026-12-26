@@ -18,7 +18,7 @@ H | Tomara que o ônibus ___ logo. (chegar) | chegue | La *g* pasa a *gu*: *cheg
 H | Quero que a aula ___ agora. (começar) | comece | La cedilla se cae delante de *e*: *comece*.
 # 3
 E | Espero que você ___ do Rio. | goste / gosta / gostar | Detrás de *espero que*, el verbo cambia: *goste*.
-E | ___ que não chova! | Tomara / Duvido / Acho | «Ojalá que no llueva»: *tomara que*.
+E | ___ que não chova! (ojalá) | Tomara / Duvido / Acho | «Ojalá que no llueva»: *tomara que*.
 Q | Uní las dos con «quero que». | Você conhece o Rio. → Quero que você ___ o Rio. | conheça | *Conheço* → *conheça*, con *ç*.
 Q | Decilo como deseo, empezando por «Tomara que». | Não chove no domingo. | Tomara que não chova no domingo. | *Chove* pasa a *chova*.
 Q | Decí lo que querés que haga otro. | (Ela vem à festa.) Quero que ela ___ à festa. | venha | *Venho* → *venha*.
@@ -35,7 +35,7 @@ T | El médico recomienda que descanse. (yo) | O médico recomenda que eu descan
 E | Talvez ela ___ hoje. | venha / vem / virá | Con *talvez* adelante, siempre: *venha*.
 E | Duvido que ele ___. | saiba / sabe / saber | Dudás: *saiba*.
 Q | Empezá con «Talvez». | Eles estão em casa. | Talvez eles estejam em casa. ~ Talvez estejam em casa. | *Estão* pasa a *estejam*.
-T | Quizás llueva. | Talvez chova. | *Talvez* + *chova*.
+T | Quizás llueva. | Talvez chova. ~ Pode ser que chova. | *Talvez* + *chova*.
 X | Talvez eu {vou=vá} ao cinema. | *Talvez* pide *vá*.
 # 6
 E | Acho que ela ___ em casa. | está / esteja / estar | Opinás que sí: queda como siempre, *está*.

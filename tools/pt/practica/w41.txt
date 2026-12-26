@@ -38,7 +38,7 @@ T | Ojalá que no llueva. | Tomara que não chova. ~ Tomara que não chova! | *T
 # 5
 E | ___ uma noite quente. Joana abriu a janela. (o fundo) | Era / Foi / Fora | El fondo de la historia: *era*.
 E | De repente, alguém ___ na porta. | bateu / batia / batera | Lo que pasa y corta el fondo: *bateu*.
-E | Joana lembrou que ___ a porta aberta. (antes) | deixara / deixava / deixou | Lo había hecho antes: *deixara*, de novela.
+E | Joana lembrou que ___ a porta aberta. (había dejado; num romance) | deixara / deixava / deixaria | Lo había hecho antes: *deixara*, de novela.
 Q | Complete como num romance. | Pedro abriu a carta que a mãe ___ anos antes. (escrever) | escrevera | «Había escrito»: *escreveram* → *escrevera*.
 Q | Complete o conto: fundo, ação, antes. | ___ tarde quando ela ___ e viu que o trem já ___. (ser, chegar, partir) | Era || chegou || tinha partido ~ Era || chegou || partira ~ Era || chegou || havia partido | El fondo, lo que pasa y lo que ya había pasado.
 D | Quando cheguei, ele já saíra. | *Saíra*, con fuerza en la *í*: «había salido».

@@ -20,10 +20,10 @@ P | *Onde está o seu carro?* ¿El auto de quién? | Onde está o seu carro? | e
 Q | Decí que es de ella. | a casa da Ana → a casa ___ | dela | *Dela*, detrás de la cosa, y no cambia.
 Q | Decí que es de ellos. | o carro dos meus pais → o carro ___ | deles | *Deles*: de ellos.
 X | Este é o Pedro, e esta é a mulher {seu=dele}. | «Su mujer», de él, es *a mulher dele*: va detrás y no cambia.
-T | Juan y su hermana. (de él) | O João e a irmã dele. ~ João e a irmã dele. ~ O Juan e a irmã dele. ~ Juan e a irmã dele. | *A irmã dele*: «la hermana de él».
+T | Juan y su hermana. (con «dele») | O João e a irmã dele. ~ João e a irmã dele. ~ O Juan e a irmã dele. ~ Juan e a irmã dele. | *A irmã dele*: «la hermana de él».
 T | ¿Cuál es tu número? | Qual é o seu número? ~ Qual o seu número? ~ Qual é seu número? ~ Qual é o teu número? | Le hablás a él o a ella: *seu*.
 # 3
-E | ___ livro aqui é meu. (lo tengo en la mano) | Este / Esse / Aquele | Cerca de mí: *este*.
+E | ___ livro aqui é meu. (lo tengo en la mano) | Este / Aquele / Esta | Cerca de mí: *este*.
 E | ___ camisa que você está usando é linda. (cerca de vos) | Essa / Esta / Aquela | Cerca del otro: *essa*, con doble *s*.
 E | ___ prédio lá longe é o hotel. | Aquele / Este / Esse | Lejos de los dos: *aquele*.
 H | ___ praia é linda. (esta) | Esta | *A praia*: *esta*.
@@ -53,7 +53,7 @@ D | A minha avó mora com o meu avô. | *Avó*, abierta; *avô*, cerrada: escuch
 D | O carro dele está na rua. | *Dele* suena «dêli», con la *e* cerrada.
 # 2
 E | Os vizinhos vendem o carro ___. (de ellos) | deles / dele / seus | «De ellos»: *deles*, en plural, por los dueños.
-X | A Bia mora com {seus=os pais dela}. | «Con sus padres», de ella: *os pais dela*.
+Q | Decilo como al hablar, con «dela». | A Bia mora com seus pais. | A Bia mora com os pais dela. | «Con sus padres», de ella: *os pais dela*.
 Q | Decí de quién es, sin repetir el nombre. | o quarto do Pedro → o quarto ___ | dele | *De + ele* = *dele*.
 # 3
 E | ___ mulheres ali são minhas tias. (allá) | Aquelas / Estas / Aqueles | *Mulheres* es femenino plural: *aquelas*.

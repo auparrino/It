@@ -58,3 +58,9 @@ E | Πόσο ___ το ψάρι; | κάνει / κάνουν / κάνεις | Es 
 P | El puestero te dice «Τίποτε άλλο;». ¿Qué pregunta? | Τίποτε άλλο; | ¿Algo más? / ¿Cuánto es? / ¿Todo bien? | *Άλλο* es «otro»: ¿algo más?
 D | Μου αρέσουν τα πορτοκάλια. | *Αρέσουν*: son varias las que gustan.
 D | Αγοράζω τις κόκκινες ντομάτες. | *Τις*, y las dos en *-ες*.
+# 3
+Q | Pasá al plural. | Μου αρέσει το μήλο. | Μου αρέσουν τα μήλα. | Son varias: *αρέσει* pasa a *αρέσουν*.
+# 1
+E | Αγαπάω ___ μου. (a mis padres) | τους γονείς / οι γονείς / τις γονείς | A quienes querés: *οι* pasa a *τους*, y *γονείς* no cambia.
+# 7
+T | un kilo de manzanas | ένα κιλό μήλα ~ Ένα κιλό μήλα | La cantidad y la cosa, sin «de».

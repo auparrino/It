@@ -7,7 +7,7 @@ X | Eu {lo=o} vi ontem. | «Lo» es *o*: la *l* no va.
 # 1
 E | ___ passa o sal? | Me / Mim / Eu | Al hablar, *me* abre la frase: *me passa*.
 Q | Pedíselo a un amigo, empezando por «Me». | (que te preste la birome: emprestar a caneta) | Me empresta a caneta? ~ Me empresta sua caneta? ~ Me empresta a sua caneta? ~ Me empresta a caneta, por favor? | *Me* adelante: nada de «prestame».
-X | {Dá-me=Me dá} um copo d'água, amigo? | En una charla, en Brasil, *me* va delante.
+Q | Decilo como en una charla, empezando por «Me». | Dá-me um copo d'água. | Me dá um copo d'água. | En una charla, en Brasil, *me* va delante.
 T | Llamame mañana. (llamar: ligar; a un amigo) | Me liga amanhã. ~ Me liga amanhã! ~ Me ligue amanhã. | *Me* primero, y después el verbo.
 T | Te voy a llamar más tarde. | Vou te ligar mais tarde. ~ Eu vou te ligar mais tarde. ~ Te ligo mais tarde. ~ Eu te ligo mais tarde. | *Te* va entre los dos verbos: *vou te ligar*.
 E | Ela não ___ escutou. (a mí) | me / mim / eu | *Me*, delante del verbo.
@@ -17,7 +17,7 @@ Q | Escribilo como en un texto formal. | vender + a (la casa) → ___ | vendê-l
 Q | Escribilo como en un texto formal. | encontrar + o → ___ | encontrá-lo | *Encontrá-lo*: sin la *-r*, y con tilde.
 # 3
 P | ¿Cuál se oye en la calle? | (Lo vi ayer.) | Eu vi ele ontem. / Eu o vi ontem. / Eu lhe vi ontem. | *Vi ele* es lo que se dice; *o vi*, lo que se escribe.
-E | — Você viu a Bia? — ___. | Vi / Vi-a / Vi a | Si ya se sabe de quién hablás, alcanza el verbo solo.
+P | En una charla, ¿cómo contestás? | — Você viu a Bia? — ___. | Vi / Vi-a / Vi a | Si ya se sabe de quién hablás, alcanza el verbo solo.
 Q | Contestá que sí, con el verbo solo. | — Você comprou o leite? — ___. | Comprei | Nada de «lo»: *comprei*.
 Q | Pasalo a lo que se dice en una charla. | Eu a encontrei no metrô. | Eu encontrei ela no metrô. ~ Encontrei ela no metrô. | *A* pasa a *ela*, detrás del verbo.
 # 4

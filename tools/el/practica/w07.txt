@@ -56,3 +56,13 @@ T | Tengo sed. | Διψάω. ~ Εγώ διψάω. ~ Διψώ. | Una sola palabra
 T | María quiere a Nikos. (querer: αγαπάω) | Η Μαρία αγαπάει τον Νίκο. ~ Η Μαρία αγαπά τον Νίκο. | *Τον Νίκο*, sin *-ς*: es a quien quiere.
 D | Είναι δέκα και μισή. | *Μισή* lleva *η* al final: es media hora, femenina.
 D | Τι ώρα ξυπνάς; | *Ξυπνάς*, con *υ*: «te despertás».
+# 4
+H | Πάμε στο λιμάνι ___ επτά. (a las) | στις | «A las siete» son varias horas: *στις*.
+# 6
+X | {Στη Δευτέρα=Τη Δευτέρα} έχω μάθημα. | El día va con *τη*, sin *σε* adelante.
+# 5
+T | Hoy a la tarde tengo clase. | Σήμερα το απόγευμα έχω μάθημα. ~ Έχω μάθημα σήμερα το απόγευμα. | *Σήμερα* y *το απόγευμα*, uno detrás del otro.
+# 3
+Q | Escribí la hora con letras. | 8:15 → Είναι ___. | οκτώ και τέταρτο ~ οχτώ και τέταρτο | «Ocho y cuarto»: *και τέταρτο*.
+# 7
+X | Εσύ {μιλάω=μιλάς} πολύ καλά ελληνικά! | Con *εσύ*, el final es *-άς*.

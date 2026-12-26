@@ -34,7 +34,7 @@ P | Qual você ouviria na rua? | (necesitan mozo) | Tão precisando de garçom. 
 Q | Passe do cartaz para a conversa, com «eles» escondido. | Aceitam-se cartões. | Aceitam cartão. ~ Aceitam cartões. ~ Eles aceitam cartão. | *Aceitam cartão*: «aceptan tarjeta».
 # 0
 P | O que está à venda? | Vendem-se lotes. | terrenos / lotería / lámparas | *Lote* es un terreno. *Vendem-se*, en plural.
-E | No século XVIII, ___ toneladas de ouro. | extraíram-se / extraiu-se / extraíam | *Toneladas* es plural: *extraíram-se*.
+E | No século XVIII, ___ toneladas de ouro. | extraíram-se / extraiu-se / extraía-se | *Toneladas* es plural: *extraíram-se*.
 T | Se arreglan bicicletas. (cartel; arreglar: consertar) | Consertam-se bicicletas. ~ Consertam-se bicicletas | *Bicicletas*, plural: *consertam-se*.
 # 1
 E | Aqui ___ bem. (vivir) | se vive / vivem-se / se vivem | *Aqui* llama al *se* adelante, y el verbo va en singular.

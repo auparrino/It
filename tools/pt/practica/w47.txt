@@ -4,11 +4,11 @@ E | Tudo indica que o projeto ___ aprovado. | vai ser / seja / fosse | Lo das ca
 Q | Troque «parece que» por «é possível que». | Parece que vai chover. → É possível que ___. | chova | *É possível que* pide *chova*.
 # 1
 E | Não acho que a solução ___ simples. | seja / é / será | Opinás que no: *seja*.
-E | Acredito que a obra ___ necessária. | é / seja / fosse | Opinás que sí: *é*, como siempre.
+E | Acho que a obra ___ necessária. | é / seja / fosse | Opinás que sí: *é*, como siempre.
 Q | Reformule: opine que não. | Acho que isso funciona. → Não acho que isso ___. | funcione | *Funciona* pasa a *funcione*.
 # 2
 E | Por mais que eu ___, sempre erro. | estude / estudo / estudar | *Por mais que* cambia el verbo siempre.
-T | Por más que estudie, siempre me equivoco en eso. (equivocarse: errar; con «isso») | Por mais que eu estude, sempre erro isso. ~ Por mais que eu estude, eu sempre erro isso. ~ Por mais que estude, sempre erro isso. | *Por mais que* + *estude*, igual que en castellano.
+T | Por más que estudie, siempre me equivoco en eso. (equivocarse: errar; con «isso») | Por mais que eu estude, sempre erro isso. ~ Por mais que eu estude, eu sempre erro isso. ~ Por mais que estude, sempre erro isso. ~ Por mais que eu estude, sempre erro nisso. ~ Por mais que estude, sempre erro nisso. | *Por mais que* + *estude*, igual que en castellano.
 # 6
 E | Não se pode descartar que a obra ___. | atrase / atrasa / atrasará | No lo sabés: el verbo cambia, *atrase*.
 # 8
