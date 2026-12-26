@@ -243,6 +243,7 @@
 ντουλάπι = το ντουλάπι | la alacena, el armario de cocina
 παππά = Παππά | un apellido
 περσών = οι Πέρσες | los persas
+αθηναίων = οι Αθηναίοι | los atenienses
 πέρσες = οι Πέρσες | los persas
 παρουσιάσει = παρουσιάζω | presentar
 παρουσιάσω = παρουσιάζω | presentar
