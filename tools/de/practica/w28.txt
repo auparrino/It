@@ -1,0 +1,25 @@
+# 2
+U | nachdem | Er ging ins Bett. Er hatte gegessen. | Er ging ins Bett, nachdem er gegessen hatte. | Primero comió: eso va con *hatte* y al final. Lo segundo, en pasado común.
+> | Nachdem | Sie zog nach Köln, nachdem sie das Studium beendet hatte. | Nachdem sie das Studium beendet hatte, zog sie nach Köln. | *Hatte, zog*: verbo, coma, verbo.
+E | Nachdem ich die E-Mail ___, machte ich den Computer aus. | geschrieben hatte / schrieb / geschrieben habe | Lo que pasó antes que el otro pasado: *hatte* + participio.
+X | Nachdem wir {hatten gegessen=gegessen hatten}, gingen wir spazieren. | *Hatten* cierra: es el que cambia con la persona.
+T | Después de que llegamos, empezó a llover. | Nachdem wir angekommen waren, fing es an zu regnen. ~ Nachdem wir angekommen waren, begann es zu regnen. ~ Nachdem wir angekommen waren, hat es angefangen zu regnen. | *Ankommen* va con *sein*: *angekommen waren*, los dos al final.
+# 3
+Q | Uní las dos oraciones con «bevor», empezando por «Bevor». | Du gehst ins Bett. Du putzt dir die Zähne. | Bevor du ins Bett gehst, putzt du dir die Zähne. | *Gehst, putzt*: *bevor* manda el primero al final.
+E | Ruf mich an, ___ du losfährst. | bevor / vor / vorher | Sigue una frase con verbo: *bevor*. *Vor* va con un sustantivo, y *vorher* es «antes», solo.
+X | {Vor=Bevor} ich einkaufe, schreibe ich eine Liste. | *Vor* no puede llevar un verbo: *bevor*.
+T | Antes de que te vayas, dame tu número. | Bevor du gehst, gib mir deine Nummer. | «Te vayas» es el presente común, *gehst*, al final.
+# 4
+U | sobald | Ich rufe dich an. Ich komme zu Hause an. | Ich rufe dich an, sobald ich zu Hause ankomme. ~ Ich rufe dich an, sobald ich zu Hause angekommen bin. | «En cuanto llegue»: *sobald* y *ankomme* entero al final.
+T | En cuanto tenga tiempo, te escribo. | Sobald ich Zeit habe, schreibe ich dir. | «Tenga» es *habe*, el presente de siempre.
+# 5
+E | ___ ich kochte, deckte er den Tisch. | Während / Nachdem / Bis | Las dos cosas al mismo tiempo: *während*.
+O | (Mientras ella dormía, yo leía.) | Während sie schlief, las ich. / Während sie schlief, ich las. / Während schlief sie, las ich. | *Schlief* cierra y *las* abre.
+# 6
+E | Warte hier, ___ ich zurückkomme. | bis / seitdem / während | «Hasta que vuelva»: *bis*. En alemán no lleva «no» de más ni otra forma del verbo.
+E | ___ er in Berlin wohnt, spricht er besser Deutsch. | Seitdem / Bis / Bevor | «Desde que vive en Berlín»: *seitdem*, y el verbo en presente, porque sigue viviendo.
+T | Espero hasta que llegues. | Ich warte, bis du kommst. ~ Ich warte, bis du ankommst. | *Bis* + presente, con el verbo al final.
+X | Seitdem ich hier wohne, {ich kenne=kenne ich} alle Nachbarn. | Después de la coma va el verbo, y después *ich*.
+# 0
+H | Als wir ankamen, ___ der Film schon angefangen. | hatte | Había empezado antes de que llegáramos: *hatte* + participio.
+H | Sie war traurig, weil ihr Freund nicht gekommen ___. | war | *Kommen* va con *sein*: «no había venido» es *nicht gekommen war*.

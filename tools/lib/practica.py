@@ -17,7 +17,7 @@ de qué bloque de la lección es, y su porqué es de esa oración.
     Q | consigna | frase | respuesta ~ otra | nota             escribir, con consigna propia
     P | consigna | frase | buena / mala / mala | nota          elegir, con consigna propia
 
-En los T y los H, «~» separa respuestas; en los de elegir, « / » separa
+Dos huecos: «würde || reisen».  En los T y los H, «~» separa respuestas; en los de elegir, « / » separa
 opciones y la primera es la buena (la app las mezcla).  leer(código, semana,
 lección) da los ejercicios con la forma de base.py.
 """
@@ -33,7 +33,7 @@ def _resp(s):
     return [a.strip() for a in s.split("~") if a.strip()]
 
 
-def leer(lang, week, lesson):
+def leer(lang, week, lesson, ya=()):
     f = os.path.join(ROOT, "tools", lang, "practica", "w%02d.txt" % week)
     if not os.path.exists(f):
         return []
@@ -41,7 +41,7 @@ def leer(lang, week, lesson):
     for k, p in enumerate(lesson["parts"]):
         for b in p["blocks"]:
             parte[b] = k
-    out, bloque, vistos = [], None, set()
+    out, bloque, vistos = [], None, {(i["type"], i["stem"], i["answer"]) for i in ya if i}
     for n, linea in enumerate(open(f, encoding="utf-8"), 1):
         linea = linea.strip()
         if not linea or linea.startswith("//"):
@@ -52,7 +52,7 @@ def leer(lang, week, lesson):
             if bloque not in parte:
                 raise SystemExit("%s: no hay bloque %d" % (donde, bloque))
             continue
-        c = [x.strip() for x in linea.split(" | ")]
+        c = [x.strip().replace("||", "|") for x in linea.split(" | ")]
         t, c = c[0], c[1:]
         if t not in CAMPOS or len(c) != CAMPOS[t] or bloque is None or not all(c):
             raise SystemExit("%s: renglón mal armado: %s" % (donde, linea))
@@ -92,7 +92,8 @@ def leer(lang, week, lesson):
             it.update(type="dictation", prompt="Dictado: escuchá y escribí lo que oís.", stem=c[0], answer=c[0], accept=[c[0]])
         firma = (it["type"], it["stem"], it["answer"])
         if firma in vistos:
-            raise SystemExit("%s: repetido: %s" % (donde, linea))
+            print("  ya estaba: %s: %s" % (donde, linea[:80]))
+            continue
         vistos.add(firma)
         out.append(it)
     return out

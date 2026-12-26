@@ -23,6 +23,9 @@ COD = {"de": "de-DE", "el": "el-GR", "pt": "pt-BR", "it": "it"}
 FUERA = re.compile(r"WHITESPACE|QUOT|DASH|APOS|ELLIPSIS|TYPOGRAPH|COMMA_PARENTHESIS|UNPAIRED|SENTENCE_START|UPPERCASE_SENT|DOPPELTE|REPEATED_BEG|WORD_REPEAT_BEG|STYLE|REDUNDAN|TOO_LONG|COLLOQ|ANGLIC|EXAMPLE|FINAL_|NO_SPACE|GERMAN_SPELLER_COMP|EMPFOHLEN|PASSAGE|PUNCTUATION_PARAGRAPH|PARAGRAPH|WIKI|MULTIPLICATION")
 
 
+NOMBRES = set("Ana Martín Rosario Bariloche Mendoza Córdoba Lucía Sofía".split())
+
+
 def lleno(it):
     """La frase entera que el alumno ve como buena, por cada respuesta."""
     stem = str(it.get("stem") or "")
@@ -45,7 +48,7 @@ def main():
     d = json.load(open(os.path.join(ROOT, "docs", "lang", lang, "data", "course.json"), encoding="utf-8"))
     frases = []
     if arg.endswith(".txt"):
-        frases = [("txt:%d" % i, l.strip()) for i, l in enumerate(open(arg, encoding="utf-8"), 1) if l.strip()]
+        frases = [("txt:%d" % i, l.strip()) for i, l in enumerate(open(arg, encoding="utf-8"), 1) if len(l.split()) > 2]
     else:
         for it in d["items"]:
             if arg and not re.search(arg, it["id"]):
@@ -58,22 +61,32 @@ def main():
     vistos_f = os.path.join(ROOT, "tools", "audit", "lt_vistos", lang + ".txt")
     vistos = set(open(vistos_f, encoding="utf-8").read().split("\n")) if os.path.exists(vistos_f) else set()
 
-    def pide(x):
-        iid, s = x
-        q = urllib.parse.urlencode({"language": COD[lang], "text": s}).encode()
-        r = json.load(urllib.request.urlopen("http://localhost:8081/v2/check", q, timeout=120))
+    # sin las copias sin coma, que se aceptan a propósito; de a muchas por pedido
+    llenas = {x.replace(",", "") for _, x in frases if "," in x}
+    frases = [x for x in frases if not (x[1] in llenas and "," not in x[1])]
+
+    def pide(lote):
+        texto, ini = "", []
+        for _, s in lote:
+            ini.append(len(texto))
+            texto += s + "\n\n"
+        q = urllib.parse.urlencode({"language": COD[lang], "text": texto}).encode()
+        r = json.load(urllib.request.urlopen("http://localhost:8081/v2/check", q, timeout=300))
         out = []
         for m in r["matches"]:
             if FUERA.search(m["rule"]["id"]):
                 continue
-            w = s[m["offset"]:m["offset"] + m["length"]]
+            k = max(i for i, o in enumerate(ini) if o <= m["offset"])
+            iid, s = lote[k]
+            w = texto[m["offset"]:m["offset"] + m["length"]].strip()
             clave = "%s\t%s" % (m["rule"]["id"], w)
-            if clave not in vistos and "%s\t%s" % (clave, s) not in vistos:
-                out.append("%s\t%s\t[%s]\t%s\t→ %s" % (iid, clave, s, m["message"][:110], ", ".join(v["value"] for v in m["replacements"][:3])))
+            if clave not in vistos and "%s\t%s" % (clave, s) not in vistos and w not in NOMBRES:
+                out.append("%s\t%s\t[%s]\t%s\t→ %s" % (iid, clave, s, m["message"][:90], ", ".join(v["value"] for v in m["replacements"][:3])))
         return out
+    lotes = [frases[i:i + 60] for i in range(0, len(frases), 60)]
     with ThreadPoolExecutor(4) as ex:
         n = 0
-        for out in ex.map(pide, frases):
+        for out in ex.map(pide, lotes):
             for o in out:
                 n += 1
                 print(o)

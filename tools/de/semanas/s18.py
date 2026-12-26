@@ -22,7 +22,7 @@ WEEK = {
         "intro": "Hasta ahora el verbo iba segundo o, con modales y Perfekt, mandaba una parte al final. Esta semana aparece la otra gran regla del alemán: en las subordinadas el verbo conjugado se va a la última posición. Con eso ya podés dar razones, opinar y poner condiciones.",
         "parts": [
             {"h": "Dar razones: weil y denn", "blocks": [0, 1, 2, 9, 7, 8]},
-            {"h": "Opinar: dass", "blocks": [3, 4]},
+            {"h": "Opinar: dass", "blocks": [3, 10, 4]},
             {"h": "Condiciones: wenn", "blocks": [5, 6]},
         ],
         "blocks": [
@@ -237,6 +237,36 @@ WEEK = {
                       why="Adentro de la pregunta, *denn* solo la hace más amable: «¿y cómo te llamás?». «Porque» es entre dos oraciones."),
                     q("Pedido amable: *Kannst du ___ das Fenster aufmachen?*", "mal", ["mal", "denn", "aber"],
                       why="*mal* le saca peso a un pedido: «¿me abrís un toque la ventana?». *denn* es de las preguntas de curiosidad."),
+                ],
+            },
+            {
+                "h": "Ich denke, dass…: qué la abre",
+                "r": "Un *dass* nunca empieza solo: cuelga de una frase corta que dice qué hacés con esa idea. La pensás (***ich denke**, dass…*), la sabés (***ich weiß**, dass…*), la esperás (***ich hoffe**, dass…*), la decís (***ich sage**, dass…*) o la juzgás (***es ist schade**, dass…*).",
+                "p": [
+                    "Armalo en dos pasos. Primero la frase corta, con su verbo en el segundo lugar, y una coma. Después *dass*, el que hace la acción, todo lo demás, y el verbo al final: *Ich denke, dass Ana heute im Büro **ist***.",
+                    "Con *es ist…* el castellano dice «es una lástima que». El alemán dice ***es** ist schade, dass*, y ese *es* no se puede sacar.",
+                    "Si no lo creés, la negación va adelante, como acá: *ich glaube **nicht**, dass er kommt*, no creo que venga.",
+                ],
+                "table": {"head": ["Qué hacés con la idea", "Alemán"], "rows": [
+                    ["pensarla", "Ich denke / glaube / finde, dass …"],
+                    ["saberla", "Ich weiß, dass …"],
+                    ["esperarla", "Ich hoffe, dass …"],
+                    ["decirla", "Er sagt, dass …"],
+                    ["juzgarla", "Es ist schade / wichtig / möglich, dass …"],
+                    ["que te guste", "Mir gefällt, dass …"],
+                ]},
+                "ex": [
+                    ["Ich denke, *dass* Ana heute im Büro *ist*.", "Pienso que Ana está hoy en la oficina."],
+                    ["Es ist schade, *dass* du nicht mitkommen *kannst*.", "Es una lástima que no puedas venir."],
+                    ["Ich glaube nicht, *dass* er pünktlich *kommt*.", "No creo que llegue a horario."],
+                    ["Paul sagt, *dass* er gestern zu Hause *war*.", "Paul dice que ayer estuvo en casa."],
+                ],
+                "warn": "«Creo que sí» y «creo que no» no llevan *dass*: son *ich glaube **ja*** y *ich glaube **nicht***.",
+                "q": [
+                    q("«Es una lástima que no vengas.»", "Es ist schade, dass du nicht kommst.", ["Es ist schade, dass du nicht kommst.", "Ist schade, dass du nicht kommst.", "Es ist schade, dass du kommst nicht."],
+                      why="El *es* del principio no se puede sacar, y el verbo cierra la frase: *dass du nicht kommst*."),
+                    q("Completá: *Ich denke, dass Ana um acht ___.*", "ankommt", ["ankommt", "kommt an", "ankommen"],
+                      why="Al final, el verbo que se parte vuelve a juntarse: *dass Ana um acht ankommt*."),
                 ],
             },
         ],

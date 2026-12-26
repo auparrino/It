@@ -1,0 +1,34 @@
+# 5
+Q | Preguntalo con cortesía, empezando con «Können Sie mir sagen». | Wo ist der Bahnsteig? | Können Sie mir sagen, wo der Bahnsteig ist? | La pregunta metida en otra pierde su orden: *ist* se va al final.
+Q | Preguntalo con cortesía, empezando con «Können Sie mir sagen». | Wann kommt der nächste Zug an? | Können Sie mir sagen, wann der nächste Zug ankommt? | *Kommt … an* se junta al final: *ankommt*.
+Q | Preguntalo con cortesía, empezando con «Wissen Sie». | Wie viel kostet die Fahrkarte? | Wissen Sie, wie viel die Fahrkarte kostet? | *Wie viel* queda junto y *kostet* cierra.
+Q | Empezá con «Ich weiß nicht». | Warum ist er so spät gekommen? | Ich weiß nicht, warum er so spät gekommen ist. | *Gekommen* y después *ist*. Y ya no lleva signo de pregunta.
+O | (No sé dónde vive.) | Ich weiß nicht, wo sie wohnt. / Ich weiß nicht, wo wohnt sie. / Ich weiß nicht, dass sie wo wohnt. | *Wo wohnt sie?* es la pregunta directa. Metida en otra, *wohnt* va al final.
+O | (¿Me podría decir cuánto dura el viaje?) | Könnten Sie mir sagen, wie lange die Fahrt dauert? / Könnten Sie mir sagen, wie lange dauert die Fahrt? / Könnten Sie mir sagen, die Fahrt wie lange dauert? | *Wie lange* abre y *dauert* cierra.
+X | Ich möchte wissen, warum {ist der Zug ausgefallen=der Zug ausgefallen ist}. | Dejó de ser una pregunta directa: *ist* pasa al final.
+X | Weißt du, wann {fängt der Film an=der Film anfängt}? | *Anfängt* entero y al final.
+T | No sé cuándo viene el tren. | Ich weiß nicht, wann der Zug kommt. ~ Ich weiß nicht, wann der Zug ankommt. | «Cuándo» de pregunta es *wann*, y *kommt* va al final.
+T | ¿Me podría decir dónde está la estación? | Können Sie mir sagen, wo der Bahnhof ist? ~ Könnten Sie mir sagen, wo der Bahnhof ist? ~ Könnten Sie mir bitte sagen, wo der Bahnhof ist? | *Wo … ist*: el verbo cierra, y el signo de pregunta es de la frase entera.
+D | Ich weiß nicht, wann er zurückkommt. | *Zurückkommt* va todo junto al final.
+# 6
+Q | Preguntalo con cortesía, empezando con «Wissen Sie». | Fährt der Zug heute? | Wissen Sie, ob der Zug heute fährt? | Es de sí o no y no tiene palabra que pregunte: hace falta *ob*.
+Q | Empezá con «Ich weiß nicht». | Hat er meinen Brief bekommen? | Ich weiß nicht, ob er meinen Brief bekommen hat. | *Ob* adelante y *hat* al final.
+Q | Empezá con «Sie fragt». Hablá de él: du → er. | «Kommst du morgen mit?» | Sie fragt, ob er morgen mitkommt. | La pregunta de sí o no va con *ob*, y *mitkommt* se junta al final.
+Q | Empezá con «Ich möchte wissen». | Muss ich eine Gebühr bezahlen? | Ich möchte wissen, ob ich eine Gebühr bezahlen muss. | *Muss* deja el primer lugar y pasa al último.
+E | Er fragt, ___ wir Hunger haben. | ob / wenn / dass | «Pregunta **si** tenemos hambre»: es una duda, *ob*. *Wenn* es el «si» de las condiciones.
+E | Ich komme, ___ du willst. | wenn / ob / dass | «Voy si querés»: es una condición, *wenn*. No hay ninguna pregunta.
+E | Ich bin nicht sicher, ___ das stimmt. | ob / wenn / dass | No estás seguro de **si** es cierto: *ob*. *Dass* sería si estuvieras seguro.
+E | Ich bin sicher, ___ das stimmt. | dass / ob / wenn | Estás seguro de **que** es cierto: *dass*. No hay duda.
+E | Sag mir Bescheid, ___ du Zeit hast. (decime si sí o si no) | ob / wenn / dass | Querés saber si sí o si no: *ob*. Con *wenn* sería «avisame cuando tengas».
+X | Ich weiß nicht, {wenn=ob} er heute kommt. | «No sé si viene»: hay una pregunta escondida, y eso es *ob*.
+X | Können Sie mir sagen, ob {hat der Zug Verspätung=der Zug Verspätung hat}? | *Ob* manda *hat* al final.
+T | No sé si ella tiene hijos. | Ich weiß nicht, ob sie Kinder hat. | «No sé si»: *ob*. *Hat* cierra.
+T | Pregunta si estamos listos. (listo: fertig) | Er fragt, ob wir fertig sind. ~ Sie fragt, ob wir fertig sind. | *Ob*, y *sind* al final.
+D | Weißt du, ob der Bus schon weg ist? | *Ob* suena corto, casi *op*, y *ist* cierra.
+# 7
+Q | Reclamá con cortesía: empezá con «Ich möchte mich beschweren, weil». | Der Zug ist schon wieder ausgefallen. | Ich möchte mich beschweren, weil der Zug schon wieder ausgefallen ist. | *Weil*, y al final *ausgefallen ist*.
+# 0
+H | Am Ende ___ Straße ist ein Café. | der | «De la calle»: *die Straße* en genitivo es *der*.
+H | Der Anfang ___ Films war langweilig. | des | «De la película»: *der Film* → *des Films*, con -s.
+# 3
+Q | Cambiá «weil» por «wegen». | Wir bleiben zu Hause, weil es ein Gewitter gibt. | Wir bleiben wegen des Gewitters zu Hause. ~ Wir bleiben zu Hause wegen des Gewitters. ~ Wegen des Gewitters bleiben wir zu Hause. | *Wegen* va con un sustantivo, en genitivo: *des Gewitters*. *Weil* necesita un verbo.

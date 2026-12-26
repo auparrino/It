@@ -1,0 +1,44 @@
+# 3
+Q | Imaginalo: empezá con «Wenn». | Ich habe kein Geld. Ich reise nicht. | Wenn ich Geld hätte, würde ich reisen. | No es así, lo imaginás: *hätte* al final y *würde* enseguida de la coma.
+Q | Imaginalo: empezá con «Wenn». | Er ist krank. Er kommt nicht. | Wenn er nicht krank wäre, würde er kommen. ~ Wenn er nicht krank wäre, käme er. | Se da vuelta todo: está enfermo → *wenn er **nicht** krank **wäre***.
+Q | Imaginalo: empezá con «Wenn». | Wir haben keinen Garten. Wir haben keinen Hund. | Wenn wir einen Garten hätten, hätten wir einen Hund. ~ Wenn wir einen Garten hätten, würden wir einen Hund haben. | *Hätten, hätten*: los dos verbos se tocan en la coma.
+O | (Si pudiera volar…) | Wenn ich fliegen könnte, … / Wenn ich könnte fliegen, … / Wenn ich fliegen kann, … | *Könnte*, con diéresis, porque lo imaginás, y al final.
+O | (Si tuviera más tiempo, leería más.) | Wenn ich mehr Zeit hätte, würde ich mehr lesen. / Wenn ich mehr Zeit hätte, ich würde mehr lesen. / Wenn ich mehr Zeit würde haben, ich lese mehr. | *Hätte* cierra y *würde* abre. *Haben* tiene su propia forma, no necesita *würde*.
+E | Wenn ich du ___, würde ich den Arzt anrufen. | wäre / bin / würde | «Si yo fuera vos»: *wäre*, de *sein*.
+E | Wenn das Wetter besser ___, könnten wir grillen. | wäre / ist / hätte | Hoy no está lindo: *wäre*. Con *ist* sería una posibilidad de verdad.
+E | Was ___ du machen, wenn du viel Geld hättest? | würdest / wirst / hättest | Una pregunta sobre algo imaginado: *würdest* + *machen*.
+X | Wenn ich reich wäre, {ich würde=würde ich} nicht arbeiten. | La parte de *wenn* cuenta como lo primero, y el verbo va segundo.
+X | Wenn ich mehr Zeit {habe=hätte}, würde ich Gitarre lernen. | Más tiempo no tenés: *hätte*. Con *würde* en la otra parte, las dos son imaginadas.
+T | Si fuera rico, compraría una isla. | Wenn ich reich wäre, würde ich eine Insel kaufen. ~ Wenn ich reich wäre, würde ich mir eine Insel kaufen. | *Wäre*, coma, *würde*. *Kaufen* espera hasta el final.
+T | Si tuviera un auto, te llevaría. (llevar: mitnehmen) | Wenn ich ein Auto hätte, würde ich dich mitnehmen. | *Hätte* cierra la primera, *würde* abre la segunda, y *mitnehmen* va entero al final.
+D | Wenn ich könnte, würde ich mitkommen. | *Könnte* con diéresis: *konnte* sería «podía».
+# 4
+Q | Decilo como un deseo, con «Wenn ich doch». | Leider habe ich keine Zeit. | Wenn ich doch Zeit hätte! ~ Wenn ich doch mehr Zeit hätte! | «¡Ojalá tuviera tiempo!»: *wenn … doch … hätte*, y el verbo al final.
+Q | Decilo como un deseo, con «Wenn er doch». | Leider ist er nicht hier. | Wenn er doch hier wäre! | El deseo dice lo contrario de lo que pasa: *hier wäre*.
+E | Ich wünschte, du ___ hier. | wärst / bist / wärest du | «Quisiera que estuvieras acá»: *wärst*, porque no estás.
+# 5
+U | falls | Nimm den Schirm mit. Es regnet. | Nimm den Schirm mit, falls es regnet. | «Por si llueve»: *falls*, y *regnet* al final.
+Q | Decilo empezando por «Falls». | Ruf mich an, falls du Hilfe brauchst. | Falls du Hilfe brauchst, ruf mich an. | *Falls* manda *brauchst* al final. Después viene el pedido.
+E | ___ der Zug Verspätung hat, warte ich im Café. (en caso de que) | Falls / Als / Damit | «En caso de que»: *falls*. Es como *wenn*, con más duda.
+# 6
+Q | Dale un consejo a un amigo, con «sollten». | (dormir más) | Du solltest mehr schlafen. | «Deberías»: *du solltest*, y el infinitivo al final.
+Q | Dale un consejo empezando con «An deiner Stelle». | (yo buscaría otro trabajo: eine andere Arbeit) | An deiner Stelle würde ich eine andere Arbeit suchen. | *An deiner Stelle* ocupa el primer lugar: sigue *würde*, y después *ich*.
+H | Du siehst müde aus. Du ___ früher ins Bett gehen. (deberías) | solltest | *Sollen* en su forma suave: *solltest*. No lleva diéresis.
+X | An deiner Stelle {ich würde=würde ich} mit ihr sprechen. | *An deiner Stelle* ya ocupó el primer lugar: después, el verbo.
+# 7
+Q | Pedilo con más cortesía, con «Könnten Sie». | Helfen Sie mir! | Könnten Sie mir helfen? ~ Könnten Sie mir bitte helfen? | *Könnten* adelante, por ser pregunta, y *helfen* al final.
+Q | Pedilo con más cortesía, con «Würdest du». | Mach das Fenster zu! | Würdest du das Fenster zumachen? ~ Würdest du bitte das Fenster zumachen? | *Zumachen* se junta al final, en infinitivo.
+E | Ich ___ gern einen Tisch für zwei Personen. | hätte / habe / würde | «Quisiera una mesa»: *ich hätte gern*. *Würde* pide otro verbo al final.
+T | ¿Podrías ayudarme mañana? | Könntest du mir morgen helfen? ~ Kannst du mir morgen helfen? | *Könntest* es más suave que *kannst*. *Helfen* pide *mir*.
+# 0
+Q | Pasalo a lo que harías, con «würde». | Ich kaufe ein Haus am Meer. | Ich würde ein Haus am Meer kaufen. | *Würde* en el segundo lugar y *kaufen* al final.
+E | Meine Schwester ___ nie allein reisen. (no lo haría) | würde / wird / wurde | *Würde*, con diéresis, es «haría». *Wurde* es el pasado de *werden*.
+X | Ich würde gern {fahre=fahren} nach Spanien. | Con *würde*, el otro verbo queda en infinitivo.
+# 1
+H | Wir ___ jetzt gern in Italien. (sein) | wären | «Estaríamos»: *sein* tiene su propia forma, *wären*.
+H | Ich ___ gern mehr Freizeit. (haben) | hätte | «Quisiera tener»: *hätte gern*. Casi nadie dice *würde haben*.
+# 2
+E | Das ___ stimmen, aber ich bin nicht sicher. (podría) | könnte / konnte / kann | «Podría ser»: *könnte*. La diéresis lo separa de *konnte*, «podía».
+H | Eigentlich ___ ich jetzt arbeiten. (tendría que) | müsste | «Tendría que», y no lo estás haciendo: *müsste*, con diéresis.
+# 8
+Q | Contá tu sueño: «(viajar) por el mundo». | Am liebsten ___ ich um die Welt ___. | würde || reisen | *Würde* segundo y *reisen* al final.

@@ -1,0 +1,32 @@
+# 5
+U | als | Ich war zehn. Wir sind nach Hamburg umgezogen. (empezá por «Als») | Als ich zehn war, sind wir nach Hamburg umgezogen. ~ Als ich zehn war, zogen wir nach Hamburg um. | Una sola vez en el pasado: *als*. *War* cierra la primera parte, y el verbo abre la segunda.
+> | Als | Ich war sehr glücklich, als ich mein erstes Fahrrad bekam. | Als ich mein erstes Fahrrad bekam, war ich sehr glücklich. | *Bekam, war*: verbo, coma, verbo.
+> | Als | Meine Oma kochte gerade, als wir ankamen. | Als wir ankamen, kochte meine Oma gerade. | *Kamen … an* se junta al final: *ankamen*. Después de la coma, el verbo.
+O | (Cuando tenía seis años…) | Als ich sechs Jahre alt war, … / Als ich war sechs Jahre alt, … / Wenn ich sechs Jahre alt war, … | Los seis años se cumplen una vez: *als*, con *war* al final.
+O | (Cuando empezó a llover, volvimos a casa.) | Als es anfing zu regnen, gingen wir nach Hause. / Als es anfing zu regnen, wir gingen nach Hause. / Wenn es anfing zu regnen, gingen wir nach Hause. | Pasó ese día, una vez: *als*. Y después de la coma va el verbo, *gingen*.
+X | {Wenn=Als} ich klein war, hatten wir einen Hund. | Ser chico fue una sola época, y ya pasó: *als*. *Wenn* es para lo que se repetía.
+X | Als meine Schwester kam, {ich schlief=schlief ich} schon. | La parte de *als* ocupa el primer lugar: el verbo va segundo, antes de *ich*.
+T | Cuando era chico, vivía en un pueblo. | Als ich klein war, wohnte ich in einem Dorf. ~ Als ich ein Kind war, wohnte ich in einem Dorf. ~ Als ich klein war, habe ich in einem Dorf gewohnt. | *War, wohnte*: el verbo cierra la primera parte y abre la segunda.
+T | Cuando llegué a casa, mi hermano estaba durmiendo. | Als ich nach Hause kam, schlief mein Bruder. ~ Als ich nach Hause gekommen bin, hat mein Bruder geschlafen. | Pasó una vez: *als*. «Estaba durmiendo» es *schlief*, sin nada más.
+D | Als wir Kinder waren, spielten wir jeden Tag Verstecken. | *Waren, spielten*: los dos verbos pegados a la coma.
+# 6
+E | ___ wir bei Oma waren, gab es immer Kuchen. | Wenn / Als / Ob | *Immer* avisa que se repetía: *wenn*, aunque sea pasado.
+E | ___ ich gestern nach Hause kam, war niemand da. | Als / Wenn / Weil | *Gestern*: una vez. Con una sola vez en el pasado va *als*.
+E | Jedes Mal, ___ er lachte, lachten wir auch. | wenn / als / dass | *Jedes Mal* es «cada vez»: *wenn*.
+H | Immer ___ es regnete, spielten wir im Kinderzimmer. | wenn | «Siempre que llovía»: se repetía, va *wenn*.
+Q | ¿Als o wenn? | ___ ich das Meer zum ersten Mal sah, war ich fünf. | Als | *Zum ersten Mal* es una sola vez en la vida: *als*.
+T | Cuando mi abuelo contaba un cuento, todos escuchábamos. | Wenn mein Opa ein Märchen erzählte, hörten wir alle zu. ~ Wenn mein Großvater ein Märchen erzählte, hörten wir alle zu. ~ Immer wenn mein Opa ein Märchen erzählte, hörten wir alle zu. | «Cuando» quiere decir «cada vez que»: *wenn*. «Escuchar con atención» es *zuhören*, y se parte.
+# 0
+Q | Pasalo al pasado. | Ich kann nicht schlafen. | Ich konnte nicht schlafen. | *Können* pierde la diéresis en el pasado: *konnte*.
+Q | Pasalo al pasado. | Wir müssen um acht ins Bett. | Wir mussten um acht ins Bett. | *Müssen* pierde la diéresis: *mussten*.
+H | Als Kind ___ ich keinen Kaffee trinken. (no me dejaban) | durfte | «No me dejaban» es no tener permiso: *dürfen*, en pasado *durfte*.
+# 1
+O | (…porque de chico no podía nadar.) | …, weil ich als Kind nicht schwimmen konnte. / …, weil ich als Kind nicht konnte schwimmen. / …, weil ich konnte als Kind nicht schwimmen. | *Weil* manda *konnte* al final, detrás de *schwimmen*.
+U | weil | Ich blieb zu Hause. Ich musste lernen. | Ich blieb zu Hause, weil ich lernen musste. | *Musste* cierra: es el que cambia con la persona.
+# 8
+U | trotzdem | Es war kalt. Wir spielten draußen. | Es war kalt, trotzdem spielten wir draußen. ~ Es war kalt. Trotzdem spielten wir draußen. | *Trotzdem* ocupa el primer lugar y el verbo le sigue. No lo manda al final.
+X | Ich hatte Angst, trotzdem {ich kletterte=kletterte ich} auf den Baum. | Después de *trotzdem* va el verbo, y recién después *ich*.
+T | Estaba cansado, igual fui a la fiesta. | Ich war müde, trotzdem ging ich auf die Party. ~ Ich war müde, trotzdem bin ich auf die Party gegangen. ~ Ich war müde, trotzdem ging ich zur Party. ~ Ich war müde, trotzdem bin ich zur Party gegangen. | «Igual» es *trotzdem*, y enseguida el verbo.
+# 9
+E | Sie ist ___ vier und kann schon lesen. | erst / nur / noch | Con la edad y la hora, «solo» es *erst*: todavía le falta. *Nur* es para cantidades.
+E | Bist du ___ da? Es ist erst sieben Uhr! | schon / noch / erst | «¿Ya estás acá?»: antes de lo esperado, *schon*.

@@ -117,7 +117,7 @@ def build():
         lesson = w["lesson"]
         parts = [{"h": p["h"], "blocks": list(p["blocks"]), "items": []} for p in lesson["parts"]]
         ids = []
-        for k, it in enumerate(w["items"] + practica.leer("el", n, lesson), 1):
+        for k, it in enumerate(w["items"] + practica.leer("el", n, lesson, w["items"]), 1):
             if it is None:        # uno que se sacó: los demás conservan su número
                 continue
             if it["type"] not in TYPES:
