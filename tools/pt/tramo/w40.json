@@ -41,7 +41,7 @@
     "vf": [
       ["O estudo analisou dados de várias universidades federais.", "falso", "em uma universidade federal da região Centro-Oeste"],
       ["Os abandonos concentraram-se no segundo semestre.", "verdadeiro"],
-      ["O relatório considera os auxílios financeiros irrelevantes para a permanência.", "falso", "cuja importância, contudo, não se questiona"],
+      ["O relatório considera os auxílios financeiros irrelevantes para a permanência.", "falso", "auxílios financeiros, cuja importância, contudo, não se questiona"],
       ["Poucos entrevistados recorreram à monitoria.", "verdadeiro"],
       ["A pesquisa foi financiada pelo governo estadual.", "não se diz"]
     ],

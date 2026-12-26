@@ -167,9 +167,9 @@
     // Some answers are a list of equally valid words ("grandi, buone").
     var expanded = accepted.slice();
     accepted.forEach(function (a) {
-      // Only a list of single words is a list of alternatives; a sentence
-      // with commas is one answer and its pieces are not right on their own.
-      if (a.indexOf(",") >= 0 && !sentence[a] && a.split(",").every(function (p) { return p.trim().split(/\s+/).length <= 2; })) {
+      // Only a list of single words, where one word is asked, is a list of alternatives: «Non toccarlo,
+      // è caldo» is one answer and half of it is not right («Ό,τι» is one word)
+      if (!/^(translate|fixerr|typed|write|listen|dictation)$/.test(item.type || "") && /, /.test(a) && !sentence[a] && a.split(",").every(function (p) { return p.trim().split(/\s+/).length === 1; })) {
         a.split(",").forEach(function (p) {
           p = normalise(p);
           if (p) expanded.push(p);

@@ -50,7 +50,7 @@
 
     { week: 6, level: "A1", title: "Ninas Woche",
       es: "Un lunes de Nina, hora por hora, y un domingo en el que el desayuno llega muy tarde.",
-      text: "Am Montag schläft Nina nur sechs Stunden. Um sieben Uhr trinkt sie einen Tee und isst ein Brötchen. Dann fährt sie in die Stadt, und um halb neun beginnt die Arbeit. Am Abend ist sie müde. Sie liest ein Buch, und um elf Uhr schläft sie schon. Aber am Sonntag ist alles anders: Da nimmt sie das Frühstück um zwölf Uhr!",
+      text: "Am Montag schläft Nina nur sechs Stunden. Um sieben Uhr trinkt sie einen Tee und isst ein Brötchen. Dann fährt sie in die Stadt, und um halb neun beginnt die Arbeit. Am Abend ist sie müde. Sie liest ein Buch, und um elf Uhr schläft sie schon. Aber am Sonntag ist alles anders: Da isst sie das Frühstück um zwölf Uhr!",
       chunks: ["schläft Nina nur sechs Stunden", "isst ein Brötchen", "um halb neun", "sie liest ein Buch", "um elf Uhr", "das Frühstück um zwölf Uhr"],
       keywords: ["Montag", "Tee", "Stadt", "Arbeit", "Abend", "müde", "Sonntag"],
       gloss: {
@@ -59,7 +59,7 @@
         "Dann": "después",
         "in die Stadt": "a la ciudad",
         "Aber": "pero",
-        "Da nimmt sie": "ese día toma",
+        "Da isst sie": "ese día come",
         "beginnt": "empieza (beginnen: empezar)",
         "anders": "distinto",
         "schon": "ya"
@@ -570,8 +570,8 @@
 
     { week: 47, level: "C1", title: "Ausgerechnet am Tag der Prüfung",
       es: "Alguien se queda dormido el día del examen y sale corriendo sin el documento. En la puerta lo salva un detalle poco glorioso.",
-      text: "Schuld war nicht der Zug, sondern ich. Ausgerechnet am Tag der Prüfung hatte ich den Wecker nicht gestellt. Zeit für einen Kaffee hatte ich an diesem Morgen nicht mehr. Meinen Ausweis hatte mir meine Schwester am Abend vorher ausdrücklich auf den Küchentisch gelegt. Dort lag er immer noch, als ich schon außer Atem vor der Prüferin stand. „Gestern hatte ich ihn noch“, sagte ich leise. Sie sah mich lange an und lächelte. „Einen Ausweis brauche ich von Ihnen nicht. Sie habe ich hier schon dreimal gesehen.“ Bestanden habe ich die Prüfung diesmal übrigens auch nicht.",
-      chunks: ["ausgerechnet am Tag der Prüfung", "den Wecker nicht gestellt", "am Abend vorher ausdrücklich", "sah mich lange an", "einen Ausweis brauche ich von Ihnen nicht", "schon dreimal gesehen"],
+      text: "Schuld war nicht der Zug, sondern ich. Ausgerechnet am Tag der Prüfung hatte ich den Wecker nicht gestellt. Zeit für einen Kaffee hatte ich an diesem Morgen nicht mehr. Meinen Ausweis hatte mir meine Schwester am Abend vorher extra auf den Küchentisch gelegt. Dort lag er immer noch, als ich schon außer Atem vor der Prüferin stand. „Gestern hatte ich ihn noch“, sagte ich leise. Sie sah mich lange an und lächelte. „Einen Ausweis brauche ich von Ihnen nicht. Sie habe ich hier schon dreimal gesehen.“ Bestanden habe ich die Prüfung diesmal übrigens auch nicht.",
+      chunks: ["ausgerechnet am Tag der Prüfung", "den Wecker nicht gestellt", "am Abend vorher extra", "sah mich lange an", "einen Ausweis brauche ich von Ihnen nicht", "schon dreimal gesehen"],
       keywords: ["Schuld", "Zug", "Kaffee", "Schwester", "Küchentisch", "Prüferin", "Bestanden"],
       gloss: {
         "Schuld war": "la culpa fue de",
@@ -579,7 +579,7 @@
         "außer Atem": "sin aliento, agitado",
         "leise": "en voz baja",
         "lächelte": "sonrió (lächeln: sonreír)",
-        "diesmal": "esta vez"
+        "diesmal": "esta vez", "extra": "a propósito, especialmente"
       } },
 
     { week: 48, level: "C1", title: "Respekt statt Mitleid",
@@ -618,7 +618,7 @@
 
     { week: 50, level: "C1", title: "Lob der Liste",
       es: "El resumen de un artículo sobre la gente que hace listas, escrito por alguien que también tiene una.",
-      text: "Die Autorin des Artikels geht der Frage nach, warum wir Listen schreiben. Dabei unterscheidet sie zwei Gruppen: Menschen, die alles aufschreiben, und Menschen, die alles vergessen. Erstere wirken gelassen, Letztere sind es. Dies zeigt sie an einem einfachen Beispiel: Wer eine Liste hat, sucht zuerst die Liste. Darüber hinaus hebt sie hervor, dass viele Aufgaben nur notiert werden, damit man sie später durchstreichen kann, womit sie wohl recht hat. Auch auf meinem Zettel steht nämlich gerade: „Zusammenfassung schreiben“. Das Fazit der Autorin ist demnach nicht überraschend, aber tröstlich: Eine unfertige Liste ist der beste Beweis, dass man noch etwas vorhat.",
+      text: "Die Autorin des Artikels geht der Frage nach, warum wir Listen schreiben. Dabei unterscheidet sie zwei Gruppen: Menschen, die alles aufschreiben, und Menschen, die alles vergessen. Erstere wirken gelassen, Letztere sind es. Dies zeigt sie an einem einfachen Beispiel: Wer eine Liste hat, sucht zuerst die Liste. Darüber hinaus hebt sie hervor, dass viele Aufgaben nur notiert werden, damit man sie später durchstreichen kann, womit sie wohl recht hat. Auch auf meinem Zettel steht nämlich gerade: „Zusammenfassung schreiben“. Das Fazit der Autorin ist demnach nicht überraschend, aber tröstlich: Eine unfertige Liste ist der beste Beweis dafür, dass man noch etwas vorhat.",
       chunks: ["warum wir Listen schreiben", "Erstere wirken gelassen", "an einem einfachen Beispiel", "darüber hinaus hebt sie hervor", "das Fazit der Autorin", "der beste Beweis"],
       keywords: ["Artikels", "Gruppen", "Aufgaben", "durchstreichen", "Zettel", "Zusammenfassung", "tröstlich"],
       gloss: {

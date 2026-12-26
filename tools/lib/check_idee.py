@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Controla «Idee» / «Ideias» / «Ideen» (docs/lang/<código>/idee_data.js:
+"""Controla «Idee» / «Ideias» / «Ideen» / «Ιδέες» (docs/lang/<código>/idee_data.js:
 historia, filosofía, política y sociología) contra el curso.
 
     python3 tools/lib/check_idee.py            los idiomas que lo tienen
@@ -16,8 +16,8 @@ Para cada texto:
     claves de la glosa y las formas de la caza son formas exactas del texto,
     en minúsculas, leídas como las lee la app (docs/js/letture.js);
   · largo: semanas 1-13, 80-160 palabras; 14-26, 120-240; 27-39, 180-350;
-    40-52, 250-500 (el alemán y el griego, el largo de sus lecturas:
-    LARGO de tools/<código>/build_lecturas.py);
+    40-52, 250-500 (el alemán, el largo de sus lecturas: LARGO de
+    tools/de/build_lecturas.py);
   · gramática: nada posterior a su semana (tools/it/sillabo.py; la tabla de
     tools/pt/check_letture.py; tools/<código>/sillabo.py);
   · vocabulario: a lo sumo MAX palabras desconocidas sin glosa, sin contar
@@ -45,12 +45,15 @@ LEAD = re.compile("^[^" + LETTER + "]+")
 TRAIL = re.compile("[^" + LETTER + "']+$")
 HAS = re.compile("[" + LETTER + "]", re.I)
 LANGS = ("it", "pt", "de", "el")
+FOLD = lambda w: w                       # letters that are the same one (Greek ς = σ)
 
 
 def letters(cfg):
-    """German and Greek: the letters and the lengths of their own readings."""
-    global LEAD, TRAIL, HAS, LARGO
-    LEAD, TRAIL, HAS, LARGO = cfg.LEAD, cfg.TRAIL, cfg.HAS_LETTER, list(cfg.largo)
+    """German and Greek: the letters of their own readings (and, in German, the lengths)."""
+    global LEAD, TRAIL, HAS, FOLD, LARGO
+    LEAD, TRAIL, HAS, FOLD = cfg.LEAD, cfg.TRAIL, cfg.HAS_LETTER, cfg.fold
+    if cfg.code == "de":
+        LARGO = list(cfg.largo)
 
 
 def bare(tok):
@@ -220,7 +223,7 @@ def check_lang(code, verbose):
                 probs.append("text: párrafos separados por \\n\\n, sin espacios dobles")
             toks = text.split()
             words = [t for t in toks if HAS.search(t)]
-            in_text = {bare(t) for t in toks} | {core(t) for t in toks}
+            in_text = {FOLD(bare(t)) for t in toks} | {FOLD(core(t)) for t in toks}
             lo, hi = next((mn, mx) for a, b, mn, mx in LARGO if a <= week <= b)
             if not lo <= len(words) <= hi:
                 probs.append("%d palabras: en la semana %d van de %d a %d" % (len(words), week, lo, hi))
@@ -233,7 +236,7 @@ def check_lang(code, verbose):
                     probs.append("glosa «%s»: sin significado" % g)
                 if g != g.lower() or bare(g) != g:
                     probs.append("glosa «%s»: va la forma exacta del texto, en minúsculas, una sola palabra" % g)
-                elif g not in in_text:
+                elif FOLD(g) not in in_text:
                     probs.append("glosa «%s»: esa forma no está en el texto" % g)
             qs = ep["questions"]
             if not isinstance(qs, list) or len(qs) != 3:
@@ -257,7 +260,7 @@ def check_lang(code, verbose):
                 for t in hunt["targets"]:
                     if t != t.lower() or bare(t) != t:
                         probs.append("caza «%s»: va la forma exacta del texto, en minúsculas, una sola palabra" % t)
-                    elif t not in in_text:
+                    elif FOLD(t) not in in_text:
                         probs.append("caza «%s»: esa forma no está en el texto" % t)
             if isinstance(ep["gloss"], dict):
                 late, unknown = content(ep)

@@ -85,7 +85,7 @@
           ["Nise viaja para o Rio com Mário.", "verdadeiro"],
           ["A família vai morar em Paris.", "falso", "Ninguém viaja para Paris"],
           ["Manuel Bandeira escreve um poema para Nise.", "não se diz"],
-          ["Nise fica em Maceió depois da morte do pai.", "falso", "Eu não fico aqui"],
+          ["Nise fica em Maceió depois da morte do pai.", "falso", "— Eu não fico aqui — diz Nise.\n\nEla e o primo Mário, também médico, pegam um navio para o Rio de Janeiro."],
           ["O pai de Nise é médico.", "falso", "Faustino, professor e jornalista"]
         ],
         hunt: { label: "Tocá el futuro del habla: vai y el infinitivo que lo sigue", targets: ["vai", "morar", "pagar", "mudar"], neutral: ["comprar"] },
@@ -196,7 +196,7 @@
           ["Para Nise, o bairro Alegria é muito bonito.", "falso", "O bairro é horrível, conta ela, mas isso não importa"],
           ["Mário espera Nise na porta da prisão.", "não se diz"],
           ["Nise passa mais de um ano na prisão.", "verdadeiro"],
-          ["Olga volta ao Brasil com a filha.", "falso", "A mãe nunca volta"]
+          ["Olga volta ao Brasil com a filha.", "falso", "A filha de Olga nasce numa prisão de lá. A mãe nunca volta."]
         ],
         hunt: { label: "Tocá los demostrativos (solos o contraídos)", targets: ["aquele", "este", "nesse", "isso", "essa"] },
         guess: { q: "¿Qué hace Nise para no volver a la cárcel?", options: ["se va a vivir a otro país", "le pide perdón al gobierno", "pasa años lejos y sin hacer ruido"], right: 2 },
@@ -360,7 +360,7 @@
         ],
         vf: [
           ["A mãe de Fernando foi costureira.", "verdadeiro"],
-          ["Fernando fala muito bem dos próprios quadros.", "falso", "Responde: «Não sou eu, são as tintas»"],
+          ["Fernando fala muito bem dos próprios quadros.", "falso", "Quando alguém gosta de um quadro, Fernando não acredita. Responde: «Não sou eu, são as tintas»."],
           ["Nise falou da carta com Fernando.", "não se diz"],
           ["Fernando foi um bom aluno.", "verdadeiro"],
           ["Jung respondeu um ano depois.", "falso", "Um mês depois, chegou uma carta da Suíça"]
@@ -446,7 +446,7 @@
         ],
         vf: [
           ["Jung abrirá a exposição de Zurique.", "verdadeiro"],
-          ["Nise já estudava mitologia na faculdade.", "falso", "Na faculdade, ninguém falava disso"],
+          ["Nise já estudava mitologia na faculdade.", "falso", "Não, ela não estudava mitologia. Na faculdade, ninguém falava disso."],
           ["Mário viajou com Nise para a Suíça.", "não se diz"],
           ["Nise estudava sem professor.", "verdadeiro"],
           ["Nise ficou dois meses em Zurique.", "não se diz"]
@@ -473,7 +473,7 @@
         ],
         vf: [
           ["Sete de cada dez pacientes voltavam ao hospital.", "verdadeiro"],
-          ["A mãe de Adelina gostou do homem que ela amava.", "falso", "A mãe não o aceitou, e ela obedeceu"],
+          ["A mãe de Adelina gostou do homem que ela amava.", "falso", "Adelina gostou de um homem. A mãe não o aceitou, e ela obedeceu."],
           ["Jung comprou um quadro de Adelina.", "não se diz"],
           ["Jung visitou só uma sala da exposição.", "falso", "visitou as cinco salas"],
           ["Nise abriu a casa depois da viagem.", "falso", "Nise abriu essa casa em dezembro de 1956, antes da viagem"]
@@ -531,7 +531,7 @@
           ["Emygdio nunca mais pintou depois de 1965.", "falso", "O ateliê continuava aberto, e ele voltou a pintar"],
           ["Mário Pedrosa visitou a Bienal de 1981 com Nise.", "não se diz"],
           ["Nise continuou no museu depois dos 70 anos.", "verdadeiro"],
-          ["Carlos morreu em dezembro de 1976.", "falso", "Em março do ano seguinte, Carlos morreu"]
+          ["Carlos morreu em dezembro de 1976.", "falso", "O quadro foi datado por ele: 2 de dezembro de 1976. Em março do ano seguinte, Carlos morreu."]
         ],
         hunt: { label: "Tocá los participios de la voz pasiva (foi / foram / eram + participio)", targets: ["internado", "esquecido", "guardadas", "aposentada", "datado", "chamada", "expostas", "lançado", "elogiados"], neutral: ["aberto", "dito", "feitas", "escrito", "sido", "passado"] },
         guess: { q: "¿Por qué se siente humillada?", options: ["porque su nombre no está en el catálogo", "porque los autores siguen encerrados", "porque los cuadros están en venta"], right: 1 },

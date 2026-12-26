@@ -1319,7 +1319,8 @@
     // two, in the place of others to choose, in the full session
     if (full && root.Taller) propiosDe(week.week, 2).forEach(function (it) {
       var k = out.findIndex(function (x) { return (x.options || CHOSEN[x.type]) && x.src !== "taller"; });
-      if (k >= 0 && !huecos[clave(it)]) out[k] = it;
+      // (the same sentence is not asked twice, whatever its gap)
+      if (k >= 0 && !out.some(function (x) { return norm(x.stem || "") === norm(it.stem || "") || norm(String(x.stem || "").replace(/_{3,}/, x.answer || "")) === norm(it.say || ""); })) out[k] = it;
     });
     out = shuffle(out);
     // A few rules of a month ago or more, written, with new sentences

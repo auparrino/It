@@ -211,7 +211,7 @@ Heute gibt es die Ausgabe der Italiener Colli und Montinari. Sie druckt die Noti
             ],
             "vf": [
                 ["Nietzsche fehlte 1885 bei der Hochzeit seiner Schwester.", "richtig"],
-                ["Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.", "falsch", "Das alles steht in Büchern, die er selbst veröffentlicht hat"],
+                ["Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.", "falsch", "Das alles steht in Büchern, die er selbst veröffentlicht hat. Darauf hat der italienische Philosoph Domenico Losurdo hingewiesen."],
                 ["Hitler hat in Weimar Nietzsches Notizen gelesen.", "steht nicht im Text"],
                 ["Nietzsches Schwester war mit einem Antisemiten verheiratet.", "richtig"],
                 ["Auch Nietzsche selbst hat hart über die Schwachen geschrieben.", "richtig"],

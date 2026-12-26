@@ -229,6 +229,17 @@ ok(/round\.hinted = true/.test(app) && /round\.shownAt = Date\.now\(\)/.test(app
   ok(E.grade("bitte", z) === E.VERDICT.WRONG, "engine: «bitte» solo no es «Zahlen, bitte.»");
   ok(E.grade("Zahlen bitte", z) === E.VERDICT.RIGHT, "engine: «Zahlen bitte» sí");
   ok(E.grade("grandi", { answer: "grandi, buone" }) === E.VERDICT.RIGHT, "engine: una lista de palabras sigue siendo lista");
+  ok(E.grade("grandi", { type: "translate", answer: "Non toccarlo, è caldo", accept: ["Non toccarlo, è caldo"] }) === E.VERDICT.WRONG && E.grade("Non toccarlo", { type: "translate", answer: "Non toccarlo, è caldo" }) === E.VERDICT.WRONG &&
+    E.grade("Sì", { type: "translate", answer: "Sì, vengo" }) === E.VERDICT.WRONG, "engine: la mitad de una oración con coma no vale");
+  // en los cuatro idiomas: ninguna respuesta con coma vale por la mitad
+  pack.ALL.forEach(function (l) {
+    var e = pack(l).Engine, mal = [];
+    pack.data(l, "course.json").items.forEach(function (i) {
+      if (i.type !== "translate" || i.dir === "it-es") return;
+      (i.accept || []).forEach(function (a) { var p = a.split(","), q = p[0].trim(); if (p.length > 1 && q && !i.accept.some(function (b) { return e.normalise(b) === e.normalise(q); }) && e.grade(q, i) === e.VERDICT.RIGHT) mal.push(i.id + " «" + q + "»"); });
+    });
+    ok(!mal.length, l + ": la mitad de una respuesta con coma vale: " + mal.slice(0, 5).join(", "));
+  });
   // German: ss for ß is «casi»; an article, an ending or an umlaut that is grammar is wrong; a typo is «casi».
   var V = E.VERDICT;
   [["Ich heisse Pablo.", "Ich heiße Pablo.", V.CLOSE], ["fünfunddreissig", "fünfunddreißig", V.CLOSE],

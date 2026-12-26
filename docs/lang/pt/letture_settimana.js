@@ -76,7 +76,7 @@
         ["¿Para qué es la leche?", ["para el café", "para el gato", "para el arroz", "para los panes"], "para el café"],
         ["¿Qué se ve por la ventana?", ["la playa y el Corcovado", "una plaza con árboles", "el mar y las montañas", "un árbol y el Pan de Azúcar"], "un árbol y el Pan de Azúcar"]
       ],
-      vf: [["A cozinha é grande.", "falso", "A cozinha é pequena"], ["Tem muitas plantas no apartamento.", "verdadeiro"], ["Os violões são novos.", "não se diz"], ["A Bia tem dois gatos.", "falso", "Há só um: o Tom, o gato"], ["A sala tem duas janelas.", "falso", "três janelas"]],
+      vf: [["A cozinha é grande.", "falso", "A cozinha é pequena"], ["Tem muitas plantas no apartamento.", "verdadeiro"], ["Os violões são novos.", "não se diz"], ["A Bia tem dois gatos.", "falso", "Há só um: o Tom, o gato"], ["A sala tem duas janelas.", "falso", "A sala tem um sofá, duas cadeiras, três janelas"]],
       hunt: { label: "Tocá los sustantivos en plural", targets: ["quartos", "cadeiras", "janelas", "violões", "livros", "plantas", "pães", "limões", "luzes", "animais"] } },
 
     { id: "w-03", week: 3, n: 3, level: "A1", emoji: "🥐", title: "A minha rua",
@@ -162,7 +162,7 @@
         ["¿Qué le pide Sofía a João?", ["un sándwich de queso", "una clase de surf", "una tabla nueva", "una foto en el mar"], "una clase de surf"],
         ["¿Dónde hacen el picnic?", ["en la arena", "en la casa de João", "en las piedras", "en el morro Dois Irmãos"], "en las piedras"]
       ],
-      vf: [["A Sofía sabe surfar.", "falso", "A Sofía não sabe surfar, mas quer aprender"], ["O João vai ao Arpoador de bicicleta.", "verdadeiro"], ["A Bia surfa também.", "não se diz"], ["O João sai de casa muito cedo.", "verdadeiro"], ["O João traz um sanduíche para a Sofía.", "falso", "traz um sanduíche para o João"]],
+      vf: [["A Sofía sabe surfar.", "falso", "A Sofía não sabe surfar, mas quer aprender"], ["O João vai ao Arpoador de bicicleta.", "verdadeiro"], ["A Bia surfa também.", "não se diz"], ["O João sai de casa muito cedo.", "verdadeiro"], ["O João traz um sanduíche para a Sofía.", "falso", "Hoje ela vem com a Bia e traz um sanduíche para o João."]],
       hunt: { label: "Tocá los verbos irregulares (sai, vai, põe, diz…)", targets: ["sai", "vai", "põe", "diz", "sabe", "quer", "vem", "traz", "fazem", "veem", "pede", "pode", "posso", "é"] } },
 
     { id: "w-07", week: 7, n: 7, level: "A1", emoji: "📅", title: "A agenda de janeiro",
@@ -279,7 +279,7 @@
         ["¿Qué comieron?", ["pescado con banana", "pescado con cajú", "carne con banana", "arroz con pescado y porotos"], "pescado con banana"],
         ["¿Qué compraron para seu Manuel?", ["dos botellas de cachaça", "dos botellas de jugo de cajú", "dos fotos de las islas", "dos kilos de banana"], "dos botellas de cachaça"]
       ],
-      vf: [["Choveu no domingo.", "verdadeiro"], ["Elas chegaram a Paraty de manhã.", "falso", "chegaram de ônibus quase à meia-noite"], ["O seu Manuel gosta de cachaça.", "não se diz"], ["Elas ficaram em casa no domingo.", "falso", "visitaram uma cachaçaria"], ["A Sofía nadou no mar.", "não se diz"]],
+      vf: [["Choveu no domingo.", "verdadeiro"], ["Elas chegaram a Paraty de manhã.", "falso", "chegaram de ônibus quase à meia-noite"], ["O seu Manuel gosta de cachaça.", "não se diz"], ["Elas ficaram em casa no domingo.", "falso", "No domingo choveu o dia todo, mas elas não ficaram tristes: visitaram uma cachaçaria"], ["A Sofía nadou no mar.", "não se diz"]],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["foram", "saíram", "chegaram", "andaram", "comeram", "beberam", "fizeram", "tirou", "choveu", "ficaram", "visitaram", "compraram"] } },
 
     { id: "w-12", week: 12, n: 12, level: "A2", emoji: "🍫", title: "Brigadeiro para a festa",
@@ -680,7 +680,7 @@
         ["De onde partia o método?", ["de notícias trazidas pelos alunos", "de sílabas para decorar", "de palavras do dia a dia", "de livros para crianças"], "de palavras do dia a dia"],
         ["Onde ele escreveu Pedagogia do Oprimido?", ["no Chile", "em Angicos", "na prisão", "em Pernambuco"], "no Chile"]
       ],
-      vf: [["Paulo Freire foi preso depois do golpe de 1964.", "verdadeiro"], ["O método começava pelas sílabas.", "falso", "O método partia de palavras da vida dos alunos"], ["A Bia conheceu Paulo Freire.", "não se diz"], ["A Bia segue as ideias de Paulo Freire nas aulas.", "verdadeiro"], ["O curso de Angicos durou pouco tempo.", "verdadeiro"]],
+      vf: [["Paulo Freire foi preso depois do golpe de 1964.", "verdadeiro"], ["O método começava pelas sílabas.", "falso", "O método partia de palavras da vida dos alunos, como tijolo e salário, para eles discutirem a própria realidade antes de decorarem sílabas."], ["A Bia conheceu Paulo Freire.", "não se diz"], ["A Bia segue as ideias de Paulo Freire nas aulas.", "verdadeiro"], ["O curso de Angicos durou pouco tempo.", "verdadeiro"]],
       hunt: { label: "Toque nos infinitivos pessoais (com -em, -mos…)", targets: ["discutirem", "decorarem", "saberem", "lerem", "trazerem", "começarem", "conversarem"] } },
 
     { id: "w-30", week: 30, n: 30, level: "B2", emoji: "🗡️", title: "Independência ou morte?",
@@ -804,7 +804,7 @@
         ["Por que o livro foi recebido como uma revolução?", ["por mostrar que havia racismo", "por criticar os donos de engenho", "por pedir igualdade para todos", "por valorizar africanos e indígenas"], "por valorizar africanos e indígenas"],
         ["O que Florestan Fernandes mostrou?", ["que a abolição trouxe igualdade", "que a mistura evitou a violência", "que o racismo continuava", "que Freyre copiou outros autores"], "que o racismo continuava"]
       ],
-      vf: [["Casa-Grande & Senzala foi publicado em 1933.", "verdadeiro"], ["Florestan Fernandes defendeu a ideia de democracia racial.", "falso", "mostrou que o racismo continuava a organizar a sociedade"], ["Freyre e Florestan eram amigos.", "não se diz"], ["Na época, era comum valorizar a contribuição africana.", "falso", "o que, aliás, era raro na época"], ["Segundo o texto, já não vale a pena ler Freyre.", "falso", "vale a pena lê-lo"]],
+      vf: [["Casa-Grande & Senzala foi publicado em 1933.", "verdadeiro"], ["Florestan Fernandes defendeu a ideia de democracia racial.", "falso", "o sociólogo Florestan Fernandes, entre outros, mostrou que o racismo continuava a organizar a sociedade"], ["Freyre e Florestan eram amigos.", "não se diz"], ["Na época, era comum valorizar a contribuição africana.", "falso", "o que, aliás, era raro na época"], ["Segundo o texto, já não vale a pena ler Freyre.", "falso", "vale a pena lê-lo"]],
       hunt: { label: "Toque nos conectores", targets: ["aliás", "isso", "entanto", "então", "seja", "contudo", "portanto"], neutral: ["por", "ou", "no", "desde", "que", "também"] } },
 
     { id: "w-35", week: 35, n: 35, level: "B2", emoji: "❤️", title: "O homem cordial",
@@ -1039,7 +1039,7 @@
         ["O que narra o livro de Euclides da Cunha?", ["a fundação de Canudos", "a destruição de Canudos", "a vida de Euclides da Cunha", "a história do Exército"], "a destruição de Canudos"],
         ["O que ela anexa?", ["um documento pessoal", "uma carta da coordenação", "uma cópia da pesquisa", "as capas que desenhou"], "uma carta da coordenação"]
       ],
-      vf: [["Os Sertões foi publicado em 1902.", "verdadeiro"], ["Canudos fica no litoral do Rio.", "falso", "no sertão da Bahia"], ["A biblioteca respondeu no dia seguinte.", "não se diz"], ["A Sofía estuda as capas das edições atuais.", "falso", "as capas das primeiras edições brasileiras"], ["A primeira edição de Os Sertões tem fotos.", "não se diz"]],
+      vf: [["Os Sertões foi publicado em 1902.", "verdadeiro"], ["Canudos fica no litoral do Rio.", "falso", "a destruição do arraial de Canudos, no sertão da Bahia"], ["A biblioteca respondeu no dia seguinte.", "não se diz"], ["A Sofía estuda as capas das edições atuais.", "falso", "as capas das primeiras edições brasileiras"], ["A primeira edição de Os Sertões tem fotos.", "não se diz"]],
       hunt: { label: "Toque nas fórmulas da carta formal", targets: ["prezados", "venho", "solicitar", "informo", "segue", "agradeceria", "agradeço", "aguardo", "atenciosamente"] } },
 
     { id: "w-44", week: 44, n: 44, level: "C1", emoji: "🧬", title: "Darcy Ribeiro e o povo novo",
@@ -1117,7 +1117,7 @@
         ["O que chamou a atenção da Sofía no prefácio?", ["o português de Angola", "o português de Portugal", "as palavras inventadas", "a falta de pronomes"], "o português de Portugal"],
         ["Por que Mia Couto é famoso?", ["por inventar heterônimos", "por inventar palavras", "por escrever em Lisboa", "por traduzir Pessoa"], "por inventar palavras"]
       ],
-      vf: [["No boteco, a Sofía leu uma parte de um poema de Pessoa.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso", "Álvaro de Campos, o engenheiro moderno e angustiado"], ["O seu Manuel conheceu Mia Couto.", "não se diz"], ["Pessoa inventou só três poetas.", "falso", "inventou dezenas de heterónimos"], ["O livro de Pessoa era da Bia.", "falso", "O seu Manuel emprestou à Sofía um livro de Fernando Pessoa"]],
+      vf: [["No boteco, a Sofía leu uma parte de um poema de Pessoa.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso", "Ricardo Reis, o clássico; Álvaro de Campos, o engenheiro moderno e angustiado"], ["O seu Manuel conheceu Mia Couto.", "não se diz"], ["Pessoa inventou só três poetas.", "falso", "inventou dezenas de heterónimos"], ["O livro de Pessoa era da Bia.", "falso", "O seu Manuel emprestou à Sofía um livro de Fernando Pessoa"]],
       hunt: { label: "Toque nos verbos no pretérito perfeito (o que aconteceu e terminou)", targets: ["emprestou", "inventou", "estranhou", "explicou", "leu"], neutral: ["disse-lhe", "conheci-o"] } },
 
     { id: "w-47", week: 47, n: 47, level: "C1", emoji: "⚖️", title: "O jeitinho: virtude ou vício?",
@@ -1196,7 +1196,7 @@
         ["Por que se chama Revolução dos Cravos?", ["pelo sobrenome de uma mulher", "pelas flores na rádio", "pela estação do ano", "pelas flores nas armas"], "pelas flores nas armas"],
         ["Como a Sofía responde ao áudio do João?", ["em registro formal", "em registro coloquial", "com uma canção", "com um áudio"], "em registro formal"]
       ],
-      vf: [["O seu Manuel estava em Lisboa em 1974.", "verdadeiro"], ["Salazar ainda governava em 1974.", "falso", "mantido desde 1968 por Marcelo Caetano"], ["O seu Manuel era soldado.", "não se diz"], ["Celeste Caeiro deu armas aos soldados.", "falso", "distribuiu cravos aos soldados"], ["O João também sabe cantar Grândola.", "não se diz"]],
+      vf: [["O seu Manuel estava em Lisboa em 1974.", "verdadeiro"], ["Salazar ainda governava em 1974.", "falso", "o regime do Estado Novo, criado por Salazar e mantido desde 1968 por Marcelo Caetano"], ["O seu Manuel era soldado.", "não se diz"], ["Celeste Caeiro deu armas aos soldados.", "falso", "distribuiu cravos aos soldados"], ["O João também sabe cantar Grândola.", "não se diz"]],
       hunt: { label: "Toque nas marcas do registro coloquial no áudio do João", targets: ["cara", "cê", "mano", "tava"] } },
 
     // Semana 50: tema de la prensa brasileña actual (la tragedia de Lisboa

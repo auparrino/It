@@ -277,7 +277,7 @@ Nächstes Jahr kaufen sie wieder ein Los. Aber Lena sagt schon heute: Das Pferd 
       [["¿Qué pasa mientras hacen planes?", "se terminan peleando", "se dan cuenta de que ganaron", "se les pierde el billete"],
        ["¿Qué propone la abuela?", "mirar los números antes de discutir", "comprar una casa para todos", "darle el caballo a Lena"],
        ["¿Por qué la madre dice «por suerte»?", "porque no van a tener que mudarse", "porque el billete salió barato", "porque les tocó un premio chico"]],
-      [["Lena möchte ein Pferd haben.", R], ["Der Vater möchte am Meer wohnen.", F, "Die Mutter will am Meer wohnen, der Vater in den Bergen."], ["Das Los kostet zehn Euro.", N], ["Die Familie hat gewonnen.", F, "Keine ist richtig."], ["Tom würde gern allein wohnen.", R]],
+      [["Lena möchte ein Pferd haben.", R], ["Der Vater möchte am Meer wohnen.", F, "Die Mutter will am Meer wohnen, der Vater in den Bergen."], ["Das Los kostet zehn Euro.", N], ["Die Familie hat gewonnen.", F, "Sie lesen die Zahlen. Keine ist richtig."], ["Tom würde gern allein wohnen.", R]],
       ["Tocá los verbos que imaginan algo", "hätten würde würdest wärst wäre hätte wären müssten könnte"])],
     26: [_l("📢", "Grund dafür ist ein Schaf", "el genitivo (wegen des…, der Anfang der Reise) y las preguntas indirectas con ob, wann, warum", """
 Der Zug nach Hannover steht. Niemand weiß, warum er steht und wann er weiterfährt.

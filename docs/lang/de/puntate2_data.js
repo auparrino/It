@@ -300,7 +300,7 @@
         "vf": [
           ["Die Verse von Busch sind lustig.", "richtig"],
           ["1929 trifft Wittgenstein nur noch Carnap.", "falsch", "will Wittgenstein nur noch Schlick und Waismann sehen"],
-          ["Schlick wohnt gern in Bonn.", "steht nicht im Text"],
+          ["Schlick war schon oft in Bonn.", "steht nicht im Text"],
           ["Viele Kinder kennen «Max und Moritz».", "richtig"],
           ["Schlick hat in Wien Freunde und Gegner.", "richtig"]
         ],

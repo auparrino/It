@@ -45,7 +45,7 @@
       ],
       vf: [
         ["Ricardo Reis é médico.", "verdadeiro"],
-        ["Alberto Caeiro é engenheiro.", "falso", "Alberto Caeiro é um poeta do campo"],
+        ["Alberto Caeiro é engenheiro.", "falso", "Alberto Caeiro é um poeta do campo … Álvaro de Campos é engenheiro"],
         ["Pessoa é professor em Lisboa.", "não se diz"],
         ["Os três poetas são uma invenção de Pessoa.", "verdadeiro"],
         ["Um heterônimo é um nome falso.", "falso", "Um heterônimo não é um nome falso"]
@@ -73,7 +73,7 @@
         ["Brasília está perto do mar.", "falso", "no centro do país, longe do mar"],
         ["Salvador é a cidade mais bonita do Brasil.", "não se diz"],
         ["Brasília é a segunda capital do Brasil.", "falso", "Brasília é a terceira"],
-        ["O Rio de Janeiro é a cidade do açúcar.", "falso", "É a capital do ouro de Minas"]
+        ["O Rio de Janeiro é a cidade do açúcar.", "falso", "Salvador é a primeira, de 1549 a 1763. É a cidade do açúcar"]
       ],
       hunt: { label: "Tocá los sustantivos en plural", targets: ["capitais", "portos", "igrejas", "portas", "africanos", "reis", "imperadores", "presidentes", "avenidas", "palácios", "ideias"], neutral: ["escravizados"] } },
 
@@ -120,7 +120,7 @@
       ],
       vf: [
         ["A canção do sinal é de Zeca Afonso.", "verdadeiro"],
-        ["A ditadura é nova em 1974.", "falso", "tem quase cinquenta anos"],
+        ["A ditadura é nova em 1974.", "falso", "A ditadura é velha: tem quase cinquenta anos."],
         ["Celeste Caeiro é de Lisboa.", "não se diz"],
         ["Os cravos estão só na arma de um soldado.", "falso", "os cravos estão em todas as armas"],
         ["Os capitães são quase todos de Lisboa.", "não se diz"]
@@ -268,7 +268,7 @@
         ["O rei volta para Portugal em 1821.", "verdadeiro"],
         ["Antes de 1808 o Brasil tem muitas universidades.", "falso", "não pode ter fábricas, jornais nem universidades"],
         ["A viagem de Lisboa ao Rio dura três meses.", "não se diz"],
-        ["O príncipe chega ao Rio sozinho.", "falso", "sua família e toda a sua corte"],
+        ["O príncipe chega ao Rio sozinho.", "falso", "o príncipe regente de Portugal (o futuro rei Dom João), sua família e toda a sua corte"],
         ["O Brasil é independente desde 1808.", "falso", "Em 1821 o rei volta para Portugal … Um ano depois, o Brasil é um país independente"]
       ],
       hunt: { label: "Tocá los posesivos y los demostrativos", targets: ["sua", "seu", "nossa", "este", "esta", "aquele", "naquele"] } },
@@ -537,7 +537,7 @@
       ],
       vf: [
         ["Bertha estudava os sapos.", "verdadeiro"],
-        ["Quase metade das pessoas que assinaram a Carta eram mulheres.", "falso", "só quatro eram mulheres"],
+        ["Quase metade das pessoas que assinaram a Carta eram mulheres.", "falso", "Das cento e sessenta pessoas que a assinaram, só quatro eram mulheres"],
         ["Bertha votou pela primeira vez em 1945.", "não se diz"],
         ["Minerva Bernardino também era bióloga.", "não se diz"],
         ["A ministra inglesa mudou de ideia no fim.", "não se diz"]
@@ -565,7 +565,7 @@
         ["O livro falava da guerra na África.", "verdadeiro"],
         ["A censura proibiu o livro depois de um ano.", "falso", "A censura levou três dias para proibi-lo"],
         ["O juiz tinha lido o livro em Paris.", "não se diz"],
-        ["Elas contaram o segredo depois da ditadura.", "falso", "elas já podiam contar. Não contaram"],
+        ["Elas contaram o segredo depois da ditadura.", "falso", "A ditadura tinha acabado, e elas já podiam contar. Não contaram."],
         ["O juiz decidiu antes da revolução.", "falso", "doze dias depois da Revolução dos Cravos, o juiz decidiu"]
       ],
       hunt: { label: "Tocá los participios", targets: ["encontrado", "escrito", "calado", "saído", "acabado", "procurado", "resistido"] } }

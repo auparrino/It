@@ -264,7 +264,7 @@ Drei Sätze, und jeder beginnt mit dem, was zählt. Den mittleren Satz haben wir
       [["¿Qué decide quién muerde a quién en alemán?", "el artículo", "el orden", "el verbo"],
        ["¿Por qué llamaron los lectores el lunes?", "porque el título daba a entender otra cosa", "porque faltaba el tobogán en la plaza", "porque el intendente había renunciado"],
        ["¿Qué quiere decir que cambiaron «la frase del medio»?", "que empezaron a pagarle", "que corrigieron un error de gramática", "que sacaron esa frase de la tarjeta"]],
-      [["In «Den Mann beißt der Hund» wird der Mann gebissen.", R], ["Die Feuerwehr hat die Katze gerettet.", F, "sie war ganz allein vom Baum gestiegen"], ["Überschriften werden jetzt laut vorgelesen.", R], ["Der Bürgermeister war sehr wütend.", N], ["Die Praktikantin studiert in Leipzig.", N]],
+      [["In «Den Mann beißt der Hund» wird der Mann gebissen.", R], ["Die Feuerwehr hat die Katze gerettet.", F, "Und auch sie selbst war nicht gerettet worden; sie war ganz allein vom Baum gestiegen"], ["Überschriften werden jetzt laut vorgelesen.", R], ["Der Bürgermeister war sehr wütend.", N], ["Die Praktikantin studiert in Leipzig.", N]],
       ["Tocá lo que está en el primer lugar de la oración para darle fuerza (participios e infinitivos)", "gemeint gelernt bezahlt bleiben"])],
     48: [_l("🍽️", "Ein Tisch für eine Person", "adjetivos y sustantivos con preposición: Angst vor, stolz auf, zufrieden mit, gewöhnt an, darauf, dass", """
 Früher hatte Diego Angst vor einer einzigen Frage: «Kommt noch jemand?» Der Kellner meinte sie freundlich. Diego hörte darin ein Urteil.

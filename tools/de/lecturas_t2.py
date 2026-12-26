@@ -303,7 +303,7 @@ Ganz Deutschland lacht. Ohne Uniform ist Voigt niemand, mit Uniform kann er alle
             ],
             "vf": [
                 ["Voigt unterschreibt mit seinem richtigen Namen.", "falsch", "Er unterschreibt sogar eine Quittung, mit einem falschen Namen"],
-                ["Voigt wohnt bei seiner Schwester.", "richtig"],
+                ["Voigt wohnt zuerst bei seiner Schwester.", "richtig"],
                 ["Der Bürgermeister bekommt einen Brief von Voigt.", "steht nicht im Text"],
                 ["Kein Soldat möchte wissen, wer Voigt ist.", "richtig"],
                 ["1906 ist Voigt seit fünfzehn Jahren frei.", "falsch", "Seit ein paar Monaten ist er frei, nach fünfzehn Jahren im Gefängnis"],
