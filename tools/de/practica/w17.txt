@@ -18,7 +18,7 @@ X | Er fühlt {ihn=sich} heute besser. | Se siente él mismo: *sich*. *Ihn* ser�
 Q | Decíselo a un amigo. | (sich ausruhen) | Ruh dich aus! ~ Ruh dich bitte aus! ~ Ruhe dich aus! | *Ruh … aus*, y en el medio *dich*.
 # 3
 E | Er ist sofort ___. (se durmió) | eingeschlafen / sich eingeschlafen / sich geschlafen | «Dormirse» no lleva *sich*: *einschlafen*.
-X | Ich {bleibe mich=bleibe} heute zu Hause. | «Quedarse» no es reflexivo en alemán: *ich bleibe*.
+X | Er {bleibt sich=bleibt} heute im Bett. | «Quedarse» no es reflexivo en alemán: *er bleibt*.
 E | ___ dich, der Bus kommt! | Beeil / Lauf / Geh | «Apurate» sí es reflexivo: *beeil dich*.
 T | Me quedo en la cama. | Ich bleibe im Bett. | *Ich bleibe*, sin «me».
 # 4
@@ -40,6 +40,6 @@ P | Le deseás a un enfermo que se mejore. | ¿Qué decís? | Gute Besserung! / 
 # 8
 E | ___ ist kalt. (tengo frío) | Mir / Ich / Mich | Lo que sentís va con *mir*.
 X | {Ich bin=Mir ist} kalt. | *Ich bin kalt* habla de tu carácter o de tu cuerpo helado. Tener frío es *mir ist kalt*.
-T | Me da igual. | Das ist mir egal. ~ Es ist mir egal. ~ Mir ist das egal. ~ Mir ist es egal. ~ Ist mir egal. ~ Das ist mir gleich. | *Das ist mir egal*: a mí, *mir*.
+T | A ella le da igual. | Das ist ihr egal. ~ Es ist ihr egal. ~ Ihr ist das egal. ~ Ihr ist es egal. ~ Das ist ihr gleich. | A ella, *ihr*: lo que te importa o no va con el que lo siente.
 D | Mir ist schlecht. | «Estoy descompuesto»: *mir ist*, no *ich bin*.
 D | Der Arzt sagt, ich soll mich ausruhen. | *Soll* segundo en su frase y *ausruhen* al final.
