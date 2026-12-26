@@ -19,7 +19,7 @@ Q | Sumá el modal: «müssen». | Ich stehe um sechs auf. | Ich muss um sechs a
 Q | Sumá el modal: «können». | Holst du mich ab? | Kannst du mich abholen? | *Abholen* entero, al final.
 Q | Sumá el modal: «wollen». | Lena kommt heute nicht mit. | Lena will heute nicht mitkommen. | *Mitkommen* junto, y *nicht* delante de él.
 X | Du musst mich morgen {rufen an=anrufen}. | En infinitivo va todo junto: *anrufen*.
-T | ¿Podés llamarme a la noche? | Kannst du mich am Abend anrufen? | *Anrufen* entero al final, y *mich* en el medio.
+T | ¿Podés llamarme a la noche? | Kannst du mich am Abend anrufen? ~ Kannst du mich heute Abend anrufen? | *Anrufen* entero al final, y *mich* en el medio.
 # 3
 P | ¿Qué hora es? | Es ist Viertel vor neun. | 8:45 / 9:15 / 9:45 | *Vor* es «antes»: un cuarto antes de las nueve.
 P | ¿Qué hora es? | Es ist Viertel nach eins. | 1:15 / 12:45 / 12:15 | *Nach* es «después»: un cuarto después de la una.

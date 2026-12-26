@@ -22,7 +22,7 @@ T | Es así, y bueno. (con «halt») | Das ist halt so. ~ Es ist halt so. | *Hal
 E | Er geht nicht ans Telefon. Er ist ___ krank. (debe de estar) | wohl / doch / mal | Lo suponés: *wohl*.
 E | Keine Sorge, das schaffst du ___! | schon / denn / etwa | *Schon* tranquiliza: «vas a ver que podés».
 P | ¿Qué quiere decir? | Das wird schon klappen. | Vas a ver que sale bien. / Ya salió bien. / Salió demasiado temprano. | *Schon* acá no es «ya»: da ánimo.
-Q | Suponelo con «wohl». | Sicher hat sie den Zug verpasst. | Sie hat wohl den Zug verpasst. | *Wohl* va detrás del verbo: «debe de haber perdido el tren».
+Q | Suponelo con «wohl». | Sicher hat sie den Zug verpasst. | Sie hat wohl den Zug verpasst. ~ Sie hat den Zug wohl verpasst. | *Wohl* va detrás del verbo: «debe de haber perdido el tren».
 # 5
 E | Wo warst du ___ so lange? | denn / ja / halt | En una pregunta con interés, *denn*.
 E | Was machst du ___ beruflich? (che, ¿y…?) | eigentlich / halt / ja | Cambiás de tema: *eigentlich*.
@@ -59,7 +59,7 @@ P | ¿Qué quiere decir? | Sie ist wohl schon zu Hause. | Debe de estar en casa.
 Q | Suponelo con «wohl». | Sicher schläft er noch. | Er schläft wohl noch. | *Wohl* va detrás del verbo, y reemplaza a *sicher*.
 # 5
 Q | Sumale «eigentlich» para cambiar de tema. | Wo wohnst du? | Wo wohnst du eigentlich? | «Che, ¿y dónde vivís?»: *eigentlich* detrás de *du*.
-T | ¿Qué pasa acá? (con «denn» y «los») | Was ist denn hier los? ~ Was ist hier denn los? | *Denn* muestra que te importa.
+T | ¿Qué pasa acá? (con «denn» y «los») | Was ist denn hier los? ~ Was ist hier denn los? ~ Was ist denn los hier? | *Denn* muestra que te importa.
 E | Warum kommst du ___ nicht mit? | denn / ja / halt | Una pregunta con interés: *denn*.
 # 6
 T | ¡Ni se te ocurra olvidarte la llave! (con «bloß») | Vergiss bloß nicht den Schlüssel! ~ Vergiss bloß den Schlüssel nicht! | *Bloß* convierte el pedido en advertencia.

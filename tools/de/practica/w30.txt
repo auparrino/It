@@ -35,9 +35,9 @@ Q | Decí qué habrías hecho vos. | Er hat das Haus verkauft. Ich … (no vende
 E | Fast ___ ich hingefallen! | wäre / hätte / würde | «Casi me caigo»: *fallen* es un movimiento, va con *sein*.
 E | Fast ___ ich den Termin vergessen. | hätte / wäre / würde | «Casi me olvido»: *vergessen* va con *haben*.
 # 8
-E | Wir haben zu viel Geld ___. | ausgegeben / verbraucht / verschwunden | Gastar plata es *ausgeben*.
+E | Wir haben zu viel Geld ___. | ausgegeben / ausgegangen / verschwunden | Gastar plata es *ausgeben*.
 E | Das alte Auto ___ zu viel Benzin. | verbraucht / gibt … aus / kostet | Gastar nafta, luz o agua es *verbrauchen*.
-T | Gastamos mucha plata en las vacaciones. | Wir haben im Urlaub viel Geld ausgegeben. ~ Wir haben in den Ferien viel Geld ausgegeben. | Plata: *ausgeben*, que mete el *ge-* en el medio.
+T | Gastamos mucha plata en las vacaciones. (ya pasó) | Wir haben im Urlaub viel Geld ausgegeben. ~ Wir haben in den Ferien viel Geld ausgegeben. | Plata: *ausgeben*, que mete el *ge-* en el medio.
 # 2
 T | Si me hubieras llamado, habría ido. | Wenn du mich angerufen hättest, wäre ich gekommen. ~ Wenn du mich angerufen hättest, wäre ich gegangen. ~ Wenn du mich angerufen hättest, wäre ich hingegangen. | *Hättest, wäre*: cada verbo con su auxiliar, los dos juntos en la coma.
 Q | Imaginá lo contrario: empezá con «Wenn». | Es hat geregnet. Wir sind zu Hause geblieben. | Wenn es nicht geregnet hätte, wären wir nicht zu Hause geblieben. | *Geregnet hätte, wären … geblieben*, y los dos *nicht* aparecen.

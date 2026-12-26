@@ -37,7 +37,7 @@ P | ¿Qué quiere decir? | Er muss lange gearbeitet haben. | Debe de haber traba
 T | Tuvo que esperar. (él) | Er musste warten. ~ Er hat warten müssen. | Una obligación que pasó: *musste*.
 T | Debe de haber esperado mucho. (él; mucho tiempo: lange) | Er muss lange gewartet haben. | Lo suponés vos: *muss … gewartet haben*.
 # 7
-Q | Suponelo con «werden». | Sicher hat er den Bus verpasst. | Er wird den Bus verpasst haben. ~ Er wird wohl den Bus verpasst haben. | «Habrá perdido el colectivo»: *wird … verpasst haben*.
+Q | Suponelo con «werden». | Sicher hat er den Bus verpasst. | Er wird den Bus verpasst haben. ~ Er wird wohl den Bus verpasst haben. ~ Er wird den Bus wohl verpasst haben. | «Habrá perdido el colectivo»: *wird … verpasst haben*.
 E | Bis Freitag werde ich das Buch gelesen ___. | haben / sein / werden | «Habré leído»: *gelesen haben*.
 # 8
 E | Du ___ müde aus. | siehst / klingst / scheinst | Lo ves en la cara: *aussehen*.

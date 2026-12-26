@@ -4,7 +4,7 @@ E | Darf ich eine Frage ___? | stellen / machen / tun | «Hacer» una pregunta e
 Q | Decilo con «eine Entscheidung treffen». | Die Firma entscheidet morgen. | Die Firma trifft morgen eine Entscheidung. | *Treffen* cambia la vocal: *trifft*. Y *eine Entscheidung* se queda al final.
 Q | Decilo con «einen Vorschlag machen». | Meine Kollegin schlägt etwas vor. | Meine Kollegin macht einen Vorschlag. | *Der Vorschlag* es lo que hace: *einen*.
 X | Er hat mir eine Frage {gemacht=gestellt}. | Las preguntas se «ponen»: *gestellt*.
-T | ¿Puedo hacerle una pregunta? (a usted) | Darf ich Ihnen eine Frage stellen? ~ Kann ich Ihnen eine Frage stellen? | *Ihnen* recibe la pregunta, y *stellen* cierra.
+T | ¿Puedo hacerle una pregunta? (a usted) | Darf ich Ihnen eine Frage stellen? ~ Kann ich Ihnen eine Frage stellen? ~ Darf ich Sie etwas fragen? ~ Kann ich Sie etwas fragen? | *Ihnen* recibe la pregunta, y *stellen* cierra.
 # 1
 Q | Contalo en pasado. | Wir treffen eine Entscheidung. | Wir haben eine Entscheidung getroffen. | *Haben* segundo, *getroffen* al final.
 Q | Empezá con «Ich weiß nicht, ob». | Er stellt einen Antrag. | Ich weiß nicht, ob er einen Antrag stellt. | *Ob* manda *stellt* al final, detrás de *einen Antrag*.
@@ -21,7 +21,7 @@ E | Die Firma ___ mir ein Auto zur Verfügung. | stellt / steht / kommt | Alguie
 E | Der Raum ___ Ihnen heute zur Verfügung. | steht / stellt / bringt | Nadie hace nada, está disponible: *stehen*.
 E | Das Problem ___ gestern zur Sprache. | kam / brachte / stellte | El tema salió solo: *kommen*. Con *brachte* habría alguien que lo plantea.
 X | Sie {steht=stellt} uns den Drucker zur Verfügung. | Ella hace algo: *stellt*. La impresora es la que *steht*.
-T | El auto está a su disposición. (de usted) | Das Auto steht Ihnen zur Verfügung. ~ Der Wagen steht Ihnen zur Verfügung. | *Steht*, porque está; y *Ihnen*, el que lo recibe.
+T | El auto está a su disposición. (de usted) | Das Auto steht Ihnen zur Verfügung. ~ Der Wagen steht Ihnen zur Verfügung. ~ Das Auto steht zu Ihrer Verfügung. | *Steht*, porque está; y *Ihnen*, el que lo recibe.
 # 4
 E | Sag ___ Bescheid, wenn du kommst! | mir / mich / zu mir | *Bescheid sagen* le pasa el aviso a alguien: *mir*.
 E | ___ du über die Sitzung Bescheid? | Weißt / Kennst / Sagst | Estar al tanto es *Bescheid wissen*.

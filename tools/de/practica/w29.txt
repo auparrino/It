@@ -2,7 +2,7 @@
 Q | Uní las dos ideas con «entweder … oder». | Wir fahren ans Meer. Wir bleiben zu Hause. | Entweder fahren wir ans Meer oder wir bleiben zu Hause. ~ Wir fahren entweder ans Meer oder wir bleiben zu Hause. ~ Entweder fahren wir ans Meer oder bleiben zu Hause. | Si *entweder* abre, el verbo le sigue. Después de *oder*, el orden es el normal.
 Q | Uní con «entweder … oder». | Du lernst jetzt. Du fällst durch. | Entweder lernst du jetzt oder du fällst durch. ~ Entweder du lernst jetzt oder du fällst durch. | Una amenaza clásica: *entweder … oder*. *Fällst … durch* sigue partido.
 E | Ich nehme ___ Kaffee oder Tee, aber nicht beides. | entweder / weder / sowohl | Uno de los dos: *entweder … oder*.
-T | O estudiás o trabajás. | Entweder studierst du oder du arbeitest. ~ Entweder du studierst oder du arbeitest. ~ Du studierst entweder oder du arbeitest. | *Entweder* puede dejar el verbo enseguida o después del sujeto: las dos valen.
+T | O estudiás o trabajás. | Entweder studierst du oder du arbeitest. ~ Entweder du studierst oder du arbeitest. ~ Du studierst entweder oder du arbeitest. ~ Entweder lernst du oder du arbeitest. ~ Entweder du lernst oder du arbeitest. | *Entweder* puede dejar el verbo enseguida o después del sujeto: las dos valen.
 # 1
 Q | Uní con «weder … noch». | Er hat keinen Hund. Er hat keine Katze. | Er hat weder einen Hund noch eine Katze. | *Weder … noch* ya niega: *keinen* pasa a *einen*.
 X | Ich trinke weder Kaffee {oder=noch} Tee. | La pareja de *weder* es *noch*. *Oder* va con *entweder*.

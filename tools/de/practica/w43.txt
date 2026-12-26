@@ -1,7 +1,7 @@
 # 0
 Q | Decí cómo parece, con «als ob». | Er redet laut. (como si estuviera solo) | Er redet laut, als ob er allein wäre. ~ Er redet laut, als wäre er allein. | No está solo: *wäre*. Con *als ob*, al final.
 E | Sie tut so, als ___ sie nichts wüsste. | ob / dass / wie | «Hacer como si» es *so tun, als ob*.
-X | Er tut so, als ob er {versteht nichts=nichts verstünde}. | El verbo va al final y en la forma de imaginar: *verstünde*.
+X | Er tut so, als ob er {wäre krank=krank wäre}. | Con *als ob*, el verbo va al final: *krank wäre*.
 T | Hacen como si no nos conocieran. | Sie tun so, als ob sie uns nicht kennen würden. ~ Sie tun so, als würden sie uns nicht kennen. ~ Sie tun so, als ob sie uns nicht kennten. | *So tun, als ob*, y la forma de imaginar: *kennen würden*, al final.
 # 1
 Q | Decí cómo parece, con «als ob», en pasado. | Du siehst müde aus. (como si no hubieras dormido) | Du siehst müde aus, als ob du nicht geschlafen hättest. ~ Du siehst müde aus, als hättest du nicht geschlafen. | Participio + *hättest*, y con *als ob* los dos al final.
@@ -26,11 +26,11 @@ O | (…porque tendría que haber llamado.) | …, weil ich hätte anrufen solle
 Q | Unilo con «dass», empezando por «Ich weiß». | Ich hätte dir helfen müssen. | Ich weiß, dass ich dir hätte helfen müssen. | *Hätte* no cierra: se adelanta a los dos infinitivos.
 X | Es tut mir leid, dass ich {warten müssen hätte=hätte warten müssen}. | Con dos infinitivos juntos, *hätte* va delante de ellos y no al final.
 # 6
-Q | Uní con «es sei denn». | Wir gehen spazieren. Es regnet. | Wir gehen spazieren, es sei denn, es regnet. | «A menos que llueva»: *es sei denn*, coma, y una frase con el orden normal.
+Q | Uní con «es sei denn». | Wir gehen spazieren. Es regnet. | Wir gehen spazieren, es sei denn, es regnet. ~ Wir gehen spazieren, es sei denn, dass es regnet. | «A menos que llueva»: *es sei denn*, coma, y una frase con el orden normal.
 E | Ich komme, es sei ___, ich werde krank. | denn / dass / wenn | La fórmula es fija: *es sei denn*.
-T | Lo hacemos mañana, a menos que tengas otra idea. | Wir machen es morgen, es sei denn, du hast eine andere Idee. ~ Wir machen das morgen, es sei denn, du hast eine andere Idee. | *Es sei denn*, y después *du hast*, en su orden de siempre.
+T | Lo hacemos mañana, a menos que tengas otra idea. | Wir machen es morgen, es sei denn, du hast eine andere Idee. ~ Wir machen das morgen, es sei denn, du hast eine andere Idee. ~ Wir machen es morgen, es sei denn, dass du eine andere Idee hast. ~ Wir machen das morgen, es sei denn, dass du eine andere Idee hast. | *Es sei denn*, y después *du hast*, en su orden de siempre.
 # 7
-Q | Unilo con «zu …, als dass». | Er ist sehr stolz. Er entschuldigt sich nicht. | Er ist zu stolz, als dass er sich entschuldigen würde. | «Demasiado orgulloso como para disculparse»: *zu … als dass*, con *würde* al final. El *nicht* se va.
+Q | Unilo con «zu …, als dass». | Er ist sehr stolz. Er entschuldigt sich nicht. | Er ist zu stolz, als dass er sich entschuldigen würde. ~ Er ist zu stolz, als dass er sich entschuldigen könnte. | «Demasiado orgulloso como para disculparse»: *zu … als dass*, con *würde* al final. El *nicht* se va.
 E | Es ist zu spät, ___ dass wir noch anrufen könnten. | als / so / um | *Zu … als dass*. *So dass* diría la consecuencia, sin «demasiado».
 # 8
 P | ¿Qué está haciendo el que habla? | Du hättest mich wenigstens fragen können. | te reprocha algo / te pide permiso / supone algo | *Hättest … können* sobre algo que no hiciste: es un reproche.
@@ -56,7 +56,7 @@ T | Me lo tendrías que haber dicho antes. | Das hättest du mir früher sagen s
 # 5
 Q | Unilo con «weil». | Ich ärgere mich. Ich hätte früher gehen sollen. | Ich ärgere mich, weil ich früher hätte gehen sollen. | *Hätte* se pone delante de los dos infinitivos, no al final.
 # 6
-Q | Uní con «es sei denn». | Ich komme mit. Ich muss arbeiten. | Ich komme mit, es sei denn, ich muss arbeiten. | Detrás de *es sei denn*, el orden de siempre.
+Q | Uní con «es sei denn». | Ich komme mit. Ich muss arbeiten. | Ich komme mit, es sei denn, ich muss arbeiten. ~ Ich komme mit, es sei denn, dass ich arbeiten muss. | Detrás de *es sei denn*, el orden de siempre.
 # 7
 Q | Unilo con «zu …, als dass». | Der Text ist sehr schwer. Man versteht ihn nicht. | Der Text ist zu schwer, als dass man ihn verstehen würde. ~ Der Text ist zu schwer, als dass man ihn verstehen könnte. ~ Der Text ist zu schwer, als dass man ihn verstünde. | El *nicht* se va: *zu … als dass* ya lo niega.
 # 9

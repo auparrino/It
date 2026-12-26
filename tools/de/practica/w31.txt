@@ -5,7 +5,7 @@ Q | Pasalo a la voz pasiva. | Man muss den Drucker ersetzen. | Der Drucker muss 
 Q | Pasalo a la voz pasiva. | Man darf die Fenster nicht öffnen. | Die Fenster dürfen nicht geöffnet werden. | Las ventanas son varias: *dürfen*.
 O | (Hay que cambiar el caño.) | Das Rohr muss ausgetauscht werden. / Das Rohr muss werden ausgetauscht. / Das Rohr muss ausgetauscht worden. | Participio y después *werden*, en infinitivo.
 X | Das Kabel muss ersetzt {worden=werden}. | Detrás de un modal va el infinitivo: *werden*.
-T | Hay que controlar los tornillos. (el tornillo: die Schraube) | Die Schrauben müssen kontrolliert werden. | *Die Schrauben* son varias: *müssen*. Al final, *kontrolliert werden*.
+T | Hay que controlar los tornillos. (el tornillo: die Schraube) (en pasiva) | Die Schrauben müssen kontrolliert werden. | *Die Schrauben* son varias: *müssen*. Al final, *kontrolliert werden*.
 # 1
 Q | Pasalo al pasado. | Der Wasserhahn muss ausgetauscht werden. | Der Wasserhahn musste ausgetauscht werden. | Cambia solo *muss*. El final queda igual.
 Q | Pasalo al pasado. | Das Problem kann gelöst werden. | Das Problem konnte gelöst werden. | *Kann* → *konnte*, sin puntitos.

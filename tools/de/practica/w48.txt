@@ -24,13 +24,13 @@ T | Estoy convencido de que viene. (él) | Ich bin davon überzeugt, dass er kom
 # 3
 E | Er hat Angst ___ der Prüfung. | vor / von / für | «Miedo a»: *Angst vor*, con dativo.
 E | Hast du Lust ___ ein Eis? | auf / an / für | «Ganas de»: *Lust auf*, con acusativo.
-E | Sie hat großes Interesse ___ Kunst. | an / für / in | El sustantivo cambia la palabra: *Interesse an*.
+E | Sie hat großes Interesse ___ Kunst. | an / in / auf | El sustantivo cambia la palabra: *Interesse an*.
 H | Die Sehnsucht ___ der Heimat ist groß. (Heimat: la tierra de uno) | nach | «Nostalgia de»: *Sehnsucht nach*, con dativo.
 T | No tengo miedo a los perros. | Ich habe keine Angst vor Hunden. | *Vor* + dativo plural: *Hunden*, con *-n*.
 # 4
 Q | Pasalo al sustantivo. | Sie liebt die Natur. → ihre Liebe ___ Natur | zur ~ zu der | *Lieben* no lleva nada; *die Liebe*, sí: *zu* + dativo.
 Q | Pasalo al sustantivo. | Er kritisiert den Plan. → seine Kritik ___ Plan | am ~ an dem | *Die Kritik an* + dativo: *an dem* → *am*.
-X | Mein Interesse {für=an} Geschichte wächst. | El verbo lleva *für*, pero *das Interesse* va con *an*.
+X | Seine Kritik {von=an} dem Plan ist hart. | «La crítica **a**» es *die Kritik an*, con dativo.
 # 5
 P | ¿Qué quiere decir? | Das bedarf einer Erklärung. | Eso necesita una explicación. / Eso ya se explicó. / Eso no tiene explicación. | *Bedürfen* es el *brauchen* de los textos formales, con genitivo.
 P | ¿Qué quiere decir? | Wir gedenken der Opfer. (die Opfer: las víctimas) | Recordamos a las víctimas. / Olvidamos a las víctimas. / Buscamos a las víctimas. | *Gedenken* es rendir homenaje, y lleva genitivo.
@@ -57,4 +57,4 @@ Q | Uní las dos ideas con «davor, … zu». | Er hat Angst. Er macht einen Feh
 Q | Uní las dos ideas con «die Hoffnung, dass». | Sie hat die Hoffnung. Alles wird besser. | Sie hat die Hoffnung, dass alles besser wird. | «La esperanza de que»: *dass*, con *wird* al final.
 T | ¿Tenés ganas de un café? | Hast du Lust auf einen Kaffee? | *Lust auf* + acusativo: *einen Kaffee*.
 # 4
-Q | Pasalo al sustantivo. | Ich interessiere mich für Musik. → mein Interesse ___ Musik | an | El verbo lleva *für*; el sustantivo, *an*.
+Q | Pasalo al sustantivo. | Ich interessiere mich für Musik. → mein Interesse ___ Musik | an ~ für | El verbo lleva *für*; el sustantivo, sobre todo *an*. *Für* también se dice.

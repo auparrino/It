@@ -45,9 +45,9 @@ E | Gibt es etwas ___? | Neues / Neue / Neuer | Después de *etwas*, con mayúsc
 T | Hoy no pasó nada especial. (nada especial: nichts …, de «besonders») | Heute ist nichts Besonderes passiert. | *Nichts Besonderes*: mayúscula y *-es*, como *etwas Neues*.
 # 8
 E | Ich komme um acht und ___ einen Kuchen mit. | bringe / nehme / hole | Llegás con la torta: *mitbringen*.
-E | Es regnet. ___ den Schirm mit! | Nimm / Bring / Hol | Se va con el paraguas: *mitnehmen*.
+E | Es regnet. ___ den Schirm mit! (salís de casa) | Nimm / Bring / Hol | Se va con el paraguas: *mitnehmen*.
 E | Warte hier, ich ___ den Lebenslauf. (voy y vuelvo) | hole / bringe / trage | Ir a buscar algo y volver es *holen*.
-E | Er ___ eine blaue Jacke. | trägt / bringt / holt | Llevar puesto es *tragen*.
+E | Er ___ eine blaue Jacke. (la tiene puesta) | trägt / bringt / holt | Llevar puesto es *tragen*.
 T | ¿Trajiste el currículum? | Hast du den Lebenslauf mitgebracht? | Llegaste con él: *mitgebracht*, con el *ge-* en el medio.
 D | Sie ist eine gute Chefin. | *Eine gute*: dos *-e* seguidas.
 D | Wir suchen einen freundlichen Kellner. | *Einen freundlichen*: las dos terminan en *-en*.

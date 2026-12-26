@@ -1,7 +1,7 @@
 # 0
 E | Das ist Paul. ___ ist hier. | Er / Sie / Es | Paul es un varón: *er*.
 E | Das ist Anna. ___ ist nett. | Sie / Er / Es | Anna es una mujer: *sie*.
-E | Das sind Anna und Paul. ___ sind Freunde. | Sie / Er / Wir | Son dos: «ellos» también es *sie*. Lo dice el verbo, *sind*.
+E | Das sind Anna und Paul. ___ sind Freunde. | Sie / Er / Ihr | Son dos: «ellos» también es *sie*. Lo dice el verbo, *sind*.
 E | Paul und ich, ___ sind Freunde. | wir / sie / ihr | Paul y yo somos nosotros: *wir*.
 E | Tom und Lena, seid ___ hier? (ustedes, amigos) | ihr / Sie / sie | A dos amigos: *ihr*. *Sie* con mayúscula es para los que tratás de usted.
 # 1
@@ -48,8 +48,8 @@ Q | Decilo empezando por «Hier». | Wir wohnen hier. | Hier wohnen wir. | *Hier
 O | (Acá vive Tom.) | Hier wohnt Tom. / Hier Tom wohnt. / Wohnt hier Tom. | El verbo va siempre segundo: *hier*, *wohnt*, *Tom*.
 X | Hier {ich wohne=wohne ich}. | Después de *hier* va el verbo. Antes de él entra una sola cosa.
 # 7
-O | (¿Vivís en Viena?) | Wohnst du in Wien? / Du wohnst in Wien? / Wohnst in Wien du? | La pregunta de sí o no empieza por el verbo.
-O | (¿Es ella de Chile?) | Kommt sie aus Chile? / Sie kommt aus Chile? / Kommt aus Chile sie? | Verbo primero, después *sie*.
+O | (¿Vivís en Viena?) | Wohnst du in Wien? / Du in Wien wohnst? / Wohnst in Wien du? | La pregunta de sí o no empieza por el verbo.
+O | (¿Es ella de Chile?) | Kommt sie aus Chile? / Sie aus Chile kommt? / Kommt aus Chile sie? | Verbo primero, después *sie*.
 Q | Hacela pregunta. | Du heißt Tom. | Heißt du Tom? | Se dan vuelta los dos primeros: *heißt du*.
 Q | Hacela pregunta. | Sie sind Herr Weber. | Sind Sie Herr Weber? | *Sind* adelante y *Sie* detrás.
 D | Kommst du aus Berlin? | Empieza el verbo: es de sí o no.

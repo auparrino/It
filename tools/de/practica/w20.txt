@@ -8,11 +8,11 @@ T | El paquete es para mi papá. | Das Paket ist für meinen Vater. | *Für* + *
 E | Der Brief ist für ___. (vos) | dich / dir / du | *Für* + acusativo: *dich*.
 E | Ohne ___ fahre ich nicht. (él) | ihn / ihm / er | *Ohne* + acusativo: *ihn*.
 X | Ist das Paket für {mir=mich}? | «Para mí» es *für mich*: acusativo.
-T | Sin ustedes no vamos. (a amigos) | Ohne euch gehen wir nicht. ~ Ohne euch fahren wir nicht. | *Ohne euch* ocupa el primer lugar: después, el verbo.
+T | Sin ustedes no vamos. (a amigos) | Ohne euch gehen wir nicht. ~ Ohne euch fahren wir nicht. ~ Wir gehen nicht ohne euch. ~ Wir fahren nicht ohne euch. | *Ohne euch* ocupa el primer lugar: después, el verbo.
 # 2
 E | Ich wohne bei ___ Eltern. | meinen / meine / meiner | *Bei* va con dativo: en plural, *meinen*.
 E | Nach ___ Arbeit gehe ich einkaufen. | der / die / dem | *Nach* va con dativo: *die Arbeit* → *der Arbeit*.
-H | Ich zahle mit ___ Karte. | der | *Mit* + dativo: *die Karte* → *der Karte*.
+H | Ich zahle mit ___ Karte. (la) | der | *Mit* + dativo: *die Karte* → *der Karte*.
 H | Sie spricht mit ___ Kollegen. (un, uno solo) | einem | *Mit* + dativo: *einem*. Y *Kollege* suma su *-n*.
 X | Er kommt aus {das=dem} Haus. | *Aus* pide dativo: *dem Haus*.
 T | Vivo con mi hermano. | Ich wohne mit meinem Bruder zusammen. ~ Ich wohne mit meinem Bruder. ~ Ich wohne bei meinem Bruder. | *Mit* y *bei* van con dativo: *meinem*.
@@ -31,7 +31,7 @@ E | Ich komme gerade ___ Arbeit. | von der / aus der / von die | Del trabajo, co
 # 5
 E | Ich wohne ___ zwei Jahren hier. | seit / vor / für | Sigue pasando: *seit*, con el verbo en presente.
 E | ___ zwei Jahren habe ich ein Konto eröffnet. | Vor / Seit / Ab | Pasó una vez y terminó: *vor*.
-X | Seit einem Jahr {habe=lerne} ich Deutsch {gelernt}. | Todavía lo estás aprendiendo: va en presente.
+X | Seit einem Jahr {habe ich Deutsch gelernt=lerne ich Deutsch}. | Todavía lo estás aprendiendo: va en presente.
 T | Trabajo acá desde hace tres meses. | Ich arbeite seit drei Monaten hier. ~ Seit drei Monaten arbeite ich hier. | *Seit* + dativo plural, *drei Monaten*, y el verbo en presente.
 # 6
 E | Bitte ___ Sie das Formular aus. | füllen / schreiben / machen | *Ausfüllen* es llenar un formulario.

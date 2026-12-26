@@ -40,7 +40,7 @@ Q | Describilo con la forma en -d. | (una mujer que está sentada) Im Vordergrun
 Q | Describilo con la forma en -d. | (un perro que duerme) Im Hintergrund sieht man … | Im Hintergrund sieht man einen schlafenden Hund. | *Der Hund* es lo que se ve: *einen schlafenden*.
 # 8
 E | Ist hier noch ___ frei? (para sentarse) | ein Platz / ein Ort / eine Stelle | Un asiento o un lugarcito: *der Platz*.
-E | Wir suchen einen ruhigen ___ am Meer. | Ort / Platz / Raum | Un pueblo, un lugar del mapa: *der Ort*.
+E | Wir suchen einen ruhigen ___ am Meer. (un pueblo) | Ort / Platz / Raum | Un pueblo, un lugar del mapa: *der Ort*.
 E | An dieser ___ tut es weh. | Stelle / Ort / Platz | Un punto que se señala: *die Stelle*.
 D | Der lachende Mann ist mein Nachbar. | *Lachende*: se oye la *-nd-* en el medio.
 D | Die gestohlenen Bilder sind wieder da. | *Gestohlenen*: ya los habían robado, y son varios.

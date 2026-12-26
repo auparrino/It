@@ -1,6 +1,6 @@
 # 0
 E | Die Preise steigen. ___ zeigt eine neue Studie. | Dies / Dieser / Diese | Retoma toda la idea de antes: *dies*.
-E | Viele Firmen sind weggezogen. ___ ist die Region ärmer geworden. | Dadurch / Damals / Dafür | «Por eso, a causa de eso»: *dadurch*.
+E | Viele Firmen sind weggezogen. ___ ist die Region ärmer geworden. (por eso) | Dadurch / Damals / Dafür | «Por eso, a causa de eso»: *dadurch*.
 P | ¿A qué se refiere «dies»? | Er kam zu spät. Dies ärgerte den Chef. | a que llegó tarde / al jefe / a él | *Dies* retoma la oración entera.
 # 1
 Q | Retomá la primera con «Ersterer», «Erstere» o «Ersteres». | Ich trinke Kaffee und Milch. ___ macht mich nervös. (el café) | Ersterer | *Der Kaffee* es masculino: *Ersterer*.
@@ -19,11 +19,11 @@ Q | Sumá la idea con «Darüber hinaus». | Die Methode ist billig. | Darüber 
 E | ___ wird das Problem beschrieben, dann folgt die Lösung. | Zunächst / Schließlich / Demnach | Lo primero de todo: *zunächst*.
 E | Die Zahlen sind eindeutig. ___ muss man handeln. | Demnach / Hingegen / Zunächst | Sacás la conclusión: *demnach*.
 E | In Spanien isst man spät. ___ isst man hier schon um sechs. | Im Gegensatz dazu / Darüber hinaus / Demnach | Contrastás: *im Gegensatz dazu*.
-P | ¿Cuál está bien escrita? | (además, el libro es muy largo) | Außerdem ist das Buch zu lang. / Außerdem, ist das Buch zu lang. / Außerdem das Buch ist zu lang. | Después de *außerdem* va el verbo, y sin coma, aunque en castellano la pongamos.
+P | ¿Cuál está bien escrita? | (además, el libro es demasiado largo) | Außerdem ist das Buch zu lang. / Außerdem, ist das Buch zu lang. / Außerdem das Buch ist zu lang. | Después de *außerdem* va el verbo, y sin coma, aunque en castellano la pongamos.
 # 4
 E | Ich bleibe zu Hause, ich bin ___ krank. | nämlich / denn / weil | «Es que»: *nämlich*, adentro de la frase. *Weil* cambiaría el orden.
 Q | Da la razón con «nämlich». | Er kommt nicht. Er hat Fieber. | Er kommt nicht. Er hat nämlich Fieber. ~ Er kommt nicht, er hat nämlich Fieber. | *Nämlich* va detrás del verbo, nunca al principio.
-E | Ich rufe dich an, ___ heute Abend. | und zwar / nämlich / denn | Agregás un detalle: *und zwar*.
+E | Ich rufe dich an, ___ heute Abend. | und zwar / denn / sondern | Agregás un detalle: *und zwar*.
 P | ¿Qué quiere decir *d. h.*? | d. h. | es decir / por ejemplo / entre otros | Es *das heißt*, «eso quiere decir».
 X | {Nämlich er ist=Er ist nämlich} krank. | *Nämlich* no puede abrir la frase.
 # 5
@@ -39,7 +39,7 @@ P | ¿Cuál NO va en un resumen? | (un resumen cuenta lo que dice el texto) | Ic
 E | Der Autor ___, die Regierung habe versagt. (sin probarlo) | behauptet / beweist / räumt ein | *Behaupten* deja claro que él no lo probó.
 E | Sie ___ ein, dass die Daten nicht reichen. (admite) | räumt / gibt / nimmt | «Admitir» en un texto: *einräumen*, que se parte.
 Q | Contá lo que dice, como en un resumen. | Die Autorin schreibt: «Die Lage ist ernst.» | Die Autorin schreibt, die Lage sei ernst. ~ Die Autorin schreibt, dass die Lage ernst sei. ~ Die Autorin schreibt, dass die Lage ernst ist. | *Sei* deja claro que lo dice ella.
-H | ___ der Studie schlafen Jugendliche zu wenig. (según) | Laut | *Laut* abre la frase y el verbo le sigue.
+H | ___ der Studie schlafen Jugendliche zu wenig. (según) | Laut ~ Nach ~ Gemäß | *Laut* abre la frase y el verbo le sigue.
 D | Er kam zu spät, was mich ärgerte. | *Was*, detrás de la coma: «lo cual».
 D | Ich bleibe hier, ich bin nämlich müde. | *Nämlich*, en el medio: «es que».
 # 0

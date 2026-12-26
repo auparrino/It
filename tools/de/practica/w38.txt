@@ -16,12 +16,12 @@ E | die Entdeckung des Penicillins ___ Fleming | durch / von dem / bei | Quién 
 X | die Herstellung {das Produkt=des Produkts} | Detrás de un nombre de acción, la cosa va en genitivo.
 T | la causa del problema (la causa: die Ursache) | die Ursache des Problems | *Des Problems*: «del», con la *-s* al final.
 # 3
-Q | Pasalo a un nombre, con el «cómo» de adjetivo. | Die Preise steigen schnell. | der schnelle Anstieg der Preise | *Schnell* pasa a *schnelle*: ahora describe una cosa.
+Q | Pasalo a un nombre, con el «cómo» de adjetivo. | Die Preise steigen schnell. (der Anstieg) | der schnelle Anstieg der Preise | *Schnell* pasa a *schnelle*: ahora describe una cosa.
 Q | Pasalo a un nombre, con el «cómo» de adjetivo. | Die Technik entwickelt sich rasant. (rasant: rapidísimo) | die rasante Entwicklung der Technik | El *sich* desaparece: *die rasante Entwicklung*.
 E | die Teilnahme ___ Kurs | am / im / zum | *Teilnehmen an* conserva su *an*: *an dem* → *am*.
 X | der {starker=starke} Rückgang der Preise | Detrás de *der*, *-e*.
 # 4
-Q | Cambiá «nachdem» por «nach». | nachdem man die Daten ausgewertet hat → nach … | nach der Auswertung der Daten | *Nach* + dativo, *der Auswertung*, y los datos en genitivo.
+Q | Cambiá «nachdem» por «nach». | nachdem man die Daten ausgewertet hat → nach … | nach der Auswertung der Daten ~ nach Auswertung der Daten | *Nach* + dativo, *der Auswertung*, y los datos en genitivo.
 Q | Cambiá «bevor» por «vor». | bevor der Versuch beginnt → vor … | vor dem Beginn des Versuchs ~ vor Beginn des Versuchs | *Beginnt* → *der Beginn*, en dativo con *vor*.
 Q | Volvé al verbo, con «während». | während der Messung → während man die Temperatur … (messen) | während man die Temperatur misst | *Während* también abre una frase, y *misst* va al final.
 E | ___ der Untersuchung wurde das Ergebnis veröffentlicht. | Nach / Nachdem / Danach | Sigue un sustantivo: *nach*. *Nachdem* pide una frase con verbo.
@@ -44,7 +44,7 @@ D | Der Anstieg der Preise hat viele Ursachen. | *Der Preise* es «de los precio
 Q | Pasalo a un nombre con «de». | Man produziert Autos. | die Produktion von Autos | Sin artículo no se vería el «de»: por eso va *von*.
 E | der Verbrauch ___ Strom | von / des / der | *Strom* va sin artículo: *von*.
 # 4
-Q | Cambiá «wenn» por «bei». | wenn man das Gerät benutzt → bei … (die Benutzung) | bei der Benutzung des Geräts ~ bei der Benutzung des Gerätes | «Al usar el aparato»: *bei der*, y el aparato en genitivo.
+Q | Cambiá «wenn» por «bei». | wenn man das Gerät benutzt → bei … (die Benutzung) | bei der Benutzung des Geräts ~ bei der Benutzung des Gerätes ~ bei Benutzung des Geräts | «Al usar el aparato»: *bei der*, y el aparato en genitivo.
 Q | Volvé al verbo, con «seit». | seit der Gründung der Firma → seit die Firma … (gründen) | seit die Firma gegründet wurde ~ seit die Firma gegründet worden ist | Nadie dice quién: pasiva, con *wurde* al final.
 E | ___ der Messung darf niemand den Raum betreten. | Während / Als / Wenn | *Während* sirve para las dos cosas, y acá sigue un sustantivo.
 # 5

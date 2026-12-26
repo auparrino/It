@@ -22,7 +22,7 @@ T | Espero hasta que llegues. | Ich warte, bis du kommst. ~ Ich warte, bis du an
 X | Seitdem ich hier wohne, {ich kenne=kenne ich} alle Nachbarn. | Después de la coma va el verbo, y después *ich*.
 # 0
 H | Als wir ankamen, ___ der Film schon angefangen. | hatte | Había empezado antes de que llegáramos: *hatte* + participio.
-H | Sie war traurig, weil ihr Freund nicht gekommen ___. | war | *Kommen* va con *sein*: «no había venido» es *nicht gekommen war*.
+H | Sie war traurig, weil ihr Freund nicht gekommen ___. (no había venido) | war | *Kommen* va con *sein*: «no había venido» es *nicht gekommen war*.
 # 3
 U | bevor | Ich rufe dich an. Ich fahre los. | Ich rufe dich an, bevor ich losfahre. | *Losfahre* se junta y cierra.
 # 6

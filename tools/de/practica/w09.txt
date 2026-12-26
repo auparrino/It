@@ -6,7 +6,7 @@ E | ___ Sie bitte Platz! | Nehmen / Nimm / Nehmt | *Platz nehmen* es tomar asien
 # 1
 Q | Pedíselo a un amigo. | (schnell kommen) | Komm schnell! ~ Komm bitte schnell! | Con *du* se va la *-st* y también el *du*: *komm*.
 Q | Pedíselo a un amigo. | (den Bus nehmen) | Nimm den Bus! | *Du nimmst* → *nimm*: la vocal cambiada queda.
-Q | Pedíselo a un amigo. | (langsam fahren) | Fahr langsam! | *Du fährst*, pero *fahr*: para pedir, los puntitos se van.
+Q | Pedíselo a un amigo. | (langsam fahren) | Fahr langsam! ~ Fahre langsam! ~ Fahr bitte langsam! | *Du fährst*, pero *fahr*: para pedir, los puntitos se van.
 E | ___ bitte lauter! (a un amigo: hablar) | Sprich / Sprech / Sprichst | *Du sprichst* sin la *-st*: *sprich*.
 E | ___ keine Angst! (a un amigo: tener) | Hab / Hast / Habt | *Haben* da *hab*: «no tengas miedo».
 X | {Lest=Lies} das Buch, Paul! | Paul es uno: *lies*. *Lest* es para varios.
@@ -17,7 +17,7 @@ Q | Pedíselo a tus amigos. | (hier warten) | Wartet hier! ~ Wartet bitte hier! 
 Q | Pedíselo a tus amigos. | (mitkommen) | Kommt mit! ~ Kommt bitte mit! | El verbo se parte también al pedir: *kommt … mit*.
 Q | Pedíselo a un amigo. | (das Fenster aufmachen) | Mach das Fenster auf! ~ Mach bitte das Fenster auf! | *Auf* al final, como siempre.
 E | Paul und Lena, ___ bitte leise! | seid / sei / sind | A dos: *seid*. A uno solo, *sei*.
-X | {Rufe=Ruf} mich {an}! | Con *du*, lo común es sin *-e*: *ruf mich an*.
+X | {Rufst=Ruf} mich an! | Para pedir, *du rufst* pierde la *-st*: *ruf mich an*.
 D | Hol mich bitte um sechs ab! | *Ab* al final: *abholen*, pasar a buscar.
 # 3
 E | Ich fahre mit ___ Bus. | dem / den / der | *Mit* cambia *der Bus* a *dem Bus*.
@@ -49,7 +49,7 @@ D | Gehen Sie hier links und dann geradeaus. | *Links* y *geradeaus*: lo que hay
 T | ¡Vení acá! (a un amigo; acá: her) | Komm her! ~ Komm hierher! | *Du kommst* pierde la *-st*, y no se dice *du*.
 Q | Pedíselo a un amigo. | (leise sein) | Sei leise! ~ Sei bitte leise! | *Sein* tiene su propia forma: *sei*.
 # 0
-T | ¡Doble a la derecha, por favor! (usted) | Gehen Sie bitte rechts! ~ Gehen Sie bitte nach rechts! ~ Biegen Sie bitte rechts ab! ~ Fahren Sie bitte rechts! | El verbo adelante, *Sie*, y recién después *bitte*.
+T | ¡Doble a la derecha, por favor! (usted) | Gehen Sie bitte rechts! ~ Gehen Sie bitte nach rechts! ~ Biegen Sie bitte rechts ab! ~ Fahren Sie bitte rechts! ~ Gehen Sie rechts, bitte! ~ Gehen Sie nach rechts, bitte! ~ Biegen Sie rechts ab, bitte! ~ Bitte biegen Sie rechts ab! | El verbo adelante, *Sie*, y recién después *bitte*.
 # 3
 Q | Decí en qué vas. | (la bici: das Fahrrad) Ich fahre … | Ich fahre mit dem Fahrrad. | *Mit* cambia *das* a *dem*.
 # 5

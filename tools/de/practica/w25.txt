@@ -5,7 +5,7 @@ Q | Imaginalo: empezá con «Wenn». | Wir haben keinen Garten. Wir haben keinen
 O | (Si pudiera volar…) | Wenn ich fliegen könnte, … / Wenn ich könnte fliegen, … / Wenn ich fliegen kann, … | *Könnte*, con diéresis, porque lo imaginás, y al final.
 O | (Si tuviera más tiempo, leería más.) | Wenn ich mehr Zeit hätte, würde ich mehr lesen. / Wenn ich mehr Zeit hätte, ich würde mehr lesen. / Wenn ich mehr Zeit würde haben, ich lese mehr. | *Hätte* cierra y *würde* abre. *Haben* tiene su propia forma, no necesita *würde*.
 E | Wenn ich du ___, würde ich den Arzt anrufen. | wäre / bin / würde | «Si yo fuera vos»: *wäre*, de *sein*.
-E | Wenn das Wetter besser ___, könnten wir grillen. | wäre / ist / hätte | Hoy no está lindo: *wäre*. Con *ist* sería una posibilidad de verdad.
+E | Es regnet. Wenn das Wetter jetzt besser ___, könnten wir grillen. | wäre / ist / hätte | Hoy no está lindo: *wäre*. Con *ist* sería una posibilidad de verdad.
 E | Was ___ du machen, wenn du viel Geld hättest? | würdest / wirst / hättest | Una pregunta sobre algo imaginado: *würdest* + *machen*.
 X | Wenn ich reich wäre, {ich würde=würde ich} nicht arbeiten. | La parte de *wenn* cuenta como lo primero, y el verbo va segundo.
 X | Wenn ich mehr Zeit {habe=hätte}, würde ich Gitarre lernen. | Más tiempo no tenés: *hätte*. Con *würde* en la otra parte, las dos son imaginadas.
@@ -36,7 +36,7 @@ E | Meine Schwester ___ nie allein reisen. (no lo haría) | würde / wird / wurd
 X | Ich würde gern {fahre=fahren} nach Spanien. | Con *würde*, el otro verbo queda en infinitivo.
 # 1
 H | Wir ___ jetzt gern in Italien. (sein) | wären | «Estaríamos»: *sein* tiene su propia forma, *wären*.
-H | Ich ___ gern mehr Freizeit. (haben) | hätte | «Quisiera tener»: *hätte gern*. Casi nadie dice *würde haben*.
+H | Ich ___ gern mehr Freizeit. (haben) | hätte | «Quisiera tener»: *hätte gern*. Es más común que *würde … haben*.
 # 2
 E | Das ___ stimmen, aber ich bin nicht sicher. (podría) | könnte / konnte / kann | «Podría ser»: *könnte*. La diéresis lo separa de *konnte*, «podía».
 H | Eigentlich ___ ich jetzt arbeiten. (tendría que) | müsste | «Tendría que», y no lo estás haciendo: *müsste*, con diéresis.

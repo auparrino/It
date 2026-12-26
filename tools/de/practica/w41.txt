@@ -15,7 +15,7 @@ Q | Uní las dos ideas con «anstatt … zu». | Er arbeitet nicht. Er spielt. (
 E | Die Firma erhöhte die Preise, ___ die Kunden zu informieren. | ohne / ohne dass / um | La misma empresa no informó: *ohne … zu*.
 E | Die Preise stiegen, ___ es jemand merkte. | ohne dass / ohne / ohne zu | Otro no se dio cuenta: *ohne dass*.
 X | Er ging, ohne {dass zu sagen etwas=etwas zu sagen}. | *Ohne*, la cosa y *zu* + infinitivo al final.
-T | Se fue sin que nadie lo viera. | Er ging, ohne dass ihn jemand sah. ~ Er ging, ohne dass jemand ihn sah. ~ Er ging weg, ohne dass ihn jemand sah. ~ Er ging weg, ohne dass jemand ihn sah. ~ Er ist gegangen, ohne dass ihn jemand gesehen hat. | *Ohne* ya niega: «nadie» pasa a *jemand*.
+T | Se fue sin que nadie lo viera. | Er ging, ohne dass ihn jemand sah. ~ Er ging, ohne dass jemand ihn sah. ~ Er ging weg, ohne dass ihn jemand sah. ~ Er ging weg, ohne dass jemand ihn sah. ~ Er ist gegangen, ohne dass ihn jemand gesehen hat. ~ Er ist gegangen, ohne dass jemand ihn gesehen hat. | *Ohne* ya niega: «nadie» pasa a *jemand*.
 T | Se fue sin pagar. | Er ging, ohne zu bezahlen. ~ Sie ging, ohne zu bezahlen. ~ Er ist gegangen, ohne zu bezahlen. ~ Sie ist gegangen, ohne zu bezahlen. ~ Er ging, ohne zu zahlen. ~ Sie ging, ohne zu zahlen. | Una sola persona: *ohne zu* + infinitivo.
 # 0
 H | infolge des ___ Wettbewerbs (stark) | starken | Detrás de *des*, *-en*.
@@ -32,4 +32,4 @@ Q | Uní las dos ideas con «ohne dass». | Sie ging. Niemand merkte es. | Sie g
 Q | Uní las dos ideas con «anstatt dass». | Die Chefs sparen nicht. Die Angestellten müssen sparen. (empezá por «Die Angestellten») | Die Angestellten müssen sparen, anstatt dass die Chefs sparen. ~ Die Angestellten müssen sparen, statt dass die Chefs sparen. | Son dos distintos: *anstatt dass*, con el verbo al final.
 E | Er kam herein, ohne ___ grüßen. | zu / dass / nicht zu | El mismo entra y no saluda: *ohne zu*. *Nicht* sobra.
 # 1
-Q | Pasalo a la charla, con «weil». | Infolge des Unfalls ist die Straße gesperrt. | Die Straße ist gesperrt, weil es einen Unfall gab. ~ Die Straße ist gesperrt, weil es einen Unfall gegeben hat. ~ Weil es einen Unfall gab, ist die Straße gesperrt. | Hace falta un verbo: *es gab einen Unfall*, y *gab* se va al final.
+Q | Pasalo a la charla, con «weil». | Infolge des Unfalls ist die Straße gesperrt. (con es gibt) | Die Straße ist gesperrt, weil es einen Unfall gab. ~ Die Straße ist gesperrt, weil es einen Unfall gegeben hat. ~ Weil es einen Unfall gab, ist die Straße gesperrt. | Hace falta un verbo: *es gab einen Unfall*, y *gab* se va al final.

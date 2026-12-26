@@ -26,6 +26,8 @@ import re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LENGUA = {"de": "alemán", "el": "griego", "pt": "portugués"}
+# lo que se escribe de dos maneras y vale igual
+GEMELAS = {"de": [("zu Hause", "zuhause"), ("nach Hause", "nachhause"), ("gern", "gerne")]}
 CAMPOS = {"T": 3, "U": 4, ">": 4, "H": 3, "E": 3, "O": 3, "X": 2, "D": 2, "Q": 4, "P": 4}
 
 
@@ -81,8 +83,8 @@ def leer(lang, week, lesson, ya=()):
                       prompt=c[0] if t == "P" else "Elegí lo que va." if t == "E" else "Elegí cómo se dice.")
         elif t == "X":
             m = re.search(r"\{([^=}]*)=([^}]*)\}", c[0])
-            if not m:
-                raise SystemExit("%s: falta {mal=bien}" % donde)
+            if not m or c[0].count("{") != 1:
+                raise SystemExit("%s: va un solo {mal=bien}" % donde)
             mal, bien = m.group(1), m.group(2)
             stem = c[0].replace(m.group(0), mal)
             ans = re.sub(r"\s+", " ", c[0].replace(m.group(0), bien)).replace(" .", ".").replace(" ,", ",").strip()
@@ -90,6 +92,9 @@ def leer(lang, week, lesson, ya=()):
                       stem=stem, answer=ans, accept=[ans], bad=mal, good=bien or None, cat="orden" if sorted(mal.split()) == sorted(bien.split()) else "gramatica")
         elif t == "D":
             it.update(type="dictation", prompt="Dictado: escuchá y escribí lo que oís.", stem=c[0], answer=c[0], accept=[c[0]])
+        if "accept" in it and t != "X":
+            for una, otra in GEMELAS.get(lang, []):
+                it["accept"] = it["accept"] + [y for y in (re.sub(r"\b%s\b" % una, otra, a) for a in it["accept"]) if y not in it["accept"]]
         firma = (it["type"], it["stem"], it["answer"])
         if firma in vistos:
             print("  ya estaba: %s: %s" % (donde, linea[:80]))

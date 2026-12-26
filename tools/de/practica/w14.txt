@@ -1,5 +1,5 @@
 # 0
-E | Die Katze springt auf ___ Tisch. (springen: saltar) | den / dem / der | Salta hacia arriba de la mesa: hay destino, acusativo.
+E | Die Katze springt vom Stuhl auf ___ Tisch. (springen: saltar) | den / dem / der | Salta hacia arriba de la mesa: hay destino, acusativo.
 E | Die Katze sitzt auf ___ Tisch. | dem / den / der | Ya está ahí: dativo.
 P | ¿Adónde van? | Wir laufen im Park. | a ningún lado: corren ahí adentro / al parque / salen del parque | *Im* es dativo: el parque es donde corren, no adonde van.
 Q | Contá que va hacia ahí. | Das Kind ist in der Küche. → Das Kind läuft … | Das Kind läuft in die Küche. | Ahora hay destino: *der* vuelve a *die*.
@@ -18,9 +18,9 @@ E | Im Sommer fahren wir ___ Meer. | ans / am / im | Al borde del mar y con dest
 E | Das Hotel liegt direkt ___ Meer. | am / ans / ins | Está ahí: *an dem* → *am*.
 X | Wir gehen heute {im=ins} Kino. | Vas al cine, hay destino: *ins*.
 # 3
-E | Ich ___ die Flasche auf den Tisch. | stelle / stehe / lege | La estás poniendo, y queda parada: *stellen*.
+E | Ich ___ die Flasche auf den Tisch. (queda parada) | stelle / stehe / lege | La estás poniendo, y queda parada: *stellen*.
 E | Das Buch ___ auf dem Tisch. | liegt / legt / stellt | Ya está, acostado: *liegen*.
-E | Er ___ das Kind auf den Stuhl. | setzt / sitzt / stellt | Sentar a alguien es *setzen*. *Sitzen* es estar sentado.
+E | Er ___ das Kind auf den Stuhl. (queda sentado) | setzt / sitzt / stellt | Sentar a alguien es *setzen*. *Sitzen* es estar sentado.
 Q | Decí dónde quedó. | Ich lege das Handy auf den Tisch. → Das Handy … | Das Handy liegt auf dem Tisch. | *Legen* pasa a *liegen*, y *den* a *dem*: cambian los dos.
 Q | Decí dónde quedó. | Ich stelle die Flasche in den Schrank. → Die Flasche … | Die Flasche steht im Schrank. ~ Die Flasche steht in dem Schrank. | *Stellen* pasa a *stehen*, y *in den* a *im*.
 T | Pongo la lámpara al lado de la cama. (al lado de: neben) | Ich stelle die Lampe neben das Bett. | La ponés parada, *stelle*, y va hacia ahí: *das Bett*.

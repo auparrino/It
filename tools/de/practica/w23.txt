@@ -33,7 +33,7 @@ Q | Decilo en futuro, con «werden». | Morgen regnet es. | Morgen wird es regne
 Q | Decilo en futuro, con «werden». | Ich rufe dich nie wieder an. | Ich werde dich nie wieder anrufen. | *Werde* segundo, y *anrufen* entero al final.
 O | (Creo que va a venir.) | Ich glaube, dass er kommen wird. / Ich glaube, dass er wird kommen. / Ich glaube, dass wird er kommen. | *Dass* manda *wird* al final, detrás de *kommen*.
 # 0
-E | Sie will Ärztin ___. | werden / sein / bleiben | «Quiere ser médica» cuando sea grande: llegar a ser es *werden*.
+E | Sie will Ärztin ___. (cuando sea grande) | werden / sein / bleiben | «Quiere ser médica» cuando sea grande: llegar a ser es *werden*.
 H | Im Winter ___ es früh dunkel. | wird | «Se hace de noche»: algo que cambia es *werden*, acá *wird*.
 # 0
 Q | Unilo con «als». | Ich war klein. Ich wohnte in Rosario. (empezá por «Als») | Als ich klein war, wohnte ich in Rosario. | *War, wohnte*: verbo, coma, verbo.

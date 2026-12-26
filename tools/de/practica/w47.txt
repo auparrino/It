@@ -19,10 +19,10 @@ Q | Negá toda la oración. | Ich habe das Buch gelesen. | Ich habe das Buch nic
 Q | Negá toda la oración. | Ich kenne den Mann. | Ich kenne den Mann nicht. | No hay nada pegado al verbo: *nicht* va último.
 Q | Negá toda la oración. | Wir fahren nach Berlin. | Wir fahren nicht nach Berlin. | *Nicht* va delante del lugar adonde vas.
 Q | Negá toda la oración. | Das ist wichtig. | Das ist nicht wichtig. | *Nicht* va delante de lo que se dice de la cosa.
-X | Ich habe ihn {nicht gestern gesehen=gestern nicht gesehen}. | *Nicht* va detrás del tiempo y delante de *gesehen*.
+X | Ich habe ihn gestern {gesehen nicht=nicht gesehen}. | *Nicht* va detrás del tiempo y delante de *gesehen*.
 # 4
 Q | Corregilo con «nicht …, sondern». | Ich fahre am Montag. (no: el martes) | Ich fahre nicht am Montag, sondern am Dienstag. | *Nicht* va justo delante de lo que está mal.
-Q | Corregilo con «nicht …, sondern». | Er hat das Auto genommen. (no: la bici, das Fahrrad) | Er hat nicht das Auto genommen, sondern das Fahrrad. | *Nicht das Auto*: negás solo el auto.
+Q | Corregilo con «nicht …, sondern». | Er hat das Auto genommen. (no: la bici, das Fahrrad) | Er hat nicht das Auto genommen, sondern das Fahrrad. ~ Er hat nicht das Auto, sondern das Fahrrad genommen. | *Nicht das Auto*: negás solo el auto.
 E | Nicht ich habe das gesagt, ___ mein Bruder. | sondern / aber / und | Corregís lo que negaste: *sondern*.
 P | ¿Qué se niega? | Ich habe nicht dich gemeint. | la persona: era otra / la acción: no dije nada / el momento: fue otro día | *Nicht* está pegado a *dich*: eras otro.
 # 5

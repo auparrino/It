@@ -1,6 +1,6 @@
 # 0
 U | weil | Ich bleibe im Bett. Ich habe Fieber. | Ich bleibe im Bett, weil ich Fieber habe. | *Habe* estaba segundo; con *weil* se va al final: *weil ich Fieber **habe***.
-U | weil | Wir gehen in den Park. Die Sonne scheint. | Wir gehen in den Park, weil die Sonne scheint. | En una frase de dos palabras no se nota el cambio, pero la coma y el orden son los mismos.
+U | weil | Wir gehen in den Park. Die Sonne scheint. | Wir gehen in den Park, weil die Sonne scheint. | En una frase tan corta no se nota el cambio, pero la coma y el orden son los mismos.
 U | weil | Er kauft einen Mantel. Der Winter in Berlin ist kalt. | Er kauft einen Mantel, weil der Winter in Berlin kalt ist. | Todo lo demás queda en su orden; solo *ist* salta al final: *kalt **ist***.
 O | (…porque la película es larga.) | …, weil der Film lang ist. / …, weil der Film ist lang. / …, weil ist der Film lang. | *Weil* pide el verbo al final: primero *lang*, después *ist*.
 X | Ich nehme den Bus, weil mein Fahrrad {ist kaputt=kaputt ist}. | *Weil* manda *ist* al final. «Porque mi bici está rota» en alemán termina en el verbo.
@@ -33,17 +33,17 @@ H | Ich denke, ___ das Essen fertig ist. | dass | «Pienso **que**»: *dass*, co
 H | Er weiß, ___ das nicht stimmt. | dass | «Sabe que eso no es cierto»: primero *dass* («que») y enseguida *das* («eso»).
 X | Ich glaube, dass du {hast recht=recht hast}. | *Recht haben* es una sola cosa, y el verbo cierra: *dass du recht **hast***.
 X | Ich hoffe, {das=dass} du heute Zeit hast. | «Espero **que**» une dos frases: *dass*. *Das* sería «el» o «eso».
-T | Pienso que Berlín es muy interesante. | Ich denke, dass Berlin sehr interessant ist. ~ Ich finde, dass Berlin sehr interessant ist. ~ Ich denke, Berlin ist sehr interessant. ~ Ich finde, Berlin ist sehr interessant. | *Ist* al final, por *dass*. Sin *dass* también vale, y ahí queda en su lugar.
-T | Espero que vengas mañana. | Ich hoffe, dass du morgen kommst. | «Vengas» no tiene forma propia en alemán: va el presente de siempre, *kommst*, al final.
-T | Creo que Paul tiene que trabajar hoy. | Ich glaube, dass Paul heute arbeiten muss. ~ Ich denke, dass Paul heute arbeiten muss. | Dos verbos al final, y el último es *muss*.
+T | Pienso que Berlín es muy interesante. | Ich denke, dass Berlin sehr interessant ist. ~ Ich finde, dass Berlin sehr interessant ist. ~ Ich denke, Berlin ist sehr interessant. ~ Ich finde, Berlin ist sehr interessant. ~ Ich glaube, dass Berlin sehr interessant ist. | *Ist* al final, por *dass*. Sin *dass* también vale, y ahí queda en su lugar.
+T | Espero que vengas mañana. | Ich hoffe, dass du morgen kommst. ~ Ich hoffe, du kommst morgen. | «Vengas» no tiene forma propia en alemán: va el presente de siempre, *kommst*, al final.
+T | Creo que Paul tiene que trabajar hoy. | Ich glaube, dass Paul heute arbeiten muss. ~ Ich denke, dass Paul heute arbeiten muss. ~ Ich glaube, Paul muss heute arbeiten. | Dos verbos al final, y el último es *muss*.
 D | Ich denke, dass wir morgen ankommen. | Se oye *ankommen* entero y al final: es *kommen … an*, juntado por *dass*.
 # 10
 P | ¿Con qué frase empieza? | (No creo que llueva.) ___, dass es regnet. | Ich glaube nicht / Ich glaube / Nicht glaube ich | La negación va con el creer, como acá: «**no creo** que».
-P | ¿Con qué frase empieza? | (Es posible que él esté enfermo.) ___, dass er krank ist. | Es ist möglich / Ist möglich / Möglich ist | «Es posible» necesita su *es*: ***es** ist möglich, dass…*.
+P | ¿Con qué frase empieza? | (Es posible que él esté enfermo.) ___, dass er krank ist. | Es ist möglich / Ist möglich / Es möglich ist | «Es posible» necesita su *es*: ***es** ist möglich, dass…*.
 P | ¿Con qué frase empieza? | (Me gusta que siempre seas puntual.) ___, dass du immer pünktlich bist. | Mir gefällt / Ich gefalle / Ich gefällt mir | A mí me gusta: *mir gefällt*. Lo que gusta es toda la frase de *dass*.
 Q | Empezá con «Es ist schade». | Du kannst nicht mitkommen. | Es ist schade, dass du nicht mitkommen kannst. | *Kannst* se va al final, detrás de *mitkommen*.
 Q | Empezá con «Es ist wichtig». | Wir sind pünktlich. | Es ist wichtig, dass wir pünktlich sind. | «Es importante que **seamos**»: en alemán, el presente común, *sind*, al final.
-Q | Empezá con «Paul sagt». Hablá de él: ich → er. | «Ich habe keinen Hunger.» | Paul sagt, dass er keinen Hunger hat. | Al contarlo, *ich habe* pasa a *er hat*, y *hat* cierra la frase.
+Q | Empezá con «Paul sagt». Hablá de él: ich → er. | «Ich habe keinen Hunger.» | Paul sagt, dass er keinen Hunger hat. ~ Paul sagt, er hat keinen Hunger. | Al contarlo, *ich habe* pasa a *er hat*, y *hat* cierra la frase.
 Q | Empezá con «Ich glaube nicht». | Das Museum ist heute offen. | Ich glaube nicht, dass das Museum heute offen ist. | *Nicht* queda con *glaube*. Después van *dass* y *das*, uno detrás del otro.
 Q | Empezá con «Es ist gut». | Du hast den Arzt angerufen. | Es ist gut, dass du den Arzt angerufen hast. | En el pasado cierra *hast*, detrás de *angerufen*.
 O | (Me parece bien que ella estudie alemán.) | Ich finde es gut, dass sie Deutsch lernt. / Ich finde gut, dass sie lernt Deutsch. / Ich finde es gut, dass sie lernt Deutsch. | «Lo encuentro bien»: ese *es* anuncia lo que viene, y *lernt* va al final.
@@ -51,7 +51,7 @@ X | {Ist schade=Es ist schade}, dass du morgen nicht kommst. | El castellano dic
 T | Es una lástima que no tengas tiempo. | Es ist schade, dass du keine Zeit hast. ~ Schade, dass du keine Zeit hast. | *Hast* al final. Hablando también se dice solo *Schade, dass…*.
 T | No creo que él tenga razón. | Ich glaube nicht, dass er recht hat. ~ Ich denke nicht, dass er recht hat. | *Ich glaube **nicht***, y el resto en presente común: *recht hat*.
 T | Es importante que duermas bien. | Es ist wichtig, dass du gut schläfst. | «Duermas» es el presente de *schlafen* con *du*, *schläfst*, y va al final.
-T | Ana dice que la comida está rica. | Ana sagt, dass das Essen gut schmeckt. ~ Ana sagt, dass das Essen gut ist. ~ Ana sagt, das Essen schmeckt gut. ~ Ana sagt, das Essen ist gut. | *Dass* y enseguida *das Essen*: suenan igual y son dos palabras distintas.
+T | Ana dice que la comida está rica. | Ana sagt, dass das Essen gut schmeckt. ~ Ana sagt, dass das Essen gut ist. ~ Ana sagt, das Essen schmeckt gut. ~ Ana sagt, das Essen ist gut. ~ Ana sagt, dass das Essen lecker ist. ~ Ana sagt, das Essen ist lecker. | *Dass* y enseguida *das Essen*: suenan igual y son dos palabras distintas.
 D | Es ist schade, dass du nicht da bist. | *Dass* y *da* suenan parecido: el primero une las frases y el segundo es «acá».
 # 4
 Q | Decilo sin «dass». | Ich finde, dass der Film zu lang ist. | Ich finde, der Film ist zu lang. | Sin *dass* no hay quien empuje el verbo: *ist* vuelve al segundo lugar.

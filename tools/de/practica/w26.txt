@@ -8,7 +8,7 @@ O | (¿Me podría decir cuánto dura el viaje?) | Könnten Sie mir sagen, wie la
 X | Ich möchte wissen, warum {ist der Zug ausgefallen=der Zug ausgefallen ist}. | Dejó de ser una pregunta directa: *ist* pasa al final.
 X | Weißt du, wann {fängt der Film an=der Film anfängt}? | *Anfängt* entero y al final.
 T | No sé cuándo viene el tren. | Ich weiß nicht, wann der Zug kommt. ~ Ich weiß nicht, wann der Zug ankommt. | «Cuándo» de pregunta es *wann*, y *kommt* va al final.
-T | ¿Me podría decir dónde está la estación? | Können Sie mir sagen, wo der Bahnhof ist? ~ Könnten Sie mir sagen, wo der Bahnhof ist? ~ Könnten Sie mir bitte sagen, wo der Bahnhof ist? | *Wo … ist*: el verbo cierra, y el signo de pregunta es de la frase entera.
+T | ¿Me podría decir dónde está la estación? | Können Sie mir sagen, wo der Bahnhof ist? ~ Könnten Sie mir sagen, wo der Bahnhof ist? ~ Könnten Sie mir bitte sagen, wo der Bahnhof ist? ~ Können Sie mir bitte sagen, wo der Bahnhof ist? | *Wo … ist*: el verbo cierra, y el signo de pregunta es de la frase entera.
 D | Ich weiß nicht, wann er zurückkommt. | *Zurückkommt* va todo junto al final.
 # 6
 Q | Preguntalo con cortesía, empezando con «Wissen Sie». | Fährt der Zug heute? | Wissen Sie, ob der Zug heute fährt? | Es de sí o no y no tiene palabra que pregunte: hace falta *ob*.
@@ -31,4 +31,4 @@ Q | Reclamá con cortesía: empezá con «Ich möchte mich beschweren, weil». |
 H | Am Ende ___ Straße ist ein Café. | der | «De la calle»: *die Straße* en genitivo es *der*.
 H | Der Anfang ___ Films war langweilig. | des | «De la película»: *der Film* → *des Films*, con -s.
 # 3
-Q | Cambiá «weil» por «wegen». | Wir bleiben zu Hause, weil es ein Gewitter gibt. | Wir bleiben wegen des Gewitters zu Hause. ~ Wir bleiben zu Hause wegen des Gewitters. ~ Wegen des Gewitters bleiben wir zu Hause. | *Wegen* va con un sustantivo, en genitivo: *des Gewitters*. *Weil* necesita un verbo.
+Q | Cambiá «weil» por «wegen». | Wir bleiben zu Hause, weil es ein Gewitter gibt. | Wir bleiben wegen des Gewitters zu Hause. ~ Wir bleiben zu Hause wegen des Gewitters. ~ Wegen des Gewitters bleiben wir zu Hause. ~ Wir bleiben wegen eines Gewitters zu Hause. ~ Wegen eines Gewitters bleiben wir zu Hause. | *Wegen* va con un sustantivo, en genitivo: *des Gewitters*. *Weil* necesita un verbo.

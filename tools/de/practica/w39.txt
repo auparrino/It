@@ -38,10 +38,10 @@ E | Wir machen einen ___ Kurs. (dura dos semanas) | zweiwöchigen / zweiwöchent
 # 7
 H | Wir haben den Zug gerade noch ___. (erreichen) | erreicht | *Er-*: lo lograste. *Erreichen* es llegar a alcanzarlo.
 H | Kolumbus ___ 1492 Amerika. (entdecken) | entdeckte | *Ent-* es «des-»: descubrir.
-T | La empresa desarrolla una app nueva. | Die Firma entwickelt eine neue App. | *Entwickeln*, «desenvolver»: desarrollar. No lleva *sich*, porque desarrolla otra cosa.
+T | La empresa desarrolla una app nueva. | Die Firma entwickelt eine neue App. ~ Das Unternehmen entwickelt eine neue App. | *Entwickeln*, «desenvolver»: desarrollar. No lleva *sich*, porque desarrolla otra cosa.
 # 8
 H | Ich habe den Text ins Deutsche ___. (übersetzen) | übersetzt | La fuerza cae atrás, *überSETzen*: no se separa y no lleva *ge-*.
-T | Esquivamos el embotellamiento. (umfahren; der Stau) | Wir haben den Stau umfahren. ~ Wir umfuhren den Stau. | Esquivar es *umFAHren*: la fuerza cae atrás, no se separa y no lleva *ge-*.
+T | Esquivamos el embotellamiento. (umfahren; der Stau) (ya pasó) | Wir haben den Stau umfahren. ~ Wir umfuhren den Stau. | Esquivar es *umFAHren*: la fuerza cae atrás, no se separa y no lleva *ge-*.
 # 9
 Q | Juntá las dos palabras, con «die». | die Wohnung + die Suche → ___ | die Wohnungssuche | Detrás de *-ung* va una *-s-* que las pega.
 Q | Juntá las dos palabras, con «der». | die Arbeit + der Platz → ___ | der Arbeitsplatz | *Arbeit* también pide la *-s-*: *Arbeitsplatz*.

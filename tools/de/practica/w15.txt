@@ -27,8 +27,8 @@ H | ___ Farbe gefällt dir? (qué) | Welche | *Die Farbe* → *welche*.
 X | {Diese=Dieser} Pullover ist sehr weich. | *Der Pullover* → *dieser*.
 T | ¿Qué camisa te gusta? | Welches Hemd gefällt dir? | *Das Hemd* → *welches*, y es la que hace: te gusta a vos, *dir*.
 # 4
-Q | Contestá sin repetir la prenda. | Welchen Rock nimmst du? – (rot) | Den roten. ~ Den roten Rock. ~ Ich nehme den roten. | Se va la palabra y queda lo demás igual: *den roten*.
-Q | Contestá sin repetir la prenda. | Welche Bluse gefällt dir? – (weiß) | Die weiße. ~ Mir gefällt die weiße. | *Die weiße*: la terminación no cambia por estar sola.
+Q | Contestá sin repetir la prenda. | Welchen Rock nimmst du? – (rot) | Den roten. ~ Den roten Rock. ~ Ich nehme den roten. ~ Ich nehme den roten Rock. | Se va la palabra y queda lo demás igual: *den roten*.
+Q | Contestá sin repetir la prenda. | Welche Bluse gefällt dir? – (weiß) | Die weiße. ~ Mir gefällt die weiße. ~ Die weiße gefällt mir. ~ Die weiße Bluse. ~ Die weiße Bluse gefällt mir. | *Die weiße*: la terminación no cambia por estar sola.
 E | Welche Schuhe nimmst du? – ___. | Die braunen / Die braune / Den braunen | *Die Schuhe* son varios: *die braunen*.
 # 5
 E | ___ Hemd ist aus Baumwolle. | Das / Der / Die | «La camisa» es *das Hemd*.

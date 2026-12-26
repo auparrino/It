@@ -22,7 +22,7 @@ Q | Completá con «am …-sten». | (kalt) Im Winter ist es ___. | am kälteste
 X | Welche Stadt ist {die schönsten=am schönsten}? | Después del verbo, sin nada detrás, va con *am*.
 # 4
 E | Pizza schmeckt mir ___ als Suppe. | besser / guter / mehr gut | *Gut* cambia entero: *besser*, como en inglés.
-E | Am ___ esse ich Pizza. | liebsten / besten / meisten | «Lo que más me gusta hacer»: *am liebsten*.
+E | Am ___ esse ich Pizza. (lo que más me gusta) | liebsten / besten / meisten | «Lo que más me gusta hacer»: *am liebsten*.
 E | Du hast ___ Zeit als ich. | mehr / vieler / besser | *Viel* → *mehr*.
 X | Das Haus ist {hocher=höher} als der Baum. | *Hoch* pierde la *c*: *höher*.
 T | Prefiero el invierno. (con mögen: ich mag) | Ich mag den Winter lieber. ~ Ich mag lieber den Winter. | *Lieber* es «más, de gusto». Y el invierno es lo que preferís: *den*.
@@ -47,6 +47,6 @@ P | *Der Apfel* es, en inglés, … | (la *pf* era una *p*) | apple / ample / of
 # 9
 P | ¿Qué quiere decir? | Ich bekomme ein Geschenk. | Recibo un regalo. / Me vuelvo un regalo. / Traigo un regalo. | *Bekommen* es recibir. No tiene nada que ver con *become*.
 P | ¿Qué quiere decir? | Es ist fast acht Uhr. | Son casi las ocho. / Son las ocho en punto. / Rápido, son las ocho. | *Fast* es «casi». «Rápido» es *schnell*.
-E | Der ___ kocht heute Suppe. | Koch / Chef / Chief | El cocinero es *der Koch*. *Der Chef* es el jefe.
+E | Der ___ kocht heute Suppe. (el cocinero) | Koch / Chef / Chief | El cocinero es *der Koch*. *Der Chef* es el jefe.
 D | Heute ist es wärmer als gestern. | *Wärmer*, con *ä*: *warm* cambia la vocal.
 D | Im Winter sind die Tage am kürzesten. | *Kurz* → *am kürzesten*, con *ü*.

@@ -1,10 +1,10 @@
 # 0
 E | Der Müll ___ jeden Montag abgeholt. | wird / ist / hat | Lo que se hace, una y otra vez: *wird* + participio.
-E | Die Flaschen ___ gewaschen. | werden / wird / sind | Las botellas son varias: *werden*.
+E | Die Flaschen ___ jeden Tag gewaschen. | werden / wird / sind | Las botellas son varias: *werden*.
 H | Hier ___ Papier gesammelt. | wird | *Papier* es uno: *wird*.
 X | Das Glas {ist=wird} jeden Tag gesammelt. | Se junta todos los días: es algo que se hace, *wird*.
 T | El vidrio se recicla. | Das Glas wird recycelt. ~ Glas wird recycelt. | «Se recicla» es *wird recycelt*. El *sich* no va.
-T | Me invitan seguido. (seguido: oft) | Ich werde oft eingeladen. | No importa quién: *ich werde … eingeladen*.
+T | Me invitan seguido. (seguido: oft) (con werden) | Ich werde oft eingeladen. | No importa quién: *ich werde … eingeladen*.
 # 1
 Q | Pasalo a la voz pasiva. | Man trennt den Abfall. | Der Abfall wird getrennt. | *Den* pasa a *der*: ahora manda él. Y *man* desaparece.
 Q | Pasalo a la voz pasiva. | Man baut hier einen Park. | Hier wird ein Park gebaut. ~ Ein Park wird hier gebaut. | *Einen Park* pasa a *ein Park*.
@@ -18,11 +18,11 @@ O | (…porque el aire se protege.) | …, weil die Luft geschützt wird. / …,
 X | Es ist wichtig, dass der Müll {wird getrennt=getrennt wird}. | Con *dass*, *wird* al final.
 # 3
 E | Die Schule ___ 1990 gebaut. | wurde / wird / war | Un año pasado: *wurde*.
-E | Viele Bäume ___ gepflanzt. (pasado) | wurden / wurde / waren | Son varios: *wurden*.
+E | Letztes Jahr ___ viele Bäume gepflanzt. (pasado) | wurden / wurde / waren | Son varios: *wurden*.
 Q | Pasalo al pasado. | Das Glas wird gesammelt. | Das Glas wurde gesammelt. | *Wird* → *wurde*. El participio no se mueve.
 Q | Pasalo al pasado. | Die Tiere werden gerettet. | Die Tiere wurden gerettet. | *Werden* → *wurden*.
 X | Das Haus {würde=wurde} 1950 gebaut. | *Wurde*, sin puntitos, es el pasado. *Würde* es «haría».
-T | La casa se construyó en 1920. | Das Haus wurde 1920 gebaut. ~ Das Haus ist 1920 gebaut worden. | El año va sin *in*: *wurde 1920 gebaut*.
+T | La casa se construyó en 1920. | Das Haus wurde 1920 gebaut. ~ Das Haus ist 1920 gebaut worden. ~ Das Haus wurde im Jahr 1920 gebaut. ~ 1920 wurde das Haus gebaut. | El año va sin *in*: *wurde 1920 gebaut*.
 # 4
 E | Das Projekt wird ___ der Stadt bezahlt. | von / durch / bei | La ciudad decide y paga: *von*.
 Q | Pasalo a la voz pasiva y decí quién lo hace. | Die Nachbarn organisieren das Fest. | Das Fest wird von den Nachbarn organisiert. | *Die Nachbarn* → *von den Nachbarn*, dativo.

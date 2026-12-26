@@ -25,7 +25,7 @@ E | Du hast den ___ auf den Kopf getroffen! | Nagel / Hammer / Daumen | «Diste 
 P | ¿Qué te piden? | Red nicht um den heißen Brei herum! | que vayas al grano / que comas más despacio / que hables más bajo | *Brei* es un puré caliente: das vueltas y no lo tocás.
 P | ¿Qué te dicen? | Du nimmst mich auf den Arm! | que les estás tomando el pelo / que los alzás / que los abraces | «Me tomás en brazos»: me estás cargando.
 # 5
-Q | Pasalo a nosotros y en pasado. | Ich drücke dir die Daumen. → Wir … | Wir haben dir die Daumen gedrückt. | El verbo se mueve como cualquiera; *die Daumen* no se toca.
+Q | Pasalo a nosotros y en pasado. | Ich drücke dir die Daumen. → Wir … | Wir haben dir die Daumen gedrückt. ~ Wir drückten dir die Daumen. | El verbo se mueve como cualquiera; *die Daumen* no se toca.
 Q | Empezá con «Es tut mir leid, dass». | Ich bin ins Fettnäpfchen getreten. | Es tut mir leid, dass ich ins Fettnäpfchen getreten bin. | *Bin* va al final: la frase hecha también obedece a *dass*.
 U | weil | Ich gehe. Ich habe die Nase voll. | Ich gehe, weil ich die Nase voll habe. | *Voll habe*: el verbo cierra, y lo demás queda igual.
 X | Er hat mir die Daumen {drückt=gedrückt}. | Con *hat*, participio: *gedrückt*.
@@ -44,7 +44,7 @@ T | El que no quiere puede irse. | Wer nicht will, kann gehen. ~ Wer nicht will,
 # 9
 E | Nach der Arbeit bin ich ___. | todmüde / eiskalt / steinreich | Muerto de cansancio: *tod-*.
 E | Im Keller war es ___. | stockdunkel / blitzschnell / nagelneu | Una boca de lobo: *stock-* va con *dunkel*.
-H | Das Wasser ist ___kalt! | eis | Como el hielo: *eiskalt*.
-H | Der Mann hat zehn Häuser, er ist ___reich. | stein | *Steinreich*, forrado. «Rico como las piedras».
+H | Das Wasser ist ___kalt! (como el hielo) | eis | Como el hielo: *eiskalt*.
+H | Der Mann hat zehn Häuser, er ist ___reich. (como las piedras) | stein | *Steinreich*, forrado. «Rico como las piedras».
 D | Ich verstehe nur Bahnhof. | Así, entera: «no entiendo nada».
 D | Ich habe die Nase voll. | «Estoy harto»: la nariz llena, y *habe*.

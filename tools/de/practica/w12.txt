@@ -2,8 +2,8 @@
 Q | Contalo en pasado. | Wir fahren nach Wien. | Wir sind nach Wien gefahren. | Te movés de un lugar a otro: *sein*, no *haben*.
 Q | Contalo en pasado. | Sie kommt um acht an. | Sie ist um acht angekommen. | Llegar es moverse: *ist*, y el *ge-* en el medio.
 E | Ich ___ gestern zu Hause gearbeitet. | habe / bin / war | Trabajar no es ir a ningún lado: *haben*.
-E | Paul ___ mit dem Fahrrad gekommen. | ist / hat / war | *Kommen* es moverse: *sein*.
-E | Wir ___ früh aufgestanden. | sind / haben / waren | Levantarse es pasar de un estado a otro: *sein*.
+E | Paul ___ mit dem Fahrrad gekommen. | ist / hat / sind | *Kommen* es moverse: *sein*.
+E | Wir ___ früh aufgestanden. | sind / haben / seid | Levantarse es pasar de un estado a otro: *sein*.
 X | Er {hat=ist} nach Hamburg geflogen. | Volar te lleva a otro lado: *ist geflogen*.
 X | Ich {bin=habe} viel gegessen. | Comer no te mueve de lugar: *habe*.
 T | Fuimos a la playa a pie. (a la playa: zum Strand) | Wir sind zu Fuß zum Strand gegangen. | A pie es *gehen*, y va con *sein*: *sind … gegangen*.
@@ -12,7 +12,7 @@ T | ¿A qué hora llegaste? | Wann bist du angekommen? ~ Um wie viel Uhr bist du
 Q | Escribí el participio. | fliegen → ich bin ___ | geflogen | La *ie* pasa a *o*: *geflogen*.
 H | Der Zug ist schon ___. (abfahren) | abgefahren | *Ab-ge-fahren*: el *ge-* en el medio.
 # 2
-E | Wir ___ drei Tage geblieben. | sind / haben / waren | Quedarse no es moverse, y sin embargo va con *sein*: hay que aprenderlo.
+E | Wir ___ drei Tage geblieben. | sind / haben / seid | Quedarse no es moverse, y sin embargo va con *sein*: hay que aprenderlo.
 X | Ich {habe=bin} zu Hause geblieben. | *Bleiben*, *sein* y *passieren* van con *sein*.
 T | Me quedé en el hotel. | Ich bin im Hotel geblieben. | *Bin … geblieben*, aunque nadie se movió.
 # 3
@@ -27,7 +27,7 @@ T | Ayer no tuve tiempo. | Gestern hatte ich keine Zeit. ~ Ich hatte gestern kei
 # 5
 E | Wir fliegen ___ Italien. | nach / in / zu | A un país o a una ciudad, *nach*.
 E | Wir waren ___ Italien. | in / nach / zu | Ya estás ahí: *in*. *Nach* es para ir.
-E | Ich fahre ___ Schweiz. | in die / nach / in der | Los países con artículo van con *in*: *in die Schweiz*.
+E | Ich fahre ___ Schweiz. (voy a Suiza) | in die / nach / in der | Los países con artículo van con *in*: *in die Schweiz*.
 X | Ich war {nach=in} Berlin. | *Nach* es para ir. Estar es *in*.
 # 6
 E | Ich war ___ zwei Jahren in Rom. (hace) | vor / seit / nach | «Hace dos años», algo que terminó: *vor*.

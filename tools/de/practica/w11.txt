@@ -60,4 +60,4 @@ T | ¿Ya hiciste las compras? (ya: schon) | Hast du schon eingekauft? | *Ein-ge-
 # 5
 Q | Contalo en pasado. | Ich bezahle die Rechnung. | Ich habe die Rechnung bezahlt. | *Be-* no deja entrar el *ge-*: *bezahlt*.
 # 7
-T | Primero cociné y después leí. | Zuerst habe ich gekocht und dann habe ich gelesen. ~ Zuerst habe ich gekocht, dann habe ich gelesen. ~ Zuerst habe ich gekocht und dann gelesen. | *Zuerst habe ich*, *dann habe ich*: el verbo, siempre segundo.
+T | Primero cociné y después leí. | Zuerst habe ich gekocht und dann habe ich gelesen. ~ Zuerst habe ich gekocht, dann habe ich gelesen. ~ Zuerst habe ich gekocht und dann gelesen. ~ Zuerst habe ich gekocht und danach habe ich gelesen. ~ Zuerst habe ich gekocht und danach gelesen. ~ Zuerst habe ich gekocht, danach habe ich gelesen. ~ Ich habe zuerst gekocht und dann gelesen. | *Zuerst habe ich*, *dann habe ich*: el verbo, siempre segundo.

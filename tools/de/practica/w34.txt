@@ -2,7 +2,7 @@
 U | obwohl | Sie spricht perfekt Deutsch. Sie wohnt erst ein Jahr hier. | Sie spricht perfekt Deutsch, obwohl sie erst ein Jahr hier wohnt. | «Aunque vive hace un año»: *obwohl*, y *wohnt* al final.
 > | Obwohl | Er bekam die Stelle nicht, obwohl er viel Erfahrung hatte. | Obwohl er viel Erfahrung hatte, bekam er die Stelle nicht. | *Hatte, bekam*: verbo, coma, verbo.
 X | Obwohl er krank ist, {er arbeitet=arbeitet er}. | La parte de *obwohl* ocupa el primer lugar. Después va el verbo.
-T | Aunque estoy cansado, voy con vos. | Obwohl ich müde bin, komme ich mit. ~ Obwohl ich müde bin, gehe ich mit dir. ~ Obwohl ich müde bin, komme ich mit dir mit. | *Bin* cierra y el verbo siguiente abre.
+T | Aunque estoy cansado, voy con vos. | Obwohl ich müde bin, komme ich mit. ~ Obwohl ich müde bin, gehe ich mit dir. ~ Obwohl ich müde bin, komme ich mit dir mit. ~ Obwohl ich müde bin, komme ich mit dir. | *Bin* cierra y el verbo siguiente abre.
 # 2
 Q | Cambiá «obwohl» por «trotzdem», en dos partes. | Obwohl es regnet, gehen wir spazieren. | Es regnet, trotzdem gehen wir spazieren. ~ Es regnet. Trotzdem gehen wir spazieren. | *Obwohl* va con lo que estorba. *Trotzdem*, con lo que pasa igual, y lleva el verbo pegado.
 Q | Cambiá «trotzdem» por «obwohl», empezando por «Obwohl». | Sie hat wenig Geld, trotzdem reist sie viel. | Obwohl sie wenig Geld hat, reist sie viel. | *Hat* se va al final y *reist* queda pegado a la coma.

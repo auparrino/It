@@ -16,7 +16,7 @@ T | Les ayudo a mis padres. | Ich helfe meinen Eltern. | *Meine Eltern* → *mei
 # 3
 E | Ich gebe ___ das Buch morgen. (a él) | ihm / ihn / er | Él lo recibe: *ihm*.
 E | Das ist Anna. Ich schreibe ___ oft. | ihr / sie / ihm | A ella: *ihr*. *Ihm* sería a él.
-H | Frau Weber, ich danke ___. (a usted) | Ihnen | De usted, *Ihnen* con mayúscula. *Ihnen* con minúscula es «a ellos».
+H | Frau Weber, ich danke ___. (a usted) | Ihnen | De usted, *Ihnen* con mayúscula. *ihnen*, con minúscula, es «a ellos».
 H | Kommt ihr? Ich zeige ___ die Stadt. (a ustedes, amigos) | euch | A varios amigos: *euch*. Es la misma forma para «los» y para «les».
 X | Er hilft {mich=mir} heute. | Con *helfen*, *mir*. *Mich* iría con *besuchen* o *sehen*.
 # 4
@@ -28,9 +28,9 @@ T | Ella le contesta a él. | Sie antwortet ihm. | *Antworten* + dativo: *ihm*.
 # 5
 E | Der Film ___ mir gut. | gefällt / gefalle / gefallen | La película es la que hace: *er gefällt*. Como «me gusta».
 E | Die Blumen ___ meiner Mutter. | gefallen / gefällt / gefallt | Las flores son varias: *gefallen*. Igual que «gust**an**».
-E | Die Suppe ___ mir nicht. | schmeckt / gefällt mich / isst | De la comida se dice *schmeckt*: habla del gusto en la boca.
+E | Die Suppe ___ mir nicht. | schmeckt / schmecke / isst | De la comida se dice *schmeckt*: habla del gusto en la boca.
 X | Gefällt {dich=dir} die Torte? | *Gefallen* va con el que recibe: *dir*.
-T | A él le gusta la película. | Der Film gefällt ihm. ~ Ihm gefällt der Film. | *Der Film* hace y él recibe: *ihm*.
+T | A él le gusta la película. (con gefallen) | Der Film gefällt ihm. ~ Ihm gefällt der Film. | *Der Film* hace y él recibe: *ihm*.
 # 6
 Q | Armá la frase. | ich – meine Mutter – eine Blume – schenken | Ich schenke meiner Mutter eine Blume. | Primero la persona, *meiner Mutter*, y después la cosa.
 Q | Armá la frase. | wir – die Kinder – ein Eis – kaufen | Wir kaufen den Kindern ein Eis. | *Den Kindern*, con las dos marcas, y después *ein Eis*.

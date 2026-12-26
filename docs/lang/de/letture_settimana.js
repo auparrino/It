@@ -2415,9 +2415,108 @@
       }
     },
     {
+      "id": "w-14b",
+      "week": 14,
+      "n": 26,
+      "level": "A2",
+      "emoji": "🔑",
+      "title": "Der Schlüssel ist im Karton",
+      "tema": "vida",
+      "grammar": "in, auf, unter, an con «está» y «va»; stellen, legen, hängen y liegen",
+      "text": "Am Samstag ist Diego umgezogen. In Deutschland macht man das oft ohne Firma: Man ruft Freunde an, und am Ende gibt es Pizza.\n\nUm neun stehen acht Freunde vor der Tür. Tom trägt die Lampen in den Hof, Lena stellt die Stühle neben das Auto, und Jonas legt den Teppich auf das Autodach. Auf jedem Karton steht ein Wort: «Küche», «Bad», «Bücher». Um zwölf ist die alte Wohnung leer.\n\nVor dem neuen Haus sucht Diego den Schlüssel. Er liegt nicht in der Jacke, er hängt nicht an der Tasche, und unter dem Sitz liegt er auch nicht.\n\n«Ich habe ihn heute Morgen in einen Karton gelegt», sagt Diego leise.\n\n«In welchen?»\n\n«In den Karton mit den Büchern.»\n\nEs gibt elf Kartons mit Büchern. Acht Freunde setzen sich auf die Straße, machen alle Kartons auf und lesen. Um drei findet Lena den Schlüssel. Er liegt zwischen zwei Seiten in einem Krimi.\n\n«Warte», sagt sie. «Ich möchte erst das Ende lesen.»",
+      "gloss": {
+        "firma": "empresa",
+        "trägt": "lleva, carga",
+        "autodach": "techo del auto",
+        "ohne": "sin",
+        "oft": "muchas veces",
+        "sich": "(setzen sich: se sientan)",
+        "jedem": "cada",
+        "leer": "vacío",
+        "sitz": "asiento",
+        "leise": "bajito",
+        "welchen": "cuál",
+        "findet": "encuentra",
+        "krimi": "novela policial",
+        "erst": "primero",
+        "ende": "final",
+        "zwischen": "entre",
+        "auf": "sobre (machen auf: abren)",
+        "freunde": "amigos",
+        "straße": "calle",
+        "steht": "está parado (auf dem Karton steht: en la caja dice)",
+        "wort": "palabra"
+      },
+      "questions": [
+        [
+          "¿Cómo se hace una mudanza típica, según el texto?",
+          [
+            "con amigos, y después pizza",
+            "con una empresa, y sin ayudar",
+            "en varios días, de a poco"
+          ],
+          "con amigos, y después pizza"
+        ],
+        [
+          "¿Por qué no pueden entrar en la casa nueva?",
+          [
+            "porque la llave quedó en la casa vieja",
+            "porque la llave quedó en una caja",
+            "porque la llave es de otra puerta"
+          ],
+          "porque la llave quedó en una caja"
+        ],
+        [
+          "¿Por qué Lena pide que esperen?",
+          [
+            "porque quiere comer primero",
+            "porque está cansada de cargar cajas",
+            "porque quiere saber cómo termina el libro"
+          ],
+          "porque quiere saber cómo termina el libro"
+        ]
+      ],
+      "vf": [
+        [
+          "Jonas legt den Teppich auf das Auto.",
+          "richtig"
+        ],
+        [
+          "Die neue Wohnung ist im dritten Stock.",
+          "steht nicht im Text"
+        ],
+        [
+          "Diego findet den Schlüssel in der Jacke.",
+          "falsch",
+          "Er liegt nicht in der Jacke"
+        ],
+        [
+          "Es gibt elf Kartons mit Büchern.",
+          "richtig"
+        ],
+        [
+          "Lena hat viele Krimis zu Hause.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos de poner y de estar",
+        "targets": [
+          "stehen",
+          "stellt",
+          "legt",
+          "steht",
+          "liegt",
+          "hängt",
+          "gelegt",
+          "setzen"
+        ]
+      }
+    },
+    {
       "id": "w-15",
       "week": 15,
-      "n": 26,
+      "n": 27,
       "level": "A2",
       "emoji": "👗",
       "title": "Wer macht die Mode?",
@@ -2533,9 +2632,113 @@
       }
     },
     {
+      "id": "w-15b",
+      "week": 15,
+      "n": 28,
+      "level": "A2",
+      "emoji": "🧥",
+      "title": "Der grüne Mantel",
+      "tema": "vida",
+      "grammar": "el adjetivo detrás de der, die, das y dieser (der grüne Mantel, in der linken Tasche)",
+      "text": "Jeden Sonntag gibt es in Köln einen Flohmarkt. Clara sucht einen Mantel für den Winter. Der schwarze Mantel ist zu eng, und die braune Jacke ist zu kurz. Dann sieht sie den grünen Mantel.\n\n«Welche Größe hat dieser Mantel?», fragt Clara.\n\n«Die richtige», sagt der alte Mann. «Zwanzig Euro.»\n\nDer Mantel passt, und die grüne Farbe steht ihr gut. Zu Hause findet Clara in der linken Tasche eine alte Kinokarte: 12. März 1987, Reihe 7, Platz 14. In der rechten Tasche liegt noch eine Karte: Reihe 7, Platz 15.\n\nZwei Karten! Wer hat den grünen Mantel getragen? Und wer war die andere Person?\n\nAm nächsten Sonntag bringt Clara dem alten Mann die zwei Karten. Er sieht die kleinen Zettel lange an.\n\n«Das ist der Mantel von meiner Frau», sagt er. «An diesem Abend habe ich sie kennengelernt. Der Film war schlecht.» Er lacht. «Den Mantel behalten Sie. Aber die alten Karten möchte ich gern haben.»",
+      "gloss": {
+        "flohmarkt": "feria de cosas usadas",
+        "jeden": "cada",
+        "richtige": "(die richtige: el que va)",
+        "kinokarte": "entrada de cine",
+        "karte": "entrada",
+        "karten": "entradas",
+        "reihe": "fila",
+        "platz": "asiento",
+        "linken": "izquierdo",
+        "rechten": "derecho",
+        "getragen": "usado",
+        "kennengelernt": "conocido",
+        "andere": "otra",
+        "person": "persona",
+        "nächsten": "siguiente",
+        "zettel": "papelitos",
+        "lacht": "se ríe",
+        "behalten": "quédese con",
+        "schlecht": "mala",
+        "winter": "invierno",
+        "alte": "vieja",
+        "dann": "entonces",
+        "findet": "encuentra",
+        "bringt": "lleva"
+      },
+      "questions": [
+        [
+          "¿Qué encuentra Clara en los bolsillos?",
+          [
+            "una carta y veinte euros",
+            "dos entradas de cine",
+            "una foto de 1987"
+          ],
+          "dos entradas de cine"
+        ],
+        [
+          "¿De quién era el tapado?",
+          [
+            "de la madre del vendedor",
+            "de una clienta del vendedor",
+            "de la mujer del vendedor"
+          ],
+          "de la mujer del vendedor"
+        ],
+        [
+          "¿Con qué se queda el hombre?",
+          [
+            "con las entradas",
+            "con el tapado",
+            "con la plata y nada más"
+          ],
+          "con las entradas"
+        ]
+      ],
+      "vf": [
+        [
+          "Der schwarze Mantel passt Clara gut.",
+          "falsch",
+          "Der schwarze Mantel ist zu eng"
+        ],
+        [
+          "Der Mantel kostet zwanzig Euro.",
+          "richtig"
+        ],
+        [
+          "Der Film kommt aus Italien.",
+          "steht nicht im Text"
+        ],
+        [
+          "Der alte Mann möchte die Karten haben.",
+          "richtig"
+        ],
+        [
+          "Die Frau von dem alten Mann hat den Film schön gefunden.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos que llevan terminación",
+        "targets": [
+          "schwarze",
+          "braune",
+          "grünen",
+          "grüne",
+          "alte",
+          "linken",
+          "rechten",
+          "alten",
+          "kleinen",
+          "nächsten"
+        ]
+      }
+    },
+    {
       "id": "w-16",
       "week": 16,
-      "n": 27,
+      "n": 29,
       "level": "A2",
       "emoji": "🌋",
       "title": "Der kalte Sommer 1816",
@@ -2647,9 +2850,118 @@
       }
     },
     {
+      "id": "w-16b",
+      "week": 16,
+      "n": 30,
+      "level": "A2",
+      "emoji": "🌧️",
+      "title": "Kein schlechtes Wetter",
+      "tema": "vida",
+      "grammar": "el comparativo y el superlativo (kälter als, so … wie, am schönsten) y el tiempo",
+      "text": "Lucía kommt aus Salta und wohnt seit Januar in Hamburg. In Salta scheint die Sonne öfter, und der Himmel ist blauer. In Hamburg ist im Winter alles grau: der Himmel, das Wasser und die Mäntel. Um vier Uhr ist es schon dunkel.\n\n«Im Winter ist es hier nicht kälter als in den Bergen in Salta», sagt Lucía, «aber es ist nasser. Und der Wind ist stärker.»\n\nDie Hamburger sehen das anders. Es regnet, und auf der Straße gehen so viele Leute spazieren wie im Sommer. «Es gibt kein schlechtes Wetter», sagt ihr Nachbar. «Es gibt nur falsche Kleidung!»\n\nIm Februar kauft Lucía die beste Jacke im Geschäft. Sie ist teurer als die Miete in Salta, aber sie ist wärmer als drei Pullover.\n\nIm Mai passiert es dann. An einem Dienstag sind es plötzlich 22 Grad. Alle Menschen sind im Park, die Tage sind länger, und die Leute sind netter. Auch der Nachbar liegt in der Sonne.\n\n«Und jetzt?», fragt Lucía. «Ist das auch kein schlechtes Wetter?»\n\n«Zu heiß», sagt der Nachbar.",
+      "gloss": {
+        "scheint": "brilla",
+        "spazieren": "(gehen spazieren: salen a caminar)",
+        "dunkel": "oscuro",
+        "bergen": "montañas",
+        "stärker": "más fuerte",
+        "anders": "de otra manera",
+        "leute": "gente",
+        "falsche": "equivocada",
+        "kleidung": "ropa",
+        "passiert": "pasa",
+        "plötzlich": "de repente",
+        "grad": "grados",
+        "menschen": "personas",
+        "nasser": "más húmedo",
+        "schlechtes": "mal",
+        "seit": "desde",
+        "netter": "más amables",
+        "nur": "solo",
+        "grau": "gris",
+        "geschäft": "negocio",
+        "nachbar": "vecino",
+        "öfter": "más seguido",
+        "dann": "entonces",
+        "mäntel": "tapados",
+        "zu": "demasiado",
+        "hamburger": "(die Hamburger: los de Hamburgo)",
+        "alles": "todo",
+        "blauer": "más azul"
+      },
+      "questions": [
+        [
+          "¿Qué hacen los de Hamburgo cuando llueve?",
+          [
+            "se quedan en su casa",
+            "salen a caminar igual",
+            "van a los negocios"
+          ],
+          "salen a caminar igual"
+        ],
+        [
+          "¿Qué quiere decir la frase del vecino?",
+          [
+            "que en Hamburgo casi no llueve",
+            "que la ropa ahí es muy cara",
+            "que alcanza con abrigarse bien"
+          ],
+          "que alcanza con abrigarse bien"
+        ],
+        [
+          "¿Por qué da risa el final?",
+          [
+            "porque el vecino se queja del calor",
+            "porque el vecino sale con campera",
+            "porque vuelve a llover"
+          ],
+          "porque el vecino se queja del calor"
+        ]
+      ],
+      "vf": [
+        [
+          "In Hamburg ist es im Winter um vier Uhr hell.",
+          "falsch",
+          "Um vier Uhr ist es schon dunkel."
+        ],
+        [
+          "In Salta ist die Sonne öfter da.",
+          "richtig"
+        ],
+        [
+          "Lucía arbeitet in einem Geschäft.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die neue Jacke war billig.",
+          "falsch",
+          "Sie ist teurer als die Miete in Salta"
+        ],
+        [
+          "Im Mai sind die Tage länger.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos que comparan",
+        "targets": [
+          "öfter",
+          "blauer",
+          "kälter",
+          "nasser",
+          "stärker",
+          "beste",
+          "teurer",
+          "wärmer",
+          "länger",
+          "netter"
+        ]
+      }
+    },
+    {
       "id": "w-17",
       "week": 17,
-      "n": 28,
+      "n": 31,
       "level": "A2",
       "emoji": "🧼",
       "title": "Wasch dir die Hände!",
@@ -2745,9 +3057,102 @@
       }
     },
     {
+      "id": "w-17b",
+      "week": 17,
+      "n": 32,
+      "level": "A2",
+      "emoji": "🤒",
+      "title": "Tee, Bett, Tee",
+      "tema": "vida",
+      "grammar": "los reflexivos (sich fühlen, sich ausruhen, sich die Hände waschen), wehtun y sollen",
+      "text": "Seit Montag fühlt sich Sofía schlecht. Der Hals tut ihr weh, sie hat Husten, und ihr ist kalt. In Mendoza ist sie immer schnell zum Arzt gegangen und hat Tabletten bekommen.\n\nIn der Praxis sagt sie: «Ich habe mich erkältet. Was soll ich nehmen?»\n\nDer Arzt sieht sich den Hals an. «Sie haben kein Fieber. Trinken Sie Tee und ruhen Sie sich aus.»\n\n«Und welche Tabletten?»\n\n«Keine. Tee mit Honig. Und schlafen Sie viel.»\n\nZu Hause ruft Sofía ihre Mutter in Mendoza an. «Der Arzt sagt, ich soll mich ins Bett legen und Tee trinken», erzählt sie. «Fünf Minuten hat er sich Zeit genommen!»\n\n«Tee?», ruft die Mutter. «Das ist kein Arzt, das ist deine Oma!»\n\nSofía ärgert sich ein bisschen, aber sie macht sich einen Tee und legt sich hin. Am Freitag fühlt sie sich besser, und am Samstag ist sie wieder gesund.\n\nDer Zettel vom Arzt liegt auf dem Tisch. Sofía soll sich eine Woche ausruhen, und der Chef bezahlt sie auch in dieser Woche. Das findet ihre Mutter dann doch sehr gut.",
+      "gloss": {
+        "schlecht": "mal",
+        "bekommen": "recibido",
+        "honig": "miel",
+        "ruft": "(ruft an: llama; ruft die Mutter: exclama)",
+        "ärgert": "(ärgert sich: se enoja)",
+        "zettel": "papel",
+        "bezahlt": "le paga",
+        "chef": "jefe",
+        "doch": "(dann doch: al final sí)",
+        "minuten": "minutos",
+        "woche": "semana",
+        "seit": "desde",
+        "wieder": "otra vez",
+        "schnell": "rápido",
+        "welche": "qué",
+        "gesund": "sana",
+        "genommen": "tomado",
+        "vom": "del",
+        "tabletten": "pastillas",
+        "husten": "tos",
+        "bisschen": "(ein bisschen: un poco)"
+      },
+      "questions": [
+        [
+          "¿Qué le receta el médico a Sofía?",
+          [
+            "pastillas para la garganta",
+            "un análisis de sangre",
+            "té y descanso"
+          ],
+          "té y descanso"
+        ],
+        [
+          "¿Qué piensa la madre del médico?",
+          [
+            "que cualquiera da ese consejo",
+            "que hizo muy bien en no dar pastillas",
+            "que tendría que ir a verlo ella"
+          ],
+          "que cualquiera da ese consejo"
+        ],
+        [
+          "¿Qué le termina gustando a la madre?",
+          [
+            "que se curó con una pastilla",
+            "que le paguen los días en casa",
+            "que el médico fue a la casa"
+          ],
+          "que le paguen los días en casa"
+        ]
+      ],
+      "vf": [
+        [
+          "Sofía hat hohes Fieber.",
+          "falsch",
+          "Sie haben kein Fieber."
+        ],
+        [
+          "Am Samstag ist Sofía gesund.",
+          "richtig"
+        ],
+        [
+          "Der Arzt kommt aus Mendoza.",
+          "steht nicht im Text"
+        ],
+        [
+          "Sofía soll viel schlafen.",
+          "richtig"
+        ],
+        [
+          "Die Mutter arbeitet in einer Apotheke.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los «me» y «se» de esta semana",
+        "targets": [
+          "sich",
+          "mich"
+        ]
+      }
+    },
+    {
       "id": "w-18",
       "week": 18,
-      "n": 29,
+      "n": 33,
       "level": "A2",
       "emoji": "🎓",
       "title": "Zwei Philosophen, eine Stunde",
@@ -2844,9 +3249,109 @@
       }
     },
     {
+      "id": "w-18b",
+      "week": 18,
+      "n": 34,
+      "level": "A2",
+      "emoji": "🤝",
+      "title": "Sie, Frau Brandt, oder du?",
+      "tema": "vida",
+      "grammar": "dass, weil, wenn y was, con el verbo al final",
+      "text": "Nico arbeitet seit einem Monat in einem Büro in Leipzig. Mit den jungen Kollegen ist alles einfach: Alle sagen «du». Aber Frau Brandt ist sechzig, und Nico weiß nicht, was er sagen soll.\n\nEr sagt «Sie», weil sie älter ist. Er weiß, dass das nie falsch ist. In Deutschland bietet nur die ältere Person das «Du» an, und wenn ein junger Mann das macht, ist das ein bisschen unhöflich.\n\nIm Dezember gibt es ein Fest. Frau Brandt trinkt ein Glas Wein und sagt: «Wissen Sie, Nico, ich finde, dass wir ‹du› sagen können. Ich bin Renate.»\n\nNico freut sich, weil er jetzt richtig zum Team gehört.\n\nAber am Montag ist wieder alles anders. Frau Brandt sitzt im Büro und trinkt Kaffee. Sagt sie heute «du» oder «Sie»? Vielleicht hat sie es vergessen, weil es spät war. Nico wartet. Den ganzen Tag spricht er nicht mit ihr.\n\nUm fünf Uhr zieht Frau Brandt den Mantel an. «Nico», sagt sie, «ich hoffe, dass du morgen wieder mit mir sprichst.»",
+      "gloss": {
+        "einfach": "fácil",
+        "bietet": "(bietet an: ofrece)",
+        "person": "persona",
+        "unhöflich": "descortés",
+        "fest": "fiesta",
+        "finde": "me parece",
+        "freut": "(freut sich: se alegra)",
+        "team": "equipo",
+        "richtig": "de verdad",
+        "vielleicht": "quizás",
+        "vergessen": "olvidado",
+        "ganzen": "(den ganzen Tag: todo el día)",
+        "zieht": "(zieht an: se pone)",
+        "hoffe": "espero",
+        "nie": "nunca",
+        "falsch": "incorrecto",
+        "anders": "distinto",
+        "nur": "solo",
+        "renate": "Renate (nombre)",
+        "kollegen": "compañeros",
+        "wieder": "otra vez",
+        "gehört": "pertenece",
+        "monat": "mes",
+        "büro": "oficina",
+        "ältere": "mayor",
+        "bisschen": "(ein bisschen: un poco)"
+      },
+      "questions": [
+        [
+          "¿Quién puede proponer el «du»?",
+          [
+            "el que llegó último",
+            "cualquiera de los dos",
+            "la persona mayor"
+          ],
+          "la persona mayor"
+        ],
+        [
+          "¿Qué teme Nico el lunes?",
+          [
+            "que ella no se acuerde de lo que dijo",
+            "que ella esté enojada con él",
+            "que ella le pida más trabajo"
+          ],
+          "que ella no se acuerde de lo que dijo"
+        ],
+        [
+          "¿Qué hace Nico para no equivocarse?",
+          [
+            "le escribe un mail formal",
+            "no le habla en todo el día",
+            "les pregunta a los otros"
+          ],
+          "no le habla en todo el día"
+        ]
+      ],
+      "vf": [
+        [
+          "Nico sagt am Anfang «Sie» zu Frau Brandt.",
+          "richtig"
+        ],
+        [
+          "Frau Brandt heißt Renate.",
+          "richtig"
+        ],
+        [
+          "Frau Brandt hat drei Kinder.",
+          "steht nicht im Text"
+        ],
+        [
+          "Am Montag sagt Frau Brandt «Sie» zu Nico.",
+          "falsch",
+          "ich hoffe, dass du morgen wieder mit mir sprichst"
+        ],
+        [
+          "Der Chef findet das «Du» nicht gut.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que mandan el verbo al final",
+        "targets": [
+          "was",
+          "weil",
+          "dass",
+          "wenn"
+        ]
+      }
+    },
+    {
       "id": "w-19",
       "week": 19,
-      "n": 30,
+      "n": 35,
       "level": "A2",
       "emoji": "🧪",
       "title": "Kein sicherer Beruf",
@@ -2971,9 +3476,126 @@
       }
     },
     {
+      "id": "w-19b",
+      "week": 19,
+      "n": 36,
+      "level": "A2",
+      "emoji": "🕔",
+      "title": "Feierabend",
+      "tema": "vida",
+      "grammar": "el adjetivo detrás de ein, kein, mein y sin artículo (ein neuer Kollege, einen langen Tag)",
+      "text": "Carla hat einen neuen Job in einer kleinen Firma in Bremen. In ihrem alten Büro in Córdoba ist ein guter Mitarbeiter lange geblieben, und der Chef hat das gern gesehen.\n\nAm ersten Tag macht Carla eine kurze Pause und arbeitet dann sehr schnell. Um fünf Uhr stehen alle auf. Herr Berger, ein freundlicher Kollege mit einem grauen Bart, zieht seine Jacke an.\n\n«Schönen Feierabend!», sagt er.\n\nCarla bleibt sitzen. Sie möchte einen guten Eindruck machen. Um sechs ist sie allein, um sieben macht jemand das Licht aus.\n\nAm zweiten Tag ist es genauso. Am dritten Tag kommt die Chefin zu ihr. «Haben Sie ein großes Problem?», fragt sie.\n\n«Nein! Warum?»\n\n«Sie bleiben jeden Tag so lange. Ist das zu viel Arbeit? Brauchen Sie Hilfe?»\n\nJetzt versteht Carla. Hier ist ein langer Tag kein gutes Zeichen. Eine gute Mitarbeiterin ist um fünf fertig.\n\nSeit dieser Woche geht Carla um fünf. Sie hat einen kleinen Garten gefunden, und am Abend trinkt sie kaltes Bier mit neuen Freunden. «Schönen Feierabend!» ist jetzt ihr liebster deutscher Satz.",
+      "gloss": {
+        "feierabend": "fin de la jornada",
+        "job": "trabajo",
+        "geblieben": "quedado",
+        "pause": "pausa",
+        "bart": "barba",
+        "zieht": "(zieht an: se pone)",
+        "eindruck": "impresión",
+        "jemand": "alguien",
+        "licht": "luz",
+        "genauso": "igual",
+        "problem": "problema",
+        "hilfe": "ayuda",
+        "zeichen": "señal",
+        "fertig": "lista, terminada",
+        "garten": "jardín",
+        "liebster": "preferida",
+        "deutscher": "alemana",
+        "satz": "frase",
+        "allein": "sola",
+        "grauen": "gris",
+        "schönen": "lindo (schönen Feierabend!: ¡que descanses!)",
+        "jeden": "cada",
+        "aus": "de, en (macht aus: apaga)",
+        "córdoba": "Córdoba",
+        "ersten": "primer",
+        "zweiten": "segundo",
+        "dritten": "tercer",
+        "versteht": "entiende"
+      },
+      "questions": [
+        [
+          "¿Por qué Carla se queda después de las cinco?",
+          [
+            "para terminar un trabajo atrasado",
+            "para causar una buena impresión",
+            "para charlar con Herr Berger"
+          ],
+          "para causar una buena impresión"
+        ],
+        [
+          "¿Qué piensa la jefa cuando la ve quedarse?",
+          [
+            "que es una empleada excelente",
+            "que quiere cobrar más",
+            "que no llega con el trabajo"
+          ],
+          "que no llega con el trabajo"
+        ],
+        [
+          "¿Qué aprende Carla?",
+          [
+            "que irse a horario está bien visto",
+            "que hay que avisar para quedarse",
+            "que la pausa tiene que ser corta"
+          ],
+          "que irse a horario está bien visto"
+        ]
+      ],
+      "vf": [
+        [
+          "Herr Berger hat einen Bart.",
+          "richtig"
+        ],
+        [
+          "Carla geht am ersten Tag um fünf nach Hause.",
+          "falsch",
+          "Um sechs ist sie allein"
+        ],
+        [
+          "Die Firma hat zwanzig Mitarbeiter.",
+          "steht nicht im Text"
+        ],
+        [
+          "Carla hat jetzt einen Garten.",
+          "richtig"
+        ],
+        [
+          "Carla verdient mehr als in Córdoba.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos que van delante de una cosa",
+        "targets": [
+          "neuen",
+          "kleinen",
+          "alten",
+          "guter",
+          "kurze",
+          "freundlicher",
+          "grauen",
+          "schönen",
+          "guten",
+          "großes",
+          "langer",
+          "gutes",
+          "gute",
+          "kaltes",
+          "liebster",
+          "deutscher",
+          "ersten",
+          "zweiten",
+          "dritten"
+        ]
+      }
+    },
+    {
       "id": "w-20",
       "week": 20,
-      "n": 31,
+      "n": 37,
       "level": "A2",
       "emoji": "🪖",
       "title": "Der falsche Hauptmann",
@@ -3084,9 +3706,110 @@
       }
     },
     {
+      "id": "w-20b",
+      "week": 20,
+      "n": 38,
+      "level": "A2",
+      "emoji": "🔁",
+      "title": "Ohne Konto keine Wohnung",
+      "tema": "vida",
+      "grammar": "las preposiciones de acusativo (ohne, für, um) y de dativo (mit, bei, zu, von, seit, nach)",
+      "text": "Seit zwei Wochen ist Martín in Göttingen, und seit zwei Wochen läuft er im Kreis.\n\nFür die Wohnung braucht er ein Konto. Also geht er zur Bank. «Ohne eine Adresse in Deutschland kann ich kein Konto für Sie eröffnen», sagt die Frau am Schalter.\n\nEine Adresse bekommt man nur mit einer Wohnung. Also geht er zu dem Vermieter. «Ohne Konto keine Wohnung», sagt der.\n\nDann geht Martín zum Amt. Er wartet mit der Nummer 214 und einem Buch. Nach drei Stunden ist er bei Frau Krause.\n\n«Ohne ein Papier von Ihrem Vermieter kann ich nichts für Sie machen», sagt sie.\n\n«Und der Vermieter macht nichts ohne die Bank, und die Bank macht nichts ohne Sie!»\n\nFrau Krause sieht ihn an. Seit zwanzig Jahren hört sie diesen Satz jeden Tag.\n\n«Haben Sie Freunde hier?», fragt sie leise. «Wohnen Sie einen Monat bei einem Freund. Mit seiner Adresse gehen Sie zur Bank, mit dem Konto zum Vermieter und mit dem Vertrag kommen Sie wieder zu mir.»\n\nNach einem Monat hat Martín alles: Adresse, Konto, Wohnung. Und Frau Krause bekommt Blumen von ihm. Sie nimmt sie gern, aber sie braucht dafür ein Formular.",
+      "gloss": {
+        "kreis": "(läuft im Kreis: da vueltas en círculo)",
+        "läuft": "(läuft im Kreis: da vueltas en círculo)",
+        "vermieter": "propietario, dueño",
+        "eröffnen": "abrir (una cuenta)",
+        "also": "entonces",
+        "bekommt": "consigue, recibe",
+        "adresse": "dirección",
+        "papier": "papel",
+        "satz": "frase",
+        "vertrag": "contrato",
+        "dafür": "para eso",
+        "nichts": "nada",
+        "leise": "bajito",
+        "stunden": "horas",
+        "hört": "escucha",
+        "monat": "mes",
+        "jeden": "cada",
+        "nur": "solo",
+        "wochen": "semanas",
+        "blumen": "flores",
+        "wieder": "de nuevo"
+      },
+      "questions": [
+        [
+          "¿Cuál es el problema de Martín?",
+          [
+            "cada trámite pide otro trámite antes",
+            "no le alcanza la plata para alquilar",
+            "perdió los papeles en el viaje"
+          ],
+          "cada trámite pide otro trámite antes"
+        ],
+        [
+          "¿Cómo lo resuelve Frau Krause?",
+          [
+            "le llena ella misma el formulario",
+            "le dice que use la dirección de un amigo",
+            "llama por teléfono al banco"
+          ],
+          "le dice que use la dirección de un amigo"
+        ],
+        [
+          "¿Por qué es gracioso el final?",
+          [
+            "porque las flores eran de plástico",
+            "porque ella no lo reconoce",
+            "porque hasta las flores llevan papeles"
+          ],
+          "porque hasta las flores llevan papeles"
+        ]
+      ],
+      "vf": [
+        [
+          "Martín wartet drei Stunden beim Amt.",
+          "richtig"
+        ],
+        [
+          "Frau Krause arbeitet seit zwei Jahren beim Amt.",
+          "falsch",
+          "Seit zwanzig Jahren hört sie diesen Satz jeden Tag."
+        ],
+        [
+          "Die Wohnung kostet 600 Euro.",
+          "steht nicht im Text"
+        ],
+        [
+          "Martín braucht ein Konto für die Wohnung.",
+          "richtig"
+        ],
+        [
+          "Der Freund von Martín arbeitet bei der Bank.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las preposiciones que piden siempre lo mismo (acusativo: ohne, für; dativo: las otras)",
+        "targets": [
+          "seit",
+          "für",
+          "zur",
+          "ohne",
+          "mit",
+          "zu",
+          "zum",
+          "nach",
+          "bei",
+          "von"
+        ]
+      }
+    },
+    {
       "id": "w-21",
       "week": 21,
-      "n": 32,
+      "n": 39,
       "level": "B1",
       "emoji": "🎙️",
       "title": "Meine Herren und Damen!",
@@ -3197,9 +3920,114 @@
       }
     },
     {
+      "id": "w-21b",
+      "week": 21,
+      "n": 40,
+      "level": "B1",
+      "emoji": "🎒",
+      "title": "Als ich sechs war",
+      "tema": "vida",
+      "grammar": "als con algo que pasó una vez, wenn con lo repetido y el Präteritum (war, hatte, bekam, ging)",
+      "text": "Oma Elsa erzählte gern. «Als ich sechs war», sagte sie immer, «kam mein erster Schultag.»\n\nIn Deutschland bekommen Kinder an diesem Tag eine Schultüte. Sie ist aus Papier, so groß wie das Kind, und voll mit Süßigkeiten. Aber es war 1947, und es gab fast nichts zu kaufen. Als Elsa ihre Mutter fragte, wurde die Mutter still.\n\nAm Morgen stand die Schultüte auf dem Tisch. Sie war blau, sehr schön und sehr groß. Elsa ging mit ihr durch die ganze Stadt, und alle Leute sahen sie an.\n\nAls sie in der Klasse saß, machte sie die Tüte auf. Oben lag ein Apfel. Darunter waren nur Kartoffeln und altes Papier.\n\nElsa sagte nichts. Aber sie sah nach links, und das Kind neben ihr hatte auch Kartoffeln. Und nach rechts: Kartoffeln! Als die Lehrerin das sah, lachte sie und holte einen Topf.\n\n«Wenn ich heute Kartoffelsuppe koche», sagte Oma Elsa, «bin ich wieder sechs Jahre alt.»\n\nUnd immer wenn ein Enkel in die Schule kam, legte sie oben in die Tüte einen Apfel. Und ganz unten, unter die Schokolade, eine Kartoffel.",
+      "gloss": {
+        "erzählte": "contaba",
+        "schultag": "día de clases",
+        "schultüte": "cucurucho que reciben el primer día de escuela",
+        "süßigkeiten": "golosinas",
+        "voll": "lleno",
+        "fast": "casi",
+        "still": "callada",
+        "ganze": "toda",
+        "leute": "gente",
+        "klasse": "aula",
+        "tüte": "cucurucho",
+        "darunter": "abajo",
+        "kartoffeln": "papas",
+        "kartoffel": "papa",
+        "kartoffelsuppe": "sopa de papas",
+        "lachte": "se rió",
+        "holte": "fue a buscar",
+        "topf": "olla",
+        "enkel": "nieto",
+        "schokolade": "chocolate",
+        "papier": "papel",
+        "nichts": "nada",
+        "erster": "primer",
+        "stand": "estaba (parado)",
+        "lag": "estaba (acostado)",
+        "saß": "estaba sentada",
+        "oben": "arriba",
+        "unten": "abajo",
+        "legte": "ponía",
+        "wurde": "(wurde still: se quedó callada)",
+        "bekommen": "reciben",
+        "ganz": "(ganz unten: bien abajo)",
+        "wieder": "otra vez"
+      },
+      "questions": [
+        [
+          "¿Por qué se quedó callada la mamá de Elsa?",
+          [
+            "porque Elsa se portaba mal",
+            "porque no quería mandarla a la escuela",
+            "porque no había con qué llenarla"
+          ],
+          "porque no había con qué llenarla"
+        ],
+        [
+          "¿Qué descubre Elsa en el aula?",
+          [
+            "que a todos les pusieron papas",
+            "que ella es la única con papas",
+            "que la maestra no les deja abrirlas"
+          ],
+          "que a todos les pusieron papas"
+        ],
+        [
+          "¿Por qué pone una papa en la de sus nietos?",
+          [
+            "para que coman algo sano",
+            "para recordar aquel día",
+            "para hacerles una broma pesada"
+          ],
+          "para recordar aquel día"
+        ]
+      ],
+      "vf": [
+        [
+          "Der erste Schultag von Elsa war 1947.",
+          "richtig"
+        ],
+        [
+          "In der Tüte waren viele Süßigkeiten.",
+          "falsch",
+          "Darunter waren nur Kartoffeln und altes Papier."
+        ],
+        [
+          "Elsa hatte drei Brüder.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Lehrerin holte einen Topf.",
+          "richtig"
+        ],
+        [
+          "Die Lehrerin war sehr jung.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que dicen «cuando»",
+        "targets": [
+          "als",
+          "wenn"
+        ]
+      }
+    },
+    {
       "id": "w-22",
       "week": 22,
-      "n": 33,
+      "n": 41,
       "level": "B1",
       "emoji": "⌚",
       "title": "Worauf warten die Männer?",
@@ -3300,9 +4128,120 @@
       }
     },
     {
+      "id": "w-22b",
+      "week": 22,
+      "n": 42,
+      "level": "B1",
+      "emoji": "🗣️",
+      "title": "Auf Deutsch träumen",
+      "tema": "vida",
+      "grammar": "los verbos con preposición (warten auf, sprechen über, träumen von) y darauf / worüber",
+      "text": "Jeden Donnerstag wartet Ana im Café auf Felix. Sie treffen sich seit einem Jahr zum Tandem: Eine Stunde sprechen sie Deutsch, eine Stunde Spanisch.\n\nAm Anfang hat sich Ana über jeden Fehler geärgert. Felix hat über seine Fehler gelacht. «Ich habe zu meiner Schwiegermutter in Lima ‹estoy muy caliente› gesagt», hat er erzählt, «und sie hat das Fenster zugemacht.»\n\nWorüber sprechen sie? Über alles. Felix interessiert sich für Fußball, Ana interessiert sich für Politik. Sie diskutieren über Mieten, erzählen von ihren Familien und denken zusammen über Wörter nach. Ana kümmert sich um die Artikel, Felix kämpft mit «ser» und «estar».\n\nHeute kommt Ana zu spät und ist ganz rot. «Ich muss dir etwas erzählen», sagt sie. «Ich habe heute Nacht auf Deutsch geträumt!»\n\n«Endlich! Darauf haben wir ein Jahr gewartet! Und wovon hast du geträumt?»\n\n«Von einer Prüfung. Alle haben mich etwas gefragt, und ich habe geantwortet.»\n\n«Richtig?»\n\n«Das weiß ich nicht», sagt Ana. «Du warst auch da und hast über meine Artikel gelacht.»",
+      "gloss": {
+        "tandem": "tándem (cada uno enseña su idioma)",
+        "fehler": "error, errores",
+        "gelacht": "reído",
+        "schwiegermutter": "suegra",
+        "lima": "Lima",
+        "zugemacht": "cerrado",
+        "politik": "política",
+        "diskutieren": "discuten",
+        "familien": "familias",
+        "wörter": "palabras",
+        "artikel": "artículos (der, die, das)",
+        "kämpft": "pelea",
+        "geträumt": "soñado",
+        "endlich": "por fin",
+        "prüfung": "examen",
+        "geantwortet": "contestado",
+        "richtig": "bien",
+        "anfang": "(am Anfang: al principio)",
+        "kümmert": "(kümmert sich um: se ocupa de)",
+        "geärgert": "(hat sich geärgert: se enojaba)",
+        "worüber": "sobre qué",
+        "wovon": "con qué (soñar)",
+        "darauf": "a eso (esperar)",
+        "nach": "(denken nach: reflexionan)",
+        "ganz": "toda",
+        "fenster": "ventana",
+        "stunde": "hora",
+        "etwas": "algo",
+        "zusammen": "juntos",
+        "spanisch": "castellano",
+        "seit": "desde",
+        "ser": "ser",
+        "estar": "estar",
+        "estoy": "estoy",
+        "muy": "muy",
+        "caliente": "caliente",
+        "interessiert": "(interessiert sich für: le interesa)",
+        "fußball": "fútbol"
+      },
+      "questions": [
+        [
+          "¿Para qué se juntan Ana y Felix?",
+          [
+            "para preparar un examen",
+            "para practicar el idioma del otro",
+            "para mirar partidos de fútbol"
+          ],
+          "para practicar el idioma del otro"
+        ],
+        [
+          "¿Qué le quiso decir Felix a su suegra en Lima?",
+          [
+            "que tenía fiebre",
+            "que estaba enojado",
+            "que tenía calor"
+          ],
+          "que tenía calor"
+        ],
+        [
+          "¿Por qué Felix se pone contento?",
+          [
+            "porque Ana ya sueña en alemán",
+            "porque Ana aprobó el examen",
+            "porque Ana no hizo ningún error"
+          ],
+          "porque Ana ya sueña en alemán"
+        ]
+      ],
+      "vf": [
+        [
+          "Ana und Felix treffen sich am Donnerstag.",
+          "richtig"
+        ],
+        [
+          "Felix interessiert sich für Politik.",
+          "falsch",
+          "Felix interessiert sich für Fußball, Ana interessiert sich für Politik."
+        ],
+        [
+          "Ana lernt seit zwei Jahren Deutsch.",
+          "steht nicht im Text"
+        ],
+        [
+          "Ana hat von einer Prüfung geträumt.",
+          "richtig"
+        ],
+        [
+          "Felix arbeitet in einer Schule.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que juntan la preposición con «eso» o «qué»",
+        "targets": [
+          "worüber",
+          "darauf",
+          "wovon"
+        ]
+      }
+    },
+    {
       "id": "w-23",
       "week": 23,
-      "n": 34,
+      "n": 43,
       "level": "B1",
       "emoji": "🏔️",
       "title": "Der Millionär wird Lehrer",
@@ -3397,9 +4336,121 @@
       }
     },
     {
+      "id": "w-23b",
+      "week": 23,
+      "n": 44,
+      "level": "B1",
+      "emoji": "🌱",
+      "title": "Die Hecke darf 1,25 Meter hoch werden",
+      "tema": "vida",
+      "grammar": "um … zu, damit, el infinitivo con zu y werden",
+      "text": "Paul und Marie wohnen in Hannover im vierten Stock und träumen davon, Tomaten zu pflanzen. Um einen Schrebergarten zu bekommen, mussten sie sich auf eine Liste setzen. Sie haben vier Jahre gewartet.\n\nIm März war es so weit: 300 Quadratmeter, ein kleines Haus aus Holz und ein Apfelbaum. Sie haben sofort angefangen zu arbeiten.\n\nAm zweiten Samstag stand Herr Krause vom Verein vor der Tür. Er hatte einen Zollstock dabei.\n\n«Ihre Hecke ist 1,40 Meter», sagte er. «Sie darf nur 1,25 Meter hoch werden. Und von eins bis drei ist es verboten, Lärm zu machen.»\n\nPaul wurde rot. «Wir sind hier, um frei zu sein!»\n\n«Ich auch», sagte Herr Krause. «Deshalb gibt es Regeln. Damit alle frei sind.»\n\nMarie hat dann Kaffee gemacht, um die Situation zu retten. Herr Krause hat sich gesetzt, um ihr zu zeigen, wie man Tomaten pflanzt. Er ist bis zum Abend geblieben.\n\nIm August werden die Tomaten rot. Die Hecke ist genau 1,25 Meter hoch. Und jeden Samstag kommt Herr Krause vorbei, ohne Zollstock, aber mit Kuchen.\n\n«Es wird ein guter Sommer», sagt er. Paul hat keine Lust mehr, frei zu sein. Er hat Hunger.",
+      "gloss": {
+        "hecke": "cerco de plantas",
+        "pflanzen": "plantar",
+        "pflanzt": "planta",
+        "schrebergarten": "parcela con huerta que alquila un club",
+        "liste": "lista",
+        "weit": "(es war so weit: llegó el momento)",
+        "quadratmeter": "metros cuadrados",
+        "holz": "madera",
+        "apfelbaum": "manzano",
+        "verein": "club, asociación",
+        "zollstock": "metro plegable, para medir",
+        "dabei": "(hatte dabei: traía)",
+        "verboten": "prohibido",
+        "lärm": "ruido",
+        "frei": "libre, libres",
+        "deshalb": "por eso",
+        "regeln": "reglas",
+        "situation": "situación",
+        "retten": "salvar",
+        "zeigen": "mostrar",
+        "vorbei": "(kommt vorbei: pasa a visitar)",
+        "lust": "ganas",
+        "genau": "exactamente",
+        "sofort": "enseguida",
+        "meter": "metros",
+        "vierten": "cuarto",
+        "tomaten": "tomates",
+        "stock": "piso",
+        "träumen": "sueñan",
+        "davon": "con (soñar)",
+        "hoch": "alto",
+        "angefangen": "empezado",
+        "bekommen": "conseguir",
+        "geblieben": "quedado",
+        "wurde": "(wurde rot: se puso colorado)",
+        "stand": "estaba parado",
+        "mehr": "(keine … mehr: ya no)",
+        "eins": "la una",
+        "jeden": "cada",
+        "sommer": "verano"
+      },
+      "questions": [
+        [
+          "¿Por qué viene Herr Krause la primera vez?",
+          [
+            "porque el ruido lo molesta",
+            "porque el cerco es demasiado alto",
+            "porque falta pagar la cuota"
+          ],
+          "porque el cerco es demasiado alto"
+        ],
+        [
+          "¿Para qué hay reglas, según él?",
+          [
+            "para que nadie plante lo que quiera",
+            "para que el club gane plata",
+            "para que todos puedan estar tranquilos"
+          ],
+          "para que todos puedan estar tranquilos"
+        ],
+        [
+          "¿Cómo cambia la relación?",
+          [
+            "él pasa los sábados a comer torta",
+            "ellos dejan la parcela en agosto",
+            "él les corta el cerco cada semana"
+          ],
+          "él pasa los sábados a comer torta"
+        ]
+      ],
+      "vf": [
+        [
+          "Paul und Marie haben vier Jahre gewartet.",
+          "richtig"
+        ],
+        [
+          "Die Hecke darf 1,40 Meter hoch sein.",
+          "falsch",
+          "Sie darf nur 1,25 Meter hoch werden."
+        ],
+        [
+          "Der Garten kostet 200 Euro im Jahr.",
+          "steht nicht im Text"
+        ],
+        [
+          "Herr Krause hat keine Frau.",
+          "steht nicht im Text"
+        ],
+        [
+          "Im August sind die Tomaten rot.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que dicen «para» o «para que»",
+        "targets": [
+          "um",
+          "damit"
+        ]
+      }
+    },
+    {
       "id": "w-24",
       "week": 24,
-      "n": 35,
+      "n": 45,
       "level": "B1",
       "emoji": "🍴",
       "title": "Mit drei Fingern essen",
@@ -3514,9 +4565,129 @@
       }
     },
     {
+      "id": "w-24b",
+      "week": 24,
+      "n": 46,
+      "level": "B1",
+      "emoji": "📚",
+      "title": "Das Buch, das zurückkam",
+      "tema": "vida",
+      "grammar": "las oraciones de relativo (der, die, das, dem, in dem) con el verbo al final",
+      "text": "In der Straße, in der Clara wohnt, gibt es einen alten Schrank mit Glastüren. Er ist für alle da. Wer ein Buch hat, das er nicht mehr braucht, stellt es hinein. Wer eins sucht, das ihm gefällt, nimmt es mit.\n\nIm Herbst fand Clara dort einen Roman, den sie als Kind geliebt hatte. Auf der ersten Seite stand ein Satz, der sie neugierig machte: «Für Anna, die immer zu spät kommt. Dein H.»\n\nClara las das Buch in zwei Nächten. Dann schrieb sie darunter: «Gelesen in Dresden, im November, mit Tee. Clara», und brachte es zurück.\n\nIm Frühling sah sie das Buch wieder. Jetzt gab es viele Sätze auf der Seite. Ein Student, der Prüfungen hatte. Eine Frau, die im Krankenhaus gelegen hatte. Ein Mann, dem das Ende nicht gefiel.\n\nGanz unten stand in roter Farbe: «Das ist mein Buch, das ich 1998 im Zug vergessen habe! Danke an alle, die es gelesen haben. Ich lasse es hier. Anna. PS: Ich bin wieder zu spät.»\n\nClara hat das Buch nicht nach Hause mitgenommen. Sie hat es wieder in den Schrank gestellt, der auf der Straße steht.",
+      "gloss": {
+        "glastüren": "puertas de vidrio",
+        "hinein": "adentro",
+        "eins": "uno",
+        "fand": "encontró",
+        "roman": "novela",
+        "geliebt": "querido",
+        "satz": "frase",
+        "sätze": "frases",
+        "neugierig": "curiosa",
+        "nächten": "noches",
+        "darunter": "debajo",
+        "prüfungen": "exámenes",
+        "krankenhaus": "hospital",
+        "gelegen": "estado internada",
+        "gefiel": "gustó",
+        "ende": "final",
+        "unten": "abajo",
+        "ganz": "(ganz unten: bien abajo)",
+        "farbe": "color, tinta",
+        "roter": "roja",
+        "vergessen": "olvidado",
+        "lasse": "dejo",
+        "ps": "posdata",
+        "mitgenommen": "llevado",
+        "alle": "todos",
+        "wer": "el que",
+        "stand": "decía",
+        "brachte": "(brachte zurück: devolvió)",
+        "zurück": "(brachte zurück: devolvió)",
+        "frühling": "primavera",
+        "herbst": "otoño",
+        "las": "leyó",
+        "schrieb": "escribió",
+        "h": "H.",
+        "nimmt": "(nimmt mit: se lleva)",
+        "seite": "página",
+        "wieder": "otra vez",
+        "dein": "tu",
+        "november": "noviembre",
+        "student": "estudiante"
+      },
+      "questions": [
+        [
+          "¿Cómo funciona el armario de la calle?",
+          [
+            "los alquila la biblioteca del barrio",
+            "los vende un vecino por poca plata",
+            "dejás uno, te llevás otro, gratis"
+          ],
+          "dejás uno, te llevás otro, gratis"
+        ],
+        [
+          "¿Qué hizo Clara antes de devolverlo?",
+          [
+            "anotó cuándo y dónde lo leyó",
+            "le puso una tapa nueva",
+            "buscó a Anna por la ciudad"
+          ],
+          "anotó cuándo y dónde lo leyó"
+        ],
+        [
+          "¿Quién aparece al final?",
+          [
+            "el hombre que firmaba con H",
+            "la dueña del libro perdido",
+            "la autora de la novela"
+          ],
+          "la dueña del libro perdido"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Schrank steht in der Wohnung von Clara.",
+          "falsch",
+          "In der Straße, in der Clara wohnt, gibt es einen alten Schrank"
+        ],
+        [
+          "Anna hat das Buch im Zug vergessen.",
+          "richtig"
+        ],
+        [
+          "H. ist der Bruder von Anna.",
+          "steht nicht im Text"
+        ],
+        [
+          "Clara hat das Buch schon als Kind gekannt.",
+          "richtig"
+        ],
+        [
+          "Das Buch hat 300 Seiten.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que cierran una parte con «que» (un relativo)",
+        "targets": [
+          "wohnt",
+          "braucht",
+          "gefällt",
+          "hatte",
+          "machte",
+          "kommt",
+          "gefiel",
+          "habe",
+          "haben",
+          "steht"
+        ]
+      }
+    },
+    {
       "id": "w-25",
       "week": 25,
-      "n": 36,
+      "n": 47,
       "level": "B1",
       "emoji": "⏳",
       "title": "Noch einmal, genau so",
@@ -3612,9 +4783,120 @@
       }
     },
     {
+      "id": "w-25b",
+      "week": 25,
+      "n": 48,
+      "level": "B1",
+      "emoji": "🎟️",
+      "title": "Wenn wir gewinnen würden",
+      "tema": "vida",
+      "grammar": "el Konjunktiv II: wenn … hätte / wäre, würde + infinitivo",
+      "text": "Einmal im Jahr kauft Familie Berger ein Los. An diesem Abend sitzen alle am Tisch und machen Pläne.\n\n«Wenn wir eine Million hätten, würde ich nie wieder arbeiten», sagt der Vater.\n\n«Wenn du nicht arbeiten würdest, wärst du den ganzen Tag zu Hause», sagt die Mutter. «Das wäre mein Problem.»\n\n«Ich hätte gern ein Pferd», sagt Lena.\n\n«Wo würde das Pferd schlafen? Wir wohnen im dritten Stock!»\n\n«Wenn wir reich wären, hätten wir ein Haus.»\n\n«Ich würde in der Stadt bleiben», sagt Tom.\n\nNach einer Stunde sprechen alle sehr laut. Die Mutter möchte am Meer wohnen, der Vater in den Bergen. Tom sagt, er würde lieber allein leben. Lena weint, weil niemand das Pferd will.\n\n«An eurer Stelle würde ich erst mal die Zahlen lesen», sagt Oma Inés.\n\nSie lesen die Zahlen. Keine ist richtig.\n\nEinen Moment ist es ganz still. Dann lacht der Vater, und dann lachen alle.\n\n«Zum Glück», sagt die Mutter. «Wenn wir gewonnen hätten, müssten wir jetzt umziehen.»\n\nNächstes Jahr kaufen sie wieder ein Los. Aber Lena sagt schon heute: Das Pferd könnte auch auf dem Balkon wohnen.",
+      "gloss": {
+        "los": "billete de lotería",
+        "pläne": "planes",
+        "million": "millón",
+        "nie": "nunca",
+        "problem": "problema",
+        "pferd": "caballo",
+        "reich": "ricos",
+        "laut": "fuerte",
+        "weint": "llora",
+        "eurer": "(an eurer Stelle: yo que ustedes)",
+        "stelle": "(an eurer Stelle: yo que ustedes)",
+        "zahlen": "números",
+        "moment": "momento",
+        "still": "silencio",
+        "lacht": "se ríe",
+        "lachen": "se ríen",
+        "glück": "(zum Glück: por suerte)",
+        "gewonnen": "ganado",
+        "einmal": "una vez",
+        "ganzen": "(den ganzen Tag: todo el día)",
+        "bergen": "montañas",
+        "allein": "solo",
+        "erst": "(erst mal: primero)",
+        "ganz": "totalmente",
+        "niemand": "nadie",
+        "dritten": "tercer",
+        "stock": "piso",
+        "nächstes": "(nächstes Jahr: el año que viene)",
+        "richtig": "correcto",
+        "familie": "familia",
+        "wieder": "otra vez"
+      },
+      "questions": [
+        [
+          "¿Qué pasa mientras hacen planes?",
+          [
+            "se terminan peleando",
+            "se dan cuenta de que ganaron",
+            "se les pierde el billete"
+          ],
+          "se terminan peleando"
+        ],
+        [
+          "¿Qué propone la abuela?",
+          [
+            "comprar una casa para todos",
+            "mirar los números antes de discutir",
+            "darle el caballo a Lena"
+          ],
+          "mirar los números antes de discutir"
+        ],
+        [
+          "¿Por qué la madre dice «por suerte»?",
+          [
+            "porque el billete salió barato",
+            "porque les tocó un premio chico",
+            "porque no van a tener que mudarse"
+          ],
+          "porque no van a tener que mudarse"
+        ]
+      ],
+      "vf": [
+        [
+          "Lena möchte ein Pferd haben.",
+          "richtig"
+        ],
+        [
+          "Der Vater möchte am Meer wohnen.",
+          "falsch",
+          "Die Mutter möchte am Meer wohnen, der Vater in den Bergen."
+        ],
+        [
+          "Das Los kostet zehn Euro.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Familie hat gewonnen.",
+          "falsch",
+          "Keine ist richtig."
+        ],
+        [
+          "Tom würde gern allein wohnen.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que imaginan algo",
+        "targets": [
+          "hätten",
+          "würde",
+          "würdest",
+          "wärst",
+          "wäre",
+          "hätte",
+          "wären",
+          "müssten",
+          "könnte"
+        ]
+      }
+    },
+    {
       "id": "w-26",
       "week": 26,
-      "n": 37,
+      "n": 49,
       "level": "B1",
       "emoji": "🚋",
       "title": "Ein Putsch ohne Strom",
@@ -3718,9 +5000,122 @@
       }
     },
     {
+      "id": "w-26b",
+      "week": 26,
+      "n": 50,
+      "level": "B1",
+      "emoji": "📢",
+      "title": "Grund dafür ist ein Schaf",
+      "tema": "vida",
+      "grammar": "el genitivo (wegen des…, der Anfang der Reise) y las preguntas indirectas con ob, wann, warum",
+      "text": "Der Zug nach Hannover steht. Niemand weiß, warum er steht und wann er weiterfährt.\n\nAm Anfang der Reise hat jeder auf sein Handy gesehen. Jetzt sieht eine Frau aus dem Fenster. «Wissen Sie, ob wir schon in der Nähe von Göttingen sind?», fragt sie ihren Nachbarn.\n\nEine Stimme sagt: «Wegen eines Tieres auf der Strecke haben wir etwa dreißig Minuten Verspätung. Grund dafür ist ein Schaf.»\n\nEin Schaf! Der ganze Wagen lacht. Ein Mann fragt, ob jemand das Schaf sehen kann. Ein Kind möchte wissen, wie das Schaf heißt.\n\nNach einer Stunde teilt eine alte Frau die Hälfte ihres Kuchens mit einem Studenten. Der Student erklärt ihr, wie man mit dem Handy telefoniert und Fotos schickt. Während der Pause ruft sie ihre Tochter an: «Ich weiß nicht, wann ich ankomme. Aber es ist sehr nett hier!»\n\nDann sagt die Stimme: «Das Schaf ist gegangen. Wir danken Ihnen und auch dem Schaf.»\n\nAm Ende der Reise sagen alle «Tschüss» und «Alles Gute». Das passiert in deutschen Zügen fast nie. Die Mutter des Kindes fragt sich noch heute, ob das Schaf wirklich da war.",
+      "gloss": {
+        "schaf": "oveja",
+        "weiterfährt": "sigue viaje",
+        "nähe": "(in der Nähe von: cerca de)",
+        "stimme": "voz",
+        "tieres": "animal",
+        "strecke": "vía",
+        "etwa": "más o menos",
+        "minuten": "minutos",
+        "verspätung": "demora",
+        "grund": "motivo",
+        "dafür": "de eso",
+        "ganze": "todo",
+        "wagen": "vagón",
+        "lacht": "se ríe",
+        "jemand": "alguien",
+        "teilt": "comparte",
+        "hälfte": "mitad",
+        "student": "estudiante",
+        "studenten": "estudiante",
+        "erklärt": "explica",
+        "pause": "pausa",
+        "tochter": "hija",
+        "ende": "final",
+        "anfang": "principio",
+        "passiert": "pasa",
+        "zügen": "trenes",
+        "fast": "casi",
+        "nie": "nunca",
+        "wirklich": "de verdad",
+        "deutschen": "alemanes",
+        "gute": "(alles Gute: que te vaya bien)",
+        "telefoniert": "habla por teléfono",
+        "fotos": "fotos",
+        "jeder": "cada uno",
+        "niemand": "nadie",
+        "nachbarn": "el de al lado",
+        "handy": "celular",
+        "steht": "está parado",
+        "stunde": "hora"
+      },
+      "questions": [
+        [
+          "¿Por qué está parado el tren?",
+          [
+            "porque se rompió el motor",
+            "porque hay un animal en la vía",
+            "porque el maquinista bajó"
+          ],
+          "porque hay un animal en la vía"
+        ],
+        [
+          "¿Qué cambia entre los pasajeros?",
+          [
+            "se enojan y piden la plata",
+            "se bajan y siguen a pie",
+            "empiezan a hablar y a compartir"
+          ],
+          "empiezan a hablar y a compartir"
+        ],
+        [
+          "¿Qué duda le queda a la madre?",
+          [
+            "si la oveja existió de verdad",
+            "si llegó en el tren correcto",
+            "si el estudiante era sincero"
+          ],
+          "si la oveja existió de verdad"
+        ]
+      ],
+      "vf": [
+        [
+          "Am Anfang der Reise haben alle viel gesprochen.",
+          "falsch",
+          "Am Anfang der Reise hat jeder auf sein Handy gesehen."
+        ],
+        [
+          "Die alte Frau teilt ihren Kuchen.",
+          "richtig"
+        ],
+        [
+          "Der Student fährt nach Berlin.",
+          "steht nicht im Text"
+        ],
+        [
+          "Das Schaf ist am Ende weg.",
+          "richtig"
+        ],
+        [
+          "Der Zug war sehr alt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que meten una pregunta adentro de otra frase",
+        "targets": [
+          "warum",
+          "wann",
+          "ob",
+          "wie"
+        ]
+      }
+    },
+    {
       "id": "w-27",
       "week": 27,
-      "n": 38,
+      "n": 51,
       "level": "B1",
       "emoji": "🌹",
       "title": "Papier aus der Luft",
@@ -3837,7 +5232,7 @@
     {
       "id": "w-28",
       "week": 28,
-      "n": 39,
+      "n": 52,
       "level": "B1",
       "emoji": "🧱",
       "title": "Tunnel 29",
@@ -3949,7 +5344,7 @@
     {
       "id": "w-29",
       "week": 29,
-      "n": 40,
+      "n": 53,
       "level": "B1",
       "emoji": "🌾",
       "title": "Getreide, Geld und Theorie",
@@ -4061,7 +5456,7 @@
     {
       "id": "w-30",
       "week": 30,
-      "n": 41,
+      "n": 54,
       "level": "B1",
       "emoji": "🧳",
       "title": "Ein Tag zu spät",
@@ -4158,7 +5553,7 @@
     {
       "id": "w-31",
       "week": 31,
-      "n": 42,
+      "n": 55,
       "level": "B1",
       "emoji": "⏱️",
       "title": "Eine Küche mit der Stoppuhr",
@@ -4260,7 +5655,7 @@
     {
       "id": "w-32",
       "week": 32,
-      "n": 43,
+      "n": 56,
       "level": "B1",
       "emoji": "🕯️",
       "title": "Vierzehn Sekunden",
@@ -4373,7 +5768,7 @@
     {
       "id": "w-33",
       "week": 33,
-      "n": 44,
+      "n": 57,
       "level": "B2",
       "emoji": "🗿",
       "title": "Trauernde Eltern",
@@ -4488,7 +5883,7 @@
     {
       "id": "w-34",
       "week": 34,
-      "n": 45,
+      "n": 58,
       "level": "B2",
       "emoji": "🛵",
       "title": "Ein Moped für den Millionsten",
@@ -4586,7 +5981,7 @@
     {
       "id": "w-35",
       "week": 35,
-      "n": 46,
+      "n": 59,
       "level": "B2",
       "emoji": "⚖️",
       "title": "Vier Arten von Schuld",
@@ -4707,7 +6102,7 @@
     {
       "id": "w-36",
       "week": 36,
-      "n": 47,
+      "n": 60,
       "level": "B2",
       "emoji": "☁️",
       "title": "Die Wolke fragt nicht nach dem Pass",
@@ -4819,7 +6214,7 @@
     {
       "id": "w-37",
       "week": 37,
-      "n": 48,
+      "n": 61,
       "level": "B2",
       "emoji": "🕵️",
       "title": "Der Junge ohne Geschichte",
@@ -4923,7 +6318,7 @@
     {
       "id": "w-38",
       "week": 38,
-      "n": 49,
+      "n": 62,
       "level": "B2",
       "emoji": "❄️",
       "title": "Die Lösung im Schnee",
@@ -5042,7 +6437,7 @@
     {
       "id": "w-39",
       "week": 39,
-      "n": 50,
+      "n": 63,
       "level": "B2",
       "emoji": "🏛️",
       "title": "Einsamkeit und Freiheit",
@@ -5147,7 +6542,7 @@
     {
       "id": "w-40",
       "week": 40,
-      "n": 51,
+      "n": 64,
       "level": "B2",
       "emoji": "⚖️",
       "title": "Unantastbar",
@@ -5265,7 +6660,7 @@
     {
       "id": "w-41",
       "week": 41,
-      "n": 52,
+      "n": 65,
       "level": "B2",
       "emoji": "🦴",
       "title": "Der Bruch unter der Haut",
@@ -5388,7 +6783,7 @@
     {
       "id": "w-42",
       "week": 42,
-      "n": 53,
+      "n": 66,
       "level": "B2",
       "emoji": "🪧",
       "title": "Eine Straße wechselt den Namen",
@@ -5509,7 +6904,7 @@
     {
       "id": "w-43",
       "week": 43,
-      "n": 54,
+      "n": 67,
       "level": "C1",
       "emoji": "✂️",
       "title": "Als hätte er es selbst geschrieben",
@@ -5629,7 +7024,7 @@
     {
       "id": "w-44",
       "week": 44,
-      "n": 55,
+      "n": 68,
       "level": "C1",
       "emoji": "🪲",
       "title": "Tomaten, Käfer und andere Wörter",
@@ -5738,7 +7133,7 @@
     {
       "id": "w-45",
       "week": 45,
-      "n": 56,
+      "n": 69,
       "level": "C1",
       "emoji": "🗂️",
       "title": "Betreff: Einsicht in meine Akte",
@@ -5853,7 +7248,7 @@
     {
       "id": "w-46",
       "week": 46,
-      "n": 57,
+      "n": 70,
       "level": "C1",
       "emoji": "☕",
       "title": "Wer hört hier eigentlich zu?",
@@ -5969,7 +7364,7 @@
     {
       "id": "w-47",
       "week": 47,
-      "n": 58,
+      "n": 71,
       "level": "C1",
       "emoji": "✍️",
       "title": "Ein Satz am linken Rand",
@@ -6087,7 +7482,7 @@
     {
       "id": "w-48",
       "week": 48,
-      "n": 59,
+      "n": 72,
       "level": "C1",
       "emoji": "🕯️",
       "title": "Kann ein Land trauern?",
@@ -6211,7 +7606,7 @@
     {
       "id": "w-49",
       "week": 49,
-      "n": 60,
+      "n": 73,
       "level": "C1",
       "emoji": "🖼️",
       "title": "Was fehlt der besten Kopie?",
@@ -6329,7 +7724,7 @@
     {
       "id": "w-50",
       "week": 50,
-      "n": 61,
+      "n": 74,
       "level": "C1",
       "emoji": "🏘️",
       "title": "Dorf oder Großstadt?",
@@ -6441,7 +7836,7 @@
     {
       "id": "w-51",
       "week": 51,
-      "n": 62,
+      "n": 75,
       "level": "C1",
       "emoji": "🥔",
       "title": "Erdäpfelsalat bleibt Erdäpfelsalat",
@@ -6549,7 +7944,7 @@
     {
       "id": "w-52",
       "week": 52,
-      "n": 63,
+      "n": 76,
       "level": "C1",
       "emoji": "🎙️",
       "title": "Zumutbar",

@@ -37,12 +37,12 @@ P | ¿Qué es *das Badezimmer*? | (Bad + Zimmer) | el baño / la bañera / la pi
 H | Ich koche in der ___. | Küche | *Kochen* y *Küche* son parientes, como «cocinar» y «cocina».
 # 6
 P | En un aviso dice «3 Zi., Kü., Bad, Balkon». ¿Qué es *Zi.*? | 3 Zi. | Zimmer / Ziel / Zeit | *Zi.* es *Zimmer*. Los avisos se pagan por letra.
-P | En un aviso dice «800 € kalt». ¿Qué quiere decir *kalt*? | 800 € kalt | sin los gastos / sin calefacción / el precio bajó | *Kaltmiete* es el alquiler solo. *Warm* suma los gastos.
+P | En un aviso dice «800 € kalt». ¿Qué quiere decir *kalt*? | 800 € kalt | sin los gastos / el departamento es frío / el precio bajó | *Kaltmiete* es el alquiler solo. *Warm* suma los gastos.
 Q | Preguntale al dueño, de usted. | (¿Cuánto sale el alquiler?) Wie hoch … | Wie hoch ist die Miete? | «¿Qué tan alto es?»: así se pregunta un alquiler.
 Q | Preguntale al dueño, de usted. | (¿El departamento es tranquilo?) | Ist die Wohnung ruhig? | Verbo primero, y *ruhig* sin terminación.
 # 7
-E | Ist ___ da? – Nein, niemand. | jemand / niemand / etwas | Preguntás por una persona cualquiera: *jemand*.
-E | Möchtest du ___ trinken? | etwas / jemand / nichts | «Algo»: *etwas*. *Jemand* es «alguien».
+E | Ist ___ da? – Ja, Paul. | jemand / niemand / etwas | Preguntás por una persona cualquiera: *jemand*.
+E | Möchtest du ___ trinken? (algo) | etwas / jemand / nichts | «Algo»: *etwas*. *Jemand* es «alguien».
 E | Ich habe keine Lampe. Ich brauche ___. | eine / ein / einen | «Una», sola: *die Lampe* → *eine*.
 E | Hast du einen Schlüssel? – Nein, ich habe ___. | keinen / kein / keine | *Der Schlüssel*, y es lo que no tenés: *keinen*.
 T | No tengo nada. | Ich habe nichts. | *Nichts* ya niega: no va *nicht* también.

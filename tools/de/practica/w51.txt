@@ -25,8 +25,8 @@ P | ¿Cómo es el perro? | Der Hund ist ganz brav. | se porta bien / está furio
 P | ¿Adónde van? | Wir gehen heute in ein Lokal. | a un bar o un restaurante / a un local de ropa / a un partido de local | *Das Lokal* es para comer o tomar algo.
 P | ¿Qué hay el sábado? | Am Samstag gibt es eine Demonstration. | una marcha en la calle / una muestra de un producto / una prueba matemática | *Die Demonstration* es sobre todo la manifestación.
 P | ¿Qué hizo? | Sie hat ihr Studium absolviert. | terminó la carrera / dejó la carrera / fue perdonada | *Absolvieren* es completar. No tiene que ver con «absolver».
-X | Danke für das schöne {Regal=Geschenk}! | Agradecés un regalo: *das Geschenk*.
-T | El regalo está en la estantería. | Das Geschenk ist im Regal. ~ Das Geschenk liegt im Regal. ~ Das Geschenk steht im Regal. | Las dos palabras juntas, cada una en su lugar.
+X | Ein Buch ist immer ein schönes {Regal=Geschenk}. | Un regalo es *das Geschenk*; *das Regal* es la estantería.
+T | El regalo está en la estantería. | Das Geschenk ist im Regal. ~ Das Geschenk liegt im Regal. ~ Das Geschenk steht im Regal. ~ Das Geschenk ist auf dem Regal. ~ Das Geschenk liegt auf dem Regal. | Las dos palabras juntas, cada una en su lugar.
 D | Das Geschenk liegt im Regal. | *Geschenk*, el regalo; *Regal*, la estantería.
 D | Ich habe mir eine Notiz gemacht. | *Notiz* se dice «notíts», con la fuerza al final.
 # 0

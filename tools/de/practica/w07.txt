@@ -28,7 +28,7 @@ H | Mama, ___ ich ein Eis essen? (permiso) | darf ~ kann | *Dürfen* en singular
 X | Du {musst nicht=darfst nicht} hier rauchen. Das ist verboten! (está prohibido) | Prohibir es *darfst nicht*. *Musst nicht* es «no hace falta».
 T | ¿Puedo pasar? (entrar: reinkommen; pedís permiso) | Darf ich reinkommen? ~ Kann ich reinkommen? | Permiso: *darf ich*.
 # 5
-O | (¿Podés ayudarme?) | Kannst du mir helfen? / Du kannst mir helfen? / Kannst mir du helfen? | En la pregunta, el modal va primero y el otro verbo sigue último.
+O | (¿Podés ayudarme?) | Kannst du mir helfen? / Du mir helfen kannst? / Kannst mir du helfen? | En la pregunta, el modal va primero y el otro verbo sigue último.
 Q | Hacela pregunta. | Du musst heute arbeiten. | Musst du heute arbeiten? | *Musst* pasa al primer lugar y *arbeiten* no se mueve.
 Q | Decí que no. | Ich kann heute kommen. | Ich kann heute nicht kommen. | *Nicht* va justo antes del verbo del final.
 # 6
