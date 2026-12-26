@@ -1,0 +1,56 @@
+# 0
+E | Das Geschenk ist für ___ Bruder. | meinen / meinem / mein | *Für* va siempre con acusativo: *meinen*.
+E | Ich trinke Kaffee ohne ___. | Zucker / den Zucker / Zuckers | «Sin azúcar», sin artículo, como acá.
+H | Ohne ___ Ausweis geht es nicht. (tu) | deinen | *Ohne* + acusativo: *der Ausweis* → *deinen Ausweis*.
+X | Er ist gegen {dem=den} Plan. | *Gegen* va con acusativo.
+T | El paquete es para mi papá. | Das Paket ist für meinen Vater. | *Für* + *meinen Vater*.
+# 1
+E | Der Brief ist für ___. (vos) | dich / dir / du | *Für* + acusativo: *dich*.
+E | Ohne ___ fahre ich nicht. (él) | ihn / ihm / er | *Ohne* + acusativo: *ihn*.
+X | Ist das Paket für {mir=mich}? | «Para mí» es *für mich*: acusativo.
+T | Sin ustedes no vamos. (a amigos) | Ohne euch gehen wir nicht. ~ Ohne euch fahren wir nicht. ~ Wir gehen nicht ohne euch. ~ Wir fahren nicht ohne euch. | *Ohne euch* ocupa el primer lugar: después, el verbo.
+# 2
+E | Ich wohne bei ___ Eltern. | meinen / meine / meiner | *Bei* va con dativo: en plural, *meinen*.
+E | Nach ___ Arbeit gehe ich einkaufen. | der / die / dem | *Nach* va con dativo: *die Arbeit* → *der Arbeit*.
+H | Ich zahle mit ___ Karte. (la) | der | *Mit* + dativo: *die Karte* → *der Karte*.
+H | Sie spricht mit ___ Kollegen. (un, uno solo) | einem | *Mit* + dativo: *einem*. Y *Kollege* suma su *-n*.
+X | Er kommt aus {das=dem} Haus. | *Aus* pide dativo: *dem Haus*.
+T | Vivo con mi hermano. | Ich wohne mit meinem Bruder zusammen. ~ Ich wohne mit meinem Bruder. ~ Ich wohne bei meinem Bruder. | *Mit* y *bei* van con dativo: *meinem*.
+# 3
+E | Ich muss heute ___ Arzt. | zum / zur / nach | A una persona, *zu*: *zu dem* → *zum*.
+E | Sie geht ___ Post. | zur / zum / nach | *Die Post*: *zu der* → *zur*.
+E | Um sechs gehe ich ___ Hause. | nach / zu / in | Ir a casa: *nach Hause*.
+E | Heute bleibe ich ___ Hause. | zu / nach / in | Estar en casa: *zu Hause*.
+X | Ich fahre {zu=nach} Berlin. | A una ciudad, *nach*.
+T | Estoy en lo del médico. | Ich bin beim Arzt. ~ Ich bin bei dem Arzt. | Estar en lo de alguien es *bei*: *bei dem* → *beim*.
+T | Voy a lo de mi tía. | Ich gehe zu meiner Tante. ~ Ich fahre zu meiner Tante. | A una persona, *zu* + dativo: *meiner Tante*.
+# 4
+E | Das ist ein Brief ___ meiner Oma. | von / aus / bei | De parte de alguien: *von*.
+E | Er nimmt das Geld ___ der Tasche. | aus / von / bei | De adentro: *aus*.
+E | Ich komme gerade ___ Arbeit. | von der / aus der / von die | Del trabajo, como lugar de donde venís: *von der*.
+# 5
+E | Ich wohne ___ zwei Jahren hier. | seit / vor / für | Sigue pasando: *seit*, con el verbo en presente.
+E | ___ zwei Jahren habe ich ein Konto eröffnet. | Vor / Seit / Ab | Pasó una vez y terminó: *vor*.
+X | Seit einem Jahr {habe ich Deutsch gelernt=lerne ich Deutsch}. | Todavía lo estás aprendiendo: va en presente.
+T | Trabajo acá desde hace tres meses. | Ich arbeite seit drei Monaten hier. ~ Seit drei Monaten arbeite ich hier. | *Seit* + dativo plural, *drei Monaten*, y el verbo en presente.
+# 6
+E | Bitte ___ Sie das Formular aus. | füllen / schreiben / machen | *Ausfüllen* es llenar un formulario.
+E | Ich muss Geld ___. (sacar del cajero) | abheben / überweisen / bezahlen | Sacar plata: *abheben*, «levantar».
+P | En el banco te dicen «Bitte unterschreiben Sie hier». ¿Qué hacés? | Bitte unterschreiben Sie hier. | firmás / pagás / esperás tu turno | *Unter* es debajo y *schreiben*, escribir: firmar.
+Q | Pedilo de usted, con «Ich möchte». | (abrir una cuenta) | Ich möchte ein Konto eröffnen. ~ Ich möchte bitte ein Konto eröffnen. | *Ein Konto eröffnen*, con el verbo al final.
+# 7
+E | Ich war gestern ___ Ana. (en su casa) | bei / zu / mit | Estabas en lo de una persona: *bei*.
+E | Kommst du mit ___ Kino? | ins / im / zu | Vas adentro: *in das* → *ins*.
+Q | Decí de dónde venís. | Ich war beim Arzt. → Ich komme ___ Arzt. | vom ~ von dem | *Zum, beim, vom*: el trío de las personas.
+Q | Decí adónde vas. | Ich wohne in der Schweiz. → Ich fahre ___ Schweiz. | in die | Adónde: *in* + acusativo, porque *die Schweiz* lleva artículo.
+# 8
+E | Ich komme ___ einer Stunde zurück. (contando desde ahora) | in / nach / seit | Dentro de una hora, contando desde ahora: *in*.
+E | ___ Montag habe ich Urlaub. (a partir del) | Ab / Seit / Bis | De ahí para adelante: *ab*.
+E | Das Amt ist ___ zwölf Uhr offen. (hasta) | bis / ab / um | Hasta un límite: *bis*.
+T | Dentro de dos semanas viajo a Austria. (viajar: fahren) | In zwei Wochen fahre ich nach Österreich. ~ Ich fahre in zwei Wochen nach Österreich. | *In* es «dentro de». El tiempo va antes del lugar.
+# 9
+E | Ich koche für ___ Freunde. | meine / meinen / meiner | *Für*, acusativo plural: *meine*.
+E | Ich koche mit ___ Freunden. | meinen / meine / meiner | *Mit*, dativo plural: *meinen*, y *Freunden* con *-n*.
+X | Sie geht ohne {ihrem=ihren} Hund aus dem Haus. | *Ohne* va con acusativo: *ihren*.
+D | Ich gehe mit meiner Freundin zur Bank. | *Mit* y *zu*: los dos piden dativo, *meiner* y *zur*.
+D | Seit wann haben Sie das Konto? | *Seit wann*: «desde cuándo».

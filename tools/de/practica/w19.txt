@@ -1,0 +1,53 @@
+# 0
+E | Meine Schwester ist ___. | Ingenieurin / eine Ingenieurin / Ingenieur | Sin artículo, como en castellano, y en femenino: *-in*.
+Q | Escribí la forma para una mujer. | der Koch → die ___ | Köchin | *-in* y los dos puntitos: *Köchin*.
+Q | Escribí la forma para una mujer. | der Kellner → die ___ | Kellnerin | Solo suma *-in*.
+X | Paul ist {ein Koch=Koch} von Beruf. | La profesión va sin artículo.
+T | ¿A qué se dedica usted? | Was sind Sie von Beruf? ~ Was machen Sie beruflich? | «¿Qué es usted de profesión?»: *was sind Sie von Beruf*.
+# 1
+E | Ich arbeite ___ Koch. | als / wie / bei | «De cocinero»: *als*. *Wie* sería «como si fuera».
+E | Sie arbeitet ___ einer Bank. (la empresa) | bei / als / an | Para quién trabajás: *bei*, con dativo.
+E | Er arbeitet ___ einem Restaurant. (el lugar) | in / als / von | En qué lugar: *in* con dativo.
+T | Trabajo de vendedor en una empresa grande. (hombre; con bei) | Ich arbeite als Verkäufer bei einer großen Firma. | *Als* sin artículo; *bei* + dativo, *einer großen*.
+# 2
+E | Das ist ein ___ Beruf. | interessanter / interessante / interessantes | *Der Beruf*: *ein* no muestra la *-r*, y la pone el adjetivo.
+E | Das ist ein ___ Büro. | modernes / moderner / moderne | *Das Büro*: la *-s* que le falta a *ein* va al adjetivo.
+E | Sie ist eine ___ Kollegin. | nette / netter / nettes | *Eine* ya termina en *-e*, y el adjetivo también.
+Q | Pasalo a «ein». | der gute Vertrag → ein ___ Vertrag | guter | La *-r* de *der* se muda al adjetivo.
+Q | Pasalo a «ein». | das hohe Gehalt → ein ___ Gehalt | hohes | La *-s* de *das* se muda al adjetivo. Y *hoch* pierde la *c*.
+X | Er ist ein {nette=netter} Chef. | *Der Chef* → *ein netter Chef*.
+# 3
+E | Ich suche einen ___ Job. | neuen / neuer / neue | *Einen* ya muestra el caso: el adjetivo lleva *-en*.
+E | Ich spreche mit meiner ___ Chefin. | neuen / neue / neuer | *Mit* pide dativo: *-en*.
+E | Sie hat ein ___ Gehalt. | gutes / guten / gute | *Das Gehalt*: lo que tiene, y *ein* no dice nada, *gutes*.
+H | Er arbeitet in einem ___ Büro. (klein) | kleinen | *Einem* ya muestra el dativo: *-en*.
+H | Wir haben einen ___ Kunden. (wichtig) | wichtigen | *Einen* + *-en*. Y *der Kunde* también suma su *-n*.
+X | Sie arbeitet bei einer {großer=großen} Firma. | *Einer* ya muestra el dativo: *-en*.
+T | Tengo un jefe nuevo. | Ich habe einen neuen Chef. | *Der Chef* es a quien tenés: *einen neuen*.
+T | Busco un puesto interesante. | Ich suche eine interessante Stelle. | *Die Stelle*: *eine interessante*, sin cambios.
+# 4
+E | Der alte Chef war ein ___ Chef. | guter / gute / guten | Con *der*, *alte*; con *ein*, *guter*: la *-r* tiene que aparecer una vez.
+X | Das ist ein {schöne=schönes} Zimmer. | *Das Zimmer*: la *-s* pasa al adjetivo.
+# 5
+E | ___ Kaffee ist teuer. | Guter / Gute / Gutes | *Der Kaffee* sin artículo: el adjetivo toma la *-r*.
+E | Ich trinke gern ___ Milch. | kalte / kalter / kalten | *Die Milch* sin artículo: *-e*.
+E | Wir suchen ___ Mitarbeiter. (varios) | freundliche / freundlichen / freundlicher | Plural sin artículo: el adjetivo toma la *-e* de *die*.
+H | Ich arbeite gern mit ___ Leuten. (nett) | netten | *Mit den Leuten* sin artículo: queda la *-n*, *netten*.
+X | {Frischen=Frisches} Brot schmeckt am besten. | *Das Brot* sin artículo: la *-s* va al adjetivo.
+# 6
+E | Ich ___ mich um die Stelle. | bewerbe / suche / verdiene | Postularse es *sich bewerben um*.
+P | ¿Qué llevás a una entrevista? | (tu recorrido, en una hoja) | den Lebenslauf / das Gehalt / die Anzeige | *Leben* + *Lauf*: el recorrido de tu vida.
+P | En un aviso dice «Teilzeit». ¿Qué ofrecen? | Teilzeit | un trabajo de medio día / un trabajo de día entero / un trabajo por un mes | *Teil* es «parte»: parte del tiempo. *Vollzeit* es todo.
+# 7
+E | Mein Nachbar ist ___. | Deutscher / Deutsche / Deutsch | Un hombre alemán: *Deutscher*, con la *-r*. *Deutsch* es el idioma.
+E | Lena ist ___. | Deutsche / Deutscher / Deutsch | Una mujer alemana: *Deutsche*.
+E | Gibt es etwas ___? | Neues / Neue / Neuer | Después de *etwas*, con mayúscula y *-es*.
+T | Hoy no pasó nada especial. (nada especial: nichts …, de «besonders») | Heute ist nichts Besonderes passiert. | *Nichts Besonderes*: mayúscula y *-es*, como *etwas Neues*.
+# 8
+E | Ich komme um acht und ___ einen Kuchen mit. | bringe / nehme / hole | Llegás con la torta: *mitbringen*.
+E | Es regnet. ___ den Schirm mit! (salís de casa) | Nimm / Bring / Hol | Se va con el paraguas: *mitnehmen*.
+E | Warte hier, ich ___ den Lebenslauf. (voy y vuelvo) | hole / bringe / trage | Ir a buscar algo y volver es *holen*.
+E | Er ___ eine blaue Jacke. (la tiene puesta) | trägt / bringt / holt | Llevar puesto es *tragen*.
+T | ¿Trajiste el currículum? | Hast du den Lebenslauf mitgebracht? | Llegaste con él: *mitgebracht*, con el *ge-* en el medio.
+D | Sie ist eine gute Chefin. | *Eine gute*: dos *-e* seguidas.
+D | Wir suchen einen freundlichen Kellner. | *Einen freundlichen*: las dos terminan en *-en*.

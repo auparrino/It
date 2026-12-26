@@ -1,0 +1,65 @@
+# 0
+Q | Sacá a la persona: empezá con «Es wird». | Viele behaupten, dass Kinder zu wenig lesen. | Es wird behauptet, dass Kinder zu wenig lesen. ~ Es wird oft behauptet, dass Kinder zu wenig lesen. | «Se afirma que»: *es wird behauptet, dass*.
+Q | Sacá a la persona: empezá con «Im Folgenden». | Ich vergleiche zwei Modelle. | Im Folgenden werden zwei Modelle verglichen. | Son dos modelos: *werden*, enseguida de *im Folgenden*.
+E | In dieser Arbeit wird untersucht, ___ die Methode funktioniert. | ob / dass / wenn | Todavía no se sabe si funciona: *ob*.
+E | Es wurde nachgewiesen, ___ die Methode funktioniert. | dass / ob / wenn | Ya está probado: *dass*.
+X | Häufig {es wird=wird} behauptet, dass das falsch ist. | *Häufig* ocupa el primer lugar, y el *es* desaparece.
+O | (Se supone que los precios suben.) | Es wird angenommen, dass die Preise steigen. / Es wird angenommen, dass die Preise steigen werden angenommen. / Es angenommen wird, dass die Preise steigen. | *Es wird* + participio, coma, y *dass* con el verbo al final.
+# 1
+E | Es handelt sich ___ einen Aufsatz. | um / von / mit | «Se trata de»: *es handelt sich um*, con acusativo.
+E | Es kommt ___ die Frage an. | auf / von / um | «Depende de»: *es kommt auf … an*.
+E | ___ handelt sich um ein neues Problem. | Es / Das / Dies | El *es* de esta frase no se cambia por nada.
+Q | Empezá con «Es zeigt sich, dass». | Die Methode funktioniert gut. | Es zeigt sich, dass die Methode gut funktioniert. | «Se ve que»: *es zeigt sich*, y el verbo al final.
+X | Es handelt sich um {ein=einen} Fehler. | *Um* pide acusativo: *der Fehler* → *einen Fehler*.
+T | Se trata de un malentendido. | Es handelt sich um ein Missverständnis. | *Es handelt sich um*: ni «se» ni «de» se traducen palabra por palabra.
+# 2
+P | ¿Qué hace el autor? | Es sei darauf hingewiesen, dass die Gruppe klein war. | te señala algo / cita a otro / imagina algo | «Cabe señalar que»: es una frase hecha de los libros.
+P | ¿Qué te pide? | Man beachte Tabelle 3. | que mires la tabla 3 / que hagas una tabla / que ignores la tabla 3 | *Man beachte*, «obsérvese».
+E | Es ___ darauf hingewiesen, dass es Ausnahmen gibt. | sei / ist / wäre | La frase hecha va con *sei*: *es sei darauf hingewiesen*.
+# 3
+Q | Decilo con «ist … zu». | Man darf das Risiko nicht unterschätzen. | Das Risiko ist nicht zu unterschätzen. | *Das Risiko* pasa a mandar, y *zu unterschätzen* cierra.
+Q | Decilo con «ist … zu». | Man kann dieses Ergebnis kaum erklären. | Dieses Ergebnis ist kaum zu erklären. | «Casi no se puede explicar»: *ist kaum zu erklären*.
+Q | Empezá con «Es ist davon auszugehen, dass». | Die Preise steigen weiter. | Es ist davon auszugehen, dass die Preise weiter steigen. | *Ausgehen von*: por eso *davon*, y el *zu* se mete en *auszugehen*.
+X | Es ist davon {zu ausgehen=auszugehen}, dass er recht hat. | En los que se parten, el *zu* va en el medio.
+P | ¿Obliga o dice que se puede? | Der Text ist leicht zu verstehen. | dice que se puede / obliga / prohíbe | *Leicht* lo aclara: es fácil de entender.
+# 4
+E | Sie ___ das Formular auszufüllen. (tienen que) | haben / sind / werden | Manda la persona: *haben … zu*.
+E | Das Formular ___ auszufüllen. | ist / hat / wird | Manda el papel: *sein … zu*.
+Q | Achicalo: ponelo adelante, con «zu». | die Frage, die man klären muss → die … Frage | die zu klärende Frage | «La pregunta a aclarar»: *zu* + *klärend* + *-e*.
+Q | Abrilo con una relativa y «müssen». | die zu lösenden Probleme → die Probleme, die … | die gelöst werden müssen ~ die man lösen muss ~ die wir lösen müssen | «Los problemas a resolver»: hay que resolverlos.
+# 5
+E | Man sollte auch andere Ursachen in Betracht ___. | ziehen / stellen / bringen | «Tener en cuenta» es *in Betracht ziehen*.
+E | Die Autorin ___ die Theorie in Frage. | stellt / zieht / bringt | «Poner en duda»: *in Frage stellen*.
+E | Er hat seine Meinung zum Ausdruck ___. | gebracht / gestellt / gezogen | «Expresar»: *zum Ausdruck bringen*.
+Q | Decilo con «in Frage stellen». | Viele bezweifeln das Ergebnis. | Viele stellen das Ergebnis in Frage. ~ Viele stellen das Ergebnis infrage. | *Stellen* segundo e *in Frage* al final.
+# 6
+E | Das Gesetz ___ am 1. Januar in Kraft. | tritt / nimmt / kommt | «Entrar en vigor»: *in Kraft treten*, con *tritt*.
+E | Die Studie ___ einen wichtigen Beitrag zur Forschung. | leistet / nimmt / tritt | «Hacer un aporte»: *einen Beitrag leisten zu*.
+E | Der Artikel übt Kritik ___ der Regierung. | an / zu / von | *Kritik üben an* + dativo.
+U | weil | Der Text ist wichtig. Er leistet einen Beitrag zur Diskussion. | Der Text ist wichtig, weil er einen Beitrag zur Diskussion leistet. | *Leistet* cierra; la frase hecha queda junta en el medio.
+# 7
+Q | Decilo con «kommen». | Man brachte das Thema zur Sprache. → Das Thema … | Das Thema kam zur Sprache. | Sin nadie que lo haga: *kommen* en vez de *bringen*.
+E | Diese Methode ___ oft Anwendung. | findet / kommt / steht | «Se aplica»: *Anwendung finden*.
+E | Heute ___ ein neues Modell zur Diskussion. | steht / stellt / findet | Está en discusión: *stehen*. Con *stellen* alguien lo pone.
+D | Es handelt sich um ein neues Problem. | *Es handelt sich um*: la frase entera, sin cortes.
+D | Es ist davon auszugehen, dass er recht hat. | *Auszugehen*: el *zu* suena en el medio.
+# 0
+Q | Empezá con «Es wird angenommen, dass». | Die Zahl steigt weiter. | Es wird angenommen, dass die Zahl weiter steigt. ~ Es wird angenommen, dass die Zahl weiter steigen wird. | «Se supone que»: nadie aparece, y *steigt* va al final.
+Q | Empezá con «In dieser Arbeit wird untersucht, ob». | Hilft die Methode den Kindern? | In dieser Arbeit wird untersucht, ob die Methode den Kindern hilft. | La pregunta del trabajo se mete con *ob*, y *hilft* cierra.
+T | Se afirma que el método funciona. (con «Es wird»; la palabra: behaupten) | Es wird behauptet, dass die Methode funktioniert. | *Es wird behauptet, dass*, y el verbo al final.
+# 1
+Q | Empezá con «Daraus ergibt sich, dass». | Weitere Studien sind nötig. | Daraus ergibt sich, dass weitere Studien nötig sind. | «De ahí resulta que»: *daraus* ocupa el lugar del *es*.
+Q | Empezá con «Es lässt sich feststellen, dass». | Die Kosten sind gesunken. | Es lässt sich feststellen, dass die Kosten gesunken sind. | «Se puede constatar que»: *gesunken sind*, los dos al final.
+# 2
+Q | Empezá con «Es sei darauf hingewiesen, dass». | Die Gruppe war sehr klein. | Es sei darauf hingewiesen, dass die Gruppe sehr klein war. | «Cabe señalar que»: la fórmula entera, y *war* cierra.
+# 3
+T | No hay que subestimar el problema. (con «ist … zu»; subestimar: unterschätzen) | Das Problem ist nicht zu unterschätzen. | *Unterschätzen* no se parte: *zu* va delante.
+X | Dieses Ergebnis {hat=ist} schwer zu erklären. | Manda la cosa, no la persona: *sein … zu*.
+# 4
+Q | Decilo con «haben … zu». | Alle müssen das Formular ausfüllen. | Alle haben das Formular auszufüllen. | La persona manda: *haben*, y *auszufüllen* al final.
+Q | Achicalo: ponelo adelante, con «zu». | die Punkte, die man besprechen muss → die … Punkte | die zu besprechenden Punkte | «Los puntos a tratar»: *besprechend* + *-en*.
+# 5
+E | Aus den Daten kann man einen Schluss ___. | ziehen / stellen / bringen | «Sacar una conclusión»: *einen Schluss ziehen aus*.
+Q | Decilo con «in Betracht ziehen». | Man sollte beide Fälle berücksichtigen. | Man sollte beide Fälle in Betracht ziehen. | *In Betracht ziehen* junto, al final, detrás de los casos.
+# 6
+Q | Empezá con «Ich weiß nicht, wann». | Wann tritt das Gesetz in Kraft? | Ich weiß nicht, wann das Gesetz in Kraft tritt. | *In Kraft* queda pegado antes de *tritt*, que cierra.

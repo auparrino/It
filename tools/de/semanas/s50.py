@@ -142,8 +142,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Er kommt heute nicht, er ist ___ krank.*", "nämlich", ["nämlich", "denn", "und zwar"],
                       why="*nämlich* da la razón y va adentro de la oración, después del verbo. *denn* iría antes de *er*."),
-                    q("Completá: *Ich rufe dich an, ___ heute Abend.*", "und zwar", ["und zwar", "nämlich", "demnach"],
-                      why="Agrega un detalle a lo ya dicho, cuándo: *und zwar*. *nämlich* daría la razón."),
+                    q("Completá: *Ich rufe dich an, ___ heute Abend.*", "und zwar", ["und zwar", "sondern", "demnach"],
+                      why="Agrega un detalle a lo ya dicho, cuándo: *und zwar*. *sondern* corregiría algo negado, y *demnach* sacaría una conclusión."),
                 ],
             },
             {
@@ -250,7 +250,7 @@ WEEK = {
         ch(1, "Elegí el conector.", "Zunächst wird das Problem beschrieben. ___ werden mögliche Lösungen diskutiert.", "Anschließend", ["Anschließend", "Einerseits", "Im Gegensatz dazu"], "*zunächst … anschließend* = primero … después."),
         ch(1, "Elegí el orden.", "Darüber hinaus ___ eine wichtige Rolle.", "spielt die Familie", ["spielt die Familie", "die Familie spielt", "hat die Familie gespielt"], "El conector ocupa la posición 1: verbo segundo, sujeto detrás."),
         ch(1, "Elegí la palabra.", "Er kommt heute nicht. Er ist ___ krank.", "nämlich", ["nämlich", "denn", "und zwar"], "*nämlich* va dentro de la oración: *Er ist nämlich krank.*"),
-        ch(1, "Elegí la palabra.", "Ich komme morgen, ___ um acht Uhr.", "und zwar", ["und zwar", "nämlich", "demnach"], "*und zwar* agrega una precisión."),
+        ch(1, "Elegí la palabra.", "Ich komme morgen, ___ um acht Uhr.", "und zwar", ["und zwar", "sondern", "demnach"], "*und zwar* agrega una precisión."),
         ch(1, "Elegí el conector.", "Die Stadt hat zwei Millionen Einwohner, ___ doppelt so viele wie vor 50 Jahren.", "das heißt", ["das heißt", "trotzdem", "stattdessen"], "*das heißt* (d. h.) = es decir."),
         ch(1, "Elegí el conector.", "In Spanien isst man spät zu Abend. ___ isst man in Deutschland oft schon um sechs.", "Im Gegensatz dazu", ["Im Gegensatz dazu", "Darüber hinaus", "Folglich"], "Contraste entre dos casos: *im Gegensatz dazu*."),
         ch(1, "¿Qué significa?", "Kinder bzw. Rentner zahlen 5 bzw. 7 Euro.", "Los chicos pagan 5 euros y los jubilados, 7.", ["Los chicos pagan 5 euros y los jubilados, 7.", "Los chicos y los jubilados pagan entre 5 y 7 euros.", "Los chicos o los jubilados pagan 12 euros."], "*bzw.* con dos pares = respectivamente."),

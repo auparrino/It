@@ -1,0 +1,52 @@
+# 0
+Q | Compará. | der Zug (schnell) – der Bus | Der Zug ist schneller als der Bus. | *-er* pegado al adjetivo, y *als*. No hay ninguna palabra para «más».
+Q | Compará. | das Buch (interessant) – der Film | Das Buch ist interessanter als der Film. | También los largos: *interessanter*. No va *mehr*.
+X | Wien ist {mehr schön=schöner} als Köln. | «Más lindo» es una sola palabra: *schöner*.
+X | Der Bus ist billiger {wie=als} der Zug. | Con *-er*, siempre *als*. *Wie* va con *so*.
+T | El hotel es más caro que el departamento. | Das Hotel ist teurer als die Wohnung. | *Teuer* pierde una *e*: *teurer*.
+# 1
+Q | Compará. | mein Bruder (alt) – ich | Mein Bruder ist älter als ich. | *Alt* suma los puntitos: *älter*.
+Q | Compará. | der Winter (kalt) – der Herbst | Der Winter ist kälter als der Herbst. | *Kalt* → *kälter*.
+E | Meine Schwester ist ___ als ich. | jünger / junger / mehr jung | *Jung* suma puntitos: *jünger*.
+X | Berlin ist {großer=größer} als Köln. | *Groß* cambia la vocal: *größer*.
+# 2
+E | Er ist so groß ___ sein Vater. | wie / als / dass | «Tan… como»: *so … wie*.
+Q | Decí que son iguales, con «so … wie». | Paul (alt) – Tom | Paul ist so alt wie Tom. | Entre *so* y *wie* el adjetivo va pelado.
+Q | Decilo con «nicht so … wie». | Der Bus ist langsamer als der Zug. (schnell) Der Bus … | Der Bus ist nicht so schnell wie der Zug. | «No es tan rápido como»: *nicht so schnell wie*.
+X | Heute ist es nicht so {kälter=kalt} wie gestern. | Con *so* va el adjetivo sin *-er*.
+T | Ella es tan alta como yo. | Sie ist so groß wie ich. ~ Sie ist genauso groß wie ich. | De una persona, «alto» es *groß*. *Hoch* es para cosas.
+# 3
+E | Im Januar ist es hier ___. (el más caluroso) | am heißesten / der heißeste / am heißer | Después de *ist* y sin cosa detrás: *am … -sten*.
+Q | Completá con «am …-sten». | Der Bus ist schnell, der Zug ist schneller, und das Flugzeug ist ___. | am schnellsten | *Am* adelante y *-sten* atrás.
+Q | Completá con «am …-sten». | (kalt) Im Winter ist es ___. | am kältesten | *Kalt* termina en *-t*: entra una *e*, y suma puntitos.
+X | Welche Stadt ist {die schönsten=am schönsten}? | Después del verbo, sin nada detrás, va con *am*.
+# 4
+E | Pizza schmeckt mir ___ als Suppe. | besser / guter / mehr gut | *Gut* cambia entero: *besser*, como en inglés.
+E | Am ___ esse ich Pizza. (lo que más me gusta) | liebsten / besten / meisten | «Lo que más me gusta hacer»: *am liebsten*.
+E | Du hast ___ Zeit als ich. | mehr / vieler / besser | *Viel* → *mehr*.
+X | Das Haus ist {hocher=höher} als der Baum. | *Hoch* pierde la *c*: *höher*.
+T | Prefiero el invierno. (con mögen: ich mag) | Ich mag den Winter lieber. ~ Ich mag lieber den Winter. | *Lieber* es «más, de gusto». Y el invierno es lo que preferís: *den*.
+# 5
+E | Berlin ist die ___ Stadt in Deutschland. | größte / größten / am größten | Va delante de *Stadt*: *die größte*, sin *am*.
+E | Ich nehme den ___ Mantel. (más barato) | billigeren / billigere / billiger | *Den* pide *-en*: *billiger* + *-en*.
+H | Das ist das ___ Restaurant hier. (mejor) | beste | *Das* + *-e*: *das beste*.
+X | Das ist {am schönsten=der schönste} Park. | Con la cosa detrás, manda el artículo: *der schönste Park*.
+T | El invierno es la estación más fría. | Der Winter ist die kälteste Jahreszeit. | *Die Jahreszeit*: *die kälteste*. El adjetivo va adelante.
+# 6
+E | ___ regnet heute. | Es / Das / Er | Para el tiempo, siempre *es*.
+E | Heute ___ kalt. (hace frío) | ist es / macht es / hat es | «Hace» no se traduce: *es ist kalt*.
+E | Die Sonne ___. | scheint / ist / macht | «Hay sol» es «el sol brilla»: *die Sonne scheint*.
+X | Es {macht=ist} heute sehr heiß. | «Hace calor» es *es ist heiß*.
+T | Mañana hace frío y nieva. | Morgen ist es kalt und es schneit. ~ Morgen ist es kalt und schneit es. ~ Es ist morgen kalt und es schneit. ~ Morgen ist es kalt, und es schneit. | *Es ist kalt*, y *es schneit*: los dos con *es*.
+# 7
+E | ___ Sommer fahren wir ans Meer. | Im / Am / In | Estaciones y meses, con *im*. *Am* es para los días.
+E | ___ Januar ist es hier heiß. | Im / Am / Um | Los meses llevan *im*.
+# 8
+P | En inglés es *water*. ¿Cómo es en alemán? | (la *t* pasa a *ss*) | das Wasser / der Vater / das Wetter | *Water* → *Wasser*. *Wetter* es el tiempo.
+P | *Der Apfel* es, en inglés, … | (la *pf* era una *p*) | apple / ample / offer | *pf* donde el inglés tiene *p*: *apple*, *Apfel*.
+# 9
+P | ¿Qué quiere decir? | Ich bekomme ein Geschenk. | Recibo un regalo. / Me vuelvo un regalo. / Traigo un regalo. | *Bekommen* es recibir. No tiene nada que ver con *become*.
+P | ¿Qué quiere decir? | Es ist fast acht Uhr. | Son casi las ocho. / Son las ocho en punto. / Rápido, son las ocho. | *Fast* es «casi». «Rápido» es *schnell*.
+E | Der ___ kocht heute Suppe. (el cocinero) | Koch / Chef / Chief | El cocinero es *der Koch*. *Der Chef* es el jefe.
+D | Heute ist es wärmer als gestern. | *Wärmer*, con *ä*: *warm* cambia la vocal.
+D | Im Winter sind die Tage am kürzesten. | *Kurz* → *am kürzesten*, con *ü*.

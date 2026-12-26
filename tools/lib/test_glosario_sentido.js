@@ -25,7 +25,11 @@ var P = pack.data("pt", "glossario.json"), I = pack.data("it", "glossario.json")
  ["vendas", /ventas/], ["segundo", /según/], ["ensino", /enseñanza/], ["custo", /costo/]].forEach(function (x) {
   if (P[x[0]]) ok(x[1].test(P[x[0]][1]), "pt " + x[0] + ": dice «" + P[x[0]][1] + "»");
 });
-[["leggermente", /ligeramente/], ["attualmente", /actualmente/], ["facilmente", /fácilmente/]].forEach(function (x) {
+[["leggermente", /ligeramente/], ["attualmente", /actualmente/], ["facilmente", /fácilmente/],
+ // por parecido, eran «hambre», «puerta», «perro», «caso», «manteca», «mojar», «cumplir»…
+ ["fammi", /haceme/], ["portami", /traeme/], ["canoni", /alquileres/], ["casino", /lío/], ["burrone", /barranco/], ["bagnino", /bañero/], ["compila", /completa/], ["fallo", /hacelo/],
+ // el sustantivo, y no solo el verbo del que sale
+ ["chiamata", /^llamada/], ["arrivo", /^llegada/], ["uscita", /^salida/], ["incontro", /^encuentro/], ["leggi", /ley/], ["alzare", /^levantar$/], ["sposare", /casarse con/]].forEach(function (x) {
   if (I[x[0]]) ok(x[1].test(I[x[0]][1]), "it " + x[0] + ": dice «" + I[x[0]][1] + "»");
 });
 // alemán: con mayúscula, el sustantivo; y ninguna forma por su parecido sin la diéresis (drucken no es drücken)

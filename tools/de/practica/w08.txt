@@ -1,0 +1,49 @@
+# 0
+Q | Armá la frase. | ich – um sieben – aufstehen | Ich stehe um sieben auf. | *Stehe* segundo y *auf* al final. La hora queda en el medio.
+Q | Armá la frase. | Paul – seine Mutter – anrufen | Paul ruft seine Mutter an. | *Ruft … an*: la mamá va en el medio.
+Q | Armá la frase, empezando por «Am Samstag». | wir – am Samstag – einkaufen | Am Samstag kaufen wir ein. | El día primero, *kaufen* segundo, *wir* y *ein* al final.
+O | (La película empieza a las ocho.) | Der Film fängt um acht an. / Der Film anfängt um acht. / Der Film fängt an um acht. | El pedacito que se corta va último de todo: *an*.
+O | (¿Venís con nosotros?) | Kommst du mit? / Mitkommst du? / Kommst mit du? | *Kommst* primero, por ser pregunta, y *mit* al final.
+X | Ich {aufstehe um sechs=stehe um sechs auf}. | El verbo se parte: *stehe* adelante y *auf* al final.
+X | Lena ruft {an ihre Freundin=ihre Freundin an}. | *An* cierra la frase, detrás de la amiga.
+T | Hago las compras el viernes. | Ich kaufe am Freitag ein. ~ Am Freitag kaufe ich ein. | *Kaufe … ein*: el día en el medio o adelante, y *ein* siempre último.
+T | ¿A qué hora te levantás? | Wann stehst du auf? ~ Um wie viel Uhr stehst du auf? | *Stehst du … auf*: *auf* espera al final.
+D | Wir kommen heute nicht mit. | *Mit* al final cambia el verbo: *mitkommen* es venir con alguien.
+# 1
+E | Der Kurs ___ um neun an. | fängt / fangt / fange | *Anfangen*: con *er*, la *a* suma puntitos, *fängt … an*.
+E | Paul ___ gern fern. | sieht / seht / siehst | *Fernsehen*: la *e* pasa a *ie*, *sieht … fern*.
+H | Meine Freundin ___ mich am Samstag ein. (einladen) | lädt | *Einladen*: *sie lädt … ein*, con diéresis y sin *-et*.
+X | Er {fangt=fängt} heute an. | Con *er*, la vocal cambia: *fängt*.
+# 2
+Q | Sumá el modal: «müssen». | Ich stehe um sechs auf. | Ich muss um sechs aufstehen. | Con otro verbo delante, el que se parte vuelve a juntarse al final: *aufstehen*.
+Q | Sumá el modal: «können». | Holst du mich ab? | Kannst du mich abholen? | *Abholen* entero, al final.
+Q | Sumá el modal: «wollen». | Lena kommt heute nicht mit. | Lena will heute nicht mitkommen. | *Mitkommen* junto, y *nicht* delante de él.
+X | Du musst mich morgen {rufen an=anrufen}. | En infinitivo va todo junto: *anrufen*.
+T | ¿Podés llamarme a la noche? | Kannst du mich am Abend anrufen? ~ Kannst du mich heute Abend anrufen? | *Anrufen* entero al final, y *mich* en el medio.
+# 3
+P | ¿Qué hora es? | Es ist Viertel vor neun. | 8:45 / 9:15 / 9:45 | *Vor* es «antes»: un cuarto antes de las nueve.
+P | ¿Qué hora es? | Es ist Viertel nach eins. | 1:15 / 12:45 / 12:15 | *Nach* es «después»: un cuarto después de la una.
+Q | Escribí la hora con «Viertel». | 5:15 | Viertel nach fünf | *Nach* suma: pasaron quince minutos de las cinco.
+Q | Escribí la hora con «Viertel». | 11:45 | Viertel vor zwölf | Falta un cuarto para las doce.
+# 4
+P | ¿Qué hora es? | Es ist fünf vor halb acht. | 7:25 / 8:25 / 7:35 | Primero *halb acht*, las 7:30; y cinco minutos antes, 7:25.
+Q | Escribí la hora con «nach». | 6:10 | zehn nach sechs | Los minutos, *nach* y la hora que ya pasó.
+Q | Escribí la hora con «vor». | 3:40 | zwanzig vor vier | Se cuenta lo que falta: veinte para las cuatro.
+T | Son las ocho y diez. | Es ist zehn nach acht. ~ Es ist acht Uhr zehn. | Los minutos van adelante: *zehn nach acht*.
+# 5
+E | Passt es dir am Freitag? – Ja, das ___ gut. | passt / passe / passen | «Me viene bien»: *das passt gut*.
+E | Am Montag ___ ich leider nicht. (no puedo) | kann / muss / will | Para decir que no podés: *leider kann ich nicht*.
+H | Wir treffen uns ___ vier. (a las) | um | A una hora: *um*.
+H | Der Termin ist ___ neun bis zehn. (de… a…) | von | *Von … bis …*: «de nueve a diez».
+T | ¿Nos encontramos a las cinco? (encontrarse: sich treffen) | Treffen wir uns um fünf? ~ Treffen wir uns um fünf Uhr? | Pregunta: el verbo primero, *treffen wir uns*.
+# 6
+P | Te invitan a una fiesta y no podés ir. | ¿Qué es lo más amable? | Danke für die Einladung, aber leider kann ich nicht. / Nein, ich komme am Samstag nicht, ich habe keine Lust. / Am Samstag will ich lieber zu Hause fernsehen. | Primero agradecés, y *leider* dice que te da lástima.
+P | Te invitan y aceptás. | ¿Qué decís? | Ja, gern! Ich komme. / Ja, leider! Ich komme. / Nein, danke! Ich komme nicht. | *Gern* es «con gusto».
+Q | Invitalo con «einladen». | (Te invito al cine.) | Ich lade dich ins Kino ein. | *Lade … ein*, y a vos es *dich*.
+X | Leider {ich kann=kann ich} nicht mitkommen. | *Leider* ocupa el primer lugar: sigue el verbo.
+# 7
+E | Meine Oma ___ den Schlüssel immer. (vergessen) | vergisst / vergesst / vergesse | La *e* pasa a *i* con *sie*: *vergisst*.
+H | Du ___ schnell! (laufen) | läufst | *Laufen*: *du läufst*, con *äu*, que suena «ói».
+H | Er ___ mir oft. (helfen) | hilft | *Helfen*: *er hilft*, con *i*.
+D | Sie trifft ihre Freunde um halb neun. | *Halb neun* son las ocho y media.
+D | Der Film fängt um Viertel nach acht an. | El *an* cierra la frase: sin él, *fängt* no dice «empieza».

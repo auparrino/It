@@ -1,0 +1,60 @@
+# 0
+P | ¿Cuál va en una carta a una oficina? | (que recibiste la carta) | Ich habe Ihr Schreiben erhalten. / Ich hab deinen Brief gekriegt. / Ich habe deinen Brief bekommen. | *Erhalten* e *Ihr Schreiben* son de carta formal. *Gekriegt* es de charla.
+P | ¿Cuál le escribirías a un amigo? | (que no entendiste) | Das hab ich nicht kapiert. / Das konnte ich leider nicht nachvollziehen. / Dies ist mir nicht verständlich. | *Kapieren* es bien de entrecasa.
+Q | Pasalo a una carta formal, con «erhalten». | Ich hab deine Mail gekriegt. | Ich habe Ihre E-Mail erhalten. ~ Ich habe Ihre Mail erhalten. | Cambian dos cosas: *gekriegt* → *erhalten* y *deine* → *Ihre*.
+# 1
+E | Sehr ___ Frau Weber, | geehrte / geehrter / geehrten | A una mujer, *geehrte*.
+E | Sehr ___ Herr Klein, | geehrter / geehrte / geehrten | A un hombre, *geehrter*, con la *-r*.
+E | Sehr geehrte ___ und Herren, | Damen / Frauen / Dame | Si no sabés quién lee: *Damen und Herren*, los dos en plural.
+P | ¿Cómo sigue la carta después de la coma del saludo? | Sehr geehrte Frau Lang, … | con minúscula / con mayúscula / con dos puntos | Después de la coma del saludo seguís con minúscula.
+P | ¿Con cuál cerrás una carta formal? | (la despedida) | Mit freundlichen Grüßen / Ganz liebe Grüße an alle / Tschüss und bis bald! | Las otras dos son para gente conocida.
+X | Mit freundlichen {Grüße=Grüßen} | *Mit* pide dativo: el plural suma *-n*.
+# 2
+E | ___ kündige ich meinen Vertrag zum 31. März. | Hiermit / Damit / Womit | «Por la presente»: *hiermit*, y el verbo enseguida.
+Q | Decilo empezando por «Hiermit». | Ich beantrage eine Bescheinigung. | Hiermit beantrage ich eine Bescheinigung. | *Hiermit* ocupa el primer lugar, y *ich* pasa detrás del verbo.
+P | ¿Dónde ponés el tema de la carta? | Kündigung meines Mietvertrags | antes del saludo, en una línea / al final, después de la firma / adentro de la primera oración | Es el *Betreff*. Va solo, sin escribir la palabra «asunto».
+# 3
+Q | Pedilo con «Ich bitte Sie, … zu». | (que me devuelvan el importe: mir den Betrag erstatten) | Ich bitte Sie, mir den Betrag zu erstatten. | *Bitten* + coma + *zu* e infinitivo al final.
+E | Ich wende mich ___ Sie, weil die Ware beschädigt ist. | an / zu / auf | «Me dirijo a usted»: *sich wenden an* + acusativo.
+U | weil | Ich wende mich an Sie. Meine Bestellung ist nicht angekommen. | Ich wende mich an Sie, weil meine Bestellung nicht angekommen ist. | La razón del reclamo va con *weil*, y *ist* al final.
+O | (Lamentablemente tengo que comunicarle que…) | Leider muss ich Ihnen mitteilen, dass … / Leider ich muss Ihnen mitteilen, dass … / Leider muss ich mitteilen Ihnen, dass … | *Leider*, el verbo, *ich*, y *mitteilen* antes de la coma.
+X | Ich fordere Sie auf, den Mangel {beheben zu=zu beheben}. | *Zu* va siempre delante del infinitivo.
+# 4
+Q | Decilo sin «wenn», con «Sollten». | Wenn Sie Fragen haben, rufen Sie mich an. | Sollten Sie Fragen haben, rufen Sie mich an. | *Sollten* toma el lugar de *wenn* y abre la frase. *Haben* cierra.
+E | Ich ___ Ihnen dankbar, wenn Sie mir helfen könnten. | wäre / bin / würde | «Le estaría agradecido»: *wäre*.
+E | Ich wäre Ihnen dankbar, wenn Sie mir das Formular schicken ___. | könnten / können / konnten | Después de *wäre*, la otra parte también imagina: *könnten*, con puntitos.
+X | Sollten {Fragen Sie=Sie Fragen} haben, stehe ich Ihnen zur Verfügung. | Como en una pregunta: verbo y enseguida *Sie*.
+# 5
+P | ¿Qué te piden? | Die Unterlagen sind beizufügen. | adjuntar los papeles / retirar los papeles / firmar los papeles | *Beifügen* es agregar al lado: adjuntar.
+# 6
+P | ¿Buena o mala noticia? | Ihr Antrag wurde bewilligt. | buena: lo aprobaron / mala: lo rechazaron / ninguna: falta un papel | *Bewilligen* es aprobar.
+P | ¿Buena o mala noticia? | Ihr Antrag wird hiermit abgelehnt. | mala: lo rechazaron / buena: lo aprobaron / ninguna: lo están mirando | *Ablehnen* es rechazar.
+E | Gegen diesen Bescheid können Sie Widerspruch ___. | einlegen / machen / stellen | Una impugnación se «pone»: *Widerspruch einlegen*.
+# 7
+P | ¿Qué quiere decir? | z. B. | por ejemplo / a la atención de / por orden de | *Zum Beispiel*.
+P | ¿Qué quiere decir? | z. Hd. Frau Schulz | para que lo lea Schulz / lo manda Schulz / lo firma Schulz por otro | *Zu Händen*, «a las manos de».
+# 8
+Q | Uní las dos ideas con «zu … haben». | Ich freue mich. Ich habe Sie kennengelernt. | Ich freue mich, Sie kennengelernt zu haben. | «Haberlo conocido»: participio, *zu* y *haben*.
+Q | Uní las dos ideas con «zu … sein». | Er behauptet das. Er ist krank gewesen. | Er behauptet, krank gewesen zu sein. | *Sein* va con *sein*: *gewesen zu sein*.
+O | (Confirmo haber recibido los papeles.) | Ich bestätige, die Unterlagen erhalten zu haben. / Ich bestätige, die Unterlagen zu erhalten haben. / Ich bestätige, zu haben die Unterlagen erhalten. | *Zu* va entre el participio y *haben*.
+X | Wir bedauern, Sie nicht {zu informiert haben=informiert zu haben}. | El participio primero, y después *zu haben*.
+D | Ich freue mich, Sie kennengelernt zu haben. | *Kennengelernt zu haben*: «haberlo conocido».
+D | Hiermit kündige ich meinen Vertrag. | *Hiermit* abre, y el verbo le sigue.
+# 2
+Q | Empezá con «Bezug nehmend auf Ihr Schreiben teile ich Ihnen mit, dass». | Ich kündige den Vertrag. | Bezug nehmend auf Ihr Schreiben teile ich Ihnen mit, dass ich den Vertrag kündige. | «En referencia a su carta»: ocupa el primer lugar, y *dass* manda *kündige* al final.
+# 3
+Q | Empezá con «Leider muss ich Ihnen mitteilen, dass». | Die Ware ist beschädigt angekommen. | Leider muss ich Ihnen mitteilen, dass die Ware beschädigt angekommen ist. | *Ist* cierra, detrás de *angekommen*.
+Q | Pedilo con «Ich bitte Sie, … zu». | (que me manden una copia: mir eine Kopie schicken) | Ich bitte Sie, mir eine Kopie zu schicken. | *Mir eine Kopie*, y *zu schicken* al final.
+# 4
+Q | Pedilo con «Ich wäre Ihnen dankbar, wenn Sie». | (que me conteste pronto: mir bald antworten, können) | Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. | *Antworten könnten*: el modal cierra.
+Q | Decilo sin «wenn», con «Sollte». | Wenn die Ware nicht ankommt, melde ich mich. | Sollte die Ware nicht ankommen, melde ich mich. | *Sollte* abre y *ankommen* queda entero al final.
+T | Si tuviera preguntas, llámeme. (a usted; con «Sollten») | Sollten Sie Fragen haben, rufen Sie mich an. ~ Sollten Sie Fragen haben, rufen Sie mich bitte an. | *Sollten Sie … haben*, sin *wenn*.
+# 8
+Q | Uní las dos ideas con «zu … haben». | Ich bedauere es. Ich habe nicht früher geantwortet. | Ich bedauere, nicht früher geantwortet zu haben. ~ Ich bedauere es, nicht früher geantwortet zu haben. ~ Ich bedaure, nicht früher geantwortet zu haben. ~ Ich bedaure es, nicht früher geantwortet zu haben. | «Lamento no haber contestado antes»: *geantwortet zu haben*.
+E | Ich bestätige, die Unterlagen erhalten zu ___. | haben / sein / werden | *Erhalten* va con *haben*.
+# 5
+T | Hay que presentar la solicitud hasta el viernes. (con «ist … einzureichen»; la solicitud: der Antrag) | Der Antrag ist bis Freitag einzureichen. | *Ist … einzureichen*: una obligación, dicha como las oficinas.
+# 1
+X | Sehr {geehrte=geehrter} Herr Weber, | A un hombre, *geehrter*: la *-r* de *der Herr*.
+# 6
+E | Ihr Antrag wurde leider ___. (rechazado) | abgelehnt / bewilligt / beantragt | *Ablehnen* es rechazar; *bewilligen*, aprobar.

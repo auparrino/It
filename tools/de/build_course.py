@@ -16,12 +16,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import curso  # noqa: E402
+import esame_c1  # noqa: E402
 import can  # noqa: E402
 import sillabo  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
 import puedo  # noqa: E402
 import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
+import practica  # noqa: E402  (tools/de/practica/)
 from claves_semana import SEMANA  # noqa: E402
 from mehr import MEHR  # noqa: E402
 
@@ -85,6 +87,21 @@ def early(weeks, items):
                          "(glosalas en la consigna o enseñalas en la lección):\n  " + "\n  ".join(never))
 
 
+def examen(weeks):
+    """Los ejercicios del examen C1 (esame_c1.py): en el curso, pero en ninguna
+    semana.  Lo que se escribe tiene que estar enseñado o a la vista."""
+    lex, out, never = vocab_norma.lexicon(weeks, "de"), [], []
+    for k, it in enumerate(esame_c1.EXAMEN, 1):
+        it = dict(it, id="de-ex-%03d" % k, src="autore", level="C1", topic="esame", wk=52, accept=list(it.get("accept") or [it["answer"]]))
+        w, why = vocab_norma.need_week(it, lex)
+        if w == 99:
+            never.append("%s: «%s» (%s)" % (it["id"], ", ".join(why), it["stem"]))
+        out.append(it)
+    if never:
+        raise SystemExit("Examen C1: palabras que ninguna lección enseña:\n  " + "\n  ".join(never))
+    return out
+
+
 def build():
     weeks, items = [], []
     for w in curso.WEEKS:
@@ -92,7 +109,7 @@ def build():
         lesson = w["lesson"]
         parts = [{"h": p["h"], "blocks": list(p["blocks"]), "items": []} for p in lesson["parts"]]
         ids = []
-        for k, it in enumerate(w["items"], 1):
+        for k, it in enumerate(w["items"] + practica.leer("de", n, lesson, w["items"]), 1):
             if it is None:        # uno que se sacó: los demás conservan su número
                 continue
             if it["type"] not in TYPES:
@@ -131,6 +148,7 @@ def build():
             "lesson": {"intro": lesson["intro"], "parts": [{"h": p["h"], "blocks": p["blocks"]} for p in parts],
                        "blocks": lesson["blocks"]},
             "boss": False,
+            **({"tappa": True} if n in (13, 26, 39) else {}),      # la prueba de la etapa, un paso más de esa semana (app.js)
             "refs": {"dummies": [], "routledge": [], "sections": []},
             "items": ids, "challenges": [], "verbs": [], "persons": None, "tenses": [], "known": [],
             "gymShare": 0, "extra": [],
@@ -149,6 +167,7 @@ def build():
         if w["week"] in MEHR:
             w["mas"] = [list(v) for v in MEHR[w["week"]]]
     early(weeks, items)
+    items += examen(weeks)
     course = {"title": "La Via — alemán", "lang": "de", "seasons": curso.SEASONS,
               "weeks": weeks, "items": items, "challenges": [], "sources": []}
     # el género de cada sustantivo del curso, para el color de los artículos

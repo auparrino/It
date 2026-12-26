@@ -1,0 +1,45 @@
+# 0
+Q | Uní las dos oraciones con un relativo. | Das ist der Mann. Er wohnt neben uns. | Das ist der Mann, der neben uns wohnt. | *Er* se vuelve *der*, y *wohnt* se va al final.
+Q | Uní las dos oraciones con un relativo. | Ich habe eine Freundin. Sie spricht fünf Sprachen. | Ich habe eine Freundin, die fünf Sprachen spricht. | *Sie* se vuelve *die*. El verbo, al final.
+Q | Uní las dos oraciones con un relativo. | Das ist ein Gerät. Es macht Kaffee. | Das ist ein Gerät, das Kaffee macht. | *Es* se vuelve *das*, por *das Gerät*, y *macht* cierra.
+E | Kennst du die Leute, ___ dort sitzen? | die / der / denen | *Die Leute* es plural y son los que se sientan: *die*.
+X | Das ist der Kollege, {das=der} mir geholfen hat. | *Der Kollege* → *der*. El castellano usa «que» para todo; el alemán mira de quién habla.
+T | Tengo un amigo que vive en Viena. | Ich habe einen Freund, der in Wien wohnt. ~ Ich habe einen Freund, der in Wien lebt. | El amigo es el que vive: *der*, aunque antes diga *einen Freund*.
+# 1
+Q | Uní las dos oraciones con un relativo. | Der Film war langweilig. Wir haben ihn gestern gesehen. | Der Film, den wir gestern gesehen haben, war langweilig. | *Ihn* se vuelve *den*. La relativa va metida en el medio, entre dos comas.
+Q | Uní las dos oraciones con un relativo. | Das ist die Tasche. Ich suche sie. | Das ist die Tasche, die ich suche. | *Sie* se vuelve *die*, y va adelante de *ich*.
+Q | Uní las dos oraciones con un relativo. | Wo ist das Buch? Du hast es gekauft. | Wo ist das Buch, das du gekauft hast? | *Es* se vuelve *das*. *Hast* cierra la frase.
+E | Der Mann, ___ ich im Zug getroffen habe, ist Arzt. | den / der / dem | A él lo encontré yo: acusativo, *den*. *Der* sería si él hiciera la acción.
+E | Der Kuchen, ___ auf dem Tisch steht, ist für dich. | der / den / dem | La torta es la que está: sujeto, *der*.
+H | Zeig mir den Pullover, ___ du dir gekauft hast. | den | El pulóver es lo que compraste: *den*.
+H | Zeig mir den Pullover, ___ im Schrank liegt. | der | El pulóver es el que está en el placard: *der*, aunque antes diga *den*.
+X | Das ist der Schlüssel, {der ich=den ich} gesucht habe. | La llave no busca: la buscan. *Den*.
+T | El libro que estoy leyendo es interesante. | Das Buch, das ich lese, ist interessant. ~ Das Buch, das ich gerade lese, ist interessant. | *Das Buch* → *das*. Y después de la segunda coma, el verbo *ist*.
+# 2
+O | (la casa que queremos comprar) | das Haus, das wir kaufen wollen / das Haus, das wir wollen kaufen / das Haus, das wollen wir kaufen | *Wollen* cambia con la persona: cierra la relativa.
+O | (el tren que sale a las ocho) | der Zug, der um acht abfährt / der Zug, der fährt um acht ab / der Zug, der abfährt um acht | *Abfährt* entero y al final.
+X | Die Frau, die {wohnt oben=oben wohnt}, ist Lehrerin. | El verbo tiene que quedar pegado a la segunda coma.
+D | Der Mann, der dort steht, ist mein Onkel. | Tres veces suena *der*, y el segundo es «que».
+# 3
+Q | Uní las dos oraciones con un relativo. | Das ist die Kollegin. Ich habe ihr geholfen. | Das ist die Kollegin, der ich geholfen habe. | *Helfen* pide *ihr*, y *ihr* se vuelve *der*. No es «el»: es «a la que».
+Q | Uní las dos oraciones con un relativo. | Der Junge ist sechs. Das Fahrrad gehört ihm. | Der Junge, dem das Fahrrad gehört, ist sechs. | *Ihm* se vuelve *dem*: «al que le pertenece».
+E | Die Gäste, ___ wir geschrieben haben, kommen am Sonntag. | denen / die / den | Les escribimos **a ellos**: plural y dativo, *denen*. *Den* es el artículo, no el relativo.
+E | Das Kind, ___ ich das Buch geschenkt habe, kann schon lesen. | dem / das / den | Se lo regalé **a él**: *das Kind* en dativo, *dem*.
+H | Der Freund, ___ ich danken möchte, heißt Paul. | dem | *Danken* lleva dativo: a él, *dem*.
+X | Das ist die Frau, {die ich=der ich} geantwortet habe. | A ella le contesté: *antworten* pide dativo, *der*.
+# 4
+Q | Uní las dos oraciones con un relativo. | Das ist der Stuhl. Ich sitze gern auf ihm. | Das ist der Stuhl, auf dem ich gern sitze. | La preposición pasa adelante con el relativo: *auf dem*.
+Q | Uní las dos oraciones con un relativo. | Das ist die Freundin. Ich reise mit ihr. | Das ist die Freundin, mit der ich reise. | *Mit ihr* → *mit der*. La preposición nunca queda sola al final.
+E | Die Stadt, in ___ ich geboren bin, liegt am Meer. | der / die / dem | Dónde: *in* + dativo, y *die Stadt* pasa a *der*.
+E | Der Bus, auf ___ wir warten, hat Verspätung. | den / dem / der | *Warten auf* lleva acusativo: *der Bus* → *den*.
+H | Das ist das Thema, über ___ wir gesprochen haben. | das | *Sprechen über* + acusativo, y *das Thema* → *das*.
+X | Das ist der Kollege, {den ich mit arbeite=mit dem ich arbeite}. | La preposición no se separa del relativo: *mit dem*, los dos adelante.
+T | El departamento en el que vivimos es chico. | Die Wohnung, in der wir wohnen, ist klein. ~ Die Wohnung, wo wir wohnen, ist klein. | *In* + dónde + *die Wohnung* = *in der*.
+# 6
+E | Es gibt nichts, ___ mir besser schmeckt. | was / das / der | *Nichts* no es una cosa con género: *was*.
+X | Das ist alles, {das=was} ich verstehe. | Con *alles*, el relativo es *was*.
+T | Eso es todo lo que tengo. | Das ist alles, was ich habe. | «Todo lo que» es *alles, was*. No se traduce el «lo».
+# 5
+H | Der Ort, ___ wir uns kennengelernt haben, ist schön. | wo ~ an dem | Para un lugar podés decir *wo* o la preposición con el relativo, *an dem*.
+# 7
+Q | Definilo con una relativa. | Ein Kind ohne Geschwister: ein Kind, ___ (haben, keine Geschwister) | das keine Geschwister hat | *Das Kind* → *das*, y *hat* al final.

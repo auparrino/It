@@ -1,0 +1,47 @@
+# 0
+E | Der Mantel ist ___. | schwarz / schwarze / schwarzer | Después de *ist* va pelado: *schwarz*.
+E | Der ___ Mantel ist teuer. | schwarze / schwarz / schwarzer | Adelante de la cosa suma una *-e*: *der schwarze Mantel*.
+X | Die Bluse ist {weiße=weiß}. | Después de *ist* no lleva nada.
+Q | Pasalo adelante de la cosa. | Die Jacke ist grün. → die ___ Jacke | grüne | Adelante del sustantivo suma *-e*: *die grüne Jacke*.
+# 1
+E | Ich nehme den ___ Pullover. | blauen / blaue / blauer | *Den* avisa: el adjetivo lleva *-en*.
+E | Ich nehme die ___ Hose. | schwarze / schwarzen / schwarz | *Die* no cambia y el adjetivo queda en *-e*.
+E | Das ___ Hemd gefällt mir. | weiße / weißes / weißen | Detrás de *das*, *-e*. La *-s* ya la tiene el artículo.
+H | Der ___ Rock ist schön. (rot) | rote | *Der* + *-e*: *der rote Rock*.
+H | Ich suche den ___ Rock. (rot) | roten | La pollera es lo que buscás: *den roten*.
+X | Siehst du den {alte=alten} Mann? | *Den* siempre va con *-en*.
+T | Busco la campera azul. | Ich suche die blaue Jacke. | *Die* no cambia: *die blaue Jacke*.
+T | Me pruebo el pantalón negro. (probarse: anprobieren) | Ich probiere die schwarze Hose an. | *Anprobieren* se parte: *an* al final. No lleva «me».
+# 2
+E | Die Frau mit der ___ Brille ist meine Tante. | neuen / neue / neuer | *Mit* pide dativo, y en dativo siempre *-en*.
+E | Die ___ Schuhe sind bequem. | braunen / braune / brauner | En plural, detrás de *die*, siempre *-en*.
+H | Ich helfe dem ___ Kind. (klein) | kleinen | Dativo: *-en*, sin pensarlo.
+H | Wo sind die ___ Handschuhe? (warm) | warmen | Plural detrás de *die*: *-en*.
+X | Er geht mit den {neue=neuen} Schuhen. | Plural y dativo: *-en*, y *Schuhen* también suma su *-n*.
+T | Los zapatos nuevos son caros. | Die neuen Schuhe sind teuer. | Adelante, en plural, *neuen*; después de *sind*, *teuer* pelado.
+# 3
+E | ___ Mantel gehört dir? | Welcher / Welche / Welches | *Der Mantel*: *welcher*, con la misma *-r*.
+E | Ich nehme ___ Hut. (este) | diesen / dieser / dieses | *Der Hut* es lo que llevás: *diesen*, como *den*.
+E | ___ Kleid ist zu kurz. (este) | Dieses / Diese / Dieser | *Das Kleid*: *dieses*, con la *-s* de *das*.
+H | ___ Farbe gefällt dir? (qué) | Welche | *Die Farbe* → *welche*.
+X | {Diese=Dieser} Pullover ist sehr weich. | *Der Pullover* → *dieser*.
+T | ¿Qué camisa te gusta? | Welches Hemd gefällt dir? | *Das Hemd* → *welches*, y es la que hace: te gusta a vos, *dir*.
+# 4
+Q | Contestá sin repetir la prenda. | Welchen Rock nimmst du? – (rot) | Den roten. ~ Den roten Rock. ~ Ich nehme den roten. ~ Ich nehme den roten Rock. | Se va la palabra y queda lo demás igual: *den roten*.
+Q | Contestá sin repetir la prenda. | Welche Bluse gefällt dir? – (weiß) | Die weiße. ~ Mir gefällt die weiße. ~ Die weiße gefällt mir. ~ Die weiße Bluse. ~ Die weiße Bluse gefällt mir. | *Die weiße*: la terminación no cambia por estar sola.
+E | Welche Schuhe nimmst du? – ___. | Die braunen / Die braune / Den braunen | *Die Schuhe* son varios: *die braunen*.
+# 5
+E | ___ Hemd ist aus Baumwolle. | Das / Der / Die | «La camisa» es *das Hemd*.
+E | ___ Hose ist zu lang. | Die / Der / Das | «El pantalón» es *die Hose*, y en singular.
+P | ¿Qué te ponés en las manos? | (la prenda) | die Handschuhe / die Schuhe / die Hüte | *Hand* + *Schuh*: el zapato de la mano.
+# 6
+E | Die Hose ist zu eng. Sie ___ mir nicht. | passt / steht / gefällt | Habla del tamaño: *passen*.
+E | Die Farbe ___ dir sehr gut! | steht / passt / trägt | «Te queda bien», de lindo: *steht dir*.
+P | Te preguntan «Welche Größe haben Sie?». | ¿Qué te preguntan? | tu talle / tu altura / tu número de documento | *Größe* en un negocio es el talle.
+Q | Pedilo de usted: querés probártelo. | (el vestido) Kann ich … | Kann ich das Kleid anprobieren? | *Anprobieren* entero al final, sin nada que diga «me».
+D | Kann ich die Jacke anprobieren? | Con *kann*, el verbo que se parte vuelve entero.
+# 7
+E | Wie findest du den Rock? – ___ finde ich schön. | Den / Der / Dem | La pollera es lo que te parece linda: *den*.
+E | Kennst du Lena? – Nein, ___ kenne ich nicht. | die / der / den | Lena es mujer: *die*.
+Q | Contestá empezando por «den», «die» o «das». | Wie findest du das Kleid? (hässlich) | Das finde ich hässlich. | *Das* solo vale por *das Kleid*, y el verbo le sigue.
+D | Den blauen Mantel finde ich am besten. | *Den blauen*: el tapado es lo que te gusta más, aunque vaya primero.

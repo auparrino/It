@@ -1,0 +1,43 @@
+# 0
+Q | Contalo en pasado. | Wir fahren nach Wien. | Wir sind nach Wien gefahren. | Te movés de un lugar a otro: *sein*, no *haben*.
+Q | Contalo en pasado. | Sie kommt um acht an. | Sie ist um acht angekommen. | Llegar es moverse: *ist*, y el *ge-* en el medio.
+E | Ich ___ gestern zu Hause gearbeitet. | habe / bin / war | Trabajar no es ir a ningún lado: *haben*.
+E | Paul ___ mit dem Fahrrad gekommen. | ist / hat / sind | *Kommen* es moverse: *sein*.
+E | Wir ___ früh aufgestanden. | sind / haben / seid | Levantarse es pasar de un estado a otro: *sein*.
+X | Er {hat=ist} nach Hamburg geflogen. | Volar te lleva a otro lado: *ist geflogen*.
+X | Ich {bin=habe} viel gegessen. | Comer no te mueve de lugar: *habe*.
+T | Fuimos a la playa a pie. (a la playa: zum Strand) | Wir sind zu Fuß zum Strand gegangen. | A pie es *gehen*, y va con *sein*: *sind … gegangen*.
+T | ¿A qué hora llegaste? | Wann bist du angekommen? ~ Um wie viel Uhr bist du angekommen? | *Ankommen* va con *sein*: *bist … angekommen*.
+# 1
+Q | Escribí el participio. | fliegen → ich bin ___ | geflogen | La *ie* pasa a *o*: *geflogen*.
+H | Der Zug ist schon ___. (abfahren) | abgefahren | *Ab-ge-fahren*: el *ge-* en el medio.
+# 2
+E | Wir ___ drei Tage geblieben. | sind / haben / seid | Quedarse no es moverse, y sin embargo va con *sein*: hay que aprenderlo.
+X | Ich {habe=bin} zu Hause geblieben. | *Bleiben*, *sein* y *passieren* van con *sein*.
+T | Me quedé en el hotel. | Ich bin im Hotel geblieben. | *Bin … geblieben*, aunque nadie se movió.
+# 3
+E | Gestern ___ ich krank. | war / hatte / bin | «Estuve enfermo»: ser y estar en pasado es *war*.
+E | Wo ___ du am Sonntag? | warst / war / hattest | Con *du*, *warst*.
+Q | Pasalo al pasado. | Wir sind müde. | Wir waren müde. | *Sind* → *waren*. Con *sein* casi nadie dice *sind … gewesen*.
+X | Gestern {bin=war} ich in Köln. | *Gestern* pide pasado: *war*.
+# 4
+E | Ich ___ keine Zeit. (ayer) | hatte / war / habe | «No tuve tiempo»: *haben* en pasado, *hatte*.
+Q | Pasalo al pasado. | Wir haben Hunger. | Wir hatten Hunger. | *Haben* → *hatten*, con doble *t*.
+T | Ayer no tuve tiempo. | Gestern hatte ich keine Zeit. ~ Ich hatte gestern keine Zeit. | *Hatte* segundo, y *keine Zeit*.
+# 5
+E | Wir fliegen ___ Italien. | nach / in / zu | A un país o a una ciudad, *nach*.
+E | Wir waren ___ Italien. | in / nach / zu | Ya estás ahí: *in*. *Nach* es para ir.
+E | Ich fahre ___ Schweiz. (voy a Suiza) | in die / nach / in der | Los países con artículo van con *in*: *in die Schweiz*.
+X | Ich war {nach=in} Berlin. | *Nach* es para ir. Estar es *in*.
+# 6
+E | Ich war ___ zwei Jahren in Rom. (hace) | vor / seit / nach | «Hace dos años», algo que terminó: *vor*.
+Q | Decilo en alemán. | «el año pasado» | letztes Jahr | Sin preposición: *letztes Jahr*.
+T | Hace una semana volamos a Berlín. | Vor einer Woche sind wir nach Berlin geflogen. ~ Wir sind vor einer Woche nach Berlin geflogen. | *Vor* + dativo, *einer Woche*; y *sind … geflogen*.
+# 7
+E | Wie ___ die Reise? – Toll! | war / hat / hatte | «¿Cómo estuvo el viaje?»: *wie war*.
+# 8
+O | (Ayer fui en tren a Viena.) | Ich bin gestern mit dem Zug nach Wien gefahren. / Ich bin nach Wien mit dem Zug gestern gefahren. / Ich bin mit dem Zug gestern gefahren nach Wien. | Primero cuándo, después cómo, y el lugar al final, antes del participio.
+# 9
+E | ___ Montag gehe ich schwimmen. (todos los) | Jeden / Jeder / Am jeden | «Todos los lunes»: *jeden Montag*, sin preposición.
+D | Letztes Jahr sind wir ans Meer gefahren. | *Sind … gefahren*: un viaje, con *sein*.
+D | Gestern waren wir den ganzen Tag am Strand. | *Waren*: el pasado de *sein*, que se dice con una a larga.

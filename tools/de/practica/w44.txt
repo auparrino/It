@@ -1,0 +1,50 @@
+# 0
+P | ¿Cuándo lo decís? | Schwein gehabt! | cuando zafaste por suerte / cuando comiste demasiado / cuando alguien está sucio | *Schwein haben* es tener suerte.
+P | ¿Qué quiere decir? | Hier steppt der Bär! | Acá hay una fiesta bárbara. / Acá se escapó un oso. / Acá no pasa nunca nada. | El oso zapatea: mucho movimiento.
+E | Kauf nicht die ___ im Sack! | Katze / Hund / Schwein | «No compres a ciegas»: el gato en la bolsa.
+H | Da liegt der ___ begraben! (ahí está el problema) | Hund | El perro está enterrado ahí: ahí está la cuestión.
+# 1
+P | ¿Qué quiere decir? | Mach, was du willst. Das ist mir wurst. | Hacé lo que quieras, me da igual. / Hacé lo que quieras, menos salchichas. / Hacé lo que te digo. | *Das ist mir wurst*: me da igual. Con minúscula, porque ya no es la salchicha.
+E | Er muss immer seinen ___ dazugeben. | Senf / Keks / Käse | Opina sin que le pregunten: agrega su mostaza.
+E | Deine Musik geht mir auf den ___! | Keks / Senf / Wurst | «Me tenés harto»: a la galletita.
+P | ¿Qué te dicen? | Hast du Tomaten auf den Augen? | que no ves lo evidente / que estás muy colorado / que tenés hambre | Tenés tomates en los ojos: no ves nada.
+# 2
+Q | Deseale suerte a un amigo, con «die Daumen drücken». | (mañana rinde) | Ich drücke dir die Daumen! ~ Ich drücke dir morgen die Daumen! | *Dir* recibe la suerte, y se aprietan los pulgares.
+E | Ich habe die ___ voll von diesem Lärm! | Nase / Hand / Augen | Estás harto: la nariz llena.
+E | Heute drücke ich noch ein ___ zu. | Auge / Ohr / Daumen | «Hago la vista gorda»: cerrar un ojo.
+E | Kurz vor der Prüfung hat er ___ Füße bekommen. | kalte / warme / große | «Arrugó»: se le enfriaron los pies.
+P | ¿Qué te pide? | Können wir unter vier Augen sprechen? | hablar a solas / hablar mirándose a los ojos / hablar entre cuatro personas | Cuatro ojos son dos personas: a solas.
+# 3
+E | Ich verstehe nur ___. | Bahnhof / Spanisch / Schlauch | «No entiendo nada»: solo «estación».
+E | Das kommt mir ___ vor. | spanisch / deutsch / chinesisch | «Me huele raro». Al alemán lo raro le suena a español.
+P | Un amigo dice «Ich stehe auf dem Schlauch». ¿Qué le pasa? | Ich stehe auf dem Schlauch. | no cae, está trabado / se mojó los pies / está muy apurado | Pisa la manguera y no pasa el agua: la idea no le llega.
+H | Ach so! Jetzt ist der ___ gefallen! (por fin caí) | Groschen | La monedita cayó y la máquina arrancó.
+# 4
+E | Ich bin ins ___ getreten. | Fettnäpfchen / Brei / Dorf | «Metí la pata»: pisaste el platito de grasa.
+E | Du hast den ___ auf den Kopf getroffen! | Nagel / Hammer / Daumen | «Diste en el clavo»: el alemán dice en la cabeza del clavo.
+P | ¿Qué te piden? | Red nicht um den heißen Brei herum! | que vayas al grano / que comas más despacio / que hables más bajo | *Brei* es un puré caliente: das vueltas y no lo tocás.
+P | ¿Qué te dicen? | Du nimmst mich auf den Arm! | que lo estás cargando / que lo estás alzando / que lo abraces fuerte | «Me tomás en brazos»: me estás cargando.
+# 5
+Q | Pasalo a nosotros y en pasado. | Ich drücke dir die Daumen. → Wir … | Wir haben dir die Daumen gedrückt. ~ Wir drückten dir die Daumen. | El verbo se mueve como cualquiera; *die Daumen* no se toca.
+Q | Empezá con «Es tut mir leid, dass». | Ich bin ins Fettnäpfchen getreten. | Es tut mir leid, dass ich ins Fettnäpfchen getreten bin. | *Bin* va al final: la frase hecha también obedece a *dass*.
+U | weil | Ich gehe. Ich habe die Nase voll. | Ich gehe, weil ich die Nase voll habe. | *Voll habe*: el verbo cierra, y lo demás queda igual.
+X | Er hat mir die Daumen {drückt=gedrückt}. | Con *hat*, participio: *gedrückt*.
+# 6
+H | Übung macht den ___. | Meister | «La práctica hace al maestro».
+P | ¿Qué refrán nuestro es? | Der Apfel fällt nicht weit vom Stamm. | De tal palo, tal astilla. / No todo lo que brilla es oro. / El que ríe último ríe mejor. | La manzana no cae lejos del tronco: el hijo sale al padre.
+P | ¿Qué refrán nuestro es? | Lügen haben kurze Beine. | La mentira tiene patas cortas. / De tal palo, tal astilla. / Más vale tarde que nunca. | Coincide casi palabra por palabra.
+# 7
+P | En un mail al jefe querés decir que te da igual. | ¿Cuál va? | Das ist mir gleichgültig. / Das ist mir total wurst. / Das juckt mich doch nicht. | *Wurst* así usado es para amigos.
+P | ¿A quién le podés decir «Du gehst mir auf den Keks»? | (es fuerte) | a un amigo de mucha confianza / a un cliente que se queja / a una profesora, de usted | Es de entrecasa, y además va con *du*.
+# 8
+Q | Decilo con «Wer …». | Ein Mensch, der Fragen hat, kann mich anrufen. | Wer Fragen hat, kann mich anrufen. | «El que»: *wer*, con *hat* al final.
+O | (El que ríe último ríe mejor.) | Wer zuletzt lacht, lacht am besten. / Wer lacht zuletzt, lacht am besten. / Wer zuletzt lacht, am besten lacht. | El primer *lacht* cierra su parte y el segundo abre la suya.
+X | Wer {kommt zu spät=zu spät kommt}, bekommt nichts. | *Wer*, «el que», manda el verbo al final.
+T | El que no quiere puede irse. | Wer nicht will, kann gehen. ~ Wer nicht will, der kann gehen. ~ Wer nicht möchte, kann gehen. | *Will* cierra y *kann* abre.
+# 9
+E | Nach der Arbeit bin ich ___. | todmüde / eiskalt / steinreich | Muerto de cansancio: *tod-*.
+E | Im Keller war es ___. | stockdunkel / blitzschnell / nagelneu | Una boca de lobo: *stock-* va con *dunkel*.
+H | Das Wasser ist ___kalt! (como el hielo) | eis | Como el hielo: *eiskalt*.
+H | Der Mann hat zehn Häuser, er ist ___reich. (como las piedras) | stein | *Steinreich*, forrado. «Rico como las piedras».
+D | Ich verstehe nur Bahnhof. | Así, entera: «no entiendo nada».
+D | Ich habe die Nase voll. | «Estoy harto»: la nariz llena, y *habe*.

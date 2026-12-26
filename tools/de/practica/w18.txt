@@ -1,0 +1,81 @@
+# 0
+U | weil | Ich bleibe im Bett. Ich habe Fieber. | Ich bleibe im Bett, weil ich Fieber habe. | *Habe* estaba segundo; con *weil* se va al final: *weil ich Fieber **habe***.
+U | weil | Wir gehen in den Park. Die Sonne scheint. | Wir gehen in den Park, weil die Sonne scheint. | En una frase tan corta no se nota el cambio, pero la coma y el orden son los mismos.
+U | weil | Er kauft einen Mantel. Der Winter in Berlin ist kalt. | Er kauft einen Mantel, weil der Winter in Berlin kalt ist. | Todo lo demás queda en su orden; solo *ist* salta al final: *kalt **ist***.
+O | (…porque la película es larga.) | …, weil der Film lang ist. / …, weil der Film ist lang. / …, weil ist der Film lang. | *Weil* pide el verbo al final: primero *lang*, después *ist*.
+X | Ich nehme den Bus, weil mein Fahrrad {ist kaputt=kaputt ist}. | *Weil* manda *ist* al final. «Porque mi bici está rota» en alemán termina en el verbo.
+T | No como carne porque no me gusta. | Ich esse kein Fleisch, weil es mir nicht schmeckt. ~ Ich esse kein Fleisch, weil ich es nicht mag. | «Me gusta», de comida, es *es schmeckt mir*; *schmeckt* cierra la frase, detrás de *nicht*.
+D | Sie lernt am Abend, weil sie am Tag arbeitet. | Las dos veces el verbo suena igual de fuerte: *lernt* va segundo y *arbeitet*, al final, por *weil*.
+# 1
+U | weil | Ich gehe früh ins Bett. Ich muss um sechs aufstehen. | Ich gehe früh ins Bett, weil ich um sechs aufstehen muss. | El que cambia con la persona es *muss*, y es el último: *aufstehen **muss***.
+U | weil | Lena ist müde. Sie hat schlecht geschlafen. | Lena ist müde, weil sie schlecht geschlafen hat. | En el pasado, el que se va al final es *hat*, detrás de *geschlafen*.
+U | weil | Ich rufe dich an. Du siehst traurig aus. | Ich rufe dich an, weil du traurig aussiehst. | *Aussehen* se parte en una frase sola (*du siehst … aus*) y se junta al final: *aussiehst*.
+O | (…porque tengo que ir al banco.) | …, weil ich zur Bank gehen muss. / …, weil ich zur Bank muss gehen. / …, weil ich muss zur Bank gehen. | Con dos verbos, cierra el que cambia con la persona: *gehen **muss***.
+O | (…porque se quedó en casa.) | …, weil er zu Hause geblieben ist. / …, weil er zu Hause ist geblieben. / …, weil er ist zu Hause geblieben. | El participio va antes y *ist* cierra: *geblieben **ist***.
+H | Wir kommen später, weil Papa noch ___. (einkaufen) | einkauft | *Papa kauft … ein*, pero al final se junta: *einkauft*.
+X | Er ist glücklich, weil er {hat gefunden eine Wohnung=eine Wohnung gefunden hat}. | Es el orden del castellano. En alemán va primero la cosa, después *gefunden* y último *hat*.
+T | Estoy cansado porque ayer trabajé mucho. | Ich bin müde, weil ich gestern viel gearbeitet habe. | *Gearbeitet* y después *habe*: el que dice quién va último.
+T | No puede venir porque tiene que ayudar a su hermana. | Er kann nicht kommen, weil er seiner Schwester helfen muss. ~ Sie kann nicht kommen, weil sie ihrer Schwester helfen muss. | *Helfen* pide *seiner Schwester*, y *muss* cierra la frase.
+# 2
+U | denn | Wir bleiben zu Hause. Das Wetter ist schlecht. | Wir bleiben zu Hause, denn das Wetter ist schlecht. | *Denn* no mueve nada: *das Wetter **ist** schlecht* queda como estaba.
+Q | Cambiá «denn» por «weil». | Ich trinke Tee, denn ich bin krank. | Ich trinke Tee, weil ich krank bin. | *Denn* deja *bin* en su lugar; *weil* lo manda al final.
+Q | Cambiá «weil» por «denn». | Er fährt mit dem Rad, weil er kein Auto hat. | Er fährt mit dem Rad, denn er hat kein Auto. | Con *denn*, *hat* vuelve al segundo lugar: *er **hat** kein Auto*.
+E | Sie lernt viel, ___ die Prüfung ist schwer. | denn / weil / dass | El verbo *ist* está en su lugar normal, detrás de *die Prüfung*. Eso solo lo permite *denn*.
+# 3
+U | dass | Ich denke. Er ist krank. | Ich denke, dass er krank ist. | *Ist* se va al final: *dass er krank **ist***. Y antes de *dass*, coma.
+U | dass | Ich hoffe. Die Prüfung ist nicht so schwer. | Ich hoffe, dass die Prüfung nicht so schwer ist. | *Nicht so schwer* queda junto y *ist* cierra.
+U | dass | Ich glaube. Der Zug kommt um neun an. | Ich glaube, dass der Zug um neun ankommt. | *Kommt … an* se junta al llegar al final: *ankommt*.
+U | dass | Weißt du? Maria hat ein Kind. | Weißt du, dass Maria ein Kind hat? | La pregunta queda adelante (*weißt du*) y el signo va al final de todo.
+O | (Pienso que tenés que descansar.) | Ich denke, dass du dich ausruhen musst. / Ich denke, dass du musst dich ausruhen. / Ich denke, dass du dich musst ausruhen. | *Musst* es el que cambia con la persona: cierra, detrás de *ausruhen*.
+O | (Creo que él ya se fue.) | Ich glaube, dass er schon gegangen ist. / Ich glaube, dass er schon ist gegangen. / Ich glaube, dass er ist schon gegangen. | *Gegangen* y después *ist*.
+E | Ich hoffe, dass du bald ___. | zurückkommst / kommst zurück / zurückkommen | Después de *dass*, el verbo que se parte va entero y al final, con la terminación de *du*.
+H | Ich denke, ___ das Essen fertig ist. | dass | «Pienso **que**»: *dass*, con dos eses. *Das* con una es «el» o «eso».
+H | Er weiß, ___ das nicht stimmt. | dass | «Sabe que eso no es cierto»: primero *dass* («que») y enseguida *das* («eso»).
+X | Ich glaube, dass du {hast recht=recht hast}. | *Recht haben* es una sola cosa, y el verbo cierra: *dass du recht **hast***.
+X | Ich hoffe, {das=dass} du heute Zeit hast. | «Espero **que**» une dos frases: *dass*. *Das* sería «el» o «eso».
+T | Pienso que Berlín es muy interesante. | Ich denke, dass Berlin sehr interessant ist. ~ Ich finde, dass Berlin sehr interessant ist. ~ Ich denke, Berlin ist sehr interessant. ~ Ich finde, Berlin ist sehr interessant. ~ Ich glaube, dass Berlin sehr interessant ist. | *Ist* al final, por *dass*. Sin *dass* también vale, y ahí queda en su lugar.
+T | Espero que vengas mañana. | Ich hoffe, dass du morgen kommst. ~ Ich hoffe, du kommst morgen. | «Vengas» no tiene forma propia en alemán: va el presente de siempre, *kommst*, al final.
+T | Creo que Paul tiene que trabajar hoy. | Ich glaube, dass Paul heute arbeiten muss. ~ Ich denke, dass Paul heute arbeiten muss. ~ Ich glaube, Paul muss heute arbeiten. | Dos verbos al final, y el último es *muss*.
+D | Ich denke, dass wir morgen ankommen. | Se oye *ankommen* entero y al final: es *kommen … an*, juntado por *dass*.
+# 10
+P | ¿Con qué frase empieza? | (No creo que llueva.) ___, dass es regnet. | Ich glaube nicht / Ich glaube / Nicht glaube ich | La negación va con el creer, como acá: «**no creo** que».
+P | ¿Con qué frase empieza? | (Es posible que él esté enfermo.) ___, dass er krank ist. | Es ist möglich / Ist möglich / Es möglich ist | «Es posible» necesita su *es*: ***es** ist möglich, dass…*.
+P | ¿Con qué frase empieza? | (Me gusta que siempre seas puntual.) ___, dass du immer pünktlich bist. | Mir gefällt / Ich gefalle / Ich gefällt mir | A mí me gusta: *mir gefällt*. Lo que gusta es toda la frase de *dass*.
+Q | Empezá con «Es ist schade». | Du kannst nicht mitkommen. | Es ist schade, dass du nicht mitkommen kannst. | *Kannst* se va al final, detrás de *mitkommen*.
+Q | Empezá con «Es ist wichtig». | Wir sind pünktlich. | Es ist wichtig, dass wir pünktlich sind. | «Es importante que **seamos**»: en alemán, el presente común, *sind*, al final.
+Q | Empezá con «Paul sagt». Hablá de él: ich → er. | «Ich habe keinen Hunger.» | Paul sagt, dass er keinen Hunger hat. ~ Paul sagt, er hat keinen Hunger. | Al contarlo, *ich habe* pasa a *er hat*, y *hat* cierra la frase.
+Q | Empezá con «Ich glaube nicht». | Das Museum ist heute offen. | Ich glaube nicht, dass das Museum heute offen ist. | *Nicht* queda con *glaube*. Después van *dass* y *das*, uno detrás del otro.
+Q | Empezá con «Es ist gut». | Du hast den Arzt angerufen. | Es ist gut, dass du den Arzt angerufen hast. | En el pasado cierra *hast*, detrás de *angerufen*.
+O | (Me parece bien que ella estudie alemán.) | Ich finde es gut, dass sie Deutsch lernt. / Ich finde gut, dass sie lernt Deutsch. / Ich finde es gut, dass sie lernt Deutsch. | «Lo encuentro bien»: ese *es* anuncia lo que viene, y *lernt* va al final.
+X | {Ist schade=Es ist schade}, dass du morgen nicht kommst. | El castellano dice «es una lástima» sin sujeto. En alemán hay que poner *es*.
+T | Es una lástima que no tengas tiempo. | Es ist schade, dass du keine Zeit hast. ~ Schade, dass du keine Zeit hast. | *Hast* al final. Hablando también se dice solo *Schade, dass…*.
+T | No creo que él tenga razón. | Ich glaube nicht, dass er recht hat. ~ Ich denke nicht, dass er recht hat. | *Ich glaube **nicht***, y el resto en presente común: *recht hat*.
+T | Es importante que duermas bien. | Es ist wichtig, dass du gut schläfst. | «Duermas» es el presente de *schlafen* con *du*, *schläfst*, y va al final.
+T | Ana dice que la comida está rica. | Ana sagt, dass das Essen gut schmeckt. ~ Ana sagt, dass das Essen gut ist. ~ Ana sagt, das Essen schmeckt gut. ~ Ana sagt, das Essen ist gut. ~ Ana sagt, dass das Essen lecker ist. ~ Ana sagt, das Essen ist lecker. | *Dass* y enseguida *das Essen*: suenan igual y son dos palabras distintas.
+D | Es ist schade, dass du nicht da bist. | *Dass* y *da* suenan parecido: el primero une las frases y el segundo es «acá».
+# 4
+Q | Decilo sin «dass». | Ich finde, dass der Film zu lang ist. | Ich finde, der Film ist zu lang. | Sin *dass* no hay quien empuje el verbo: *ist* vuelve al segundo lugar.
+Q | Decilo con «dass». | Ich denke, wir brauchen mehr Zeit. | Ich denke, dass wir mehr Zeit brauchen. | Con *dass*, *brauchen* se va al final.
+P | Una sola está bien. ¿Cuál? | (Creo que mañana llueve.) | Ich glaube, morgen regnet es. / Ich glaube, morgen es regnet. / Ich glaube, dass morgen regnet es. | Sin *dass* es una frase común: *morgen* primero, el verbo segundo y después *es*.
+Q | Decilo empezando por «Meiner Meinung nach». | Das Hotel ist zu teuer. | Meiner Meinung nach ist das Hotel zu teuer. | *Meiner Meinung nach* ocupa el primer lugar, y el verbo le sigue: *ist das Hotel*.
+# 5
+U | wenn | Ich fahre mit dem Rad. Das Wetter ist gut. | Ich fahre mit dem Rad, wenn das Wetter gut ist. | «Voy en bici cuando hace lindo»: *ist* al final, por *wenn*.
+U | wenn | Ruf mich an! Du kommst am Bahnhof an. | Ruf mich an, wenn du am Bahnhof ankommst! | *Kommst … an* se junta al final: *ankommst*.
+O | (Si no podés dormir, …) | Wenn du nicht schlafen kannst, … / Wenn du kannst nicht schlafen, … / Wenn du nicht kannst schlafen, … | Dos verbos: cierra *kannst*, el que cambia con la persona.
+E | ___ ich krank bin, bleibe ich im Bett. (cada vez que) | Wenn / Weil / Dass | «Cada vez que» o «si»: *wenn*. *Weil* diría «porque».
+T | Si no entendés algo, preguntame. | Wenn du etwas nicht verstehst, frag mich. | *Verstehst* al final. Después de la coma va el pedido, y el pedido empieza por el verbo.
+# 6
+> | Wenn | Ich koche gern, wenn ich Zeit habe. | Wenn ich Zeit habe, koche ich gern. | Todo *wenn ich Zeit habe* cuenta como lo primero. Por eso sigue el verbo: *koche ich*.
+> | Weil | Wir nehmen ein Taxi, weil es regnet. | Weil es regnet, nehmen wir ein Taxi. | Verbo, coma, verbo: *regnet, nehmen*.
+> | Wenn | Ich rufe dich an, wenn ich fertig bin. | Wenn ich fertig bin, rufe ich dich an. | *Bin, rufe*: los dos verbos se tocan en la coma. *An* sigue yendo al final.
+> | Dass | Es ist gut, dass du hier bist. | Dass du hier bist, ist gut. | La frase de *dass* pasa a ser lo primero, y *ist* le sigue. El *es* ya no hace falta.
+O | (Como no tengo auto, voy en tren.) | Weil ich kein Auto habe, fahre ich mit dem Zug. / Weil ich kein Auto habe, ich fahre mit dem Zug. / Weil ich habe kein Auto, fahre ich mit dem Zug. | *Habe* cierra la primera, y *fahre* abre la segunda.
+X | Wenn du willst, {wir können=können wir} zusammen kochen. | Después de la coma va el verbo y recién después *wir*.
+X | Weil es kalt ist, {ich trage=trage ich} einen Mantel. | La frase de *weil* ya ocupó el primer lugar: el verbo va segundo, antes de *ich*.
+T | Cuando estoy en casa, escucho música. | Wenn ich zu Hause bin, höre ich Musik. | *Bin, höre*: verbo al final de la primera y al principio de la segunda.
+T | Como el tren está atrasado, tomamos el colectivo. | Weil der Zug Verspätung hat, nehmen wir den Bus. | *Hat, nehmen*. «Está atrasado» es *hat Verspätung*.
+D | Wenn ich Hunger habe, esse ich einen Apfel. | Los dos verbos se tocan: *habe, esse*. La coma se oye como una pausa cortita.
+# 7
+U | deshalb | Ich habe Kopfschmerzen. Ich nehme eine Tablette. | Ich habe Kopfschmerzen, deshalb nehme ich eine Tablette. ~ Ich habe Kopfschmerzen. Deshalb nehme ich eine Tablette. | *Deshalb* no manda el verbo al final: lo deja pegado detrás, y *ich* pasa a tercero.
+Q | Cambiá «weil» por «deshalb», empezando por la causa. | Ich gehe zu Fuß, weil der Bus nicht kommt. | Der Bus kommt nicht, deshalb gehe ich zu Fuß. ~ Der Bus kommt nicht. Deshalb gehe ich zu Fuß. | Primero la causa sola, *der Bus kommt nicht*; después *deshalb* y enseguida el verbo.
+E | Ich bin krank, ___ bleibe ich zu Hause. | deshalb / weil / denn | Sigue el verbo (*bleibe*) y después *ich*: eso lo hace *deshalb*.

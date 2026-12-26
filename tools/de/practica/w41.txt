@@ -1,0 +1,35 @@
+# 1
+E | ___ des Unfalls war die Straße gesperrt. | Infolge / Obwohl / Weil | «A raíz del accidente»: *infolge* + genitivo. *Weil* pediría un verbo.
+Q | Pasalo a texto formal, con «aufgrund». | wegen der Krise → ___ | aufgrund der Krise | *Aufgrund* es el *wegen* de los informes, también con genitivo.
+# 3
+Q | Cambiá «anstatt … zu» por «statt» y un sustantivo. | anstatt das Auto zu nehmen → statt … | statt des Autos | *Statt* + genitivo: *des Autos*.
+# 4
+E | Die Rechnung ist innerhalb ___ zehn Tagen zu bezahlen. | von / der / des | Con un número no se ve el «de»: va *von*.
+# 5
+E | ___ zufolge steigen die Preise. | Dem Bericht / Des Berichts / Der Bericht | *Zufolge* va atrás y pide dativo.
+Q | Decilo con «zufolge». | Laut Bericht sinkt der Gewinn. → Dem … | Dem Bericht zufolge sinkt der Gewinn. | *Dem Bericht zufolge* ocupa el primer lugar; después va el verbo.
+# 7
+Q | Uní las dos ideas con «ohne … zu». | Sie ging weg. Sie grüßte nicht. | Sie ging weg, ohne zu grüßen. | La misma persona en las dos partes: *ohne zu*. Y el *nicht* se va.
+Q | Uní las dos ideas con «ohne dass». | Er kam herein. Wir hörten ihn nicht. | Er kam herein, ohne dass wir ihn hörten. | Son dos personas distintas: *ohne dass*, con el verbo al final.
+Q | Uní las dos ideas con «anstatt … zu». | Er arbeitet nicht. Er spielt. (empezá por «Er spielt») | Er spielt, anstatt zu arbeiten. ~ Er spielt, statt zu arbeiten. | «En vez de trabajar»: el *nicht* desaparece.
+E | Die Firma erhöhte die Preise, ___ die Kunden zu informieren. | ohne / ohne dass / um | La misma empresa no informó: *ohne … zu*.
+E | Die Preise stiegen, ___ es jemand merkte. | ohne dass / ohne / ohne zu | Otro no se dio cuenta: *ohne dass*.
+X | Er ging, ohne {dass zu sagen etwas=etwas zu sagen}. | *Ohne*, la cosa y *zu* + infinitivo al final.
+T | Se fue sin que nadie lo viera. | Er ging, ohne dass ihn jemand sah. ~ Er ging, ohne dass jemand ihn sah. ~ Er ging weg, ohne dass ihn jemand sah. ~ Er ging weg, ohne dass jemand ihn sah. ~ Er ist gegangen, ohne dass ihn jemand gesehen hat. ~ Er ist gegangen, ohne dass jemand ihn gesehen hat. | *Ohne* ya niega: «nadie» pasa a *jemand*.
+T | Se fue sin pagar. | Er ging, ohne zu bezahlen. ~ Sie ging, ohne zu bezahlen. ~ Er ist gegangen, ohne zu bezahlen. ~ Sie ist gegangen, ohne zu bezahlen. ~ Er ging, ohne zu zahlen. ~ Sie ging, ohne zu zahlen. | Una sola persona: *ohne zu* + infinitivo.
+# 0
+H | infolge des ___ Wettbewerbs (stark) | starken | Detrás de *des*, *-en*.
+# 2
+E | ___ Ihrer Anfrage teilen wir Ihnen Folgendes mit: … | Bezüglich / Mittels / Innerhalb | «Respecto de su consulta»: *bezüglich*.
+# 6
+P | ¿Cuál dirías en un asado? | (por la huelga) | wegen dem Streik / infolge des Streiks / angesichts des Streiks | Al hablar, *wegen*, y muchos con *dem*. Las otras dos son de noticiero.
+Q | Pasalo a la charla, con «weil». | Aufgrund der hohen Preise kaufen die Leute weniger. | Die Leute kaufen weniger, weil die Preise hoch sind. ~ Weil die Preise hoch sind, kaufen die Leute weniger. | La cosa vuelve a ser una frase: *die Preise hoch sind*.
+D | Angesichts der Krise senkt die Firma die Preise. | *Angesichts* ocupa el primer lugar, y *senkt* le sigue.
+D | Er kam herein, ohne dass wir ihn hörten. | *Ohne dass*, y el verbo al final.
+# 7
+Q | Uní las dos ideas con «ohne … zu». | Er fuhr weg. Er sagte nichts. | Er fuhr weg, ohne etwas zu sagen. | *Ohne* ya niega: *nichts* pasa a *etwas*.
+Q | Uní las dos ideas con «ohne dass». | Sie ging. Niemand merkte es. | Sie ging, ohne dass es jemand merkte. ~ Sie ging, ohne dass jemand es merkte. | *Niemand* pasa a *jemand*, porque *ohne* ya niega.
+Q | Uní las dos ideas con «anstatt dass». | Die Chefs sparen nicht. Die Angestellten müssen sparen. (empezá por «Die Angestellten») | Die Angestellten müssen sparen, anstatt dass die Chefs sparen. ~ Die Angestellten müssen sparen, statt dass die Chefs sparen. | Son dos distintos: *anstatt dass*, con el verbo al final.
+E | Er kam herein, ohne ___ grüßen. | zu / dass / nicht zu | El mismo entra y no saluda: *ohne zu*. *Nicht* sobra.
+# 1
+Q | Pasalo a la charla, con «weil». | Infolge des Unfalls ist die Straße gesperrt. (con es gibt) | Die Straße ist gesperrt, weil es einen Unfall gab. ~ Die Straße ist gesperrt, weil es einen Unfall gegeben hat. ~ Weil es einen Unfall gab, ist die Straße gesperrt. | Hace falta un verbo: *es gab einen Unfall*, y *gab* se va al final.

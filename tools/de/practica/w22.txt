@@ -1,0 +1,44 @@
+# 6
+Q | Uní las dos oraciones con «darauf, dass». | Ich freue mich. Wir fahren bald ans Meer. | Ich freue mich darauf, dass wir bald ans Meer fahren. | *Sich freuen auf* mira para adelante. Como lo que sigue es una frase entera, *auf* pasa a *darauf*.
+Q | Uní las dos oraciones con «darüber, dass». | Sie ärgert sich. Der Bus kommt immer zu spät. | Sie ärgert sich darüber, dass der Bus immer zu spät kommt. | *Sich ärgern über* + una frase: *darüber, dass*, y *kommt* al final.
+Q | Uní las dos oraciones con «davon, dass». | Er träumt. Er wohnt in einem Haus am See. | Er träumt davon, dass er in einem Haus am See wohnt. | *Träumen von* + una frase: *davon, dass*.
+E | Ich warte ___, dass du mich anrufst. | darauf / darüber / dafür | *Warten auf*: la preposición no cambia, solo se le pega *da(r)-*.
+E | Er denkt nie ___, dass andere auch Hunger haben. | daran / darauf / davon | «Pensar en» es *denken an*: *daran, dass*.
+H | Sie macht sich Sorgen ___, dass ihr Sohn allein reist. | darum ~ darüber | *Sich Sorgen machen um* (o *über*): con una frase, *darum* o *darüber*.
+X | Ich freue mich {auf, dass=darauf, dass} du kommst. | *Auf* no puede ir pegado a *dass*: le hace falta su *da(r)-*.
+X | Ich erinnere mich {an dass=daran, dass} wir dort waren. | *Sich erinnern an* + una frase: *daran, dass*, con coma.
+T | Me alegro de que estés acá. | Ich freue mich darüber, dass du hier bist. ~ Ich freue mich, dass du hier bist. ~ Ich freue mich, dass du da bist. ~ Ich freue mich darüber, dass du da bist. | Es algo que ya pasa: *sich freuen **über***. El *darüber* se puede sacar.
+T | Estoy esperando que llegue el tren. | Ich warte darauf, dass der Zug kommt. ~ Ich warte darauf, dass der Zug ankommt. | *Warten auf*, y después una frase entera: *darauf, dass*.
+D | Er wartet darauf, dass sie anruft. | *Anruft* va entero al final, por *dass*.
+# 5
+E | Freust du dich auf das Konzert? – Ja, ich freue mich sehr ___. | darauf / auf ihn / auf es | El concierto es una cosa: *darauf*. Con una persona sería *auf ihn*.
+E | Wartest du auf Lena? – Ja, ich warte ___. | auf sie / darauf / auf die | Lena es una persona: preposición y pronombre, *auf sie*.
+H | Interessierst du dich für Politik? – Nein, ich interessiere mich nicht ___. | dafür | Una cosa: *für* se vuelve *dafür*.
+H | Denkst du oft an deine Oma? – Ja, ich denke jeden Tag ___. | an sie | Una persona: *an sie*. *Daran* sería para una cosa.
+X | Mein Bruder ist krank. Ich mache mir Sorgen {darum=um ihn}. | *Da-* es solo para cosas. Por una persona te preocupás *um ihn*.
+# 3
+Q | Preguntá por lo que falta. | Ich warte auf den Bus. | Worauf wartest du? | Preguntás por una cosa: *wo(r)-* + *auf*.
+Q | Preguntá por lo que falta. | Er träumt von einem Hund. | Wovon träumt er? | *Träumen von*: la pregunta es *wovon*.
+Q | Preguntá por lo que falta. | Sie interessiert sich für Musik. | Wofür interessiert sie sich? | *Sich interessieren für*: *wofür*, y el verbo enseguida.
+E | ___ denkst du? – An die Prüfung. | Woran / Worauf / Wovon | *Denken an*: la *r* entra porque *an* empieza con vocal.
+# 4
+Q | Preguntá por lo que falta. | Ich warte auf meinen Freund. | Auf wen wartest du? | Es una persona: la preposición adelante y *wen*.
+Q | Preguntá por lo que falta. | Sie spricht mit ihrem Chef. | Mit wem spricht sie? | *Mit* pide dativo: *wem*.
+X | {Worauf=Auf wen} wartest du? – Auf Peter. | Peter es una persona: *auf wen*. *Worauf* pregunta por cosas.
+# 0
+H | Ich interessiere mich ___ alte Filme. | für | *Sich interessieren für*. El castellano dice «por», el alemán «para».
+H | Wir warten schon lange ___ eine Antwort. | auf | *Warten auf*, con acusativo: *eine Antwort*.
+X | Ich warte {für=auf} den Zug. | «Esperar» es *warten auf*. *Warten für* no existe: viene del inglés.
+T | ¿Te acordás de nuestras vacaciones? | Erinnerst du dich an unseren Urlaub? ~ Erinnerst du dich an unsere Ferien? | *Sich erinnern an*, con acusativo: *an unseren Urlaub*.
+# 1
+H | Ich träume ___ einer langen Reise. | von | *Träumen von*, con dativo: *einer langen Reise*.
+T | Hablo mucho con mi hermana. | Ich spreche viel mit meiner Schwester. ~ Ich rede viel mit meiner Schwester. | *Mit* siempre lleva dativo: *meiner Schwester*.
+# 2
+E | In zwei Wochen habe ich Urlaub. Ich freue mich ___ die Reise. | auf / über / von | Todavía no pasó: *sich freuen **auf***.
+E | Danke für das Geschenk! Ich habe mich sehr ___ gefreut. | darüber / darauf / davon | Ya lo recibiste: *sich freuen **über***, y como es una cosa, *darüber*.
+# 8
+H | Mein Chef ist sehr zufrieden ___ mir. | mit | «Contento con» es *zufrieden mit*, con dativo: *mit mir*.
+# 0
+D | Ich freue mich auf das Wochenende. | *Auf*: todavía no llegó, lo esperás.
+# 0
+E | Ich ärgere mich ___ den Lärm. | über / auf / von | «Enojarse por» es *sich ärgern über*, con acusativo.

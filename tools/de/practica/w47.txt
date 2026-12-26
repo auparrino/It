@@ -1,0 +1,55 @@
+# 0
+Q | Cambiá la cosa por un pronombre. | Ich gebe dem Kind den Ball. | Ich gebe ihn dem Kind. | *Den Ball* → *ihn*, y la palabrita se adelanta a *dem Kind*.
+Q | Cambiá las dos por pronombres. | Ich zeige meiner Schwester das Foto. | Ich zeige es ihr. | Con dos palabritas, primero la cosa: *es ihr*.
+Q | Cambiá la persona por un pronombre. | Er schenkt seiner Frau eine Blume. | Er schenkt ihr eine Blume. | *Seiner Frau* → *ihr*, y la flor queda después.
+O | (Se lo doy a él.) | Ich gebe es ihm. / Ich gebe ihm es. / Es ich gebe ihm. | Primero *es*, después *ihm*: al revés que «se lo».
+X | Kannst du {mir es=es mir} erklären? | Dos palabritas: primero la cosa, *es mir*.
+# 1
+O | (Ayer me ayudó mi hermano.) | Gestern hat mir mein Bruder geholfen. / Gestern mir hat mein Bruder geholfen. / Mir gestern hat mein Bruder geholfen. | *Mir* se pega al verbo, incluso antes de *mein Bruder*.
+Q | Decilo empezando por «Gestern», con «mir» pegado al verbo. | Meine Oma hat mir gestern geschrieben. | Gestern hat mir meine Oma geschrieben. | *Hat mir*, y después la abuela.
+O | (…si el jefe lo llamó.) | …, ob ihn der Chef angerufen hat. / …, ob der Chef hat ihn angerufen. / …, ob hat ihn der Chef angerufen. | Detrás de *ob*, la palabrita *ihn* puede ir primero, y *hat* cierra.
+# 2
+Q | Ordená: cuándo, cómo, dónde. | ich – fahre – nach Wien – morgen – mit dem Zug | Ich fahre morgen mit dem Zug nach Wien. ~ Morgen fahre ich mit dem Zug nach Wien. | Cuándo, *morgen*; cómo, *mit dem Zug*; adónde, *nach Wien*.
+Q | Ordená: cuándo, por qué, dónde. | wir – bleiben – zu Hause – heute – wegen des Regens | Wir bleiben heute wegen des Regens zu Hause. ~ Heute bleiben wir wegen des Regens zu Hause. | El lugar va último, pegado al final.
+O | (Mañana voy a la facultad en bici.) | Ich fahre morgen mit dem Rad zur Uni. / Ich fahre zur Uni mit dem Rad morgen. / Ich fahre mit dem Rad zur Uni morgen. | Cuándo, cómo, dónde. En castellano es casi al revés.
+X | Er arbeitet {im Büro heute=heute im Büro}. | El tiempo va antes que el lugar.
+T | Ella va hoy al trabajo en tren. | Sie fährt heute mit dem Zug zur Arbeit. ~ Heute fährt sie mit dem Zug zur Arbeit. | *Heute*, *mit dem Zug*, *zur Arbeit*: cuándo, cómo, adónde.
+# 3
+Q | Negá toda la oración. | Ich habe das Buch gelesen. | Ich habe das Buch nicht gelesen. | *Nicht* se frena justo delante de *gelesen*.
+Q | Negá toda la oración. | Ich kenne den Mann. | Ich kenne den Mann nicht. | No hay nada pegado al verbo: *nicht* va último.
+Q | Negá toda la oración. | Wir fahren nach Berlin. | Wir fahren nicht nach Berlin. | *Nicht* va delante del lugar adonde vas.
+Q | Negá toda la oración. | Das ist wichtig. | Das ist nicht wichtig. | *Nicht* va delante de lo que se dice de la cosa.
+X | Ich habe ihn gestern {gesehen nicht=nicht gesehen}. | *Nicht* va detrás del tiempo y delante de *gesehen*.
+# 4
+Q | Corregilo con «nicht …, sondern». | Ich fahre am Montag. (no: el martes) | Ich fahre nicht am Montag, sondern am Dienstag. | *Nicht* va justo delante de lo que está mal.
+Q | Corregilo con «nicht …, sondern». | Er hat das Auto genommen. (no: la bici, das Fahrrad) | Er hat nicht das Auto genommen, sondern das Fahrrad. ~ Er hat nicht das Auto, sondern das Fahrrad genommen. | *Nicht das Auto*: negás solo el auto.
+E | Nicht ich habe das gesagt, ___ mein Bruder. | sondern / aber / und | Corregís lo que negaste: *sondern*.
+P | ¿Qué se niega? | Ich habe nicht dich gemeint. | la persona: era otra / la acción: no dije nada / el momento: fue otro día | *Nicht* está pegado a *dich*: eras otro.
+# 5
+P | ¿Qué es lo nuevo en la respuesta? | Ich habe das Geld meiner Schwester gegeben. | a quién se lo dio / qué dio / quién lo dio | Lo nuevo va al final: *meiner Schwester*.
+P | Te preguntan «Was hast du deinem Bruder geschenkt?». ¿Cuál contesta mejor? | Was hast du deinem Bruder geschenkt? | Ich habe meinem Bruder ein Buch geschenkt. / Ich habe ein Buch meinem Bruder geschenkt. / Mein Bruder hat ein Buch geschenkt. | Lo nuevo es el libro: va al final, antes de *geschenkt*.
+# 6
+Q | Decilo empezando por «Den Film». | Ich habe den Film schon gesehen. | Den Film habe ich schon gesehen. | *Den* avisa que la película es lo visto, aunque vaya primera.
+Q | Decilo empezando por «Dem Kind». | Niemand hat dem Kind geholfen. | Dem Kind hat niemand geholfen. | *Dem* muestra quién recibe, y *niemand* pasa atrás.
+P | ¿Quién muerde a quién? | Den Mann beißt der Hund. (beißen: morder) | el perro al hombre / el hombre al perro / no se sabe | *Den Mann* es el mordido; *der Hund* hace. El orden no lo dice: lo dice el artículo.
+X | Den Kuchen {meine Oma hat=hat meine Oma} gebacken. | Adelante entra una sola cosa, y después el verbo.
+# 7
+O | (Trabajó más que yo.) | Er hat mehr gearbeitet als ich. / Er hat mehr gearbeitet als mich. / Er mehr hat gearbeitet als ich. | *Als ich* puede quedar afuera, después de *gearbeitet*.
+Q | Uní las dos con un relativo, al final. | Ich habe eine Frau getroffen. Sie kennt dich. | Ich habe eine Frau getroffen, die dich kennt. | La parte larga va detrás de *getroffen*.
+# 8
+E | Ich habe heute Nacht ___ geschlafen. (casi nada) | kaum / keineswegs / nirgends | «Apenas»: *kaum*.
+E | Ich kann meinen Schlüssel ___ finden. (en ningún lado) | nirgends / niemand / nichts | «En ningún lado»: *nirgends*.
+E | Das ist ___ sicher. (de ninguna manera; en un informe) | keineswegs / nirgends / nie | *Keineswegs* es el «para nada» de los textos.
+D | Dem Kind hat niemand geholfen. | *Dem Kind* va primero, pero es el que recibe.
+D | Gestern hat mir mein Bruder geholfen. | *Hat mir* suena pegado.
+# 3
+X | Er ist heute {gekommen nicht=nicht gekommen}. | *Nicht* va justo delante de *gekommen*, que cierra.
+Q | Negá toda la oración. | Sie arbeitet heute im Büro. | Sie arbeitet heute nicht im Büro. | Detrás del tiempo y delante del lugar.
+# 6
+Q | Decilo empezando por «Das Buch». | Ich habe das Buch meiner Schwester geschenkt. | Das Buch habe ich meiner Schwester geschenkt. | El libro ocupa el primer lugar: después, *habe ich*.
+# 2
+T | Mañana viajo a Berlín con mi hermana. (viajar: fahren) | Ich fahre morgen mit meiner Schwester nach Berlin. ~ Morgen fahre ich mit meiner Schwester nach Berlin. | Cuándo, con quién, adónde: el lugar, siempre último.
+# 0
+T | ¿Me lo das? (a un amigo; «lo»: es) | Gibst du es mir? ~ Kannst du es mir geben? | *Es mir*: primero la cosa, al revés que «me lo».
+# 7
+O | (Me contó que se muda a Viena.) | Sie hat mir erzählt, dass sie nach Wien zieht. / Sie hat mir, dass sie nach Wien zieht, erzählt. / Sie hat erzählt mir, dass sie nach Wien zieht. | *Erzählt* cierra su parte, y lo largo queda afuera, detrás.

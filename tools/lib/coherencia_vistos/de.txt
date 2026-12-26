@@ -20,7 +20,7 @@ de42-034 | Ich bin ganz Ihrer Meinung. | acuerda del todo, y se pide conceder an
 s7 b6 «Tiempo libre: hablar de hobbies» | Ich kann schwimmen. | es «sé nadar», y se pregunta «me gusta nadar»
 s12 b9 «jeden Tag, montags, eines Tages» | Am Montag arbeite ich nicht. | es un lunes concreto («el lunes no trabajo»); la costumbre, «los lunes», es montags
 s40 b0 «Cinco maneras de decir lo mismo» | Das Gerät muss repariert werden. | reparierbar es «se puede», y muss es «hay que»
-s44 b1 «Comida: Tomaten, Wurst, Keks, Senf» | me parece raro | es lo que significa «Das kommt mir spanisch vor», no «Das ist mir Wurst»
+s44 b1 «Comida: Tomaten, Wurst, Keks, Senf» | me parece raro | es lo que significa «Das kommt mir spanisch vor», no «Das ist mir wurst»
 s44 b6 «Refranes: Sprichwörter» | Übung macht den Meister. | es «la práctica hace al maestro», y se pide «de tal palo, tal astilla»
 s44 b6 «Refranes: Sprichwörter» | Aller Anfang ist schwer. | es «todo comienzo es difícil», y se pide «de tal palo, tal astilla»
 s51 b0 «Cómo suena el alemán hablado» | Hattest du Zeit? | haste es hast du, presente; hattest du es el pasado
@@ -40,3 +40,28 @@ de43-048 | Er hätte kommen müssen. | dice que no vino, y la consigna aclara qu
 s45 b1 «Saludo y despedida» | Mit freundlichen Grüßen, | la mala lleva coma al final; las otras van sin coma
 de07-040 | Hier darf man nicht parkieren. | parkieren es la palabra de Suiza (semana 51); en Alemania se dice parken
 de31-013 | Hier darf man nicht parkieren. | parkieren es la palabra de Suiza (semana 51); en Alemania se dice parken
+
+# La práctica escrita en renglones (tools/de/practica/): la situación está en la consigna
+s41 b6 «Registro: lo escrito y lo hablado» | wegen dem Streik | ahí se pide la forma escrita; al hablar, mucha gente dice «wegen dem»
+s44 b2 «El cuerpo: Daumen, Nase, Auge, Füße» | Ich habe die Nase voll! | la situación pide desear suerte, no quejarse
+de01-086 | Kaffee? – Nein, danke. | en ésa querés el café; en la otra, no
+de01-087 | Kaffee? – Ja, bitte. | en ésa no querés el café; en la otra, sí
+de01-090 | Gut, danke. Und Ihnen? | contestás a un amigo: va dir
+de01-091 | Gut, danke. Und dir? | contestás a la señora Weber: va Ihnen
+de01-100 | Wie geht es dir? | se le pregunta a un señor que no conocés: va Ihnen
+de01-100 | Wie geht's dir? | se le pregunta a un señor que no conocés: va Ihnen
+de02-045 | Du kommst aus Spanien. | en ésa se habla de otra persona; la terminación decide
+de03-076 | que van con «das» | son otras tres palabras: -heit, -ung e -ion van con die
+de03-077 | que van con «die» | son otras palabras: -chen va con das
+de10-078 | Paul sucht ihren Schlüssel. | en ésa la llave es de él: seinen
+de12-097 | Ich habe keine Zeit. | en ésa es ayer: hatte
+de31-096 | Die Tür ist offen. | se pide la que cuenta que la están abriendo en ese momento
+de32-100 | Darf ich Ihnen eine Frage stellen? | en ésa le hablás a un amigo
+de37-118 | Debe de haber trabajado mucho. | ésa es «er musste arbeiten», una obligación
+de37-119 | Tuvo que trabajar mucho. | ésa es «er muss gearbeitet haben», una suposición
+de41-043 | wegen dem Streik | se pide la forma escrita; al hablar, mucha gente dice «wegen dem»
+de41-103 | infolge des Streiks | está bien, pero es de noticiero: se pide la de una charla
+de44-101 | De tal palo, tal astilla. | es otro refrán: Lügen haben kurze Beine
+de45-089 | mala: lo rechazaron | ese aviso dice bewilligt, aprobado
+de45-090 | buena: lo aprobaron | ese aviso dice abgelehnt, rechazado
+de45-092 | a la atención de | ésa pregunta por z. B., no por z. Hd.

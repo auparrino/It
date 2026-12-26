@@ -1,0 +1,57 @@
+# 0
+Q | Uní las dos ideas con «entweder … oder». | Wir fahren ans Meer. Wir bleiben zu Hause. | Entweder fahren wir ans Meer oder wir bleiben zu Hause. ~ Wir fahren entweder ans Meer oder wir bleiben zu Hause. ~ Entweder fahren wir ans Meer oder bleiben zu Hause. | Si *entweder* abre, el verbo le sigue. Después de *oder*, el orden es el normal.
+Q | Uní con «entweder … oder». | Du lernst jetzt. Du fällst durch. | Entweder lernst du jetzt oder du fällst durch. ~ Entweder du lernst jetzt oder du fällst durch. | Una amenaza clásica: *entweder … oder*. *Fällst … durch* sigue partido.
+E | Ich nehme ___ Kaffee oder Tee, aber nicht beides. | entweder / weder / sowohl | Uno de los dos: *entweder … oder*.
+T | O estudiás o trabajás. | Entweder studierst du oder du arbeitest. ~ Entweder du studierst oder du arbeitest. ~ Du studierst entweder oder du arbeitest. ~ Entweder lernst du oder du arbeitest. ~ Entweder du lernst oder du arbeitest. | *Entweder* puede dejar el verbo enseguida o después del sujeto: las dos valen.
+# 1
+Q | Uní con «weder … noch». | Er hat keinen Hund. Er hat keine Katze. | Er hat weder einen Hund noch eine Katze. | *Weder … noch* ya niega: *keinen* pasa a *einen*.
+X | Ich trinke weder Kaffee {oder=noch} Tee. | La pareja de *weder* es *noch*. *Oder* va con *entweder*.
+X | Sie hat weder {keine Zeit=Zeit} noch Lust. | Dos negaciones juntas sobran: *weder* ya dice que no.
+E | Er spricht ___ Englisch noch Französisch. | weder / entweder / nicht | Viene *noch*: la pareja es *weder*.
+# 2
+Q | Uní con «sowohl … als auch». | Sie spricht Spanisch. Sie spricht Deutsch. | Sie spricht sowohl Spanisch als auch Deutsch. | Las dos cosas: *sowohl* antes de la primera y *als auch* antes de la segunda.
+X | Er ist sowohl Arzt {und auch=als auch} Schriftsteller. | La pareja de *sowohl* es *als auch*.
+T | Me gustan tanto los perros como los gatos. | Ich mag sowohl Hunde als auch Katzen. ~ Mir gefallen sowohl Hunde als auch Katzen. | «Tanto… como» que suma es *sowohl … als auch*. *So … wie* compara.
+# 3
+Q | Uní con «nicht nur …, sondern auch». | Das Hotel ist billig. Es ist auch schön. | Das Hotel ist nicht nur billig, sondern auch schön. | «No solo barato, sino también lindo». Antes de *sondern* va coma.
+E | Sie arbeitet nicht nur, ___ sie studiert auch. | sondern / aber / und | Después de *nicht nur* va *sondern*, nunca *aber*.
+T | No solo habla alemán, sino también griego. | Er spricht nicht nur Deutsch, sondern auch Griechisch. ~ Sie spricht nicht nur Deutsch, sondern auch Griechisch. | *Nicht nur* va pegado a lo que suma: *nicht nur Deutsch*.
+# 4
+Q | Uní con «zwar …, aber». | Die Wohnung ist klein. Sie ist hell. | Die Wohnung ist zwar klein, aber hell. ~ Die Wohnung ist zwar klein, aber sie ist hell. ~ Zwar ist die Wohnung klein, aber sie ist hell. | «Es chico, sí, pero luminoso»: *zwar* concede y *aber* da vuelta.
+E | Er ist ___ jung, aber er hat viel Erfahrung. | zwar / obwohl / entweder | Más adelante viene *aber*: lo prepara *zwar*. Con *obwohl* no iría *aber*.
+T | El examen fue difícil, sí, pero lo aprobé. | Die Prüfung war zwar schwer, aber ich habe sie bestanden. ~ Die Prüfung war zwar schwierig, aber ich habe sie bestanden. ~ Zwar war die Prüfung schwer, aber ich habe sie bestanden. | Ese «sí» de conceder es *zwar*. «Aprobar» es *bestehen*.
+# 5
+O | (Cuanto más leo, más entiendo.) | Je mehr ich lese, desto mehr verstehe ich. / Je mehr lese ich, desto mehr ich verstehe. / Je mehr ich lese, desto mehr ich verstehe. | La parte de *je* manda el verbo al final. La de *desto* lo lleva enseguida.
+O | (Cuanto más vieja es la casa, más cara es la reparación.) | Je älter das Haus ist, desto teurer ist die Reparatur. / Je älter ist das Haus, desto teurer ist die Reparatur. / Je älter das Haus ist, desto teurer die Reparatur ist. | *Je … ist* al final, *desto teurer ist* enseguida.
+Q | Uní con «je … desto». | Man übt viel. Man wird gut. | Je mehr man übt, desto besser wird man. ~ Je mehr man übt, umso besser wird man. | Las dos partes van en comparativo: *viel → mehr*, *gut → besser*.
+X | Je früher wir losfahren, desto {früher wir sind=früher sind wir} da. | Después de *desto* y su comparativo va el verbo.
+T | Cuanto más rápido hablás, menos entiendo. | Je schneller du sprichst, desto weniger verstehe ich. ~ Je schneller du redest, desto weniger verstehe ich. ~ Je schneller du sprichst, umso weniger verstehe ich. | *Je schneller du sprichst* (verbo al final), *desto weniger verstehe ich* (verbo enseguida).
+D | Je später der Abend, desto schöner die Gäste. | Un dicho alemán para el que llega tarde: acá los verbos ni aparecen.
+# 6
+H | Je ___ das Wetter ist, desto mehr Leute gehen spazieren. (gut) | besser | Después de *je* va siempre el comparativo: *gut → besser*.
+H | Je länger ich warte, desto ___ werde ich. (nervös) | nervöser | El comparativo se hace con *-er*: *nervöser*.
+# 7
+Q | Contalo con «sein» y «durchfallen». | Er hat die Prüfung nicht bestanden. (decilo con «durchfallen») | Er ist durchgefallen. ~ Er ist in der Prüfung durchgefallen. ~ Er ist bei der Prüfung durchgefallen. ~ Er ist durch die Prüfung gefallen. | *Durchfallen* es de los que van con *sein*: *ist durchgefallen*.
+E | Nach dem Abitur möchte sie sich an der Universität ___. | einschreiben / anfangen / bestehen | «Anotarse» en la facultad es *sich einschreiben*.
+E | Er hat das Studium ___ und arbeitet jetzt. (dejó por la mitad) | abgebrochen / durchgefallen / aufgehört | Dejar una carrera es *das Studium abbrechen*. *Aufhören* va con *mit*.
+T | Aprobé el examen con una buena nota. | Ich habe die Prüfung mit einer guten Note bestanden. | *Bestanden* espera al final. *Mit* + dativo: *einer guten Note*.
+# 8
+E | Kann ich dich ___ einen Gefallen bitten? | um / für / nach | «Pedir algo» a alguien es *bitten um*.
+E | Im Restaurant ___ ich immer Suppe. | bestelle / bitte / verlange | Pedir comida es *bestellen*.
+X | Ich habe ihn {für=um} Hilfe gebeten. | *Jemanden **um** etwas bitten*: la persona en acusativo y la cosa con *um*.
+T | Le pidió ayuda a su hermana. | Er hat seine Schwester um Hilfe gebeten. ~ Sie hat ihre Schwester um Hilfe gebeten. ~ Er bat seine Schwester um Hilfe. ~ Sie bat ihre Schwester um Hilfe. | Al revés que en castellano: la persona va directa, y la ayuda con *um*.
+H | Der Lehrer hat mich ___, lauter zu sprechen. (pidió) | gebeten | *Bitten, bat, gebeten*. *Geboten* es de *bieten*, «ofrecer».
+# 0
+X | Entweder kommst du mit, {weder du=oder du} bleibst hier. | La pareja de *entweder* es *oder*.
+# 1
+Q | Uní con «weder … noch». | Sie trinkt keinen Kaffee. Sie trinkt keinen Tee. | Sie trinkt weder Kaffee noch Tee. | *Keinen* desaparece las dos veces: ya niega *weder*.
+# 2
+Q | Uní con «sowohl … als auch». | Er mag Tee. Er mag Kaffee. | Er mag sowohl Tee als auch Kaffee. | *Sowohl* va delante de la primera cosa que sumás.
+# 3
+Q | Uní con «nicht nur …, sondern auch». | Sie spricht Deutsch. Sie spricht auch Italienisch. | Sie spricht nicht nur Deutsch, sondern auch Italienisch. | *Nicht nur* va pegado a *Deutsch*, que es lo que se suma.
+# 4
+Q | Uní con «zwar …, aber». | Das Auto ist alt. Es fährt gut. | Das Auto ist zwar alt, aber es fährt gut. ~ Zwar ist das Auto alt, aber es fährt gut. | Primero concedés que es viejo; *aber* lo compensa.
+# 5
+Q | Uní con «je … desto». | Man wird alt. Man schläft wenig. | Je älter man wird, desto weniger schläft man. ~ Je älter man wird, umso weniger schläft man. | *Wird* cierra la primera parte y *schläft* va enseguida de *desto weniger*.
+T | Cuanto más estudio, más preguntas tengo. | Je mehr ich lerne, desto mehr Fragen habe ich. ~ Je mehr ich studiere, desto mehr Fragen habe ich. ~ Je mehr ich lerne, umso mehr Fragen habe ich. | *Fragen* va pegado a *mehr*, y después el verbo.
+D | Entweder du kommst jetzt, oder wir gehen allein. | *Entweder … oder*: hay que elegir.

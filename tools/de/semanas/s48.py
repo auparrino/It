@@ -263,7 +263,7 @@ WEEK = {
         cz(1, "Escribí la preposición.", "Wir haben noch keine Antwort ___ unsere Frage.", "auf", note="*Antwort auf* + Akk., como *antworten auf*."),
         cz(1, "Escribí la preposición.", "Sie hat eine enge Beziehung ___ ihrer Großmutter.", "zu", note="*Beziehung zu* + Dat."),
         cz(1, "Escribí la preposición.", "Seine Abneigung ___ Lügen ist bekannt.", "gegen", note="*Abneigung gegen* + Akk.", accept=["gegen", "gegenüber"]),
-        ty(1, "Escribí el sustantivo con su artículo y su preposición.", "sich interessieren für → …", "das Interesse an", ["das Interesse an", "Interesse an"], "El sustantivo cambia la preposición: *Interesse an* + Dat. " + MAY),
+        ty(1, "Escribí el sustantivo con su artículo y su preposición.", "sich interessieren für → …", "das Interesse an", ["das Interesse an", "Interesse an", "das Interesse für"], "El sustantivo cambia la preposición: *Interesse an* + Dat. (*Interesse für* también se dice, menos). " + MAY),
         ty(1, "Escribí el sustantivo con su artículo y su preposición.", "kritisieren → …", "die Kritik an", ["die Kritik an", "Kritik an"], "*kritisieren* + Akk. → *die Kritik an* + Dat."),
         tr(1, "Tengo miedo al fracaso.", "Ich habe Angst vor dem Scheitern.", V("Ich habe Angst vor dem Scheitern.", "Ich habe Angst vor dem Versagen.", "Ich habe Angst vor Misserfolg.", "Ich habe Angst, zu scheitern.", "Ich habe Angst zu scheitern."), "*Angst vor* + Dat. (*das Scheitern* = el fracaso)."),
         tr(1, "No tengo ganas de ir al cine.", "Ich habe keine Lust, ins Kino zu gehen.", V("Ich habe keine Lust, ins Kino zu gehen.", "Ich habe keine Lust aufs Kino.", "Ich habe keine Lust auf Kino."), "Con verbo: *Lust, … zu* + infinitivo; con sustantivo: *Lust auf*."),

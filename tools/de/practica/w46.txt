@@ -1,0 +1,70 @@
+# 0
+P | ¿Qué agrega «denn»? | Was ist denn los? | interés o preocupación / la causa de algo / una orden seca | En una pregunta, *denn* no es «porque»: muestra que te importa.
+P | ¿Qué agrega «halt»? | Das ist halt so. | resignación / sorpresa / enojo | «Y bueno, es así.»
+P | ¿Qué agrega «doch mal»? | Komm doch mal her! | hace amable el pedido / lo hace más duro / dice que es la última vez | Sin *doch mal*, *komm her!* suena a orden.
+# 1
+E | Du weißt ___, dass ich kein Fleisch esse. (ya lo sabés) | ja / denn / etwa | Los dos lo saben: *ja*.
+E | Das habe ich dir ___ gestern gesagt! (¡pero si te lo dije!) | doch / denn / wohl | Un reproche, «pero si»: *doch*.
+E | Du bist ___ ganz nass! (me sorprende) | ja / denn / eben | Lo ves y te sorprende: *ja*.
+P | ¿Qué quiere decir? | Ich habe doch keine Zeit! | ¡Pero si no tengo tiempo! / Sí que tengo tiempo. / No tengo tiempo, por suerte. | *Doch* reprocha: el otro tendría que saberlo.
+Q | Sumale «doch» para insistir con amabilidad. | Setz dich! | Setz dich doch! | *Doch* va detrás de *dich*: «sentate, dale».
+T | ¡Pero si ya te lo dije! (con «doch») | Ich habe es dir doch schon gesagt! ~ Das habe ich dir doch schon gesagt! ~ Ich habe dir das doch schon gesagt! | *Doch* va después de los pronombres.
+# 2
+E | Kannst du ___ kurz kommen? (un toque) | mal / halt / ja | *Mal* le saca peso al pedido.
+Q | Sumale «mal» para que suene más liviano. | Kannst du das Fenster aufmachen? | Kannst du mal das Fenster aufmachen? ~ Kannst du das Fenster mal aufmachen? | *Mal* va en el medio, nunca al principio.
+Q | Sugeríselo con «doch mal». | (que lo llame) Ruf ihn … | Ruf ihn doch mal an! | *Doch mal* juntos y en ese orden, antes de *an*.
+X | Probier {mal doch=doch mal} den Kuchen! | El orden es fijo: *doch mal*.
+# 3
+E | Der Bus kommt nicht? Dann nehmen wir ___ ein Taxi. | eben / denn / etwa | «Y bueno, tomamos un taxi»: *eben*.
+E | Ich habe ___ keine Lust. (y bueno, es lo que hay) | halt / etwa / denn | No hay más explicación: *halt*.
+T | Es así, y bueno. (con «halt») | Das ist halt so. ~ Es ist halt so. | *Halt* va detrás del verbo.
+# 4
+E | Er geht nicht ans Telefon. Er ist ___ krank. (debe de estar) | wohl / doch / mal | Lo suponés: *wohl*.
+E | Keine Sorge, das schaffst du ___! | schon / denn / etwa | *Schon* tranquiliza: «vas a ver que podés».
+P | ¿Qué quiere decir? | Das wird schon klappen. | Vas a ver que sale bien. / Ya salió bien. / Salió demasiado temprano. | *Schon* acá no es «ya»: da ánimo.
+Q | Suponelo con «wohl». | Sicher hat sie den Zug verpasst. | Sie hat wohl den Zug verpasst. ~ Sie hat den Zug wohl verpasst. | *Wohl* va detrás del verbo: «debe de haber perdido el tren».
+# 5
+E | Wo warst du ___ so lange? | denn / ja / halt | En una pregunta con interés, *denn*.
+E | Was machst du ___ beruflich? (che, ¿y…?) | eigentlich / halt / ja | Cambiás de tema: *eigentlich*.
+P | ¿Qué hace «eigentlich»? | Wie alt bist du eigentlich? | saca un tema nuevo / pone en duda la edad / apura la respuesta | «Che, ¿y cuántos años tenés?»
+Q | Sumale «denn» para mostrar interés. | Wie heißt du? | Wie heißt du denn? | *Denn* va después de *du*.
+X | Was ist {ja=denn} los? | *Ja* no va en preguntas: ahí es *denn*.
+# 6
+E | Komm ___ nicht zu spät! (ni se te ocurra) | bloß / ruhig / wohl | Una advertencia: *bloß*.
+E | Frag ___, wenn du etwas nicht verstehst! (sin problema) | ruhig / bloß / etwa | Das permiso: *ruhig*, «nomás».
+E | Bist du ___ krank? (¿no me digas que…?) | etwa / ruhig / halt | Temés que te digan que sí: *etwa*.
+P | ¿Qué quiere decir? | Du kannst ruhig rauchen. | Podés fumar, no hay problema. / Tenés que fumar en silencio. / Tenés que fumar más despacio. | *Ruhig* acá no es «tranquilo»: es «nomás».
+P | ¿Qué quiere decir? | Hast du etwa alles gegessen? | ¿No me digas que comiste todo? / ¿Comiste todo, más o menos? / ¿Comiste algo antes de venir? | *Etwa* en una pregunta muestra que lo temés.
+# 7
+E | Komm ___ vorbei! (una invitación) | doch mal / mal doch / denn mal | Para invitar, *doch mal*, en ese orden.
+P | ¿Qué quiere decir? | Was willst du denn eigentlich? | ¿Pero qué querés, en realidad? / ¿Querés alguna otra cosa? / ¿Y por qué no querés ahora? | *Denn* pide respuesta y *eigentlich* va al fondo.
+Q | Uní las dos ideas con «ob», y dejá afuera «denn». | Hast du denn Hunger? → Ich frage, … | Ich frage, ob du Hunger hast. | Al contar la pregunta, *denn* se cae: solo vive en la pregunta directa.
+D | Das habe ich dir doch gesagt! | *Doch*, corto y en el medio: «¡pero si te lo dije!».
+D | Was ist denn hier los? | *Denn* casi no se oye, pero hace amable la pregunta.
+D | Das ist halt so. | *Halt*: «y bueno».
+# 1
+Q | Sumale «ja»: los dos ya lo saben. | Du weißt, dass ich morgen arbeite. | Du weißt ja, dass ich morgen arbeite. | *Ja* va detrás del verbo: «como sabés».
+E | Komm ___ mit! Es wird lustig. (dale) | doch / denn / etwa | Insistís con amabilidad: *doch*.
+E | Das ist ___ toll! (me sorprende) | ja / denn / etwa | Sorpresa: *ja*. *Denn* y *etwa* van en preguntas.
+P | ¿Qué quiere decir? | Du kommst doch mit, oder? | Venís, ¿no? / No venís, ¿no? / ¿Por qué no venís? | *Doch* espera un sí: confirma lo que creés.
+# 2
+Q | Sumale «mal» para que suene más liviano. | Zeig her! | Zeig mal her! | *Mal* va entre el verbo y *her*: «a ver, mostrame».
+T | ¿Podés venir un toque? (con «mal kurz») | Kannst du mal kurz kommen? ~ Kannst du mal kurz herkommen? | *Mal kurz* achica el pedido.
+P | ¿Cuál suena más amable? | (que abra la ventana) | Mach doch mal das Fenster auf! / Mach sofort das Fenster auf! / Mach endlich das Fenster auf! | *Doch mal* lo vuelve una sugerencia.
+# 3
+P | ¿Qué quiere decir? | Er ist eben so. | Y bueno, él es así. / Él también es así. / Recién era así. | *Eben*, como *halt*: no hay nada que discutir.
+# 4
+T | Vas a ver que podés. (con «schon» y «schaffen») | Das schaffst du schon! ~ Du schaffst das schon! ~ Das wirst du schon schaffen! ~ Du wirst das schon schaffen! | *Schon* tranquiliza: no es «ya».
+P | ¿Qué quiere decir? | Sie ist wohl schon zu Hause. | Debe de estar en casa. / Está bien en casa. / Quiere irse a casa. | *Wohl*: lo supone el que habla.
+Q | Suponelo con «wohl». | Sicher schläft er noch. | Er schläft wohl noch. | *Wohl* va detrás del verbo, y reemplaza a *sicher*.
+# 5
+Q | Sumale «eigentlich» para cambiar de tema. | Wo wohnst du? | Wo wohnst du eigentlich? | «Che, ¿y dónde vivís?»: *eigentlich* detrás de *du*.
+T | ¿Qué pasa acá? (con «denn» y «los») | Was ist denn hier los? ~ Was ist hier denn los? ~ Was ist denn los hier? | *Denn* muestra que te importa.
+E | Warum kommst du ___ nicht mit? | denn / ja / halt | Una pregunta con interés: *denn*.
+# 6
+T | ¡Ni se te ocurra olvidarte la llave! (con «bloß») | Vergiss bloß nicht den Schlüssel! ~ Vergiss bloß den Schlüssel nicht! | *Bloß* convierte el pedido en advertencia.
+E | Du kannst ___ noch bleiben, ich habe Zeit. (sin problema) | ruhig / bloß / etwa | *Ruhig*, «nomás»: das permiso.
+E | Wo ist ___ mein Schlüssel? (ya no sé dónde buscar) | bloß / ruhig / halt | Una pregunta desesperada: *bloß*.
+P | ¿Qué quiere decir? | Wenn ich bloß mehr Zeit hätte! | ¡Ojalá tuviera más tiempo! / ¡Solo tengo un rato! / ¡Tengo tiempo de sobra! | *Bloß* en un deseo es «ojalá», igual que *nur*.
+# 7
+P | ¿Cuál suena a amigo que invita? | (que pase por tu casa) | Komm doch mal vorbei! / Komm bloß vorbei! / Komm halt vorbei! | *Doch mal* invita. *Bloß* advierte y *halt* suena resignado.

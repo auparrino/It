@@ -1,0 +1,51 @@
+# 2
+Q | Imaginá lo contrario: empezá con «Wenn». | Ich habe den Zug verpasst. Ich bin zu spät gekommen. | Wenn ich den Zug nicht verpasst hätte, wäre ich nicht zu spät gekommen. | *Verpassen* va con *hätte* y *kommen* con *wäre*. Las dos partes se dan vuelta con *nicht*.
+Q | Imaginá lo contrario: empezá con «Wenn». | Er hat nicht gelernt. Er ist durchgefallen. | Wenn er gelernt hätte, wäre er nicht durchgefallen. | *Hätte, wäre*: los dos auxiliares se tocan en la coma.
+Q | Imaginá lo contrario: empezá con «Wenn». | Du hast mich nicht gefragt. Ich habe nichts gesagt. | Wenn du mich gefragt hättest, hätte ich etwas gesagt. | *Nichts* se vuelve *etwas*: al dar vuelta la frase, sí habrías dicho algo.
+E | Wenn wir früher losgefahren ___, hätten wir den Flug nicht verpasst. | wären / hätten / würden | *Losfahren* va con *sein*: *losgefahren wären*.
+X | Wenn du angerufen hättest, {ich hätte=hätte ich} dich abgeholt. | Después de la coma, el verbo: *hätte ich*.
+X | Wenn ich das {würde wissen=gewusst hätte}, hätte ich nichts gesagt. | Ya pasó: no va *würde*, va participio + *hätte*, al final.
+T | Si hubiera tenido tiempo, te habría ayudado. | Wenn ich Zeit gehabt hätte, hätte ich dir geholfen. | *Gehabt hätte, hätte … geholfen*: el mismo *hätte* a los dos lados de la coma.
+D | Wenn er gekommen wäre, hätten wir gefeiert. | *Wäre* por *kommen*, *hätten* por *feiern*.
+# 3
+Q | Decilo sin «wenn». | Wenn ich mehr Mut gehabt hätte, wäre ich ausgewandert. | Hätte ich mehr Mut gehabt, wäre ich ausgewandert. | Sin *wenn*, *hätte* pasa al primer lugar, como en una pregunta.
+Q | Decilo con «wenn». | Wärst du früher gekommen, hättest du sie gesehen. | Wenn du früher gekommen wärst, hättest du sie gesehen. | Con *wenn*, *wärst* vuelve al final.
+E | ___ ich das Risiko gekannt, hätte ich gezögert. | Hätte / Wenn / Wäre | No hay *wenn*, y *gekannt* pide *haben*: *hätte* adelante.
+# 4
+Q | Lamentate: empezá con «Hätte ich doch». | Ich habe die Gelegenheit verpasst. | Hätte ich doch die Gelegenheit nicht verpasst! ~ Hätte ich die Gelegenheit doch nicht verpasst! | «¡Ojalá no la hubiera perdido!»: *hätte* primero, *doch* en el medio y *nicht* antes del participio.
+Q | Lamentate: empezá con «Wäre ich doch». | Ich bin nicht zu Hause geblieben. | Wäre ich doch zu Hause geblieben! | *Bleiben* va con *sein*: *wäre*. El *nicht* se va, porque deseás lo contrario.
+T | ¡Ojalá te hubiera escuchado! (escuchar a alguien, hacerle caso: auf jemanden hören) | Hätte ich doch auf dich gehört! ~ Wenn ich doch auf dich gehört hätte! ~ Hätte ich nur auf dich gehört! | *Hätte ich doch* + participio al final.
+# 5
+Q | Uní el pasado con el presente: empezá con «Wenn». | Ich habe nicht Medizin studiert. Ich bin kein Arzt. | Wenn ich Medizin studiert hätte, wäre ich jetzt Arzt. ~ Wenn ich Medizin studiert hätte, wäre ich Arzt. | Lo que no pasó va con *hätte* + participio, y lo de hoy, con *wäre* solo.
+E | Wenn ich gestern früher ins Bett gegangen wäre, ___ ich jetzt nicht so müde. | wäre / hätte / würde | El cansancio es de ahora, y con *sein*: *wäre*.
+# 6
+Q | Completá con «als ob». | Er redet, als ob er alles ___. (wissen) | wüsste | «Habla como si supiera todo»: *wüsste*, de *wissen*, al final.
+E | Sie tut so, als ob sie nichts gehört ___. | hätte / hat / wäre | «Como si no hubiera oído»: participio + *hätte*.
+O | (como si fuera rico) | als ob er reich wäre / als ob er wäre reich / als ob er ist reich | *Als ob* manda *wäre* al final.
+T | Me mira como si yo estuviera loco. (loco: verrückt) | Er sieht mich an, als ob ich verrückt wäre. ~ Sie sieht mich an, als ob ich verrückt wäre. ~ Er sieht mich an, als wäre ich verrückt. ~ Sie sieht mich an, als wäre ich verrückt. | *Als ob … wäre*, con el verbo al final; o *als wäre …*, con el verbo enseguida.
+# 7
+Q | Acortalo: «als ob» → «als». | Er tut so, als ob er krank wäre. | Er tut so, als wäre er krank. | Sin *ob*, el verbo salta enseguida detrás de *als*.
+Q | Alargalo: «als» → «als ob». | Sie sieht aus, als hätte sie nicht geschlafen. | Sie sieht aus, als ob sie nicht geschlafen hätte. | Con *ob*, *hätte* vuelve al final.
+X | Er rannte, als {ob hätte er=hätte er} einen Geist gesehen. | O *als ob* con el verbo al final, o *als* con el verbo enseguida. Mezclados, no.
+# 0
+H | Ich ___ lieber zu Hause geblieben. | wäre | «Me habría quedado»: *bleiben* va con *sein*, *wäre … geblieben*.
+H | An deiner Stelle ___ ich das nicht gesagt. | hätte | *Sagen* va con *haben*: *hätte … gesagt*.
+Q | Decí qué habrías hecho vos. | Er hat das Haus verkauft. Ich … (no vender) | Ich hätte das Haus nicht verkauft. ~ Ich hätte es nicht verkauft. | *Hätte* segundo y el participio al final.
+# 1
+E | Fast ___ ich hingefallen! | wäre / hätte / würde | «Casi me caigo»: *fallen* es un movimiento, va con *sein*.
+E | Fast ___ ich den Termin vergessen. | hätte / wäre / würde | «Casi me olvido»: *vergessen* va con *haben*.
+# 8
+E | Wir haben zu viel Geld ___. | ausgegeben / ausgegangen / verschwunden | Gastar plata es *ausgeben*.
+E | Das alte Auto ___ zu viel Benzin. | verbraucht / gibt … aus / kostet | Gastar nafta, luz o agua es *verbrauchen*.
+T | Gastamos mucha plata en las vacaciones. (ya pasó) | Wir haben im Urlaub viel Geld ausgegeben. ~ Wir haben in den Ferien viel Geld ausgegeben. | Plata: *ausgeben*, que mete el *ge-* en el medio.
+# 2
+T | Si me hubieras llamado, habría ido. | Wenn du mich angerufen hättest, wäre ich gekommen. ~ Wenn du mich angerufen hättest, wäre ich gegangen. ~ Wenn du mich angerufen hättest, wäre ich hingegangen. | *Hättest, wäre*: cada verbo con su auxiliar, los dos juntos en la coma.
+Q | Imaginá lo contrario: empezá con «Wenn». | Es hat geregnet. Wir sind zu Hause geblieben. | Wenn es nicht geregnet hätte, wären wir nicht zu Hause geblieben. | *Geregnet hätte, wären … geblieben*, y los dos *nicht* aparecen.
+O | (Si no hubiera llovido, habríamos salido.) | Wenn es nicht geregnet hätte, wären wir ausgegangen. / Wenn es hätte nicht geregnet, wir wären ausgegangen. / Wenn es nicht geregnet hätte, hätten wir ausgegangen. | *Ausgehen* va con *sein*: *wären*.
+# 3
+T | Si lo hubiera sabido… (sin «wenn») | Hätte ich das gewusst … ~ Hätte ich es gewusst … ~ Hätte ich das gewusst ~ Hätte ich es gewusst | Sin *wenn*, *hätte* abre la frase.
+# 6
+Q | Completá con «als ob». (kennen, con würde) | Er schaut mich an, als ob er mich nicht ___. | kennen würde ~ kennte | «Como si no me conociera»: los dos verbos al final, y último *würde*.
+Q | Completá con «als ob». | Sie lacht, als ob nichts passiert ___. | wäre | *Passieren* va con *sein*: *passiert wäre*.
+# 4
+D | Hätte ich doch nichts gesagt! | «¡Ojalá no hubiera dicho nada!»: *hätte* abre.

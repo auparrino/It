@@ -1,0 +1,56 @@
+# 0
+P | ¿Cuál es de un informe? | (se resolvió el problema y siguieron) | nach der Lösung des Problems / nachdem man das Problem gelöst hatte / als das Problem weg war | El informe usa el nombre de la acción, *die Lösung*, en vez del verbo.
+P | ¿Cuál le contarías a un amigo? | (por qué subió la luz) | weil wir mehr Strom verbraucht haben / aufgrund des höheren Stromverbrauchs / wegen des gestiegenen Verbrauchs | Hablando, un verbo: *weil wir … verbraucht haben*.
+# 1
+Q | Escribí el nombre de la acción, con «die». | entwickeln → ___ | die Entwicklung | *Entwickeln* pierde *-eln* y queda *-lung*: *die Entwicklung*.
+Q | Escribí el nombre de la acción, con «die». | untersuchen → ___ | die Untersuchung | Raíz + *-ung*, y siempre femenino.
+Q | Escribí el nombre de la acción, con «der». | verbrauchen → ___ | der Verbrauch | Estos cortos se quedan con la raíz y son masculinos.
+Q | Escribí el nombre de la acción, con «der». | ansteigen → ___ | der Anstieg | La raíz cambia la vocal: *steigen*, *der Anstieg*.
+E | ___ Messen dauert eine Minute. | Das / Der / Die | El infinitivo usado como cosa es siempre *das*: «el medir».
+X | {Der=Die} Messung war nicht genau. | Todo lo que termina en *-ung* es femenino.
+# 2
+Q | Pasalo a un nombre con «de». | Man löst das Problem. | die Lösung des Problems | *Das Problem* pasa a *des Problems*.
+Q | Pasalo a un nombre con «de». | Man untersucht die Probe. | die Untersuchung der Probe | *Die Probe* pasa a *der Probe*.
+Q | Pasalo a un nombre con «de». | Man entwickelt das Medikament. | die Entwicklung des Medikaments | *Das* → *des*, y la palabra suma *-s*.
+E | die Entdeckung des Penicillins ___ Fleming | durch / von dem / bei | Quién lo hizo va con *durch* cuando ya hay un «de»: *des Penicillins*.
+X | die Herstellung {das Produkt=des Produkts} | Detrás de un nombre de acción, la cosa va en genitivo.
+T | la causa del problema (la causa: die Ursache) | die Ursache des Problems | *Des Problems*: «del», con la *-s* al final.
+# 3
+Q | Pasalo a un nombre, con el «cómo» de adjetivo. | Die Preise steigen schnell. (der Anstieg) | der schnelle Anstieg der Preise | *Schnell* pasa a *schnelle*: ahora describe una cosa.
+Q | Pasalo a un nombre, con el «cómo» de adjetivo. | Die Technik entwickelt sich rasant. (rasant: rapidísimo) | die rasante Entwicklung der Technik | El *sich* desaparece: *die rasante Entwicklung*.
+E | die Teilnahme ___ Kurs | am / im / zum | *Teilnehmen an* conserva su *an*: *an dem* → *am*.
+X | der {starker=starke} Rückgang der Preise | Detrás de *der*, *-e*.
+# 4
+Q | Cambiá «nachdem» por «nach». | nachdem man die Daten ausgewertet hat → nach … | nach der Auswertung der Daten ~ nach Auswertung der Daten | *Nach* + dativo, *der Auswertung*, y los datos en genitivo.
+Q | Cambiá «bevor» por «vor». | bevor der Versuch beginnt → vor … | vor dem Beginn des Versuchs ~ vor Beginn des Versuchs | *Beginnt* → *der Beginn*, en dativo con *vor*.
+Q | Volvé al verbo, con «während». | während der Messung → während man die Temperatur … (messen) | während man die Temperatur misst | *Während* también abre una frase, y *misst* va al final.
+E | ___ der Untersuchung wurde das Ergebnis veröffentlicht. | Nach / Nachdem / Danach | Sigue un sustantivo: *nach*. *Nachdem* pide una frase con verbo.
+E | ___ die Forscher die Probe untersucht hatten, schrieben sie einen Bericht. | Nachdem / Nach / Danach | Hay un verbo al final, *hatten*: *nachdem*.
+X | {Bevor=Vor} dem Beginn muss alles geprüft werden. | Con un sustantivo, *vor*. *Bevor* va con una frase.
+# 5
+Q | Cambiá «weil» por «wegen». | weil die Kosten hoch sind → wegen … | wegen der hohen Kosten | *Hoch* pasa adelante y pierde la *c*: *der hohen Kosten*.
+Q | Cambiá «obwohl» por «trotz». | obwohl die Ergebnisse gut sind → trotz … | trotz der guten Ergebnisse | *Trotz* + genitivo, *der guten*.
+Q | Volvé al verbo, con «weil». | wegen der hohen Kosten → weil … | weil die Kosten hoch sind | *Weil* necesita un verbo, y va al final: *sind*.
+Q | Volvé al verbo, con «um … zu». | zur Lösung des Problems → um … | um das Problem zu lösen | *Zur Lösung* es «para resolver»: *um … zu lösen*.
+E | ___ intensiver Forschung gibt es kein Medikament. | Trotz / Obwohl / Weil | Sigue un sustantivo sin verbo: *trotz*, «a pesar de».
+E | ___ man lange geforscht hat, gibt es kein Medikament. | Obwohl / Trotz / Wegen | Hay un verbo al final, *hat*: *obwohl*.
+# 6
+Q | Desarmalo con «wenn». | bei steigender Temperatur → wenn … | wenn die Temperatur steigt | *Steigend* vuelve a ser *steigt*, al final.
+Q | Desarmalo con «indem man». | durch die Analyse der Daten → indem man … (analysieren) | indem man die Daten analysiert | *Durch* + cosa pasa a *indem* + frase.
+P | ¿Qué quiere decir? | Nach erfolgreicher Prüfung erhalten Sie ein Zertifikat. | Si aprobás, te dan un certificado. / Antes del examen te dan un certificado. / Con el certificado podés rendir. | *Nach … Prüfung* es «después de que te fue bien en el examen».
+D | Die Lösung des Problems war einfach. | *Des Problems*: se oye la *-s* del final.
+D | Der Anstieg der Preise hat viele Ursachen. | *Der Preise* es «de los precios»: genitivo plural.
+# 2
+Q | Pasalo a un nombre con «de». | Man produziert Autos. | die Produktion von Autos | Sin artículo no se vería el «de»: por eso va *von*.
+E | der Verbrauch ___ Strom | von / des / der | *Strom* va sin artículo: *von*.
+# 4
+Q | Cambiá «wenn» por «bei». | wenn man das Gerät benutzt → bei … (die Benutzung) | bei der Benutzung des Geräts ~ bei der Benutzung des Gerätes ~ bei Benutzung des Geräts | «Al usar el aparato»: *bei der*, y el aparato en genitivo.
+Q | Volvé al verbo, con «seit». | seit der Gründung der Firma → seit die Firma … (gründen) | seit die Firma gegründet wurde ~ seit die Firma gegründet worden ist | Nadie dice quién: pasiva, con *wurde* al final.
+E | ___ der Messung darf niemand den Raum betreten. | Während / Als / Wenn | *Während* sirve para las dos cosas, y acá sigue un sustantivo.
+# 5
+Q | Volvé al verbo, con «obwohl». | trotz der guten Ergebnisse → obwohl … | obwohl die Ergebnisse gut sind ~ obwohl die Ergebnisse gut waren | *Trotz* + cosa = *obwohl* + frase con el verbo al final.
+Q | Cambiá «um … zu» por «zum». | um die Umwelt zu schützen → zum … (der Schutz) | zum Schutz der Umwelt | *Schützen* → *der Schutz*, y *die Umwelt* pasa a *der Umwelt*.
+Q | Cambiá «indem man» por «durch». | indem man die Daten analysiert → durch … (die Analyse) | durch die Analyse der Daten | *Durch* pide acusativo: *die Analyse*; los datos, en genitivo.
+# 6
+Q | Desarmalo con «nachdem man». | nach der Untersuchung der Probe → nachdem man die Probe … (en pasado) | nachdem man die Probe untersucht hatte ~ nachdem man die Probe untersucht hat | *Untersuchung* vuelve a *untersuchen*, y el auxiliar cierra.
+D | Wegen der hohen Kosten wurde der Versuch beendet. | *Wegen der hohen Kosten* ocupa el primer lugar; después, *wurde*.

@@ -1,0 +1,42 @@
+# 0
+E | Paul ___ gern Pizza. | isst / esst / esse | *Essen*: la *e* pasa a *i* con *er*, *isst*.
+H | Du ___ sehr gut Deutsch. (sprechen) | sprichst | *Sprechen*: con *du*, la *e* pasa a *i*, *sprichst*.
+H | Meine Mutter ___ ein Buch. (lesen) | liest | *Lesen*: la *e* larga pasa a *ie*, *liest*.
+H | Er ___ den Bus. (nehmen) | nimmt | *Nehmen* cambia más: *nimmt*, con doble *m*.
+X | Anna {esst=isst} einen Apfel. | *Esst* es de *ihr*. Con *sie*, la vocal cambia: *isst*.
+T | ¿Hablás inglés? (inglés: Englisch) | Sprichst du Englisch? | Con *du* cambia la vocal: *sprichst*.
+# 1
+E | Der Bus ___ um acht. | fährt / fahrt / fahre | *Fahren*: con *er*, la *a* suma puntitos.
+H | Du ___ zu lange. (schlafen) | schläfst | *Schlafen*: *schläfst*.
+X | Das Kind {schlaft=schläft} schon. | Con *es*, *schläft*. *Schlaft* es de *ihr*.
+T | Mi hermano duerme hasta las diez. (hasta: bis) | Mein Bruder schläft bis zehn Uhr. ~ Mein Bruder schläft bis zehn. | *Schläft*: con *er*, la *a* pasa a *ä*.
+# 2
+E | ___ Montag arbeite ich. | Am / Im / Um | Con los días va *am*.
+Q | Escribí el día, con «am». | «el viernes» | am Freitag | Los días llevan *am*, y son sustantivos: mayúscula.
+Q | Escribí el día, con «am». | «el domingo» | am Sonntag | *Sonntag* es «el día del sol».
+# 3
+E | ___ Abend lese ich. | Am / Im / In der | *Am Morgen, am Abend*… pero *in der Nacht*.
+E | ___ Nacht schlafe ich. | In der / Am / Im | La noche es la excepción: *in der Nacht*.
+X | {In der=Am} Morgen trinke ich Kaffee. | Solo la noche va con *in der*. La mañana, *am Morgen*.
+# 4
+E | Der Zug fährt ___ neun Uhr. | um / am / im | A una hora, *um*.
+Q | Escribí la hora. | Es ist ___. (4:00) | vier Uhr ~ vier | *Es ist vier Uhr*. Siempre *es ist*, también con las cuatro.
+X | {Es sind=Es ist} drei Uhr. | «Son las tres» en alemán es singular: *es ist*.
+T | Trabajo hasta las seis. (hasta: bis) | Ich arbeite bis sechs Uhr. ~ Ich arbeite bis sechs. | *Bis* + la hora, sin artículo.
+# 5
+P | ¿Qué hora es? | Es ist halb fünf. | 4:30 / 5:30 / 4:15 | *Halb fünf* es «a mitad de camino de las cinco»: cuatro y media.
+P | ¿Qué hora es? | Es ist halb eins. | 12:30 / 1:30 / 1:15 | Va hacia la una: doce y media.
+Q | Escribí la hora con «halb». | 9:30 | halb zehn | Se cuenta la hora que viene: *halb zehn*.
+Q | Escribí la hora con «halb». | 2:30 | halb drei | La media va hacia las tres.
+T | Desayuno a las siete y media. (desayunar: frühstücken) | Ich frühstücke um halb acht. | Siete y media es *halb acht*. Con *um*.
+# 6
+Q | Decilo empezando por «Am Montag». | Ich arbeite am Montag nicht. | Am Montag arbeite ich nicht. | El día ocupa el primer lugar; el verbo sigue segundo y *ich* pasa atrás.
+Q | Decilo empezando por «Um sechs». | Er isst um sechs. | Um sechs isst er. | *Um sechs*, el verbo y después *er*.
+O | (Hoy trabajo hasta tarde.) | Heute arbeite ich lange. / Heute ich arbeite lange. / Heute lange ich arbeite. | Después de *heute* va el verbo.
+X | Am Abend {ich lese=lese ich}. | El verbo va siempre segundo: *am Abend lese ich*.
+# 7
+E | ___ isst du? – Um eins. | Wann / Wo / Wie | Contestan con una hora: *wann*, «cuándo».
+Q | Preguntá por lo que está entre paréntesis. | Der Kurs beginnt (um neun). | Wann beginnt der Kurs? | *Wann*, el verbo y después el curso.
+# 8
+E | Mein Geburtstag ist am ___ Mai. | dritten / drei / dritte | Las fechas van con el ordinal, y después de *am* lleva *-en*.
+D | Am Freitag schläft er lange. | *Schläft* tiene la *ä* que suena «e» larga.

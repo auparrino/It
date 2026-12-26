@@ -1,0 +1,59 @@
+# 0
+Q | Pedíselo a alguien que tratás de usted. | (warten) | Warten Sie! ~ Warten Sie bitte! | El verbo adelante y *Sie* detrás, que no se saca.
+Q | Pedíselo a alguien que tratás de usted. | (nach links gehen) | Gehen Sie nach links! ~ Gehen Sie bitte nach links! | *Gehen Sie* y después el lugar.
+X | {Sie nehmen=Nehmen Sie} den Bus! | Para pedir, el verbo pasa adelante. *Sie nehmen* cuenta lo que hace.
+E | ___ Sie bitte Platz! | Nehmen / Nimm / Nehmt | *Platz nehmen* es tomar asiento, y con *Sie* va el infinitivo.
+# 1
+Q | Pedíselo a un amigo. | (schnell kommen) | Komm schnell! ~ Komm bitte schnell! | Con *du* se va la *-st* y también el *du*: *komm*.
+Q | Pedíselo a un amigo. | (den Bus nehmen) | Nimm den Bus! | *Du nimmst* → *nimm*: la vocal cambiada queda.
+Q | Pedíselo a un amigo. | (langsam fahren) | Fahr langsam! ~ Fahre langsam! ~ Fahr bitte langsam! | *Du fährst*, pero *fahr*: para pedir, los puntitos se van.
+E | ___ bitte lauter! (a un amigo: hablar) | Sprich / Sprech / Sprichst | *Du sprichst* sin la *-st*: *sprich*.
+E | ___ keine Angst! (a un amigo: tener) | Hab / Hast / Habt | *Haben* da *hab*: «no tengas miedo».
+X | {Lest=Lies} das Buch, Paul! | Paul es uno: *lies*. *Lest* es para varios.
+X | {Isse=Iss} die Suppe! | No se agrega nada: *iss*.
+T | ¡Tomá el subte! (a un amigo) | Nimm die U-Bahn! | *Nimm*, sin *du*.
+# 2
+Q | Pedíselo a tus amigos. | (hier warten) | Wartet hier! ~ Wartet bitte hier! | A varios va la misma forma de *ihr*, sin decir *ihr*.
+Q | Pedíselo a tus amigos. | (mitkommen) | Kommt mit! ~ Kommt bitte mit! | El verbo se parte también al pedir: *kommt … mit*.
+Q | Pedíselo a un amigo. | (das Fenster aufmachen) | Mach das Fenster auf! ~ Mach bitte das Fenster auf! | *Auf* al final, como siempre.
+E | Paul und Lena, ___ bitte leise! | seid / sei / sind | A dos: *seid*. A uno solo, *sei*.
+X | {Rufst=Ruf} mich an! | Para pedir, *du rufst* pierde la *-st*: *ruf mich an*.
+D | Hol mich bitte um sechs ab! | *Ab* al final: *abholen*, pasar a buscar.
+# 3
+E | Ich fahre mit ___ Bus. | dem / den / der | *Mit* cambia *der Bus* a *dem Bus*.
+E | Wir fahren mit ___ U-Bahn. | der / die / dem | *Mit* cambia *die* a *der*. Parece masculino y no lo es.
+E | Fährst du mit ___ Fahrrad? | dem / das / der | *Das Fahrrad* → *dem Fahrrad*.
+H | Er kommt ___ dem Zug. | mit | «En tren» es «con el tren»: *mit dem Zug*.
+X | Ich fahre {in=mit} der Straßenbahn zur Arbeit. | El medio en que viajás va con *mit*, no con *in*.
+X | Sie geht {mit Fuß=zu Fuß}. | «A pie» es *zu Fuß*, sin artículo.
+T | Voy en tren a Berlín. | Ich fahre mit dem Zug nach Berlin. | *Fahren* y no *gehen*, porque vas en algo; y *mit dem Zug*.
+T | Los chicos van a la escuela a pie. (a la escuela: zur Schule) | Die Kinder gehen zu Fuß zur Schule. | A pie sí es *gehen*.
+# 4
+Q | Armá la frase. | Sie – am Bahnhof – umsteigen (pedíselo, de usted) | Steigen Sie am Bahnhof um! ~ Steigen Sie bitte am Bahnhof um! | *Um* cierra: *umsteigen* es cambiar de línea.
+E | Wo muss ich ___? (bajarse) | aussteigen / einsteigen / umsteigen | *Aus* es afuera: bajarse. *Ein*, adentro: subirse.
+E | Schnell, der Bus ist da! Wir müssen ___. | einsteigen / aussteigen / umsteigen | Para subir, *einsteigen*.
+T | Tenés que combinar en la estación. | Du musst am Bahnhof umsteigen. | Con *musst*, *umsteigen* va junto y al final.
+# 5
+E | Wie komme ich ___ Bahnhof? | zum / zur / nach | *Der Bahnhof*: *zu* + *dem* = *zum*.
+E | Wie komme ich ___ Haltestelle? | zur / zum / nach | *Die Haltestelle*: *zu* + *der* = *zur*.
+Q | Preguntá cómo llegar. | (el hotel: das Hotel) | Wie komme ich zum Hotel? ~ Entschuldigung, wie komme ich zum Hotel? | *Das Hotel* → *zum Hotel*.
+P | ¿Cuál es para un desconocido por la calle? | (preguntar por la parada) | Entschuldigung, wo ist die Haltestelle? / Hallo du, wo ist denn hier die Haltestelle? / Sag mal, wo ist hier die Haltestelle? | *Entschuldigung* abre bien la pregunta con un desconocido.
+# 6
+E | Gehen Sie ___ Ampel rechts. | an der / an die / am | *Die Ampel*: «en el semáforo», *an der Ampel*.
+E | Gehen Sie immer ___, bis zur Kreuzung. | geradeaus / links / um | «Siempre derecho»: *geradeaus*.
+H | Die Haltestelle ist gleich um die ___. (a la vuelta) | Ecke | *Um die Ecke* es «a la vuelta de la esquina».
+Q | Indicáselo a alguien que tratás de usted. | (die zweite Straße links nehmen) | Nehmen Sie die zweite Straße links! ~ Nehmen Sie die zweite Straße links. | *Nehmen Sie*, y *die zweite Straße* es lo que toma.
+T | Vaya derecho hasta la esquina. (hasta la: bis zur) | Gehen Sie geradeaus bis zur Ecke. ~ Gehen Sie bis zur Ecke geradeaus. | *Gehen Sie*: el *Sie* no se saca nunca.
+D | Gehen Sie hier links und dann geradeaus. | *Links* y *geradeaus*: lo que hay que cazar en cualquier indicación.
+# 1
+T | ¡Vení acá! (a un amigo; acá: her) | Komm her! ~ Komm hierher! | *Du kommst* pierde la *-st*, y no se dice *du*.
+Q | Pedíselo a un amigo. | (leise sein) | Sei leise! ~ Sei bitte leise! | *Sein* tiene su propia forma: *sei*.
+# 0
+T | ¡Doble a la derecha, por favor! (usted) | Gehen Sie bitte rechts! ~ Gehen Sie bitte nach rechts! ~ Biegen Sie bitte rechts ab! ~ Fahren Sie bitte rechts! ~ Gehen Sie rechts, bitte! ~ Gehen Sie nach rechts, bitte! ~ Biegen Sie rechts ab, bitte! ~ Bitte biegen Sie rechts ab! | El verbo adelante, *Sie*, y recién después *bitte*.
+# 3
+Q | Decí en qué vas. | (la bici: das Fahrrad) Ich fahre … | Ich fahre mit dem Fahrrad. | *Mit* cambia *das* a *dem*.
+# 5
+X | Wie komme ich {zur=zum} Museum? | *Das Museum*: *zu dem* → *zum*. *Zur* es para las palabras de *die*.
+# 6
+E | Nehmen Sie die ___ Straße rechts. (la segunda) | zweite / zwei / zweiten | Un ordinal: *zwei* + *-te*, «la segunda».
+D | Steigen Sie bitte am Bahnhof um! | *Um* cierra: hay que cambiar de tren o de línea.

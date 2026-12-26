@@ -79,11 +79,11 @@ ITEMS = [
         "También vale el participio absoluto, que concuerda con el objeto: *letta la relazione*."),
     _tr("m3-44-02", 44, G44,
         "Aun conociendo los riesgos, los científicos siguieron adelante con el proyecto.",
-        ["{Pur conoscendo i rischi|Pur essendo consapevoli dei rischi|Anche conoscendo i rischi}, "
+        ["{Pur conoscendo i rischi|Pur essendo consapevoli dei rischi}, "
          "gli scienziati {sono andati avanti con il|sono andati avanti col|andarono avanti con il|"
          "hanno proseguito il|proseguirono il|hanno continuato il|continuarono il} progetto."],
         "La concesión con gerundio va con *pur*: *pur conoscendo i rischi* (aun conociendo). "
-        "*Anche conoscendo* también se usa. «Seguir adelante con» = *andare avanti con* o *proseguire*."),
+        "«Aun» acá no es *anche*. «Seguir adelante con» = *andare avanti con* o *proseguire*."),
     _tr("m3-44-03", 44, G44,
         "Volviendo a casa, me di cuenta de que había perdido las llaves.",
         ["{Tornando|Rientrando|Mentre tornavo|Mentre rientravo} a casa, "

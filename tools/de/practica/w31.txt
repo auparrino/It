@@ -1,0 +1,57 @@
+# 0
+Q | Pasalo a la voz pasiva. | Man muss die Heizung reparieren. | Die Heizung muss repariert werden. | *Muss* en su lugar, y al final *repariert werden*.
+Q | Pasalo a la voz pasiva. | Man kann die Rechnung online bezahlen. | Die Rechnung kann online bezahlt werden. | *Bezahlt werden* cierra la frase.
+Q | Pasalo a la voz pasiva. | Man muss den Drucker ersetzen. | Der Drucker muss ersetzt werden. | *Den Drucker* pasa a *der Drucker*.
+Q | Pasalo a la voz pasiva. | Man darf die Fenster nicht öffnen. | Die Fenster dürfen nicht geöffnet werden. | Las ventanas son varias: *dürfen*.
+O | (Hay que cambiar el caño.) | Das Rohr muss ausgetauscht werden. / Das Rohr muss werden ausgetauscht. / Das Rohr muss ausgetauscht worden. | Participio y después *werden*, en infinitivo.
+X | Das Kabel muss ersetzt {worden=werden}. | Detrás de un modal va el infinitivo: *werden*.
+T | Hay que controlar los tornillos. (el tornillo: die Schraube) (en pasiva) | Die Schrauben müssen kontrolliert werden. | *Die Schrauben* son varias: *müssen*. Al final, *kontrolliert werden*.
+# 1
+Q | Pasalo al pasado. | Der Wasserhahn muss ausgetauscht werden. | Der Wasserhahn musste ausgetauscht werden. | Cambia solo *muss*. El final queda igual.
+Q | Pasalo al pasado. | Das Problem kann gelöst werden. | Das Problem konnte gelöst werden. | *Kann* → *konnte*, sin puntitos.
+Q | Empezá con «Er sagt, dass». | Das Gerät muss geprüft werden. | Er sagt, dass das Gerät geprüft werden muss. | *Muss* pasa detrás de todo: *geprüft werden muss*.
+Q | Empezá con «Ich glaube, dass». | Das Auto kann nicht mehr repariert werden. | Ich glaube, dass das Auto nicht mehr repariert werden kann. | Tres verbos al final, y último el que cambia: *kann*.
+O | (…porque hay que limpiar el filtro.) | …, weil der Filter gereinigt werden muss. / …, weil der Filter muss gereinigt werden. / …, weil der Filter gereinigt muss werden. | *Weil* manda *muss* al último lugar.
+X | Ich weiß, dass die Tür {muss repariert werden=repariert werden muss}. | El modal cierra la subordinada.
+# 2
+P | ¿Qué dice el cartel? | Dieser Raum darf nicht betreten werden. | Prohibido entrar. / No hace falta entrar. / Se puede entrar. | *Darf nicht* prohíbe, y *betreten* es entrar en un lugar.
+P | ¿Qué dice la instrucción? | Der Filter sollte einmal im Jahr gewechselt werden. | Conviene cambiarlo una vez por año. / Hay que cambiarlo todos los días. / Está prohibido cambiarlo. | *Sollte* aconseja; *muss* obligaría.
+E | Hier ___ nicht geparkt werden. | darf / muss / will | «Prohibido estacionar»: *darf nicht*.
+# 3
+Q | Contalo como al hablar, con «ist … worden». | Der Drucker wurde repariert. | Der Drucker ist repariert worden. | *Ist* segundo, *repariert* y *worden* al final.
+Q | Contalo como al hablar, con «sind … worden». | Die Ersatzteile wurden geliefert. | Die Ersatzteile sind geliefert worden. | Son varios: *sind … worden*.
+X | Das Kabel {hat=ist} schon ersetzt worden. | *Worden* va con *sein*, nunca con *haben*.
+T | Ya entregaron los repuestos. (entregar: liefern, geliefert) | Die Ersatzteile sind schon geliefert worden. ~ Die Ersatzteile wurden schon geliefert. | No decís quién: *sind … geliefert worden*.
+# 4
+E | Das Haus ist verkauft ___. | worden / geworden / werden | Hay otro participio antes, *verkauft*: *worden*.
+H | Es ist kalt ___. (werden) | geworden | *Werden* está solo y es «ponerse»: *geworden*.
+X | Sie ist Ärztin {worden=geworden}. | Se hizo médica: *werden* solo, *geworden*.
+X | Er ist gestern operiert {geworden=worden}. | Lo operaron: detrás de *operiert*, *worden*.
+# 5
+E | Der Laden ___ sonntags geschlossen. (está) | ist / wird / hat | Cómo está: *ist*.
+E | Achtung! Die Straße ___ gesperrt. (está cortada) | ist / wird / hat | Un estado: *ist gesperrt*.
+T | La canilla está rota. | Der Wasserhahn ist kaputt. | *Kaputt* es adjetivo: *ist kaputt*.
+# 6
+E | Ruhe bitte, der Drucker ___ gerade repariert. | wird / ist / hat | *Gerade* avisa que está pasando ahora: *wird*.
+E | Fertig! Das Auto ___ repariert. | ist / wird / hat | Ya está listo: *ist*.
+P | ¿Cuál dice que la están abriendo en ese momento? | (la puerta) | Die Tür wird geöffnet. / Die Tür ist geöffnet. / Die Tür ist offen. | *Wird* es la acción; *ist*, cómo está.
+# 7
+Q | Preguntá si puede estar hecho hoy, con «Kann das». | (resolver: erledigen) | Kann das heute erledigt werden? ~ Kann das heute noch erledigt werden? | *Kann … erledigt werden*: así se le pide al técnico.
+E | Der Abfluss ist ___. (tapado) | verstopft / undicht / beschädigt | *Verstopft* es tapado; *undicht*, que pierde.
+E | Bitte schicken Sie mir einen ___. (cuánto va a costar) | Kostenvoranschlag / Auftrag / Handwerker | El presupuesto de un arreglo es *der Kostenvoranschlag*.
+# 8
+E | Mein Sohn ist schon sehr ___. (alto) | groß / hoch / laut | Una persona alta es *groß*.
+E | Die Preise sind zu ___. | hoch / groß / laut | Los precios son *hoch*, como una montaña.
+E | Sprich bitte ___, sie schläft! | leise / niedrig / klein | «Hablá bajo»: la voz es *leise*.
+D | Die Tür muss sofort repariert werden. | *Repariert werden* cierra la frase.
+D | Der Fernseher ist gestern geliefert worden. | *Worden*, sin *ge-*: hay otro participio antes.
+# 0
+Q | Pasalo a la voz pasiva. | Man sollte das Kabel prüfen. | Das Kabel sollte geprüft werden. | *Sollte* aconseja, y al final *geprüft werden*.
+# 1
+U | weil | Wir haben kein Wasser. Das Rohr muss repariert werden. (das Rohr: el caño) | Wir haben kein Wasser, weil das Rohr repariert werden muss. | *Repariert werden muss*: el modal, último.
+Q | Empezá con «Weißt du, ob». | Kann das Gerät repariert werden? | Weißt du, ob das Gerät repariert werden kann? | *Ob* manda *kann* al último lugar.
+# 3
+Q | Empezá con «Ich glaube, dass». | Der Drucker ist repariert worden. | Ich glaube, dass der Drucker repariert worden ist. | *Ist* cierra, detrás de *worden*.
+# 6
+T | La puerta está cerrada. | Die Tür ist geschlossen. ~ Die Tür ist zu. | Cómo está: *ist*. *Wird geschlossen* sería «la están cerrando».
+T | Están arreglando el auto. (con «gerade») | Das Auto wird gerade repariert. | Pasa ahora: *wird gerade repariert*.

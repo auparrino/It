@@ -1,0 +1,48 @@
+# 0
+E | Die Katze springt vom Stuhl auf ___ Tisch. (springen: saltar) | den / dem / der | Salta hacia arriba de la mesa: hay destino, acusativo.
+E | Die Katze sitzt auf ___ Tisch. | dem / den / der | Ya está ahí: dativo.
+P | ¿Adónde van? | Wir laufen im Park. | a ningún lado: ya están ahí / al parque, desde la casa / a la casa, desde el parque | *Im* es dativo: el parque es donde corren, no adonde van.
+Q | Contá que va hacia ahí. | Das Kind ist in der Küche. → Das Kind läuft … | Das Kind läuft in die Küche. | Ahora hay destino: *der* vuelve a *die*.
+Q | Contá que ya está ahí. | Ich gehe in den Park. → Ich bin … | Ich bin im Park. ~ Ich bin in dem Park. | Ya no te movés hacia él: *in dem*, que se pega en *im*.
+X | Der Hund schläft unter {den=dem} Bett. | Está ahí, no va: *das Bett* → *dem Bett*.
+T | El gato corre a la cocina. (correr: laufen) | Die Katze läuft in die Küche. | «A la cocina» es destino: *in die*.
+# 1
+E | Das Handy liegt ___ dem Sofa. | auf / an / in | Arriba de algo: *auf*.
+E | Die Lampe hängt ___ dem Tisch. (arriba, sin tocar) | über / auf / an | Sin tocar, *über*. *Auf* sería apoyada.
+H | Der Hund schläft ___ dem Tisch. (debajo) | unter | *Unter* es «debajo de», y con *dem* porque está ahí.
+T | El libro está sobre la mesa. | Das Buch liegt auf dem Tisch. ~ Das Buch ist auf dem Tisch. | *Auf dem*: apoyado y quieto. Un libro acostado *liegt*.
+# 2
+E | Ich gehe jetzt ___ Bett. | ins / im / am | Vas hacia la cama: *in das* → *ins*.
+E | Ich liege noch ___ Bett. | im / ins / ans | Ya estás: *in dem* → *im*.
+E | Im Sommer fahren wir ___ Meer. | ans / am / im | Al borde del mar y con destino: *an das* → *ans*.
+E | Das Hotel liegt direkt ___ Meer. | am / ans / ins | Está ahí: *an dem* → *am*.
+X | Wir gehen heute {im=ins} Kino. | Vas al cine, hay destino: *ins*.
+# 3
+E | Ich ___ die Flasche auf den Tisch. (queda parada) | stelle / stehe / lege | La estás poniendo, y queda parada: *stellen*.
+E | Das Buch ___ auf dem Tisch. | liegt / legt / stellt | Ya está, acostado: *liegen*.
+E | Er ___ das Kind auf den Stuhl. (queda sentado) | setzt / sitzt / stellt | Sentar a alguien es *setzen*. *Sitzen* es estar sentado.
+Q | Decí dónde quedó. | Ich lege das Handy auf den Tisch. → Das Handy … | Das Handy liegt auf dem Tisch. | *Legen* pasa a *liegen*, y *den* a *dem*: cambian los dos.
+Q | Decí dónde quedó. | Ich stelle die Flasche in den Schrank. → Die Flasche … | Die Flasche steht im Schrank. ~ Die Flasche steht in dem Schrank. | *Stellen* pasa a *stehen*, y *in den* a *im*.
+T | Pongo la lámpara al lado de la cama. (al lado de: neben) | Ich stelle die Lampe neben das Bett. | La ponés parada, *stelle*, y va hacia ahí: *das Bett*.
+# 4
+P | ¿Con qué verbo la dejás ahí? | una alfombra en el piso | legen / stellen / setzen | Queda acostada: *legen*.
+P | ¿Con qué verbo está ahí? | un auto en la calle | stehen / liegen / sitzen | Un auto está sobre sus ruedas: *stehen*.
+E | Der Teppich ___ im Flur. | liegt / steht / sitzt | Una alfombra está acostada: *liegt*.
+# 5
+E | Ich hänge den Spiegel an ___ Wand. | die / der / dem | Lo estás colgando, hay destino: *die*.
+E | Der Spiegel hängt an ___ Wand. | der / die / dem | Ya está colgado: *der Wand*, dativo.
+X | Wir {setzen=sitzen} am Tisch und essen. | Ya están sentados: *sitzen*.
+# 6
+E | ___ stelle ich die Lampe? – In die Ecke. | Wohin / Wo / Woher | Contestan con *die*, un destino: *wohin*.
+E | ___ steht der Karton? – Im Keller. | Wo / Wohin / Woher | Está ahí: *wo*.
+Q | Preguntá por lo que está entre paréntesis. | Ich hänge das Bild (an die Wand). | Wohin hängst du das Bild? ~ Wo hängst du das Bild hin? | *An die* es un destino: *wohin*.
+# 7
+Q | Contalo en pasado. | Ich stelle den Sessel ins Wohnzimmer. | Ich habe den Sessel ins Wohnzimmer gestellt. | *Stellen* es regular: *gestellt*. El destino sigue en *ins*.
+Q | Contalo en pasado. | Wir ziehen im Mai um. | Wir sind im Mai umgezogen. | Mudarse es ir de un lado a otro: *sind*, y el *ge-* en el medio.
+H | Das Buch hat drei Tage im Flur ___. (liegen) | gelegen | Estuvo acostado: *liegen* → *gelegen*. *Gelegt* es «puesto».
+# 8
+E | Komm ___! Ich bin hier. | her / hin / raus | Hacia el que habla: *her*.
+E | Es regnet. Komm schnell ___! (yo estoy adentro) | rein / raus / runter | Para adentro: *rein*.
+E | Ich warte unten. Komm ___! | runter / rauf / rein | Hacia abajo, donde estoy: *runter*.
+D | Stell die Kiste in die Ecke! | *Stell* y *die Ecke*: alguien la está poniendo.
+D | Die Kiste steht in der Ecke. | *Steht* y *der Ecke*: ya está ahí.

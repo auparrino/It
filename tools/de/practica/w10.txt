@@ -1,0 +1,50 @@
+# 0
+E | Das ist ___ Bett. (mío) | mein / meine / meinen | *Das Bett*: *mein*, sin nada. La *-e* es para *die*.
+E | Ist das ___ Küche? (tuya) | deine / dein / deinen | *Die Küche*: *deine*.
+E | Wo sind ___ Schuhe? (mis) | meine / mein / meinen | En plural, siempre con *-e*: *meine*.
+H | ___ Zimmer ist sehr klein. (nuestro) | Unser | *Das Zimmer*: *unser*, sin nada más.
+X | Das ist {mein=meine} Lampe. | *Die Lampe* es femenina: *meine*.
+T | Este es nuestro baño. | Das ist unser Bad. | *Das Bad*: *unser*. «Este es» se dice *das ist*.
+# 1
+E | Paul sucht ___ Schlüssel. (de él) | seinen / ihren / sein | Es de Paul, un varón: *sein-*. Y la llave es lo que busca: *-en*.
+E | Lena liebt ___ Hund. (de ella) | ihren / seinen / ihre | Es de Lena: *ihr-*. El castellano dice «su» para los dos.
+E | Frau Weber, ist das ___ Tasche? (de usted) | Ihre / deine / Ihr | De usted: *Ihre*, con mayúscula. Al oído es igual que «de ella».
+H | Das ist Anna, und das ist ___ Bruder. | ihr | El hermano de Anna: *ihr Bruder*. *Sein* sería el de un varón.
+H | Das ist Tom, und das ist ___ Schwester. | seine | La hermana de Tom: *sein-* por Tom, y *-e* por *die Schwester*.
+X | Anna sucht {seinen=ihren} Mantel. | Es de Anna: *ihr-*. El alemán mira de quién es.
+T | Tom busca a su hermana. | Tom sucht seine Schwester. | *Sein-*, por Tom, y *-e*, por *die Schwester*. Sin «a».
+# 2
+E | Ich finde ___ Schlüssel nicht. (mi) | meinen / mein / meine | *Der Schlüssel* es lo que no encontrás: *meinen*.
+E | Hast du ___ Handy? (tu) | dein / deinen / deine | *Das Handy* no cambia: *dein*.
+X | Ich suche {mein=meinen} Koffer. (der) | *Der Koffer* es lo que buscás: *meinen*.
+T | ¿Ves a mi hermano? | Siehst du meinen Bruder? | *Der Bruder* → *meinen Bruder*.
+# 3
+E | Die Küche ist ___. | hell / helle / hellen | Después de *ist*, el adjetivo no cambia nunca: *hell*.
+E | Die Zimmer sind sehr ___. | klein / kleine / kleinen | Ni en plural: *sind klein*. El castellano dice «chic**os**».
+X | Die Wohnung ist {ruhige=ruhig}. | Después de *ist* va sin terminación.
+T | Las habitaciones son oscuras. | Die Zimmer sind dunkel. | «Oscur**as**» no se marca: *dunkel*.
+# 4
+E | In der Küche gibt es ___ Tisch. | einen / ein / der | Lo que hay va en la forma de lo que tenés: *einen Tisch*.
+E | ___ es hier ein Bad? | Gibt / Ist / Hat | «¿Hay…?» es *gibt es*. *Ist es* sería «¿es?».
+E | Im Flur gibt es ___ Lampe. (ninguna) | keine / nicht / kein | *Die Lampe* → *keine*.
+X | {Es hat=Es gibt} zwei Balkone. | «Hay» es *es gibt*, también en plural.
+Q | Decí que hay. | (una silla, der Stuhl) | Es gibt einen Stuhl. | *Der Stuhl* → *einen Stuhl*.
+T | No hay sofá. | Es gibt kein Sofa. | *Das Sofa* → *kein Sofa*. No va *nicht*.
+# 5
+E | ___ Schrank ist im Schlafzimmer. | Der / Die / Das | *Der Schrank*: masculino, aunque «la alacena» y «el ropero» se dividan acá.
+P | ¿Dónde dormís? | (el ambiente) | im Schlafzimmer / in der Küche / im Flur | *Schlaf* + *Zimmer*: la pieza de dormir.
+P | ¿Qué es *das Badezimmer*? | (Bad + Zimmer) | el baño / la bañera / la pileta | La última palabra manda: es un *Zimmer*.
+H | Ich koche in der ___. | Küche | *Kochen* y *Küche* son parientes, como «cocinar» y «cocina».
+# 6
+P | En un aviso dice «3 Zi., Kü., Bad, Balkon». ¿Qué es *Zi.*? | 3 Zi. | Zimmer / Ziel / Zeit | *Zi.* es *Zimmer*. Los avisos se pagan por letra.
+P | En un aviso dice «800 € kalt». ¿Qué quiere decir *kalt*? | 800 € kalt | sin los gastos / el departamento es frío / el precio bajó | *Kaltmiete* es el alquiler solo. *Warm* suma los gastos.
+Q | Preguntale al dueño, de usted. | (¿Cuánto sale el alquiler?) Wie hoch … | Wie hoch ist die Miete? | «¿Qué tan alto es?»: así se pregunta un alquiler.
+Q | Preguntale al dueño, de usted. | (¿El departamento es tranquilo?) | Ist die Wohnung ruhig? | Verbo primero, y *ruhig* sin terminación.
+# 7
+E | Ist ___ da? – Ja, Paul. | jemand / niemand / etwas | Preguntás por una persona cualquiera: *jemand*.
+E | Möchtest du ___ trinken? (algo) | etwas / jemand / nichts | «Algo»: *etwas*. *Jemand* es «alguien».
+E | Ich habe keine Lampe. Ich brauche ___. | eine / ein / einen | «Una», sola: *die Lampe* → *eine*.
+E | Hast du einen Schlüssel? – Nein, ich habe ___. | keinen / kein / keine | *Der Schlüssel*, y es lo que no tenés: *keinen*.
+T | No tengo nada. | Ich habe nichts. | *Nichts* ya niega: no va *nicht* también.
+D | In der Küche gibt es keinen Tisch. | La *-en* de *keinen* casi no se oye, pero dice que es masculino.
+D | Sie sucht ihren Schlüssel. | *Sie* y *ihren*: la llave es de ella.

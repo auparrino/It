@@ -1,0 +1,40 @@
+# 6
+U | damit | Ich spreche langsam. Du verstehst mich. | Ich spreche langsam, damit du mich verstehst. | Hablo yo y entendés vos: dos personas, *damit*. Y el verbo, al final.
+U | damit | Sie gibt ihm ihre Nummer. Er kann sie anrufen. | Sie gibt ihm ihre Nummer, damit er sie anrufen kann. | *Kann* cierra, detrás de *anrufen*.
+U | damit | Wir machen das Licht aus. Das Kind schläft ein. | Wir machen das Licht aus, damit das Kind einschläft. | *Schläft … ein* se junta al final: *einschläft*.
+E | Er arbeitet viel, ___ seine Kinder studieren können. | damit / um / dass | Trabaja él y estudian los hijos. Con otro sujeto, *damit*.
+O | (…para que lleguemos a horario.) | …, damit wir pünktlich ankommen. / …, damit wir kommen pünktlich an. / …, um wir pünktlich ankommen. | *Damit* manda el verbo al final, entero: *ankommen*.
+X | Ich schreibe es auf, damit ich {vergesse es nicht=es nicht vergesse}. | *Vergesse* tiene que cerrar la frase.
+T | Te lo explico para que lo entiendas. | Ich erkläre es dir, damit du es verstehst. ~ Ich erkläre es dir, damit du das verstehst. | «Para que entiendas»: *damit* y el presente de siempre, *verstehst*.
+D | Ruf mich an, damit ich dich abhole. | *Abhole* va entero al final.
+# 5
+Q | Uní las dos oraciones con «um … zu». | Ich gehe in die Küche. Ich mache einen Tee. | Ich gehe in die Küche, um einen Tee zu machen. | Las dos cosas las hacés vos: *um … zu*, y el *ich* desaparece.
+Q | Uní las dos oraciones con «um … zu». | Sie fährt nach Wien. Sie besucht ihre Tante. | Sie fährt nach Wien, um ihre Tante zu besuchen. | El verbo cierra, con *zu* adelante.
+Q | Uní las dos oraciones con «um … zu». | Er steht früh auf. Er kommt pünktlich an. | Er steht früh auf, um pünktlich anzukommen. | En los que se parten, el *zu* va en el medio: *an-zu-kommen*.
+X | Ich spare Geld, {für=um} ein Auto zu kaufen. | «Para» delante de un verbo es *um … zu*. *Für* va con cosas o personas.
+O | (…para no olvidarlo.) | …, um es nicht zu vergessen. / …, um nicht vergessen es. / …, um zu nicht es vergessen. | Todo queda entre *um* y *zu*, y el verbo al final.
+T | Voy al supermercado para comprar pan. | Ich gehe in den Supermarkt, um Brot zu kaufen. ~ Ich gehe zum Supermarkt, um Brot zu kaufen. | *Um* adelante, la cosa en el medio y *zu kaufen* al final.
+# 3
+Q | Uní las dos oraciones con «zu». | Ich habe keine Lust. Ich räume auf. | Ich habe keine Lust aufzuräumen. ~ Ich habe keine Lust, aufzuräumen. | Mismo sujeto: en vez de *dass*, infinitivo con *zu*, que acá va en el medio.
+Q | Uní las dos oraciones con «zu». | Sie versucht. Sie schläft früher. | Sie versucht, früher zu schlafen. | «Intenta dormir»: *versuchen* pide *zu*.
+Q | Cambiá «dass» por «zu». | Ich hoffe, dass ich dich bald sehe. | Ich hoffe, dich bald zu sehen. | Esperás vos y ves vos: se puede acortar con *zu*.
+E | Ich hoffe, ___ eine Wohnung findet. | dass Lena / Lena zu / um Lena | Espero yo, encuentra Lena: dos sujetos, va *dass*. *Zu* es para uno solo.
+E | Wir möchten heute ins Kino ___. | gehen / zu gehen / gegangen | Después de *möchten, können, müssen…* el infinitivo va solo, sin *zu*.
+X | Ich muss heute lange {zu arbeiten=arbeiten}. | Los verbos como *müssen* no llevan *zu*.
+X | Es ist wichtig, viel Wasser {trinken=zu trinken}. | «Es importante tomar»: después de *es ist wichtig*, *zu*.
+T | Es difícil encontrar un departamento. | Es ist schwer, eine Wohnung zu finden. ~ Es ist schwierig, eine Wohnung zu finden. | *Es ist schwer* + *zu* + infinitivo al final.
+T | Olvidé llamarte. | Ich habe vergessen, dich anzurufen. | *Vergessen* pide *zu*, y *anrufen* lo lleva en el medio: *anzurufen*.
+# 4
+H | Vergiss nicht, das Licht ___! (ausmachen) | auszumachen | El *zu* se mete entre las dos partes: *aus-zu-machen*, en una palabra.
+H | Ich habe vor, jeden Tag früher ___. (aufstehen) | aufzustehen | *Auf-zu-stehen*, todo junto.
+X | Er hat keine Zeit, {zu einkaufen=einzukaufen}. | En los verbos que se parten, el *zu* va en el medio: *einzukaufen*.
+# 1
+Q | Decilo en futuro, con «werden». | Morgen regnet es. | Morgen wird es regnen. | *Wird* en el segundo lugar y el infinitivo al final.
+Q | Decilo en futuro, con «werden». | Ich rufe dich nie wieder an. | Ich werde dich nie wieder anrufen. | *Werde* segundo, y *anrufen* entero al final.
+O | (Creo que va a venir.) | Ich glaube, dass er kommen wird. / Ich glaube, dass er wird kommen. / Ich glaube, dass wird er kommen. | *Dass* manda *wird* al final, detrás de *kommen*.
+# 0
+E | Sie will Ärztin ___. (cuando sea grande) | werden / sein / bleiben | «Quiere ser médica» cuando sea grande: llegar a ser es *werden*.
+H | Im Winter ___ es früh dunkel. | wird | «Se hace de noche»: algo que cambia es *werden*, acá *wird*.
+# 0
+Q | Unilo con «als». | Ich war klein. Ich wohnte in Rosario. (empezá por «Als») | Als ich klein war, wohnte ich in Rosario. | *War, wohnte*: verbo, coma, verbo.
+D | Als ich klein war, hatte ich einen Hund. | *Als*, una época que pasó una sola vez.

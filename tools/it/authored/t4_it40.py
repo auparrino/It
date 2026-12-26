@@ -139,8 +139,7 @@ li(40, PRECIO, "Per rifare il tetto ci vogliono dodicimila euro.", ["12.000 €"
    "*dodicimila* = 12.000 (*duemila* = 2.000, *ventimila* = 20.000). *mila* es el plural de *mille*.",
    answer="12.000 €")
 di(40, "Mi sono fatto tagliare i capelli.",
-   "*farsi* + infinitivo: lo que te hacen a vos. Va con *essere*: *mi sono fatto* (o *fatta*).",
-   alt=["Mi sono fatta tagliare i capelli."])
+   "*farsi* + infinitivo: lo que te hacen a vos. Va con *essere*: *mi sono fatto* (o *fatta*).")
 rb(40, "Una casa da sistemare",
    "Abbiamo ___ (fare) rifare il tetto da un'impresa. La signora Rosa ci ha ___ (lasciare) usare il suo "
    "giardino. Mio marito dice che si ___ (fare, futuro) crescere la barba. Io lo ___ (lasciare, presente) sognare.",
@@ -234,8 +233,7 @@ li(42, OIDO, "Avevamo cominciato a correre.", ["Avevamo cominciato a correre.", 
 li(42, ANNO, "Si è iscritto all'università nel duemilasedici.", ["2016", "2006", "2060"],
    "*duemilasedici* = 2016 (*duemilasei* = 2006, *duemilasessanta* = 2060).", answer="2016")
 di(42, "Non sono riuscito a trovare il tempo.",
-   "*riuscire a* + infinitivo, con *essere*: *sono riuscito*.",
-   alt=["Non sono riuscita a trovare il tempo."])
+   "*riuscire a* + infinitivo, con *essere*: *sono riuscito*.")
 rb(42, "Buoni propositi",
    "A gennaio Luca ha deciso ___ cambiare vita. Ha smesso ___ fumare e ha cominciato ___ correre ogni "
    "mattina. Non è riuscito ___ trovare il tempo per la chitarra.",
@@ -302,8 +300,7 @@ li(44, OIDO, "Arrivate al ponte, si sono fermate.", ["Arrivate al ponte, si sono
 li(44, HORA, "Il treno parte alle diciotto e quarantacinque.", ["18:45", "8:45", "19:45"],
    "*diciotto* = 18 (*otto* = 8, *diciannove* = 19). En horarios se cuenta hasta 24.", answer="18:45")
 di(44, "Pur essendo stanca, è uscita con le amiche.",
-   "*pur* + gerundio = aunque, con el mismo sujeto: *pur essendo stanca*.",
-   alt=["Pur essendo stanco, è uscito con gli amici."])
+   "*pur* + gerundio = aunque, con el mismo sujeto: *pur essendo stanca*.")
 rb(44, "Tornando a casa",
    "___ (tornare) a casa dal lavoro, Silvia ha incontrato una vecchia amica. ___ (finire) la cena, hanno "
    "camminato lungo il fiume. ___ (arrivare) al ponte, si sono fermate a guardare le luci.",
@@ -511,7 +508,7 @@ ty(49, "p", T_PP,
    "Visto il maltempo, la partita è stata rinviata. → ___ c'era maltempo, la partita è stata rinviata.",
    "Siccome",
    "*visto* + sustantivo es la versión compacta; con verbo conjugado, *siccome*, *dato che*, *visto che*, "
-   "*poiché*.", alt=["Dato che", "Visto che", "Poiché", "Poichè", "Dal momento che", "Giacché"], prompt=P_ESP)
+   "*poiché*.", alt=["Dato che", "Visto che", "Poiché", "Dal momento che", "Giacché"], prompt=P_ESP)
 ty(49, "p", T_PP,
    "Avendo perso il lavoro, ha dovuto cambiare casa. → ___ il lavoro, ha dovuto cambiare casa.",
    "Perso",
@@ -685,7 +682,7 @@ ty(51, "p", T_PP,
    "*a costo di* + infinitivo = aunque tenga que, a costa de: el precio que estás dispuesto a pagar.")
 ty(51, "p", T_PP, "Farò di tutto, ma non rinuncerò alle ferie. → Farò di tutto, ___ rinunciare alle ferie.",
    "salvo",
-   "Para la excepción, *salvo* (o *tranne*, *fuorché*) + infinitivo: «salvo, excepto».", alt=["tranne", "fuorché", "fuorchè", "tranne che"])
+   "Para la excepción, *salvo* (o *tranne*, *fuorché*) + infinitivo: «salvo, excepto».", alt=["tranne", "fuorché", "tranne che"])
 ty(51, "p", T_PP, "Secondo quello che so, il negozio è chiuso. → ___ ne so, il negozio è chiuso.", "Per quanto",
    "*per quanto ne so* = que yo sepa: limita lo que afirmás. *ne* = de eso.", alt=["Per quel che", "Per quello che", "Da quanto", "Da quel che", "Da quello che"],
    prompt=P_IMP)
@@ -695,5 +692,4 @@ li(51, ANNO, "Ho cominciato a studiare italiano nel duemilaventicinque.", ["2025
    "*duemilaventicinque* = 2025 (*duemilaquindici* = 2015, *duemilacinquantadue* = 2052).", answer="2025")
 di(51, "Se ti fossi arreso a febbraio, non saresti arrivato fin qui.",
    "Hipótesis sobre el pasado: *se* + congiuntivo trapassato, condizionale passato. *arrendersi* y "
-   "*arrivare* van con *essere*.",
-   alt=["Se ti fossi arresa a febbraio, non saresti arrivata fin qui."])
+   "*arrivare* van con *essere*.")

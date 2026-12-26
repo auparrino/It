@@ -507,6 +507,19 @@ def other_senses(tok, lemma, gloss):
     return out
 
 
+def _own_noun(tok, lm):
+    """The noun or adjective of the bank that other_senses leaves out because it
+    is «the same idea» as the verb shown (*chiamata* / *chiamare*, *arrivi* /
+    *arrivare*): on the card of the noun, the verb alone says something else."""
+    if not any(x[0] == lm[0] and x[3] for x in senses_index().get(tok, [])):
+        return None
+    shown = {x[0] for x in other_senses(tok, lm[0], lm[2])}
+    for x in senses_index().get(tok, []):
+        if not x[3] and x[0] != lm[0] and x[0] not in shown and not (_gloss_words(x[2]) & _gloss_words(lm[2])):
+            return x
+    return None
+
+
 def _curated():
     import importlib.util
     spec = importlib.util.spec_from_file_location(
@@ -550,7 +563,18 @@ def gloss_table(texts):
             if lm and lm[2] and lm[1] > 0:
                 cognate = is_cognate(lm[0], lm[2]) or is_cognate(tok, lm[2])
                 entry = [lm[0], lm[2], 1 if cognate else lm[1]]
-                alts = other_senses(tok, lm[0], lm[2])[:2]
+                # an entry of the bank wins over a form of another one: *alzare* is
+                # «levantar», not «levantarse»; *chiamata* is «llamada», and then the verb
+                main, noun = lm, _own_noun(tok, lm)
+                own = [x for x in senses_index().get(tok, []) if x[0] == tok and x[3]]
+                if own and lm[0] != tok:
+                    main = own[0]; entry = [main[0], main[2], entry[2]]
+                alts = other_senses(tok, main[0], main[2])[:2]
+                if noun and noun[0] == tok:
+                    alts = [x for x in alts if x[0] != noun[0]][:1]
+                    entry = [noun[0], noun[2] + " · del verbo: " + lm[2], entry[2]]
+                elif noun and not any(x[0] == noun[0] for x in alts):
+                    alts = [noun] + alts[:1]
                 if alts:
                     entry[1] = entry[1] + " · " + _fmt(alts)
                 out[tok] = entry

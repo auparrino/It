@@ -101,23 +101,28 @@
           ["estudio", "🎓 Estudiar allá"], ["familia", "👨‍👩‍👧 Familia y raíces"], ["cultura", "🎭 Música, cine, libros, historia"],
           ["certificado", "📜 El Πιστοποιητικό Ελληνομάθειας"]],
 
-    /* The exam, after the Πιστοποιητικό Ελληνομάθειας of the Centre for the
-       Greek Language (there is no Greek exam yet: esame_data.js is missing,
-       the core does not offer it). */
+    /* The C1 exam, after the Πιστοποιητικό Ελληνομάθειας of the Centre for
+       the Greek Language (esame_data.js). */
     exam: {
       prove: [["ascolto", "Κατανόηση προφορικού λόγου", "🎧"], ["lettura", "Κατανόηση γραπτού λόγου", "📖"], ["strutture", "Γραμματική", "🧩"],
               ["lessico", "Λεξιλόγιο", "📚"], ["scrittura", "Παραγωγή γραπτού λόγου", "✍️"]],
       abilities: { ascolto: "Ακρόαση", lettura: "Ανάγνωση", strutture: "Γραμματική", produzione: "Γραφή" },
-      rubric: [["thema", "Το θέμα"], ["synochi", "Συνοχή"], ["lexilogio", "Λεξιλόγιο"], ["grammatiki", "Γραμματική"]],
+      rubric: [["contenido", "Το θέμα"], ["coherencia", "Συνοχή"], ["lexico", "Λεξιλόγιο"], ["gramatica", "Γραμματική"]],   // los criterios de corrector.js (esame)
       kinds: { argomentativo: "Κείμενο γνώμης", formale: "Επίσημο μήνυμα", email: "Μήνυμα σε φίλο", other: "Γράμμα" },
-      genres: {},
+      genres: { argomentativo: "dokimio", formale: "epistoli" },   // la tarea del tramo que lo corrige sin clave
       optional: ["strutture", "lessico"],
       ricName: "Ανασύνθεση",
       provaToast: function (id, name) { return "Εξέταση: " + name; },
       byAbility: "Por habilidad",
-      missionSub: "Al estilo del Πιστοποιητικό Ελληνομάθειας.",
-      lead: "Pruebas al estilo del Πιστοποιητικό Ελληνομάθειας.",
-      sub: { ascolto: "", lettura: "", strutture: "", lessico: "", scrittura: "" },
+      missionSub: "Al estilo del Πιστοποιητικό Ελληνομάθειας, en tres versiones: escuchar, leer y escribir. La gramática y el léxico, opcionales. Mínimo 55 % en cada una.",
+      lead: "Tres pruebas al estilo del Πιστοποιητικό Ελληνομάθειας: cada una necesita el <b>55 %</b> y el promedio, el 60 %. La de gramática y la de léxico son opcionales y no cuentan para aprobar. Podés hacerlas en el orden que quieras y repetir una. Hay tres versiones: si no aprobás, el intento siguiente usa otra.",
+      sub: {
+        ascolto: "una entrevista a dos voces · 8 preguntas y 4 huecos",
+        lettura: "un texto largo (títulos por párrafo y verdadero o falso) y seis párrafos para ordenar",
+        strutture: "20 huecos y transformaciones",
+        lessico: "12 de formar palabras y elegir la que va",
+        scrittura: "un texto de opinión de unas 210 palabras y una carta formal de unas 150"
+      },
       final: "Τελική εξέταση", levelC1: "Επίπεδο Γ1", passed: "Πέρασες την εξέταση.",
       deliver: "Entregar", transcript: "La transcripción",
       vfHelp: "verdadera o falsa", vf: "Σωστό ή λάθος", yes: "σωστό", no: "λάθος",
@@ -195,7 +200,7 @@
       words: "Λέξεις", wordsFreq: "Palabras frecuentes",
       wordOrNot: "¿Palabra o no?", wordYes: "✓ Palabra", wordNo: "✗ No existe",
       lampo: "Αστραπή", lampoEl: "La Αστραπή",
-      boss: "jefe", Boss: "Jefe",
+      boss: "examen de la etapa", Boss: "Examen de la etapa", bosses: "Exámenes de etapa aprobados", bossesN: "exámenes de etapa de 4",
       pathLead: "Griego moderno desde el alfabeto, semana a semana. Cada semana tiene <b>3 estrellas</b>: " +
         "jugar la lección, superar la semana y dominarla.",
       fraseDay: "Η λέξη της ημέρας · la palabra del día",
@@ -243,7 +248,7 @@
       sello: "ΕΛΛΑΣ",   // la estampilla de la hoja (camino.js)
       scriviIn: "Γράψε εδώ, στα ελληνικά…",
       switchTo: "Cambiar a Italiano 🇮🇹", switchCode: "it",
-      // All 52 weeks are there, not every module (no boss, no exam): the
+      // All 52 weeks are there, not every module: the
       // first start says what a week brings (inicio.js) and gives no date.
       partial: {
         pace: "Son 52 semanas en cuatro temporadas, del alfabeto a la gramática de C1. Con 20 minutos, 5 días por semana, es un año. Al final leés textos de nivel B2 con soltura; para el C1 de verdad hace falta además leer y escuchar mucho fuera de la app.",

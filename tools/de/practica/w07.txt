@@ -1,0 +1,45 @@
+# 0
+O | (Quiero aprender alemán.) | Ich will Deutsch lernen. / Ich will lernen Deutsch. / Deutsch lernen ich will. | *Will* segundo y *lernen* al final: entre los dos entra todo lo demás.
+O | (Hoy tenemos que hacer las compras.) | Heute müssen wir einkaufen. / Heute wir müssen einkaufen. / Heute müssen einkaufen wir. | *Heute* primero, *müssen* segundo, y *einkaufen* al final.
+Q | Sumá el modal: «können». | Lena schwimmt gut. | Lena kann gut schwimmen. | *Schwimmt* pasa a *schwimmen* y se va al final: el que cambia ahora es *kann*.
+Q | Sumá el modal: «müssen». | Ich arbeite am Samstag. | Ich muss am Samstag arbeiten. | *Muss* toma el lugar del verbo, y *arbeiten* espera al final.
+Q | Sumá el modal: «wollen». | Wir gehen heute ins Kino. | Wir wollen heute ins Kino gehen. | *Gehen* cierra la frase, detrás de todo lo demás.
+X | Ich kann {spielen Gitarre=Gitarre spielen}. | El segundo verbo va último: primero *Gitarre*.
+X | Er muss morgen {arbeitet=arbeiten}. | Al final va el infinitivo: el que cambia con la persona es *muss*.
+T | Quiero viajar a Alemania. (viajar a: nach … fahren) | Ich will nach Deutschland fahren. ~ Ich möchte nach Deutschland fahren. | *Fahren* al final, sin nada que diga «a» delante.
+# 1
+H | ___ du gut kochen? (können) | Kannst | *Können* cambia la vocal en singular: *du kannst*.
+H | Er ___ sehr gut tanzen. (können) | kann | Los modales no llevan *-t* con *er*: *er kann*.
+H | Wir ___ heute nicht kommen. (poder) | können | En plural vuelve la *ö*: *wir können*.
+T | Mi hermana sabe cantar muy bien. | Meine Schwester kann sehr gut singen. | «Saber hacer algo» es *können*, no *wissen*.
+# 2
+H | Ich ___ heute lange arbeiten. (müssen) | muss | En singular se va la diéresis: *ich muss*.
+E | Du ___ nicht kommen. (no hace falta) | musst / darfst / kannst | *Nicht müssen* es «no hace falta». «No debés» sería *darfst nicht*.
+H | Ihr ___ mehr schlafen. (tener que) | müsst | *Ihr müsst*, con la *ü* del infinitivo.
+# 3
+E | Ich ___ gern einen Kaffee. | möchte / will / muss | *Möchte gern* es «quisiera». *Ich will gern* no se dice así.
+H | ___ du heute tanzen? (wollen) | Willst | *Wollen* pasa a *will-* en singular: *du willst*.
+Q | Decilo con más cortesía. | Ich will einen Tee. | Ich möchte einen Tee. ~ Ich hätte gern einen Tee. ~ Ich möchte bitte einen Tee. | *Will* exige; *möchte* pide.
+# 4
+E | Hier ___ man nicht rauchen. | darf / muss / will | «No se puede» porque está prohibido: *darf nicht*.
+E | Der Arzt sagt, ich ___ viel Wasser trinken. (me lo pide él) | soll / will / darf | Lo que otro te pide que hagas: *sollen*.
+E | ___ ich hier parken? (¿se puede?) | Darf / Muss / Will | Pedís permiso: *dürfen*.
+H | Mama, ___ ich ein Eis essen? (permiso) | darf ~ kann | *Dürfen* en singular: *darf*. *Kann* también se oye mucho.
+X | Du {musst nicht=darfst nicht} hier rauchen. Das ist verboten! (está prohibido) | Prohibir es *darfst nicht*. *Musst nicht* es «no hace falta».
+T | ¿Puedo pasar? (entrar: reinkommen; pedís permiso) | Darf ich reinkommen? ~ Kann ich reinkommen? | Permiso: *darf ich*.
+# 5
+O | (¿Podés ayudarme?) | Kannst du mir helfen? / Du mir helfen kannst? / Kannst mir du helfen? | En la pregunta, el modal va primero y el otro verbo sigue último.
+Q | Hacela pregunta. | Du musst heute arbeiten. | Musst du heute arbeiten? | *Musst* pasa al primer lugar y *arbeiten* no se mueve.
+Q | Decí que no. | Ich kann heute kommen. | Ich kann heute nicht kommen. | *Nicht* va justo antes del verbo del final.
+# 6
+E | Ich ___ gern. (nadar me gusta) | schwimme / kann / mag | «Me gusta nadar»: el verbo y *gern*, *ich schwimme gern*.
+Q | Decí que te gusta, con «gern». | (cocinar) | Ich koche gern. | *Gern* va detrás del verbo: «cocino con gusto».
+T | Los domingos me gusta caminar por la montaña. (en una palabra: wandern) | Am Sonntag wandere ich gern. ~ Sonntags wandere ich gern. ~ Ich wandere sonntags gern. ~ Ich wandere am Sonntag gern. | *Wandern* es caminar por la montaña. *Gern* al lado del verbo.
+# 7
+E | Ich ___ nicht, wo Paul ist. | weiß / kenne / kann | Saber un dato es *wissen*: *ich weiß*.
+E | ___ du Berlin? | Kennst / Weißt / Kannst | Conocer un lugar es *kennen*.
+E | Sie ___ sehr gut Deutsch. | kann / weiß / kennt | Saber un idioma es *können*: *sie kann Deutsch*.
+T | ¿Conocés a mi hermano? | Kennst du meinen Bruder? | A una persona se la conoce: *kennen*, y sin «a».
+# 8
+O | (Quiero cocinar, pero no tengo tiempo.) | Ich will kochen, aber ich habe keine Zeit. / Ich will kochen, aber habe ich keine Zeit. / Ich will kochen, aber keine Zeit ich habe. | *Aber* no cuenta como primer lugar: sigue *ich* y después el verbo.
+D | Ich möchte heute nicht kochen. | *Möchte* tiene la *ö* y la *ch* suave.

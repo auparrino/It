@@ -2841,10 +2841,9 @@
     "stem": "Ti compreremo la macchina quando ti sposerai. → Hanno detto che gli ___ la macchina quando si ___.",
     "answer": "avrebbero comprato | fosse sposato",
     "alt": [
-     "avrebbero comprato | sarebbe sposato",
-     "avrebbero comprato | sposasse"
+     "avrebbero comprato | sarebbe sposato"
     ],
-    "note": "Futuro → condizionale passato; quando + congiuntivo trapassato."
+    "note": "Futuro → condizionale passato; *quando* + congiuntivo trapassato. El castellano dice «cuando se casara», con un solo verbo; el italiano, con dos: *si fosse sposato*."
    }
   ]
  },
@@ -2887,8 +2886,7 @@
     "stem": "«Direi che il partito abbia finalmente capito che non potrà vincere.» → Mara era del parere che il partito ___ finalmente capito che non ___ vincere.",
     "answer": "avesse | avrebbe potuto",
     "alt": [
-     "avesse | poteva",
-     "avesse | potesse"
+     "avesse | poteva"
     ],
     "note": "Congiuntivo passato → trapassato; futuro → condizionale passato."
    },

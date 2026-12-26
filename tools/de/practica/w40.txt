@@ -1,0 +1,53 @@
+# 0
+P | ¿Cuál NO quiere decir que se puede reparar? | das Gerät reparieren | Das Gerät muss repariert werden. / Das Gerät lässt sich reparieren. / Das Gerät ist reparierbar. | *Muss* dice que hay que hacerlo, no que se pueda.
+Q | Decilo con «man kann». | Das Gerät lässt sich reparieren. | Man kann das Gerät reparieren. | *Man* hace la acción: el aparato pasa a ser lo que se arregla.
+Q | Decilo con «kann … werden». | Man kann den Vertrag kündigen. | Der Vertrag kann gekündigt werden. | *Den Vertrag* → *der Vertrag*, y al final *gekündigt werden*.
+# 1
+Q | Decilo con «sich lassen». | Man kann den Akku leicht wechseln. | Der Akku lässt sich leicht wechseln. | *Den Akku* → *der Akku*; *lässt sich* y el infinitivo al final.
+Q | Decilo con «sich lassen». | Man kann die Tür nicht öffnen. | Die Tür lässt sich nicht öffnen. | *Lässt sich nicht öffnen*: «no se puede abrir», «no abre».
+Q | Decilo con «sich lassen». | Man kann diese Probleme lösen. | Diese Probleme lassen sich lösen. | Son varios: *lassen sich*.
+H | Die Tür ___ sich gestern nicht schließen. (lassen) | ließ | Pasado de *lassen*: *ließ*.
+E | Der Fehler lässt sich leicht ___. | finden / gefunden / zu finden | Con *sich lassen* va el infinitivo pelado, sin *zu*.
+X | Das lässt {machen sich=sich machen}. | *Sich* va pegado a *lässt*, y el infinitivo cierra.
+T | Esto se puede hacer. (con «sich lassen») | Das lässt sich machen. | Una frase hecha muy usada: «se puede arreglar».
+# 2
+Q | Decilo con un adjetivo en -bar. | Man kann die Jacke waschen. | Die Jacke ist waschbar. | *Waschen* + *-bar*: lavable.
+Q | Decilo con un adjetivo en -bar. | Man kann die Flaschen recyceln. | Die Flaschen sind recycelbar. | *Recyceln* + *-bar*, con *sind*, porque son varias.
+E | Der Kundenservice ist nur bis 18 Uhr ___. | erreichbar / erreicht / erreichend | Se lo puede ubicar: *erreichbar*.
+E | Diese Wohnung ist ___! (carísima, no se puede pagar) | unbezahlbar / bezahlbar / unbezahlt | *Un-* + *bezahl* + *-bar*: impagable. *Unbezahlt* es «sin pagar».
+# 3
+Q | Decilo con «ist … zu». | Man muss die Rechnung bis Freitag bezahlen. | Die Rechnung ist bis Freitag zu bezahlen. | «A pagar»: *ist … zu bezahlen*.
+Q | Decilo con «ist … zu». | Man muss das Formular ausfüllen. | Das Formular ist auszufüllen. | En los que se parten, el *zu* se mete en el medio: *auszufüllen*.
+Q | Decilo con «muss … werden». | Die Ware ist zurückzuschicken. | Die Ware muss zurückgeschickt werden. | *Ist zu* de un contrato es una obligación: *muss*.
+E | Das ist nicht zu ___. (increíble) | glauben / geglaubt / glaubend | «No se puede creer»: *ist nicht zu glauben*, infinitivo.
+X | Der Lärm ist kaum {ertragen=zu ertragen}. | *Sein* necesita el *zu*: *zu ertragen*, «de aguantar».
+P | ¿Qué te pide el contrato? | Die Miete ist im Voraus zu zahlen. (im Voraus: por adelantado) | pagar por adelantado / que te paguen por adelantado / pagar si querés | *Ist … zu* en un contrato obliga.
+# 4
+E | Es bleibt ___, ob das Gesetz hilft. (queda por ver) | abzuwarten / abwarten / abgewartet | *Es bleibt* + *zu*: en *abwarten* va en el medio.
+E | Mieter ___ die Hausordnung zu beachten. | haben / sind / müssen | «Tienen que»: *haben … zu*. Con *müssen* no iría *zu*.
+E | Jetzt ___ es, schnell zu handeln. | gilt / geht / hat | «Hay que»: *es gilt, … zu*.
+# 5
+E | ___ kann hier gut essen. | Man / Einen / Mann | «Se come bien»: *man*, con una sola *n*. *Mann* es el hombre.
+E | Das sagt ___ niemand. (a uno) | einem / einen / man | A uno se lo dicen: dativo de *man*, *einem*.
+E | Das ärgert ___. (a uno) | einen / einem / man | *Ärgern* va con acusativo: *einen*.
+Q | Decilo con «man». | Hier darf nicht geraucht werden. | Hier darf man nicht rauchen. ~ Man darf hier nicht rauchen. | *Man* toma el lugar del que lo hace, y *rauchen* vuelve a infinitivo.
+# 6
+P | ¿Dónde lo leerías? | Der Ausweis ist am Eingang vorzuzeigen. | en un reglamento / en un chat / en una etiqueta de ropa | *Ist … zu* es de reglamentos y contratos.
+P | ¿Dónde lo leerías? | 100 % recycelbar | en un envase / en una carta personal / en un diálogo | *-bar* es la palabra corta de las etiquetas.
+# 7
+Q | Decilo desde el que recibe, con «bekommen». | Man hat mir ein Buch geschenkt. | Ich habe ein Buch geschenkt bekommen. | *Mir* pasa a *ich*, y al final *geschenkt bekommen*.
+Q | Decilo desde el que recibe, con «bekommen». | Man schickt uns die Tickets. | Wir bekommen die Tickets geschickt. | *Uns* pasa a *wir*, y el participio cierra.
+E | Er hat den Weg ___ bekommen. | erklärt / erklären / zu erklären | Con *bekommen* va el participio: *erklärt*.
+T | Me regalaron un reloj. (con «bekommen»; reloj: die Uhr) | Ich habe eine Uhr geschenkt bekommen. | En castellano manda «me»; acá, *ich*.
+D | Das Problem lässt sich leicht lösen. | *Lässt sich lösen*: «se puede resolver».
+D | Die Rechnung ist sofort zu bezahlen. | *Zu bezahlen*, dicho en un contrato: es una orden.
+# 1
+U | weil | Ich rufe an. Das Gerät lässt sich nicht öffnen. | Ich rufe an, weil sich das Gerät nicht öffnen lässt. ~ Ich rufe an, weil das Gerät sich nicht öffnen lässt. | *Lässt* se va al final, detrás del infinitivo.
+Q | Empezá con «Ich hoffe, dass». | Das Problem lässt sich lösen. | Ich hoffe, dass sich das Problem lösen lässt. ~ Ich hoffe, dass das Problem sich lösen lässt. | *Lösen lässt*: primero el infinitivo y último el que cambia.
+T | La puerta no se puede abrir. (con «sich lassen») | Die Tür lässt sich nicht öffnen. ~ Die Tür lässt sich nicht aufmachen. | *Lässt sich nicht* + infinitivo.
+# 3
+Q | Decilo con «man kann». | Der Fehler ist leicht zu finden. | Man kann den Fehler leicht finden. | Acá *ist zu* dice que se puede. *Der Fehler* pasa a *den Fehler*.
+X | Das Formular ist vollständig {zu ausfüllen=auszufüllen}. | En los que se parten, el *zu* queda en el medio: *auszufüllen*.
+# 7
+T | Me explicaron todo. (con «bekommen») | Ich habe alles erklärt bekommen. | «Me» pasa a *ich*, y al final *erklärt bekommen*.
+X | Sie hat die Miete {bezahlen=bezahlt} bekommen. | Con *bekommen* va el participio.

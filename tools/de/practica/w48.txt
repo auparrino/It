@@ -1,0 +1,60 @@
+# 0
+E | Sie ist stolz ___ ihren Sohn. | auf / von / über | «Orgullosa **de**» es *stolz auf*, con acusativo.
+E | Ich bin gespannt ___ das Ergebnis. | auf / von / für | Con intriga por algo: *gespannt auf*.
+E | Er ist neidisch auf ___ Bruder. | seinen / seinem / sein | *Auf*, en estos, siempre con acusativo.
+E | Ich bin ___ die Kälte gewöhnt. | an / zu / auf | «Acostumbrado a»: *gewöhnt an* + acusativo.
+X | Er ist eifersüchtig {von=auf} seinen Kollegen. | «Celoso de» es *eifersüchtig auf*.
+T | Estoy orgulloso de vos. | Ich bin stolz auf dich. | *Auf* + acusativo: *dich*.
+# 1
+E | Er ist abhängig ___ seinen Eltern. | von / auf / mit | «Dependiente de»: *abhängig von*, con dativo.
+E | Bist du zufrieden ___ deiner Arbeit? | mit / von / auf | *Zufrieden mit*, como «conforme con».
+E | Wer ist ___ das Projekt verantwortlich? | für / von / an | «Responsable de» es *verantwortlich für*.
+E | Sie ist ___ einem Arzt verheiratet. | mit / zu / von | *Verheiratet mit*, «casada con», y con dativo.
+H | Ich bin dir dankbar ___ deine Hilfe. | für | *Dankbar für* + acusativo, y a quién, en dativo: *dir*.
+X | Wir sind {mit=von} dem Konzert begeistert. | *Begeistert von*: «entusiasmado con» lleva *von*.
+T | Ella está enamorada de él. | Sie ist in ihn verliebt. | *Verliebt in* + acusativo: *in ihn*. Al revés de lo que uno espera.
+# 2
+Q | Uní las dos ideas con «darauf, dass». | Ich bin stolz. Ich habe es allein geschafft. | Ich bin stolz darauf, dass ich es allein geschafft habe. | *Darauf* guarda el lugar, y *habe* va al final.
+Q | Uní las dos ideas con «davon …, dass». | Sie ist überzeugt. Er lügt. | Sie ist davon überzeugt, dass er lügt. ~ Sie ist überzeugt davon, dass er lügt. | *Überzeugt von* + frase = *davon … dass*.
+E | Ich bin ___ zufrieden, dass alles geklappt hat. | damit / davon / darauf | *Zufrieden mit*: *da* + *mit*.
+E | Bist du ___ einverstanden, dass wir später fahren? | damit / darauf / dafür | *Einverstanden mit*: *damit*.
+O | (Estoy acostumbrado a levantarme temprano.) | Ich bin daran gewöhnt, früh aufzustehen. / Ich bin gewöhnt daran, dass früh aufstehen. / Ich bin damit gewöhnt, früh aufzustehen. | *Gewöhnt an* → *daran*, y como sos el mismo, *zu* + infinitivo.
+X | Ich bin stolz {auf=darauf}, dass du kommst. | Delante de una frase no va *auf* solo: *darauf*.
+T | Estoy convencido de que viene. (él) | Ich bin davon überzeugt, dass er kommt. ~ Ich bin überzeugt davon, dass er kommt. ~ Ich bin überzeugt, dass er kommt. | *Davon* anuncia la frase, y *kommt* cierra.
+# 3
+E | Er hat Angst ___ der Prüfung. | vor / von / für | «Miedo a»: *Angst vor*, con dativo.
+E | Hast du Lust ___ ein Eis? | auf / an / für | «Ganas de»: *Lust auf*, con acusativo.
+E | Sie hat großes Interesse ___ Kunst. | an / in / auf | El sustantivo cambia la palabra: *Interesse an*.
+H | Die Sehnsucht ___ der Heimat ist groß. (Heimat: la tierra de uno) | nach | «Nostalgia de»: *Sehnsucht nach*, con dativo.
+T | No tengo miedo a los perros. | Ich habe keine Angst vor Hunden. | *Vor* + dativo plural: *Hunden*, con *-n*.
+# 4
+Q | Pasalo al sustantivo. | Sie liebt die Natur. → ihre Liebe ___ Natur | zur ~ zu der | *Lieben* no lleva nada; *die Liebe*, sí: *zu* + dativo.
+Q | Pasalo al sustantivo. | Er kritisiert den Plan. → seine Kritik ___ Plan | am ~ an dem | *Die Kritik an* + dativo: *an dem* → *am*.
+X | Seine Kritik {von=an} dem Plan ist hart. | «La crítica **a**» es *die Kritik an*, con dativo.
+# 5
+P | ¿Qué quiere decir? | Das bedarf einer Erklärung. | Eso necesita una explicación. / Eso ya tuvo su explicación. / Eso no tiene explicación. | *Bedürfen* es el *brauchen* de los textos formales, con genitivo.
+P | ¿Qué quiere decir? | Wir gedenken der Opfer. (die Opfer: las víctimas) | Recordamos a las víctimas. / Olvidamos a las víctimas. / Buscamos a las víctimas. | *Gedenken* es rendir homenaje, y lleva genitivo.
+Q | Decilo con «brauchen», como en la charla. | Der Plan bedarf einer Prüfung. | Der Plan braucht eine Prüfung. | *Brauchen* lleva acusativo: *eine Prüfung*.
+# 6
+E | Ich bin mir ___ bewusst. (del riesgo) | des Risikos / dem Risiko / das Risiko | *Bewusst* lleva *mir* y la cosa en genitivo.
+E | Ich bin ___ der Gefahr bewusst. | mir / mich / mein | «Soy consciente»: *ich bin **mir** … bewusst*, dativo.
+Q | Uní las dos ideas con «dass». | Bist du dir bewusst? Es ist gefährlich. | Bist du dir bewusst, dass es gefährlich ist? | Con una frase, *dass* reemplaza al genitivo, y *ist* cierra.
+T | Soy consciente del problema. | Ich bin mir des Problems bewusst. | *Des Problems*, sin ninguna otra palabra para «de».
+D | Ich bin stolz darauf, dass du es geschafft hast. | *Darauf, dass*: así se arma «orgulloso de que».
+D | Sie hat keine Angst vor der Prüfung. | *Vor der*: miedo a, con dativo.
+# 0
+Q | Uní las dos ideas con «darauf, wie». | Ich bin gespannt. Wie reagiert sie? | Ich bin gespannt darauf, wie sie reagiert. ~ Ich bin darauf gespannt, wie sie reagiert. | *Gespannt auf* + frase = *darauf*; y *reagiert* pasa al final.
+E | Bist du wütend ___ mich? | auf / mit / von | «Enojado **con**» es *wütend auf*.
+# 1
+E | Wir sind ___ dem Hotel zufrieden. | mit / von / für | *Zufrieden mit*, con dativo: *dem Hotel*.
+T | Él es responsable del proyecto. (el proyecto: das Projekt) | Er ist für das Projekt verantwortlich. ~ Er ist verantwortlich für das Projekt. | *Verantwortlich für*, no *von*.
+# 2
+Q | Uní las dos ideas con «damit einverstanden, dass». | Ich bin einverstanden. Wir fahren später. | Ich bin damit einverstanden, dass wir später fahren. | *Einverstanden mit* → *damit*, y *fahren* al final.
+Q | Uní las dos ideas con «daran gewöhnt, … zu». | Er ist es gewöhnt. Er arbeitet nachts. (nachts: de noche) | Er ist daran gewöhnt, nachts zu arbeiten. | *Gewöhnt an* → *daran*. Es la misma persona: *zu arbeiten*.
+X | Ich bin {damit=davon} überzeugt, dass es klappt. | *Überzeugt von*: *davon*.
+# 3
+Q | Uní las dos ideas con «davor, … zu». | Er hat Angst. Er macht einen Fehler. | Er hat Angst davor, einen Fehler zu machen. | *Angst vor* → *davor*, y *zu machen* cierra.
+Q | Uní las dos ideas con «die Hoffnung, dass». | Sie hat die Hoffnung. Alles wird besser. | Sie hat die Hoffnung, dass alles besser wird. | «La esperanza de que»: *dass*, con *wird* al final.
+T | ¿Tenés ganas de un café? | Hast du Lust auf einen Kaffee? | *Lust auf* + acusativo: *einen Kaffee*.
+# 4
+Q | Pasalo al sustantivo. | Ich interessiere mich für Musik. → mein Interesse ___ Musik | an ~ für | El verbo lleva *für*; el sustantivo, sobre todo *an*. *Für* también se dice.

@@ -1,0 +1,45 @@
+# 0
+E | ___ Hand tut mir weh. | Die / Der / Das | *Die Hand*: coincide con «la mano».
+E | ___ Auge ist rot. | Das / Der / Die | «El ojo» es *das Auge*, neutro.
+Q | Escribí el plural, con «die». | der Fuß → ___ | die Füße | Suma los puntitos y una *-e*: *Füße*.
+Q | Escribí el plural, con «die». | die Hand → ___ | die Hände | Puntitos y *-e*: *Hände*.
+# 1
+E | Mir ___ der Kopf weh. | tut / tun / macht | *Der Kopf* es uno: *tut … weh*.
+Q | Decilo con «wehtun». | Ich habe Rückenschmerzen. | Mir tut der Rücken weh. ~ Der Rücken tut mir weh. | *Mir* adelante, *tut* segundo y *weh* al final.
+Q | Decilo con «haben». | Mir tut der Bauch weh. | Ich habe Bauchschmerzen. | *Bauch* + *Schmerzen*, en una sola palabra y sin artículo.
+X | {Mich=Mir} tut der Hals weh. | El dolor te llega a vos: *mir*.
+T | ¿Te duele el diente? | Tut dir der Zahn weh? | *Dir*, y *weh* cierra la pregunta. El diente va con su artículo.
+T | Tengo fiebre y tos. | Ich habe Fieber und Husten. | Sin artículo, como acá.
+# 2
+E | Ich fühle ___ nicht gut. | mich / mir / sich | *Sich fühlen*, con *ich*: *mich*.
+H | Wie fühlst du ___? | dich | *Du … dich*: «¿cómo **te** sentís?».
+H | Wir müssen ___ ausruhen. | uns | *Wir … uns*: «descansar» lleva el pronombre en alemán.
+X | Er fühlt {ihn=sich} heute besser. | Se siente él mismo: *sich*. *Ihn* sería a otra persona.
+Q | Decíselo a un amigo. | (sich ausruhen) | Ruh dich aus! ~ Ruh dich bitte aus! ~ Ruhe dich aus! | *Ruh … aus*, y en el medio *dich*.
+# 3
+E | Er ist sofort ___. (se durmió) | eingeschlafen / sich eingeschlafen / sich geschlafen | «Dormirse» no lleva *sich*: *einschlafen*.
+X | Er {bleibt sich=bleibt} heute im Bett. | «Quedarse» no es reflexivo en alemán: *er bleibt*.
+E | ___ dich, der Bus kommt! | Beeil / Lauf / Geh | «Apurate» sí es reflexivo: *beeil dich*.
+T | Me quedo en la cama. | Ich bleibe im Bett. | *Ich bleibe*, sin «me».
+# 4
+E | Du musst ___ die Zähne putzen. | dir / dich / deine | Los dientes son lo que lavás; vos sos el que recibe: *dir*.
+X | Sie hat {ihr=sich} das Bein gebrochen. | Se lo quebró ella misma: *sich*.
+T | Me lavo los dientes. | Ich putze mir die Zähne. | *Mir*, y los dientes con *die*. «Lavar» acá es *putzen*.
+# 5
+Q | Contá lo que te dijo el médico, con «sollen». | «Trinken Sie viel Wasser!» → Der Arzt sagt, ich … | Der Arzt sagt, ich soll viel Wasser trinken. | *Soll* pasa el pedido de otro, y *trinken* va al final.
+Q | Contá lo que te dijo tu mamá, con «sollen». | «Bleib im Bett!» → Meine Mutter sagt, ich … | Meine Mutter sagt, ich soll im Bett bleiben. | «Que me quede en cama»: *ich soll … bleiben*.
+E | Der Arzt sagt, du ___ nicht rauchen. | sollst / willst / darf | Es lo que el médico te pide: *sollst*.
+# 6
+E | ___ ich dir einen Tee machen? (¿querés que te haga…?) | Soll / Will / Werde | Ofrecés: «¿querés que te haga…?» es *soll ich*.
+T | ¿Voy al médico? ¿Qué me decís? (pedí consejo con sollen) | Soll ich zum Arzt gehen? | *Soll ich…?* pide consejo, y *gehen* cierra.
+Q | Dale un consejo a un amigo. | (sich hinlegen) | Leg dich hin! ~ Leg dich doch hin! ~ Leg dich doch ein bisschen hin! | *Leg … hin*, con *dich* en el medio.
+# 7
+E | Ich möchte einen ___ machen. (un turno) | Termin / Zeit / Stunde | Un turno es *der Termin*.
+E | Der Arzt schreibt mir ein ___. | Rezept / Termin / Praxis | La receta: *das Rezept*. Con ella vas a la *Apotheke*.
+P | Le deseás a un enfermo que se mejore. | ¿Qué decís? | Gute Besserung! / Guten Appetit! / Viel Glück! | *Besserung* viene de *besser*: «buena mejoría».
+# 8
+E | ___ ist kalt. (tengo frío) | Mir / Ich / Mich | Lo que sentís va con *mir*.
+X | {Ich bin=Mir ist} kalt. | *Ich bin kalt* habla de tu carácter o de tu cuerpo helado. Tener frío es *mir ist kalt*.
+T | A ella le da igual. | Das ist ihr egal. ~ Es ist ihr egal. ~ Ihr ist das egal. ~ Ihr ist es egal. ~ Das ist ihr gleich. | A ella, *ihr*: lo que te importa o no va con el que lo siente.
+D | Mir ist schlecht. | «Estoy descompuesto»: *mir ist*, no *ich bin*.
+D | Der Arzt sagt, ich soll mich ausruhen. | *Soll* segundo en su frase y *ausruhen* al final.

@@ -1,0 +1,47 @@
+# 0
+E | Wir müssen eine Entscheidung ___. | treffen / nehmen / machen | «Tomar» una decisión es *treffen*. *Nehmen* es agarrar.
+E | Darf ich eine Frage ___? | stellen / machen / tun | «Hacer» una pregunta es *stellen*.
+Q | Decilo con «eine Entscheidung treffen». | Die Firma entscheidet morgen. | Die Firma trifft morgen eine Entscheidung. | *Treffen* cambia la vocal: *trifft*. Y *eine Entscheidung* se queda al final.
+Q | Decilo con «einen Vorschlag machen». | Meine Kollegin schlägt etwas vor. | Meine Kollegin macht einen Vorschlag. | *Der Vorschlag* es lo que hace: *einen*.
+X | Er hat mir eine Frage {gemacht=gestellt}. | Las preguntas se «ponen»: *gestellt*.
+T | ¿Puedo hacerle una pregunta? (a usted) | Darf ich Ihnen eine Frage stellen? ~ Kann ich Ihnen eine Frage stellen? ~ Darf ich Sie etwas fragen? ~ Kann ich Sie etwas fragen? | *Ihnen* recibe la pregunta, y *stellen* cierra.
+# 1
+Q | Contalo en pasado. | Wir treffen eine Entscheidung. | Wir haben eine Entscheidung getroffen. | *Haben* segundo, *getroffen* al final.
+Q | Empezá con «Ich weiß nicht, ob». | Er stellt einen Antrag. | Ich weiß nicht, ob er einen Antrag stellt. | *Ob* manda *stellt* al final, detrás de *einen Antrag*.
+U | weil | Wir warten. Die Chefin hat noch keine Entscheidung getroffen. | Wir warten, weil die Chefin noch keine Entscheidung getroffen hat. | *Getroffen* y después *hat*, que es el que cambia.
+O | (…que hoy tenemos que tomar una decisión.) | …, dass wir heute eine Entscheidung treffen müssen. / …, dass wir heute müssen eine Entscheidung treffen. / …, dass wir müssen heute treffen eine Entscheidung. | Con *dass*, *müssen* cierra: *treffen müssen*.
+X | Ich glaube, dass das nicht {kommt in Frage=in Frage kommt}. | *In Frage* queda pegado antes del verbo, y *kommt* cierra.
+# 2
+E | Bitte nehmen Sie ___ auf die Nachbarn. | Rücksicht / Stellung / Anspruch | Tener consideración es *Rücksicht nehmen auf*.
+E | Ich möchte einen Antrag ___. | stellen / treffen / nehmen | Una solicitud se *stellt*, como una pregunta.
+E | Der Vorstand nimmt ___ dem Vorschlag Stellung. | zu / auf / für | *Stellung nehmen zu* + dativo: tomar posición sobre algo.
+H | Wir haben mit der Firma eine Vereinbarung ___. | getroffen | A un acuerdo también se *trifft*: *getroffen*.
+# 3
+E | Die Firma ___ mir ein Auto zur Verfügung. | stellt / steht / kommt | Alguien lo pone a tu disposición: *stellen*.
+E | Der Raum ___ Ihnen heute zur Verfügung. | steht / stellt / bringt | Nadie hace nada, está disponible: *stehen*.
+E | Das Problem ___ gestern zur Sprache. | kam / brachte / stellte | El tema salió solo: *kommen*. Con *brachte* habría alguien que lo plantea.
+X | Sie {steht=stellt} uns den Drucker zur Verfügung. | Ella hace algo: *stellt*. La impresora es la que *steht*.
+T | El auto está a su disposición. (de usted) | Das Auto steht Ihnen zur Verfügung. ~ Der Wagen steht Ihnen zur Verfügung. ~ Das Auto steht zu Ihrer Verfügung. | *Steht*, porque está; y *Ihnen*, el que lo recibe.
+# 4
+E | Sag ___ Bescheid, wenn du kommst! | mir / mich / zu mir | *Bescheid sagen* le pasa el aviso a alguien: *mir*.
+E | ___ du über die Sitzung Bescheid? | Weißt / Kennst / Sagst | Estar al tanto es *Bescheid wissen*.
+Q | Pedíselo a un amigo, con «Bescheid sagen». | (que te avise mañana) | Sag mir morgen Bescheid! ~ Sag mir bitte morgen Bescheid! | *Sag mir … Bescheid*: *Bescheid* cierra.
+T | Le aviso mañana. (a usted; con «Bescheid geben» o «sagen») | Ich gebe Ihnen morgen Bescheid. ~ Ich sage Ihnen morgen Bescheid. | *Ihnen* recibe el aviso.
+# 5
+P | ¿Cuál va en un mail formal? | (que mañana se decide) | Wir treffen morgen eine Entscheidung. / Wir entscheiden das morgen halt irgendwie. / Mal sehen, was wir morgen so machen. | La forma larga, *eine Entscheidung treffen*, suena a escrito.
+P | ¿Cuál le dirías a un amigo? | (que le querés preguntar algo) | Ich will dich was fragen. / Ich möchte Ihnen eine Frage stellen. / Darf ich Ihnen eine Frage stellen? | Entre amigos, el verbo solo: *fragen*. Y *dich*, no *Ihnen*.
+E | Geld ___ dabei keine Rolle. | spielt / macht / nimmt | «No tiene importancia» es *keine Rolle spielen*: como un actor.
+# 6
+E | Was steht heute auf der ___? | Tagesordnung / Abstimmung / Sitzung | La lista de temas del día: *die Tagesordnung*.
+H | Der Vorstand hat einen Beschluss ___. | gefasst | Una resolución se *fasst*: *einen Beschluss fassen*.
+# 7
+E | Ich ___ oft an meine Kinder. | denke / glaube / überlege | Pensar **en** alguien: *denken an*.
+E | Ich ___, er kommt heute nicht. | glaube / überlege / denke an | Te parece: *glauben*.
+E | Lass mich kurz ___. | überlegen / glauben / halten | Tomarte un momento para decidir: *überlegen*.
+X | Ich denke {in=an} dich. | «Pensar en» es *denken **an***, con acusativo.
+T | Lo voy a pensar. (con «sich überlegen») | Ich überlege es mir. ~ Ich werde es mir überlegen. ~ Ich überlege mir das. ~ Das überlege ich mir. | *Es* y después *mir*.
+T | Estoy pensando si voy. (con «überlegen») | Ich überlege, ob ich gehe. ~ Ich überlege, ob ich hingehe. ~ Ich überlege, ob ich gehen soll. | Todavía dudás: *ob*, con el verbo al final.
+# 8
+E | Heute habe ich viel zu ___. | tun / machen / lassen | «Tener mucho que hacer» es *viel zu tun haben*.
+D | Sie hat noch keine Entscheidung getroffen. | *Getroffen* cierra: el participio de *treffen*.
+D | Das kommt nicht in Frage. | «De ninguna manera»: así suena, corto y entero.
