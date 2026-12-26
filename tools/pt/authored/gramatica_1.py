@@ -330,7 +330,7 @@ tr(29, 2, "Los vi salir del bar.",
    ["Vi eles saírem do bar.", "Eu vi eles saírem do bar.", "Vi eles sair do bar.",
     "Eu vi eles sair do bar.", "Eu os vi sair do bar.", "Os vi sair do bar.", "Vi-os sair do bar."],
    "Con *ver, ouvir, deixar, mandar*, el sujeto del infinitivo va en el medio. En el habla: *vi "
-   "eles saírem* (o *sair*); escrito: *eu os vi sair* (con pronombre átono, sin flexión).", T7)
+   "eles saírem* (o *sair*); escrito: *eu os vi sair* (con *os* adelante, y el verbo sin cambiar).", T7)
 tr(29, 2, "Dejame ver.",
    ["Deixa eu ver.", "Me deixa ver.", "Deixe-me ver.", "Deixa-me ver.", "Me deixe ver.",
     "Deixe eu ver."],

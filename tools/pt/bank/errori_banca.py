@@ -211,7 +211,7 @@ _RAW = [
     (3, "plural", "Os jardims do Palácio são lindos.", "jardims", "jardins",
      "-im hace -ins: jardim → jardins."),
     (4, "plural", "Os exercícios são fácils.", "fácils", "fáceis",
-     "-il átono hace -eis: fácil → fáceis, difícil → difíceis."),
+     "-il sin la fuerza hace -eis: fácil → fáceis, difícil → difíceis."),
     (4, "plural", "Ela tem olhos azuls.", "azuls", "azuis",
      "Azul hace azuis."),
     (11, "plural", "Comprei dois jornals no aeroporto.", "jornals", "jornais",
@@ -241,7 +241,7 @@ _RAW = [
     (3, "plural", "Os cãos da vizinha são bravos.", "cãos", "cães",
      "Cão hace cães."),
     (4, "plural", "Os túnels do Rio são longos.", "túnels", "túneis",
-     "-el átono hace -eis: túnel → túneis."),
+     "-el sin la fuerza hace -eis: túnel → túneis."),
 
     # ------------------------------------------------------------------
     # CONCORDANCIA
@@ -467,7 +467,7 @@ _RAW = [
     (35, "regencia", "Ótimo: a proposta vai de encontro aos nossos interesses.", "de encontro aos", "ao encontro dos",
      "Ir ao encontro de = coincidir con; ir de encontro a = chocar contra. Acá es lo primero."),
     (35, "regencia", "Simpatizo-me muito com ela.", "Simpatizo-me", "Simpatizo",
-     "Simpatizar com no es pronominal: simpatizo com ela."),
+     "Simpatizar com va sin me: simpatizo com ela."),
     (14, "espanol", "Me olvidei da reunião de ontem.", "Me olvidei", "Me esqueci",
      "«Olvidar» no existe en portugués: es *esquecer*. Me esqueci da reunião (en la norma, también *esqueci-me* o *esqueci a reunião*)."),
 
@@ -699,7 +699,7 @@ _RAW = [
     (33, "colocacao", "Já deram-lhe o prêmio.", "deram-lhe", "lhe deram",
      "Já atrae el pronombre: já lhe deram."),
     (43, "colocacao", "Prezado senhor, me dirijo a V. Sa. para solicitar informações.", "me dirijo", "dirijo-me",
-     "En una carta formal no se empieza la oración con pronombre átono: dirijo-me."),
+     "En una carta formal la oración no empieza con *me, te, se, lhe*: dirijo-me."),
     (33, "colocacao", "Me parece, senhor diretor, que os dados estão incompletos.", "Me parece", "Parece-me",
      "En la escritura formal no se empieza con pronombre: parece-me. (En el habla de Brasil, me parece es normal.)"),
 
@@ -771,9 +771,9 @@ _RAW = [
     (22, "ortografia", "A assembléia foi cancelada.", "assembléia", "assembleia",
      "Desde el Acuerdo: assembleia, sin tilde."),
     (4, "ortografia", "Foi um gesto heróico.", "heróico", "heroico",
-     "Desde el Acuerdo: heroico, sin tilde (diptongo oi en la llana)."),
+     "Desde el Acuerdo: heroico, sin tilde."),
     (5, "ortografia", "Pego o onibus na esquina.", "onibus", "ônibus",
-     "Ônibus es esdrújula: lleva circunflejo."),
+     "Ônibus lleva la fuerza atrás del todo, y por eso lleva circunflejo."),
     (3, "ortografia", "Meu pai é portugues.", "portugues", "português",
      "Português lleva circunflejo en la e."),
     (4, "ortografia", "O Brasil é um pais enorme.", "pais", "país",
@@ -781,7 +781,7 @@ _RAW = [
     (3, "ortografia", "Minha avo tem noventa anos.", "avo", "avó",
      "Avó (abuela, o abierta) / avô (abuelo, o cerrada)."),
     (4, "ortografia", "O medico é muito simpático.", "medico", "médico",
-     "Médico es esdrújula: lleva tilde."),
+     "Médico lleva la fuerza atrás del todo, y por eso lleva tilde."),
     (7, "ortografia", "Tenho tres irmãos.", "tres", "três",
      "Três lleva circunflejo."),
     (7, "ortografia", "Meu aniversário é no mes que vem.", "mes", "mês",

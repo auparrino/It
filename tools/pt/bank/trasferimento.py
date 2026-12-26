@@ -1607,5 +1607,5 @@ SPELLING = [
     ("ales", "ais", "-ales → -ais en plural: animais, jornais, normais."),
     ("eles", "éis", "-eles → -éis en plural: papéis, hotéis, pastéis."),
     ("oles", "óis", "-oles → -óis en plural: espanhóis, faróis, lençóis."),
-    ("iles", "eis", "-iles (átono) → -eis en plural: fáceis, difíceis, úteis."),
+    ("iles", "eis", "-iles, sin la fuerza, → -eis en plural: fáceis, difíceis, úteis."),
 ]

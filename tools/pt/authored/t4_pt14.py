@@ -131,7 +131,7 @@ def li(w, p, topic, said, options, answer, note, prompt=LS):
 def vo(w, p, said, word, answer, note):
     """¿Abierta o cerrada?  La o tónica de una palabra dentro de una frase."""
     return li(w, p, T_VO, said, [CE_, AB], answer, note,
-              prompt="Escuchá: ¿cómo suena la o tónica de «%s»?" % word)
+              prompt="Escuchá: ¿cómo suena la o de la sílaba fuerte de «%s»?" % word)
 
 
 def di(w, p, text, note, alt=None):
@@ -336,7 +336,7 @@ W = 17
 li(W, 0, T_LI, "Eles viajarão em julho.", ["Van a viajar en julio.", "Viajaron en julio."], "Van a viajar en julio.",
    "*Viajarão* (via-ja-RÃO): futuro, con la fuerza y la nasal al final. *Viajaram* (via-JA-ram): perfeito.")
 li(W, 0, T_LI, "Eles viajaram em julho.", ["Van a viajar en julio.", "Viajaron en julio."], "Viajaron en julio.",
-   "*Viajaram* lleva la fuerza en -JA- y termina en un -am nasal átono (via-JA-rãu): perfeito. El futuro es *viajarão*.")
+   "*Viajaram* lleva la fuerza en -JA- y termina en un -am sin la fuerza (via-JA-rãu): perfeito. El futuro es *viajarão*.")
 li(W, 2, T_LI, "Amanhã a temperatura máxima será de trinta e dois graus.",
    ["32 °C", "22 °C", "42 °C"], "32 °C",
    "*Trinta e dois*: los números compuestos llevan *e* entre decenas y unidades. 22 es *vinte e dois*; 42, *quarenta e dois*.",

@@ -39,7 +39,7 @@ FXF = "Texto formal. Encontrá el error: tocá la palabra que está mal y correg
 HB = "Elegí cómo se dice en el habla de Brasil."
 EF = "Elegí la forma de la escritura formal."
 SG = "Elegí el significado."
-LI = "Escuchá: ¿cómo suena la o tónica?"
+LI = "Escuchá: ¿cómo suena la o de la sílaba fuerte?"
 
 MT = "plural: ovo / ovos [ó]"
 CP = "plural de compuestos"
@@ -137,7 +137,7 @@ li(4, 0, MT, "os olhos verdes", [AB, CE_], AB,
    "*olho* [ô] → *olhos* [ó]: como *ovo*. Un hispanohablante la cierra siempre, y se nota.")
 li(4, 0, MT, "os bolos", [CE_, AB], CE_,
    "*bolo* no está en la lista: *bolos* sigue cerrada, igual que *gostos* y *almoços*.")
-ch(4, 0, MT, "¿En cuál la o tónica se abre en el plural?", ["ovo → ovos", "bolo → bolos", "gosto → gostos"],
+ch(4, 0, MT, "¿En cuál la o de la sílaba fuerte se abre en el plural?", ["ovo → ovos", "bolo → bolos", "gosto → gostos"],
    "ovo → ovos",
    "*ovo, olho, porto, corpo, jogo, povo, novo* abren la o en plural: *ovos* [ó]. *bolo* y *gosto* no: "
    "*bolos*, *gostos* [ô]. Es una lista corta: aprendela de memoria.")
@@ -149,7 +149,7 @@ li(7, 0, MT, "dois jogos", [AB, CE_], AB,
    "jogos*, *três jogos*.")
 li(13, 0, MT, "os portos do Brasil", [AB, CE_], AB,
    "*porto* [ô] → *portos* [ó]. Repaso de la semana 4: *ovos, olhos, corpos, portos* abren; *bolos*, no.")
-ch(13, 0, MT, "¿En cuál de estos plurales la o tónica es cerrada [ô]?",
+ch(13, 0, MT, "¿En cuál de estos plurales la o de la sílaba fuerte es cerrada [ô]?",
    ["os almoços", "os corpos", "os povos"], "os almoços",
    "*almoço → almoços* queda cerrada, como *bolos* y *gostos*. *corpos* y *povos* se abren [ó], como "
    "*ovos*.")
@@ -337,9 +337,9 @@ ch(39, None, IN, "Esse remédio se vende em ___ farmácia.", ["qualquer", "quais
 # Diminutivo de todos los días
 # ===========================================================================
 cl(12, 3, DM, "Vamos tomar um ___ (café, diminutivo)?", "cafezinho",
-   "*café* termina en vocal tónica: *-zinho*. *cafezinho*, nunca «cafecito».")
+   "*café* termina en vocal con la fuerza: *-zinho*. *cafezinho*, nunca «cafecito».")
 ch(12, 3, DM, "Só um ___, já volto!", ["minutinho", "minutinhos", "miudinho"], "minutinho",
-   "*minuto* termina en *-o* átona: se cambia por *-inho*, *minutinho*. «-ito» es español.")
+   "*minuto* termina en *-o* sin la fuerza: se cambia por *-inho*, *minutinho*. «-ito» es español.")
 fx(12, 3, DM, "Volto rapidito, tá?", "rapidito", "rapidinho", "espanol",
    "El diminutivo portugués es *-inho*: *rapidinho* (enseguida). «-ito» no existe.")
 cl(12, 3, DM, "Quero um ___ (pão, diminutivo) com manteiga.", "pãozinho",
@@ -350,7 +350,7 @@ tr(12, 3, DM, "Esperame un minutito.",
 cl(14, None, DM, "Moro ___ (perto, diminutivo) da praia.", "pertinho",
    "El diminutivo también va con adverbios: *pertinho* (cerquita), *cedinho*, *agorinha*.")
 ch(14, None, DM, "casa (chica) → ___", ["casinha", "casarão", "caseira"], "casinha",
-   "*casa* termina en *-a* átona: se cambia por *-inha*. *-zinha* es tras vocal tónica o nasal "
+   "*casa* termina en *-a* sin la fuerza: se cambia por *-inha*. *-zinha* es tras vocal con la fuerza o nasal "
    "(*cafezinho*, *pãozinho*).")
 tr(16, None, DM, "¿Me hacés un favorcito?",
    _x(["Me faz um favorzinho", "Você me faz um favorzinho", "Faz um favorzinho pra mim",

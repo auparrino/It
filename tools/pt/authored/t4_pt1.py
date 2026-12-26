@@ -97,11 +97,11 @@ def fx(w, part, cat, stem, bad, good, note, topic, good_alt=None):
 li(2, 0, "As mães estão aqui.", ["As mãos estão aqui."],
    "mães (madres) cierra hacia la i: «mãis»; mãos (manos) cierra hacia la u: «mãus».")
 li(3, 1, "Estou no Rio.", ["Estou em Rio."],
-   "La contracción no suena «nu», átona y corta. Con nombres que llevan artículo (o Rio) es obligatoria: estou no Rio.")
+   "La contracción no suena «nu», corta y sin fuerza. Con nombres que llevan artículo (o Rio) es obligatoria: estou no Rio.")
 li(4, 0, "O mel é muito bom.", ["O meu é muito bom."],
    "mel suena «méu», con é abierta, porque la -l final es u; meu tiene ê cerrada.")
 li(5, 0, "Vocês falam muito.", ["Você fala muito."],
-   "La -am final es nasal y suena «ãu»: falam ≈ «fálãu» (vocês, plural). Sin ese final nasal, fala es singular (você). Se escribe -am porque es átona; -ão es para la sílaba tónica (estação, pão).")
+   "La -am final es nasal y suena «ãu»: falam ≈ «fálãu» (vocês, plural). Sin ese final nasal, fala es singular (você). Se escribe -am porque ahí no cae la fuerza; -ão es para cuando cae (estação, pão).")
 li(6, 0, "Estou com pressa.", ["Estou com presa."],
    "ss es s sorda: pressa (prisa). Una s sola entre vocales suena z: presa (presa, garra).")
 li(7, 2, "São seis e meia.", ["São sete e meia.", "São três e meia."],

@@ -221,10 +221,10 @@ ch(W, 0, "___ → -éis", ["o hotel", "o bar", "o mês"], "o hotel",
    "-el → -éis, con tilde: papel → papéis, hotel → hotéis. *Bar* hace *bares* y *mês*, *meses*.",
    prompt="«Papel» hace «papéis». ¿Cuál hace lo mismo?")
 ch(W, 0, "___ → igual no plural", ["o ônibus", "o mês", "o país"], "o ônibus",
-   "Las palabras terminadas en -s átona no cambian: o ônibus, os ônibus; o lápis, os lápis. *Mês* y *país* cargan la voz al final y sí cambian: *meses*, *países*.",
+   "Las palabras terminadas en -s sin la fuerza no cambian: o ônibus, os ônibus; o lápis, os lápis. *Mês* y *país* cargan la voz al final y sí cambian: *meses*, *países*.",
    prompt="¿Cuál queda igual en plural?")
 ch(W, 0, "o mês → os ___", ["meses", "mês", "messes"], "meses",
-   "-s tónica → -es: mês → meses, país → países. El circunflejo se pierde en meses.")
+   "-s con la fuerza → -es: mês → meses, país → países. El circunflejo se pierde en meses.")
 ch(W, 1, "___ leite está frio.", ["O", "A", "Os"], "O",
    "Leite es masculino en portugués: o leite. El español «la leche» engaña.")
 ch(W, 1, "___ árvore é alta.", ["A", "O", "Um"], "A",
@@ -448,7 +448,7 @@ W = 4
 ch(W, 0, "As praias são ___.", ["lindas", "lindos", "linda"], "lindas",
    "El adjetivo concuerda en género y número: praias (fem. pl.) → lindas.")
 ch(W, 0, "Os exercícios são ___.", ["fáceis", "fácil", "facilmente"], "fáceis",
-   "-il átona → -eis: fácil → fáceis. «Fáciles» es español.")
+   "-il sin la fuerza → -eis: fácil → fáceis. «Fáciles» es español.")
 ch(W, 0, "Ela tem olhos ___.", ["azuis", "azul", "azulada"], "azuis",
    "-ul → -uis: azul → azuis.")
 ch(W, 0, "Eles são ___.", ["felizes", "feliz", "felizmente"], "felizes",
@@ -486,7 +486,7 @@ cz(W, 0, "Os carros são ___. (preto)", "pretos", "Carros (masc. pl.) → pretos
    prompt="Completá con la forma correcta del adjetivo.")
 cz(W, 0, "Tenho dois gatos ___. (amarelo)", "amarelos", "Gatos (masc. pl.) → amarelos.",
    prompt="Completá con la forma correcta del adjetivo.")
-cz(W, 0, "Os exercícios são ___. (difícil)", "difíceis", "-il átona → -eis: difícil → difíceis.",
+cz(W, 0, "Os exercícios são ___. (difícil)", "difíceis", "-il sin la fuerza → -eis: difícil → difíceis.",
    prompt="Completá con la forma correcta del adjetivo.")
 cz(W, 0, "Os turistas são ___. (legal)", "legais", "-al → -ais: legal → legais.",
    prompt="Completá con la forma correcta del adjetivo.")
@@ -534,7 +534,7 @@ gd(W, 1, [["vermelho", "vermelhos"], ["amarelo", "amarelos"], ["preto", "pretos"
 gd(W, 1, [["português", "portuguesa"], ["francês", "francesa"], ["inglês", "inglesa"]], "alemão → ___", "alemã", "alemana",
    "Los gentilicios en -ão hacen el femenino en -ã: alemão → alemã, cristão → cristã.")
 gd(W, 0, [["fácil", "fáceis"], ["difícil", "difíceis"], ["útil", "úteis"]], "gentil → ___", "gentis", "genteis",
-   "-il átona → -eis (fácil), pero -il tónica → -is: gentil → gentis, barril → barris.")
+   "-il sin la fuerza → -eis (fácil), pero -il con la fuerza → -is: gentil → gentis, barril → barris.")
 
 sc(W, 2, ["Ela é muito bonita.", "Eles são muito altos.", "Tenho muitos amigos.", "Tem muita gente aqui.", "Faz muito calor.", "Ela tem muitas amigas."],
    "¿Cuándo cambia «muito»?",

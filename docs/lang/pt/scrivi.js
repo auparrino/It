@@ -123,7 +123,7 @@
           use: [["se", 4, "4 construcciones con se (aluga-se, vendem-se, precisa-se de…)"]],
           model: "Aluga-se apartamento de dois quartos em Botafogo. Vendem-se bicicletas usadas na loja da esquina. Precisa-se de garçons para o quiosque do calçadão. Aceitam-se cartões e Pix. Aqui não se permite fumar." },
     33: { reg: "formal", t: "Apresente um escritor brasileiro num texto formal para o boletim da biblioteca, com pronomes presos ao verbo (fez-se, conta-nos, dir-se-ia).", min: 50,
-          use: [["encliticos", 4, "4 pronombres enclíticos o mesoclíticos"]],
+          use: [["encliticos", 4, "4 pronombres detrás o en medio del verbo (disse-me, dir-lhe-ei)"]],
           model: "Machado de Assis nasceu em 1839, no Morro do Livramento, no Rio de Janeiro. Filho de um pintor de paredes, fez-se escritor quase sozinho e tornou-se o maior romancista brasileiro. Em Dom Casmurro, de 1899, Bentinho conta-nos a sua versão da história e pede-nos que acreditemos nela. Dir-se-ia que o leitor é o verdadeiro juiz de Capitu." },
     34: { t: "Dê a sua opinião sobre uma questão social do Rio (a cidade partida, as favelas, as praias) num comentário para o site de um jornal: argumente e conecte as ideias.", min: 50,
           use: [["conectores", 5, "5 conectores distintos (porém, no entanto, aliás, portanto, já que…)"]],
@@ -168,7 +168,7 @@
           use: [["dicendi", 4, "4 verbos o expresiones para atribuir (defende, segundo, ressalta, ou seja…)"]],
           model: "Em Raízes do Brasil, de 1936, Sérgio Buarque de Holanda defende que o homem cordial é um traço da formação brasileira. Segundo o autor, cordial não quer dizer bondoso: vem de cor, coração, ou seja, de agir pelas emoções e não por regras impessoais. O historiador ressalta que essa cordialidade dificulta a separação entre o público e o privado. Para ele, a herança colonial explica boa parte desse comportamento." },
     49: { reg: "formal", t: "Um colega escreveu um comentário coloquial sobre Carolina Maria de Jesus e o seu diário. Reescreva-o no registro culto, para a revista da faculdade.", min: 60,
-          use: [["culto", 4, "4 marcas del registro culto (há, nós + verbo, pronombre enclítico, contudo…)"]],
+          use: [["culto", 4, "4 marcas del registro culto (há, nós + verbo, disse-me, contudo…)"]],
           model: "Há, na obra de Carolina Maria de Jesus, uma força que poucos livros possuem. Em Quarto de Despejo, publicado em 1960, a autora descreve-nos a fome na favela do Canindé, em São Paulo. Nós, leitores, reconhecemo-nos na sua voz, embora vivamos longe daquela realidade. Contudo, convém lembrar que o diário foi editado pelo jornalista Audálio Dantas. Ainda hoje, o livro é lido e discutido nas escolas." },
     50: { t: "Conte num e-mail a uma amiga uma pequena confusão com um amigo no Rio, usando expressões idiomáticas (pisar na bola, dar um jeito, fazer questão…).", min: 50,
           use: [["expressoes", 4, "4 expresiones idiomáticas"]],
@@ -1302,7 +1302,7 @@
         return s.charAt(0).toUpperCase() + s.slice(1);
       };
       if (formal && t.start && CLIT.test(w) && ni === i + 1 && (finite(n) || /(ou|ei|aram|eram|iram|ava|avam|ia|iam|am|em)$/.test(n)))
-        push(i, 2, "colocacao", "En la escritura formal no se empieza con un pronombre átono (me, te, se, lhe): " + it(atras28(n, w)) + ". En el habla de Brasil, " + it(w + " " + n) + " es lo normal.",
+        push(i, 2, "colocacao", "En la escritura formal no se empieza con *me, te, se, lhe*: " + it(atras28(n, w)) + ". En el habla de Brasil, " + it(w + " " + n) + " es lo normal.",
           false, { level: "close", good: atras28(n, w) });
       if (week >= 32 && t.start && w === "se" && ni === i + 1 && V(n).some(function (v) { return v.tense === "presente" && (v.p === 2 || v.p === 5); })) {
         var sent7 = [];
@@ -1322,7 +1322,7 @@
       if (formal && finite(w) && !PREPS.test(w) && !/^(como|segundo|conforme|entre|sobre|contra|era|foi|são|é)$/.test(w) && !/^(ser|estar|ficar|parecer|ir|vir)$/.test(lemmas(w)[0] || "") && ni === i + 1 && /^(ele|ela|eles|elas|você)$/.test(n) && !finite(n2) && !isInf(n2) &&
           (!n2 || PREPS.test(n2) || /^(ontem|hoje|amanhã|agora|ali|lá|aqui|sempre|também|depois|antes|ainda|já|muito|bem|mal|todo|toda|cedo|tarde)$/.test(n2) || (tk[ni + 1] && tk[ni + 1].p)) && !(pi >= 0 && /^(que|quem|onde|como|quando)$/.test(p))) {
         var clR = { ele: "o", ela: "a", eles: "os", elas: "as", "você": "o" }[n];
-        push(i, 2, "registro", REGNOTE(t.o + " " + n, clR + " " + w) + " En lo escrito el objeto va con el pronombre átono (" + it(clR) + ").", false, { level: "close", good: clR + " " + w });
+        push(i, 2, "registro", REGNOTE(t.o + " " + n, clR + " " + w) + " En lo escrito eso se dice con (" + it(clR) + ").", false, { level: "close", good: clR + " " + w });
       }
       if (w === "todo" && ni === i + 1 && finite(n) && !isNoun(n) && !guessGN(n)) push(i, 1, "lexico", "El pronombre invariable es " + it("tudo") + " (tudo está bem); *todo* acompaña a un sustantivo.");
       if (hasLem(w, /^pisar$/) && n === "a" && n2 === "bola") push(i, 3, "lexico", "La expresión es " + it("pisar na bola") + ".");
@@ -1535,12 +1535,12 @@
   // The error types of the clinic: the AI files each mistake under one of them.
   var AI_TYPES = {
     contraccion: "contracción obligatoria no hecha (em o → no, de ele → dele)", articulo: "artículo (forma, falta o sobra)",
-    genero: "género de un sustantivo (heterogenéricos: o leite, a viagem)", plural: "plural de un sustantivo (-ões, -ães, -ãos, -is, -ns)",
+    genero: "género de un sustantivo (o leite, a viagem)", plural: "plural de un sustantivo (-ões, -ães, -ãos, -is, -ns)",
     concordancia: "concordancia de adjetivos y determinantes", preposicion: "preposición", regencia: "verbo con su preposición (pensar em, assistir a, namorar)",
     muito: "muito / muy / mucho", gostar: "gostar de (calco de gustar)", a_personal: "«a» personal del castellano",
     perfeito_composto: "perfeito composto mal usado (tenho comido ≠ he comido)", subjuntivo: "subjuntivo presente o imperfecto",
     futuro_subj: "futuro do subjuntivo (quando eu for, se eu tiver)", inf_pessoal: "infinitivo pessoal (para eles saberem)",
-    pronome: "pronombre (mim/eu, lhe/o, comigo…)", colocacao: "lugar del pronombre átono", crase: "crase (à, às)",
+    pronome: "pronombre (mim/eu, lhe/o, comigo…)", colocacao: "lugar de me, te, se, lhe", crase: "crase (à, às)",
     ortografia: "ortografía", tilde: "tildes", espanol: "palabra o construcción del castellano", falso_amigo: "falso amigo",
     tempo: "tiempo verbal elegido", persona: "persona o número del verbo", participio: "participio (irregular, doble, concordancia)",
     verbo_irregular: "forma de verbo irregular", regularizacion: "irregular hecho regular (fazi, sabo, mais grande)",

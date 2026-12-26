@@ -26,6 +26,7 @@ DATA = os.path.join(ROOT, "docs", "lang", "pt", "data")
 sys.path.insert(0, os.path.join(ROOT, "tools", "pt"))
 
 import consignas  # noqa: E402
+from claves_semana import SEMANA  # noqa: E402
 from curriculo import SEASONS, SAI_FARE, WEEKS, TENSE_WEEK, REVIEW_WEEKS, season_of, known_tenses  # noqa: E402
 
 # La lección se lee en el teléfono: regla corta, después la tabla o los
@@ -309,10 +310,10 @@ def main():
             "season": season_of(w),
             "title": spec["title"],
             "level": spec["level"],
-            "focus": spec["focus"],
+            "focus": SEMANA[spec["w"]][0],
             "fare": SAI_FARE[w][0],
             "tema": SAI_FARE[w][1],
-            "keys": spec["keys"],
+            "keys": SEMANA[spec["w"]][1],
             "lesson": lesson,
             "boss": bool(spec.get("boss")),
             "refs": {"sections": []},

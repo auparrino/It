@@ -468,7 +468,7 @@ li(1, 1, "cérebro", ["CÉ-re-bro", "ce-RE-bro"], "CÉ-re-bro",
 fx(1, 1, T_HET, "Estou aquí.", "aquí", "aqui", "ortografia",
    "*aqui* no lleva tilde: las agudas en *-i* ya cargan el acento al final. «Aquí» es español.")
 fx(2, None, T_HET, "O Lucas está alí, perto da porta.", "alí", "ali", "ortografia",
-   "*ali*, sin tilde, como *aqui*: en portugués la *-i* final ya es tónica.")
+   "*ali*, sin tilde, como *aqui*: en portugués la fuerza ya cae en la *-i* final.")
 fx(2, None, T_HET, "A Ana é do Perú.", "Perú", "Peru", "ortografia",
    "*Peru*, sin tilde: las agudas en *-u* no la llevan (*caju*, *Itu*). «Perú» es la grafía española.")
 ch(2, None, T_HET, "A ___ está na rua.", ["polícia", "policía", "polícias"], "polícia",

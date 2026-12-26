@@ -504,7 +504,7 @@ fx(1, "É importante que vocês chegarem cedo.", "chegarem", "cheguem",
 
 _L29 = [["falar", "para eles falarem"], ["comer", "para eles comerem"], ["abrir", "para eles abrirem"]]
 gd(0, _L29, "sair → para eles ___", "saírem", "sairem",
-   "La terminación es la misma, pero sair necesita tilde: saírem (la i es tónica y no forma diptongo).")
+   "La terminación es la misma, pero sair necesita tilde: saírem (la fuerza va en la i, que queda en su propia sílaba).")
 gd(0, _L29, "pôr → para eles ___", "porem", "pôrem",
    "La tilde de pôr solo distingue el infinitivo de la preposición «por»; en porem ya no hace falta.")
 gd(0, _L29, "ter → para eles ___", "terem", "tiverem",
@@ -944,7 +944,7 @@ fx(1, "Eles roubaram minha carteira no metrô, mas não vi quem foi.", "Eles rou
    "Si no sabés quién fue, sujeto indeterminado sin pronombre: roubaram. «Eles» señala a alguien concreto.")
 fx(0, "Se aluga quarto para estudantes.", "Se aluga", "Aluga-se",
    "Aluga-se quarto para estudantes.", "colocacao",
-   "En la norma escrita, la oración no empieza con pronombre átono: aluga-se.")["prompt"] = "Texto formal. " + FX
+   "En la norma escrita, la oración no empieza con *me, te, se, lhe*: aluga-se.")["prompt"] = "Texto formal. " + FX
 
 _L32 = [["aluga-se casa", "alugam-se casas"], ["vende-se carro", "vendem-se carros"],
         ["conserta-se relógio", "consertam-se relógios"]]
@@ -999,7 +999,7 @@ wk(33, "B2", "colocação pronominal")
 
 _FO = "Elegí la forma de la escritura formal."
 ch(0, "«Me dijo la verdad.» → ___ a verdade.", ["Disse-me", "Me disse", "Disse-lhe"], "Disse-me",
-   "En la escritura formal, la oración no empieza con pronombre átono: disse-me. *Disse-lhe* sería "
+   "En la escritura formal, la oración no empieza con *me, te, se, lhe*: disse-me. *Disse-lhe* sería "
    "«le dijo» (a él, a ella, a usted).", prompt=_FO)
 ch(0, "Ele ___ nada.", ["não me disse", "não disse-me", "me não disse"], "não me disse",
    "La negación atrae el pronombre: não me disse (próclise obligatoria).", prompt=_FO)
@@ -1095,7 +1095,7 @@ trv(2, "(Habla) Dame un minuto.",
 
 fx(0, "Me disseram que o museu fecha às cinco.", "Me disseram", "Disseram-me",
    "Disseram-me que o museu fecha às cinco.", "colocacao",
-   "En la escritura formal no se empieza la oración con pronombre átono: disseram-me.")["prompt"] = \
+   "En la escritura formal la oración no empieza con *me, te, se, lhe*: disseram-me.")["prompt"] = \
     "Texto formal. Encontrá el error: tocá la palabra que está mal y corregila."
 fx(0, "Ele nunca disse-me a verdade.", "nunca disse-me", "nunca me disse",
    "Ele nunca me disse a verdade.", "colocacao",

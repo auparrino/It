@@ -225,7 +225,7 @@
         ["¿Hasta cuándo le van a contestar?", ["en dos semanas", "hasta el viernes", "hasta el lunes", "esa misma tarde"], "hasta el viernes"],
         ["¿Qué le llama la atención de la señora del ferry?", ["que no lo salude al sentarse", "que hable tan formal", "que sepa hablar español", "que hable como Bia"], "que hable tan formal"]
       ],
-      hunt: { label: "Tocá los pronombres átonos, sueltos o pegados al verbo (el de «eu o vi» no cuenta)", targets: ["me", "te", "se", "contatá-lo", "conhecê-la"] } },
+      hunt: { label: "Tocá *me, te, se, lhe, o, a*, sueltos o pegados al verbo (el de «eu o vi» no cuenta)", targets: ["me", "te", "se", "contatá-lo", "conhecê-la"] } },
 
     { id: "ep7", week: 18, n: 7, level: "B1", emoji: "✉️", title: "A proposta",
       grammar: "futuro do pretérito (condicional)",
@@ -1424,7 +1424,7 @@
         ["¿Dónde se encuentran el sábado?", ["en la puerta de la casa de Bia", "en la casa de Martín", "en la casa de Carol", "en la puerta del subte"], "en la puerta del subte"],
         ["¿Qué dice la gramática sobre la escritura formal de Brasil?", ["que «me» va siempre primero", "que «me» no se usa nunca", "que «me» no va al principio", "que «me» suena a Portugal"], "que «me» no va al principio"]
       ],
-      hunt: { label: "Tocá todos los pronombres átonos, también los de Portugal", targets: ["me", "te", "se", "liga-me", "espero-te"] } },
+      hunt: { label: "Tocá todos los *me, te, se*, también los de Portugal", targets: ["me", "te", "se", "liga-me", "espero-te"] } },
 
     { id: "fl-tenhofeito", week: 21, series: "flood", n: 7, level: "B1", emoji: "🌧️",
       title: "Tem chovido muito", grammar: "pretérito perfeito composto",
@@ -1458,7 +1458,7 @@
         ["¿Qué viene vendiendo seu Almir?", ["más chopp que caldo verde", "caldo verde y paraguas", "lo mismo que siempre", "más caldo verde que chopp"], "más caldo verde que chopp"],
         ["¿Cómo se traduce casi siempre «he estudiado»?", ["estudei", "tenho estudado", "estudava", "tinha estudado"], "estudei"]
       ],
-      hunt: { label: "Tocá los auxiliares (tenho, tem, têm) y sus participios", targets: ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"], neutral: ["atrasado"] } },
+      hunt: { label: "Tocá *tenho, tem, têm* y la palabra que va con cada uno (feito, ido…)", targets: ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"], neutral: ["atrasado"] } },
 
     { id: "fl-futsubj", week: 27, series: "flood", n: 8, level: "B1", emoji: "🎆",
       title: "Réveillon em Copacabana", grammar: "futuro do subjuntivo",

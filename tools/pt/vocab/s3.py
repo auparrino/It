@@ -38,7 +38,7 @@ VOCAB = {
     ["cogitar", "considerar, pensar en (una posibilidad)", "Nunca cogitei morar fora do Rio.", "Más usado que en español: *nem cogitar* = ni pensarlo. Va sin preposición: *cogitar uma mudança*."],
     ["pra valer", "en serio, de verdad (coloquial)", "Se eu decidisse pra valer, mudaria amanhã.", "Coloquial; *pra* = *para*. Va después del verbo o el sustantivo: *decidir pra valer*, *um namoro pra valer*."],
     ["ousar", "atreverse, osar", "Quem ousaria dizer isso ao presidente?", "Con infinitivo directo: *ousar dizer*. *Ousado* = atrevido; *a ousadia* = el atrevimiento."],
-    ["a chácara", "la quinta, la chacra", "Se fosse rico, compraria uma chácara na serra.", "Esdrújula con tilde, del quechua, como «chacra». Suele ser más chica que un *sítio*."],
+    ["a chácara", "la quinta, la chacra", "Se fosse rico, compraria uma chácara na serra.", "Se dice *CHÁ-ca-ra*. Viene del quechua, como «chacra». Suele ser más chica que un *sítio*."],
     ["o intercâmbio", "la estadía de estudio en el exterior", "Queria que você fizesse um intercâmbio em Lisboa.", "*Fazer (um) intercâmbio* = estudiar o vivir un tiempo afuera. El que lo hace: *intercambista*."],
     ["apostar", "apostar", "Aposto que ele não vem.", "*Aposto que* + indicativo = apuesto a que, sin *a*. *Apostar em alguém* = confiar en alguien."],
     ["prestes a", "a punto de", "Estava prestes a desistir quando recebi a notícia.", "*Estar prestes a* + infinitivo = estar a punto de. Algo formal; en el habla también *a ponto de*."],
@@ -63,7 +63,7 @@ VOCAB = {
 ],
 
 30: [  # Arrepentimientos, historia personal
-    ["o arrependimento", "el arrepentimiento", "Meu único arrependimento é não ter aprendido a nadar.", "De *arrepender-se de*: pronominal y con *de*: *me arrependo de não ter ido*."],
+    ["o arrependimento", "el arrepentimiento", "Meu único arrependimento é não ter aprendido a nadar.", "De *arrepender-se de*: va con *me* y con *de*: *me arrependo de não ter ido*."],
     ["vacilar", "mandarse una macana; fallarle a alguien (coloquial)", "Vacilei: se tivesse ligado, ela não teria ficado chateada.", "Coloquial: *vacilei* = la embarré. *Vacilão* = el que siempre falla. También dudar, como en español."],
     ["a lembrança", "el recuerdo; también «el souvenir»", "Tenho ótimas lembranças da casa da minha avó em Petrópolis.", "De *lembrar*. *Mande lembranças a todos* = mandá saludos a todos. También el souvenir."],
     ["a mágoa", "el resentimiento, la herida", "Não guardo mágoa de ninguém.", "*Guardar mágoa de alguém* = guardarle rencor. Verbo *magoar* = herir emocionalmente: *você me magoou*."],

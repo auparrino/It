@@ -59,7 +59,7 @@ VOCAB = {
     ["desperdiçar", "desperdiciar", "Minha avó tinha o costume de quem aprendeu a não desperdiçar nada, nem papel.", "Con *ç*. Sustantivo: *o desperdício*. En el habla también *jogar fora*."],
     ["o enterro", "el entierro", "Ela só voltou à Paraíba quarenta anos depois, para o enterro de uma irmã.", "*Ir ao enterro*; el velorio es *o velório*. Verbo: *enterrar*."],
     ["a ferrovia", "el ferrocarril, la vía férrea", "Seu Aurélio tinha quinze anos quando foi trabalhar na ferrovia.", "La red o la vía; el tren es *o trem*. Adjetivo: *ferroviário* (*estação ferroviária*), que también es el empleado."],
-    ["calar", "callar", "A memória de uma família é feita tanto do que se conta quanto do que se cala.", "Transitivo o pronominal: *calar um segredo*, *calar-se*. Refrán: *quem cala consente*. *Cala a boca!* es brusco."],
+    ["calar", "callar", "A memória de uma família é feita tanto do que se conta quanto do que se cala.", "Con o sin *se*: *calar um segredo*, *calar-se*. Refrán: *quem cala consente*. *Cala a boca!* es brusco."],
     ["o guarda-roupa", "el ropero", "Eu nunca tinha reparado naquela caixa, escondida no alto do guarda-roupa.", "Compuesto verbo + sustantivo, como *guarda-chuva* y *guarda-sol*. Plural: *os guarda-roupas*. *Reparar em* = fijarse en."],
     ["o sertão", "el sertón, el interior semiárido del Nordeste", "As cartas eram de um rapaz de uma cidadezinha do sertão da Paraíba.", "*Sertanejo* = el que vive en el sertón (y la música *sertaneja*, del interior del Sudeste). Clave para leer a Graciliano Ramos y Guimarães Rosa."],
     ["o roçado", "la chacrita, el sembrado", "Ele falava da seca, da mãe doente, de um roçado que não tinha dado nada naquele ano.", "Parcela sembrada para comer, típica del Nordeste. *Dar* = rendir: *o roçado não deu nada*."],
@@ -101,7 +101,7 @@ VOCAB = {
 ],
 33: [
     ["o cartório", "la escribanía, el registro (civil, de la propiedad)", "Numa tarde de março, entrou no cartório um velho com uma caixa de madeira.", "Oficina donde se certifican firmas, documentos y actos: *reconhecer firma no cartório*. El escribano es *o tabelião*."],
-    ["deparar-se com", "toparse con, encontrarse con", "Em vinte anos de ofício, o tabelião nunca se deparou com uma cláusula assim.", "Pronominal y con *com*: *deparar-se com um problema*. Escrito y formal; en el habla, *dar de cara com*."],
+    ["deparar-se com", "toparse con, encontrarse con", "Em vinte anos de ofício, o tabelião nunca se deparou com uma cláusula assim.", "Lleva *me, se* y *com*: *deparar-se com um problema*. Escrito y formal; en el habla, *dar de cara com*."],
     ["pregar uma peça", "hacer una broma, jugar una mala pasada", "O engenheiro saiu convencido de que o velho lhe pregou uma peça.", "*Pregar uma peça em alguém* o *pregar-lhe uma peça*. *A peça* también es pieza (de un reloj, de teatro)."],
     ["as entrelinhas", "las entrelíneas", "Quem lê o testamento com atenção descobre muita coisa nas entrelinhas.", "Casi siempre en plural: *ler nas entrelinhas* = leer entre líneas, captar lo implícito."],
     ["com vagar", "despacio, sin apuro", "O velho abriu a caixa com vagar sobre a mesa do tabelião.", "Literario: *com vagar* = con calma. Adjetivo: *vagaroso* = lento. En el habla: *devagar*."],
@@ -278,7 +278,7 @@ VOCAB = {
     ["saltar aos olhos", "saltar a la vista", "Na pronúncia, a diferença entre Lisboa e São Paulo salta aos olhos.", "Ser evidente. El texto juega con *salta aos ouvidos* porque se trata de pronunciación."],
     ["a quitanda", "la verdulería del barrio", "Palavras do cotidiano brasileiro, como caçula, cafuné e quitanda, têm origem africana.", "Almacén chico de frutas y verduras. *Caçula* = el hijo menor; *cafuné* = caricia en la cabeza."],
     ["a turma", "el grupo, la clase, los compañeros", "Metade da turma diz bué também, de brincadeira.", "División de un curso y grupo de amigos: *a minha turma*. *Galera* es más informal."],
-    ["engolir", "tragar", "O português europeu tende a engolir as vogais átonas.", "*Engolir* comida y palabras; *engolir sapo* = tragarse un sapo. *Eu engulo*."],
+    ["engolir", "tragar", "O português europeu tende a engolir as vogais sem acento.", "*Engolir* comida y palabras; *engolir sapo* = tragarse un sapo. *Eu engulo*."],
 ],
 47: [
     ["descambar", "degenerar, derivar (en algo peor)", "O debate sobre a tarifa zero rapidamente descambou para a caricatura.", "*Descambar para* o *em*: siempre hacia algo negativo. *A discussão descambou em briga*."],
@@ -337,7 +337,7 @@ VOCAB = {
     ["ficar de molho", "quedarse quieto, hacer reposo", "Agora eu vou ficar de molho uns dias.", "*De molho* = en remojo: *deixar o feijão de molho*. Figurado: reposo."],
 ],
 51: [
-    ["esvaziar-se", "vaciarse", "O centro, que durante décadas foi o coração das cidades, esvaziou-se.", "De *vazio*. Transitivo: *esvaziar a sala*; pronominal: *a cidade se esvazia no feriado*."],
+    ["esvaziar-se", "vaciarse", "O centro, que durante décadas foi o coração das cidades, esvaziou-se.", "De *vazio*. *Esvaziar a sala*, vaciarla; con *se*, vaciarse sola: *a cidade se esvazia no feriado*."],
     ["aquém de", "por debajo de, sin llegar a", "Um técnico admite que os primeiros resultados ficaram aquém do esperado.", "*Ficar aquém do esperado* = no estar a la altura. Contrario: *além de* = más allá de."],
     ["o cortiço", "el conventillo", "No centro vivem trabalhadores informais e famílias em cortiços.", "Casa antigua dividida en piezas, como el conventillo porteño. Clásico: *O Cortiço*, de Aluísio Azevedo."],
     ["a incorporadora", "la desarrolladora inmobiliaria", "Os críticos temem que as grandes incorporadoras lucrem com apartamentos pequenos e caros.", "Empresa que promueve y vende edificios nuevos. Distinta de *a construtora*, que los construye."],

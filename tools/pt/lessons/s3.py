@@ -411,7 +411,7 @@ LESSONS = {
    "rows": [["sujeto propio, dicho o sobreentendido", "sí (obligatorio)", "é bom vocês chegarem; é hora de irmos"],
     ["preposición + mismo sujeto", "opcional", "saímos para almoçar / almoçarmos"],
     ["querer, poder, dever, ir, precisar + mismo sujeto", "no (prohibido)", "podem sair; precisamos sair"],
-    ["deixar, mandar, ver, ouvir + sujeto + infinitivo", "opcional; con pronombre átono, no", "vi eles saírem / sair; vi-os sair; deixa eu ver"]]},
+    ["deixar, mandar, ver, ouvir + sujeto + infinitivo", "opcional; con *me, te, os* adelante, no", "vi eles saírem / sair; vi-os sair; deixa eu ver"]]},
   "ex": [["Nós *queremos morar* em Floripa.", "Queremos vivir en Floripa."],
    ["Eles *podem sair* agora.", "Pueden salir ahora."],
    ["*Vamos estudar* para o vestibular.", "Vamos a estudiar para el examen de ingreso."],
@@ -842,7 +842,7 @@ LESSONS = {
 
  {"h": "Sotaque da semana: Lisboa",
   "q": [{"prompt": "¿Cómo se dice «estou lendo» en Portugal?", "answer": "estou a ler", "options": ["estou a ler", "estou ler", "estou de ler"], "why": "Donde Brasil usa el gerundio, Portugal usa *estar a* + infinitivo: *estou a ler*."}],
-  "r": "En Portugal las vocales átonas casi desaparecen (*telefone* ≈ «tlfón»), se usa *tu* con su verbo y *estar a* + infinitivo en lugar del gerundio.",
+  "r": "En Portugal las vocales sin acento casi desaparecen (*telefone* ≈ «tlfón»), se usa *tu* con su verbo y *estar a* + infinitivo en lugar del gerundio.",
   "ex": [["*Estou a ler* o jornal.", "Estoy leyendo el diario. (Brasil: estou lendo)"], ["*Tu queres* um café?", "¿Querés un café?"], ["Apanhei o *autocarro* para o centro.", "Tomé el colectivo al centro. (Brasil: peguei o ônibus)"]],
   "tip": "La lengua es la misma; cambian los sonidos y algunas palabras. El cierre, con Portugal y África, en la semana 46."},
 

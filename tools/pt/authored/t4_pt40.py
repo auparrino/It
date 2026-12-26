@@ -267,7 +267,7 @@ vo(W, 0, "Todo dia eu acordo às seis da manhã.", "acordo",
    OA, "*Eu acordo* (verbo) lleva ó abierta, como *eu jogo*, *eu olho*. El sustantivo *o acordo* "
    "(el acuerdo) es cerrado: [ô].")
 vo(W, 1, "Ele olha o mar pela janela.", "olha",
-   OA, "*Olhar* abre la o tónica en el presente: *eu olho*, *ele olha* [ó]. El sustantivo *o olho* "
+   OA, "*Olhar* abre la o de la sílaba fuerte en el presente: *eu olho*, *ele olha* [ó]. El sustantivo *o olho* "
    "es cerrado [ô], y su plural, *os olhos*, se abre otra vez [ó].")
 di(W, 2, "Quando cheguei ao cais, o navio já partira.",
    "*Partira* = *tinha partido* (había partido). *Cais* es el muelle; se escribe igual en singular y "
@@ -490,7 +490,7 @@ ch(W, 2, T_AC, "Qual é a pronúncia da norma culta de «ruim»?",
    "La norma pide *ru-ÍM*, aguda y en dos sílabas. «RÚ-im» es lo más común en la charla, en todo "
    "Brasil: no suena mal, pero en una situación formal conviene la otra.", prompt=LR)
 di(W, 2, "A academia fica perto da delegacia de polícia.",
-   "Dos heterotónicos: a-ca-de-MI-a (el gimnasio; en castellano, a-ca-DE-mia) y po-LÍ-cia (en "
+   "Dos que cambian de sílaba fuerte: a-ca-de-MI-a (el gimnasio; en castellano, a-ca-DE-mia) y po-LÍ-cia (en "
    "castellano, po-li-CÍ-a). Y *de-le-ga-CI-a*, la comisaría, también con el acento en la *i*.")
 tr(W, 0, T_CO, "Me dio vergüenza pedirle plata.",
    _x(["Fiquei sem graça de", "Fiquei com vergonha de", "Eu fiquei sem graça de",
@@ -514,10 +514,10 @@ cl(W, 0, T_LE, "A proposta pareceu ___ (rara, extraña) a muitos leitores.", "es
 # ===========================================================================
 W = 46
 ty(W, 1, T_PE, "Em Lisboa, você ouve algo como «tlfón». → ___", "telefone",
-   "El portugués europeo se come las *e* átonas: *te-le-fo-ne* queda en «tlfón». Si reponés las "
+   "El portugués europeo se come las *e* sin fuerza: *te-le-fo-ne* queda en «tlfón». Si reponés las "
    "vocales que se cayeron, aparece la palabra conocida.")
 ty(W, 1, T_PE, "Em Lisboa, você ouve algo como «pquenu». → ___", "pequeno",
-   "La *e* átona de *pequeno* casi desaparece en Portugal: «p'quenu». En Brasil se oye entera: "
+   "La primera *e* de *pequeno* casi desaparece en Portugal: «p'quenu». En Brasil se oye entera: "
    "pe-QUE-nu.")
 ty(W, 1, T_PE, "Em Lisboa, você ouve algo como «mnina». → ___", "menina",
    "*Menina*, con la primera *e* tragada: «m'nina». En Portugal es la chica; en Brasil, también.")

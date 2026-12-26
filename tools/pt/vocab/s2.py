@@ -155,7 +155,7 @@ VOCAB = {
     ["sumir", "desaparecer", "Você sumiu! Por onde tem andado?", "*Você sumiu!* = ¡no te vi más! Irregular en la vocal: *eu sumo*, *ele some*."],
     ["emagrecer", "adelgazar", "Ela tem corrido todo dia e emagreceu cinco quilos.", "De *magro*; opuesto: *engordar*. Sin *de*: *emagreceu cinco quilos*. Ojo a la grafía: *eu emagreço*."],
     ["engravidar", "quedar embarazada", "A Carla engravidou e vai ter gêmeos.", "De *grávida*. Sin *se*: *ela engravidou*. Falso amigo: *embaraçada* es avergonzada."],
-    ["aposentar-se", "jubilarse", "Meu pai se aposentou no ano passado e agora pesca todo dia.", "Pronominal: *ele se aposentou*. El jubilado es *aposentado*; la jubilación, *a aposentadoria*."],
+    ["aposentar-se", "jubilarse", "Meu pai se aposentou no ano passado e agora pesca todo dia.", "*ele se aposentou*. El jubilado es *aposentado*; la jubilación, *a aposentadoria*."],
     ["casamento", "casamiento, boda", "O casamento da Bia tem sido o assunto da família.", "Boda y matrimonio. *Casar com* alguien, con o sin *se*: *eles (se) casaram*."],
     ["careca", "pelado, calvo", "O Rafa ficou careca: raspou a cabeça.", "Adjetivo y sustantivo, igual en género: *ficou careca*, *um careca*. Ojo: *pelado* es desnudo."],
     ["caçula", "el hermano menor, el más chico", "O caçula da família entrou na faculdade.", "El hijo o hermano menor, igual en género: *o caçula*, *a caçula*. Viene del quimbundo, lengua de Angola."],

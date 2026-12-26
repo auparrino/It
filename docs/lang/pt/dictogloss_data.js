@@ -261,7 +261,7 @@
         "Paço Imperial": "el Palacio Imperial (paço = palacio real)",
         "Assim que terminarmos": "en cuanto terminemos",
         "acervo": "la colección, el fondo de la biblioteca",
-        "lembrem-se": "acuérdense (pronombre después del verbo: colocación pronominal, se ve en la semana 33)" } },
+        "lembrem-se": "acuérdense (el *se* va detrás: se ve en la semana 33)" } },
 
     { week: 28, level: "B2", title: "O rei que não voltou",
       es: "El sebastianismo: el rey Sebastián desaparece en Alcazarquivir (1578), Portugal pierde la independencia y nace la espera de su regreso, que llega hasta Pessoa y Canudos.",
@@ -313,7 +313,7 @@
         "em torno desses ciclos": "alrededor de esos ciclos" } },
 
     { week: 33, level: "B2", title: "O Imperador da língua",
-      es: "El padre Antônio Vieira, jesuita y predicador entre Lisboa, Bahía y Maranhão, contado en registro formal con pronombres enclíticos.",
+      es: "El padre Antônio Vieira, jesuita y predicador entre Lisboa, Bahía y Maranhão, contado en registro formal, con el pronombre detrás del verbo.",
       text: "O padre Antônio Vieira nasceu em Lisboa em mil seiscentos e oito e mudou-se ainda menino para a Bahia. Tornou-se jesuíta e, mais tarde, um dos maiores oradores da língua. No Sermão de Santo Antônio aos Peixes, pregado no Maranhão, dirigiu-se aos peixes para criticar os colonos. Defendeu os indígenas contra a escravização, o que lhe custou inimigos poderosos; não se opôs, contudo, à escravidão dos africanos. Fernando Pessoa chamou-lhe Imperador da língua portuguesa.",
       chunks: ["mudou-se ainda menino", "tornou-se jesuíta", "dirigiu-se aos peixes", "o que lhe custou", "não se opôs", "chamou-lhe"],
       keywords: ["Antônio Vieira", "Lisboa", "Bahia", "jesuíta", "sermão", "Maranhão", "indígenas", "Pessoa"],

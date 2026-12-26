@@ -1347,7 +1347,7 @@ WORDS = [
     ("elas", "ellas", "pronome", "A1", ""),
     ("o senhor", "usted (a un hombre)", "pronome", "A1", "Tratamiento respetuoso: o senhor quer um café?"),
     ("a senhora", "usted (a una mujer)", "pronome", "A1", ""),
-    ("me", "me", "pronome", "A1", "En el habla, próclisis: me dá um café (norma: dê-me)."),
+    ("me", "me", "pronome", "A1", "Al hablar va adelante: me dá um café (al escribir, dê-me)."),
     ("te", "te", "pronome", "A2", "En Brasil te se usa también con você: te amo."),
     ("se", "se", "pronome", "A2", "También conjunción: se = si (condicional)."),
     ("lhe", "le", "pronome", "B1", "Formal; en el habla, para ele / para você."),

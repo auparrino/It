@@ -32,7 +32,7 @@ VOCAB = {
     ["gaveta", "cajón", "A gaveta está aberta.", "Femenino: *a gaveta*; algo está *na gaveta* (em + a). Ojo: el ataúd es *caixão*, no «cajón»."],
     ["prateleira", "estante, repisa", "A prateleira é nova.", "Viene de *prato* (plato). Algo se pone *na prateleira* (em + a); la librería de pared es *a estante*."],
     ["copo", "vaso (para tomar); «copa» es taça", "Tem um copo de água?", "Masculino: *o copo*, el vaso para tomar; la copa de vino es *a taça*. Se pide *um copo de água*, con *de*."],
-    ["xícara", "taza", "Tem uma xícara de café?", "Esdrújula con tilde: *xí-ca-ra*, con la *x* inicial como «sh». Recipiente + *de* + contenido: *uma xícara de café*."],
+    ["xícara", "taza", "Tem uma xícara de café?", "Se dice *xí-ca-ra*, con la *x* inicial como «sh». Recipiente + *de* + contenido: *uma xícara de café*."],
     ["garrafa", "botella", "São duas garrafas de água.", "Es la botella (de agua, de vino…). Ojo: la garrafa de gas argentina es *botijão*. *Uma garrafa de vinho*; el termo es *garrafa térmica*."],
     ["tomada", "enchufe", "Tem uma tomada aqui?", "Es el participio de *tomar* usado como sustantivo: el enchufe de la pared. La ficha del aparato es *o plugue*."],
 ],

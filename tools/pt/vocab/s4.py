@@ -79,7 +79,7 @@ VOCAB = {
     ["a segunda via", "el duplicado", "Perdi o diploma e pedi a segunda via.", "*Tirar a segunda via* = sacar un duplicado (documento, factura). *Via* = copia."],
     ["o atestado", "el certificado (médico, de conducta)", "Segue em anexo o atestado médico.", "*Atestado médico* = certificado médico. Verbo: *atestar* = certificar."],
     ["o remetente", "el remitente", "O e-mail voltou: o remetente estava errado.", "*Remetente* = quien envía; *destinatário* = quien recibe. De *remeter* = enviar."],
-    ["rubricar", "firmar con iniciales cada página", "Rubrique todas as páginas do contrato, por favor.", "De *rubrica*, llana: *ru-BRI-ca*. Se rubrican las páginas y se firma (*assina*) la última."],
+    ["rubricar", "firmar con iniciales cada página", "Rubrique todas as páginas do contrato, por favor.", "De *rubrica*, que se dice *ru-BRI-ca*. Se rubrican las páginas y se firma (*assina*) la última."],
 ],
 
 44: [  # Formación de palabras, diminutivos
