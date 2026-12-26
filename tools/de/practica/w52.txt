@@ -1,0 +1,41 @@
+# 0
+E | Trotz ___ Wetters gingen wir spazieren. | des schlechten / dem schlechtem / das schlechte | *Trotz* + genitivo: *des*, y el adjetivo en *-en*.
+E | Ich habe mit einem neuen ___ gesprochen. | Kollegen / Kollege / Kolleges | *Der Kollege* suma *-n* siempre que no es el que hace.
+E | Ohne einen guten ___ sagt er nicht ab. | Grund / Grundes / Gründe | *Ohne* + acusativo: *einen guten Grund*.
+X | Er wohnt seit {letztes=letztem} Jahr hier. | *Seit* + dativo, y sin artículo la *-m* va en el adjetivo.
+X | Kennst du den Namen des {Student=Studenten}? | *Der Student* lleva *-en* también en genitivo.
+H | Wir fahren trotz ___ Regens. | des | *Der Regen* → *des Regens*.
+# 1
+Q | Pasalo a lo que dijo otro, como en un diario. | Der Minister sagt: «Ich habe nichts gewusst.» | Der Minister sagt, er habe nichts gewusst. ~ Der Minister sagte, er habe nichts gewusst. | *Ich* pasa a *er*, y *habe* deja claro que lo dice él.
+Q | Imaginá lo contrario: empezá con «Wenn». | Ich habe das nicht gewusst. Ich bin gekommen. | Wenn ich das gewusst hätte, wäre ich nicht gekommen. | *Gewusst hätte*, coma, *wäre … gekommen*. Todo se da vuelta.
+Q | Decí qué tendría que haber hecho, con «sollen». | Er hat uns nicht informiert. | Er hätte uns informieren sollen. | *Hätte*, y al final *informieren sollen*.
+E | Sie sagten, sie ___ keine Zeit. (en un diario) | hätten / haben / seien | *Haben* no se distinguiría del presente: *hätten*.
+# 2
+Q | Decilo con «sich lassen». | Man kann die Frage nicht beantworten. | Die Frage lässt sich nicht beantworten. | *Lässt sich* + infinitivo.
+Q | Decilo con «ist … zu». | Man muss den Antrag bis Juni einreichen. | Der Antrag ist bis Juni einzureichen. | *Den Antrag* → *der Antrag*, y el *zu* se mete en *einzureichen*.
+Q | Pasalo a la voz pasiva. | Man muss das Problem sofort lösen. | Das Problem muss sofort gelöst werden. | *Muss* segundo y *gelöst werden* al final.
+E | Die Ergebnisse sind noch nicht veröffentlicht ___. | worden / geworden / werden | Hay otro participio antes: *worden*.
+# 3
+Q | Uní con «obwohl», empezando por «Obwohl». | Es regnete. Wir gingen spazieren. | Obwohl es regnete, gingen wir spazieren. | *Regnete, gingen*: verbo, coma, verbo.
+Q | Uní con «trotzdem». | Es regnete. Wir gingen spazieren. | Es regnete, trotzdem gingen wir spazieren. ~ Es regnete. Trotzdem gingen wir spazieren. | *Trotzdem* ocupa el primer lugar y el verbo le sigue.
+E | Ich komme nicht, ___ ich bin krank. | denn / weil / deshalb | *Bin* está en su lugar de siempre: *denn*.
+E | Ich komme nicht, ___ ich krank bin. | weil / denn / trotzdem | *Bin* está al final: *weil*.
+E | Ich bin krank, ___ komme ich nicht. | deshalb / weil / denn | *Komme* va enseguida: *deshalb*.
+O | (Aunque no tenía plata, compró el auto.) | Obwohl er kein Geld hatte, kaufte er das Auto. / Obwohl er hatte kein Geld, kaufte er das Auto. / Obwohl er kein Geld hatte, er kaufte das Auto. | *Hatte* cierra y *kaufte* abre.
+# 4
+Q | Volvé al verbo, con «nachdem». | nach seiner Ankunft → nachdem er … (ankommen; en pasado) | nachdem er angekommen war | *Die Ankunft* vuelve a ser *ankommen*, que va con *sein*.
+Q | Volvé al verbo, con «weil». | wegen der steigenden Preise → weil … | weil die Preise steigen | *Steigend* vuelve a ser *steigen*, al final.
+Q | Abrilo con una relativa. | die im Text genannten Gründe | die Gründe, die im Text genannt werden ~ die Gründe, die im Text genannt wurden ~ die Gründe, die im Text genannt sind | A las razones las nombran: pasiva, con el verbo al final.
+# 5
+P | En el examen dice «Kreuzen Sie an». ¿Qué hacés? | Kreuzen Sie die richtige Lösung an. | marcás con una cruz / tachás el error / escribís la respuesta | *Kreuz* es cruz: *ankreuzen*.
+P | En el examen dice «Bearbeitungszeit: 65 Minuten». ¿Qué es? | Bearbeitungszeit: 65 Minuten | el tiempo que tenés / el tiempo que falta para empezar / lo que dura el audio | *Bearbeiten* es trabajar en algo.
+# 6
+E | Meines ___ ist das keine gute Lösung. | Erachtens / Meinung / Ansicht | *Meines Erachtens*, fijo. Con *Meinung* sería *meiner Meinung nach*.
+E | ___ spricht, dass viele keinen Computer haben. | Dagegen / Dafür / Darüber | «En contra está que»: *dagegen spricht, dass*.
+Q | Da tu opinión con «Meiner Meinung nach». | Das ist ein Fehler. | Meiner Meinung nach ist das ein Fehler. | Ocupa el primer lugar: después va *ist*.
+Q | Contradecí con «Dem ist entgegenzuhalten, dass». | Nicht alle haben Internet. | Dem ist entgegenzuhalten, dass nicht alle Internet haben. | «A eso cabe responder que»: *haben* va al final.
+# 7
+P | En el examen oral no entendiste la pregunta. | ¿Qué decís? | Könnten Sie die Frage bitte wiederholen? / Was? / Das verstehe ich nicht, egal. | *Könnten Sie … bitte* es lo amable y te da tiempo.
+P | No estás de acuerdo con el otro. | ¿Qué decís? | Das sehe ich etwas anders. / Das ist Quatsch. / Du hast keine Ahnung. | «Lo veo un poco distinto»: firme y amable.
+D | Obwohl es regnete, gingen wir spazieren. | *Regnete, gingen*: los dos verbos pegados.
+D | Das hätte man früher wissen müssen. | *Hätte … wissen müssen*: «se tendría que haber sabido antes».

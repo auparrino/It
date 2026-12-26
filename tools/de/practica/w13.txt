@@ -1,0 +1,48 @@
+# 0
+E | ___ hilfst du? – Meiner Oma. | Wem / Wen / Wer | «¿**A quién** ayudás?», y *helfen* va con el que recibe: *wem*.
+E | ___ besuchst du? – Meine Oma. | Wen / Wem / Wer | *Besuchen* va con acusativo: *wen*. El castellano dice «a quién» en los dos casos.
+X | Ich gebe {der=dem} Mann das Geld. | El hombre recibe: *der Mann* → *dem Mann*.
+# 1
+E | Das Buch gehört ___ Lehrerin. | der / die / dem | *Die Lehrerin* en dativo es *der Lehrerin*. No es masculino: es *die* que cambió.
+E | Ich schreibe ___ Freund eine Karte. (un) | einem / einen / ein | El amigo la recibe: *einem*, con la *-m* de *dem*.
+H | Sie hilft ___ Schwester. (mi) | meiner | *Die Schwester* en dativo lleva *-r*: *meiner*.
+H | Er schenkt ___ Bruder ein Buch. (su, de él) | seinem | *Der Bruder* en dativo lleva *-m*: *seinem*.
+X | Das Auto gehört {mein=meinem} Vater. | *Gehören* va con el que recibe: *meinem Vater*.
+# 2
+E | Ich helfe ___. (a los chicos) | den Kindern / die Kinder / den Kinder | En dativo plural cambian los dos: *den*, y una *-n* en la palabra.
+E | Wir schreiben ___ eine Karte. (a los amigos) | den Freunden / den Freunde / die Freunden | *Die Freunde* → *den Freunden*, con la *-n* de más.
+X | Sie dankt den {Gäste=Gästen}. | Varios que reciben: la palabra suma *-n*.
+T | Les ayudo a mis padres. | Ich helfe meinen Eltern. | *Meine Eltern* → *meinen Eltern*. El «les» no se traduce.
+# 3
+E | Ich gebe ___ das Buch morgen. (a él) | ihm / ihn / er | Él lo recibe: *ihm*.
+E | Das ist Anna. Ich schreibe ___ oft. | ihr / sie / ihm | A ella: *ihr*. *Ihm* sería a él.
+H | Frau Weber, ich danke ___. (a usted) | Ihnen | De usted, *Ihnen* con mayúscula. *Ihnen* con minúscula es «a ellos».
+H | Kommt ihr? Ich zeige ___ die Stadt. (a ustedes, amigos) | euch | A varios amigos: *euch*. Es la misma forma para «los» y para «les».
+X | Er hilft {mich=mir} heute. | Con *helfen*, *mir*. *Mich* iría con *besuchen* o *sehen*.
+# 4
+E | Ich ___ dir zum Geburtstag! | gratuliere / danke / helfe | Felicitar es *gratulieren*, y va con *dir*.
+E | Der Koffer ___ mir. | gehört / hilft / schmeckt | «Es mía» es *gehört mir*: la valija me pertenece.
+Q | Decí de quién es, con «gehören». | (El auto es de mi hermana.) Das Auto … | Das Auto gehört meiner Schwester. | *Gehören* + dativo: *meiner Schwester*. No hace falta ningún «de».
+T | Le agradezco a mi tío. (el tío: der Onkel) | Ich danke meinem Onkel. | *Danken* va con el que recibe: *meinem Onkel*.
+T | Ella le contesta a él. | Sie antwortet ihm. | *Antworten* + dativo: *ihm*.
+# 5
+E | Der Film ___ mir gut. | gefällt / gefalle / gefallen | La película es la que hace: *er gefällt*. Como «me gusta».
+E | Die Blumen ___ meiner Mutter. | gefallen / gefällt / gefallt | Las flores son varias: *gefallen*. Igual que «gust**an**».
+E | Die Suppe ___ mir nicht. | schmeckt / gefällt mich / isst | De la comida se dice *schmeckt*: habla del gusto en la boca.
+X | Gefällt {dich=dir} die Torte? | *Gefallen* va con el que recibe: *dir*.
+T | A él le gusta la película. | Der Film gefällt ihm. ~ Ihm gefällt der Film. | *Der Film* hace y él recibe: *ihm*.
+# 6
+Q | Armá la frase. | ich – meine Mutter – eine Blume – schenken | Ich schenke meiner Mutter eine Blume. | Primero la persona, *meiner Mutter*, y después la cosa.
+Q | Armá la frase. | wir – die Kinder – ein Eis – kaufen | Wir kaufen den Kindern ein Eis. | *Den Kindern*, con las dos marcas, y después *ein Eis*.
+O | (Le muestro la habitación al invitado.) | Ich zeige dem Gast das Zimmer. / Ich zeige den Gast dem Zimmer. / Ich zeige der Gast das Zimmer. | El invitado recibe, *dem*; la pieza es lo que mostrás, *das*.
+T | Le regalamos un libro a la tía. | Wir schenken der Tante ein Buch. | *Die Tante* → *der Tante*, y va antes del libro.
+# 7
+Q | Contestá con dos pronombres. | Gibst du mir den Schlüssel? – Ja, ich … | Ja, ich gebe ihn dir. ~ Ich gebe ihn dir. | La cosa pasa adelante: *ihn* y después *dir*. Al revés que «te la doy».
+Q | Contestá con dos pronombres. | Schenkst du ihm das Buch? – Ja, ich … | Ja, ich schenke es ihm. ~ Ich schenke es ihm. | *Das Buch* → *es*, y va antes de *ihm*.
+X | Ich zeige {dir sie=sie dir} morgen. | Con dos cortitas, primero la cosa: *sie dir*.
+# 8
+E | Kennst du ___? (al señor Klein) | Herrn Klein / Herr Klein / Herren Klein | *Herr* suma una *-n* cuando no es el que hace la acción.
+E | Ich frage ___. (al vecino) | den Nachbarn / den Nachbar / der Nachbar | *Nachbar* es de los que suman *-n*: *den Nachbarn*.
+X | Ich helfe dem {Student=Studenten}. | *Student* lleva *-en* siempre que no es el que hace la acción.
+D | Wir gratulieren dem Kollegen. | *Dem Kollegen*: un solo compañero, aunque parezca plural.
+D | Ich schenke ihr einen Schal. | *Ihr*, a ella; y *einen*, lo que le das.

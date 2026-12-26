@@ -1,0 +1,49 @@
+# 0
+Q | Escribí lo contrario. | möglich → ___ | unmöglich | *Un-* pegado adelante: «imposible».
+Q | Escribí lo contrario. | zufrieden → ___ | unzufrieden | *Un-*, y el resto queda igual.
+P | ¿Qué es *die Unordnung*? | Ordnung: orden | el desorden / la orden / el orden perfecto | *Un-* también da vuelta sustantivos.
+X | Das ist {nicht möglich nicht=unmöglich}. | Una sola palabra lo niega: *unmöglich*.
+# 1
+E | Du hast mich ___. (entendiste otra cosa) | missverstanden / verstanden / verständigt | *Miss-* es «mal»: entender mal.
+E | Das Experiment ist ___. | misslungen / gelungen / missgelungen | Salió mal: *misslingen*, *ist misslungen*, sin *ge-*.
+# 2
+E | Ich habe mich in der Stadt ___. (me perdí) | verlaufen / gelaufen / zerlaufen | *Ver-* es equivocarse: caminar mal, perderse.
+E | Das Feuer hat das Haus ___. | zerstört / gestört / verstört | *Zer-* deja en pedazos: *zerstören*, destruir. *Stören* es molestar.
+E | Bitte ___ Sie die Frage! | beantworten / antworten / antworten auf | *Be-* hace que la pregunta vaya directa: *die Frage beantworten*.
+Q | Decilo con «beantworten». | Er antwortet auf den Brief. | Er beantwortet den Brief. | Con *be-* se va el *auf*, y queda *den Brief*.
+X | Ich habe auf die E-Mail {beantwortet=geantwortet}. | Con *auf* va *antworten*. *Beantworten* no lleva preposición.
+T | Me quedé dormido y perdí la clase. (con «verschlafen»; la clase: die Vorlesung) | Ich habe verschlafen und die Vorlesung verpasst. ~ Ich habe verschlafen und habe die Vorlesung verpasst. | *Ver-*: dormir de más. *Verpassen*: perder un tren, una clase.
+# 3
+Q | Escribí el sustantivo, con «die». | prüfen → ___ | die Prüfung | Raíz + *-ung*: el examen.
+Q | Escribí el sustantivo, con «die». | sich anmelden → ___ | die Anmeldung | El *sich* se va: *die Anmeldung*, la inscripción.
+E | Die ___ sind schwer. (varios) | Prüfungen / Prüfungs / Prüfunge | Todo lo que termina en *-ung* hace el plural con *-en*.
+# 4
+Q | Escribí el sustantivo, con «die». | frei → ___ | die Freiheit | *Frei* + *-heit*: la libertad.
+Q | Escribí el sustantivo, con «die». | möglich → ___ | die Möglichkeit | Detrás de *-lich* va *-keit*.
+Q | Escribí el sustantivo, con «die». | gesund → ___ | die Gesundheit | *Gesund* + *-heit*: la salud.
+E | ___ Freundschaft ist mir wichtig. | Unsere / Unser / Unseres | *-schaft* es siempre femenino: *unsere*.
+X | Das ist {ein=eine} Schwierigkeit. | *-keit* es siempre femenino.
+P | ¿Qué tienen en común *Freiheit, Möglichkeit, Freundschaft, Prüfung*? | (mirá la terminación) | son todas femeninas / son todas neutras / no tienen plural | *-heit*, *-keit*, *-schaft* y *-ung* son siempre *die*.
+# 5
+E | Der Eintritt ist ___. (gratis) | kostenlos / kostbar / kostenbar | *-los* es «sin»: sin costo.
+E | Seine Schrift ist nicht ___. (no se puede leer) | lesbar / leslos / lesend | *-bar* es «que se puede»: *lesbar*.
+P | ¿Qué quiere decir *essbar*? | essen + -bar | que se puede comer / que no tiene comida / que come mucho | *-bar*, nuestro «-ble»: comestible.
+P | ¿Qué quiere decir *arbeitslos*? | Arbeit + -los | sin trabajo / trabajador / que se puede trabajar | *-los*, «sin»: desocupado.
+Q | Decilo con una sola palabra en -bar. | Man kann den Plan machen. Der Plan ist ___. | machbar | *Machen* + *-bar*: factible.
+# 6
+Q | Escribí el adjetivo. | der Tag → ___ (de todos los días) | täglich | *-lich*, y la *a* suma puntitos.
+Q | Escribí el adjetivo. | die Sonne → ___ | sonnig | *-ig*: soleado. La *-e* se cae.
+E | Sei nicht so ___! (se porta como un nene, y molesta) | kindisch / kindlich / kinderleicht | *Kindisch* critica; *kindlich* es solo «de niño».
+E | Wir machen einen ___ Kurs. (dura dos semanas) | zweiwöchigen / zweiwöchentlichen / zweiwochigen | *-ig* dice cuánto dura; *-lich*, cada cuánto.
+# 7
+E | Wir haben den Zug gerade noch ___. | erreicht / gereicht / entreicht | *Er-*: lo lograste. *Erreichen* es llegar a alcanzarlo.
+E | Kolumbus ___ 1492 Amerika. | entdeckte / erdeckte / verdeckte | *Ent-* es «des-»: descubrir.
+T | La empresa desarrolla una app nueva. | Die Firma entwickelt eine neue App. | *Entwickeln*, «desenvolver»: desarrollar. No lleva *sich*, porque desarrolla otra cosa.
+# 8
+E | Ich habe den Text ins Deutsche ___. (traducir) | übersetzt / übergesetzt / geübersetzt | La fuerza cae atrás, *überSETzen*: no se separa y no lleva *ge-*.
+E | Wir haben den Stau ___. (lo esquivamos) | umfahren / umgefahren / geumfahren | Esquivar es *umFAHren*: sin *ge-*.
+# 9
+Q | Juntá las dos palabras, con «die». | die Wohnung + die Suche → ___ | die Wohnungssuche | Detrás de *-ung* va una *-s-* que las pega.
+Q | Juntá las dos palabras, con «der». | die Arbeit + der Platz → ___ | der Arbeitsplatz | *Arbeit* también pide la *-s-*: *Arbeitsplatz*.
+D | Die Prüfung war unglaublich schwierig. | *Unglaublich*: *un-*, *glaub* y *-lich*, tres piezas.
+D | Das ist leider ein Missverständnis. | *Miss-* se lleva la fuerza de la palabra.

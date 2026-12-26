@@ -1,0 +1,46 @@
+# 0
+Q | Escribí la forma con -d. | fahren → ___ | fahrend | Infinitivo + *-d*: *fahrend*, «que está andando».
+P | ¿Qué quiere decir? | im kommenden Jahr | el año que viene / el año pasado / el año en que vino | *Kommend*, «que viene».
+# 1
+E | Der ___ Mann ist mein Bruder. | lachende / lachend / lachender | Va detrás de *der*, como cualquier adjetivo: *-e*.
+E | Ich sehe einen ___ Mann. | lachenden / lachender / lachende | *Einen* pide *-en*.
+E | Auf dem Sofa liegt ein ___ Kind. | schlafendes / schlafende / schlafender | *Das Kind* con *ein*: la *-s* va al final, *schlafendes*.
+H | Die ___ Kinder sind laut. (spielen) | spielenden | *Spielend* + *-en* de plural con *die*.
+H | Vorsicht mit dem ___ Wasser! (kochen) | kochenden | *Dem* pide *-en*: *kochenden*.
+X | Eine {singender=singende} Frau steht auf der Straße. | *Eine* + *-e*: *eine singende Frau*.
+T | No despiertes al nene que duerme. (despertar: wecken; con participio) | Weck das schlafende Kind nicht! ~ Wecke das schlafende Kind nicht! | *Das schlafende Kind*: todo adelante, sin «que».
+# 2
+Q | Achicalo a tres palabras. | das Auto, das ich gekauft habe → das ___ Auto | gekaufte | *Gekauft* + *-e* detrás de *das*.
+Q | Achicalo a tres palabras. | die Tür, die geschlossen ist → die ___ Tür | geschlossene | *Geschlossen* + *-e*.
+E | Wir wohnen in einem ___ Haus. | renovierten / renoviertes / renovierte | *Einem* ya muestra el dativo: *-en*.
+E | Ich esse gern ___ Eier. | gekochte / gekochten / gekochter | Plural sin artículo: el adjetivo toma la *-e*.
+H | Das ___ Fahrrad ist wieder da. (stehlen) | gestohlene | *Stehlen* → *gestohlen*, más la *-e* de *das*.
+X | Ich suche die {bestellte=bestellten} Bücher. | Plural con *die*: *-en*.
+# 3
+P | ¿Qué quiere decir? | der angekommene Zug | el tren que llegó / el tren que está llegando / el tren que alguien trajo | *Ankommen* va con *sein*: el tren lo hizo solo y ya está.
+E | Die ___ Blätter sind gelb. (cayeron) | gefallenen / fallenden / gefallene | Ya cayeron: *gefallen*, y en plural con *die*, *-en*.
+H | Die ___ Preise sind ein Problem. (steigen, ya subieron) | gestiegenen | *Steigen* → *gestiegen*, más *-en*.
+# 4
+E | Achtung, ___ Wasser! (está hirviendo) | kochendes / gekochtes / kochtes | Está hirviendo ahora: *-nd*, y la *-es* de *das*.
+E | Zum Frühstück esse ich ein ___ Ei. | gekochtes / kochendes / gekochte | Ya está cocido: *gekocht*.
+E | Die ___ Mieten sind ein Problem: Sie werden jeden Monat höher. | steigenden / gestiegenen / steigende | Siguen subiendo: *-nd*.
+P | ¿Quién está leyendo? | (elegí) | der lesende Student / das gelesene Buch / der gelesene Student | *-nd* es el que lo hace; *ge-*, lo que le hicieron.
+# 5
+E | Mein Onkel ist ___ bei einer Bank. | Angestellter / Angestellte / Angestellten | Un varón, sin artículo: *-er*, como *Deutscher*.
+H | Bei dem Unfall gab es zwei ___. (verletzt: herido) | Verletzte | Detrás de un número no hay artículo: *-e*, y con mayúscula.
+X | Der {reisende=Reisende} sucht seinen Koffer. | Se usa solo, como sustantivo: mayúscula.
+# 6
+Q | Uní las dos ideas con la forma en -d. | Sie kam ins Zimmer. Sie lachte. | Sie kam lachend ins Zimmer. ~ Lachend kam sie ins Zimmer. | Dice cómo entró: *lachend*, sin terminación.
+E | Der Film war sehr ___. | spannend / gespannt / spannende | La película atrapa: *spannend*. *Gespannt* está el que la mira.
+E | Ich bin ___ auf das Ende. | gespannt / spannend / spannende | Vos estás con intriga: *gespannt*.
+X | Das Kind lief {weinendes=weinend} nach Hause. | Dice cómo corría: va sin terminación.
+# 7
+E | Im ___ sieht man ein Haus. (al fondo) | Hintergrund / Vordergrund / Boden | *Hinter* es detrás: el fondo.
+Q | Describilo con la forma en -d. | (una mujer que está sentada) Im Vordergrund sieht man … | Im Vordergrund sieht man eine sitzende Frau. | *Sitzend* + *-e* detrás de *eine*.
+Q | Describilo con la forma en -d. | (un perro que duerme) Im Hintergrund sieht man … | Im Hintergrund sieht man einen schlafenden Hund. | *Der Hund* es lo que se ve: *einen schlafenden*.
+# 8
+E | Ist hier noch ___ frei? | ein Platz / ein Ort / eine Stelle | Un asiento o un lugarcito: *der Platz*.
+E | Wir suchen einen ruhigen ___ am Meer. | Ort / Platz / Raum | Un pueblo, un lugar del mapa: *der Ort*.
+E | An dieser ___ tut es weh. | Stelle / Ort / Platz | Un punto que se señala: *die Stelle*.
+D | Der lachende Mann ist mein Nachbar. | *Lachende*: se oye la *-nd-* en el medio.
+D | Die gestohlenen Bilder sind wieder da. | *Gestohlenen*: ya los habían robado, y son varios.

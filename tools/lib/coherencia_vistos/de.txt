@@ -20,7 +20,7 @@ de42-034 | Ich bin ganz Ihrer Meinung. | acuerda del todo, y se pide conceder an
 s7 b6 «Tiempo libre: hablar de hobbies» | Ich kann schwimmen. | es «sé nadar», y se pregunta «me gusta nadar»
 s12 b9 «jeden Tag, montags, eines Tages» | Am Montag arbeite ich nicht. | es un lunes concreto («el lunes no trabajo»); la costumbre, «los lunes», es montags
 s40 b0 «Cinco maneras de decir lo mismo» | Das Gerät muss repariert werden. | reparierbar es «se puede», y muss es «hay que»
-s44 b1 «Comida: Tomaten, Wurst, Keks, Senf» | me parece raro | es lo que significa «Das kommt mir spanisch vor», no «Das ist mir Wurst»
+s44 b1 «Comida: Tomaten, Wurst, Keks, Senf» | me parece raro | es lo que significa «Das kommt mir spanisch vor», no «Das ist mir wurst»
 s44 b6 «Refranes: Sprichwörter» | Übung macht den Meister. | es «la práctica hace al maestro», y se pide «de tal palo, tal astilla»
 s44 b6 «Refranes: Sprichwörter» | Aller Anfang ist schwer. | es «todo comienzo es difícil», y se pide «de tal palo, tal astilla»
 s51 b0 «Cómo suena el alemán hablado» | Hattest du Zeit? | haste es hast du, presente; hattest du es el pasado

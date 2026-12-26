@@ -1,0 +1,50 @@
+# 0
+E | Der Müll ___ jeden Montag abgeholt. | wird / ist / hat | Lo que se hace, una y otra vez: *wird* + participio.
+E | Die Flaschen ___ gewaschen. | werden / wird / sind | Las botellas son varias: *werden*.
+H | Hier ___ Papier gesammelt. | wird | *Papier* es uno: *wird*.
+X | Das Glas {ist=wird} jeden Tag gesammelt. | Se junta todos los días: es algo que se hace, *wird*.
+T | El vidrio se recicla. | Das Glas wird recycelt. ~ Glas wird recycelt. | «Se recicla» es *wird recycelt*. El *sich* no va.
+T | Me invitan seguido. (seguido: oft) | Ich werde oft eingeladen. | No importa quién: *ich werde … eingeladen*.
+# 1
+Q | Pasalo a la voz pasiva. | Man trennt den Abfall. | Der Abfall wird getrennt. | *Den* pasa a *der*: ahora manda él. Y *man* desaparece.
+Q | Pasalo a la voz pasiva. | Man baut hier einen Park. | Hier wird ein Park gebaut. ~ Ein Park wird hier gebaut. | *Einen Park* pasa a *ein Park*.
+Q | Pasalo a la voz pasiva. | Man schützt die Tiere. | Die Tiere werden geschützt. | Los animales son varios: *werden*.
+X | {Den=Der} Strom wird hier hergestellt. | Es el que manda en la frase: *der Strom*.
+# 2
+U | weil | Der Fluss ist schmutzig. Zu viel Müll wird ins Wasser geworfen. (werfen, geworfen: tirar) | Der Fluss ist schmutzig, weil zu viel Müll ins Wasser geworfen wird. | *Wird* se va al final de todo, detrás de *geworfen*.
+Q | Empezá con «Ich weiß, dass». | Hier wird Papier recycelt. | Ich weiß, dass hier Papier recycelt wird. | *Recycelt* y después *wird*.
+Q | Empezá con «Weißt du, wann». | Wann werden die Flaschen abgeholt? | Weißt du, wann die Flaschen abgeholt werden? | Pregunta metida en otra: *werden* cierra.
+O | (…porque el aire se protege.) | …, weil die Luft geschützt wird. / …, weil die Luft wird geschützt. / …, weil wird die Luft geschützt. | El que cambia con la persona cierra: *wird*.
+X | Es ist wichtig, dass der Müll {wird getrennt=getrennt wird}. | Con *dass*, *wird* al final.
+# 3
+E | Die Schule ___ 1990 gebaut. | wurde / wird / war | Un año pasado: *wurde*.
+E | Viele Bäume ___ gepflanzt. (pasado) | wurden / wurde / waren | Son varios: *wurden*.
+Q | Pasalo al pasado. | Das Glas wird gesammelt. | Das Glas wurde gesammelt. | *Wird* → *wurde*. El participio no se mueve.
+Q | Pasalo al pasado. | Die Tiere werden gerettet. | Die Tiere wurden gerettet. | *Werden* → *wurden*.
+X | Das Haus {würde=wurde} 1950 gebaut. | *Wurde*, sin puntitos, es el pasado. *Würde* es «haría».
+T | La casa se construyó en 1920. | Das Haus wurde 1920 gebaut. ~ Das Haus ist 1920 gebaut worden. | El año va sin *in*: *wurde 1920 gebaut*.
+# 4
+E | Das Projekt wird ___ der Stadt bezahlt. | von / durch / bei | La ciudad decide y paga: *von*.
+Q | Pasalo a la voz pasiva y decí quién lo hace. | Die Nachbarn organisieren das Fest. | Das Fest wird von den Nachbarn organisiert. | *Die Nachbarn* → *von den Nachbarn*, dativo.
+Q | Pasalo a la voz pasiva y decí quién lo hace. | Mein Vater repariert das Fahrrad. | Das Fahrrad wird von meinem Vater repariert. | *Mein Vater* → *von meinem Vater*.
+X | Der Park wurde {durch die=von den} Kindern gereinigt. | Los chicos lo hicieron: *von* + dativo.
+# 5
+E | Das Dach wurde ___ den Sturm zerstört. | durch / von / mit | La tormenta no decide nada: *durch*, con acusativo.
+E | Die Luft wird ___ den Verkehr verschmutzt. | durch / von / aus | El tránsito es la causa: *durch den Verkehr*.
+# 6
+Q | Decilo con «Hier wird». | Man raucht hier nicht. | Hier wird nicht geraucht. | «Acá no se fuma»: *wird* en singular, sin nadie que mande.
+Q | Decilo con «Hier wird». | Man arbeitet hier viel. | Hier wird viel gearbeitet. | «Acá se trabaja mucho».
+E | Am Sonntag ___ hier getanzt. | wird / werden / ist | Nadie manda en la frase: siempre *wird*.
+T | Ayer se bailó mucho. | Gestern wurde viel getanzt. | *Gestern* pide pasado: *wurde*, en singular.
+# 7
+Q | Decilo empezando por «Zuerst». | Das Papier wird gesammelt. | Zuerst wird das Papier gesammelt. | *Zuerst* ocupa el primer lugar, y *wird* sigue segundo.
+Q | Decilo empezando por «Danach». | Die Flaschen werden sortiert. | Danach werden die Flaschen sortiert. | *Danach*, el verbo y recién después las botellas.
+X | Dann {das Glas wird=wird das Glas} gereinigt. | Después de *dann* va el verbo.
+# 8
+Q | Decí que lo hace otro, con «lassen». | Ich repariere das Auto nicht selbst. Ich … | Ich lasse das Auto reparieren. ~ Ich lasse es reparieren. | *Lasse* segundo y *reparieren* al final, en infinitivo.
+E | Ich ___ mir die Haare schneiden. | lasse / mache / habe | Te lo corta otro: *lassen*. *Ich schneide mir die Haare* sería con tus propias tijeras.
+E | ___ mich das machen! | Lass / Lasse mir / Mach | «Dejame hacerlo»: *lass mich*.
+T | Mis padres no me dejan ir. | Meine Eltern lassen mich nicht gehen. ~ Meine Eltern lassen mich nicht hingehen. | «Dejar hacer» es *lassen* + infinitivo, sin *zu*.
+X | Wir lassen die Wohnung {zu streichen=streichen}. | Con *lassen* no va *zu*.
+D | Hier wird nicht geraucht. | «Acá no se fuma»: *wird*, y nadie nombrado.
+D | Der Park wurde von den Kindern gepflegt. | *Wurde*, con u; *würde* sonaría con la boca más cerrada.

@@ -1,0 +1,31 @@
+# 0
+P | ¿Qué te dicen? | Haste mal Zeit? | Hast du mal Zeit? / Hatte er mal Zeit? / Hasst du die Zeit? | *Hast du* se pega y queda *haste*.
+P | ¿Qué te dicen? | Ich hab nich geschlafen. | Ich habe nicht geschlafen. / Ich habe nichts geschlafen. / Ich habe mich hingelegt. | *Habe* pierde la *-e* y *nicht* pierde la *-t*.
+P | ¿Qué te dicen? | Kannste mir helfen? | Kannst du mir helfen? / Kannte sie mich? / Kann sie mir helfen? | *Kannst du* → *kannste*.
+P | ¿Qué te piden? | Gib mir ma 'n Stift! | Gib mir mal einen Stift! / Gib mir meinen Stift! / Gib mir keinen Stift! | *Ma* es *mal*, y *'n* es *einen*.
+Q | Escribilo entero, como en un texto. | Ich hab 'ne Frage. | Ich habe eine Frage. | *Hab* recupera la *-e*, y *'ne* es *eine*.
+Q | Escribilo entero, como en un texto. | Haste das gesehen? | Hast du das gesehen? | *Haste* son dos palabras: *hast du*.
+Q | Escribilo entero, como en un texto. | Wir ham 'nen Hund. | Wir haben einen Hund. | *Ham* es *haben*, y *'nen*, *einen*.
+# 1
+E | Bitte hier Ihre ___! (firma) | Unterschrift / Firma / Notiz | «La firma» es *die Unterschrift*. *Die Firma* es la empresa.
+E | Mein Vater arbeitet nicht mehr, er ist in ___. | Rente / Miete / Firma | *Die Rente* es la jubilación, no la renta.
+E | Hast du die ___ im Radio gehört? (la noticia) | Nachricht / Notiz / Note | *Die Notiz* es un apunte. *Die Note* es la nota del colegio.
+E | Ich gehe dreimal pro Woche ins ___. (a hacer pesas) | Fitnessstudio / Gymnasium / Studium | *Das Gymnasium* es un colegio secundario.
+E | Ich habe den Weg auf der ___ gesucht. | Landkarte / Mappe / Notiz | *Die Mappe* es una carpeta. El mapa es *die Landkarte*.
+P | ¿Qué es? | Ich habe mir eine Notiz gemacht. | un apunte / una noticia / una nota de examen | *Die Notiz*: lo que anotás.
+P | ¿Dónde está el hijo? | Mein Sohn geht aufs Gymnasium. | en el secundario / en el gimnasio / en la facultad | *Das Gymnasium* es un colegio.
+X | Ich habe den Vertrag gelesen. Hier ist meine {Firma=Unterschrift}. | La firma con lapicera es *die Unterschrift*.
+T | Me tomé un apunte. (con «sich machen») | Ich habe mir eine Notiz gemacht. ~ Ich machte mir eine Notiz. | Un apunte se «hace»: *sich eine Notiz machen*.
+# 2
+E | Das ist ein ___ für dich, zum Geburtstag! | Geschenk / Regal / Rat | Un regalo es *das Geschenk*. *Das Regal* es una estantería.
+E | Die Bücher stehen im ___. | Regal / Geschenk / Rate | *Das Regal* es la estantería.
+E | Er ist ein berühmter ___. (pinta cuadros) | Künstler / Artist / Kunst | *Der Artist* trabaja en un circo. El artista es *der Künstler*.
+E | Wir zahlen das Auto in zwölf ___. | Raten / Ratten / Räten | *Die Rate* es la cuota. *Die Ratte* es la rata.
+P | ¿Cómo es el perro? | Der Hund ist ganz brav. | se porta bien / está furioso / es valiente | *Brav* es «buenito». Furioso es *wütend*.
+P | ¿Adónde van? | Wir gehen heute in ein Lokal. | a un bar o un restaurante / a un local de ropa / a un partido de local | *Das Lokal* es para comer o tomar algo.
+P | ¿Qué hay el sábado? | Am Samstag gibt es eine Demonstration. | una marcha en la calle / una muestra de un producto / una prueba matemática | *Die Demonstration* es sobre todo la manifestación.
+P | ¿Qué hizo? | Sie hat ihr Studium absolviert. | terminó la carrera / dejó la carrera / fue perdonada | *Absolvieren* es completar. No tiene que ver con «absolver».
+X | Danke für das schöne {Regal=Geschenk}! | Agradecés un regalo: *das Geschenk*.
+T | El regalo está en la estantería. | Das Geschenk ist im Regal. ~ Das Geschenk liegt im Regal. ~ Das Geschenk steht im Regal. | Las dos palabras juntas, cada una en su lugar.
+D | Das Geschenk liegt im Regal. | *Geschenk*, el regalo; *Regal*, la estantería.
+D | Ich habe mir eine Notiz gemacht. | *Notiz* se dice «notíts», con la fuerza al final.

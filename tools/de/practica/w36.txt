@@ -1,0 +1,48 @@
+# 0
+O | (el mail escrito ayer por ella) | die gestern von ihr geschriebene Mail / die geschriebene gestern von ihr Mail / die Mail gestern von ihr geschriebene | Todo va metido entre *die* y *Mail*, y el participio queda pegado a *Mail*.
+O | (los chicos que juegan en el parque) | die im Park spielenden Kinder / die spielenden im Park Kinder / die Kinder im Park spielenden | *Im Park* va antes de *spielenden*, y *spielenden* pegado a *Kinder*.
+E | Die gestern ___ Studie ist interessant. | veröffentlichte / veröffentlicht / veröffentlichten | Es un adjetivo detrás de *die*: *-e*.
+E | Mit dem neu ___ Bericht sind alle zufrieden. | veröffentlichten / veröffentlichte / veröffentlicht | *Dem* pide *-en*.
+X | Die im Garten {spielen Kinder=spielenden Kinder} sind laut. | Delante de *Kinder* no va el verbo común: va *spielend* + *-en*.
+# 1
+P | ¿A qué palabra pertenece el «der» del principio? | der um acht Uhr in Berlin angekommene Zug | a *Zug* / a *Uhr* / a *Berlin* | El artículo espera a su sustantivo, que está al final: *der … Zug*.
+P | ¿A qué palabra pertenece el «die» del principio? | die vom Ministerium im Mai veröffentlichte Studie | a *Studie* / a *Mai* / a *Ministerium* | *Die … Studie*: todo lo del medio la describe.
+P | ¿Qué se está renovando? | Ein seit zehn Jahren geschlossenes Kino wird renoviert. | un cine / diez años / una ciudad | *Ein … Kino*: lo del medio dice cómo estaba.
+# 2
+Q | Abrilo con una relativa. | die im Büro arbeitenden Kollegen | die Kollegen, die im Büro arbeiten | *-nd* es lo que están haciendo: *die … arbeiten*, con el verbo al final.
+Q | Abrilo con una relativa. | der am Fenster sitzende Mann | der Mann, der am Fenster sitzt | *Sitzend* pasa a *sitzt*, y va último.
+Q | Abrilo con una relativa. | die seit Jahren steigenden Preise | die Preise, die seit Jahren steigen | Los precios lo hacen: *die … steigen*.
+X | die Kinder, die im Park {spielenden=spielen} | En la relativa va el verbo común, no la forma en *-nd*.
+# 3
+Q | Abrilo con una relativa. | das 2010 gebaute Haus | das Haus, das 2010 gebaut wurde ~ das Haus, das 2010 gebaut worden ist | A la casa se lo hicieron: *gebaut wurde*.
+Q | Abrilo con una relativa. | der von der Polizei gesuchte Mann | der Mann, der von der Polizei gesucht wird ~ der Mann, der von der Polizei gesucht wurde | La policía lo busca a él: pasiva, con el verbo al final.
+E | die von ihr geschriebene Mail = die Mail, die von ihr geschrieben ___ | wurde / ist / hat | El mail no escribió nada: lo escribieron, *wurde*.
+# 4
+Q | Abrilo con una relativa. | der gestern angekommene Zug | der Zug, der gestern angekommen ist | El tren lo hizo solo: *angekommen ist*.
+Q | Abrilo con una relativa. | die stark gestiegenen Mieten | die Mieten, die stark gestiegen sind | *Steigen* va con *sein*, y son varias: *sind*.
+E | der verschwundene Hund = der Hund, der verschwunden ___ | ist / wurde / hat | *Verschwinden* va con *sein*: el perro desapareció solo.
+# 5
+Q | Metelo adelante, sin relativa. | die Frau, die am Fenster sitzt → die … Frau | die am Fenster sitzende Frau | Lo está haciendo: *sitzend* + *-e*.
+Q | Metelo adelante, sin relativa. | das Auto, das gestern repariert wurde → das … Auto | das gestern reparierte Auto | Se lo hicieron: *repariert* + *-e*.
+Q | Metelo adelante, sin relativa. | die Gäste, die gestern angekommen sind → die … Gäste | die gestern angekommenen Gäste | *Angekommen* + *-en*, porque son varios.
+Q | Metelo adelante, sin relativa. | ein Kind, das im Garten spielt → ein … Kind | ein im Garten spielendes Kind | *Ein Kind*: la *-s* va en *spielendes*.
+X | der gestern {ankommende=angekommene} Zug | Ayer ya llegó: *angekommen*. *Ankommend* sería mientras llega.
+# 6
+E | ___ Angaben der Polizei gab es keine Verletzten. | Laut / Wegen / Trotz | «Según los datos de»: *laut Angaben*.
+E | Im Vergleich ___ Vorjahr ist die Zahl gesunken. | zum / mit dem / als | *Im Vergleich zu* + dativo: *zu dem* → *zum*.
+P | ¿Qué dice la frase? | Die Zahl der im Verkehr verletzten Personen ist gesunken. | Hay menos heridos en el tránsito. / Hay más heridos en el tránsito. / Hay menos tránsito. | *Die Zahl … ist gesunken*: el número bajó. Lo del medio dice de qué personas.
+H | Mehr als die Hälfte der ___ ist zufrieden. (encuestados) | Befragten | *Befragt* usado solo: mayúscula y *-en*.
+# 7
+E | Er hat die Stadt gestern ___. | verlassen / gelassen / aufgehört | Irse de un lugar: *verlassen*.
+E | ___ auf zu schreien! | Hör / Lass / Verlass | Dejar de hacer algo: *aufhören zu*.
+E | ___ das Licht bitte an! | Lass / Verlass / Hör | No tocarlo, dejarlo así: *lassen*.
+Q | Uní las dos ideas con «aufhören zu». | Es regnet nicht mehr. Es hat … | Es hat aufgehört zu regnen. ~ Es hat zu regnen aufgehört. | *Aufgehört*, y después *zu regnen*.
+T | Dejé de fumar. | Ich habe aufgehört zu rauchen. ~ Ich habe mit dem Rauchen aufgehört. | «Dejar de» es *aufhören zu*, no *lassen*.
+# 8
+E | ___ gesagt gefällt mir das Bild nicht. | Ehrlich / Kurz / Genau | «Sinceramente»: *ehrlich gesagt*.
+Q | Acortá la primera parte. | Nachdem sie in Köln angekommen war, rief sie an. → In Köln …, rief sie an. | In Köln angekommen, rief sie an. | Se van *nachdem*, *sie* y *war*: queda el participio al final de su parte.
+X | Zu Hause angekommen, {er rief=rief er} seine Mutter an. | Lo de antes de la coma ocupa el primer lugar: después, el verbo.
+P | ¿Quién llegó? | In Berlin angekommen, suchte Lena ein Hotel. | Lena / el hotel / no se sabe | El que hace lo de después de la coma es también el que llegó.
+D | Die im Park spielenden Kinder sind laut. | Dos veces *die… Kinder*, con *im Park spielenden* en el medio.
+D | Der gestern angekommene Brief ist für dich. | *Der … Brief*: todo lo del medio dice cuál.
+T | los libros comprados ayer (en una sola frase, sin relativa) | die gestern gekauften Bücher | *Gestern* primero, y *gekauft* + *-en* pegado a *Bücher*.

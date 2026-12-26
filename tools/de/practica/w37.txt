@@ -1,0 +1,47 @@
+# 0
+P | ¿Qué hace acá «muss»? | Er muss krank sein, er hustet die ganze Zeit. | supone algo / obliga a alguien / prohíbe algo | Nadie está obligado a estar enfermo: es lo que cree el que habla.
+P | ¿Qué hace acá «muss»? | Er muss heute bis acht arbeiten. | dice una obligación / supone algo / repite un rumor | Tiene que quedarse: es la obligación de siempre.
+# 1
+E | Das Licht ist an. Er ___ zu Hause sein. | muss / soll / will | Hay una prueba, la luz: casi seguro, *muss*.
+E | Das ___ nicht stimmen! Ich war gestern dort. | kann / muss / soll | «No puede ser»: *kann nicht*.
+E | Wer klingelt? – Das ___ der Nachbar sein, aber ich weiß es nicht. | könnte / muss / will | Es solo una posibilidad: *könnte*.
+Q | Decilo con «müssen». | Sicher ist sie krank. | Sie muss krank sein. | *Sicher* es casi seguro: *muss*, con *sein* al final.
+Q | Decilo con «können», en negativo. | Es ist unmöglich, dass er der Täter ist. | Er kann nicht der Täter sein. ~ Er kann der Täter nicht sein. | «No puede ser él»: *kann nicht … sein*.
+X | Sie {muss nicht=kann nicht} zu Hause sein, das Licht ist aus. | «No puede ser» es *kann nicht*. *Muss nicht* sería «no hace falta».
+T | Debe de estar en casa. (él) | Er muss zu Hause sein. ~ Er wird zu Hause sein. | «Debe de» es *muss*, y *sein* cierra.
+# 2
+Q | Suponelo con «müssen». | Sicher hat er den Termin vergessen. | Er muss den Termin vergessen haben. | *Muss* en presente, y al final *vergessen haben*.
+Q | Suponelo con «müssen». | Sicher ist sie schon abgefahren. | Sie muss schon abgefahren sein. | *Abfahren* va con *sein*: *abgefahren sein*.
+Q | Suponelo con «können», en negativo. | Es ist unmöglich, dass er das geschrieben hat. | Er kann das nicht geschrieben haben. | *Kann nicht*, y al final *geschrieben haben*.
+O | (Debe de haber perdido el tren.) | Er muss den Zug verpasst haben. / Er muss haben den Zug verpasst. / Er musste den Zug verpassen. | Suponés sobre algo que pasó: participio + *haben*, al final.
+E | Jemand muss hier gewesen ___. | sein / haben / werden | *Sein* va con *sein*: *gewesen sein*.
+T | Debe de haberse olvidado. (con «es») | Er muss es vergessen haben. ~ Sie muss es vergessen haben. ~ Er wird es vergessen haben. ~ Sie wird es vergessen haben. | *Muss es vergessen haben*: «debe haberlo olvidado».
+# 3
+E | Der neue Nachbar ___ sehr reich sein. (dicen) | soll / muss / will | Un rumor: *soll*.
+Q | Contalo como un rumor, con «sollen». | Man sagt, dass das Restaurant sehr gut ist. | Das Restaurant soll sehr gut sein. | «Dicen que» se mete en *soll*, y *sein* va al final.
+Q | Contalo como un rumor, con «sollen». | Man sagt, dass der Dieb geflohen ist. | Der Dieb soll geflohen sein. | Ya pasó: *geflohen sein*, al final.
+P | ¿Qué quiere decir? | Sie soll sehr klug sein. | Dicen que es muy inteligente. / Tiene que ser muy inteligente. / Ella dice que es muy inteligente. | *Soll* cuenta lo que dicen otros.
+T | Dicen que el hotel es muy lindo. (con «sollen») | Das Hotel soll sehr schön sein. | *Soll … sein*: nadie dice «dicen».
+# 4
+E | Er ___ nichts gesehen haben. (es lo que él dice) | will / soll / muss | Lo dice él mismo, y no le creés: *will*.
+P | ¿Quién lo dice? | Der Zeuge will den Täter gesehen haben. | el testigo mismo / la policía / la gente | *Will* es lo que uno dice de sí mismo.
+P | ¿Quién lo dice? | Der Täter soll geflohen sein. | otros / el ladrón mismo / nadie: es seguro | *Soll* cuenta lo que se dice de alguien.
+Q | Decilo con «wollen»: no le creés. | Sie sagt, dass sie nichts gewusst hat. | Sie will nichts gewusst haben. | *Will*, y al final *gewusst haben*.
+# 5
+Q | Decilo con «angeblich», sin modal. | Er soll krank sein. | Er ist angeblich krank. ~ Angeblich ist er krank. | *Angeblich*, «supuestamente», ya dice que es un rumor.
+Q | Decilo con «vermutlich», sin modal. | Sie dürfte zu Hause sein. | Sie ist vermutlich zu Hause. ~ Vermutlich ist sie zu Hause. | *Vermutlich* es «probablemente».
+E | Er wird ___ im Stau stehen. (me imagino) | wohl / angeblich / dürfte | *Wird … wohl* es «estará en un embotellamiento».
+# 6
+P | ¿Qué quiere decir? | Er musste lange arbeiten. | Tuvo que trabajar mucho. / Debe de haber trabajado mucho. / Dicen que trabajó mucho. | *Musste* es la obligación, en pasado.
+P | ¿Qué quiere decir? | Er muss lange gearbeitet haben. | Debe de haber trabajado mucho. / Tuvo que trabajar mucho. / Tiene que trabajar mucho. | *Muss* en presente y *gearbeitet haben*: una suposición.
+T | Tuvo que esperar. (él) | Er musste warten. ~ Er hat warten müssen. | Una obligación que pasó: *musste*.
+T | Debe de haber esperado mucho. (él; mucho tiempo: lange) | Er muss lange gewartet haben. | Lo suponés vos: *muss … gewartet haben*.
+# 7
+Q | Suponelo con «werden». | Sicher hat er den Bus verpasst. | Er wird den Bus verpasst haben. ~ Er wird wohl den Bus verpasst haben. | «Habrá perdido el colectivo»: *wird … verpasst haben*.
+E | Bis Freitag werde ich das Buch gelesen ___. | haben / sein / werden | «Habré leído»: *gelesen haben*.
+# 8
+E | Du ___ müde aus. | siehst / klingst / scheinst | Lo ves en la cara: *aussehen*.
+E | Eine Woche am Meer? Das ___ toll! | klingt / sieht aus / findet | Lo oís: *klingen*.
+E | Er scheint ___ schlafen. | zu / dass / um | *Scheinen* va con *zu*: «parece dormir».
+D | Sie muss den Termin vergessen haben. | *Muss* segundo y *vergessen haben* al final: lo supone.
+D | Er soll sehr reich sein. | *Soll*: lo dicen, no lo asegura el que habla.

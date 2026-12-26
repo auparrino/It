@@ -58,10 +58,10 @@ WEEK = {
             },
             {
                 "h": "Comida: Tomaten, Wurst, Keks, Senf",
-                "r": "***Das ist mir Wurst***, me da igual. ***Du gehst mir auf den Keks***, me tenés harto. Son para amigos, no para un mail.",
+                "r": "***Das ist mir wurst***, me da igual. ***Du gehst mir auf den Keks***, me tenés harto. Son para amigos, no para un mail. En esta frase *wurst* va con minúscula: ya no es la salchicha, es «indiferente».",
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["Tomaten auf den Augen haben", "no ver lo evidente", "no ver lo que tenés adelante"],
-                    ["Das ist mir Wurst.", "me da igual", "me da lo mismo"],
+                    ["Das ist mir wurst.", "me da igual", "me da lo mismo"],
                     ["Jetzt geht es um die Wurst.", "llegó el momento decisivo", "es ahora o nunca"],
                     ["jemandem auf den Keks gehen", "molestar a alguien", "romperle la paciencia a alguien"],
                     ["seinen Senf dazugeben", "opinar sin que te pregunten", "meter la cuchara"],
@@ -70,7 +70,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["Hast du *Tomaten auf den Augen*? Das Schild ist doch direkt vor dir!", "¿Estás ciego? ¡El cartel está justo adelante tuyo!"],
-                    ["Ob wir Pizza oder Pasta essen, *ist mir Wurst*.", "Si comemos pizza o pasta, me da igual."],
+                    ["Ob wir Pizza oder Pasta essen, *ist mir wurst*.", "Si comemos pizza o pasta, me da igual."],
                     ["Mein Kollege *geht mir* mit seinen Witzen *auf den Keks*.", "Mi compañero me tiene harto con sus chistes."],
                     ["Muss er immer *seinen Senf dazugeben*?", "¿Siempre tiene que meter la cuchara?"],
                 ],
@@ -78,7 +78,7 @@ WEEK = {
                 "q": [
                     q("Completá: *Du gehst ___ auf den Keks!*", "mir", ["mir", "mich", "ich"],
                       why="*jemandem auf den Keks gehen*: al que molestan va en dativo, *mir*. Como nuestro «me tenés harto»."),
-                    q("*Das ist mir Wurst* significa…", "me da igual", ["me da igual", "me parece raro", "estoy harto"],
+                    q("*Das ist mir wurst* significa…", "me da igual", ["me da igual", "me parece raro", "estoy harto"],
                       why="Salchicha es «me da igual». Lo que parece raro es *spanisch*, y estar harto, *die Nase voll haben*."),
                 ],
             },
@@ -197,9 +197,9 @@ WEEK = {
             },
             {
                 "h": "Humor y registro: cuándo sí y cuándo no",
-                "r": "Casi todas son para hablar con amigos. En un mail, *das ist mir Wurst* pasa a *das ist mir **gleichgültig***. Si dudás, entendelas y no las uses.",
+                "r": "Casi todas son para hablar con amigos. En un mail, *das ist mir wurst* pasa a *das ist mir **gleichgültig***. Si dudás, entendelas y no las uses.",
                 "table": {"head": ["Coloquial (amigos)", "Neutro o formal"], "rows": [
-                    ["Das ist mir Wurst.", "Das ist mir gleichgültig."],
+                    ["Das ist mir wurst.", "Das ist mir gleichgültig."],
                     ["Ich habe die Nase voll.", "Ich bin mit der Situation sehr unzufrieden."],
                     ["Ich verstehe nur Bahnhof.", "Das ist mir leider nicht ganz klar."],
                     ["Du gehst mir auf den Keks.", "Das stört mich."],
@@ -210,8 +210,8 @@ WEEK = {
                     ["*Alles hat ein Ende, nur die Wurst hat zwei.*", "Todo tiene un final, solo la salchicha tiene dos (dicho en broma para cerrar algo)."],
                 ],
                 "q": [
-                    q("En un mail formal, en vez de *Das ist mir Wurst*, escribís…", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Das ist mir Käse.", "Das ist nicht mein Bier."],
-                      why="*gleichgültig* es «indiferente», de registro neutro. *Käse* y *Bier* son tan de la charla como *Wurst*."),
+                    q("En un mail formal, en vez de *Das ist mir wurst*, escribís…", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Das ist mir Käse.", "Das ist nicht mein Bier."],
+                      why="*gleichgültig* es «indiferente», de registro neutro. *Käse* y *Bier* son tan de la charla como *wurst*."),
                     q("*Ich glaub, mein Schwein pfeift!* expresa…", "asombro", ["asombro", "suerte", "tristeza"],
                       why="Es una exclamación de sorpresa: «¡no lo puedo creer!». La suerte es *Schwein haben*."),
                 ],
@@ -348,7 +348,7 @@ WEEK = {
         ["jemanden auf den Arm nehmen", "tomarle el pelo a alguien", "Willst du mich auf den Arm nehmen?"],
         ["ein Auge zudrücken", "hacer la vista gorda", "Kannst du nicht ein Auge zudrücken?"],
         ["kalte Füße bekommen", "arrugar, echarse atrás", "Kurz vor dem Sprung bekam sie kalte Füße."],
-        ["Das ist mir Wurst.", "me da igual", "Ob es regnet oder nicht, das ist mir Wurst."],
+        ["Das ist mir wurst.", "me da igual", "Ob es regnet oder nicht, das ist mir wurst."],
         ["Ich verstehe nur Bahnhof.", "no entiendo nada", "Bei Physik verstehe ich nur Bahnhof."],
         ["einen Kater haben", "estar de resaca", "Nach der Feier hatte er einen Kater."],
     ],
@@ -360,7 +360,7 @@ WEEK = {
         ch(0, "¿Qué significa?", "Ich habe die Nase voll.", "Estoy harto.", ["Estoy harto.", "Estoy resfriado.", "Estoy lleno."], "*die Nase voll haben* = estar harto."),
         ch(0, "Elegí el verbo.", "Auf der Party gestern ___ der Bär!", "steppte", ["steppte", "lief", "schlief"], "*Da steppt der Bär*: había fiesta en serio."),
         ch(0, "Elegí el pronombre.", "Du gehst ___ auf den Keks.", "mir", ["mir", "mich", "ich"], "*jemandem auf den Keks gehen*: dativo."),
-        ch(0, "Elegí la palabra.", "Pizza oder Pasta? Das ist mir ___.", "Wurst", ["Wurst", "Käse", "Senf"], "*Das ist mir Wurst* = me da igual."),
+        ch(0, "Te preguntan si querés pizza o pasta y te da lo mismo.", "Pizza oder Pasta? – ___", "Das ist mir wurst.", ["Das ist mir wurst.", "Das ist nicht mein Bier.", "Da liegt der Hund begraben."], "*Das ist mir wurst*, me da igual. *Das ist nicht mein Bier* es «no es asunto mío», y *da liegt der Hund begraben*, «ahí está el problema»."),
         cz(0, "Escribí la palabra que falta («arrugó»).", "Kurz vor der Hochzeit bekam er kalte ___.", "Füße", note="*kalte Füße bekommen* = echarse atrás por miedo. " + MAY),
         cz(0, "Escribí la partícula separable.", "Diesmal drücke ich noch ein Auge ___.", "zu", note="*ein Auge zudrücken*: separable."),
         cz(0, "Escribí la palabra («resaca»).", "Nach der Party hatte sie einen ___.", "Kater", note="*einen Kater haben* = estar de resaca. " + MAY),
@@ -416,7 +416,7 @@ WEEK = {
         cz(2, "Escribí el pronombre que retoma.", "Wer mir hilft, ___ helfe ich auch.", "dem", note="*wer* es nominativo en su parte, pero *helfen* pide dativo en la principal → *dem* (obligatorio, porque los casos no coinciden)."),
         ch(2, "Encontrá el error.", "¿Qué oración tiene un error?", "Wer Fragen hat, er kann mich anrufen.", ["Wer Fragen hat, er kann mich anrufen.", "Wer Fragen hat, kann mich anrufen.", "Wer Fragen hat, der kann mich anrufen."], "Se retoma con *der* (o con nada), no con *er*; y después va el verbo."),
         tr(2, "El que tenga preguntas puede llamarme.", "Wer Fragen hat, kann mich anrufen.", ["Wer Fragen hat, kann mich anrufen.", "Wer Fragen hat, der kann mich anrufen.", "Wer eine Frage hat, kann mich anrufen.", "Wer eine Frage hat, der kann mich anrufen.", "Wer Fragen hat, kann mich gerne anrufen.", "Wer Fragen hat, kann mich gern anrufen.", "Wer Fragen hat, darf mich anrufen.", "Wer Fragen hat kann mich anrufen."], "«El que tenga» (subjuntivo) → *Wer … hat* (indicativo); después, verbo de la principal."),
-        ty(2, "Pasá a registro formal (con *gleichgültig*).", "Das ist mir Wurst.", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Es ist mir gleichgültig.", "Das ist für mich gleichgültig."], "*gleichgültig* = indiferente; registro neutro o formal."),
+        ty(2, "Pasá a registro formal (con *gleichgültig*).", "Das ist mir wurst.", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Es ist mir gleichgültig.", "Das ist für mich gleichgültig."], "*gleichgültig* = indiferente; registro neutro o formal."),
         ty(2, "Escribí el refrán alemán.", "«De tal palo, tal astilla.»", "Der Apfel fällt nicht weit vom Stamm.", note="*Der Apfel fällt nicht weit vom Stamm*."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
