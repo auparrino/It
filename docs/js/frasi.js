@@ -33,6 +33,13 @@
   var UI = DATA.ui || {};
   var STOP = DATA.STOP || [];
 
+  /* The letters of a word: Latin with its accents and Greek (the capitals
+     apart, to know a name or the first word of a sentence).  Punctuation
+     includes the Greek high dot (·); its question mark is the «;». */
+  var LET = "A-Za-zÀ-ÿ\u0370-\u03ff\u1f00-\u1fff";
+  var CAP = /^[A-ZÀ-ÝΆΈ-ΏΑ-Ϋ]/;
+  var EDGE = /^[.,!?;:…·"]+|[.,!?;:…·"]+$/g;
+
   /* ------------------------------------------------------------- índice */
 
   // p[3], optional: the register (f formal, n neutral, c colloquial, e
@@ -51,6 +58,7 @@
         es: p[1],
         reg: p[3] || "",
         work: WORK.indexOf(s) >= 0 ? 1 : 0,
+        bad: p[4] || null, // the wrong options of the «Adiviná», written by hand: [[phrase, why]…]
         note: (REGISTRO[p[3]] ? REGISTRO[p[3]] + " " : "") + (p[2] || "")
       });
     });
@@ -60,14 +68,18 @@
   ALL.forEach(function (f) { BY_ID[f.id] = f; });
 
   // A word capitalised in mid-sentence is a name (Firenze, Copacabana, Borges).
-  var PROPER = {};
+  // (a Greek question ends in «;», and what follows starts another sentence)
+  var PROPER = {}, SENT = (root.LANG || {}).code === "el" ? /[.!?…;]$/ : /[.!?…]$/;
   ALL.forEach(function (f) {
     var t = String(f.it).replace(/«|»/g, "").split(/\s+/);
     for (var i = 1; i < t.length; i++) {
-      var w = t[i].replace(/^[.,!?;:…"]+|[.,!?;:…"]+$/g, "");
-      if (/^[A-ZÀ-Ý]/.test(w) && !/[.!?…]$/.test(t[i - 1])) PROPER[w] = true;
+      var w = t[i].replace(EDGE, "");
+      if (CAP.test(w) && !SENT.test(t[i - 1])) PROPER[w] = true;
     }
   });
+  // German nouns keep it too when they open the phrase (FRASI_DATA.mayus):
+  // «Kopf hoch!».
+  (DATA.mayus || []).forEach(function (w) { PROPER[w] = true; });
 
   // The week each scene opens (none: open from the start).
   var SCENE_WEEK = {};
@@ -109,7 +121,7 @@
      nouns keep their capital (PROPER is filled at load, see above). */
   function tileWords(s) {
     return tiles(s).map(function (t) {
-      var w = t.replace(/^[.,!?;:…"]+|[.,!?;:…"]+$/g, "");
+      var w = t.replace(EDGE, "");
       return PROPER[w] ? w : w.charAt(0).toLowerCase() + w.slice(1);
     }).filter(Boolean);
   }
@@ -118,16 +130,22 @@
   // accents or cedilla.  Phrase drills train speed of recall, so a missing
   // accent on a phone keyboard is not an error here (the grammar rounds stay
   // strict).  A hyphen counts as a space (chamo-me = chamo me) and the
-  // apostrophe disappears (dov'è = dove, d'água = dagua).
+  // apostrophe disappears (dov'è = dove, d'água = dagua).  The German ß is
+  // ss (heißt = heisst).  Greek: the final sigma is a sigma (ς = σ), the
+  // apostrophe parts two words (απ' όσο) and the two spellings of a word are
+  // one (FRASI_DATA.same: τη / την).
+  var SAME = DATA.same || {}, APO = (root.LANG || {}).code === "el" ? " " : "";
   function words(s) {
     return String(s == null ? "" : s)
       .toLowerCase()
-      .normalize("NFD").replace(/[̀-ͯ]/g, "")
+      .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss")
       .replace(/[’‘`´]/g, "'")
-      .replace(/'/g, "")
-      .replace(/[^a-z0-9 ]+/g, " ")
+      .replace(/'/g, APO)
+      .replace(/ς/g, "σ")
+      .replace(/[^a-z0-9α-ω ]+/g, " ")
       .split(/\s+/)
-      .filter(Boolean);
+      .filter(Boolean)
+      .map(function (w) { return Object.prototype.hasOwnProperty.call(SAME, w) ? SAME[w] : w; });
   }
 
   // Longest common subsequence of two word lists.
@@ -189,6 +207,7 @@
     return root.Lezione || (typeof require === "function" ? (function () { try { return require("./lezione.js"); } catch (e) { return null; } })() : null);
   }
 
+  var TOKEN = new RegExp("^([«\"(¿¡]*)([" + LET + "'-]+)([.,;:!?»\")…·]*)$");
   function tableTraps(T, sentence, rnd, week) {
     // T.from: the week each table starts to count (a contraction is not a
     // trap before the week that teaches it).
@@ -198,7 +217,7 @@
     var rule = [], soft = [];
     var has = function (o, k) { return !!o && Object.prototype.hasOwnProperty.call(o, k); };
     toks.forEach(function (t, i) {
-      var m = t.match(/^([«"(¿¡]*)([A-Za-zÀ-ÿ'-]+)([.,;:!?»")…]*)$/);
+      var m = t.match(TOKEN);
       if (!m) return;
       var w = m[2], low = w.toLowerCase();
       if (i > 0 && w[0] !== low[0]) return;          // a name (Rio, Bia) stays as it is
@@ -242,12 +261,12 @@
      palavra a, ci vediamo → vediamo ci): wrong by its form, never by its
      sense, and never another right order (Não sei / Sei não).  The
      punctuation stays where it was. */
-  var GLUE = {};
+  var GLUE = {}, WORD1 = new RegExp("^[" + LET + "']+$");
   (DATA.glue || []).forEach(function (w) { GLUE[w] = true; });
   function orderVariants(sentence) {
     var toks = String(sentence).split(" ");
     var parts = toks.map(function (t) {
-      var m = t.match(/^([«"(¿¡]*)(.*?)([.,;:!?»")…]*)$/);
+      var m = t.match(/^([«"(¿¡]*)(.*?)([.,;:!?»")…·]*)$/);
       return { pre: m[1], w: m[2], post: m[3] };
     });
     var out = [];
@@ -256,7 +275,7 @@
       // not across a comma or a stop, not with a name or a quoted word
       if (!a.w || !b.w || a.post || b.pre || a.pre || /[«"]/.test(b.post)) continue;
       if (!GLUE[a.w.toLowerCase()] || a.w.toLowerCase() === b.w.toLowerCase()) continue;
-      if ((i > 0 && PROPER[a.w]) || PROPER[b.w] || !/^[A-Za-zÀ-ÿ']+$/.test(b.w)) continue;
+      if ((i > 0 && PROPER[a.w]) || PROPER[b.w] || !WORD1.test(b.w)) continue;
       var c = parts.map(function (p) { return { pre: p.pre, w: p.w, post: p.post }; });
       var first = a.w.charAt(0) !== a.w.charAt(0).toLowerCase();
       var wa = b.w, wb = a.w;
@@ -305,7 +324,7 @@
   function similar(f, n, side) {
     var key = function (x) { return String(x[side] || ""); };
     var toks = function (x) {
-      return key(x).toLowerCase().split(/[^a-zà-ÿ']+/).filter(function (w) { return w.length > 2; });
+      return key(x).toLowerCase().split(/[^a-zà-ÿ\u0370-\u03ff\u1f00-\u1fff']+/).filter(function (w) { return w.length > 2; });
     };
     var mine = toks(f), used = {};
     used[key(f)] = true;
@@ -352,12 +371,13 @@
 
   /* Cloze en contexto: la frase entera, una palabra para recordar.
      Recuperar una palabra dentro de su bloque la ata al bloque (Nation 2013). */
+  var NOLET = new RegExp("^[^" + LET + "]+|[^" + LET + "]+$", "g"), LETS = new RegExp("^[" + LET + "]+$");
   function clozeItem(f) {
     var toks = tiles(f.it);
     var cands = [];
     toks.forEach(function (t, i) {
-      var core = t.replace(/^[^A-Za-zÀ-ÿ]+|[^A-Za-zÀ-ÿ]+$/g, "");
-      if (core.length >= 3 && /^[A-Za-zÀ-ÿ]+$/.test(core) &&
+      var core = t.replace(NOLET, "");
+      if (core.length >= 3 && LETS.test(core) &&
           STOP.indexOf(core.toLowerCase()) < 0) cands.push({ i: i, core: core });
     });
     if (!cands.length) return tilesItem(f);
@@ -394,7 +414,9 @@
      y si tampoco, dos opciones.  Sin ninguna versión equivocada posible
      no hay «Adiviná»: null, y la frase se presenta con su tarjeta.
      `why` marca las opciones armadas sin una regla del diagnóstico (el
-     orden), para poder decir qué tienen de malo. */
+     orden), para poder decir qué tienen de malo.  Si el paquete trae las
+     opciones malas escritas (el quinto campo: alemán, griego), son
+     ésas, cada una con su porqué. */
   function guessItem(f, rnd) {
     rnd = rnd || Math.random;
     var seen = {};
@@ -404,14 +426,18 @@
       var k = words(t).join(" ");
       // a one- or two-word phrase keeps its shape: «Dai!» is «come on!», not
       // «da + i» to be split into «Da il!»
-      if (seen[k] || (n0 <= 2 && words(t).length !== n0)) return false;
+      if (seen[k] || (!f.bad && n0 <= 2 && words(t).length !== n0)) return false;
       seen[k] = true;
       return true;
     };
     // the same phrase with a real form that competes (rivales.js) before the
     // typical mistakes, and of these only the ones made of real words
     var Rv = root.Rivales, others = [], why = {};
-    if (Rv && n0 > 2) {
+    if (f.bad) {
+      f.bad.forEach(function (b) { if (fresh(b[0])) { others.push(b[0]); why[b[0]] = b[1]; } });
+      if (!others.length) return null;                 // one word («Βοήθεια!»): nothing to mistake it for
+    }
+    if (!others.length && Rv && n0 > 2) {
       var rc = Rv.choice({ answer: f.it, prompt: "", stem: f.es, accept: [f.it] }, { week: f.week, rnd: rnd });
       if (rc) others = rc.options.filter(function (o) { return o !== f.it; }).filter(fresh).slice(0, 2);
     }
@@ -442,7 +468,7 @@
      when the diagnosis of the language has nothing specific to say
      («Tu opción dice *dos* donde va *dois*.»). */
   function explainOption(option, it) {
-    var clean = function (s) { return tiles(s).map(function (t) { return t.replace(/^[.,!?;:…"¿¡()]+|[.,!?;:…"()]+$/g, ""); }); };
+    var clean = function (s) { return tiles(s).map(function (t) { return t.replace(/^[.,!?;:…·"¿¡()]+|[.,!?;:…·"()]+$/g, ""); }); };
     var o = clean(option), a = clean(it.answer);
     var low = function (x) { return x.toLowerCase(); };
     var i = 0;
@@ -453,6 +479,7 @@
     if (it.why && it.why[option] === "order") {
       return "Es el orden: se dice *" + low(good) + "*, no *" + low(bad) + "*. El artículo, la preposición y el pronombre van antes de su palabra.";
     }
+    if (it.why && it.why[option] && it.why[option] !== "order") return it.why[option];
     if (!bad && !good) return "";
     if (!bad) return "A tu opción le falta *" + good + "*.";
     if (!good) return "Tu opción tiene *" + bad + "* de más.";
@@ -532,6 +559,7 @@
     d = d || new Date();
     var talk = ALL.filter(function (f) { return !f.work; });
     var pool = week ? talk.filter(function (f) { return (f.week || 1) <= week; }) : talk;
+    if (!pool.length && week && SCENES.length) return null;   // no scene open yet: the app shows a word
     if (!pool.length) pool = talk;
     if (!pool.length) return null;                  // a package without phrases yet
     var n = d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate();

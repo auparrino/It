@@ -12,7 +12,7 @@
  *     de las tablas: sayIndex), con «A → B» leído como «A, B»;
  *   - las palabras de la semana y su ejemplo (la frase del día, el repaso);
  *   - las fichas de preposiciones y de verbos, «La misma frase, otro sentido»
- *     y el dictogloss.
+ *     el dictogloss y las frases de todos los días.
  * Si app.js cambia lo que lee, cambiar esto también: lo que no esté grabado
  * suena con la voz del teléfono, así que un desfase no rompe nada.
  */
@@ -155,5 +155,7 @@ if (ctx.Taller) {
   ctx.Taller.CONTESTA.concat(ctx.Taller.CORTE, ctx.Taller.CARTEL, ctx.Taller.MAYUS).forEach(function (x) { add(ctx.Taller.item(x).say); if (x.t === "contesta") add(x.s); });
   ctx.Taller.CRECE.forEach(function (c) { ctx.Taller.sube(c.id).forEach(function (it) { add(it.say); }); });
 }
+// las frases de todos los días, escena por escena
+if (ctx.Frasi && ctx.Frasi.SCENES) ctx.Frasi.SCENES.forEach(function (e) { ctx.Frasi.ofScene(e.id).forEach(function (p) { add(p.it); }); });
 if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
 process.stdout.write(JSON.stringify(out));

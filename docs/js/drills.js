@@ -1380,8 +1380,11 @@
     var intros = [], drills = [], filler = review.slice();
     // a package without phrase scenes yet (a language that is starting):
     // the words of the week take their place
-    var noScenes = !Frasi || !Frasi.SCENES || !Frasi.SCENES.length;
-    if (noScenes && week) vocabSession(course, week, state, 3).forEach(function (it) { if (!seenIds[it.id]) { filler.push(it); seenIds[it.id] = true; } });
+    // (or whose first scene opens later: Greek, week 2)
+    var noScenes = !Frasi || !Frasi.SCENES || !Frasi.SCENES.length ||
+      !Frasi.openScenes(Math.min((state && state.unlocked) || 1, 52)).length;
+    // (and beside them where there is no conjugator yet: German)
+    if ((noScenes || !Conj) && week) vocabSession(course, week, state, 3).forEach(function (it) { if (!seenIds[it.id]) { filler.push(it); seenIds[it.id] = true; } });
     if (!noScenes) {
       var sc = nextScene(state);
       Frasi.ofScene(sc.id).filter(function (f) {

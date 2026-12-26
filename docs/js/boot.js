@@ -30,13 +30,13 @@
           fonts: ["fonts/fraunces-normal.woff2", "fonts/fraunces-italic.woff2"] },
     // El alemán: las 52 semanas de A1 a C1, sin todos los módulos todavía.
     // missing: los archivos del paquete que todavía no tiene (el núcleo
-    // anda sin ellos: sin frases, banco…).
+    // anda sin ellos: sin banco…).
     de: { name: "Deutsch", flag: "🇩🇪", brand: "Weg C1", storage: "wegc1",
           blurb: "Alemán desde cero hasta C1 en un año, con los Alpes y el cielo blanco y azul de Baviera.",
           themeColor: { light: "#bfdcf3", dark: "#13253c" }, bg: "#f7f5f0",
           fonts: ["fonts/grenze-gotisch.woff2"],
-          missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
-                    "idee_data.js", "diagnosi.js",
+          missing: ["conjugator.js", "trabajo_data.js", "formule_data.js",
+                    "diagnosi.js",
                     "freq_data.js", "ascolto_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js",
@@ -47,7 +47,7 @@
           blurb: "Griego moderno desde el alfabeto, con el blanco de cal y el azul de las islas del Egeo.",
           themeColor: { light: "#a9d8ee", dark: "#0c2238" }, bg: "#fbfcfd",
           fonts: ["fonts/gfs-didot-greek.woff2", "fonts/gfs-didot-latin.woff2", "fonts/noto-greek-400.woff2", "fonts/noto-greek-700.woff2", "fonts/noto-greek-400-italic.woff2"],
-          missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
+          missing: ["conjugator.js", "trabajo_data.js", "formule_data.js",
                     "idee_data.js", "diagnosi.js",
                     "freq_data.js", "ascolto_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",

@@ -398,7 +398,63 @@
       { id: "el-to", week: 37, b: 0, t: "El libro lo leí", de: "Διάβασα το βιβλίο.", es: "adelantar, y repetir", pasos: [
         ["Cambiá «το βιβλίο» por la palabrita.", "Το διάβασα.", "Lo leí.", "*Το* delante del verbo."],
         ["Ahora poné la cosa adelante, y dejá la palabrita.", "Το βιβλίο το διάβασα.", "El libro lo leí.", "Se dice dos veces: *το βιβλίο* y *το*."],
-        ["Decí que no.", "Το βιβλίο δεν το διάβασα.", "El libro no lo leí.", "*Δεν* va antes de *το*, no al principio."]] }
+        ["Decí que no.", "Το βιβλίο δεν το διάβασα.", "El libro no lo leí.", "*Δεν* va antes de *το*, no al principio."]] },
+      { id: "el-tous", week: 9, b: 0, t: "Conozco a tus amigos", de: "Ξέρω τον φίλο σου.", es: "τους, τις", pasos: [
+        ["Que sean varios.", "Ξέρω τους φίλους σου.", "Conozco a tus amigos.", "*Τον φίλο* pasa a *τους φίλους*: los dos terminan en *-ους*."],
+        ["Ahora, tus amigas.", "Ξέρω τις φίλες σου.", "Conozco a tus amigas.", "*Οι φίλες*, cuando son las que conocés, llevan *τις*."],
+        ["Decí que no.", "Δεν ξέρω τις φίλες σου.", "No conozco a tus amigas.", "*Δεν* delante del verbo, y lo demás no se toca."]] },
+      { id: "el-aresei-crece", week: 9, b: 3, t: "Me gusta, me gustan", de: "Μου αρέσει ο καφές.", es: "αρέσει, αρέσουν", pasos: [
+        ["Cambiá el café por las aceitunas. (οι ελιές)", "Μου αρέσουν οι ελιές.", "Me gustan las aceitunas.", "Son varias: *αρέσουν*, igual que «gustan»."],
+        ["Decí que no.", "Δεν μου αρέσουν οι ελιές.", "No me gustan las aceitunas.", "*Δεν* va antes de *μου*, no entre *μου* y el verbo."],
+        ["Preguntale a un amigo si le gustan.", "Σου αρέσουν οι ελιές;", "¿Te gustan las aceitunas?", "«Te» es *σου*, y el signo de pregunta es *;*."]] },
+      { id: "el-sikono", week: 10, b: 1, t: "Me levanto, nos levantamos", de: "Σηκώνομαι νωρίς.", es: "-ομαι, -όμαστε, -εσαι", pasos: [
+        ["Vos y tu familia: nosotros.", "Σηκωνόμαστε νωρίς.", "Nos levantamos temprano.", "Con «nosotros» la fuerza se corre: *σηκωνόμαστε*."],
+        ["Decí que el domingo no. (την Κυριακή)", "Δεν σηκωνόμαστε νωρίς την Κυριακή. ~ Την Κυριακή δεν σηκωνόμαστε νωρίς.", "El domingo no nos levantamos temprano.", "«El domingo» va sin «en»: *την Κυριακή*."],
+        ["Preguntale a un amigo si se levanta temprano.", "Σηκώνεσαι νωρίς;", "¿Te levantás temprano?", "Con «vos», *-εσαι*, y la fuerza vuelve a su lugar."]] },
+      { id: "el-tismarias", week: 15, b: 0, t: "La casa de María", de: "Το σπίτι είναι μεγάλο.", es: "της, του, ενός", pasos: [
+        ["Decí que es de María. (η Μαρία)", "Το σπίτι της Μαρίας είναι μεγάλο.", "La casa de María es grande.", "Ningún «de»: *της*, y el nombre suma una *ς*."],
+        ["Ahora es de Nikos. (ο Νίκος)", "Το σπίτι του Νίκου είναι μεγάλο.", "La casa de Nikos es grande.", "*Του*, y *Νίκος* pasa a *Νίκου*."],
+        ["Ahora es de un amigo. (ένας φίλος)", "Το σπίτι ενός φίλου είναι μεγάλο.", "La casa de un amigo es grande.", "*Ένας* pasa a *ενός*, y *φίλος* a *φίλου*."]] },
+      { id: "el-min", week: 17, b: 4, t: "Abrí, no abras, abrila", de: "Άνοιξε την πόρτα!", es: "pedir y prohibir", pasos: [
+        ["Ahora prohibilo.", "Μην ανοίξεις την πόρτα!", "¡No abras la puerta!", "*Μην* con la forma que va con *να*: *ανοίξεις*."],
+        ["Prohibilo otra vez, con la palabrita en lugar de «την πόρτα».", "Μην την ανοίξεις!", "¡No la abras!", "Con *μην*, la palabrita va delante del verbo, como en «no la abras»."],
+        ["Ahora pedilo, con la palabrita.", "Άνοιξέ την!", "¡Abrila!", "En la orden va detrás y separada. *Άνοιξέ* suma un segundo acento."]] },
+      { id: "el-ponaei", week: 18, b: 2, t: "Me duele, me duelen", de: "Με πονάει το κεφάλι μου.", es: "πονάει, πονάνε, πόνεσε", pasos: [
+        ["Ahora te duelen los ojos. (τα μάτια)", "Με πονάνε τα μάτια μου. ~ Με πονούν τα μάτια μου. ~ Με πονάνε τα μάτια.", "Me duelen los ojos.", "Son dos: *πονάνε*. El verbo sigue a lo que duele, no a vos."],
+        ["Preguntale a un amigo si le duelen.", "Σε πονάνε τα μάτια σου; ~ Σε πονούν τα μάτια σου; ~ Σε πονάνε τα μάτια;", "¿Te duelen los ojos?", "Cambian las dos: *σε* y *σου*."],
+        ["Ayer te dolió la cabeza a vos. (Χθες)", "Χθες με πόνεσε το κεφάλι μου. ~ Με πόνεσε το κεφάλι μου χθες. ~ Χθες με πόνεσε το κεφάλι.", "Ayer me dolió la cabeza.", "Una sola cosa y ya pasó: *πόνεσε*."]] },
+      { id: "el-pigaina", week: 20, b: 4, t: "Iba todos los veranos, fui una vez", de: "Πηγαίνω στο χωριό.", es: "πήγαινα, πήγα", pasos: [
+        ["Cuando eras chico, todos los veranos. (Κάθε καλοκαίρι)", "Κάθε καλοκαίρι πήγαινα στο χωριό. ~ Πήγαινα στο χωριό κάθε καλοκαίρι.", "Todos los veranos iba al pueblo.", "Donde decimos «iba» va *πήγαινα*."],
+        ["El año pasado, una vez. (Πέρσι)", "Πέρσι πήγα στο χωριό. ~ Πήγα στο χωριό πέρσι. ~ Πέρσι πήγα στο χωριό μία φορά. ~ Πέρσι πήγα μία φορά στο χωριό.", "El año pasado fui al pueblo.", "Donde decimos «fui» va *πήγα*."],
+        ["Otra vez todos los veranos, pero nosotros. (Κάθε καλοκαίρι)", "Κάθε καλοκαίρι πηγαίναμε στο χωριό. ~ Πηγαίναμε στο χωριό κάθε καλοκαίρι.", "Todos los veranos íbamos al pueblo.", "«Íbamos» es *πηγαίναμε*, con la fuerza un lugar más adelante."]] },
+      { id: "el-pio", week: 23, b: 0, t: "Más alta, la más alta, tan alta", de: "Η Ελένη είναι ψηλή.", es: "πιο… από, η πιο, τόσο… όσο", pasos: [
+        ["Comparala con Nikos: es más alta. (ο Νίκος)", "Η Ελένη είναι πιο ψηλή από τον Νίκο. ~ Η Ελένη είναι ψηλότερη από τον Νίκο.", "Eleni es más alta que Nikos.", "El «que» es *από*, y detrás va *τον Νίκο*."],
+        ["Decí que es la más alta.", "Η Ελένη είναι η πιο ψηλή. ~ Η Ελένη είναι η ψηλότερη.", "Eleni es la más alta.", "Lo único que se suma es el artículo: *η πιο ψηλή*."],
+        ["Ahora es tan alta como Nikos. (τόσο… όσο)", "Η Ελένη είναι τόσο ψηλή όσο ο Νίκος. ~ Η Ελένη είναι τόσο ψηλή όσο και ο Νίκος.", "Eleni es tan alta como Nikos.", "Con *όσο* vuelve *ο Νίκος*: es él el que es alto."]] },
+      { id: "el-efyge", week: 27, b: 4, t: "El barco se fue, ya se había ido", de: "Το πλοίο έφυγε.", es: "έχει φύγει, είχε φύγει", pasos: [
+        ["Decilo con «έχω»: ya no está.", "Το πλοίο έχει φύγει. ~ Έχει φύγει το πλοίο.", "El barco ya se fue.", "*Έχει* cambia con la persona. *Φύγει* queda siempre igual."],
+        ["Cuando llegaste vos, ya no estaba. (Όταν έφτασα)", "Όταν έφτασα, το πλοίο είχε φύγει. ~ Όταν έφτασα το πλοίο είχε φύγει. ~ Όταν έφτασα, είχε φύγει το πλοίο. ~ Το πλοίο είχε φύγει όταν έφτασα.", "Cuando llegué, el barco se había ido.", "Pasó antes que lo otro: *είχε*, como nuestro «había»."],
+        ["Todavía está en el puerto: no se fue. (ακόμα)", "Το πλοίο δεν έχει φύγει ακόμα. ~ Το πλοίο δεν έχει φύγει ακόμη. ~ Δεν έχει φύγει ακόμα το πλοίο.", "El barco todavía no se fue.", "*Δεν* va delante de *έχει*."]] },
+      { id: "el-diavazetai", week: 28, b: 0, t: "Se lee fácil", de: "Διαβάζουν το βιβλίο εύκολα.", es: "-εται, -ονται, -όταν", pasos: [
+        ["Empezá por «Το βιβλίο», sin decir quién lee.", "Το βιβλίο διαβάζεται εύκολα.", "El libro se lee fácil.", "Nuestro «se» está en el final: *διαβάζεται*."],
+        ["Ahora son varios libros.", "Τα βιβλία διαβάζονται εύκολα.", "Los libros se leen fácil.", "Son varios: *διαβάζονται*."],
+        ["Volvé a un libro solo, y contá cómo era antes. (Παλιά)", "Παλιά το βιβλίο διαβαζόταν εύκολα. ~ Παλιά, το βιβλίο διαβαζόταν εύκολα. ~ Το βιβλίο διαβαζόταν εύκολα παλιά.", "Antes el libro se leía fácil.", "«Se leía» es *διαβαζόταν*, con la fuerza en *-ό-*."]] },
+      { id: "el-spasmeno", week: 30, b: 0, t: "Se rompió, está roto", de: "Έσπασε ο σωλήνας.", es: "-μένος, -μένο", pasos: [
+        ["Contá cómo está ahora. (είμαι)", "Ο σωλήνας είναι σπασμένος. ~ Είναι σπασμένος ο σωλήνας.", "El caño está roto.", "De *σπάω* sale *σπασμένος*, y copia a *ο σωλήνας*."],
+        ["Cambiá el caño por la ventana. (το παράθυρο)", "Το παράθυρο είναι σπασμένο. ~ Είναι σπασμένο το παράθυρο.", "La ventana está rota.", "*Το παράθυρο* pide *σπασμένο*, sin *ς*."],
+        ["Ayer ya estaba así. (Χθες)", "Χθες το παράθυρο ήταν σπασμένο. ~ Το παράθυρο ήταν σπασμένο χθες.", "Ayer la ventana estaba rota.", "Solo cambia *είναι*: *ήταν*."]] },
+      { id: "el-ithela-crece", week: 32, b: 0, t: "Quiero, quisiera", de: "Θέλω έναν καφέ.", es: "θα ήθελα, θα θέλαμε, θα θέλατε", pasos: [
+        ["Pedilo con más amabilidad.", "Θα ήθελα έναν καφέ.", "Quisiera un café.", "*Θα* con *ήθελα*, que es «quería»."],
+        ["Ahora piden los dos: dos cafés.", "Θα θέλαμε δύο καφέδες. ~ Θα θέλαμε δυο καφέδες.", "Querríamos dos cafés.", "Con «nosotros» se va la *ή* de adelante: *θέλαμε*."],
+        ["Sos el mozo: preguntá qué querrían tomar. (πίνω)", "Τι θα θέλατε να πιείτε;", "¿Qué querrían tomar?", "*Θα θέλατε* sirve para «ustedes» y para «usted»."]] },
+      { id: "el-ankai", week: 35, b: 0, t: "Aunque llueve, voy a salir", de: "Βρέχει. Θα βγω.", es: "αν και, παρόλο που, αλλά", pasos: [
+        ["Unilas con «αν και».", "Αν και βρέχει, θα βγω. ~ Θα βγω, αν και βρέχει. ~ Θα βγω αν και βρέχει.", "Aunque llueve, voy a salir.", "*Αν και* va con lo que molesta: la lluvia."],
+        ["Ahora con «παρόλο που».", "Παρόλο που βρέχει, θα βγω. ~ Θα βγω, παρόλο που βρέχει. ~ Θα βγω παρόλο που βρέχει.", "A pesar de que llueve, voy a salir.", "Lleva *που*, y el verbo no cambia."],
+        ["Ahora con «αλλά».", "Βρέχει, αλλά θα βγω. ~ Βρέχει αλλά θα βγω.", "Llueve, pero voy a salir.", "*Αλλά* va en el medio, delante de lo que hacés igual."]] },
+      { id: "el-legetai", week: 42, b: 2, t: "Se dice que, se espera que", de: "Ο υπουργός παραιτήθηκε.", es: "λέγεται ότι, αναμένεται να, φέρεται να", pasos: [
+        ["No lo afirmes vos: empezá con «Λέγεται».", "Λέγεται ότι ο υπουργός παραιτήθηκε. ~ Λέγεται ότι παραιτήθηκε ο υπουργός.", "Se dice que el ministro renunció.", "Es un dato que se cuenta: *ότι*, y el verbo no cambia."],
+        ["Todavía no pasó, se espera. (Αναμένεται)", "Αναμένεται να παραιτηθεί ο υπουργός. ~ Ο υπουργός αναμένεται να παραιτηθεί. ~ Αναμένεται ο υπουργός να παραιτηθεί.", "Se espera que el ministro renuncie.", "Lo que falta pasar va con *να*: *παραιτηθεί*."],
+        ["Es un rumor: «habría renunciado». (Ο υπουργός φέρεται…)", "Ο υπουργός φέρεται να παραιτήθηκε. ~ Ο υπουργός φέρεται να έχει παραιτηθεί.", "El ministro habría renunciado.", "*Φέρεται να* es el «habría» de los diarios."]] }
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

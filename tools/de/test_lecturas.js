@@ -3,7 +3,7 @@
  * tools/de/build_lecturas.py) leídas por el núcleo (docs/js/letture.js) con
  * la configuración alemana (docs/lang/de/letture_data.js): las letras (ä, ö,
  * ü, ß), las glosas, las glosas de opción múltiple, la caza y la sesión de
- * preguntas.  Y «Idee» / «Ideias» del italiano y del portugués
+ * preguntas.  Y «Idee» / «Ideias» del italiano y del portugués, e «Ideen» del alemán
  * (idee_data.js), que el núcleo suma a los demás episodios.
  *
  *   node tools/de/test_lecturas.js
@@ -22,12 +22,12 @@ function eq(a, b, msg) { ok(a === b, msg + " (" + JSON.stringify(a) + " ≠ " + 
   ok((Boot.LANGS.de.missing || []).indexOf(f) < 0, "boot.js: " + f + " ya no falta en el alemán");
   ok(Boot.langFiles("de").indexOf("lang/de/" + f) >= 0, "el service worker guarda " + f);
 });
-// idee_data.js: Italian and Portuguese have it, German and Greek do not
-["it", "pt"].forEach(function (c) {
+// idee_data.js: Italian, Portuguese and German have it
+["it", "pt", "de"].forEach(function (c) {
   ok(Boot.langFiles(c).indexOf("lang/" + c + "/idee_data.js") >= 0, c + ": el service worker guarda idee_data.js");
   ok(fs.existsSync(path.join(pack.langDir(c), "idee_data.js")), c + ": idee_data.js existe");
 });
-["de", "el"].forEach(function (c) {
+["el"].forEach(function (c) {
   ok(Boot.langFiles(c).indexOf("lang/" + c + "/idee_data.js") < 0 && !fs.existsSync(path.join(pack.langDir(c), "idee_data.js")), c + ": sin idee_data.js (missing)");
 });
 var names = Boot.ORDER.map(function (e) { return e.lang || e.core; });
@@ -122,8 +122,9 @@ eps.forEach(function (ep) {
   ok(L.isOpen(ep, {}, ep.week) && !L.isOpen(ep, {}, ep.week - 1), T + "se abre en su semana, no antes");
 });
 
-/* ---- Idee / Ideias: the «idee» series of Italian and Portuguese ---- */
-[["it", "Idee", ["vero", "falso", "non si dice"]], ["pt", "Ideias", ["verdadeiro", "falso", "não se diz"]]].forEach(function (x) {
+/* ---- Idee / Ideias / Ideen: the «idee» series ---- */
+[["it", "Idee", ["vero", "falso", "non si dice"]], ["pt", "Ideias", ["verdadeiro", "falso", "não se diz"]],
+ ["de", "Ideen", ["richtig", "falsch", "steht nicht im Text"]]].forEach(function (x) {
   var code = x[0], c = pack(code, { upTo: "letture.js", includeStop: true, strict: true }), Li = c.Letture;
   var list = Li.ofSeries("idee"), crs = pack.data(code, "course.json");
   ok(Array.isArray(c.IDEE_DATA) && c.IDEE_DATA.length > 0 && list.length === c.IDEE_DATA.length, code + ": IDEE_DATA entra entero en la serie «idee» (" + list.length + ")");

@@ -44,12 +44,13 @@ import vocab_norma as vn  # noqa: E402
 SALTEA = {13}
 WEEKS = [w for w in range(6, 26) if w not in SALTEA]
 TOL = 0.12
-N_DICTO = 20
+N_DICTO = 47
 
 NOMBRES = set(vn.plain(x) for x in """
 Vroni Jonas Huber Lucía Leni Rosi Kastanie Giesing Haidhausen Schwabing Isar München Münchens Hamburg Hamburger Rosario
 Argentinien Berlin Italien Gardasee Brenner Alpen Zugspitze Bern Ungarn Deutschland Bayern Viktualienmarkt Linde Carl
 Levi Strauss Buttenheim Amerika Oktoberfest Österreich Sepp Peter Fernández Clara Diego Karl Karls Julia Wien Tomás
+Lena Lukas Bruno Nina Ninas Paul Mia Tim Lea Max Freiburg Eva Sofia England Jana Berger Klein Yilmaz Amira Köln Keller
 """.split())
 
 # transparentes para quien habla castellano: se entienden al oírlas
@@ -59,6 +60,7 @@ Restaurant Restaurants Park Parks Bus Taxi Auto Autos Telefon Tomate Tomaten Min
 Interview Mikrofon Studio Idee Ideen Tango Gitarre Motor Balkon Internet Foto Fotos Million Millionen Jeans
 Mama Super Theater Liter Familie Stadion Professor Maschine Computer normal Kopie Papier perfekt Solidarität Moment
 Quiz Tourist Touristen Thema September November Februar Yerba oh pst äh na bravo
+Sofa Biologie Tenor Liste Listen
 """.split())
 
 

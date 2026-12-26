@@ -476,7 +476,40 @@
       { id: "de-doppel", week: 43, b: 5, t: "Tendría que haber llamado", de: "Ich habe nicht angerufen.", es: "hätte y los dos verbos del final", pasos: [
         ["Reprochátelo: «Tendría que haber llamado». (sollen)", "Ich hätte anrufen sollen.", "Tendría que haber llamado.", "*Hätte* va segundo, y al final los dos sin cambiar."],
         ["Empezá con «Ich weiß, dass…».", "Ich weiß, dass ich hätte anrufen sollen.", "Sé que tendría que haber llamado.", "La excepción: *hätte* no va último, va delante de los dos."],
-        ["Cambiá: podría haber llamado. (können; sigue «Ich weiß, dass…»)", "Ich weiß, dass ich hätte anrufen können.", "Sé que podría haber llamado.", "Mismo lugar: *hätte* y los dos sin cambiar."]] }
+        ["Cambiá: podría haber llamado. (können; sigue «Ich weiß, dass…»)", "Ich weiß, dass ich hätte anrufen können.", "Sé que podría haber llamado.", "Mismo lugar: *hätte* y los dos sin cambiar."]] },
+      { id: "de-gebe", week: 13, b: 7, t: "Se lo doy", de: "Ich gebe dem Kind das Buch.", es: "ihm, es, y cuál va primero", pasos: [
+        ["Cambiá «dem Kind» por la palabrita.", "Ich gebe ihm das Buch.", "Le doy el libro.", "*Das Kind* es de *das*, y el que recibe es *ihm*."],
+        ["Ahora al revés: dejá «dem Kind» y cambiá «das Buch».", "Ich gebe es dem Kind.", "Se lo doy al chico.", "*Es* es cortita y va pegada al verbo, antes de *dem Kind*."],
+        ["Cambiá las dos.", "Ich gebe es ihm.", "Se lo doy.", "Primero la cosa y después la persona. Es al revés que «se lo»."]] },
+      { id: "de-stelle", week: 14, b: 7, t: "Está, lo pongo, lo puse", de: "Das Buch steht im Regal.", es: "stehen y stellen", pasos: [
+        ["Contá que lo ponés ahí. (Ich…)", "Ich stelle das Buch ins Regal.", "Pongo el libro en la biblioteca.", "Ahora se mueve: *stelle*, y *ins* porque va hacia adentro."],
+        ["Ya lo hiciste.", "Ich habe das Buch ins Regal gestellt.", "Puse el libro en la biblioteca.", "*Habe* segundo y *gestellt* al final. Sigue siendo *ins*: hubo movimiento."],
+        ["Preguntá en qué lugar está.", "Wo steht das Buch? ~ Wo ist das Buch?", "¿Dónde está el libro?", "Está quieto: *wo*, y otra vez *steht*."]] },
+      { id: "de-groesser", week: 16, b: 0, t: "Más grande que, no tan grande como", de: "Hamburg ist groß.", es: "-er als, so … wie, am …-sten", pasos: [
+        ["Comparala con München: es más grande.", "Hamburg ist größer als München.", "Hamburgo es más grande que Múnich.", "No hay ningún «más»: *größer*, y el «que» es *als*."],
+        ["Ahora con Berlin: no es tan grande.", "Hamburg ist nicht so groß wie Berlin.", "Hamburgo no es tan grande como Berlín.", "Con *so* no se agrega *-er*, y el «como» es *wie*."],
+        ["Decí que Berlin es la más grande. (am…)", "Berlin ist am größten.", "Berlín es la más grande.", "*Am* adelante y *-ten* al final."]] },
+      { id: "de-warte", week: 22, b: 6, t: "Lo espero, la espero, espero que", de: "Ich warte auf den Bus.", es: "darauf, auf sie, darauf dass", pasos: [
+        ["Cambiá «auf den Bus» por una sola palabra.", "Ich warte darauf.", "Lo espero.", "Es una cosa: *auf* se pega y queda *darauf*."],
+        ["Ahora esperás a tu hermana: con «ella».", "Ich warte auf sie.", "La espero.", "Es una persona: *auf* y *sie*, separados."],
+        ["Decí que esperás que el colectivo llegue. (kommen)", "Ich warte darauf, dass der Bus kommt.", "Espero que llegue el colectivo.", "*Darauf* avisa, *dass* abre, y el verbo va al final."],
+        ["Preguntale a un amigo qué espera.", "Worauf wartest du?", "¿Qué esperás?", "Se pregunta por una cosa: *worauf*, todo junto."]] },
+      { id: "de-zwar", week: 29, b: 3, t: "No solo, ni, sí pero", de: "Das Zimmer ist klein. Es ist teuer.", es: "las parejas que unen", pasos: [
+        ["Unilas con «nicht nur».", "Das Zimmer ist nicht nur klein, sondern auch teuer.", "La pieza no solo es chica, también es cara.", "Después de *nicht nur* sigue *sondern auch*, no *aber*."],
+        ["Ahora, ninguna de las dos cosas. (weder)", "Das Zimmer ist weder klein noch teuer.", "La pieza no es ni chica ni cara.", "*Weder* ya dice que no: no va ningún *nicht*."],
+        ["Es chica, sí, pero barata. (zwar, billig)", "Das Zimmer ist zwar klein, aber billig. ~ Das Zimmer ist zwar klein, aber es ist billig.", "La pieza es chica, sí, pero barata.", "*Zwar* reconoce lo malo y avisa que viene un *aber*."]] },
+      { id: "de-spielend", week: 36, b: 2, t: "Los chicos que juegan en el parque", de: "Die Kinder spielen im Park.", es: "achicar una oración, y volver a abrirla", pasos: [
+        ["Metelo todo delante de «Kinder», con «-nd».", "die im Park spielenden Kinder", "los chicos que juegan en el parque", "Entre *die* y *Kinder* entra todo, y *spielend* suma *-en*."],
+        ["Decí lo mismo con «…, die …».", "die Kinder, die im Park spielen", "los chicos que juegan en el parque", "Se abre otra vez: *die* y el verbo al final."],
+        ["Volvé a la primera forma y contá que se ríen. (lachen)", "Die im Park spielenden Kinder lachen.", "Los chicos que juegan en el parque se ríen.", "El verbo de la oración es *lachen*. Lo demás dice qué chicos son."]] },
+      { id: "de-vergessen", week: 37, b: 2, t: "Debe de haberlo olvidado", de: "Er hat den Termin vergessen.", es: "suponer, negar, contar un rumor", pasos: [
+        ["No lo sabés, lo suponés casi seguro. (müssen)", "Er muss den Termin vergessen haben.", "Debe de haberse olvidado del turno.", "*Muss* en el lugar del verbo, y al final *vergessen haben*."],
+        ["Ahora, que es imposible. (können)", "Er kann den Termin nicht vergessen haben.", "No puede haberse olvidado del turno.", "Lo imposible va con *kann … nicht*. El final queda igual."],
+        ["Ahora, que es lo que dicen otros. (sollen)", "Er soll den Termin vergessen haben.", "Dicen que se olvidó del turno.", "*Soll* pasa el dato sin hacerte cargo."]] },
+      { id: "de-geholfen", week: 47, b: 1, t: "Ayer me ayudó mi hermano", de: "Mein Bruder hat mir gestern geholfen.", es: "la palabrita se adelanta", pasos: [
+        ["Empezá con «Gestern».", "Gestern hat mir mein Bruder geholfen. ~ Gestern hat mein Bruder mir geholfen.", "Ayer me ayudó mi hermano.", "*Mir* es cortita: va pegada a *hat*, delante de *mein Bruder*."],
+        ["Empezá con «Ich glaube, dass…».", "Ich glaube, dass mir mein Bruder gestern geholfen hat. ~ Ich glaube, dass mein Bruder mir gestern geholfen hat. ~ Ich glaube, dass mir gestern mein Bruder geholfen hat.", "Creo que mi hermano me ayudó ayer.", "*Hat* pasa al final, y *mir* puede ir pegada a *dass*."],
+        ["Destacá que fue a vos: empezá con «Mir».", "Mir hat mein Bruder gestern geholfen. ~ Mir hat gestern mein Bruder geholfen.", "A mí me ayudó ayer mi hermano.", "Adelante va lo que querés destacar. *Hat* no se mueve."]] }
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

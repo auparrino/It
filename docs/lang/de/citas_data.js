@@ -161,7 +161,28 @@
     "re-09": ["in fast allen Bereichen hervorragende Noten erhielten", "Für seine Studie bat er Offiziere, ihre Soldaten nach bestimmten Gesichtspunkten zu bewerten", "Anscheinend trauten die Offiziere einem Soldaten mit hübschem Gesicht und guter Körperhaltung automatisch zu, dass er zielgenau schießen"],
     "re-10": ["Gegenteiligen Belehrungen eines wohlgesinnten Befreiers würde sie keinen Glauben schenken", "schmerzhaft vom Licht geblendet und verwirrt", "nur an der Höhlenwand sei die Wirklichkeit zu finden"],
     "re-11": ["der erste Ort auf der Erde, an dem das Frauenwahlrecht denselben Regeln wie das Männerwahlrecht unterlag", "an einen dauerhaften Aufenthalt auf den Inseln knüpfte", "bereits vor dem Eintreffen von Elliot eine Rolle spielte"],
-    "re-12": ["Laut Milgram zeigte das Experiment keine schädlichen Auswirkungen auf die Psyche der Versuchspersonen", "ein Jahr nach dem Experiment erneut besucht und befragt", "Autoritätspersonen daher in Zukunft misstrauischer gegenüberstehen zu wollen"]
+    "re-12": ["Laut Milgram zeigte das Experiment keine schädlichen Auswirkungen auf die Psyche der Versuchspersonen", "ein Jahr nach dem Experiment erneut besucht und befragt", "Autoritätspersonen daher in Zukunft misstrauischer gegenüberstehen zu wollen"],
+    "i-02": ["Aber das Eis ist in den Ötztaler Alpen, und ein Journalist in Wien schreibt: «Ötzi».", "Italien ist hier, und Österreich ist nur 93 Meter weit weg.", "Und wo ist Bozen? In Italien. Aber viele Menschen dort sprechen Deutsch."],
+    "i-04": ["Ein Kind ist wie eine Pflanze: Es braucht Zeit und Licht.", "Aber eine Schülerin von Fröbel, Margarethe Schurz, wohnt jetzt in den USA. 1856 gründet sie auch einen.", "Erst 1860 haben die Kinder in Preußen wieder einen Kindergarten."],
+    "i-07": ["Dort muss er ein Jahr und einen Tag bleiben. Dann ist er frei", "regieren darf er nicht: Das wollen die Reichen allein machen.", "Aber der Satz kommt erst aus dem 19. Jahrhundert."],
+    "i-10": ["Die Leute beten jeden Tag für Fugger und seine Familie.", "Strom und Heizung kosten extra.", "Nach Mitternacht kostet es einen Euro: mehr als deine Miete im Jahr!"],
+    "i-13": ["Sie gibt den Raupen Blätter, wartet und zeichnet. So sieht sie alles", "Sie hat ihre Bilder verkauft und ist mit ihrer Tochter Dorothea nach Surinam in Südamerika gefahren.", "Merian malt jedes Tier mit seiner Pflanze: Das ist neu"],
+    "i-16": ["Gott ist gut, und niemand ist stärker als Gott. Warum gibt es dann Krieg, Krankheit und Schmerz?", "der Lehrer Pangloss bleibt optimistisch: Alles ist am besten so.", "Er sagt: «Anders ist es noch schlechter.»"],
+    "i-18": ["Der Präsident steht auf und sagt: «Ich erkläre die Sitzung für geschlossen!» Alle lachen.", "spricht vielleicht ein Wunsch mit. Wir wissen das nicht, weil er uns peinlich ist.", "Sie sagen, dass «offen» und «geschlossen» im Kopf sehr nah zusammen sind."],
+    "i-21": ["Dort verliebte sie sich in den Sohn Arthur. Das gefiel seiner Mutter nicht, und Bertha musste gehen.", "Viele Verlage wollten das Buch nicht.", "Eine Woche später fielen in Sarajevo zwei Schüsse"],
+    "i-24": ["Er kann nicht mehr ausgehen, weil seine Röcke im Pfandhaus sind.", "Einen Mann, der keinen ordentlichen Mantel trug, ließ man dort nicht hinein.", "Ein Rock, den man trägt, macht warm. Ein Rock, den man verkauft, ist nur eine Zahl."],
+    "i-27": ["Einer redet, alle warten, dann redet der Dolmetscher. Mit vier Sprachen dauert das ewig.", "Im Saal wird beschrieben, was sie in ihrer Heimatstadt selbst gesehen hat.", "Er wird zum Tode verurteilt und glaubt noch dann, dass das Urteil falsch übersetzt wurde."],
+    "i-29": ["wir bauen uns eine eigene Welt aus Sprache, Kunst und Wissenschaft. Das macht uns frei.", "Emmanuel Levinas machte sich die Haare weiß, war Cassirer und sagte immer wieder: «Ich bin versöhnlich.» Alle lachten.", "Heidegger wurde 1933 nicht nur Rektor in Freiburg, sondern auch Mitglied der NSDAP. Cassirer verlor seine Stelle, weil er Jude war, und ging ins Exil. 1945 starb er in New York. Auch Levinas war Jude."],
+    "i-31": ["Plötzlich ging es nicht mehr nur um Strom, denn wer Kreisky nicht mochte, hatte einen Grund mehr, Nein zu sagen.", "Ohne eine Volksabstimmung kann in Österreich kein Atomkraftwerk betrieben werden.", "Seit 2009 wird doch noch Strom produziert: Auf dem Gelände stehen Solarzellen."],
+    "i-33": ["an den gut besuchten Frageabenden bleibt man sogar anonym.", "In einem dunklen Kino in Paris sieht er die Nachrichten", "Die Nazis machten ihn noch strenger, und die junge Bundesrepublik behielt die verschärfte Version bis 1969."],
+    "i-35": ["Wenn er das Christentum angreift, ist das gefährlich. Wenn er schweigt, glauben alle, er habe keine Argumente.", "Lessing hat selbst Ärger mit einem Pfarrer gehabt und darf nicht mehr alles drucken lassen, was er über Religion denkt. Also geht er auf die Bühne.", "Jeder solle durch sein Leben zeigen, dass seiner der richtige sei."],
+    "i-37": ["Zum ersten Mal steht sein Name in einem Buch, das um 1472 geschrieben wurde, mehr als 150 Jahre später.", "in Altdorf wurde das kleine Buch öffentlich verbrannt.", "Vielleicht hatte er endlich verstanden, worum es geht: Ein einfacher Mann tötet einen Tyrannen."],
+    "i-39": ["Jeder Zettel hat nur eine unveränderliche Nummer, und auf vielen stehen die Nummern von anderen Zetteln.", "«Theorie der Gesellschaft; Laufzeit: 30 Jahre; Kosten: keine.»", "Was ich denke, bleibt unsichtbar, bis ich es sage."],
+    "i-41": ["allerdings nicht ohne zu erklären, dass daraus keine rechtlichen Folgen entstehen.", "man habe über sie verhandelt, ohne sie an den Tisch zu holen.", "Er erinnert an den Tag im Jahr 1907, an dem der Befehl kam, die Lager zu schließen."],
+    "i-43": ["Eine Hypothese will wahr sein und muss geprüft werden. Eine Fiktion weiß, dass sie nicht wahr ist; sie muss sich nur lohnen.", "Gefährlich wird es, sobald wir das vergessen.", "Der Lügner will ja gerade, dass die anderen das «als ob» nicht bemerken."],
+    "i-45": ["misstraute er der deutschen Justiz: Jemand hätte Eichmann warnen können.", "Im März 1961 verhaftete ihn sogar die argentinische Polizei, weil sie ihn für den KZ-Arzt Josef Mengele hielt.", "Er hat Briefe geschrieben und auf Antwort bestanden. Wir lernen gerade in der Schule, wie man das macht, und meinen, von ihm etwas gelernt zu haben."],
+    "i-47": ["Wir schreiben aber nicht genauso viele, sondern fünfmal so viele.", "sondern weil unsere Gesellschaft nur stabil bleibt, wenn sie wächst.", "Kaufen lässt sich so ein Moment nicht, und auf Knopfdruck kommt er nie."],
+    "i-50": ["Man weiß zum Beispiel, wie man grüßt, wie man etwas ablehnt und wann ein «Vielleicht» in Wahrheit ein Nein ist. Solange dies funktioniert, fragt niemand nach dem Grund.", "Man bietet ihm doch ein schützendes Haus an! Für ihn ist dieses Haus aber zunächst ein Labyrinth", "Der Fremde soll sich anpassen. Was die Gruppe dabei zu lernen hat, bleibt offen."]
   };
   /* Las afirmaciones verdaderas: dónde lo dice el texto (las falsas y las que no se
      dicen lo llevan al lado).  id de la lectura: { lugar en `vf`: trozo } */
@@ -309,6 +330,27 @@
     "pu-27": {"0": "Für so viele Leute ist das Boot zu klein."},
     "pu-28": {"0": "Er heiratete Marie, und in Oxford machten sie wieder Bilder für alle.", "3": "1941 schrieb er: Schlick war ein jüdischer Lehrer, und der Mord war ein Dienst für den Nationalsozialismus. Im Prozess von 1937 sprach er noch von seinem Glauben und seiner Liebe."},
     "pu-29": {"0": "Er war jetzt der Lehrer, bei dem junge Leute etwas über die alten Donnerstage hörten. Eine Studentin, die Ingeborg Bachmann hieß, wurde später als Dichterin berühmt."},
-    "pu-30": {"0": "Erst 1993, mehr als ein halbes Jahrhundert nach dem Mord, bekam die Treppe eine Inschrift im Boden.", "3": "Gödels Idee steckt auch in der Theorie des Computers.", "4": "Die Linie D fährt noch immer."}
+    "pu-30": {"0": "Erst 1993, mehr als ein halbes Jahrhundert nach dem Mord, bekam die Treppe eine Inschrift im Boden.", "3": "Gödels Idee steckt auch in der Theorie des Computers.", "4": "Die Linie D fährt noch immer."},
+    "i-02": {"1": "Heute «wohnt» er in Bozen, in Südtirol. Dort ist ein Museum für Ötzi.", "3": "Österreich ist nur 93 Meter weit weg."},
+    "i-04": {"2": "Die Kinder dort haben einen Ball und einen Würfel."},
+    "i-07": {"0": "Er muss für den Herrn arbeiten.", "1": "Manchmal findet er Hans und hat sieben Zeugen: Dann muss Hans zurück."},
+    "i-10": {"0": "Sogar der Kaiser braucht seinen Kredit."},
+    "i-13": {"1": "ist mit ihrer Tochter Dorothea nach Surinam in Südamerika gefahren.", "2": "Dort haben versklavte Frauen ihr geholfen.", "4": "Ihr Stiefvater ist Maler und zeigt ihr seine Arbeit."},
+    "i-16": {"3": "er kann viel mehr als seine Kollegen: Er ist Philosoph und Mathematiker, und er hat eine Maschine gebaut.", "4": "die meisten Leute kennen heute nur Pangloss."},
+    "i-18": {"4": "Wenn wir müde sind oder schnell sprechen, nehmen wir manchmal das falsche."},
+    "i-21": {"3": "1905 bekam sie als erste Frau den Friedensnobelpreis.", "4": "Sie starb am 21. Juni 1914. Eine Woche später fielen in Sarajevo zwei Schüsse, und bald begann der Erste Weltkrieg."},
+    "i-24": {"0": "den Freund, der ihm oft Geld schickt.", "4": "Ohne Mantel gab es also kein Buch."},
+    "i-27": {"2": "Das neue System wurde bald von den Vereinten Nationen übernommen", "4": "Nach weniger als einem Jahr war der Prozess zu Ende."},
+    "i-29": {"2": "Am Anfang steht für ihn nicht die Kultur, sondern die Angst.", "3": "Heidegger wurde 1933 nicht nur Rektor in Freiburg, sondern auch Mitglied der NSDAP."},
+    "i-31": {"2": "50,5 Prozent Nein, 49,5 Prozent Ja. Es fehlten rund 30 000 Stimmen.", "3": "Kreisky trat übrigens nicht zurück. Im Jahr danach gewann er die Wahlen."},
+    "i-33": {"3": "1920 wird er nach einem Vortrag in München auf der Straße verprügelt.", "4": "Ganz verschwunden ist er erst 1994."},
+    "i-35": {"1": "Zehn Jahre später schreibt sein Freund Gotthold Ephraim Lessing ein Theaterstück."},
+    "i-37": {"0": "Schon um 1200 erzählte man in Dänemark von einem Mann, der seinem Sohn einen Apfel vom Kopf schießen musste.", "4": "1941 aber verbot Hitler es."},
+    "i-39": {"3": "Heute kann jeder in diesem Kasten lesen, kostenlos, im Internet.", "4": "Der Kasten konnte ihn überraschen, und deshalb war er für ihn kein Werkzeug, sondern ein Gesprächspartner."},
+    "i-41": {"3": "Danach flohen Tausende in die Wüste, und die Soldaten sperrten die Wasserstellen. Viele starben vor Durst."},
+    "i-43": {"4": "Es hatte über achthundert Seiten und wurde trotzdem ein Erfolg."},
+    "i-45": {"3": "Dort bezweifelte man die Angaben eines fast blinden Zeugen.", "4": "Wenig später traf noch ein zweiter Hinweis ein, und im Mai 1960 wurde Eichmann gefasst."},
+    "i-47": {"2": "Wer eine teure Konzertkarte hat, der hat noch lange keine Gänsehaut.", "3": "Dass Romantisches darin steckt, bestreitet Rosa nicht einmal."},
+    "i-50": {"2": "Ersterer lebt in seiner Kultur, ohne sie zu sehen."}
   };
 })(typeof window !== "undefined" ? window : globalThis);
