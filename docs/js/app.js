@@ -3372,6 +3372,12 @@
       m({ kind: "vocab2", done: !faltan, ico: "🧺", opt: w.week < (state.unlocked || 1) || undefined, title: "Más palabras", cuanto: faltan ? vistas + " de " + w.mas.length : "",
           sub: vistas + " de " + w.mas.length + " vistas · alcanza con reconocerlas" });
     }
+    // The third set (palabras_leer.py): for reading at an advanced level, always optional.
+    if (w.leer && w.leer.length) {
+      var fl = Drills.masLeft(w, state, "leer").length, vl = w.leer.length - fl;
+      m({ kind: "vocab3", done: !fl, abierto: vl > 0 && fl > 0 || undefined, ico: "🔖", opt: true, title: "Palabras para leer", cuanto: fl ? vl + " de " + w.leer.length : "",
+          sub: vl + " de " + w.leer.length + " vistas · para leer diarios y libros, de a ocho" });
+    }
     // the practice: three rounds, each with its job, its count and its end (rondas.js)
     var pr = Rondas.plan(state, w.week), rn = pr.next;
     m({ kind: "play", done: pr.all, ico: "🎯", title: pr.all ? "La práctica de la semana" : "Ronda " + (pr.list.indexOf(rn) + 1) + " de " + pr.of + ": " + rn.name.toLowerCase(),
@@ -3591,7 +3597,7 @@
     if (pd && pd.type === "round" && pd.week === view.week && ((kind === "play" && pd.round.kind === "practica") || (pd.round.kind === kind && String(pd.round.arg || "") === String(arg || "")))) return resumePending();
     var w = course.weeks[view.week - 1];
     if (kind === "lez") startLezione(arg != null ? +arg : undefined);
-    else if (kind === "vocab" || kind === "vocab2") startRound(kind);
+    else if (kind === "vocab" || kind === "vocab2" || kind === "vocab3") startRound(kind);
     else if (kind === "play") {
       if (w.week === 52 && window.EsameData) { view.screen = "esame"; render(); window.scrollTo(0, 0); }
       else if (w.boss) startRound("boss");
@@ -3764,7 +3770,7 @@
      in half teaches nothing).  Phrase sessions have none: they are for flow. */
   var WITH_LIVES = { round: 1, boss: 1, gym: 1 };
   // Only these rounds count towards unlocking the next grammar week.
-  var WEEK_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, vocab: 1, vocab2: 1, giorno: 1, debil: 1, domina: 1, mas: 1 };
+  var WEEK_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, vocab: 1, vocab2: 1, vocab3: 1, giorno: 1, debil: 1, domina: 1, mas: 1 };
   // Rounds whose answers count as the week's progress (review mixes weeks).
   var COUNT_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, boss: 1, vocab: 1, giorno: 1, debil: 1, domina: 1, mas: 1 };
 
@@ -3862,6 +3868,7 @@
       }
       items = Drills.firstRecognize(items, state, w.week);
     } else if (kind === "vocab2") items = Drills.withWordIntros(Drills.masSession(course, w, state), state);
+    else if (kind === "vocab3") items = Drills.withWordIntros(Drills.masSession(course, w, state, "leer"), state);
     else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state), state);
     else if (kind === "ponte") items = Lab.ponteSession(state.cards, arg);
     else if (kind === "falsi") items = Lab.falsiSession(state.cards, state.unlocked || 1);
@@ -4006,8 +4013,8 @@
     if (R) name = "Ronda " + (Rondas.LISTA.indexOf(R) + 1) + " de " + Rondas.LISTA.length + " · " + R.name + ": " + Rondas.paraQue(R, round.week);
     if (round.kind === "mas" && Bloques.nombre(round.week, round.arg)) name += " · " + Bloques.nombre(round.week, round.arg);
     // the words and the phrases: how many of them are new in this round
-    var nue = { vocab: "word", vocab2: "word", scene: "intro" }[round.kind], k = nue ? round.items.filter(function (x) { return x && x.type === nue; }).length : 0;
-    if (nue) name += " · " + (k ? k + (k === 1 ? " nueva" : " nuevas") + (round.kind === "vocab2" ? ", solo para reconocer" : " en esta ronda") : "repaso de las que ya viste");
+    var nue = { vocab: "word", vocab2: "word", vocab3: "word", scene: "intro" }[round.kind], k = nue ? round.items.filter(function (x) { return x && x.type === nue; }).length : 0;
+    if (nue) name += " · " + (k ? k + (k === 1 ? " nueva" : " nuevas") + (/^vocab[23]$/.test(round.kind) ? ", solo para reconocer" : " en esta ronda") : "repaso de las que ya viste");
     return name ? '<p class="round-name">' + esc(name) + "</p>" : "";
   }
 
@@ -5770,7 +5777,7 @@
     } catch (e) { return null; }
   }
   var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", mas: "Más ejercicios", taller: "Taller", crece: "La frase que crece", pieza: "Una pieza por vez", contesta: "Contestá", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
-                    scene: "Frases", vocab: "Palabras de la semana", vocab2: "Más palabras", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
+                    scene: "Frases", vocab: "Palabras de la semana", vocab2: "Más palabras", vocab3: "Palabras para leer", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
                     ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", enredo: "Enredo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",

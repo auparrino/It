@@ -456,6 +456,8 @@
       (w.vocab || []).forEach(function (v) { VOC[v[0]] = { v: v, week: w.week }; });
       // the second set of the week («Más palabras»): to be recognised
       (w.mas || []).forEach(function (v) { if (!VOC[v[0]]) VOC[v[0]] = { v: v, week: w.week, mas: 1 }; });
+      // the third («Palabras para leer»): optional, to be recognised
+      (w.leer || []).forEach(function (v) { if (!VOC[v[0]]) VOC[v[0]] = { v: v, week: w.week, mas: 1 }; });
     });
   }
 
@@ -707,7 +709,7 @@
   function vocabWords(course, hasta) {
     if (VW[hasta]) return VW[hasta];
     var o = VW[hasta] = {};
-    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).concat(w.mas || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
+    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).concat(w.mas || [], w.leer || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
     return o;
   }
   // a word that is almost the Spanish one (pagare, cena): asking what it means asks nothing
@@ -751,13 +753,14 @@
      met on its card and asked what it means, half of them inside their
      example.  The ones Spanish gives away (evitare, dubbio) are asked the
      other way round: what they have to be learnt for is how they are written. */
-  function masLeft(week, state) {
+  // which: "leer" for the third set of the week, «Palabras para leer»; if not, «Más palabras».
+  function masLeft(week, state, which) {
     var cards = (state && state.cards) || {};
-    return (week.mas || []).filter(function (v) { return !cards["v:" + v[0]]; }).map(function (v) { return v[0]; });
+    return (week[which || "mas"] || []).filter(function (v) { return !cards["v:" + v[0]]; }).map(function (v) { return v[0]; });
   }
-  function masSession(course, week, state) {
+  function masSession(course, week, state, which) {
     if (!VOC) indexVocab(course);
-    var left = masLeft(week, state).filter(function (w) { return VOC[w]; }), all = (week.mas || []).map(function (v) { return v[0]; });
+    var left = masLeft(week, state, which).filter(function (w) { return VOC[w]; }), all = (week[which || "mas"] || []).map(function (v) { return v[0]; });
     var now = left.length ? apart(left).slice(0, Math.ceil(left.length / Math.ceil(left.length / 8))) : shuffle(all).slice(0, 8);
     now.sort(function (a, b) { return all.indexOf(a) - all.indexOf(b); });
     return now.map(function (w, k) { return vocabItem(w, state, clara(w), k % 2 === 1); }).filter(Boolean);

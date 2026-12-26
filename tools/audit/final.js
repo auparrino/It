@@ -50,7 +50,7 @@ var pend = 0;
   di(2, !fp.length, "lo propio: " + (PROPIO[l].length - fp.length) + " de " + PROPIO[l].length + (fp.length ? " (falta " + fp.join(", ") + ")" : ""));
   var vac = W.filter(function (w) { return [13, 26, 39, 52].indexOf(w.week) < 0 && !T.deSemana(w.week).length && !T.CRECE.some(function (c) { return c.week === w.week; }); }).map(function (w) { return w.week; });
   di(3, !vac.length, "Taller en todas las semanas" + (vac.length ? " (sin: " + vac.join(",") + ")" : ""));
-  var pal = W.reduce(function (a, w) { return a + (w.vocab || []).length + (w.mas || []).length; }, 0);
+  var pal = W.reduce(function (a, w) { return a + (w.vocab || []).length + (w.mas || []).length + (w.leer || []).length; }, 0);
   di(4, pal >= 2400, "palabras enseñadas: " + pal + " de 2400");
   var raz = Object.keys(x.RAZONES_DATA || {}).length;
   di(5, raz >= 100, "bloques con «¿Por qué?»: " + raz + " de 100");

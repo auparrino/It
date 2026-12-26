@@ -45,7 +45,7 @@
     suoni: "oido",
     ep: "lectura",
     scrivi: "escritura", "tr-scr": "escritura",
-    vocab: "palabras", vocab2: "palabras",
+    vocab: "palabras", vocab2: "palabras", vocab3: "palabras",
     scene: "frases",
     play: "practica",
     play2: "dominala",
