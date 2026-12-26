@@ -85,7 +85,7 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
   resto del curso (*δε/δεν, τη/την, χτες/χθες, μιλάω/μιλώ…*).
 
 - **Italiano, ejercicios:** también las 52 semanas tienen 110 o más (45 tenían
-  menos: la 47, 67). Son unos 690 nuevos, en `tools/it/practica/`; el resto son
+  menos: la 47, 67). Son 698 nuevos, en `tools/it/practica/`; el resto son
   ejercicios del libro que ya estaban, revisados, y quedaban de repaso por el
   tope de 90 por semana, que ahora es de 110. El revisor aparte leyó los nuevos
   enteros y marcó 38 renglones; están corregidos.
@@ -96,7 +96,7 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
 
 | | Italiano | Portugués | Alemán | Griego |
 |---|---|---|---|---|
-| Ejercicios por semana, promedio | 129 | 124 | 114 | 111 |
+| Ejercicios por semana, promedio | 131 | 124 | 114 | 111 |
 | La semana con menos | 110 | 110 | 110 | 110 |
 | Lecturas | 156 | 142 | 114 | 112 |
 | Palabras para leer, 1 a 26 | 7.400 | 9.500 | 6.900 | 6.300 |
