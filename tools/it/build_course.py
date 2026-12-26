@@ -1205,6 +1205,8 @@ def main() -> None:
 
     place_by_syllabus(weeks, {i["id"]: i for i in items + authored + sfida_items}, flat)
     clean_week_50(weeks, {i["id"]: i for i in items + authored + sfida_items})
+    # antes del tope: si no, el relleno ocupa un lugar que después queda vacío
+    trim_c1_filler(weeks, {i["id"]: i for i in items + authored + sfida_items})
     cap_week_items(weeks, {i["id"]: i for i in items + authored + sfida_items}, flat)
     boss_by_quotas(weeks, {i["id"]: i for i in items + authored + sfida_items})
     trim_c1_filler(weeks, {i["id"]: i for i in items + authored + sfida_items})

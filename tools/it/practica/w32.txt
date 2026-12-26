@@ -1,5 +1,5 @@
 # 0
-E | Penso che Anna ___ ieri. | sia partita / parta / partisse | Pensás hoy algo que ya pasó: *sia partita*.
+E | Penso che Anna ___ ieri. | sia partita / parta / è partita | Pensás hoy algo que ya pasó: *sia partita*.
 E | Pensavo che tu ___ a casa. (en ese momento) | fossi / sia / sarai | «Pensaba» manda al pasado: *fossi*.
 E | Speravo che voi ___ domani. (vinieran) | veniste / veniate / venite | «Esperaba» manda al pasado: *veniste*.
 Q | Pasalo al pasado. | Credo che abbia ragione. → Credevo che ___ ragione. | avesse | *Credevo* pide *avesse*.

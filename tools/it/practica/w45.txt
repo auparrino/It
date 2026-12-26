@@ -1,7 +1,7 @@
 # 0
 P | ¿Qué le pasa? | Non ce la faccio più! | no puede más / no lo quiere hacer / ya lo hizo | *Farcela* es poder con algo.
-P | ¿Qué le pregunta? | Ce l'hai con me? | si está enojado con él / si lo tiene él / si viene con él | *Avercela con* es estar enojado con alguien.
-E | Non ___ prendere, scherzavo! (no te ofendas) | te la / ti la / te ne | *Prendersela*: *te la prendi*, *non te la prendere*.
+P | ¿Qué le pregunta? | Ce l'hai con me? | si está enojado / si lo tiene él / si viene con él | *Avercela con* es estar enojado con alguien.
+E | Non ___ prendere, scherzavo! (no te ofendas) | te la / te lo / te ne | *Prendersela*: *te la prendi*, *non te la prendere*.
 # 1
 H | Io ___ la cavo con l'inglese. (cavarsela) | me | *Me la cavo*, *te la cavi*, *se la cava*.
 H | Tu ce la ___ da solo? (farcela) | fai | En *farcela* solo cambia el verbo: *ce la fai*.
@@ -16,8 +16,8 @@ X | Marta se l'è {preso=presa} con me. | Copia a *la*, no a la persona: *presa*
 # 4
 T | ¿La llave? La tengo yo. | La chiave? Ce l'ho io. ~ Ce l'ho io. | *Avere* con *la* suma *ce*: *ce l'ho*.
 # 5
-P | ¿Ya salió? | Sto per uscire. | todavía no, pero ya sale / sí, recién / no va a salir | *Stare per* es «estar por».
-H | Ho finito ___ accettare. (terminé aceptando) | per | *Finire per* más el verbo sin cambiar.
+P | ¿Ya salió? | Sto per uscire. | no, pero ya sale / sí, salió recién / no va a salir | *Stare per* es «estar por».
+H | Ho finito ___ accettare. (terminé aceptando) | per ~ con l' | *Finire per* más el verbo sin cambiar.
 # 6
 P | ¿Quién decide? | Sta a te decidere. | vos / yo / nadie | *Sta a te* es «te toca a vos».
 # 9
@@ -43,7 +43,7 @@ H | Si è messo ___ ridere. (se puso a) | a | *Mettersi a* más el verbo sin cam
 # 7
 Q | Armá el adjetivo. | piacere → ___ | piacevole | *-evole*: «que da placer», agradable.
 # 8
-P | ¿Qué hizo? | Ha fatto finta di niente. | se hizo el distraído / no hizo nada / terminó todo | *Fare finta* es «hacer como si».
+P | ¿Qué hizo? | Ha fatto finta di niente. | se hizo el distraído / no hizo nada de nada / terminó todo el trabajo | *Fare finta* es «hacer como si».
 # 9
 T | Debe de estar cansado. (él; con el futuro) | Sarà stanco. | Suponés, con el futuro: *sarà*.
 # 10

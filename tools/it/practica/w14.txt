@@ -23,15 +23,15 @@ T | ¿Te gustó la película? | Ti è piaciuto il film? ~ Il film ti è piaciuto
 P | ¿Quién extraña a quién? | Mi manchi. | yo a vos / vos a mí / los dos | «Me faltás»: el que falta es el otro.
 E | Mi ___ due euro. (me hacen falta) | servono / serve / servo | Son dos: *servono*.
 H | Mi ___ i miei amici. (mancare: los extraño) | mancano | Mandan *i miei amici*: *mancano*.
-T | Te extraño. | Mi manchi. ~ Tu mi manchi. | «Me faltás»: *mi manchi*.
+T | ¿Me extrañás? | Ti manco? ~ Io ti manco? | «¿Te falto?»: *ti manco?*
 T | Necesito una lapicera. (con «servire») | Mi serve una penna. ~ Una penna mi serve. | «Me hace falta»: *mi serve*.
 X | {Ti manco=Mi manchi} tanto, torna presto! (te extraño mucho) | El que falta manda: vos me faltás, *mi manchi*.
 # 4
-P | Te invitan y no podés. ¿Qué decís? | (querés quedar bien) | Mi dispiace, ma lavoro. / Non mi piace. / Non mi interessa. | *Mi dispiace* es «lo lamento».
+P | Te invitan y no podés. ¿Qué decís? | (querés quedar bien) | Mi dispiace, lavoro. / No, non mi piace. / Non mi interessa. | *Mi dispiace* es «lo lamento».
 E | Ti va ___ uscire stasera? | di / a / per | «¿Tenés ganas **de** salir?»: *ti va di*.
 P | ¿Aceptó? | — Vieni a cena? — Volentieri! | sí, con gusto / no puede / lo va a pensar | *Volentieri*: «con gusto».
 H | ___ non posso: ho un esame. (lamentablemente) | Purtroppo | *Purtroppo* avisa la mala noticia.
 # 5
 E | Vieni alla festa? — Sì, ___! | vengo / vado / porto | Vas adonde está el que te invita: *vengo*.
-E | Domani ___ a Roma con mia sorella. (voy) | vado / vengo / porto | Un tercer lugar, donde no está el otro: *vado*.
-T | Esta noche voy a tu casa. (con «da») | Stasera vengo da te. ~ Vengo da te stasera. ~ Questa sera vengo da te. | Vas hacia el otro: *vengo*.
+E | Domani ___ a Roma con mia sorella. (voy; vos te quedás acá) | vado / vengo / porto | Un tercer lugar, donde no está el otro: *vado*.
+T | Mañana voy a tu casa. (con «da») | Domani vengo da te. ~ Vengo da te domani. ~ Io domani vengo da te. | Vas hacia el otro: *vengo*.

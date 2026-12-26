@@ -7,7 +7,7 @@ X | La casa {è stato venduta=è stata venduta}. | Las dos piezas copian a *la c
 T | El puente fue construido por los romanos. | Il ponte è stato costruito dai romani. ~ Il ponte fu costruito dai romani. ~ Il ponte venne costruito dai romani. | *È stato costruito dai*.
 # 1
 P | ¿Está cerrada o la cierran? | La porta viene chiusa alle otto. | la cierran a las ocho / ya estaba cerrada a las ocho / no se sabe | *Viene chiusa* cuenta algo que se hace.
-H | I documenti ___ controllati ogni giorno. (venire) | vengono | Son varios: *vengono controllati*.
+H | Oggi i documenti ___ controllati ogni giorno. (venire) | vengono | Son varios: *vengono controllati*.
 # 2
 P | ¿Qué hay que hacer? | Il modulo va compilato. | llenar el formulario / llevar el formulario / el formulario ya está lleno | *Va* más *compilato*: «hay que llenarlo».
 E | Le medicine ___ prese dopo i pasti. (hay que) | vanno / vengono / sono | «Hay que» es *andare*, y son varias: *vanno*.
@@ -22,13 +22,13 @@ T | Dicen que va a llover. | Dicono che pioverà. ~ Dicono che piove. ~ Dicono c
 E | Due persone sono ___ ferite. (quedaron) | rimaste / rimasti / rimasto | Copia a *persone*: *rimaste*.
 H | Siamo ___ sorpresi dalla notizia. (rimanere, varones) | rimasti | «Quedamos sorprendidos»: *rimasti*.
 # 6
-P | ¿Está hecho o hay que hacerlo? | Le emissioni vanno ridotte. | hay que hacerlo / ya está hecho / se hace todos los días | *Vanno* más *ridotte* es «hay que».
-P | ¿Está hecho o hay que hacerlo? | La legge è stata approvata. | ya está hecho / hay que hacerlo / se hace todos los días | *È stata approvata*: «fue aprobada».
+P | ¿Está hecho o hay que hacerlo? | Le emissioni vanno ridotte. | hay que hacerlo / ya lo hicieron / se hace todos los días | *Vanno* más *ridotte* es «hay que».
+P | ¿Está hecho o hay que hacerlo? | La legge è stata approvata. | ya está hecho / falta hacerlo / se hace todos los días | *È stata approvata*: «fue aprobada».
 E | I rifiuti ___ raccolti ogni mattina. (se hace siempre) | vengono / vanno / sono stati | Es lo que se hace todos los días: *vengono*.
 # 7
 Q | Escribí el nombre de la acción. | inquinare → l'___ | inquinamento | *-are* pasa a *-amento*.
 Q | Escribí el nombre de la acción. | proteggere → la ___ | protezione | *Proteggere* hace *protezione*.
 # 8
-H | Tutto è andato ___, senza problemi. (salió bien) | liscio | *Andare liscio* es salir sin problemas.
+H | Tutto è andato ___ come l'olio. (sin problemas; es nuestro «liso») | liscio | *Andare liscio* es salir sin problemas.
 # 2
 P | ¿Qué hay que hacer con esto? | Va tenuto in frigo. | guardarlo en la heladera / sacarlo de la heladera / ya está en la heladera | *Va tenuto*: «hay que tenerlo».

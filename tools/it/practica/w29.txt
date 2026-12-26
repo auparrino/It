@@ -11,7 +11,7 @@ T | Es raro que no haya llamado. (ella; llamar: chiamare) | È strano che non ab
 # 2
 E | Credo che ___ domani. (Marco) | venga / sia venuto / viene | Es mañana: una sola palabra, *venga*.
 E | Credo che ___ ieri. (Marco) | sia venuto / venga / è venuto | Ya pasó: dos palabras, *sia venuto*.
-P | ¿Cuándo? | Spero che si sia divertito. | ya fue: espera que la haya pasado bien / va a ser: espera que la pase bien / está pasando ahora | *Si sia divertito* habla de algo terminado.
+P | ¿Cuándo? | Spero che si sia divertito. | ya pasó / va a pasar / está pasando | *Si sia divertito* habla de algo terminado.
 # 3
 H | È la città più bella che io ___ mai visto. (avere) | abbia | «La más linda que», y ya la viste: *abbia visto*.
 H | Benché ___ dormito poco, sto bene. (avere, io) | abbia | Con *benché*, *abbia dormito*.

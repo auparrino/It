@@ -8,20 +8,20 @@ E | Dopo ___ arrivati, ci siamo riposati. | essere / aver / stare | *Arrivare* v
 H | Credo di ___ capito. (avere) | aver ~ avere | «Creo haber entendido»: *di aver capito*.
 H | Mi dispiace di ___ arrivata tardi. (essere) | essere ~ esser | *Arrivare* va con *essere*.
 Q | Decilo con «dopo». | Ho cenato e poi sono uscito. → Dopo ___, sono uscito. | aver cenato ~ avere cenato | *Dopo* pide siempre *aver* o *essere*.
-X | Dopo {mangiare=aver mangiato}, andiamo a casa. | Detrás de *dopo* va lo ya hecho: *aver mangiato*.
+X | Dopo {lavorare=aver lavorato}, andiamo a casa. | Detrás de *dopo* va lo ya hecho: *aver lavorato*.
 T | Creo haber perdido las llaves. | Credo di aver perso le chiavi. ~ Credo di avere perso le chiavi. ~ Penso di aver perso le chiavi. | *Credo di aver perso*.
 T | Después de haber estudiado, salí. (un varón) | Dopo aver studiato, sono uscito. ~ Dopo aver studiato sono uscito. ~ Dopo avere studiato, sono uscito. ~ Sono uscito dopo aver studiato. | *Dopo aver* más *studiato*.
 # 2
-P | ¿Dónde lo leés? | Agitare prima dell'uso. | en un frasco de remedio / en una puerta / en una estación | «Agitar antes de usar».
+P | ¿Dónde lo leés? | Agitare prima dell'uso. | en un frasco / en una puerta / en una estación | «Agitar antes de usar».
 P | ¿Qué hacés con la puerta? | Spingere | la empujo / la tiro hacia mí / no la toco | *Spingere* es empujar, y *tirare*, tirar.
 Q | Escribilo como en una receta. | Tagliate le cipolle. → ___ le cipolle. | Tagliare | La receta usa el verbo sin cambiar.
 Q | Escribilo como un cartel. | Non fumate! → Non ___. | fumare | «No fumar»: el verbo sin cambiar.
 # 3
 E | Penso ___ partire domani. | di / a / che | *Pensare di* más el verbo: la misma persona hace las dos cosas.
-T | Salió sin saludar. (él) | È uscito senza salutare. ~ Lui è uscito senza salutare. ~ È andato via senza salutare. | *Senza salutare*: *senza* y el verbo, directo.
+T | Salió sin saludar. (él) | È uscito senza salutare. ~ Lui è uscito senza salutare. ~ È andato via senza salutare. ~ Se n'è andato senza salutare. | *Senza salutare*: *senza* y el verbo, directo.
 Q | Hacelo corto. | Penso che (io) resterò a casa. → Penso ___ a casa. | di restare | La misma persona: *di* más el verbo.
-T | Espero verte pronto. | Spero di vederti presto. ~ Spero di rivederti presto. | *Spero di* más *vederti*.
-T | Me fui sin pagar. (una mujer) | Sono andata via senza pagare. ~ Me ne sono andata senza pagare. ~ Sono uscita senza pagare. | *Senza pagare*: *senza* y el verbo, directo.
+T | Espero encontrar trabajo. | Spero di trovare lavoro. ~ Spero di trovare un lavoro. | *Spero di* más el verbo sin cambiar.
+T | Me fui sin comer. (una mujer) | Sono andata via senza mangiare. ~ Me ne sono andata senza mangiare. ~ Sono uscita senza mangiare. | *Senza mangiare*: *senza* y el verbo, directo.
 # 4
 Q | Escribí el nombre de la acción. | scoprire → la ___ | scoperta | Viene de *scoperto*: la *scoperta*, el descubrimiento.
 Q | Escribí el nombre de la acción. | verificare → la ___ | verifica | Sale del verbo, sin terminación.
@@ -45,3 +45,17 @@ H | Aspetto ___ sapere la risposta. (aspettare…) | di | *Aspettare di* más el
 T | Es demasiado tarde para llamar. (llamar: telefonare) | È troppo tardi per telefonare. | *Troppo… per* más el verbo.
 # 6
 H | Al ___ di Marco, accetterei. (en su lugar) | posto | *Al posto di* es «en el lugar de».
+# 0
+P | ¿Qué momento es? | Sul far del giorno siamo partiti. | cuando amanecía / al mediodía / de noche | *Sul far del giorno*: cuando se hace de día.
+# 1
+E | Mi dispiace di non ___ venuta prima. | essere / aver / stare | *Venire* va con *essere*: *essere venuta*.
+# 2
+Q | Escribilo como en una receta. | Aggiungete il sale. → ___ il sale. | Aggiungere | La receta usa el verbo sin cambiar.
+P | ¿Dónde está el cartel? | Vietato fumare. | donde no se puede fumar / donde venden cigarrillos / donde sí se puede fumar | *Vietato* es «prohibido», y el verbo va sin cambiar.
+# 3
+E | Mi ha chiesto ___ aiutarlo. | di / a / per | *Chiedere di* más el verbo: «me pidió que lo ayudara».
+E | Sono andato in farmacia ___ comprare le medicine. | per / di / da | Para qué fuiste: *per* más el verbo.
+Q | Hacelo corto. | Spero che (io) finirò presto. → Spero ___ presto. | di finire | La misma persona: *di* más el verbo.
+# 6
+T | En vez de hablar, escuchá. (vos) | Invece di parlare, ascolta. ~ Ascolta, invece di parlare. ~ Ascolta invece di parlare. | *Invece di* más el verbo sin cambiar.
+P | ¿Qué hizo al final? | Anziché prendere l'aereo, è andato in treno. | viajó en tren / viajó en avión / no viajó | *Anziché* es «en vez de».

@@ -16,8 +16,20 @@ P | ¿Qué hora es? | È prestino. | temprano / tardísimo / justo la hora | *Pr
 # 3
 Q | Decí que lo hacés de nuevo, con «ri-». | leggere → ___ | rileggere | *Ri-* repite: volver a leer.
 # 4
-Q | Hacelo chiquito. | cane → ___ (perrito) | cagnolino | *Cane* se estira: *cagnolino*, no «canino».
+Q | Hacelo chiquito. | cane → ___ (perrito) | cagnolino ~ cagnetto | *Cane* se estira: *cagnolino*, no «canino».
 # 5
 P | ¿Cómo quedó? | Che figuraccia! | muy mal / muy bien / muy elegante | *Fare una figuraccia* es pasar vergüenza.
 # 7
-P | ¿Qué es? | l'asciugacapelli | el secador de pelo / la toalla / el peine | *Asciuga* + *capelli*: lo que seca el pelo.
+P | ¿Qué es? | l'asciugacapelli | el secador de pelo / la toalla de mano / el peine de madera | *Asciuga* + *capelli*: lo que seca el pelo.
+# 0
+Q | Agrandalo, con «-one». | una nuvola → un ___ | nuvolone | Con *-one*, muchas femeninas pasan a masculinas.
+E | Piove, e ho perso l'autobus: che ___! | giornataccia / giornatina / giornalaccio | *-accia* se queja: qué día horrible.
+# 1
+P | ¿Es un botón grande? | Mi si è staccato un bottone. | no: un botón común / sí: uno enorme / sí: el más grande | *Bottone* termina en *-one* y no agranda nada.
+# 3
+# 4
+Q | Hacelo chiquito. | un fiore → un ___ | fiorellino | *Fiore* se estira: *fiorellino*.
+# 6
+P | ¿Qué es? | il telecomando | el control remoto / el teléfono / el comando de un avión | *Tele-*, a distancia: el control remoto.
+# 7
+Q | Armá la palabra. | apri + bottiglie → l'___ | apribottiglie | Lo que abre botellas: el destapador.

@@ -9,7 +9,7 @@ Q | Pasá al femenino. | un amico intelligente → un'amica ___ | intelligente |
 T | Las ventanas son grandes. | Le finestre sono grandi. | *Grande* hace *grandi*, para *i* y para *le*.
 # 1
 P | ¿Qué amigo es? | un vecchio amico | uno de hace muchos años / uno que tiene muchos años / uno que ya no es amigo | Adelante, *vecchio* habla de la amistad, no de la edad.
-P | ¿Qué quiere decir? | una borsa cara | una cartera que sale mucho / una cartera muy querida / una cartera vieja | Detrás, *cara* habla del precio.
+P | ¿Qué quiere decir? | una borsa cara | una cartera carísima / una cartera muy querida / una cartera bastante vieja | Detrás, *cara* habla del precio.
 # 2
 E | ___ studente è bravo. (ese) | Quello / Quel / Quell' | *Lo studente* lleva *lo*: entonces, *quello*.
 E | ___ libro è mio. (ese) | Quel / Quello / Quell' | *Il libro* lleva *il*: entonces, *quel*.
@@ -34,4 +34,4 @@ X | Anna è {molta=molto} stanca. | «Muy cansada»: *molto* no cambia.
 T | Tengo mucha hambre. | Ho molta fame. ~ Ho tanta fame. | *Fame* es femenina: *molta*.
 # 7
 T | Soy alemana. | Sono tedesca. ~ Io sono tedesca. | Sin artículo y con minúscula: *tedesca*.
-X | Luca è {un dentista=dentista}. | La profesión va sin artículo, como en castellano.
+X | Anna è {italiano=italiana}, di Roma. | Anna es mujer: *italiana*, sin artículo y con minúscula.

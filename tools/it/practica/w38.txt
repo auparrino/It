@@ -14,5 +14,5 @@ E | Mi ha ___ di prendere il treno. (sugerido) | suggerito / ammesso / ribadito 
 # 4
 P | ¿Por qué o cuándo? | Essendo tardi, siamo andati via. | por qué: como era tarde / cuándo: después de la tarde / cómo: tarde y rápido | *Essendo tardi* da la razón.
 # 7
-P | ¿Está seguro? | Il museo, a quanto pare, è chiuso. | no del todo: es lo que parece / sí: lo vio cerrado / sí: trabaja ahí | *A quanto pare* es «por lo que parece».
+P | ¿Está seguro? | Il museo, a quanto pare, è chiuso. | no del todo / sí: lo vio cerrado / sí: trabaja ahí | *A quanto pare* es «por lo que parece».
 H | Se non ___, ci siamo già visti. (sbagliare, io) | sbaglio | «Si no me equivoco»: *se non sbaglio*.

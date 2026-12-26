@@ -5,7 +5,7 @@ H | Ho visto un uomo ___ dalla finestra. (saltare: lo vi saltar) | saltare | El 
 H | Ho visto Maria ___ usciva dal bar. (que) | che | «Vi a María que salía»: *che usciva*.
 Q | Decilo con «che». | Ho sentito Luca cantare. → Ho sentito Luca ___. | che cantava | *Che* más lo que estaba pasando: *cantava*.
 Q | Decilo sin «che». | Ho visto i bambini che giocavano. → Ho visto i bambini ___. | giocare | Sin *che*, el verbo queda sin cambiar.
-P | ¿Vio a María o se dio cuenta de algo? | Ho visto che Maria era uscita. | se dio cuenta de que no estaba / la vio cruzar la puerta / la acompañó a la puerta | *Ho visto che* es «noté que».
+P | ¿Vio a María o se dio cuenta de algo? | Ho visto che Maria era uscita. | notó que no estaba / la vio cruzar la puerta / la acompañó a la puerta | *Ho visto che* es «noté que».
 T | Vi llegar el tren. | Ho visto arrivare il treno. ~ Ho visto il treno arrivare. ~ Ho visto il treno che arrivava. | El tren puede ir antes o después de *arrivare*.
 T | Oí llorar a un nene. | Ho sentito piangere un bambino. ~ Ho sentito un bambino piangere. ~ Ho sentito un bambino che piangeva. | Sin nuestra *a*: *un bambino*.
 # 1
@@ -17,13 +17,13 @@ Q | Cambiá «i vicini» por la palabrita. | Ho sentito i vicini litigare. → _
 T | Los oí entrar. (a ellos) | Li ho sentiti entrare. | *Li* adelante, y *sentiti*.
 T | La vi llorar. (a ella) | L'ho vista piangere. | *L'ho vista*, y el verbo sin cambiar.
 # 2
-P | ¿Quién llamó a quién? | Mi sono sentito chiamare. | alguien me llamó, y lo oí / yo llamé a alguien / me llamé a mí mismo | Lo que oíste te lo hacían a vos.
+P | ¿Quién llamó a quién? | Mi sono sentito chiamare. | alguien a mí / yo a alguien / yo a mí mismo | Lo que oíste te lo hacían a vos.
 H | Marco si è ___ chiamare per nome. (sentire) | sentito | Con *si*, *essere*, y *sentito* copia a Marco.
 E | Anna si è ___ rifiutare la richiesta. (le rechazaron el pedido) | vista / visto / vedere | Copia a Anna: *vista*.
 T | Oí que me llamaban. (un varón; con «sentire» y «chiamare») | Mi sono sentito chiamare. ~ Ho sentito che mi chiamavano. ~ Ho sentito chiamarmi. | Corto: *mi sono sentito chiamare*.
 # 3
 P | ¿Qué quiere decir acá? | Pronto? Non ti sento! | no te escucho / no te siento cerca / no te entiendo el idioma | Al teléfono, *sentire* es «oír».
-P | ¿Qué quiere decir acá? | Ho sentito che parti. | me enteré de que te vas / te oí irte / siento que te vayas | *Ho sentito che*: alguien me lo contó.
+P | ¿Qué quiere decir acá? | Ho sentito che parti. | sé que te vas / te oí irte / siento que te vayas | *Ho sentito che*: alguien me lo contó.
 P | ¿Qué le pide? | Senti che buono! | que lo pruebe / que lo escuche / que lo toque | Con la comida, *sentire* es probar u oler.
 E | Come ti ___? — Meglio, grazie. (te sentís) | senti / sente / sento | «Cómo te sentís»: *ti senti*.
 T | ¿Me escuchás? (al teléfono) | Mi senti? ~ Mi senti bene? ~ Riesci a sentirmi? | Oír es *sentire*. *Ascoltare* es prestar atención.

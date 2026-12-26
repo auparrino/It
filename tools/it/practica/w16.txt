@@ -18,7 +18,7 @@ T | Lavé el auto. | Ho lavato la macchina. ~ Io ho lavato la macchina. ~ Ho lav
 E | Ci ___ conosciuti a Milano. | siamo / abbiamo / sono | «Nos conocimos», uno al otro: con *essere*.
 H | Marco e Anna si sono ___ alla stazione. (salutare) | salutati | Uno al otro, y son dos: *salutati*.
 T | Nos conocimos en Roma. (nosotros) | Ci siamo conosciuti a Roma. ~ A Roma ci siamo conosciuti. ~ Ci siamo conosciute a Roma. | Uno al otro: *ci siamo conosciuti*.
-P | ¿Qué hicieron? | Si sono abbracciati. | se dieron un abrazo / abrazaron a otro / los abrazaron | *Si* acá es «uno al otro».
+P | ¿Qué hicieron? | Si sono abbracciati. | se dieron un abrazo / abrazaron a otra persona / los abrazaron | *Si* acá es «uno al otro».
 # 3
 E | Mi ___ dovuto alzare presto. | sono / ho / è | Con *mi* adelante, *essere*.
 E | ___ dovuto alzarmi presto. | Ho / Sono / Mi sono | Con *mi* pegado atrás, *avere*.

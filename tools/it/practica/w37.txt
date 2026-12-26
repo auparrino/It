@@ -15,7 +15,7 @@ Q | Pasalo a «loro». | Lui scrisse. → Loro ___. | scrissero | *Scrisse* más
 Q | Pasalo a «loro». | Lui disse la verità. → Loro ___ la verità. | dissero | *Disse* más *-ro*: *dissero*.
 # 2
 E | Stamattina ___ il treno delle otto. | ho preso / presi / prendevo | Es de hoy: el pasado de siempre.
-E | Dante ___ nel 1265. | nacque / nasceva / nasce | Quedó lejos y cerrado: *nacque*.
+E | Dante ___ nel 1265. (nació) | nacque / nasceva / nasce | Quedó lejos y cerrado: *nacque*.
 T | La guerra terminó en 1945. (terminar: finire; año en cifras) | La guerra finì nel 1945. ~ La guerra è finita nel 1945. ~ La guerra terminò nel 1945. | *Finì*, lejos y cerrado. Al hablar, *è finita* también va.
 T | Colón nació en Génova. (Colón: Colombo; Génova: Genova) | Colombo nacque a Genova. ~ Colombo è nato a Genova. | *Nacque*, de *nascere*. Con las ciudades, *a*.
 # 3
@@ -23,7 +23,7 @@ P | ¿Qué pasó primero? | Appena ebbe finito, uscì. | terminó / salió / las
 P | ¿Qué quiere decir? | Quando fu partito, tutti tacquero. | cuando se fue, todos se callaron / cuando se iba, todos hablaban / si se iba, todos se callaban | *Fu partito* es lo que pasó primero.
 # 4
 E | Era notte. All'improvviso qualcuno ___ alla porta. | bussò / bussava / bussa | *All'improvviso*: pasa algo, *bussò*.
-E | Ogni giorno Cola ___ al porto. | andava / andò / va | *Ogni giorno* es costumbre: *andava*.
+E | Da ragazzo, ogni giorno Cola ___ al porto. | andava / andò / va | *Ogni giorno* es costumbre: *andava*.
 E | Mentre ___, suonò il telefono. | dormiva / dormì / dorme | Lo que estaba pasando de fondo: *dormiva*.
 H | C'era una volta un re che ___ tre figlie. (avere) | aveva | Cómo era todo: *aveva*.
 # 5

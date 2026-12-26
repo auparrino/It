@@ -2,7 +2,7 @@
 H | ___ ho visto nessuno. (negar) | Non | *Nessuno* va después del verbo: adelante hace falta *non*.
 X | {Non nessuno=Nessuno} mi ha chiamato. | *Nessuno* va adelante: ahí el *non* sobra.
 Q | Empezá con «nessuno». | Non mi ha aiutato nessuno. → ___ mi ha aiutato. | Nessuno | Adelante, *nessuno* alcanza solo.
-T | No vi a nadie. | Non ho visto nessuno. ~ Io non ho visto nessuno. | Con *non* adelante, y sin nuestra *a*.
+T | No espero a nadie. | Non aspetto nessuno. ~ Io non aspetto nessuno. | Con *non* adelante, y sin nuestra *a*.
 T | Nadie me escucha. | Nessuno mi ascolta. ~ Non mi ascolta nessuno. ~ Nessuno mi sente. | *Nessuno* adelante va sin *non*.
 E | Non ho né tempo ___ voglia. | né / e / o | «Ni… ni…» es *né… né*, con tilde.
 # 1
@@ -22,12 +22,12 @@ P | ¿Es fácil? | Non è mica facile! | no, para nada / sí, bastante / es más
 P | ¿Va en una carta formal? | mica | no: es para hablar / sí: suena elegante / sí: es la forma escrita de «no» | *Mica* casi no se escribe.
 # 3
 E | ___ peccato! (¡qué lástima!) | Che / Come / Quanto | «¡Qué!» con una cosa es *che*, sin artículo.
-E | ___ sei elegante! (¡qué elegante estás!) | Come / Che / Quanto | Con *sei*, *come*: «¡cómo estás de elegante!».
-E | ___ mi manchi! (¡cuánto!) | Quanto / Che / Come | «¡Cuánto!» es *quanto*.
+E | ___ sei elegante! (¡qué elegante estás!) | Come / Che / Quale | Con *sei*, *come*: «¡cómo estás de elegante!».
+E | ___ mi manchi! (¡cuánto!) | Quanto / Quanta / Che | «¡Cuánto!» con un verbo es *quanto*, y no cambia.
 T | ¡Qué lindo día! (día: giornata) | Che bella giornata! ~ Che bella giornata ~ Che giornata bella! | *Che* directo, sin artículo.
 # 4
-P | ¿Se va de vacaciones? | — Vai in vacanza? — Magari! | no, pero le encantaría / sí, seguro / no quiere ir | *Magari!* es «¡ojalá!».
+P | ¿Se va de vacaciones? | — Vai in vacanza? — Magari! | no, y le encantaría / sí, ya sacó el pasaje / no, y no quiere ir | *Magari!* es «¡ojalá!».
 P | Te dicen «grazie». ¿Qué contestás? | (no fue nada) | Figurati! / Magari! / Boh! | *Figurati!* es «¡no es nada!».
 P | ¿Sabe la respuesta? | — Che ore sono? — Boh! | no tiene idea / sí, pero no la dice / le parece temprano | *Boh!* es «ni idea».
 P | ¿Qué le dice? | Beato te! | qué suerte tenés / pobre de vos / dale, apurate | *Beato te!* es nuestra «¡qué suerte la tuya!».
-H | ___, andiamo! È tardi. (¡dale!) | Dai | *Dai!* es «¡dale!».
+H | ___, andiamo! È tardi. (¡dale!) | Dai ~ Forza | *Dai!* es «¡dale!».

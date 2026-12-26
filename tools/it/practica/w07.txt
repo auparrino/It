@@ -14,8 +14,8 @@ Q | Escribilo como «primo, secondo…». | undici → ___ | undicesimo | Sacás
 E | Abito al ___ piano. (quinto piso) | quinto / cinque / quinta | El piso va con el orden: *quinto piano*.
 H | È la ___ volta che vengo qui. (segunda) | seconda | Copia a *volta*: *seconda*.
 # 2
-T | Hoy es el 5 de mayo. (con el número en cifras) | Oggi è il 5 maggio. ~ È il 5 maggio. ~ Oggi è il 5 di maggio. | Sin «de»: *il 5 maggio*.
-X | Oggi è il {tre di aprile=tre aprile}. | Entre el número y el mes no va nada.
+T | Hoy es el 5 de mayo. (con el número en cifras) | Oggi è il 5 maggio. ~ È il 5 maggio. | Sin «de»: *il 5 maggio*.
+X | Il mio esame è {nel=il} tre aprile. | La fecha lleva *il*, sin «en» y sin «de»: *il tre aprile*.
 E | Siamo ___ 2027. (estamos en) | nel / in / il | Con el año, *nel*: «en el 2027».
 E | Il compleanno di Anna è ___ primo marzo. | il / al / nel | La fecha lleva *il*, y el uno se dice *primo*.
 # 3

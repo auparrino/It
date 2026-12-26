@@ -27,7 +27,7 @@ X | Spero che Marco {ha=abbia} ragione. | Detrás de *spero che* va *abbia*.
 T | Espero que estés bien. (vos) | Spero che tu stia bene. ~ Spero che stia bene. | *Stare* hace *stia*, y conviene decir *tu*.
 T | Creo que es tarde. | Credo che sia tardi. ~ Penso che sia tardi. | *Essere* hace *sia*, detrás de *credo che*.
 # 4
-P | ¿A quién le habla? | Senta, scusi! | a alguien de usted / a un amigo / a varios chicos | *Senta* y *scusi* son la forma de usted.
+P | ¿A quién le habla? | Senta, scusi! | a un desconocido / a un amigo / a varios chicos | *Senta* y *scusi* son la forma de usted.
 H | Mi ___, dottore! (dire, usted: dígame) | dica | «Que usted me diga»: *mi dica*.
 # 5
 E | Spero che tu ___ con la carta. (pagues) | paghi / paga / pagare | Con *h*, para que la *g* siga fuerte.
@@ -41,4 +41,4 @@ E | So che Marco ___ ragione. (tiene) | ha / abbia / avere | *So che* dice algo 
 E | Non ___ a dormire. (no me sale) | riesco / posso / so | Lo intentás y no te sale: *riuscire a*.
 E | Stasera non ___ venire: lavoro. | posso / riesco / so | No es que no te salga: no te dejan. *Potere*.
 E | Mio figlio non ___ nuotare. (no aprendió) | sa / può / riesce | Lo que se aprende: *sapere*.
-T | No logro abrir la puerta. | Non riesco ad aprire la porta. ~ Non riesco a aprire la porta. ~ Io non riesco ad aprire la porta. | *Riuscire a*, y delante de *a-*, *ad*.
+T | No logro abrir la ventana. (la ventana: la finestra) | Non riesco ad aprire la finestra. ~ Non riesco a aprire la finestra. ~ Io non riesco ad aprire la finestra. | *Riuscire a*, y delante de *a-*, *ad*.

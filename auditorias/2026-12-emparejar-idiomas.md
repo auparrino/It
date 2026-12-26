@@ -84,26 +84,29 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
 - **Griego, variantes:** la práctica acepta ahora las mismas variantes que el
   resto del curso (*δε/δεν, τη/την, χτες/χθες, μιλάω/μιλώ…*).
 
+- **Italiano, ejercicios:** también las 52 semanas tienen 110 o más (45 tenían
+  menos: la 47, 67). Son unos 690 nuevos, en `tools/it/practica/`; el resto son
+  ejercicios del libro que ya estaban, revisados, y quedaban de repaso por el
+  tope de 90 por semana, que ahora es de 110. El revisor aparte leyó los nuevos
+  enteros y marcó 38 renglones; están corregidos.
+- **Seguir con el mismo bloque:** al terminar una ronda, diez más del bloque que
+  tocó, con cuántos quedan sin hacer (`docs/js/bloques.js`), en los cuatro.
+
 ## Cómo quedaron (26/12, después de lo anterior)
 
 | | Italiano | Portugués | Alemán | Griego |
 |---|---|---|---|---|
-| Ejercicios por semana, promedio | 110 | 124 | 114 | 111 |
-| La semana con menos | **67** | 110 | 110 | 110 |
-| Semanas con menos de 110 | **45** | 0 | 0 | 0 |
+| Ejercicios por semana, promedio | 129 | 124 | 114 | 111 |
+| La semana con menos | 110 | 110 | 110 | 110 |
 | Lecturas | 156 | 142 | 114 | 112 |
 | Palabras para leer, 1 a 26 | 7.400 | 9.500 | 6.900 | 6.300 |
 | Palabras para leer, 27 a 52 | 22.600 | 24.700 | 19.100 | 21.400 |
 | Prueba de cada etapa y examen C1 | sí | sí | sí | sí |
 
-El promedio del italiano es alto por los repasos (la 13 tiene 557 y la 51, 620);
-en una semana común tiene entre 67 y 97.
-
 ## Sigue
 
-1. Italiano: llevar cada semana a 110 (faltan unos 1.100).
-2. En alemán y griego no existen todavía: el banco de oraciones para traducir,
+1. En alemán y griego no existen todavía: el banco de oraciones para traducir,
    las frases de todos los días, la escucha larga, la mediación, «¿se dice?»,
    las ideas, las variaciones y las fichas de afuera.
-3. Que cada opción mala tenga su propia explicación en alemán y griego, y más
+2. Que cada opción mala tenga su propia explicación en alemán y griego, y más
    «¿Por qué?» en portugués, alemán y griego.

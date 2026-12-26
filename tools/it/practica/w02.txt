@@ -5,7 +5,7 @@ Q | Pasá al plural. | la chiave → le ___ | chiavi | En *-e*, aunque sea femen
 Q | Pasá al singular. | le sedie → la ___ | sedia | *Sedie* viene de *sedia*: la *-e* es del plural.
 Q | Pasá al singular. | i cani → il ___ (el perro) | cane | *Cane* termina en *-e*, así que hace *cani*.
 E | Ho due ___. (gatos) | gatti / gatte / gatto | «Dos gatos»: *gatto* pasa a *gatti*.
-E | Ci sono tre ___ rosse. (lapiceras) | penne / penni / penna | *La penna*, *le penne*.
+E | Ci sono tre ___ rosse. (sillas) | sedie / sedi / sedia | *La sedia*, *le sedie*. *Sedi* es otra palabra: «sedes».
 X | La {notti=notte} è lunga. | Es una sola: *la notte*. *Notti* son varias.
 P | ¿Una o varias? | le finestre | varias ventanas / una ventana / no se sabe | *-e* con *le* es el plural de *finestra*.
 T | dos libros | due libri ~ Due libri | *Libro* pasa a *libri*, sin *-s*.
@@ -41,3 +41,7 @@ T | Hay una llave sobre la mesa. (sobre la: sul) | C'è una chiave sul tavolo. ~
 # 7
 Q | Escribí el número con letras. | 17 | diciassette | Del 17 al 19, el diez va adelante: *dicia-sette*.
 Q | Escribí el número con letras. | 13 | tredici | Del 11 al 16 terminan en *-dici*: *tredici*.
+# 0
+Q | Pasá al plural. | la notte → le ___ | notti | En *-e*, aunque sea femenina, hace *-i*.
+# 2
+E | Le ___ italiane sono belle. (ciudades) | città / cittadine / cittadini | *Città* no cambia; *cittadini* son «ciudadanos».

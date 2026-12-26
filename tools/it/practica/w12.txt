@@ -4,7 +4,7 @@ H | I bambini ___ alle sette. (alzarsi) | si alzano | «Se levantan»: *si alzan
 T | Me llamo Luca y me levanto temprano. (temprano: presto) | Mi chiamo Luca e mi alzo presto. | *Mi* delante de cada verbo.
 # 1
 E | Stasera ___ a casa. (me quedo) | rimango / rimani / mi riposo | «Me quedo» va sin nada adelante: *rimango*.
-T | Descanso un poco. | Mi riposo un po'. ~ Io mi riposo un po'. ~ Mi riposo un poco. | «Descansar» lleva la palabrita: *mi riposo*.
+T | Hoy descanso. | Oggi mi riposo. ~ Mi riposo oggi. ~ Io oggi mi riposo. | «Descansar» lleva la palabrita: *mi riposo*.
 # 2
 E | Marco, ___ piano! (hablá) | parla / parli / parlare | A un amigo, los de *-are* terminan en *-a*.
 E | Anna, ___ il treno delle otto! (tomá) | prendi / prenda / prende | A un amigo, los de *-ere* terminan en *-i*.
@@ -16,7 +16,7 @@ Q | Decile que no. | Parla! → Non ___! | parlare | A un amigo, *non* más el v
 X | Marco, non {mangia=mangiare} troppo! | Con *non*, a un amigo, el verbo sin cambiar.
 T | ¡No te preocupes! (a un amigo) | Non ti preoccupare! ~ Non preoccuparti! ~ Non ti preoccupare ~ Non preoccuparti | *Ti* puede ir adelante o pegado atrás.
 # 4
-P | ¿A quién le habla? | Scusi, senta! | a alguien que no conoce / a un amigo / a sus hijos | *Scusi* y *senta* son la forma de usted.
+P | ¿A quién le habla? | Scusi, senta! | a un desconocido / a un amigo suyo / a sus hijos | *Scusi* y *senta* son la forma de usted.
 # 5
 H | ___ la mano! (dare: dame) | Dammi | *Da'* más *mi*, con dos *m*.
 H | ___ tutto! (dire: decime) | Dimmi | *Di'* más *mi*, con dos *m*.

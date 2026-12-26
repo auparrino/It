@@ -8,15 +8,15 @@ H | Anna è più giovane ___ me. | di | Comparás dos personas: *di me*.
 H | Roma è più grande ___ Firenze. | di | Comparás dos ciudades: *di*.
 H | Il treno è più veloce ___ autobus. (que el) | dell' | Dos cosas distintas: *di*, que se pega a *l'*.
 Q | Decilo con «meno». | L'autobus è più lento del treno. → L'autobus è ___ veloce del treno. | meno | Más lento es *meno veloce*.
-T | Mi hermana es más alta que yo. | Mia sorella è più alta di me. | *Di me*, no *di io*.
-T | Es más simpático que lindo. | È più simpatico che bello. ~ Lui è più simpatico che bello. ~ È più simpatico che carino. | Dos cualidades de la misma persona: *che*.
+T | Mi hermana es más joven que yo. | Mia sorella è più giovane di me. ~ Mia sorella è più piccola di me. | *Di me*, no *di io*.
+T | Es más cómodo que lindo. (el sillón) | È più comodo che bello. | Dos cualidades de la misma cosa: *che*.
 # 1
 E | Marco è alto ___ Luca. (igual) | come / di / che | «Tan alto como»: *alto come*.
 H | Ho tanti libri ___ quaderni. (tantos… como) | quanti | *Tanti… quanti*: los dos copian a la cosa.
 T | Soy tan alto como mi papá. | Sono alto come mio padre. ~ Sono alto quanto mio padre. ~ Sono alto come papà. ~ Sono alto come mio papà. ~ Sono tanto alto quanto mio padre. ~ Sono così alto come mio padre. | No hace falta el «tan»: *alto come*.
 # 2
 E | È il ragazzo più alto ___ classe. (de la) | della / nella / dalla | «De la clase»: *della classe*.
-E | È la città più bella ___ Italia. | d' / in / dell' | *D'Italia*: con el nombre del país, después de «la más», *di* solo.
+E | È la città più bella ___ Italia. | d' / dall' / nell' | *D'Italia*: con el nombre del país, después de «la más», *di* solo.
 X | È {il libro il più=il libro più} bello. | El artículo va una sola vez, como en castellano.
 T | Es la más joven de la familia. | È la più giovane della famiglia. ~ Lei è la più giovane della famiglia. ~ È la più giovane di famiglia. | *La più giovane della*: igual que en castellano.
 # 3
@@ -27,7 +27,7 @@ X | Le case sono {molte belle=molto belle}. | «Muy lindas»: *molto* no cambia.
 E | È il mio ___ amico. (mejor) | migliore / meglio / maggiore | Acompaña a una persona: *migliore*.
 E | Oggi sto ___. (mejor) | meglio / migliore / bene | Dice cómo estás: *meglio*.
 E | Canta ___ di me. (mejor) | meglio / migliore / meno | Dice cómo canta: *meglio*.
-E | Questo film è ___ dell'altro. (peor) | peggiore / peggio / minore | Habla de la película: *peggiore*.
+E | È il film ___ dell'anno. (el peor) | peggiore / peggio / minore | Acompaña a la película: *il film peggiore*.
 H | Mia sorella ___ ha trent'anni. (la mayor) | maggiore ~ più grande | «Mayor», entre hermanos, es *maggiore*.
 X | Lui guida {migliore=meglio} di me. (maneja) | Dice cómo maneja: *meglio*.
 T | Es el mejor café de Roma. | È il miglior caffè di Roma. ~ È il migliore caffè di Roma. ~ È il caffè migliore di Roma. ~ È il caffè più buono di Roma. | *Migliore* se acorta delante de la palabra: *miglior caffè*.
@@ -37,7 +37,7 @@ P | ¿Qué tiempo hace? | Che tempaccio! | horrible / lindísimo / fresquito | *
 P | ¿Cómo es la casa? | una casetta | chiquita y linda / enorme / horrible | *-etta* achica, con cariño.
 Q | Hacelo chiquito, con «-ino». | un gatto → un ___ | gattino | *Gatto* pierde la *-o* y suma *-ino*.
 # 6
-E | Vuoi ___ il mio gelato? (probar) | assaggiare / provare / toccare | Una comida se prueba con *assaggiare*.
+E | Vuoi ___ il mio gelato? (probar) | assaggiare / provarti / toccare | Una comida se prueba con *assaggiare*; *provarsi* es probarse ropa.
 E | Posso ___ queste scarpe? (probarme) | provare / assaggiare / toccare | La ropa se prueba con *provare*.
 E | Mio fratello ___ il pianoforte. (toca) | suona / tocca / prova | Un instrumento: *suonare*.
 E | Non ___ il quadro! (tocar) | toccare / suonare / provare | Con la mano: *toccare*.

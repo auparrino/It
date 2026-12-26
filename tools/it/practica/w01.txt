@@ -9,11 +9,11 @@ H | Un ___lato, per favore. (helado: falta el sonido de «yes») | ge | *Gelato*
 H | Il ca___è è caldo. (falta la letra doble) | ff | *Caffè* lleva dos *f*.
 # 2
 P | ¿Qué dice? | Il nonno è a casa. | el abuelo está en casa / el noveno está en casa / la abuela está en casa | *Nonno*, con dos *n*, es «abuelo».
-P | ¿Qué quiere decir «ho sete»? | Ho sete. | tengo sed / tengo siete / soy sed | *Sete*, con una *t*, es «sed»; *sette*, con dos, es «siete».
-P | ¿Qué cambia si escribís «pena» en vez de «penna»? | la penna | cambia la palabra: pena, no lapicera / no cambia nada: se escriben las dos / cambia el género | *Penna* es lapicera; *pena*, pena.
+P | ¿Qué quiere decir «ho sete»? | Ho sete. | tengo sed / tengo siete / tengo hambre | *Sete*, con una *t*, es «sed»; *sette*, con dos, es «siete».
+P | ¿Qué cambia si escribís «pena» en vez de «penna»? | la penna | cambia la palabra / no cambia nada / cambia el género | *Penna* es lapicera; *pena*, pena.
 X | Ho fame e {sette=sete}. (hambre y sed) | «Siete» lleva dos *t*; «sed», una: *sete*.
 # 3
-P | ¿Cuál lleva tilde de verdad? | (en italiano) | città / cinema / musica | La tilde se escribe solo si la fuerza cae al final: *città*.
+P | ¿Por qué lleva tilde? | città | porque la fuerza cae al final / porque termina en vocal / porque tiene dos t | La tilde se escribe solo si la fuerza cae al final: *città*.
 X | La {citta=città} è bella. | La fuerza cae en la última letra, y ahí la tilde va: *città*.
 H | Il ___ è caldo. (el café) | caffè | La fuerza cae al final: *caffè*, con la tilde hacia la izquierda.
 D | La città è bella. | *Città* lleva dos *t* y tilde.
@@ -27,11 +27,11 @@ T | Tenemos una casa. | Abbiamo una casa. ~ Noi abbiamo una casa. | «Tenemos» 
 T | ¿Tenés hambre? | Hai fame? ~ Tu hai fame? | «Tenés» es *hai*: la *h* se escribe y no suena.
 T | No tengo sed. | Non ho sete. ~ Io non ho sete. | El «no» de adelante del verbo es *non*.
 E | Marco ___ argentino. | è / e / ha | «Es» lleva tilde: *è*. Sin tilde, *e* es «y».
-E | Marco ___ Anna sono a casa. | e / è / o | «Y» es *e*, sin tilde.
+E | Marco ___ Anna sono a casa. (y) | e / è / o | «Y» es *e*, sin tilde.
 E | I ragazzi ___ una casa. (tienen) | hanno / anno / sono | «Tienen» es *hanno*, con *h*; *anno* es «año».
 E | ___ un bar qui vicino? (hay) | C'è / Ci sono / È | Un solo bar: *c'è*.
 E | ___ due bar qui vicino. (hay) | Ci sono / C'è / Sono | Son dos: *ci sono*.
-X | {Io ho=Io sono} di Buenos Aires. | De dónde sos se dice con *essere*: *sono di*.
+X | Io {ho=sono} di Buenos Aires. | De dónde sos se dice con *essere*: *sono di*.
 X | {Sono=Ho} vent'anni. (tengo veinte años) | La edad se tiene, como en castellano: *ho vent'anni*.
 H | Tu ___ di Roma? (essere) | sei | «Vos sos» es *tu sei*.
 H | Noi ___ fame. (avere) | abbiamo | «Tenemos hambre»: *abbiamo fame*.
