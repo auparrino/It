@@ -2241,6 +2241,14 @@
   },
   "de52-081": {
    "note": "En singular, *der Kollege* suma *-n* en todos los casos menos cuando es el sujeto o va después de *sein*: *mit einem neuen Kollegen*."
+  },
+  "de03-063": {
+   "stem": "Das ist nicht ein Handy.",
+   "answer": "Das ist kein Handy.",
+   "note": "«No es un celular» se dice *Das ist kein Handy*: lo que llevaría *ein* se niega con *kein*. *Nicht ein* queda para remarcar («ni uno») o para corregir (*nicht ein Handy, sondern zwei*). Pensalo como *k* + *ein*."
+  },
+  "de29-067": {
+   "answer": "Wir haben zwei Kaffee bestellt."
   }
  },
  "sacar": {
@@ -2387,6 +2395,10 @@
   ],
   "de25-101": [
    "Ich würde gern fahren nach Spanien."
+  ],
+  "de03-063": [
+   "Das ist kein Handy, das ist ein Buch.",
+   "Das ist kein Handy das ist ein Buch."
   ]
  },
  "porque": {
@@ -7612,7 +7624,7 @@
   },
   "de41-058": {
    "um": "*Um* es para. Diría que se fue a su casa con el fin de despedirse.",
-   "damit": "*Damit* es para que, y necesita otra persona con su verbo. Acá sigue solo *zu verabschieden*."
+   "damit": "*Damit* es «para que» y arma una parte entera, con quién hace la acción y el verbo al final. Acá sigue solo *zu verabschieden*."
   },
   "de41-064": {
    "El ministro tiene que aceptar dinero de la empresa.": "«Tiene que» tienta con *soll*, pero *angenommen haben* habla de algo que ya pasó. Nadie se lo manda.",

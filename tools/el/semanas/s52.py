@@ -102,8 +102,8 @@ WEEK = {
                 "q": [
                     q("Para cerrar un ensayo:", "Εν κατακλείδι", ["Εν κατακλείδι", "Καταρχάς", "Αφενός"],
                       why="*Εν κατακλείδι* cierra; *Καταρχάς* abre y *Αφενός* anuncia dos mitades."),
-                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω ότι έρθει.", "Αμφιβάλλω να έρθει."],
-                      why="La duda pregunta sí o no: *αν* + *θα*. *Ότι* es para lo que creés seguro."),
+                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω ότι έρθει.", "Αμφιβάλλω που θα έρθει."],
+                      why="La duda pregunta sí o no: *αν* + *θα*. Sin *θα*, *ότι έρθει* queda cortado, y *που* no va con «dudar»."),
                     q("¿Cuál está bien escrita?", "η αλληλεγγύη", ["η αλληλεγγύη", "η αληλεγύη", "η αλληλεγύη"],
                       why="La primera *λ* es doble, como en *άλλος*, y el *-γγ-* viene de *εγγύη*, «garantía»."),
                 ],

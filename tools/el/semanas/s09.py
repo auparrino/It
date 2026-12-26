@@ -134,7 +134,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["*Μου αρέσει* η Ελλάδα.", "Me gusta Grecia."],
-                    ["*Μου αρέσουν* τα φρούτα.", "Me gusta la fruta."],
+                    ["*Μου αρέσουν* τα φρούτα.", "Me gustan las frutas."],
                     ["*Δεν μου αρέσει* το γάλα.", "No me gusta la leche."],
                     ["*Μου αρέσει* πολύ η θάλασσα.", "Me gusta mucho el mar."],
                 ],

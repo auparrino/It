@@ -1981,8 +1981,7 @@ LESSONS = {
   "ex": [["Penso che *sia* tardi.", "Creo que es tarde."],
    ["Voglio che tu *venga*.", "Quiero que vengas."],
    ["So che *è* tardi.", "Sé que es tarde. (dato: indicativo)"]],
-  "warn": ("*Credo che sia tardi*. Al escribir, no «credo che è tardi». Y con el mismo sujeto, *di* "
-    "+ infinitivo: *credo di avere ragione*.")},
+  "warn": ("*Credo che sia tardi*. Al escribir, no «credo che è tardi». Con *credo*, *penso* y *spero*, si el que piensa es el mismo que hace, va *di* y el verbo sin cambiar: *credo di avere ragione*. Con *voglio* no va *di*: *voglio venire*.")},
 
  {"h": "Tres errores con los verbos",
   "r": ("Tres cosas para revisar. Es *mi **sono** lavato*, nunca con *ho*. *Parleremo* es "

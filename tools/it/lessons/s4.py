@@ -140,7 +140,7 @@ LESSONS = {
   "table": {"head": ["Construcción", "Enfoque", "Ejemplo"],
    "rows": [["+ infinitivo", "el hecho completo", "Ho visto Maria uscire."],
     ["+ che + indicativo", "lo que constatás (me di cuenta de que)", "Ho visto che Maria usciva."],
-    ["+ che (relativa)", "la acción en curso, sorprendida", "Ho visto Maria che usciva."]]},
+    ["persona + che + verbo", "la acción en curso, sorprendida", "Ho visto Maria che usciva."]]},
   "ex": [["Ho visto Maria *uscire*.", "Vi a María salir."],
    ["Ho visto *che* Maria *usciva*.", "Vi que María estaba saliendo."],
    ["Ho visto Maria *che usciva*.", "Vi a María que salía."]],

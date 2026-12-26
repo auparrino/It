@@ -391,7 +391,7 @@
         dice: { "was": "*Was* es «lo que», «lo cual».", "womit": "*Womit* es «con lo que»: el verbo pide *mit*.", "wodurch": "*Wodurch* es «con lo cual», para lo que eso causó." }, pasos: [
         ["Er kam zu spät, ___ mich ärgerte.", "was", "Llegó tarde, lo que me molestó.", "Todo eso me molestó: *was*."],
         ["Sie sagte ja, ___ niemand gerechnet hatte.", "womit", "Dijo que sí, con lo que nadie contaba.", "*Rechnen mit* es «contar con»: *womit*."],
-        ["Die Fabrik schloss, ___ viele ihre Arbeit verloren.", "wodurch", "La fábrica cerró, con lo cual muchos perdieron el trabajo.", "Es lo que causó: *wodurch*."],
+        ["Die Straße war vereist, ___ viele Autos ins Rutschen kamen.", "wodurch", "La calle estaba congelada, con lo cual muchos autos patinaron.", "Es lo que causó: *wodurch*."],
         ["Er hat alles vergessen, ___ mich wundert.", "was", "Se olvidó de todo, lo que me extraña.", "Eso me extraña: *was*."],
         ["Es regnete tagelang, ___ der Fluss stark stieg.", "wodurch", "Llovió días enteros, con lo cual el río subió mucho.", "La lluvia lo causó: *wodurch*."]] },
       { id: "de-falsi", week: 51, b: 1, t: "La Firma no es la firma", q: "¿Cuál dice eso de verdad?", es: "Firma, Unterschrift, Notiz, Nachricht", ops: ["Firma", "Unterschrift", "Notiz", "Nachricht", "Gymnasium", "Fitnessstudio"],

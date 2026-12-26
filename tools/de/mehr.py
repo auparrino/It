@@ -526,7 +526,7 @@ MEHR = {
         ["der Raum", "el espacio, la sala", "Im folgenden Raum hängt ein Porträt.", "En inglés *room*."],
         ["gestalten", "diseñar, dar forma", "Er gestaltet das kommende Programm.", ""],
         ["betrachten", "contemplar, mirar", "Ein lächelnder Mann betrachtet das Bild.", ""],
-        ["wirken", "causar un efecto, parecer", "Das Bild wirkt beruhigend.", "En inglés *work* es *arbeiten* o *funktionieren*."],
+        ["wirken", "causar un efecto, parecer", "Das Bild wirkt beruhigend.", "Un remedio que hace efecto también «wirkt»: *Die Tablette wirkt.*"],
         ["bunt", "de colores", "Bunte, leuchtende Farben überall.", ""],
         ["berührend", "conmovedor", "Das ist eine berührende Szene.", ""],
         ["das Gesicht", "la cara", "Ein lachendes Gesicht begrüßt uns.", ""],

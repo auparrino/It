@@ -444,7 +444,7 @@
         ["Decí que lo hace otro, con «faccio».", "Faccio riparare la macchina.", "Hago arreglar el auto.", "Los dos verbos juntos."],
         ["Cambiá «la macchina» por la palabrita.", "La faccio riparare.", "Lo hago arreglar.", "*La* va delante de *faccio*."],
         ["Contalo ayer. (sin «ieri»)", "L'ho fatta riparare. ~ La ho fatta riparare.", "Lo hice arreglar.", "*Fatta* copia a *la*, y *riparare* no cambia."]] },
-      { id: "it-dopo", week: 43, b: 1, t: "Antes de salir, después de comer", de: "Mangio e poi esco.", es: "el verbo sin cambiar, solo o con aver", pasos: [
+      { id: "it-dopo", week: 43, b: 1, t: "Antes de salir, después de comer", de: "Mangio e poi esco.", es: "el verbo sin cambiar, solo o con aver o essere", pasos: [
         ["Empezá con «Prima di».", "Prima di uscire, mangio. ~ Prima di uscire mangio.", "Antes de salir, como.", "*Prima di* más el verbo sin cambiar."],
         ["Dala vuelta: empezá con «Dopo».", "Dopo aver mangiato, esco. ~ Dopo aver mangiato esco. ~ Dopo avere mangiato, esco.", "Después de comer, salgo.", "*Dopo* pide lo ya hecho: *aver mangiato*."],
         ["Cambiá: después de haber llegado, comí. (arrivare; un varón)", "Dopo essere arrivato, ho mangiato. ~ Dopo essere arrivato ho mangiato. ~ Dopo esser arrivato, ho mangiato.", "Después de llegar, comí.", "*Arrivare* va con *essere*."]] },

@@ -488,7 +488,7 @@
     // de la nota (docs/js/frasi.js).
     registro: {
       f: "**Formal**: con usted, en una oficina o con desconocidos.",
-      n: "**Neutro**: sirve con cualquiera.",
+      n: "**De tú**: para alguien a quien tuteás. De usted: *Che lavoro fa?*",
       c: "**Coloquial**: con amigos y conocidos; no en una oficina ni por escrito.",
       e: "**Solo escrito o citado**: textos, mails, citas; en la charla de todos los días suena rebuscado."
     },

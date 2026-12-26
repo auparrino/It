@@ -1030,6 +1030,9 @@
   ],
   "el51-062": [
    "Λόγου χάρη"
+  ],
+  "el39-079": [
+   "Να"
   ]
  },
  "quitar": {
@@ -1542,6 +1545,12 @@
   },
   "el51-045": {
    "note": "El nombre termina en *-η*: *η διόρθωση*. El verbo termina en *-ει*: *διορθώνει*. Las dos terminaciones suenan «i»."
+  },
+  "el10-025": {
+   "note": "Para decir «nunca», *ποτέ* va con *δεν* delante del verbo. Lleva el acento en la última (*πότε* es «cuándo»)."
+  },
+  "el27-084": {
+   "note": "Primero me dormí y después llamaste. Lo que pasó antes de otra cosa ya pasada va con *είχα*."
   }
  },
  "sacar": {
@@ -3008,7 +3017,7 @@
    "κάθε τη μέρα": "El artículo sobra: es como decir «cada el día»."
   },
   "el10-025": {
-   "Πίνω ποτέ μπίρα.": "Es nuestro «nunca tomo», con un solo «no». En griego falta otro delante del verbo."
+   "Πίνω ποτέ μπίρα.": "En castellano alcanza con «nunca». En griego hace falta además *δεν* delante del verbo."
   },
   "el10-039": {
    "Va al trabajo.": "El trabajo no aparece en la frase. Después de *επτά* va al baño y come.",

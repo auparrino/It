@@ -247,8 +247,11 @@ WEEK = {
             {
                 "h": "Dónde va el adjetivo",
                 "r": "El adjetivo va **antes** de la cosa: *το **μεγάλο** σπίτι*, «la grande casa»; *ένα **μικρό** νησί*, una isla chica.",
-                "p": ["Los tres hacen juego: si la cosa es de *το*, el adjetivo termina en *-ο*; si es de *η*, en *-η*; si es de *ο*, en *-ος*.",
-                 "«Muy» es *πολύ*, y no cambia: *ένα **πολύ** ωραίο νησί*."],
+                "p": [("El adjetivo va **antes** de la cosa: *το **μεγάλο** σπίτι*, «la grande casa»; *ένα "
+     "**μικρό** νησί*, una isla chica."),
+    ("Los tres hacen juego. Si la cosa es de *το*, el adjetivo termina en *-ο*. Si es de *ο*, "
+     "en *-ος*. Si es de *η*, en *-η* (*η μικρή πόρτα*) o en *-α* (*η ωραία θάλασσα*)."),
+    "«Muy» es *πολύ*, y no cambia: *ένα **πολύ** ωραίο νησί*."],
                 "ex": [
                     ["το *μεγάλο* σπίτι", "la casa grande"],
                     ["ένα *μικρό* νησί", "una isla chica"],

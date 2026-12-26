@@ -375,10 +375,10 @@
         ["Dala vuelta: empezá con «Όταν».", "Όταν χτύπησε το τηλέφωνο, διάβαζα. ~ Όταν χτύπησε το τηλέφωνο διάβαζα. ~ Όταν το τηλέφωνο χτύπησε, διάβαζα.", "Cuando sonó el teléfono, leía.", "*Όταν* va con lo que pasó."],
         ["Empezá con «Ενώ».", "Ενώ διάβαζα, χτύπησε το τηλέφωνο. ~ Ενώ διάβαζα χτύπησε το τηλέφωνο. ~ Ενώ διάβαζα, το τηλέφωνο χτύπησε.", "Mientras leía, sonó el teléfono.", "*Ενώ* va con el fondo: *διάβαζα*."]] },
       { id: "el-aspecto", week: 22, b: 0, t: "Una vez o seguido", de: "Γράφω στον Νίκο.", es: "γράψω, γράφω, έγραφα", pasos: [
-        ["Mañana, una vez. (Αύριο)", "Αύριο θα γράψω στον Νίκο.", "Mañana le voy a escribir a Nikos.", "Una vez: *θα γράψω*."],
+        ["Mañana, una vez. (Αύριο)", "Αύριο θα γράψω στον Νίκο. ~ Θα γράψω στον Νίκο αύριο.", "Mañana le voy a escribir a Nikos.", "Una vez: *θα γράψω*."],
         ["Desde ahora, todos los días. (Κάθε μέρα)", "Κάθε μέρα θα γράφω στον Νίκο. ~ Θα γράφω στον Νίκο κάθε μέρα.", "Todos los días le voy a escribir a Nikos.", "Seguido: *θα γράφω*."],
         ["Antes, todos los días. (Κάθε μέρα)", "Κάθε μέρα έγραφα στον Νίκο. ~ Έγραφα στον Νίκο κάθε μέρα.", "Todos los días le escribía a Nikos.", "Seguido, y en el pasado: *έγραφα*."],
-        ["Ayer, una vez. (Χθες)", "Χθες έγραψα στον Νίκο.", "Ayer le escribí a Nikos.", "Una vez, y en el pasado: *έγραψα*."]] },
+        ["Ayer, una vez. (Χθες)", "Χθες έγραψα στον Νίκο. ~ Έγραψα στον Νίκο χθες.", "Ayer le escribí a Nikos.", "Una vez, y en el pasado: *έγραψα*."]] },
       { id: "el-oti", week: 24, b: 2, t: "Creo que viene, quiero que venga", de: "Ο Νίκος έρχεται.", es: "ότι, να, αν", pasos: [
         ["Empezá con «Νομίζω».", "Νομίζω ότι ο Νίκος έρχεται. ~ Νομίζω ότι έρχεται ο Νίκος. ~ Νομίζω πως ο Νίκος έρχεται. ~ Νομίζω πως έρχεται ο Νίκος.", "Creo que Nikos viene.", "Lo que se cree: *ότι*, y el verbo no cambia."],
         ["Ahora con «Θέλω».", "Θέλω να έρθει ο Νίκος. ~ Θέλω ο Νίκος να έρθει. ~ Θέλω να 'ρθει ο Νίκος.", "Quiero que venga Nikos.", "Lo que se quiere: *να*, con *έρθει*."],
@@ -432,9 +432,9 @@
         ["Decí que es la más alta.", "Η Ελένη είναι η πιο ψηλή. ~ Η Ελένη είναι η ψηλότερη.", "Eleni es la más alta.", "Lo único que se suma es el artículo: *η πιο ψηλή*."],
         ["Ahora es tan alta como Nikos. (τόσο… όσο)", "Η Ελένη είναι τόσο ψηλή όσο ο Νίκος. ~ Η Ελένη είναι τόσο ψηλή όσο και ο Νίκος.", "Eleni es tan alta como Nikos.", "Con *όσο* vuelve *ο Νίκος*: es él el que es alto."]] },
       { id: "el-efyge", week: 27, b: 4, t: "El barco se fue, ya se había ido", de: "Το πλοίο έφυγε.", es: "έχει φύγει, είχε φύγει", pasos: [
-        ["Decilo con «έχω»: ya no está.", "Το πλοίο έχει φύγει. ~ Έχει φύγει το πλοίο.", "El barco ya se fue.", "*Έχει* cambia con la persona. *Φύγει* queda siempre igual."],
-        ["Cuando llegaste vos, ya no estaba. (Όταν έφτασα)", "Όταν έφτασα, το πλοίο είχε φύγει. ~ Όταν έφτασα το πλοίο είχε φύγει. ~ Όταν έφτασα, είχε φύγει το πλοίο. ~ Το πλοίο είχε φύγει όταν έφτασα.", "Cuando llegué, el barco se había ido.", "Pasó antes que lo otro: *είχε*, como nuestro «había»."],
-        ["Todavía está en el puerto: no se fue. (ακόμα)", "Το πλοίο δεν έχει φύγει ακόμα. ~ Το πλοίο δεν έχει φύγει ακόμη. ~ Δεν έχει φύγει ακόμα το πλοίο.", "El barco todavía no se fue.", "*Δεν* va delante de *έχει*."]] },
+        ["Decilo con «έχω»: ya no está.", "Το πλοίο έχει φύγει. ~ Έχει φύγει το πλοίο. ~ Το πλοίο έχει ήδη φύγει.", "El barco ya se fue.", "*Έχει* cambia con la persona. *Φύγει* queda siempre igual."],
+        ["Cuando llegaste vos, ya no estaba. (Όταν έφτασα)", "Όταν έφτασα, το πλοίο είχε φύγει. ~ Όταν έφτασα το πλοίο είχε φύγει. ~ Όταν έφτασα, είχε φύγει το πλοίο. ~ Το πλοίο είχε φύγει όταν έφτασα. ~ Όταν έφτασα, το πλοίο είχε ήδη φύγει. ~ Το πλοίο είχε ήδη φύγει όταν έφτασα.", "Cuando llegué, el barco se había ido.", "Pasó antes que lo otro: *είχε*, como nuestro «había»."],
+        ["Todavía está en el puerto: no se fue. (ακόμα)", "Το πλοίο δεν έχει φύγει ακόμα. ~ Το πλοίο δεν έχει φύγει ακόμη. ~ Δεν έχει φύγει ακόμα το πλοίο. ~ Το πλοίο ακόμα δεν έχει φύγει.", "El barco todavía no se fue.", "*Δεν* va delante de *έχει*."]] },
       { id: "el-diavazetai", week: 28, b: 0, t: "Se lee fácil", de: "Διαβάζουν το βιβλίο εύκολα.", es: "-εται, -ονται, -όταν", pasos: [
         ["Empezá por «Το βιβλίο», sin decir quién lee.", "Το βιβλίο διαβάζεται εύκολα.", "El libro se lee fácil.", "Nuestro «se» está en el final: *διαβάζεται*."],
         ["Ahora son varios libros.", "Τα βιβλία διαβάζονται εύκολα.", "Los libros se leen fácil.", "Son varios: *διαβάζονται*."],

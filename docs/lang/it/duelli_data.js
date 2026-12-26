@@ -609,7 +609,7 @@
       { s: "___ la strada, guarda sempre a destra e a sinistra.", a: "Attraversando", b: "Attraversata", cue: "guarda sempre", why: "Mientras cruzás: gerundio.", k: 0 },
       { s: "___ la cena, siamo usciti a fare due passi.", a: "Finita", b: "Finendo", cue: "siamo usciti", why: "Primero terminó la cena, después salieron: participio absoluto, que concuerda (finita).", k: 1 },
       { s: "___ la lettera, l'ha rimessa nella busta.", a: "Letta", b: "Leggendo", cue: "l'ha rimessa", why: "Primero la leyó, después la guardó: letta.", k: 1 },
-      { s: "___ la primavera, abbiamo riaperto la casa in campagna.", a: "Arrivata", b: "Arrivando", cue: "abbiamo riaperto", why: "Primero llegó la primavera, después abrieron la casa: participio, que concuerda con primavera.", k: 1 },
+      { s: "Una volta ___ la primavera, abbiamo riaperto la casa in campagna.", a: "arrivata", b: "arrivando", cue: "abbiamo riaperto", why: "Primero llegó la primavera, después abrieron la casa: participio, que concuerda con primavera.", k: 1 },
       { s: "Una volta ___ il meccanismo, è facile.", a: "capito", b: "capendo", cue: "Una volta", why: "«Una volta» + participio: una vez entendido.", k: 1 },
       { s: "___ i compiti, i bambini sono andati a giocare.", a: "Finiti", b: "Finendo", cue: "sono andati a giocare", why: "Primero la tarea, después el juego: finiti (concuerda con compiti).", k: 1 },
       { s: "___ il film, siamo andati a mangiare una pizza.", a: "Visto", b: "Vedendo", cue: "siamo andati", why: "Primero la película: visto.", k: 1 },
@@ -956,7 +956,7 @@
     { id: "vieneva", week: 35, title: "viene o va", sub: "¿contás lo que se hace (viene firmato) o decís que hay que hacerlo (va firmato)?", items: [
       { s: "Ogni anno il premio ___ dato a un giovane scrittore.", a: "viene", b: "va", cue: "Ogni anno", why: "Contás lo que pasa todos los años → *viene dato*, se da.", k: 0 },
       { s: "Attenzione: il modulo ___ firmato, altrimenti non è valido.", a: "va", b: "viene", cue: "altrimenti", why: "«Si no, no vale»: **hay que** firmarlo → *va firmato*.", k: 1 },
-      { s: "In questo ristorante il pesce ___ cucinato davanti ai clienti.", a: "viene", b: "va", cue: "davanti ai clienti", why: "Contás cómo lo hacen → *viene cucinato*.", k: 0 },
+      { s: "Siamo al ristorante e guardiamo il cuoco: in questo momento il pesce ___ cucinato davanti a noi.", a: "viene", b: "va", cue: "in questo momento", why: "Contás cómo lo hacen → *viene cucinato*.", k: 0 },
       { s: "Il pesce ___ cucinato subito, se no va a male.", a: "va", b: "viene", cue: "se no va a male", why: "Si no, se echa a perder: **hay que** hacerlo ya → *va cucinato*.", k: 1 },
       { s: "La posta ___ consegnata ogni mattina alle nove.", a: "viene", b: "va", cue: "ogni mattina", why: "Lo que pasa cada mañana → *viene consegnata*.", k: 0 },
       { s: "La lettera è urgente: ___ consegnata oggi stesso.", a: "va", b: "viene", cue: "urgente", why: "Es urgente: **tiene que** llegar hoy → *va consegnata*.", k: 1 },

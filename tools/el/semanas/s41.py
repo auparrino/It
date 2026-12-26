@@ -237,8 +237,8 @@ WEEK = {
                 "warn": ("Nuestro «que venga» tienta con *να*. Acá lo más común es *αν*, como en una pregunta. "
     "También se oye *αμφιβάλλω **ότι** θα έρθει*."),
                 "q": [
-                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
-                      why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. En castellano va un subjuntivo."),
+                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω που θα έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
+                      why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. Ni *που*, aunque digamos «que», ni *γιατί*, que es «porque»."),
                     q("«No dudo que tiene razón»:", "Δεν αμφιβάλλω ότι έχει δίκιο.", ["Δεν αμφιβάλλω ότι έχει δίκιο.", "Δεν αμφιβάλλω να έχει δίκιο.", "Δεν αμφιβάλλω γιατί έχει δίκιο."],
                       why="Si no dudás, lo das por cierto: *ότι*."),
                 ],

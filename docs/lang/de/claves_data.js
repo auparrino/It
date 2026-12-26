@@ -769,7 +769,7 @@
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
     { id: "echo-de-menos", week: 8, b: { "8.0": "El prefijo se va" },
       clave: "Tenemos uno así: «**echo** mucho **de menos** a Ana». El verbo va en dos pedazos y lo demás queda en el medio: *ich **stehe** früh **auf***." },
-    { id: "ve-y-mira-tele", week: 8, b: { "8.1": "Separables con cambio" },
+    { id: "ve-y-mira-tele", week: 8, b: { "8.1": "Separables que además cambian la vocal" },
       clave: "El pedacito no toca nada: conjugá el verbo solo. *Er sieht*, ve; *er sieht **fern***, mira tele. Si sabés *er fährt*, ya sabés *er fährt **ab***." },
     { id: "y-cuarto-menos-cuarto", week: 8, b: { "8.3": "Viertel" },
       clave: "Es nuestro reloj: «tres **y** cuarto», *Viertel **nach** drei*; «siete **menos** cuarto», *Viertel **vor** sieben*. *Nach* es después; *vor*, antes." },

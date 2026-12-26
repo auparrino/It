@@ -478,8 +478,7 @@ LESSONS = {
    " libro*, y las que terminan en *-a*, femeninas, *la casa*."),
   "p": [("Las que terminan en *-e* pueden ser cualquiera de las dos cosas: *il pane* (el pan) es "
     "masculino y *la chiave* (la llave), femenino. Esas se aprenden con el artículo."),
-   ("Las que terminan en consonante, casi todas traídas de otros idiomas, son masculinas: *il"
-    " bar*, *il film*.")],
+   ("Las que terminan en consonante, casi todas traídas de otros idiomas, casi siempre son masculinas: *il bar*, *il film*.")],
   "ex": [["il vin*o*", "el vino"],
    ["la pizz*a*", "la pizza"],
    ["*il* pane / *la* chiave", "el pan / la llave"]],

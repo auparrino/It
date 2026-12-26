@@ -2022,6 +2022,20 @@
   "ex-tr-09": [
    "nós lermos",
    "a gente ler"
+  ],
+  "pr04-017": [
+   "cinzento"
+  ],
+  "pr38-007": [
+   "Onde está todo mundo?",
+   "Onde tá todo mundo?"
+  ],
+  "s4-51-26": [
+   "Se você puder, vem no ensaio da Mangueira",
+   "Se puder, vem no ensaio da Mangueira"
+  ],
+  "s2-14-17": [
+   "Gosto muito do Rio de Janeiro."
   ]
  },
  "quitar": {
@@ -3157,6 +3171,19 @@
   },
   "t4pt40-51-03": {
    "note": "La vocal se abre en el plural: *o osso* [ô] → *os ossos* [ó]."
+  },
+  "pr11-046": {
+   "stem": "Eles não ___ vir ontem. (querer: «no quisieron»)"
+  },
+  "s4-50-33": {
+   "note": "En Brasil, al hablar, «cumplir años» se dice *fazer anos*: *amanhã eu faço 25 anos*. *Cumprir 25 anos* existe, pero suena raro. *Cumprir* se usa sobre todo para una promesa o una ley.",
+   "prompt": "Toque na palavra que um brasileiro não usaria ao falar e corrija."
+  },
+  "lg-05-01": {
+   "note": "Acá va *eu*: *eu moro*. En Brasil el sujeto se dice mucho más que en castellano."
+  },
+  "s1-01-12": {
+   "note": "Entre dos vocales, la *s* suena con un zumbido, como de abeja: *casa*. En el Río de la Plata no hacemos ese sonido ni en «casa» ni en «caza». Al principio (*sala*) y escrita *ss* (*passo*) suena como nuestra *s*."
   }
  },
  "sacar": {

@@ -1311,7 +1311,8 @@
   ],
   "s:r19-05b:b": [
    "Una volta che ha pagato, mandagli il libro.",
-   "Inviagli il libro una volta che ha pagato."
+   "Inviagli il libro una volta che ha pagato.",
+   "Spediscigli il libro una volta che ha pagato."
   ],
   "s:r20-01b:a": [
    "c'erano poche auto"
@@ -1780,7 +1781,8 @@
    "Ero sicuro che arrivava tardi"
   ],
   "m3-32-05": [
-   "Non sapevo che avessero cambiato casa"
+   "Non sapevo che avessero cambiato casa",
+   "Non sapevo che avevano cambiato casa"
   ],
   "g2-ct-45": [
    "Se me lo avessi detto, sarei partito prima",
@@ -2618,6 +2620,10 @@
   ],
   "s:r27-06b:b": [
    "Falle"
+  ],
+  "l2-c-12": [
+   "Sono di fretta",
+   "Vado di fretta"
   ]
  },
  "quitar": {
@@ -5163,6 +5169,15 @@
   },
   "s:r28-02d:a": {
    "note": "*Credere* algo va sin preposición."
+  },
+  "s:r15-01b:e": {
+   "prompt": "Elegí la forma correcta: ¿hace falta una palabra en el medio?"
+  },
+  "s:r21-02c:c": {
+   "note": "Después de un verbo de decir en pasado, lo que venía después se dice con *sarebbe arrivato* (en la charla también vale *arrivava*), nunca con *arriverebbe*."
+  },
+  "s:r27-06b:a": {
+   "note": "*Fallo* = *fa'* + *lo* (hacelo). Como después de *studiare* no dice qué se estudia, la persona va con *lo*, pegado a *fa'*."
   }
  },
  "porque": {}

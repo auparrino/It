@@ -54,7 +54,7 @@ VOCAB = {
     ["o engavetamento", "el choque en cadena", "Um engavetamento fechou a Ponte Rio-Niterói.", "De *gaveta* (cajón): autos «encajonados». *Engavetar* también = cajonear un proyecto."],
     ["o vazamento", "la fuga, la filtración", "O vazamento de óleo chegou às praias do Nordeste.", "De *vazar* = perder líquido o filtrarse: *vazamento de dados* = filtración de datos."],
     ["o rombo", "el agujero (financiero), el desfalco", "Descoberto o rombo, o diretor pediu demissão.", "Agujero en las cuentas: *rombo nas contas públicas*. También el rombo de la geometría."],
-    ["o apagão", "el apagón", "Durante o apagão, os bares da Lapa acenderam velas.", "Aumentativo en *-ão* de *apagar*, masculino: *o apagão*; plural *apagões*."],
+    ["o apagão", "el apagón", "Durante o apagão, os bares da Lapa acenderam velas.", "Sale de *apagar* con *-ão* y es masculino: *o apagão*; plural *apagões*."],
     ["a pane", "la falla, la avería", "Uma pane elétrica parou o VLT por uma hora.", "Femenino, del francés *panne*. *Entrar em pane* = fallar, descomponerse."],
     ["interditar", "cortar, clausurar (calle, local)", "A prefeitura interditou a ciclovia depois da ressaca.", "Formal: *interditar a rua* = cortarla. El sustantivo es *a interdição*."],
     ["a ressaca", "la resaca; también «el mar de fondo»", "A ressaca derrubou parte da ciclovia na Avenida Niemeyer.", "Mar de fondo con olas fuertes, y también resaca del alcohol: *estou de ressaca*."],
