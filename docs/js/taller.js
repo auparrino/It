@@ -1,5 +1,5 @@
 /*
- * «Taller»: siete ejercicios que piden lo que más cuesta en cada idioma, con
+ * «Taller»: ocho ejercicios que piden lo que más cuesta en cada idioma, con
  * otra tarea que elegir una palabra o llenar un hueco.  Los datos son de cada
  * paquete (docs/lang/<código>/taller_data.js, uno por renglón).
  *
@@ -23,6 +23,7 @@
  *
  *   Desarmala          una palabra larga: dónde empieza la última, que es la
  *                      que dice qué cosa es y pone el artículo (alemán).
+ *   Las mayúsculas     la frase en minúsculas: se toca la que es una cosa (alemán).
  *   El cartel          lo que se lee en la calle, en mayúsculas.
  *
  *   Taller.semana(week, cards)   una ronda de lugar, fuerza y piezas sueltas
@@ -37,6 +38,7 @@
  * castellano, por qué].  «{}» suelto marca otro lugar que también vale.
  * De «fuerza»: [semana, bloque, "te·*le*·fo·no", castellano, por qué].
  * De «corte»: [semana, bloque, "Kran·ken|haus", qué es, por qué]: «|», donde empieza la última.
+ * De «mayus»: [semana, bloque, "Das *essen* ist gut.", castellano, por qué]: una sola, y nunca la primera.
  * De «cartel»: [semana, bloque, "ΕΞΟΔΟΣ", qué dice, [qué no dice, …], por qué].
  * (bloque null: ninguna lección habla de esa palabra, y no se manda a ninguna)
  * De «contesta»: [semana, bloque, la pregunta, qué contestar, "respuesta ~ otra", castellano, por qué].
@@ -51,6 +53,7 @@
   var F = (D.fuerza || []).map(function (x, k) { return { id: "fza:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], es: x[3], why: x[4], t: "fuerza" }; });
   var K = (D.contesta || []).map(function (x, k) { return { id: "rsp:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], q: x[3], a: x[4], es: x[5], why: x[6], t: "contesta" }; });
   var W = (D.corte || []).map(function (x, k) { return { id: "crt:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], es: x[3], why: x[4], t: "corte" }; });
+  var M = (D.mayus || []).map(function (x, k) { return { id: "may:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], es: x[3], why: x[4], t: "mayus" }; });
   var R = (D.cartel || []).map(function (x, k) { return { id: "crl:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], es: x[3], mal: x[4], why: x[5], t: "cartel" }; });
   var C = D.crece || [], P = D.pieza || [], PS = [];
   P.forEach(function (x) { x.pasos.forEach(function (_, k) { PS.push({ id: "pieza:" + x.id + ":" + k, week: x.week, b: x.b, t: "pieza", x: x, k: k }); }); });
@@ -119,10 +122,19 @@
     return { id: x.id, src: "taller", type: "choice", topic: "taller", week: x.week, bl: x.b == null ? "" : x.week + "." + x.b, prompt: "Desarmala: ¿dónde empieza la última palabra? Es la que dice qué cosa es.", stem: toks.join(""), es: "",
              corte: { toks: toks, slots: slots, n: n }, options: ops, mixed: 1, answer: ok, accept: [ok], note: "Es **" + x.es + "**. " + x.why, say: toks.join("") };
   }
+  // Capitals: the first word is one already and cannot be touched.  The options
+  // are the words themselves (the engine does not tell «essen» from «Essen»).
+  function mayusItem(x) {
+    var ws = x.s.split(" "), ok = "", limpia = function (w) { w = w.replace(/[*.,:;?!]/g, ""); return w.charAt(0).toUpperCase() + w.slice(1); };
+    var pal = ws.map(function (w, k) { var o = k ? limpia(w) : ""; if (/\*/.test(w)) ok = o; return { w: w.replace(/\*/g, ""), o: o }; });
+    var ops = pal.map(function (p) { return p.o; }).filter(Boolean);
+    return { id: x.id, src: "taller", type: "choice", topic: "taller", week: x.week, bl: x.b == null ? "" : x.week + "." + x.b, stemEs: true, prompt: "Falta una mayúscula. Tocá la palabra que la lleva.", stem: x.s.replace(/\*/g, ""), es: x.es,
+             mayus: pal, options: ops, mixed: 1, answer: ok, accept: [ok], note: x.why, say: x.s.replace(/\*/g, "") };
+  }
   function cartelItem(x) {
     return { id: x.id, src: "taller", type: "choice", topic: "taller", week: x.week, bl: x.b == null ? "" : x.week + "." + x.b, prompt: "Ves este cartel. ¿Qué dice?", stem: x.s, cartel: 1, options: [x.es].concat(x.mal), answer: x.es, accept: [x.es], note: x.why, say: x.s.toLowerCase() };
   }
-  function item(x) { return x.t === "corte" ? corteItem(x) : x.t === "cartel" ? cartelItem(x) : x.t === "contesta" ? contestaItem(x) : x.t === "lugar" ? lugarItem(x) : x.t === "pieza" ? piezaItem(x.x, x.k) : fuerzaItem(x); }
+  function item(x) { return x.t === "mayus" ? mayusItem(x) : x.t === "corte" ? corteItem(x) : x.t === "cartel" ? cartelItem(x) : x.t === "contesta" ? contestaItem(x) : x.t === "lugar" ? lugarItem(x) : x.t === "pieza" ? piezaItem(x.x, x.k) : fuerzaItem(x); }
 
   /* Due first, then the week's and those of the three before, then what was
      never seen, and last what is firm.  A third of stress, a third of pieces
@@ -130,7 +142,7 @@
   function semana(week, cards, rnd, n) {
     var now = Date.now(), r = rnd || Math.random;
     cards = cards || {};
-    var l = L.concat(F, PS, W, R).filter(function (x) { return x.week <= (week || 1); }).map(function (x) {
+    var l = L.concat(F, PS, W, R, M).filter(function (x) { return x.week <= (week || 1); }).map(function (x) {
       var c = cards[x.id];
       return { x: x, s: (c ? (c.due <= now ? 0 : 6) : x.week === week ? 0.5 : x.week >= week - 3 ? 1.5 : 3) + r() };
     }).sort(function (a, b) { return a.s - b.s; }).map(function (e) { return e.x; });
@@ -151,12 +163,12 @@
       return { x: x, s: (c ? (c.due <= now ? 0 : 6) : x.week === week ? 0.5 : x.week >= week - 3 ? 1.5 : 3) + r() };
     }).sort(function (a, b) { return a.s - b.s; }).slice(0, n || 8).map(function (e) { return item(e.x); });
   }
-  function hay(week) { return L.concat(F, PS, W, R).filter(function (x) { return x.week <= (week || 1); }).length; }
-  function propios(week) { return L.concat(F, PS, W, R).filter(function (x) { return x.week === week; }).length; }
+  function hay(week) { return L.concat(F, PS, W, R, M).filter(function (x) { return x.week <= (week || 1); }).length; }
+  function propios(week) { return L.concat(F, PS, W, R, M).filter(function (x) { return x.week === week; }).length; }
 
   function escaleras(week) { return C.filter(function (x) { return x.week === week; }); }
   // Everything of a week, for «seguir con este bloque» (bloques.js); not the sentences that grow, which go in order.
-  function deSemana(week) { return L.concat(F, K, W, R, PS).filter(function (x) { return x.week === week; }).map(item); }
+  function deSemana(week) { return L.concat(F, K, W, R, M, PS).filter(function (x) { return x.week === week; }).map(item); }
   function piezas(week) { return P.filter(function (x) { return x.week === week; }); }
   function piezaDe(id) { return P.filter(function (x) { return x.id === id; })[0] || null; }
   function pasa(id) { var x = piezaDe(id); return x ? x.pasos.map(function (_, k) { return piezaItem(x, k); }) : []; }
@@ -185,7 +197,7 @@
     var p = String(id).split(":");
     if (p[0] === "crece") { var x = byId(p[1]); return x && x.pasos[+p[2]] ? paso(x, +p[2]) : null; }
     if (p[0] === "pieza") { var q = piezaDe(p[1]); return q && q.pasos[+p[2]] ? piezaItem(q, +p[2]) : null; }
-    var y = L.concat(F, K, W, R).filter(function (z) { return z.id === id; })[0];
+    var y = L.concat(F, K, W, R, M).filter(function (z) { return z.id === id; })[0];
     return y ? item(y) : null;
   }
 
@@ -194,6 +206,11 @@
      button carries the option it stands for (data-op). */
   function html(it) {
     var lang = esc(LG.tts || ""), es = it.es ? '<p class="tl-es">' + esc(it.es) + "</p>" : "";
+    if (it.mayus) {
+      return (it.es ? '<p class="stem-es">' + esc(it.es) + "</p>" : "") + '<div class="tl-l" lang="' + lang + '">' + it.mayus.map(function (p) {
+        return p.o ? '<button class="tl-m" data-op="' + esc(p.o) + '">' + esc(p.w) + "</button>" : '<span class="tl-w">' + esc(p.w) + "</span>";
+      }).join(" ") + "</div>";
+    }
     if (it.corte) {
       return '<div class="tl-l tl-c" lang="' + lang + '">' + it.corte.toks.map(function (t, k) {
         return (k ? '<button class="tl-s" data-op="' + esc(it.corte.slots[k]) + '" aria-label="cortar antes de ' + esc(t) + '"><i></i></button>' : "") + '<span class="tl-w">' + esc(t) + "</span>";
@@ -217,12 +234,13 @@
       var o = b.getAttribute("data-op"), bien = it.accept.indexOf(o) >= 0;
       b.disabled = true;
       if (o === it.answer || bien && o === given) b.classList.add("bien"); else if (o === given) b.classList.add("mal");
+      if (it.mayus && o === it.answer) b.textContent = o + b.textContent.slice(o.length);
       if (it.corte && (o === it.answer || o === given)) b.innerHTML = "<b>|</b>";
       if (it.lugar && (o === it.answer && it.accept.indexOf(given) < 0 || o === given)) b.innerHTML = "<b>" + esc(it.lugar.pieza) + "</b>";
     });
   }
 
-  var api = { LUGAR: L, FUERZA: F, CRECE: C, PIEZA: P, CONTESTA: K, CORTE: W, CARTEL: R, contesta: contesta, deSemana: deSemana, semana: semana, hay: hay, propios: propios, piezas: piezas, pasa: pasa, piezaDe: piezaDe, escaleras: escaleras, byId: byId, sube: sube, reviewItem: reviewItem, item: item, partes: partes, html: html, marca: marca };
+  var api = { LUGAR: L, FUERZA: F, CRECE: C, PIEZA: P, CONTESTA: K, CORTE: W, CARTEL: R, MAYUS: M, contesta: contesta, deSemana: deSemana, semana: semana, hay: hay, propios: propios, piezas: piezas, pasa: pasa, piezaDe: piezaDe, escaleras: escaleras, byId: byId, sube: sube, reviewItem: reviewItem, item: item, partes: partes, html: html, marca: marca };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Taller = api;
 })(typeof window !== "undefined" ? window : globalThis);

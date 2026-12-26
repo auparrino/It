@@ -42,7 +42,7 @@ const fs = require("fs"), path = require("path");
       if (!bien) await snap(tipo.toLowerCase() + "-mal");
     }
     // the sign and the long word
-    for (const t of ["CARTEL", "CORTE"]) {
+    for (const t of ["CARTEL", "CORTE", "MAYUS"]) {
       if (!(await page.evaluate((k) => { const x = window.Taller[k][2]; if (x) window.__test.play([window.Taller.item(x)], x.week); return !!x; }, t))) continue;
       await page.waitForTimeout(80); await snap(t.toLowerCase());
       await page.evaluate(() => { const it = window.__test.item(); const l = [...document.querySelectorAll("[data-op], [data-opt]")]; l.filter(b => (b.dataset.op || b.textContent) !== it.answer)[0].click(); });

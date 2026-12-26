@@ -150,7 +150,47 @@
         ["O metrô fica ___ dois quarteirões da minha casa.", "a", "El subte queda a dos cuadras de mi casa.", "Es una distancia: *a*, sin *h*."],
         ["Conheci a Bia ___ muito tempo.", "há", "Conocí a Bia hace mucho tiempo.", "Para atrás: *há*."],
         ["___ uma semana começam as férias.", "daqui a", "Dentro de una semana empiezan las vacaciones.", "Para adelante: *daqui a*."],
-        ["O Rio fica ___ quatrocentos quilômetros de São Paulo.", "a", "Río queda a cuatrocientos kilómetros de San Pablo.", "Una distancia: *a*."]] }
+        ["O Rio fica ___ quatrocentos quilômetros de São Paulo.", "a", "Río queda a cuatrocientos kilómetros de San Pablo.", "Una distancia: *a*."]] },
+      { id: "pt-muito", week: 4, b: 4, t: "Muy alta, mucha gente", q: "¿Es «muy» o es «mucho»?", es: "muy no cambia; mucho, sí", ops: ["muito", "muita", "muitos", "muitas"],
+        dice: { "muito": "*Muito* es «muy», siempre, y «mucho» con algo masculino.", "muita": "*Muita* es «mucha»: solo con una palabra femenina.", "muitos": "*Muitos* es «muchos»: con varias cosas masculinas.", "muitas": "*Muitas* es «muchas»: con varias cosas femeninas." }, pasos: [
+        ["Ela é ___ simpática.", "muito", "Ella es muy simpática.", "Es «muy»: no cambia, aunque hables de ella."],
+        ["Tem ___ gente na praia.", "muita", "Hay mucha gente en la playa.", "Es «mucha», y *gente* es femenina."],
+        ["Tenho ___ amigos no Rio.", "muitos", "Tengo muchos amigos en Río.", "Es «muchos», y copia a *amigos*."],
+        ["As casas são ___ bonitas.", "muito", "Las casas son muy lindas.", "Es «muy»: no copia a *casas*."],
+        ["Tenho ___ amigas.", "muitas", "Tengo muchas amigas.", "Es «muchas», y copia a *amigas*."],
+        ["Faz ___ calor.", "muito", "Hace mucho calor.", "Es «mucho», y *calor* es masculina."]] },
+      { id: "pt-gente", week: 5, b: 2, t: "A gente mora, nós moramos", q: "¿Cómo va el verbo?", es: "moro, mora, moramos, moram", ops: ["moro", "mora", "moramos", "moram"],
+        dice: { "moro": "*Moro* es solo para *eu*.", "mora": "*Mora* es para *você, ele, ela* y *a gente*.", "moramos": "*Moramos* es para *nós*.", "moram": "*Moram* es para *vocês, eles, elas*." }, pasos: [
+        ["A gente ___ aqui.", "mora", "Vivimos acá.", "Son varios, pero *a gente* va como *ela*: *mora*."],
+        ["Nós ___ em Niterói.", "moramos", "Vivimos en Niterói.", "Con *nós* sí: *moramos*."],
+        ["Eu e a Bia ___ no Centro.", "moramos", "Bia y yo vivimos en el centro.", "*Eu e a Bia* es *nós*: *moramos*."],
+        ["Vocês ___ aqui?", "moram", "¿Ustedes viven acá?", "*Vocês* va como *eles*: *moram*."],
+        ["Eu ___ no Rio.", "moro", "Vivo en Río.", "Con *eu*: *moro*."],
+        ["A gente não ___ perto da praia.", "mora", "No vivimos cerca de la playa.", "El *não* no cambia nada: *a gente mora*."]] },
+      { id: "pt-ir", week: 9, b: 1, t: "A la playa, al cine, a Salvador", q: "¿La palabra lleva «a», «o» o nada?", es: "à, ao, a", ops: ["à", "ao", "a"],
+        dice: { "à": "*À*, con tilde, son dos juntas: «a» más el artículo *a*.", "ao": "*Ao* es «a» más el artículo *o*.", "a": "*A*, sin tilde, va cuando el lugar no lleva artículo." }, pasos: [
+        ["Vou ___ praia.", "à", "Voy a la playa.", "*A praia*: «a la» es *à*."],
+        ["Vou ___ Maracanã.", "ao", "Voy al Maracaná.", "*O Maracanã*: *ao*."],
+        ["Vou ___ Salvador amanhã.", "a", "Voy a Salvador mañana.", "*Salvador* no lleva artículo: *a*, sin tilde."],
+        ["Vamos ___ cinema.", "ao", "Vamos al cine.", "*O cinema*: *ao*."],
+        ["Ela vai ___ escola de manhã.", "à", "Ella va a la escuela a la mañana.", "*A escola*: *à*."],
+        ["Vou ___ São Paulo.", "a", "Voy a San Pablo.", "Casi ninguna ciudad lleva artículo. *O Rio* sí."]] },
+      { id: "pt-gosto", week: 14, b: 1, t: "Gosto do mar, da praia, de dançar", q: "¿Con qué se junta el «de»?", es: "do, da, dos, das, de", ops: ["do", "da", "dos", "das", "de"],
+        dice: { "do": "*Do* es *de* más *o*.", "da": "*Da* es *de* más *a*.", "dos": "*Dos* es *de* más *os*.", "das": "*Das* es *de* más *as*.", "de": "*De* solo va sin artículo: con un verbo, o con *você*." }, pasos: [
+        ["Eu gosto ___ mar.", "do", "Me gusta el mar.", "*O mar*: *do*."],
+        ["Ela não gosta ___ chuva.", "da", "No le gusta la lluvia.", "*A chuva*: *da*."],
+        ["Eu gosto ___ dançar.", "de", "Me gusta bailar.", "Con un verbo no hay artículo: *de*. En castellano no va nada."],
+        ["Gosto muito ___ músicas do Tom Jobim.", "das", "Me gustan mucho las canciones de Tom Jobim.", "*As músicas*: *das*. Y *gosto* no cambia, aunque sean varias."],
+        ["Você gosta ___ shows dele?", "dos", "¿Te gustan sus recitales?", "*Os shows*: *dos*."],
+        ["Eu gosto ___ você.", "de", "Me gustás.", "*Você* va sin artículo: *de você*."]] },
+      { id: "pt-levar", week: 21, b: 7, t: "Llevar, traer, buscar y buscar", q: "¿Cuál va?", es: "los dos «buscar» del portugués", ops: ["levar", "trazer", "buscar", "procurar"],
+        dice: { "levar": "*Levar* es llevar: de acá para allá.", "trazer": "*Trazer* es traer: de allá para acá.", "buscar": "*Buscar* es ir a buscar algo que sabés dónde está.", "procurar": "*Procurar* es buscar algo que todavía no encontraste." }, pasos: [
+        ["Vou ___ o guarda-chuva: vai chover.", "levar", "Voy a llevar el paraguas: va a llover.", "Salís con él: *levar*."],
+        ["Vou ___ a Bia na rodoviária às seis.", "buscar", "Voy a buscar a Bia a la terminal a las seis.", "Sabés dónde está: *buscar*."],
+        ["Preciso ___ os meus óculos: não sei onde estão.", "procurar", "Tengo que buscar mis anteojos: no sé dónde están.", "No sabés dónde están: *procurar*."],
+        ["Você pode me ___ um copo de água?", "trazer", "¿Me podés traer un vaso de agua?", "Viene hacia vos: *trazer*."],
+        ["Vou ___ trabalho em outra cidade.", "procurar", "Voy a buscar trabajo en otra ciudad.", "Todavía no lo encontraste: *procurar*."],
+        ["Vou ___ as crianças na escola às cinco.", "buscar", "Voy a buscar a los chicos a la escuela a las cinco.", "Sabés que están ahí: *buscar*."]] }
     ],
     crece: [
       { id: "pt-vou", week: 8, b: 2, t: "Voy a viajar", de: "Eu viajo amanhã.", es: "vou, sin «a»", pasos: [

@@ -1341,6 +1341,11 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 .tl-s:hover i, .tl-s:focus-visible i { border-style: solid; background: color-mix(in srgb, var(--k-in) 14%, transparent); }
 .tl-s:disabled { cursor: default; min-width: 6px; padding: 0 1px; }
 .tl-s:disabled:not(.bien):not(.mal) i { display: none; }
+.tl-m { min-height: 44px; padding: 4px 7px; margin: 0 1px; border: 0; border-bottom: 2px dashed var(--k-in); border-radius: 8px 8px 0 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+.tl-m:hover, .tl-m:focus-visible { background: color-mix(in srgb, var(--k-in) 14%, transparent); }
+.tl-m:disabled { cursor: default; border-bottom-color: transparent; }
+.tl-m.bien { background: var(--k-ok); color: #fff; border-radius: 8px; }
+.tl-m.mal { background: var(--k-no, #c5282f); color: #fff; border-radius: 8px; }
 .tl-s b { padding: 4px 10px; border-radius: 8px; color: #fff; }
 .tl-s.bien b, .tl-sil.bien { background: var(--k-ok); color: #fff; border-color: var(--k-ok); }
 .tl-s.mal b { background: none; color: var(--rosso, var(--coral, #c4461f)); border: 2px solid var(--rosso, var(--coral, #c4461f)); text-decoration: line-through; }

@@ -251,7 +251,41 @@
         ["I libri? Ne ho ___ uno solo.", "comprato", "¿Los libros? Compré uno solo.", "Uno solo: *comprato*. Copia a los que compraste."],
         ["Le mele? Ne ho ___ una sola.", "comprata", "¿Las manzanas? Compré una sola.", "Una sola manzana: *comprata*."],
         ["Le uova? Ne ho ___ sei.", "comprate", "¿Los huevos? Compré seis.", "*Le uova* es femenina en plural, aunque «huevos» no lo sea."],
-        ["I biscotti? Ne ho ___ dieci.", "comprati", "¿Las galletitas? Compré diez.", "*I biscotti* es masculina, aunque «galletitas» no lo sea."]] }
+        ["I biscotti? Ne ho ___ dieci.", "comprati", "¿Las galletitas? Compré diez.", "*I biscotti* es masculina, aunque «galletitas» no lo sea."]] },
+      { id: "it-molto", week: 4, b: 6, t: "Muy cansada, mucha hambre", q: "¿Es «muy» o es «mucho»?", es: "muy no cambia; mucho, sí", ops: ["molto", "molta", "molti", "molte"],
+        dice: { "molto": "*Molto* es «muy», siempre, y «mucho» con algo masculino.", "molta": "*Molta* es «mucha»: solo con una palabra femenina.", "molti": "*Molti* es «muchos»: con varias cosas masculinas.", "molte": "*Molte* es «muchas»: con varias cosas femeninas." }, pasos: [
+        ["Anna è ___ stanca.", "molto", "Anna está muy cansada.", "Es «muy»: no cambia, aunque hables de Anna."],
+        ["Ho ___ amiche a Roma.", "molte", "Tengo muchas amigas en Roma.", "Es «muchas», y copia a *amiche*."],
+        ["Ho ___ fame.", "molta", "Tengo mucha hambre.", "Es «mucha», y *fame* es femenina."],
+        ["Le case sono ___ grandi.", "molto", "Las casas son muy grandes.", "Es «muy»: no copia a *case*."],
+        ["Ho ___ libri.", "molti", "Tengo muchos libros.", "Es «muchos», y copia a *libri*."],
+        ["Le ragazze sono ___ simpatiche.", "molto", "Las chicas son muy simpáticas.", "Es «muy», aunque sean varias: *molto*."],
+        ["Ho ___ sonno.", "molto", "Tengo mucho sueño.", "Es «mucho», y *sonno* es masculina."]] },
+      { id: "it-bello", week: 4, b: 2, t: "¡Qué lindo! Bel, bello, bei, begli", q: "Pensá en el artículo de la palabra y copialo.", es: "il → bel, lo → bello, i → bei, gli → begli", ops: ["bel", "bello", "bella", "bei", "begli"],
+        dice: { "bel": "*Bel* es para las palabras que llevan *il*.", "bello": "*Bello*, entero, es para las que llevan *lo*, o cuando va solo.", "bella": "*Bella* es para una palabra femenina.", "bei": "*Bei* es para las que llevan *i*.", "begli": "*Begli* es para las que llevan *gli*." }, pasos: [
+        ["Che ___ film!", "bel", "¡Qué linda película!", "*Il film*: *bel film*."],
+        ["Questo film è ___.", "bello", "Esta película es linda.", "Va solo, sin nada detrás: queda entero."],
+        ["Che ___ occhi!", "begli", "¡Qué lindos ojos!", "*Gli occhi*: *begli occhi*."],
+        ["Che ___ libri!", "bei", "¡Qué lindos libros!", "*I libri*: *bei libri*."],
+        ["Che ___ zaino!", "bello", "¡Qué linda mochila!", "*Lo zaino*, con *z*: *bello zaino*."],
+        ["Che ___ casa!", "bella", "¡Qué linda casa!", "*La casa*: *bella casa*."]] },
+      { id: "it-isc", week: 5, b: 1, t: "Finisco, dormo: ¿lleva -isc-?", q: "¿Lleva «isc» en el medio, o nada?", es: "algunos sí; con noi y voi, nunca", ops: ["isc", "(nada)"],
+        dice: { "isc": "*-isc-* lo llevan *capire, finire, preferire, pulire, spedire*, y nunca con *noi* ni *voi*.", "(nada)": "Sin nada van *dormire, partire, aprire*, y todos con *noi* y *voi*." }, pasos: [
+        ["Non cap___o.", "isc", "No entiendo.", "*Capire* es de los que lo llevan: *capisco*."],
+        ["Noi cap___iamo tutto.", "(nada)", "Nosotros entendemos todo.", "Con *noi* no va nunca: *capiamo*."],
+        ["Dorm___o poco.", "(nada)", "Duermo poco.", "*Dormire* no lo lleva: *dormo*."],
+        ["Anna prefer___e il tè.", "isc", "Anna prefiere el té.", "*Preferire* lo lleva: *preferisce*."],
+        ["A che ora fin___ite?", "(nada)", "¿A qué hora terminan ustedes?", "*Finire* lo lleva, pero con *voi* no: *finite*."],
+        ["Fin___ono alle otto.", "isc", "Terminan a las ocho.", "Con ellos sí: *finiscono*."],
+        ["Part___o domani.", "(nada)", "Me voy mañana.", "*Partire* no lo lleva: *parto*."]] },
+      { id: "it-ormai", week: 27, b: 1, t: "Pronto, enseguida, seguido, ya", q: "¿Cuál va?", es: "presto, subito, spesso, ormai", ops: ["presto", "subito", "spesso", "ormai"],
+        dice: { "presto": "*Presto* es «pronto» o «temprano».", "subito": "*Subito* es «enseguida», ahora mismo. No es «súbito».", "spesso": "*Spesso* es «seguido, muchas veces». No es «espeso».", "ormai": "*Ormai* es «ya, a esta altura»: algo cambió y no tiene vuelta." }, pasos: [
+        ["Torno ___: due minuti!", "subito", "Vuelvo enseguida: ¡dos minutos!", "Ahora mismo: *subito*."],
+        ["Vado ___ al cinema, ogni settimana.", "spesso", "Voy seguido al cine, todas las semanas.", "Muchas veces: *spesso*."],
+        ["Mi alzo ___, alle sei.", "presto", "Me levanto temprano, a las seis.", "«Temprano» es *presto*, lo contrario de *tardi*."],
+        ["È ___ tardi: il treno è partito.", "ormai", "Ya es tarde: el tren se fue.", "A esta altura no hay nada que hacer: *ormai*."],
+        ["Ciao, ci vediamo ___!", "presto", "¡Chau, nos vemos pronto!", "Pronto, sin decir cuándo: *presto*."],
+        ["Luca è ___ grande: ha trent'anni.", "ormai", "Luca ya es grande: tiene treinta años.", "Dejó de ser chico hace rato: *ormai*."]] }
     ],
     crece: [
       { id: "it-dipane", week: 21, b: 0, t: "El pan, un poco, nada, un kilo", de: "Compro il pane.", es: "il, del, nada, ne", pasos: [

@@ -88,6 +88,22 @@
       [39, 8, "*um*·zie·hen", "mudarse", "*Ich ziehe um*: se separa, y la fuerza va en *um*."],
       [39, 0, "*un*·freund·lich", "poco amable", "*Un-* suele llevarse la fuerza: da vuelta la palabra."]
     ],
+    mayus: [
+      [1, 2, "Das *hotel* ist hier.", "El hotel está acá.", "Es el nombre de una cosa: *Hotel*. La prueba: ¿le podés poner *der, die* o *das*?"],
+      [5, null, "Die *arbeit* ist interessant.", "El trabajo es interesante.", "*Die Arbeit* es una cosa. *Ich arbeite*, trabajo, va con minúscula."],
+      [6, 2, "Am *montag* arbeite ich nicht.", "El lunes no trabajo.", "Los días van con mayúscula, al revés que en castellano. Lo que hacés, *arbeite*, va con minúscula."],
+      [6, 3, "Am *morgen* arbeite ich.", "A la mañana trabajo.", "*Am Morgen* es a la mañana, y va con mayúscula. El día que viene, *morgen*, va con minúscula."],
+      [6, null, "Das *essen* ist gut.", "La comida está rica.", "Acá es la comida, una cosa: *das Essen*. En *wir essen*, lo que hacemos, va con minúscula."],
+      [7, null, "Wir essen heute *fisch*.", "Hoy comemos pescado.", "La cosa es *Fisch*. Lo que hacemos, *essen*, va con minúscula."],
+      [7, null, "Ich habe morgen keine *zeit*.", "Mañana no tengo tiempo.", "*Die Zeit* es una cosa. El día que viene, *morgen*, va con minúscula."],
+      [12, null, "Meine *reise* war sehr lang.", "Mi viaje fue muy largo.", "*Die Reise* es el viaje. Lo que hacés, *reisen*, va con minúscula."],
+      [19, 7, "Ist er *deutscher* oder nicht?", "¿Es alemán o no?", "La persona va con mayúscula: *Deutscher*. Cómo es una cosa, no: *ein deutscher Film*."],
+      [19, 7, "Ich möchte etwas *neues* kaufen.", "Quiero comprar algo nuevo.", "Detrás de *etwas*, «nuevo» pasa a ser una cosa: *etwas Neues*."],
+      [20, 3, "Beim *essen* sprechen wir viel.", "Mientras comemos, hablamos mucho.", "*Beim* es *bei dem*: hay un artículo adentro, así que *Essen* es una cosa."],
+      [25, null, "Das *leben* ist schön.", "La vida es linda.", "*Das Leben* es la vida. Lo que hacés, *leben*, va con minúscula."],
+      [27, 6, "Das *rauchen* ist hier verboten.", "Está prohibido fumar acá.", "Es un verbo, pero con *das* adelante pasa a ser una cosa: *das Rauchen*."],
+      [33, 5, "Wir haben über das *wichtigste* gesprochen.", "Hablamos de lo más importante.", "Con *das* y sin nada detrás, «lo más importante» es una cosa: *das Wichtigste*."]
+    ],
     corte: [
       [3, 7, "Haus|schlüs·sel", "la llave de la casa", "*Schlüssel* es la llave, y *Haus* dice de dónde. *Der Schlüssel*: *der Hausschlüssel*."],
       [3, 7, "Tisch|lam·pe", "la lámpara de mesa", "*Lampe* es la lámpara, y *Tisch* dice de qué tipo. *Die Lampe*: *die Tischlampe*."],
@@ -224,7 +240,40 @@
         ["Er geht zur Arbeit, ___ er krank ist.", "obwohl", "Va a trabajar aunque está enfermo.", "No es lo que esperabas, y *ist* está al final: *obwohl*."],
         ["Er ist krank, ___ geht er zur Arbeit.", "trotzdem", "Está enfermo, e igual va a trabajar.", "No es lo que esperabas, con *geht* en seguida: *trotzdem*."],
         ["Ich lerne Deutsch, ___ ich in Wien arbeiten will.", "weil", "Estudio alemán porque quiero trabajar en Viena.", "Es la causa, y *will* está al final."],
-        ["Ich habe wenig Geld, ___ reise ich viel.", "trotzdem", "Tengo poca plata, e igual viajo mucho.", "Con poca plata no lo esperabas: *trotzdem*."]] }
+        ["Ich habe wenig Geld, ___ reise ich viel.", "trotzdem", "Tengo poca plata, e igual viajo mucho.", "Con poca plata no lo esperabas: *trotzdem*."]] },
+      { id: "de-um", week: 6, b: 8, t: "A las siete, el lunes, en mayo", q: "¿Hora, día o mes?", es: "um, am, im", ops: ["um", "am", "im"],
+        dice: { "um": "*Um* es para la hora del reloj.", "am": "*Am* es para un día, o una parte del día.", "im": "*Im* es para un mes." }, pasos: [
+        ["Ich arbeite ___ Montag.", "am", "Trabajo el lunes.", "Es un día. En castellano no lleva «en»; en alemán, *am*."],
+        ["Der Kurs ist ___ sieben Uhr.", "um", "El curso es a las siete.", "Es la hora: *um*."],
+        ["Ich habe ___ Mai Geburtstag.", "im", "Cumplo años en mayo.", "Es un mes: *im Mai*."],
+        ["Wir spielen ___ Wochenende Fußball.", "am", "El fin de semana jugamos al fútbol.", "Va como un día: *am Wochenende*."],
+        ["Wir essen ___ acht Uhr.", "um", "Comemos a las ocho.", "Es la hora: *um acht Uhr*."],
+        ["Ich lerne ___ Abend Deutsch.", "am", "A la noche estudio alemán.", "Es una parte del día: *am Abend*."]] },
+      { id: "de-als-wie", week: 16, b: 2, t: "Más que, tan como", q: "¿Son iguales o uno gana?", es: "als, wie", ops: ["als", "wie"],
+        dice: { "als": "*Als* va cuando uno gana: *größer als*.", "wie": "*Wie* va cuando son iguales, detrás de *so*: *so groß wie*." }, pasos: [
+        ["Ich bin größer ___ du.", "als", "Soy más alto que vos.", "Uno gana, y lo dice el *-er* de *größer*: *als*."],
+        ["Wien ist so schön ___ Prag.", "wie", "Viena es tan linda como Praga.", "Son iguales, con *so*: *wie*."],
+        ["Heute ist es nicht so kalt ___ gestern.", "wie", "Hoy no hace tanto frío como ayer.", "Dice que no, pero hay *so*: *wie*."],
+        ["Der Zug ist schneller ___ der Bus.", "als", "El tren es más rápido que el colectivo.", "*Schneller*, con *-er*: *als*."],
+        ["Sie ist genauso alt ___ ich.", "wie", "Tiene la misma edad que yo.", "Ojo: en castellano es «que», pero son iguales: *wie*."],
+        ["Das Hotel ist im Sommer teurer ___ im Winter.", "als", "El hotel es más caro en verano que en invierno.", "*Teurer*: uno gana, *als*."]] },
+      { id: "de-seit", week: 20, b: 8, t: "Hace, desde hace, dentro de, por", q: "Ponelo en una línea: ¿para atrás, hasta hoy o para adelante?", es: "vor, seit, in, ab, bis, für", ops: ["vor", "seit", "in", "ab", "bis", "für"],
+        dice: { "vor": "*Vor* es «hace»: pasó y terminó.", "seit": "*Seit* es «desde hace»: empezó y sigue hasta hoy.", "in": "*In* es «dentro de»: todavía no pasó.", "ab": "*Ab* es «a partir de».", "bis": "*Bis* es «hasta».", "für": "*Für* es el tiempo que pensás quedarte." }, pasos: [
+        ["Ich lerne ___ zwei Jahren Deutsch.", "seit", "Estudio alemán hace dos años.", "Empezó y sigue: *seit*."],
+        ["Ich bin ___ drei Tagen angekommen.", "vor", "Llegué hace tres días.", "También decimos «hace», pero ya pasó: *vor*."],
+        ["Ich komme ___ drei Tagen zurück.", "in", "Vuelvo dentro de tres días.", "Todavía no pasó: *in*."],
+        ["Ich fahre ___ zwei Wochen nach Chile.", "für", "Me voy a Chile por dos semanas.", "Es lo que te vas a quedar: *für*."],
+        ["Das Büro ist ___ Freitag geschlossen.", "bis", "La oficina está cerrada hasta el viernes.", "El viernes es el final: *bis*."],
+        ["Ich arbeite ___ Montag hier.", "ab", "A partir del lunes trabajo acá.", "A partir de: *ab*."],
+        ["Wir wohnen ___ einem Jahr hier.", "seit", "Vivimos acá hace un año.", "Seguimos viviendo: *seit*, y el verbo en presente."]] },
+      { id: "de-wohin", week: 20, b: 7, t: "¿Dónde, adónde, de dónde?", q: "Mirá la respuesta: ¿está, va o viene?", es: "wo, wohin, woher", ops: ["wo", "wohin", "woher"],
+        dice: { "wo": "*Wo* es «dónde»: donde está.", "wohin": "*Wohin* es «adónde»: hacia donde va.", "woher": "*Woher* es «de dónde»: de donde viene." }, pasos: [
+        ["Und ___ kommst du? — Aus Chile.", "woher", "¿Y de dónde sos? — De Chile.", "Viene de ahí: *woher*."],
+        ["Und ___ gehst du? — Zum Arzt.", "wohin", "¿Y adónde vas? — Al médico.", "Va hacia ahí: *wohin*."],
+        ["Und ___ warst du? — Beim Arzt.", "wo", "¿Y dónde estabas? — En lo del médico.", "Estaba ahí: *wo*."],
+        ["Und ___ fährst du? — Nach Berlin.", "wohin", "¿Y adónde vas? — A Berlín.", "Al hablar decimos «dónde vas»; en alemán no se puede: *wohin*."],
+        ["Und ___ hast du das Brot? — Vom Bäcker.", "woher", "¿Y de dónde sacaste el pan? — De la panadería.", "De ahí viene el pan: *woher*."],
+        ["Und ___ bleibst du? — Zu Hause.", "wo", "¿Y dónde te quedás? — En casa.", "Quedarse es estar: *wo*."]] }
     ],
     crece: [
       { id: "de-guter", week: 19, b: 3, t: "Un buen trabajo", de: "Der Job ist gut.", es: "el mismo adjetivo, cuatro finales", pasos: [

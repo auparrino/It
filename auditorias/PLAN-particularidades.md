@@ -73,14 +73,89 @@ na, do, da* · los cuatro *por que* · *seu, dele* · *for, vier, vir, tiver* ·
   (un texto con partitivos, una carta que obligue a usar subordinadas), y
   «Dominala».
 
-## Lo que sigue
+## Registro: qué le cuesta a un castellanohablante
 
-it: verbos en *-isc-*, *le uova / le dita*, *mica, magari, ormai*, *stare per*,
-*-ino / -one*, *Lei*. de: plurales, *es* que no se traduce, *man*, números al
-revés, *halb drei*, *doch / mal / ja*, *du / ihr / Sie*. pt: *s / z / x / ch*,
-falsos amigos, crase, *a gente*, *levar / trazer / buscar*, *-ão / -ões*. el:
-*-ν* que aparece y desaparece, artículo con nombres, femeninos en *-ος*,
-imperativo de dos maneras, *μου αρέσει / αρέσουν*, *μπ, ντ, γκ*.
+De dónde sale cada uno: **[F]** lo dice una fuente que leí; **[C]** lo sé por el
+idioma y no encontré un estudio que lo cuente. «Hecho» es que tiene su recorrido
+o su tipo de ejercicio en el Taller, además de la lección.
+
+### Alemán
+
+Fuentes: Sprachzentrum Buenos Aires, «Los 12 errores más comunes de
+hispanohablantes en alemán», de los textos que corrigen a sus alumnos
+(sprachzentrum.com.ar/es/blog); «Los 10 errores más comunes», diloenaleman.com.
+Los que duran hasta B1, según la primera: mayúsculas, casos y lugar del verbo.
+
+| Qué | De dónde | Estado |
+|---|---|---|
+| Mayúscula en toda cosa: *das Essen / wir essen* | F | hecho: Taller `mayus` |
+| Verbo segundo: *Normalerweise esse ich* | F | hecho: `lugar`, `crece` |
+| Verbo al final: *dass die Firma innovativ ist* | F | hecho: `lugar`, `crece` |
+| Casos con *mit, für, auf*: *mit meiner Familie* | F | hecho en parte: de-kino, de-zu, de-mantel |
+| *am, um, im* | F | hecho: de-um |
+| *seit* y el presente, *für* | F | hecho: de-seit |
+| *als, wie, wenn* | F | hecho: de-als-wie, de-als-wenn |
+| *warten auf* y los verbos con su palabra | F | hecho: de-darauf; falta uno por verbo |
+| *haben / sein* en el pasado | F | hecho: de-perfekt (`crece`) |
+| *du / Sie* mezclados en un mismo texto | F | falta: corregir una carta |
+| *ß / ss* y los puntitos: *schon / schön* | F | falta |
+| Engañosas: *Bibliothek, fressen, Kleidung* | F | en parte: 1.2 y «calcos» |
+| *der, die, das* y el plural | F | falta un recorrido por final de palabra |
+| *nicht, kein* · *schon, noch, erst* · *weil, deshalb* | C | hecho |
+| *wo, wohin, woher* | C | hecho: de-wohin |
+| *man*, *es* que no se traduce | C | falta |
+
+### Portugués
+
+Fuente: Juan Pedro Rojas, «Processo de fossilização na interlíngua de
+hispanofalantes aprendizes de português no Brasil» (Universidade de Brasília,
+2006), que analiza uno por uno los errores de tres personas grabadas.
+
+| Qué | De dónde | Estado |
+|---|---|---|
+| Pegar: *no Uruguai, na Argentina* | F | hecho: pt-no |
+| …y no pegar: *em Brasília* | F | hecho en parte: pt-no, pt-ir |
+| *Todo mundo*, no *tudo mundo* | F | hecho: pt-tudo |
+| *Gosto **das** coisas* | F | hecho: pt-gosto |
+| *me fazer*, no *fazer-me* al hablar | F | hecho: `lugar` |
+| *andar / ir*, *dar*, *ponto*: parecen y no son | F | en parte: 52.3 y «calcos» |
+| *as pessoas **vão*** | F | falta; *a gente mora* está en pt-gente |
+| *no* por «no»: es «en el» | F | falta |
+| *muito, muita* · *levar, trazer, buscar, procurar* | C | hecho |
+| *por que, porque* · *há, a* · *for, vier* | C | hecho |
+| *s, z, x, ch*; *-ão, -ões* | C | falta |
+
+### Italiano
+
+No encontré una lista de errores de hispanohablantes con ejemplos: tres de los
+trabajos que aparecen son de italianos que aprenden castellano, y no los usé.
+
+| Qué | De dónde | Estado |
+|---|---|---|
+| El partitivo y *ne* | C | hecho: it-panetteria, it-frigo, it-spesa, it-ne-ci, it-ne-ho, it-ne-crece |
+| *ci*, *ce n'è*, *ce l'ho* | C | hecho: it-ne-ci, `contesta` |
+| *ho / sono* y el final que copia | C | hecho: it-ho-sono |
+| *-isc-* | C | hecho: it-isc |
+| *molto, bello* | C | hecho |
+| *presto, subito, spesso, ormai* | C | hecho: it-ormai |
+| Doble letra: *nonno / nono* | C | falta en el Taller |
+| *le uova, le dita, le braccia* | C | falta: ninguna lección lo junta |
+| *mica, magari*; *stare per*; *-ino, -one* | C | falta |
+
+### Griego
+
+No encontré ningún estudio de hispanohablantes que aprendan griego.
+
+| Qué | De dónde | Estado |
+|---|---|---|
+| Las cinco «i», *ω / ο*, *αι / ε* | C | hecho |
+| Una vez o seguido | C | hecho: el-grafo, el-grapse |
+| *ο / τον*: el que hace y el que recibe | C | hecho: el-nikos, el-aresei |
+| *δεν, μην* · *που, ότι, να, αν* · *τρεις, τρία* | C | hecho |
+| *χρόνος, καιρός, ώρα, φορά* | C | hecho: el-kairos |
+| La *-ν* de *την, τον* que se va | C | falta: ninguna lección lo explica |
+| Femeninos en *-ος*: *η οδός, η είσοδος* | C | falta |
+| Engañosas: *ναι* es «sí» | C | falta un recorrido |
 
 ## El inventario entero, por idioma
 

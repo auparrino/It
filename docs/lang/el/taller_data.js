@@ -171,7 +171,31 @@
         ["Δεν ξέρω ___ θα έρθει.", "αν", "No sé si va a venir.", "Una duda de sí o no: *αν*."],
         ["Ο γιατρός μού είπε ___ πίνω πολύ νερό.", "να", "El médico me dijo que tomara mucha agua.", "No te contó algo: te lo pidió. *Να*."],
         ["Η Άννα λέει ___ είναι κουρασμένη.", "ότι", "Anna dice que está cansada.", "Lo que cuenta: *ότι*."],
-        ["Το βιβλίο ___ διαβάζω είναι καλό.", "που", "El libro que leo es bueno.", "Dice qué libro: *που*."]] }
+        ["Το βιβλίο ___ διαβάζω είναι καλό.", "που", "El libro que leo es bueno.", "Dice qué libro: *που*."]] },
+      { id: "el-aresei", week: 9, b: 3, t: "Me gusta el café, quiero el café", q: "¿Es el que gusta, o lo que querés, ves o comprás?", es: "ο o τον, η o την, οι o τους", ops: ["ο", "τον", "η", "την", "οι", "τους"],
+        dice: { "ο": "*Ο* es «el», cuando es el que gusta o el que hace algo.", "τον": "*Τον* es «el», cuando es lo que querés, ves o comprás.", "η": "*Η* es «la», cuando es la que gusta o la que hace algo.", "την": "*Την* es «la», cuando es lo que querés, ves o comprás.", "οι": "*Οι* es «los» o «las», cuando son los que gustan o hacen algo.", "τους": "*Τους* es «los», cuando es lo que querés, ves o conocés." }, pasos: [
+        ["Μου αρέσει ___ καφές.", "ο", "Me gusta el café.", "El café es el que gusta: *ο καφές*."],
+        ["Θέλω ___ καφέ.", "τον", "Quiero el café.", "Es lo que querés: *τον καφέ*, sin la *-ς*."],
+        ["Μου αρέσει ___ πόλη σου.", "η", "Me gusta tu ciudad.", "La ciudad es la que gusta: *η πόλη*."],
+        ["Αγοράζω ___ τσάντα.", "την", "Compro la cartera.", "Es lo que comprás: *την τσάντα*."],
+        ["Μου αρέσουν ___ φίλοι σου.", "οι", "Me caen bien tus amigos.", "Son los que gustan: *οι φίλοι*, y *αρέσουν*."],
+        ["Ξέρω ___ φίλους σου.", "τους", "Conozco a tus amigos.", "Es a quienes conocés: *τους φίλους*."]] },
+      { id: "el-kairos", week: 21, b: 7, t: "El tiempo, el clima, la hora, la vez", q: "¿Qué «tiempo» es?", es: "χρόνο, καιρό, ώρα, φορά", ops: ["χρόνο", "καιρό", "ώρα", "φορά"],
+        dice: { "χρόνο": "*Χρόνος* es el tiempo que pasa, y también «año».", "καιρό": "*Καιρός* es el clima. Y *έχω καιρό να*, «hace mucho que no».", "ώρα": "*Ώρα* es la hora del reloj, o un rato.", "φορά": "*Φορά* es una vez: se puede contar." }, pasos: [
+        ["Τι ___ κάνει στην Αθήνα;", "καιρό", "¿Qué tiempo hace en Atenas?", "Es el clima: *καιρός*."],
+        ["Τι ___ είναι;", "ώρα", "¿Qué hora es?", "Es la del reloj: *ώρα*."],
+        ["Πήγα στην Κρήτη μία ___.", "φορά", "Fui a Creta una vez.", "Se cuenta: una vez, *μία φορά*."],
+        ["Έχω ___ να σε δω!", "καιρό", "¡Hace mucho que no te veo!", "No es el clima: *έχω καιρό να* es una fórmula."],
+        ["Μένω εδώ έναν ___.", "χρόνο", "Vivo acá hace un año.", "Un año también es *χρόνος*."],
+        ["Μιλούσαμε πολλή ___.", "ώρα", "Estuvimos hablando un rato largo.", "Un rato: *ώρα*, y *πολλή*, porque es femenina."]] },
+      { id: "el-grapse", week: 22, b: 3, t: "Escribí ahora, escribí seguido, no escribas", q: "¿Una vez o seguido? ¿Pedís o prohibís?", es: "γράψε, γράφε, μην γράψεις, μην γράφεις", ops: ["γράψε", "γράφε", "γράψεις", "γράφεις"],
+        dice: { "γράψε": "*Γράψε* pide que lo haga una vez.", "γράφε": "*Γράφε* pide que lo haga seguido.", "γράψεις": "*Μην γράψεις* prohíbe esta vez.", "γράφεις": "*Μην γράφεις* prohíbe siempre, o que siga." }, pasos: [
+        ["Μαρία, ___ το όνομά σου εδώ.", "γράψε", "María, escribí tu nombre acá.", "Una vez: *γράψε*."],
+        ["Μαρία, ___ μου κάθε εβδομάδα!", "γράφε", "¡María, escribime todas las semanas!", "Seguido: *γράφε*."],
+        ["Μη μου ___ κάθε μέρα.", "γράφεις", "No me escribas todos los días.", "Prohibís algo de todos los días: *γράφεις*."],
+        ["Μη μου ___ αύριο: δεν θα είμαι εδώ.", "γράψεις", "No me escribas mañana: no voy a estar.", "Es solo mañana: *γράψεις*."],
+        ["Νίκο, ___ μου αύριο.", "γράψε", "Nikos, escribime mañana.", "Es una vez, mañana: *γράψε*."],
+        ["Νίκο, ___ μου συχνά!", "γράφε", "¡Nikos, escribime seguido!", "*Συχνά* es seguido: *γράφε*."]] }
     ],
     crece: [
       { id: "el-na", week: 11, b: 0, t: "Quiero comprar, tengo que comprar", de: "Αγοράζω ψωμί.", es: "να, y la otra forma del verbo", pasos: [

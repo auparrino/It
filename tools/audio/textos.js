@@ -152,7 +152,7 @@ function add(t) {
 if (ctx.Taller) {
   ctx.Taller.LUGAR.concat(ctx.Taller.FUERZA).forEach(function (x) { add(ctx.Taller.item(x).say); });
   ctx.Taller.PIEZA.forEach(function (x) { ctx.Taller.pasa(x.id).forEach(function (it) { add(it.say); }); });
-  ctx.Taller.CONTESTA.concat(ctx.Taller.CORTE, ctx.Taller.CARTEL).forEach(function (x) { add(ctx.Taller.item(x).say); if (x.t === "contesta") add(x.s); });
+  ctx.Taller.CONTESTA.concat(ctx.Taller.CORTE, ctx.Taller.CARTEL, ctx.Taller.MAYUS).forEach(function (x) { add(ctx.Taller.item(x).say); if (x.t === "contesta") add(x.s); });
   ctx.Taller.CRECE.forEach(function (c) { ctx.Taller.sube(c.id).forEach(function (it) { add(it.say); }); });
 }
 if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
