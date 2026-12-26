@@ -1077,7 +1077,9 @@ LESSONS = {
    "tengo tres. En castellano no decimos nada ahí; en italiano, sin *ne*, la frase queda "
    "coja."),
   "p": [("Pensalo como «de eso»: tengo tres **de eso**. Sirve también para un poco, *ne prendo un "
-    "po'*, y para nada, *non ne ho*.")],
+    "po'*, y para nada, *non ne ho*."),
+   ("En pasado, el final copia a la cosa, aunque no la nombres: *quante mele hai comprato? Ne ho "
+    "comprat**e** tre*. Son manzanas: *comprate*.")],
   "ex": [["Quanti libri hai? — *Ne* ho tre.", "¿Cuántos libros tenés? — Tengo tres."],
    ["Vuoi del pane? — Sì, *ne* prendo un po'.", "¿Querés pan? — Sí, agarro un poco."],
    ["Hai sigarette? — No, non *ne* ho.", "¿Tenés cigarrillos? — No, no tengo."]],

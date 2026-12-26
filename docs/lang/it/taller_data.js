@@ -28,6 +28,10 @@
       [18, 2, "Non è {mica} facile!", "¡No es nada fácil!", "*Mica* va detrás del verbo."],
       [21, 0, "Di fratelli {ne} ho tre.", "Hermanos tengo tres.", "*Ne* va delante del verbo; el número queda atrás."],
       [21, 1, "Domani {ne} parliamo.", "Mañana hablamos de eso.", "«De eso» va al final; *ne*, delante del verbo."],
+      [21, 0, "Le mele sono buone: {ne} prendo due.", "Las manzanas están ricas: llevo dos.", "*Ne* va delante del verbo, y el número queda atrás."],
+      [21, 1, "Il viaggio? Non {ne} parliamo mai.", "¿El viaje? Nunca hablamos de eso.", "Entre *non* y el verbo."],
+      [21, 1, "Un caffè? No, oggi non {ne} ho voglia.", "¿Un café? No, hoy no tengo ganas.", "*Ho voglia di*: ese «de eso» es *ne*, delante de *ho*."],
+      [22, 5, "Hai due penne? Me {ne} presti una?", "¿Tenés dos lapiceras? ¿Me prestás una?", "*Me* y después *ne*: siempre último de los dos."],
       [21, 2, "Domani non {ci} vado.", "Mañana no voy (ahí).", "Entre *non* y el verbo."],
       [21, 3, "Non {ci} penso mai.", "Nunca pienso en eso.", "«En eso» es *ci*, delante del verbo."],
       [22, 1, "Domani {glielo} dico.", "Mañana se lo digo.", "«Se lo», en una sola palabra y en el mismo lugar."],
@@ -89,6 +93,11 @@
       [11, 7, "Hai visto le ragazze?", "Que sí, sin repetir «le ragazze».", "Sì, le ho viste. ~ Le ho viste.", "Sí, las vi.", "*Le* adelante, y *viste* las copia."],
       [14, 0, "Ti piacciono i gatti?", "Que sí, en tres palabras.", "Sì, mi piacciono. ~ Mi piacciono. ~ Sì, mi piacciono molto. ~ Mi piacciono molto.", "Sí, me gustan.", "Son varios: *piacciono*. *Ti* pasa a *mi*."],
       [21, 0, "Quanti fratelli hai?", "Que dos, sin repetir «fratelli».", "Ne ho due. ~ Due. ~ Ho due fratelli.", "Tengo dos.", "Decís cuántos sin nombrarlos: *ne ho due*."],
+      [21, 0, "Quanti caffè bevi al giorno?", "Que tres, con «bere» y sin repetir «caffè».", "Ne bevo tre. ~ Ne bevo tre al giorno.", "Tomo tres.", "Decís cuántos sin nombrarlos: *ne*."],
+      [21, 0, "Vuoi della torta?", "Que un poco, con «volere» y sin repetir «torta».", "Sì, ne voglio un po'. ~ Ne voglio un po'. ~ Sì, ne vorrei un po'. ~ Ne vorrei un po'.", "Sí, quiero un poco.", "Una parte, sin nombrarla: *ne*."],
+      [21, 0, "Quante mele hai comprato?", "Que dos, sin repetir «mele».", "Ne ho comprate due. ~ Due. ~ Ho comprato due mele.", "Compré dos.", "*Ne*, y *comprate* copia a las manzanas."],
+      [21, 1, "Hai bisogno di aiuto?", "Que no, con «bisogno» y sin repetir «aiuto».", "No, non ne ho bisogno. ~ Non ne ho bisogno. ~ No, grazie, non ne ho bisogno.", "No, no necesito.", "*Ho bisogno di*: «de eso» es *ne*."],
+      [21, 4, "Te ne vai già?", "Que sí, con «andarsene».", "Sì, me ne vado. ~ Me ne vado. ~ Sì, me ne vado già. ~ Sì, me ne devo andare. ~ Sì, devo andarmene.", "Sí, me voy.", "*Te ne vai* pasa a *me ne vado*: *ne* no se mueve."],
       [21, 2, "Vai al mercato?", "Que sí, sin repetir «al mercato».", "Sì, ci vado. ~ Ci vado.", "Sí, voy.", "En castellano alcanza con «voy»; en italiano, *ci vado*."],
       [21, 1, "Parlate di politica?", "Que sí, ustedes, sin repetir «di politica».", "Sì, ne parliamo. ~ Ne parliamo.", "Sí, hablamos de eso.", "*Parlare di*: «de eso» es *ne*."],
       [21, 3, "Pensi al lavoro?", "Que sí, sin repetir «al lavoro».", "Sì, ci penso. ~ Ci penso.", "Sí, pienso en eso.", "*Pensare a*: «en eso» es *ci*."],
@@ -225,7 +234,24 @@
         ["Io ___ dieci minuti a piedi.", "ci metto", "Yo tardo diez minutos caminando.", "Tardás vos: *ci metto*, aunque sean diez."],
         ["Marco ___ sempre due ore a prepararsi.", "ci mette", "Marco tarda siempre dos horas en prepararse.", "Tarda él: *ci mette*."],
         ["Per questa torta ___ tre uova.", "ci vogliono", "Para esta torta hacen falta tres huevos.", "También sirve para cosas: son tres."],
-        ["Per fare questo lavoro ___ pazienza.", "ci vuole", "Para este trabajo hace falta paciencia.", "Una sola cosa: *ci vuole*."]] }
+        ["Per fare questo lavoro ___ pazienza.", "ci vuole", "Para este trabajo hace falta paciencia.", "Una sola cosa: *ci vuole*."]] },
+      { id: "it-ne-ci", week: 21, b: 7, t: "Ne, ci o lo: mirá qué pide el verbo", q: "Armá la frase entera: ¿el verbo lleva di, a, o nada?", es: "parlo di, penso a, faccio", ops: ["ne", "ci", "lo"],
+        dice: { "ne": "*Ne* es «de eso»: para los que llevan *di*.", "ci": "*Ci* es «en eso» o «ahí»: para los que llevan *a* o *in*.", "lo": "*Lo* es la cosa misma: para los que no llevan nada en el medio." }, pasos: [
+        ["Parli del lavoro? — Sì, ___ parlo spesso.", "ne", "¿Hablás del trabajo? — Sí, hablo seguido.", "*Parlare di*: *ne*."],
+        ["Pensi al lavoro? — Sì, ___ penso spesso.", "ci", "¿Pensás en el trabajo? — Sí, pienso seguido.", "*Pensare a*: *ci*. En castellano no se dice nada."],
+        ["Fai tu il lavoro? — Sì, ___ faccio io.", "lo", "¿Hacés vos el trabajo? — Sí, lo hago yo.", "*Fare* va directo, sin nada en el medio: *lo*."],
+        ["Hai bisogno di soldi? — Sì, ___ ho bisogno.", "ne", "¿Necesitás plata? — Sí, la necesito.", "*Avere bisogno di*: *ne*, aunque nosotros digamos «la»."],
+        ["Credi ai fantasmi? — No, non ___ credo.", "ci", "¿Creés en los fantasmas? — No, no creo.", "*Credere a*: *ci*."],
+        ["Conosci questo film? — Sì, ___ conosco.", "lo", "¿Conocés esta película? — Sí, la conozco.", "*Conoscere* va directo, y *il film* es masculina: *lo*."],
+        ["Hai voglia di uscire? — No, non ___ ho voglia.", "ne", "¿Tenés ganas de salir? — No, no tengo ganas.", "*Avere voglia di*: *ne*."]] },
+      { id: "it-ne-ho", week: 21, b: 0, t: "Ne ho comprate tre: el final que copia", q: "¿De qué hablan? El final lo copia.", es: "comprato, comprata, comprati, comprate", ops: ["comprato", "comprata", "comprati", "comprate"],
+        dice: { "comprato": "*Comprato* es para una cosa masculina, o un poco de algo masculino.", "comprata": "*Comprata* es para una femenina, o un poco de algo femenino.", "comprati": "*Comprati* es para varios masculinos.", "comprate": "*Comprate* es para varias femeninas." }, pasos: [
+        ["Le mele? Ne ho ___ tre.", "comprate", "¿Las manzanas? Compré tres.", "Son manzanas, *le mele*: *comprate*."],
+        ["I libri? Ne ho ___ due.", "comprati", "¿Los libros? Compré dos.", "Son libros, *i libri*: *comprati*."],
+        ["I libri? Ne ho ___ uno solo.", "comprato", "¿Los libros? Compré uno solo.", "Uno solo: *comprato*. Copia a los que compraste."],
+        ["Le mele? Ne ho ___ una sola.", "comprata", "¿Las manzanas? Compré una sola.", "Una sola manzana: *comprata*."],
+        ["Le uova? Ne ho ___ sei.", "comprate", "¿Los huevos? Compré seis.", "*Le uova* es femenina en plural, aunque «huevos» no lo sea."],
+        ["I biscotti? Ne ho ___ dieci.", "comprati", "¿Las galletitas? Compré diez.", "*I biscotti* es masculina, aunque «galletitas» no lo sea."]] }
     ],
     crece: [
       { id: "it-dipane", week: 21, b: 0, t: "El pan, un poco, nada, un kilo", de: "Compro il pane.", es: "il, del, nada, ne", pasos: [
@@ -253,6 +279,11 @@
         ["Cambiá también «il libro».", "Glielo do.", "Se lo doy.", "*Gli* más *lo*, en una sola palabra."],
         ["Contalo ayer. (sin «ieri»)", "Gliel'ho dato. ~ Glielo ho dato.", "Se lo di.", "*Glielo* se acorta delante de *ho*."],
         ["Decí que querés dárselo.", "Voglio darglielo. ~ Glielo voglio dare.", "Quiero dárselo.", "Pegado atrás: *dare* pierde la *-e*."]] },
+      { id: "it-ne-crece", week: 22, b: 5, t: "Tengo tres, te doy uno", de: "Ho tre biglietti.", es: "ne, solo y en pareja", pasos: [
+        ["Decí lo mismo sin nombrar «biglietti».", "Ne ho tre.", "Tengo tres.", "Sin la cosa, *ne* adelante."],
+        ["Decí que no tenés.", "Non ne ho. ~ Non ne ho nessuno. ~ Non ne ho neanche uno.", "No tengo.", "En castellano alcanza con «no tengo»; en italiano, *non ne ho*."],
+        ["Ofrecele uno a un amigo. (dare; ahora, sin «non»)", "Te ne do uno.", "Te doy uno.", "*Te* y después *ne*."],
+        ["Ahora pedile uno a él. (con pregunta)", "Me ne dai uno? ~ Me ne puoi dare uno? ~ Puoi darmene uno?", "¿Me das uno?", "*Me* y después *ne*, también en la pregunta."]] },
       { id: "it-credo", week: 25, b: 1, t: "Creo que, sé que", de: "Marco ha ragione.", es: "abbia o ha", pasos: [
         ["Empezá con «Credo che».", "Credo che Marco abbia ragione.", "Creo que Marco tiene razón.", "Detrás de *credo che*, *abbia*. En castellano no cambia."],
         ["Cambiá «Credo» por «So».", "So che Marco ha ragione.", "Sé que Marco tiene razón.", "*So che* es seguro: *ha*."],
