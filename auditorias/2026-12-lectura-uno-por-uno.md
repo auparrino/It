@@ -49,8 +49,8 @@ de escritura, mapas, grilla, fórmulas y las 672 de «encontrá el error».
 
 **Sin leer todavía:** oraciones del banco (864), listas de palabras del banco,
 «del castellano al italiano» (1.137), falsos amigos del banco, el glosario, y
-las respuestas alternativas de los ejercicios de práctica. De portugués,
-alemán y griego, nada de esta parte.
+las respuestas alternativas de los ejercicios de práctica. (Portugués, alemán y
+griego, más abajo.)
 
 **Lo que salió:** los significados de casos y enigmas (cartel vacío o de otra
 palabra; lo encontró el alumno, no la lectura); «Lo que se juega» del italiano
@@ -120,6 +120,32 @@ bien.
 (`tools/lib/test_porque_propio.js`) y que «leer eligiendo» y la caza de formas no
 pregunten de qué país es una palabra (`tools/lib/check_eligiendo.js`).
 
-**Del griego, nada de esta parte se leyó todavía.** Empezar por las tarjetas de
-tocar una palabra (`tools/el/glosario_curso.txt`), que en los otros tres idiomas
-fue donde más errores había.
+## Griego: lo que no es práctica (26/12)
+
+**Leído entero:** «Lo que se juega» (1 a 52), duelos, claves, «¿Qué notás?»,
+porqués, las lecturas de todas las semanas y las largas de los tramos (con sus
+preguntas, consignas y modelos), casos, enigmas, enredos, historias por entregas,
+radio, oído, dictogloss, textos reales, leer eligiendo, debate, laboratorio,
+estrategia, antes de empezar, preposiciones, verbos, sentido, tropiezos,
+contrastes, mapas, fórmulas, las citas que muestran dónde lo dice el texto, el
+corrector de textos con sus tareas, las reglas del idioma, los textos de la
+interfaz y las tarjetas de tocar una palabra.
+
+**Leído sin cotejar cada una con su pregunta:** las citas.
+
+**Sin leer:** las 4.903 respuestas alternativas de los ejercicios de práctica.
+
+**Lo que salió:** otra vez las tarjetas de tocar una palabra, que daban el
+significado de otra (unas 150, a mano en `tools/el/glosario_curso.txt`, y una
+regla en `tools/lib/build_glosario_curso.js`). Lo demás, poco: una respuesta
+buena que se marcaba mal («παντρεύεται με τον Γιάννη» también se dice); un
+porqué que comparaba con *acordarse*, que en griego no va en ese grupo; la δ
+explicada con la «d» de «dedo» en lugar de la de «nada»; una clave de *ήπια* y
+*πήγα* que no las distinguía; «Το Ελένη» sin comillas; «πόσο χρονών» por
+«πόσων χρονών»; una consigna que invitaba a «tu amigo» en una carta a Eleni; dos
+citas cortadas a la mitad; y dos avisos del cuaderno de errores en jerga
+(«indicativo», «el otro tema del verbo»). Los textos y los datos, muy bien.
+
+**En los cuatro idiomas:** los trozos citados en las correcciones a veces abrían
+una comilla que no cerraban. Ahora se emparejan al mostrarlos (`Letture.pares`)
+y lo controla `tools/lib/test_porque_propio.js`.
