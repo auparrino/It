@@ -800,8 +800,8 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
   de otro idioma si se estudia (`docs/lang/hilos_data.js`; los títulos los saca
   `node tools/lib/build_hilos.js`). `state.antes`.
 - **Lo propio de cada idioma** (`docs/js/finos.js`): el oído en la oración
-  (`oido_data.js`), «Suena bien, ¿pero se dice?» (`calcos_data.js`, italiano y
-  portugués) y las cadenas de casos (`cadena_data.js`, alemán y griego; las
+  (`oido_data.js`), «Suena bien, ¿pero se dice?» (`calcos_data.js`, italiano,
+  portugués y alemán) y las cadenas de casos (`cadena_data.js`, alemán y griego; las
   dibuja `eligiendo.js`). Lo fallado vuelve en el repaso, y también lo de «La
   misma frase» y los verbos, que antes no volvía.
 - **«Entender la gramática» en griego** (`docs/lang/el/lab_data.js`).

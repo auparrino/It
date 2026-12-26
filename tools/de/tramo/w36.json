@@ -2,6 +2,221 @@
  "week": 36,
  "level": "B2",
  "fuente": "w-36",
+ "ascolto": {
+  "title": "Was ist da im Korb?",
+  "genre": "Gespräch in der Pilzberatung",
+  "es": "En Alemania hay expertos que revisan gratis los hongos que juntaste en el bosque. Jonas llega con un canasto lleno y seis amigos invitados a cenar.",
+  "speakers": [
+   "Jonas, Pilzsammler",
+   "Frau Petri, Pilzberaterin"
+  ],
+  "sexes": [
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Guten Tag! Bin ich hier richtig bei der Pilzberatung?"
+   ],
+   [
+    "B",
+    "Goldrichtig. Stellen Sie den Korb mal hier auf den Tisch. Oh, da war aber jemand fleißig!"
+   ],
+   [
+    "A",
+    "Ja, drei Stunden im Wald. Und heute Abend kommen sechs Freunde zum Essen. Da dachte ich, ich frage lieber mal nach."
+   ],
+   [
+    "B",
+    "Sehr vernünftig. So, was haben wir denn da? Die hier sind Maronen, die kann man gut essen. Das ist ein Steinpilz, gratuliere! Und diese weißen hier, was ist das Ihrer Meinung nach?"
+   ],
+   [
+    "A",
+    "Champignons. Das sagt jedenfalls die App. Zu 92 Prozent."
+   ],
+   [
+    "B",
+    "Aha. Und die restlichen acht Prozent?"
+   ],
+   [
+    "A",
+    "Äh, na ja."
+   ],
+   [
+    "B",
+    "Drehen Sie den mal um. Bei einem Champignon werden die Lamellen hier unten rosa und später braun. Diese sind schneeweiß. Und sehen Sie die in der Erde versteckte Knolle? Das ist ein Knollenblätterpilz. Der ist tödlich."
+   ],
+   [
+    "A",
+    "Um Gottes willen! Aber das merkt man doch sofort, oder? Am Geschmack?"
+   ],
+   [
+    "B",
+    "Eben nicht. Er soll sogar gut schmecken. Und schlecht wird einem erst viele Stunden später. Das Gefährliche ist ja, dass man die Gefahr weder sieht noch schmeckt."
+   ],
+   [
+    "A",
+    "Mir wird schon beim Zuhören schlecht."
+   ],
+   [
+    "B",
+    "Das ist ein gesundes Gefühl. An Ihrer Stelle würde ich den ganzen Korb wegwerfen."
+   ],
+   [
+    "A",
+    "Auch den Steinpilz?"
+   ],
+   [
+    "B",
+    "Auch den. Die lagen ja alle zusammen, da reicht schon ein kleines Stück. Nächstes Mal nehmen Sie für unbekannte Pilze halt einen zweiten Korb."
+   ],
+   [
+    "A",
+    "Sagen Sie, stimmt es eigentlich, dass manche Pilze noch radioaktiv sind? Meine Mutter sagt das immer. Wegen Tschernobyl."
+   ],
+   [
+    "B",
+    "Da hat Ihre Mutter nicht ganz unrecht. In manchen Gegenden, vor allem im Bayerischen Wald und ganz im Süden, findet man das 1986 mit dem Regen gefallene Cäsium noch heute, auch in Maronen. Nach dreißig Jahren ist ja erst die Hälfte davon weg."
+   ],
+   [
+    "A",
+    "Und so was essen Sie?"
+   ],
+   [
+    "B",
+    "Ab und zu eine Portion, ja. In normalen Mengen ist das kein großes Problem, sagen die Fachleute. Jeden Tag würde ich es nicht machen. Wissen Sie, ganz ohne Risiko gibt es halt nichts. Man muss nur wissen, welches groß ist und welches klein."
+   ],
+   [
+    "A",
+    "Also: Cäsium klein, weißer Pilz mit Knolle groß."
+   ],
+   [
+    "B",
+    "Sie lernen schnell! Und die App?"
+   ],
+   [
+    "A",
+    "Die lösche ich noch heute."
+   ],
+   [
+    "B",
+    "Ach, behalten Sie sie ruhig. Für Blumen ist sie prima."
+   ],
+   [
+    "A",
+    "Gut. Und was koche ich jetzt heute Abend für sechs Leute?"
+   ],
+   [
+    "B",
+    "Nudeln, junger Mann. Nudeln gehen immer."
+   ]
+  ],
+  "gloss": {
+   "goldrichtig": "justo donde tenía que venir",
+   "korb": "(der Korb) canasto",
+   "denn": "(was haben wir denn da?) a ver, ¿qué tenemos acá?",
+   "maronen": "(die Marone) un hongo marrón comestible, muy común",
+   "steinpilz": "(der Steinpilz) hongo porcini",
+   "restlichen": "(die restlichen acht Prozent) el ocho por ciento que falta",
+   "lamellen": "(die Lamelle) laminitas de abajo del sombrero",
+   "knolle": "(die Knolle) bulbo, bulto en la base",
+   "knollenblätterpilz": "(der Knollenblätterpilz) Amanita phalloides, el hongo más peligroso",
+   "eben": "(eben nicht) justamente no",
+   "soll": "(er soll gut schmecken) dicen que es rico (semana 37)",
+   "schlecht": "(mir wird schlecht) me descompongo",
+   "reicht": "(reichen) alcanza",
+   "gegenden": "(die Gegend) zonas",
+   "cäsium": "(das Cäsium) cesio",
+   "lösche": "(löschen) borro",
+   "ruhig": "(behalten Sie sie ruhig) quédesela tranquilo"
+  },
+  "questions": [
+   [
+    "Warum geht Jonas zur Pilzberatung?",
+    [
+     "Er will seine Pilze dort verkaufen",
+     "Er möchte vor dem Essen sicher sein",
+     "Er hat nach dem Essen Bauchschmerzen",
+     "Er möchte selbst Pilzberater werden"
+    ],
+    "Er möchte vor dem Essen sicher sein"
+   ],
+   [
+    "Warum fragt Frau Petri nach den restlichen acht Prozent?",
+    [
+     "Sie möchte auch so eine App haben",
+     "Sie findet, dass im Korb ein paar Pilze fehlen",
+     "Sie kann nicht gut rechnen",
+     "Sie weiß, wie gefährlich dieser Rest ist"
+    ],
+    "Sie weiß, wie gefährlich dieser Rest ist"
+   ],
+   [
+    "Warum soll auch der Steinpilz weg?",
+    [
+     "Er war neben dem giftigen Pilz im Korb",
+     "Er ist schon zu alt und schmeckt nicht mehr gut",
+     "Er enthält zu viel Cäsium",
+     "Er ist nur ein falscher Steinpilz"
+    ],
+    "Er war neben dem giftigen Pilz im Korb"
+   ],
+   [
+    "Was denkt Frau Petri über das Cäsium in den Pilzen?",
+    [
+     "Sie glaubt, dass es schon ganz weg ist",
+     "Sie isst deshalb schon lange keine Pilze mehr",
+     "Sie hält ein wenig davon für nicht schlimm",
+     "Sie hält das für ein altes Märchen"
+    ],
+    "Sie hält ein wenig davon für nicht schlimm"
+   ],
+   [
+    "Was rät Frau Petri am Ende zu der App?",
+    [
+     "Er soll sie sofort löschen",
+     "Er soll eine bessere kaufen",
+     "Er soll sie seinen Freunden zeigen",
+     "Er soll sie nur für Blumen benutzen"
+    ],
+    "Er soll sie nur für Blumen benutzen"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Knollenblätterpilz schmeckt sofort bitter.",
+    "falsch"
+   ],
+   [
+    "Jonas war mit seiner Mutter im Wald.",
+    "steht nicht im Text"
+   ],
+   [
+    "Frau Petri isst manchmal selbst Pilze aus dem Wald.",
+    "richtig"
+   ],
+   [
+    "Das Cäsium von 1986 ist in keinem Pilz mehr zu finden.",
+    "falsch"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Da dachte ich, ich frage lieber mal nach.",
+    "Das ist ein Knollenblätterpilz. Der ist tödlich.",
+    "Die lagen ja alle zusammen, da reicht schon ein kleines Stück.",
+    "In normalen Mengen ist das kein großes Problem, sagen die Fachleute.",
+    "Ach, behalten Sie sie ruhig. Für Blumen ist sie prima."
+   ],
+   "vf": [
+    "Er soll sogar gut schmecken.",
+    "",
+    "Und so was essen Sie? […] Ab und zu eine Portion, ja.",
+    "findet man das 1986 mit dem Regen gefallene Cäsium noch heute, auch in Maronen"
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -44,5 +259,108 @@
   "t": "«Not ist hierarchisch, Smog ist demokratisch», schrieb Ulrich Beck. Schreib eine kurze Erörterung: Erklär den Satz, nenn ein Argument dafür und eines dagegen, jeweils mit einem Beispiel, und zieh am Ende einen Schluss.",
   "es": "Texto argumentativo breve: explicá la frase de Beck, un argumento a favor y uno en contra, con ejemplos, y una conclusión. Usá al menos un atributo largo (*die vom Wind getragene Wolke*).",
   "model": "Der Soziologe Ulrich Beck meinte, dass Not hierarchisch sei, Smog dagegen demokratisch. Mit diesem Satz wollte er sagen: Armut trifft nicht alle, die moderne Gefahr aber schon.\n\nEinerseits spricht vieles dafür. Die 1986 vom Wind nach Westen getragene Wolke aus Tschernobyl machte an keiner Grenze halt. Sie fragte weder nach dem Pass noch nach dem Konto. Auch der Klimawandel betrifft am Ende alle, denn niemand kann sich eine eigene Atmosphäre kaufen.\n\nAndererseits stimmt der Satz nur zum Teil. Wer genug Geld hat, wohnt nicht direkt an der Autobahn. In meiner Heimatstadt liegen die ärmsten Viertel genau dort, wo der Fluss am schmutzigsten ist. Außerdem können reiche Familien nach einer Katastrophe schneller umziehen. Der Smog mag demokratisch sein, die Klimaanlage ist es jedenfalls nicht.\n\nZusammenfassend lässt sich sagen, dass Beck etwas Wichtiges gesehen hat: Vor manchen Gefahren kann man sich nicht verstecken. Trotzdem sollte man immer fragen, wer sie verursacht und wer am stärksten darunter leidet. Das sind selten dieselben Personen."
+ },
+ "breve": {
+  "title": "Gewitter über dem Schwarzwald",
+  "genre": "Wetterbericht",
+  "es": "El pronóstico para el sur de Alemania, con alerta por tormentas y un aviso para los que quieren ir a nadar.",
+  "speaker": "Wetterdienst",
+  "voice": 1,
+  "text": [
+   "Das Wetter für Süddeutschland, heute ist Freitag. Ein aus Frankreich kommendes Gewitter erreicht am Nachmittag den Schwarzwald und gegen 19 Uhr die Donau. Der Wetterdienst warnt vor starkem Wind mit bis zu 100 Kilometern pro Stunde.",
+   "Gehen Sie heute bitte nicht mehr in den Wald. In der vom Regen aufgeweichten Erde stehen die Bäume nicht sicher. Und holen Sie auf dem Balkon stehende Pflanzen und Stühle ins Haus.",
+   "In der Nacht wird es ruhiger. Die Temperatur, am Mittag noch 31 Grad, fällt bis zum Morgen auf 14 Grad. Am Samstag scheint wieder die Sonne, nur in den Alpen regnet es noch bis zum Mittag.",
+   "Zum Schluss ein Hinweis für alle, die schwimmen wollen: Der seit Montag geschlossene Badesee bei Ulm bleibt gesperrt. Das am Donnerstag untersuchte Wasser war noch nicht sauber genug. Das nächste Ergebnis kommt am Mittwoch."
+  ],
+  "tabella": [
+   [
+    "Uhrzeit, zu der das Gewitter an der Donau ist",
+    "19",
+    [
+     "19 Uhr",
+     "gegen 19 Uhr",
+     "neunzehn",
+     "neunzehn Uhr",
+     "sieben Uhr abends"
+    ]
+   ],
+   [
+    "Stärkster Wind (Kilometer pro Stunde)",
+    "100",
+    [
+     "hundert",
+     "einhundert",
+     "100 Kilometer",
+     "100 km/h",
+     "bis zu 100"
+    ]
+   ],
+   [
+    "Temperatur am Samstagmorgen (Grad)",
+    "14",
+    [
+     "vierzehn",
+     "14 Grad"
+    ]
+   ],
+   [
+    "Tag des nächsten Ergebnisses für den See",
+    "Mittwoch",
+    [
+     "am Mittwoch"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Das Gewitter kommt aus Frankreich.",
+    true
+   ],
+   [
+    "Ein Spaziergang im Wald ist heute kein Problem.",
+    false
+   ],
+   [
+    "Man soll die Pflanzen vom Balkon holen.",
+    true
+   ],
+   [
+    "In der Nacht wird der Wind noch stärker.",
+    false
+   ],
+   [
+    "Am Samstag regnet es in den Alpen noch.",
+    true
+   ],
+   [
+    "Im See bei Ulm darf man wieder schwimmen.",
+    false
+   ]
+  ],
+  "gloss": {
+   "gewitter": "(das Gewitter) tormenta",
+   "donau": "(die Donau) el Danubio",
+   "warnt": "(warnen vor) alerta por",
+   "aufgeweichten": "(die vom Regen aufgeweichte Erde) la tierra que ablandó la lluvia",
+   "gesperrt": "(sperren) cerrado, clausurado",
+   "hinweis": "(der Hinweis) aviso",
+   "badesee": "(der Badesee) lago para bañarse"
+  },
+  "citas": {
+   "tabella": [
+    "gegen 19 Uhr die Donau",
+    "starkem Wind mit bis zu 100 Kilometern pro Stunde",
+    "fällt bis zum Morgen auf 14 Grad",
+    "Das nächste Ergebnis kommt am Mittwoch."
+   ],
+   "info": [
+    "Ein aus Frankreich kommendes Gewitter",
+    "Gehen Sie heute bitte nicht mehr in den Wald.",
+    "Und holen Sie auf dem Balkon stehende Pflanzen und Stühle ins Haus.",
+    "In der Nacht wird es ruhiger.",
+    "nur in den Alpen regnet es noch bis zum Mittag",
+    "Der seit Montag geschlossene Badesee bei Ulm bleibt gesperrt."
+   ]
+  }
  }
 }

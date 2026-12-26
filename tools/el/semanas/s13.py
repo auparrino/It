@@ -123,9 +123,12 @@ WEEK = {
             },
             {
                 "h": "Los irregulares",
-                "r": "Los verbos más usados tienen un pasado propio: *πήγα*, fui; *έφαγα*, comí; *ήπια*, tomé; *είδα*, vi; *είπα*, dije; *ήρθα*, vine; *πήρα*, agarré.",
-                "p": ["Los finales son los de siempre: *πήγ**α**, πήγ**ες**, πήγ**ε***.",
-                 "Varios se reconocen por la forma de *θα*: *θα **φά**ω*, *έ**φα**γα*; *θα **έρθ**ω*, ***ήρθ**α*."],
+                "r": ("Los verbos más usados tienen un pasado propio, que va de memoria. *Πήγα* es «fui», "
+    "*έφαγα* es «comí», *ήπια* es «tomé» y *είδα* es «vi». *Είπα* es «dije», *ήρθα* es "
+    "«vine» y *πήρα* es «agarré»."),
+                "p": ["Los finales son los de siempre. *Πήγ**α*** es «fui», *πήγ**ες*** es «fuiste» y *πήγ**ε*** es «fue».",
+    ("Varios se reconocen por la forma que va con *θα*. En *έ**φα**γα*, comí, está el *φα* de "
+     "*θα φάω*. En *ή**ρθ**α*, vine, está el *ρθ* de *θα έρθω*.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["πάω", "πήγα", "πήγε", "πήγαμε", "fui"],
                     ["τρώω", "έφαγα", "έφαγε", "φάγαμε", "comí"],
@@ -247,9 +250,14 @@ WEEK = {
             },
             {
                 "h": "Los verbos de esta semana y cómo contar tu día",
-                "r": "Para contar un día te sirven estos seis: *άρχισε*, empezó; *τελείωσε*, terminó; *έφτασα*, llegué; *έχασα*, perdí; *άκουσα*, escuché; *βρήκα*, encontré.",
-                "p": ["Cinco son regulares: salen de *αρχίζω*, *τελειώνω*, *φτάνω*, *χάνω* y *ακούω*. El sexto, *βρήκα*, no se parece a su presente, *βρίσκω*, y va de memoria.",
-                 "Para ordenar lo que contás, *το πρωί*, *μετά*, *το βράδυ*. «Salí a pasear» es *πήγα βόλτα*, y «fui de excursión», *πήγα εκδρομή*, sin artículo."],
+                "r": ("Para contar un día te sirven estos seis pasados. *Άρχισε* es «empezó», *τελείωσε* es "
+    "«terminó» y *έφτασα* es «llegué». *Έχασα* es «perdí», *άκουσα* es «escuché» y *βρήκα* "
+    "es «encontré»."),
+                "p": [("Cinco son regulares y salen de *αρχίζω*, *τελειώνω*, *φτάνω*, *χάνω* y *ακούω*. El "
+     "sexto, *βρήκα*, no se parece a su presente, *βρίσκω*, y va de memoria."),
+    "Para ordenar lo que contás tenés *το πρωί*, a la mañana, *μετά*, después, y *το βράδυ*, a la noche.",
+    ("Hay dos salidas que van sin artículo. *Πήγα βόλτα* es «salí a pasear» y *πήγα εκδρομή* "
+     "es «fui de excursión».")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["ακούω", "άκουσα", "άκουσε", "ακούσαμε", "escuché, oí"],
                     ["αρχίζω", "άρχισα", "άρχισε", "αρχίσαμε", "empecé"],
@@ -265,7 +273,8 @@ WEEK = {
                     ["*Άκουσες* το τηλέφωνο;", "¿Oíste el teléfono?"],
                     ["Κάναμε μια *βόλτα* στο λιμάνι και μετά φάγαμε σε ένα *εστιατόριο*.", "Dimos una vuelta por el puerto y después comimos en un restaurante."],
                 ],
-                "warn": "Nosotros mezclamos «llegué» y «vine». *Έφτασα* es llegar a un lugar, y *ήρθα*, venir hasta acá.",
+                "warn": ("Nosotros a veces mezclamos «llegué» y «vine». En griego se separan. *Έφτασα* es llegar "
+    "a un lugar y *ήρθα* es venir hasta acá."),
                 "q": [
                     q("«Llegamos» (ayer) es…", "φτάσαμε", ["φτάσαμε", "έφτασαν", "φτάνουμε"],
                       why="*-αμε* es «nosotros»; *έφτασαν* es «llegaron» y *φτάνουμε* es presente."),

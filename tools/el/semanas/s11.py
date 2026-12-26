@@ -174,8 +174,11 @@ WEEK = {
             },
             {
                 "h": "Φάω, πιω, δω, πω: los irregulares",
-                "r": "Los seis verbos más usados tienen una forma nueva que no se parece a la otra: *τρώω*, *φάω* (comer); *πίνω*, *πιω* (tomar); *βλέπω*, *δω* (ver); *λέω*, *πω* (decir); *έρχομαι*, *έρθω* (venir); *παίρνω*, *πάρω* (agarrar).",
-                "p": ["Aprendelos con *να* adelante, como una sola pieza: *να φάω*, *να πιω*, *να δω*. Así es como los vas a usar."],
+                "r": ("Seis verbos muy usados tienen una forma nueva que no se parece a la otra, y va de "
+    "memoria. *Τρώω*, comer, da *φάω*. *Πίνω*, tomar, da *πιω*. *Βλέπω*, ver, da *δω*."),
+                "p": [("Los otros tres son *λέω*, decir, que da *πω*, *έρχομαι*, venir, que da *έρθω*, y "
+     "*παίρνω*, agarrar, que da *πάρω*."),
+    "Aprendelos con *να* adelante, como una sola pieza: *να φάω*, *να πιω*, *να δω*. Así es como los vas a usar."],
                 "table": {"head": ["Presente", "εγώ", "εσύ", "αυτός", "εμείς", "εσείς", "αυτοί"], "rows": [
                     ["τρώω", "φάω", "φας", "φάει", "φάμε", "φάτε", "φάνε"],
                     ["πίνω", "πιω", "πιεις", "πιει", "πιούμε", "πιείτε", "πιουν"],
@@ -192,8 +195,10 @@ WEEK = {
                     ["Η Ελένη θέλει να *έρθει* αύριο.", "Eleni quiere venir mañana."],
                     ["Θέλω να *πάρω* το λεωφορείο.", "Quiero tomar el colectivo."],
                 ],
-                "warn": "*Πιω* (de *πίνω*, tomar) y *πω* (de *λέω*, decir) se diferencian por una sola letra: *Θέλω να πιω κάτι* es «quiero tomar algo»; *Θέλω να πω κάτι*, «quiero decir algo».",
-                "tip": "*Πιω, δω, πω* son de una sílaba y van sin acento; *πιούμε, δούμε, πούμε* y *πιείτε, δείτε, πείτε* sí lo llevan.",
+                "warn": ("*Πιω* y *πω* se diferencian por una sola letra. *Θέλω να πιω κάτι* es «quiero tomar "
+    "algo». *Θέλω να πω κάτι* es «quiero decir algo»."),
+                "tip": ("*Πιω*, *δω* y *πω* tienen una sola sílaba y se escriben sin acento. Cuando se alargan, "
+    "lo llevan: *πιούμε*, *δούμε*, *πούμε*."),
                 "more": [
                     "*Λέω* en presente va como *τρώω*: *λέω, λες, λέει, λέμε, λέτε, λένε*.",
                     "*Παίρνω* es «tomar» un colectivo, un taxi o una cosa, y también «comprar, llevarse»: *παίρνω ένα εισιτήριο*. Con una bebida, *παίρνω* es pedirla o llevársela (*παίρνω έναν καφέ*); tomársela es *πίνω*.",

@@ -455,7 +455,8 @@ WEEKS.append({
             },
             {
                 "h": "heißen, kommen, wohnen",
-                "r": "Con tres verbos ya te presentás: *ich heiße Martín*, me llamo Martín; *ich komme aus Rosario*, soy de Rosario; *ich wohne in Berlin*, vivo en Berlín.",
+                "r": ("Con tres verbos ya te presentás. *Ich heiße Martín* es «me llamo Martín». *Ich komme "
+    "aus Rosario* es «soy de Rosario». *Ich wohne in Berlin* es «vivo en Berlín»."),
                 "p": ["En el diccionario terminan en *-en*: *wohnen*. Sacale ese final y poné el de cada persona: *ich wohn**e***, *du wohn**st***, *er wohn**t***. Con *wir* vuelve a ser igual al diccionario, *wir wohnen*.",
                  "*Heißen* tiene una sola rareza. Con *du* lleva *-t* y no *-st*, porque ya termina en ese sonido: *du heißt*."],
                 "table": {"head": ["Persona", "heißen", "kommen", "wohnen"], "rows": [
@@ -537,7 +538,8 @@ WEEKS.append({
             },
             {
                 "h": "Las W-Fragen",
-                "r": "Las palabras para preguntar empiezan todas con *W*: *wer?*, quién; *was?*, qué; *wie?*, cómo; *wo?*, dónde; *woher?*, de dónde.",
+                "r": ("Las palabras para preguntar empiezan todas con *W*. «Quién» es *wer?*, «qué» es *was?* "
+    "y «cómo» es *wie?* Para los lugares hay dos: «dónde» es *wo?* y «de dónde», *woher?*"),
                 "p": ["Enseguida va el verbo, y después la persona: *wo wohnst du?*, ¿dónde vivís? Es el mismo orden que en castellano."],
                 "table": {"head": ["Alemán", "Castellano", "Ejemplo"], "rows": [
                     ["Wer?", "¿quién?", "Wer ist das?"],
@@ -1213,9 +1215,15 @@ WEEKS.append({
             },
             {
                 "h": "¿Dónde va nicht?",
-                "r": "Nuestro «no» va siempre antes del verbo. *Nicht* va después, y casi al final de la frase: *ich kenne den Mann **nicht***, no conozco al hombre; *ich arbeite heute **nicht***, hoy no trabajo.",
-                "p": ["Hay cosas que se quedan detrás de *nicht*: un lugar, un adjetivo o algo que empieza con una preposición. *Ich wohne **nicht** in Berlin*; *das ist **nicht** gut*.",
-                 "Para armarla, decí la frase que afirma y poné *nicht* al final. Si lo último es una de esas tres cosas, metelo justo antes."],
+                "r": ("Nuestro «no» va siempre antes del verbo. *Nicht* va después, y casi al final de la "
+    "frase. «No conozco al hombre» es *ich kenne den Mann **nicht***. «Hoy no trabajo» es "
+    "*ich arbeite heute **nicht***."),
+                "p": [("Tres cosas se quedan detrás de *nicht*. Una es el lugar: *ich wohne **nicht** in "
+     "Berlin*. Otra es el adjetivo, la palabra que dice cómo es algo: *das ist **nicht** "
+     "gut*, eso no es bueno. La tercera es lo que empieza con una palabrita como *in* o "
+     "*aus*: *ich komme **nicht** aus Spanien*."),
+    ("Para armarla, decí la frase que afirma y poné *nicht* al final. Si lo último es una de "
+     "esas tres cosas, metelo justo antes.")],
                 "table": {"head": ["Afirmativa", "Negativa", "nicht va…"], "rows": [
                     ["Ich kenne den Mann.", "Ich kenne den Mann *nicht*.", "después del objeto"],
                     ["Ich kaufe es.", "Ich kaufe es *nicht*.", "después del pronombre"],
@@ -1525,7 +1533,9 @@ WEEKS.append({
             },
             {
                 "h": "En el café",
-                "r": "Para pedir, *ich hätte gern einen Kaffee*, quisiera un café, o *ich nehme einen Kaffee*, me pido un café. Lo que pedís va en acusativo: *einen Kaffee*, *eine Cola*, *ein Bier*.",
+                "r": ("Para pedir tenés dos frases. *Ich hätte gern einen Kaffee* es «quisiera un café». *Ich "
+    "nehme einen Kaffee* es «me pido un café». Lo que pedís va en acusativo, y solo se nota "
+    "en el masculino: *einen Kaffee*, pero *eine Cola* y *ein Bier*."),
                 "ex": [
                     ["Was möchten Sie? – *Ich hätte gern* einen Kaffee.", "¿Qué desea? – Quisiera un café."],
                     ["*Ich nehme* ein Stück Kuchen.", "Me pido una porción de torta."],

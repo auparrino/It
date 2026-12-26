@@ -148,7 +148,13 @@ WEEK = {
             },
             {
                 "h": "Δήλωσε, ισχυρίστηκε, παραδέχτηκε: otros verbos para contar",
-                "r": "Para no repetir *είπε*: *δήλωσε*, declaró; *ισχυρίστηκε*, sostuvo; *παραδέχτηκε*, admitió; *ψιθύρισε*, susurró; *φώναξε*, gritó. Todos van con *ότι*.",
+                "r": ("Al contar lo que dijo alguien, podés no repetir *είπε*. *Δήλωσε* es «declaró», "
+    "*ισχυρίστηκε* es «sostuvo» y *παραδέχτηκε*, «admitió». Otros dicen cómo sonó: "
+    "*ψιθύρισε* es «susurró» y *φώναξε*, «gritó»."),
+  "p": [("Con todos ellos contás un dato, igual que con *είπε*. Por eso llevan *ότι*: "
+     "*παραδέχτηκε **ότι** ήταν εκεί*, admitió que estaba ahí."),
+    ("El verbo que elegís también dice algo. *Δήλωσε* solo informa. *Ισχυρίστηκε* deja la "
+     "duda. *Παραδέχτηκε* da por cierto lo que sigue.")],
                 "table": {"head": ["Presente", "Aoristo", "Castellano"], "rows": [
                     ["δηλώνω", "δήλωσα", "declarar"],
                     ["ισχυρίζομαι", "ισχυρίστηκα", "afirmar, sostener"],
@@ -205,8 +211,11 @@ WEEK = {
             },
             {
                 "h": "Ζήτησε, προειδοποίησε, υπενθύμισε: pedir, avisar, mandar",
-                "r": "Otros verbos que llevan *να*: *μου **ζήτησε** να*, me pidió que; *μου **υπενθύμισε** να*, me hizo acordar de; *με **προειδοποίησε** να*, me advirtió que; *με **διέταξε** να*, me ordenó.",
-                "tip": "*Ο τηλεφωνητής*, el contestador, lleva adentro *φωνή*, la voz: es la voz de lejos.",
+                "r": ("Con *να* también van otros verbos. *Μου **ζήτησε** να* es «me pidió que» y *μου "
+    "**υπενθύμισε** να*, «me hizo acordar de». *Με **προειδοποίησε** να* es «me advirtió "
+    "que» y *με **διέταξε** να*, «me ordenó»."),
+                "tip": ("*Ο τηλεφωνητής* es el contestador. Adentro tiene *φωνή*, la voz, y *τηλε-*, lejos, como "
+    "en «teléfono»: es la voz de lejos."),
                 "table": {"head": ["Verbo", "Aoristo", "A quién", "Ejemplo"], "rows": [
                     ["ζητάω", "ζήτησα", "μου, σου, του…", "Μου ζήτησε να τον βοηθήσω."],
                     ["υπενθυμίζω", "υπενθύμισα", "μου, σου, του…", "Μου υπενθύμισε να πάρω τα κλειδιά."],
@@ -221,7 +230,9 @@ WEEK = {
                     ["Η γραμμή ήταν κακή: δεν κατάλαβα τι μου είπε.", "La línea andaba mal: no entendí qué me dijo."],
                     ["Είχα τρεις κλήσεις και ένα μήνυμα στον τηλεφωνητή.", "Tenía tres llamadas y un mensaje en el contestador."],
                 ],
-                "warn": "Nosotros decimos siempre «le». Acá hay dos grupos: ***του** ζήτησα*, pero ***τον** προειδοποίησα*.",
+                "warn": ("Nosotros decimos «le» con todos. En griego, pedir y hacer acordar van con *του*: "
+    "***του** ζήτησα*, le pedí. Advertir y ordenar van con *τον*: ***τον** προειδοποίησα*, "
+    "le advertí."),
                 "q": [
                     q("«Me pidió que lo ayudara» es…", "Μου ζήτησε να τον βοηθήσω.", ["Μου ζήτησε να τον βοηθήσω.", "Μου ζήτησε ότι τον βοηθάω.", "Με ζήτησε να τον βοηθήσω."],
                       why="*ζητάω* va con *μου*, «a mí», y lo pedido, con *να*."),

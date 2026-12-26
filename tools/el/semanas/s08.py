@@ -62,16 +62,20 @@ WEEK = {
             },
             {
                 "h": "«Su»: του, της o τους",
-                "r": "Nuestro «su» puede ser de él, de ella o de ellos. El griego lo aclara: *το σπίτι **του***, la casa de él; *το σπίτι **της***, la de ella; *το σπίτι **τους***, la de ellos.",
-                "p": ["Mirá al dueño, no a la cosa. La madre de Nikos es *η μητέρα του*, porque Nikos es varón, aunque *μητέρα* sea femenina.",
-                 "De usted, *σας*."],
+                "r": ("Nuestro «su» puede ser de él, de ella o de ellos. El griego lo aclara. *Το σπίτι "
+    "**του*** es la casa de él, *το σπίτι **της*** es la de ella y *το σπίτι **τους*** es la "
+    "de ellos."),
+                "p": [("Mirá al dueño, no a la cosa. La madre de Nikos es *η μητέρα του*, porque Nikos es "
+     "varón, aunque *μητέρα* sea femenina."),
+    "Si tratás a alguien de usted, «su» es *σας*: *το κλειδί σας*, su llave."],
                 "ex": [
                     ["Ο Νίκος και η μητέρα *του*.", "Nikos y su madre (la de él)."],
                     ["Η Μαρία και ο πατέρας *της*.", "María y su padre (el de ella)."],
                     ["Ο Νίκος και η Μαρία μένουν εδώ. Αυτό είναι το σπίτι *τους*.", "Nikos y María viven acá. Esta es su casa (la de ellos)."],
                     ["Το κλειδί *σας*, κυρία Παπαδοπούλου.", "Su llave, señora Papadopulu."],
                 ],
-                "tip": "Para elegir, hacete la pregunta en castellano: ¿de él, de ella o de ellos? *του*, *της*, *τους*.",
+                "tip": ("Preguntate en castellano de quién es. Si es de él, va *του*. Si es de ella, va *της*. "
+    "Si es de ellos, va *τους*."),
                 "more": ["*τους* vale igual para «de ellos» y «de ellas»: no hay una forma femenina aparte.", "Un dueño neutro lleva *του*, como el masculino: *το παιδί και η μητέρα του* (el chico y su madre)."],
                 "q": [
                     q("Completá: *Η Ελένη και ο αδελφός ___.* (su hermano)", "της", ["της", "του", "τους"],
@@ -227,9 +231,12 @@ WEEK = {
             },
             {
                 "h": "La familia: οι γονείς, τα αδέλφια, τα παιδιά",
-                "r": "«Mis padres», papá y mamá, es *οι γονείς μου*. «Mis hermanos», si hay varones y mujeres, *τα αδέλφια μου*. «Mis hijos», *τα παιδιά μου*.",
-                "p": ["Nosotros usamos el plural masculino para los grupos mezclados. El griego tiene una palabra aparte para cada uno.",
-                 "«Mi marido» es *ο άντρας μου*, y «mi mujer», *η γυναίκα μου*: palabra por palabra, «mi hombre» y «mi mujer»."],
+                "r": ("«Mis padres», papá y mamá juntos, es *οι γονείς μου*. «Mis hermanos», si hay varones y "
+    "mujeres, es *τα αδέλφια μου*. «Mis hijos» es *τα παιδιά μου*."),
+                "p": [("Cuando hay varones y mujeres, nosotros usamos el plural masculino: «los padres», «los "
+     "hermanos». El griego tiene una palabra aparte para cada uno de esos grupos."),
+    ("«Mi marido» es *ο άντρας μου*, que palabra por palabra es «mi hombre». «Mi mujer» es *η "
+     "γυναίκα μου*, igual que en castellano.")],
                 "table": {"head": ["Él", "Ella", "Juntos"], "rows": [
                     ["ο πατέρας", "η μητέρα", "οι γονείς"],
                     ["ο αδελφός", "η αδελφή", "τα αδέλφια"],
@@ -243,8 +250,9 @@ WEEK = {
                     ["Η *γυναίκα* μου είναι από την Κρήτη.", "Mi mujer es de Creta."],
                     ["Έχεις *αδέλφια*; – Όχι, δεν έχω.", "¿Tenés hermanos? – No, no tengo."],
                 ],
-                "warn": "*Οι πατέρες μου* existe, pero serían varios papás.",
-                "tip": "Para contar cuántos tenés: *έχω δύο αδέλφια*, *έχω τρία παιδιά*. Con mujeres, *τρεις*: *έχω τρεις αδελφές*.",
+                "warn": "*Οι πατέρες μου* no son tu papá y tu mamá. Sería decir que tenés varios papás.",
+                "tip": ("Para contar cuántos tenés: *έχω δύο αδέλφια*, tengo dos hermanos, y *έχω τρία παιδιά*, "
+    "tengo tres hijos. Con hermanas o hijas el tres es *τρεις*: *έχω τρεις αδελφές*."),
                 "more": [
                     "Con masculinos y femeninos, «tres» y «cuatro» son *τρεις* y *τέσσερις*; con neutros, *τρία* y *τέσσερα*: *τρεις αδελφές*, *τρία παιδιά*. «Uno» ya lo conocés: *ένας, μία, ένα*.",
                     "*Πόσα* (cuántos) es neutro plural: *Πόσα παιδιά έχετε;*, *Πόσα αδέλφια έχεις;*",

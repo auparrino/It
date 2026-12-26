@@ -31,9 +31,11 @@ WEEK = {
         "blocks": [
             {
                 "h": "σε + artículo: στον, στην, στο",
-                "r": "«En» y «a» se dicen con una sola palabra, *σε*, que se pega al artículo: *σε* y *τον* dan *στον*; *σε* y *την*, *στην*; *σε* y *το*, *στο*. Es lo que hacemos nosotros con «al».",
-                "p": [("Detrás va la forma que ya conocés de los pedidos: el masculino pierde la *ς*. *Ο "
-     "σταθμός*, *στον σταθμό*, en la estación."),
+                "r": ("«En» y «a» se dicen con una sola palabra, *σε*, que se pega al artículo. *Σε* y *τον* "
+    "dan *στον*. *Σε* y *την* dan *στην*. *Σε* y *το* dan *στο*. Nosotros hacemos lo mismo "
+    "cuando decimos «al»."),
+                "p": [("Detrás, la palabra va como cuando pedís algo, y el masculino pierde la *ς*. *Ο σταθμός* "
+     "es «la estación» y *στον σταθμό*, «en la estación»."),
     ("Al escribir, la *-ν* de *την* a veces se cae. Queda delante de una vocal y de *κ, π, τ, "
      "ξ, ψ*: ***την** Αθήνα*, ***την** πόλη*. Delante de las demás se va: ***τη** Μαρία*, "
      "***στη** θάλασσα*. Con *τον* conviene dejarla siempre. Vas a ver gente que la deja "
@@ -49,7 +51,8 @@ WEEK = {
                     ["Το πλοίο είναι *στο* λιμάνι.", "El barco está en el puerto."],
                     ["Τρώμε *στην* ταβέρνα.", "Comemos en la taberna."],
                 ],
-                "tip": "Ya lo usabas como fórmula desde la semana 4: *Μένω στην Αθήνα*. Ahora sabés de dónde sale: *σε + την Αθήνα*.",
+                "tip": ("Ya lo usabas como fórmula desde la semana 4: *μένω στην Αθήνα*, vivo en Atenas. Ahora "
+    "sabés de dónde sale ese *στην*: es *σε* más *την*."),
                 "more": ["El masculino *στον* lleva siempre la *ν*. El femenino la pierde delante de algunas consonantes: *στη θάλασσα*, *στη δουλειά*, *στη Θεσσαλονίκη*. Se mantiene delante de vocal y de *κ, π, τ, ξ, ψ*: *στην Αθήνα, στην πλατεία, στην τράπεζα*. Si escribís siempre *στην*, se entiende igual."],
                 "q": [
                     q("¿Cómo se dice «en la estación»? (ο σταθμός)", "στον σταθμό", ["στον σταθμό", "στην σταθμό", "σε ο σταθμός"],
@@ -174,8 +177,11 @@ WEEK = {
             },
             {
                 "h": "Acá, allá, cerca, lejos",
-                "r": "Estas palabras dicen dónde está algo y no cambian nunca: *εδώ*, acá; *εκεί*, allá; *κοντά*, cerca; *μακριά*, lejos.",
-                "p": ["Para dar una dirección hay tres más: *δεξιά*, a la derecha; *αριστερά*, a la izquierda; *ευθεία*, derecho. *Πάτε ευθεία και δεξιά*, vaya derecho y a la derecha."],
+                "r": ("Estas palabras dicen dónde está algo y no cambian nunca. *Εδώ* es «acá» y *εκεί* es "
+    "«allá». *Κοντά* es «cerca» y *μακριά* es «lejos»."),
+                "p": [("Para indicar el camino hay tres más. *Δεξιά* es «a la derecha», *αριστερά* es «a la "
+     "izquierda» y *ευθεία* es «derecho». *Πάτε ευθεία και δεξιά* es «vaya derecho y a la "
+     "derecha».")],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["εδώ", "acá", "Το ξενοδοχείο είναι εδώ."],
                     ["εκεί", "allá, ahí", "Η παραλία είναι εκεί."],
@@ -191,8 +197,8 @@ WEEK = {
                     ["Πάτε *ευθεία* και *δεξιά*.", "Vaya derecho y a la derecha."],
                     ["Το σούπερ μάρκετ είναι *εδώ κοντά*.", "El supermercado está acá cerca."],
                 ],
-                "warn": "El «a la» ya está adentro: *πάτε δεξιά* alcanza, sin *στην* ni nada.",
-                "tip": "*Ευθεία* se lee «efthía», con el *ευ* de *ευχαριστώ*.",
+                "warn": "«A la derecha» es una sola palabra, *δεξιά*. No le agregues nada adelante: *πάτε δεξιά*, vaya a la derecha.",
+                "tip": "*Ευθεία* se lee «efthía». El *ευ* suena igual que en *ευχαριστώ*.",
                 "q": [
                     q("¿Qué significa *αριστερά*?", "a la izquierda", ["a la izquierda", "a la derecha", "derecho"],
                       why="*αριστερά* es a la izquierda; a la derecha es *δεξιά* y derecho, *ευθεία*."),
@@ -253,7 +259,8 @@ WEEK = {
             {
                 "h": "Preguntar el camino y entender la respuesta",
                 "r": "Pará a alguien con *συγγνώμη* y preguntá *πού είναι ο σταθμός;*, ¿dónde está la estación?, o *πώς πάω στον σταθμό;*, ¿cómo voy a la estación?",
-                "p": ["Te van a contestar con *πάτε*, vaya, y una dirección: *πάτε ευθεία*, siga derecho; *πάτε δεξιά*, vaya a la derecha."],
+                "p": [("Te van a contestar con *πάτε*, que es «vaya», y una dirección. *Πάτε ευθεία* es «siga "
+     "derecho» y *πάτε δεξιά* es «vaya a la derecha».")],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Συγγνώμη, πού είναι ο σταθμός;", "Disculpe, ¿dónde queda la estación?"],
                     ["Πώς πάω στο λιμάνι;", "¿Cómo voy al puerto?"],
@@ -268,8 +275,9 @@ WEEK = {
                     ["*Πάτε ευθεία*. Το ξενοδοχείο είναι αριστερά.", "Vaya derecho. El hotel está a la izquierda."],
                     ["Ευχαριστώ πολύ! – *Παρακαλώ!*", "¡Muchas gracias! – ¡De nada!"],
                 ],
-                "warn": "Mirá la estación en las dos preguntas. Con *είναι* es *ο σταθμός*; con *πάω* es *στον σταθμό*.",
-                "tip": "*πού* (¿dónde?) y *πώς* (¿cómo?) llevan acento escrito cuando preguntan, aunque tengan una sola sílaba. Y la pregunta termina en *;*",
+                "warn": ("Fijate cómo cambia la estación. Si preguntás dónde está, es *ο σταθμός*. Si preguntás "
+    "cómo llegar, es *στον σταθμό*, «a la estación»."),
+                "tip": "*Πού*, dónde, y *πώς*, cómo, llevan acento escrito cuando preguntan, aunque tengan una sola sílaba.",
                 "q": [
                     q("¿Cómo preguntás dónde queda el hotel?", "Πού είναι το ξενοδοχείο;", ["Πού είναι το ξενοδοχείο;", "Πώς είναι το ξενοδοχείο;", "Πού πάει το ξενοδοχείο;"],
                       why="«Dónde» es *πού* y «queda» se dice con *είναι*; *πώς* es «cómo»."),

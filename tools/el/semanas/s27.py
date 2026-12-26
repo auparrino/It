@@ -94,7 +94,13 @@ WEEK = {
             },
             {
                 "h": "Cuándo va el perfecto",
-                "r": "Es para lo que miramos desde hoy: algo que hiciste alguna vez, *έχεις πάει **ποτέ**;*; lo que ya está, *έχω φάει **ήδη***; lo que falta, ***δεν** έχω φάει **ακόμα***.",
+                "r": ("Va cuando mirás lo que pasó desde hoy, sin decir qué día fue. «Alguna vez» es *ποτέ*: "
+    "*έχεις πάει **ποτέ** στην Κρήτη;* «Ya» es *ήδη*: *έχω φάει **ήδη***, ya comí. «Todavía "
+    "no» es *δεν* con *ακόμα*: ***δεν** έχω φάει **ακόμα***."),
+  "p": [("Hay otro «ya», el de la sorpresa, y es *κιόλας*. *Έχει φύγει **κιόλας**;* es «¿ya se "
+     "fue?», porque no lo esperabas."),
+    ("Para elegir, fijate si dijiste cuándo. *Μέχρι τώρα*, hasta ahora, no señala ningún día: "
+     "va con *έχω*. *Χθες*, ayer, sí lo señala, y ahí va el pasado común.")],
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["ποτέ", "Έχεις πάει ποτέ στην Κρήτη;", "¿Fuiste alguna vez a Creta?"],
                     ["δεν … ποτέ", "Δεν έχω δει ποτέ χιόνι.", "Nunca vi la nieve."],
@@ -110,7 +116,8 @@ WEEK = {
                     ["*Μέχρι τώρα έχω μάθει* τρεις γλώσσες.", "Hasta ahora aprendí tres idiomas."],
                     ["*Πρόσφατα* έχω διαβάσει πολλά για την αρχαία Αθήνα.", "Hace poco leí mucho sobre la Atenas antigua."],
                 ],
-                "warn": "«Nunca fui» conserva el *δεν*: ***δεν** έχω πάει **ποτέ***.",
+                "warn": ("Nosotros decimos «nunca fui», sin «no». En griego el *δεν* va siempre, como en «no fui "
+    "nunca»: ***δεν** έχω πάει **ποτέ***."),
                 "tip": "Al hablar, muchas de estas también se dicen con el pasado común: *πήγες ποτέ;*",
                 "q": [
                     q("¿Qué significa *Δεν έχω τελειώσει ακόμα*?", "Todavía no terminé.", ["Todavía no terminé.", "Ya terminé.", "Nunca termino."],

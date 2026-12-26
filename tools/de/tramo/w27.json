@@ -119,6 +119,218 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Das kann doch weg!",
+  "genre": "Gespräch im Keller",
+  "es": "Nora y Timo, dos hermanos, vacían el sótano de la casa del padre. Ella quiere tirar; él encuentra una razón para guardar cada cosa.",
+  "speakers": [
+   "Nora",
+   "Timo"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Puh, Timo, schau dir das mal an! In diesem Keller wird seit dreißig Jahren alles gesammelt und nichts weggeworfen."
+   ],
+   [
+    "B",
+    "Na ja, das ist halt Papa. Womit fangen wir an?"
+   ],
+   [
+    "A",
+    "Mit dem großen Haufen da. Am Donnerstag wird der Sperrmüll abgeholt, und bis dahin muss das alles an der Straße stehen."
+   ],
+   [
+    "B",
+    "Moment mal! Die alte Nähmaschine kommt doch nicht auf den Müll. Damit wurden früher unsere Karnevalskostüme genäht."
+   ],
+   [
+    "A",
+    "Timo, das Ding ist kaputt."
+   ],
+   [
+    "B",
+    "Ja und? Ich lasse sie reparieren. Und bis dahin nehme ich sie mit."
+   ],
+   [
+    "A",
+    "In deine Wohnung? Mit achtundzwanzig Quadratmetern?"
+   ],
+   [
+    "B",
+    "Hm. Gut, darüber reden wir später. Was ist mit den Stühlen?"
+   ],
+   [
+    "A",
+    "Vier Stühle, und kein einziger mit vier Beinen. Die können doch weg, oder?"
+   ],
+   [
+    "B",
+    "Einverstanden. Aber das Holz wird nicht weggeworfen! Daraus baue ich ein Regal."
+   ],
+   [
+    "A",
+    "Das hast du bei dem alten Tisch auch gesagt. Vor fünf Jahren."
+   ],
+   [
+    "B",
+    "Stimmt. Okay, die Stühle kommen weg."
+   ],
+   [
+    "A",
+    "Na also, geht doch! Und hier: eine ganze Kiste mit Kabeln."
+   ],
+   [
+    "B",
+    "Die bleibt! Kabel werden immer gebraucht."
+   ],
+   [
+    "A",
+    "Weißt du überhaupt, wofür die sind?"
+   ],
+   [
+    "B",
+    "Nein. Aber das ist ja das Problem: Kaum ist so ein Kabel im Müll, brauchst du es."
+   ],
+   [
+    "A",
+    "Du redest schon wie Papa. Das wird eine lange Woche."
+   ],
+   [
+    "B",
+    "Dann machen wir es doch so: drei Haufen. Links, was verschenkt wird, in der Mitte, was repariert wird, und rechts, was wirklich weg muss."
+   ],
+   [
+    "A",
+    "Gute Idee. Aber dein Haufen in der Mitte bekommt ein Datum: Was bis Weihnachten nicht repariert ist, fliegt raus."
+   ],
+   [
+    "B",
+    "Bis Ostern?"
+   ],
+   [
+    "A",
+    "Bis Weihnachten, Timo."
+   ],
+   [
+    "B",
+    "Na gut. Warte mal, was ist denn das hier? Dein altes Puppenhaus!"
+   ],
+   [
+    "A",
+    "Finger weg! Das bleibt natürlich."
+   ],
+   [
+    "B",
+    "Ach so! Weißt du was, Nora? Du bist halt auch Papas Tochter."
+   ]
+  ],
+  "gloss": {
+   "halt": "(das ist halt Papa) y bueno, papá es así: «halt» dice que no hay nada que hacerle",
+   "doch": "(die können doch weg, oder?) esas se pueden tirar, ¿no?: «doch» busca que el otro te dé la razón",
+   "haufen": "(der Haufen) montón, pila",
+   "sperrmüll": "(der Sperrmüll) muebles y cosas grandes que el camión se lleva de la vereda un día fijo",
+   "nähmaschine": "(die Nähmaschine) máquina de coser",
+   "karnevalskostüme": "(das Karnevalskostüm) disfraces de carnaval",
+   "genäht": "(nähen) cosidos",
+   "quadratmetern": "(der Quadratmeter) metros cuadrados",
+   "kiste": "(die Kiste) caja, cajón",
+   "kaum": "(kaum ist das Kabel im Müll) apenas el cable está en la basura",
+   "verschenkt": "(verschenken) regalado",
+   "fliegt": "(fliegt raus) vuela, se va a la basura",
+   "puppenhaus": "(das Puppenhaus) casa de muñecas",
+   "finger": "(Finger weg!) ¡no se toca!"
+  },
+  "questions": [
+   [
+    "Warum haben die Geschwister nur bis Donnerstag Zeit?",
+    [
+     "Dann ist das Haus schon verkauft",
+     "Dann kommt der Wagen für den Sperrmüll",
+     "Dann fährt Timo wieder nach Hause",
+     "Dann kommt der Vater aus dem Urlaub zurück"
+    ],
+    "Dann kommt der Wagen für den Sperrmüll"
+   ],
+   [
+    "Was will Nora mit der Frage nach den achtundzwanzig Quadratmetern sagen?",
+    [
+     "Sie möchte Timo beim Umzug helfen",
+     "Sie findet Timos Miete viel zu hoch",
+     "Bei Timo ist kein Platz für die Maschine",
+     "Die Maschine gehört eigentlich ihr und nicht Timo"
+    ],
+    "Bei Timo ist kein Platz für die Maschine"
+   ],
+   [
+    "Warum will Timo die Kabel behalten?",
+    [
+     "Er denkt, dass sie ihm sonst bald fehlen",
+     "Er weiß genau, zu welchen Geräten sie gehören",
+     "Er kann sie auf dem Flohmarkt verkaufen",
+     "Er hat es seinem Vater versprochen"
+    ],
+    "Er denkt, dass sie ihm sonst bald fehlen"
+   ],
+   [
+    "Was passiert mit den Sachen auf dem mittleren Haufen?",
+    [
+     "Sie bleiben für immer im Keller",
+     "Sie werden an Freunde verschenkt",
+     "Sie kommen am Donnerstag an die Straße",
+     "Sie müssen bis Weihnachten repariert sein"
+    ],
+    "Sie müssen bis Weihnachten repariert sein"
+   ],
+   [
+    "Warum nennt Timo seine Schwester am Ende «Papas Tochter»?",
+    [
+     "Sie sieht ihrem Vater sehr ähnlich",
+     "Sie räumt genauso gern auf wie früher ihr Vater",
+     "Auch sie will etwas Altes nicht hergeben",
+     "Sie möchte im Haus des Vaters wohnen"
+    ],
+    "Auch sie will etwas Altes nicht hergeben"
+   ]
+  ],
+  "vf": [
+   [
+    "Timo weiß genau, wofür die Kabel gebraucht werden.",
+    "falsch"
+   ],
+   [
+    "Mit der Nähmaschine wurden früher Kostüme gemacht.",
+    "richtig"
+   ],
+   [
+    "Der Vater ist in eine kleinere Wohnung gezogen.",
+    "steht nicht im Text"
+   ],
+   [
+    "Timo gibt bei den Stühlen am Ende nach.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Am Donnerstag wird der Sperrmüll abgeholt, und bis dahin muss das alles an der Straße stehen.",
+    "In deine Wohnung? Mit achtundzwanzig Quadratmetern?",
+    "Kaum ist so ein Kabel im Müll, brauchst du es.",
+    "Was bis Weihnachten nicht repariert ist, fliegt raus.",
+    "Dein altes Puppenhaus! […] Finger weg! Das bleibt natürlich."
+   ],
+   "vf": [
+    "Weißt du überhaupt, wofür die sind? […] Nein.",
+    "Damit wurden früher unsere Karnevalskostüme genäht.",
+    "",
+    "Okay, die Stühle kommen weg."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -161,5 +373,112 @@
   "t": "In deiner Stadt gibt es noch kein Repair-Café. Schreib einen Leserbrief an die Zeitung: Beschreib kurz die Idee aus der Reportage, sag, warum sie sinnvoll ist, nenn auch ein Problem und mach einen konkreten Vorschlag.",
   "es": "Carta al diario: contás la idea del texto, das una razón, reconocés un problema y proponés algo concreto. Usá la pasiva: *es wird repariert*.",
   "model": "Sehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Reportage über das Repair-Café in Leipzig gelesen. Dort werden einmal im Monat kaputte Geräte repariert, und zwar gemeinsam mit den Besuchern. Bezahlt wird nichts.\n\nIch finde diese Idee ausgezeichnet. Erstens wird weniger Müll produziert, zweitens sparen die Leute Geld. Außerdem lernt man etwas dabei: Wer einmal einen Toaster geöffnet hat, wirft den nächsten nicht so schnell weg. Zwar kann nicht alles gerettet werden, denn viele Geräte werden heute geklebt. Trotzdem ist jeder Versuch besser als die Mülltonne.\n\nDeshalb habe ich einen Vorschlag. Unsere Schule in der Lindenstraße steht am Samstag leer. Dort könnte man einmal im Monat ein paar Tische aufstellen. Freiwillige findet man sicher, zum Beispiel unter den Rentnern und Studenten. Was fehlt, ist nur jemand, der anfängt. Ich wäre dabei.\n\nMit freundlichen Grüßen\nLaura Benítez"
+ },
+ "breve": {
+  "title": "Der große Tauschtag",
+  "genre": "Radiowerbung",
+  "es": "La propaganda de radio de una feria de trueque: qué se puede llevar, a qué hora y cómo funciona.",
+  "speaker": "Sprecherin",
+  "voice": 1,
+  "text": [
+   "Zu schade für den Müll? Dann ab auf den Tauschtag! Am Samstag, dem 14. September, wird der Marktplatz wieder zum größten Kleiderschrank der Stadt.",
+   "So geht es: Von neun bis elf Uhr werden die Sachen abgegeben. Angenommen werden Kleidung, Bücher, Spielzeug und Geschirr, aber höchstens zwanzig Teile pro Person. Möbel und große Geräte werden leider nicht angenommen. Für jedes Teil bekommen Sie eine Karte, und ab elf wird getauscht: eine Karte, ein Teil.",
+   "Geld wird nicht gebraucht, nur am Kuchenstand. Um 15 Uhr wird auf der kleinen Bühne gezeigt, wie aus einer alten Jeans eine Tasche gemacht wird. Und was am Ende übrig bleibt? Das wird nicht weggeworfen, sondern von einem Sozialkaufhaus abgeholt.",
+   "Der Tauschtag am 14. September: Bringen Sie mit, was Sie nicht mehr brauchen. Und nehmen Sie mit, was Ihnen fehlt!"
+  ],
+  "tabella": [
+   [
+    "Datum des Tauschtags",
+    "14. September",
+    [
+     "14 September",
+     "14.9.",
+     "am 14. September",
+     "vierzehnter September",
+     "Samstag, 14. September"
+    ]
+   ],
+   [
+    "Uhrzeit, ab der getauscht wird",
+    "11",
+    [
+     "elf",
+     "11 Uhr",
+     "elf Uhr",
+     "ab 11 Uhr",
+     "ab elf"
+    ]
+   ],
+   [
+    "Höchstzahl der Teile pro Person",
+    "20",
+    [
+     "zwanzig",
+     "20 Teile",
+     "zwanzig Teile"
+    ]
+   ],
+   [
+    "Uhrzeit auf der kleinen Bühne",
+    "15",
+    [
+     "15 Uhr",
+     "um 15 Uhr",
+     "fünfzehn",
+     "drei Uhr",
+     "3 Uhr"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Alte Möbel darf man auch mitbringen.",
+    false
+   ],
+   [
+    "Für jedes Teil bekommt man eine Karte.",
+    true
+   ],
+   [
+    "Kuchen kostet Geld.",
+    true
+   ],
+   [
+    "Um neun Uhr wird schon getauscht.",
+    false
+   ],
+   [
+    "Der Tauschtag findet in einer Schule statt.",
+    false
+   ],
+   [
+    "Was übrig bleibt, wird abgeholt.",
+    true
+   ]
+  ],
+  "gloss": {
+   "tauschtag": "(der Tauschtag) día de trueque",
+   "zu schade": "(zu schade für den Müll) demasiado bueno para la basura, una lástima tirarlo",
+   "geschirr": "(das Geschirr) vajilla",
+   "höchstens": "como máximo",
+   "übrig": "(übrig bleiben) sobrar",
+   "sozialkaufhaus": "(das Sozialkaufhaus) tienda solidaria que vende barato cosas usadas"
+  },
+  "citas": {
+   "tabella": [
+    "Am Samstag, dem 14. September",
+    "ab elf wird getauscht",
+    "höchstens zwanzig Teile pro Person",
+    "Um 15 Uhr wird auf der kleinen Bühne gezeigt, wie aus einer alten Jeans eine Tasche gemacht wird."
+   ],
+   "info": [
+    "Möbel und große Geräte werden leider nicht angenommen.",
+    "Für jedes Teil bekommen Sie eine Karte",
+    "Geld wird nicht gebraucht, nur am Kuchenstand.",
+    "Von neun bis elf Uhr werden die Sachen abgegeben.",
+    "wird der Marktplatz wieder zum größten Kleiderschrank der Stadt",
+    "Das wird nicht weggeworfen, sondern von einem Sozialkaufhaus abgeholt."
+   ]
+  }
  }
 }

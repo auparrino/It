@@ -38,7 +38,11 @@ WEEK = {
         "blocks": [
             {
                 "h": "Πρώτον… Πάμε τώρα… Συνοψίζοντας: los carteles de una charla",
-                "r": "El que habla largo va dejando carteles. Para empezar, ***θα σας μιλήσω για***. Para contar, ***πρώτον***, ***δεύτερον***. Para pasar a otra cosa, ***πάμε τώρα σε***. Para cerrar, ***συνοψίζοντας***, resumiendo.",
+                "r": ("El que habla largo avisa por dónde va, y esos avisos te ubican. Empieza con ***θα σας "
+    "μιλήσω για***, les voy a hablar de. Cuenta los puntos con ***πρώτον***, primero, y "
+    "***δεύτερον***, segundo."),
+  "p": [("Para cambiar de tema dice ***πάμε τώρα σε***, pasemos ahora a. Cuando escuches "
+     "***συνοψίζοντας***, resumiendo, prestá atención: ahí repite lo importante, más corto.")],
                 "table": {"head": ["Para qué", "Griego", "Castellano"], "rows": [
                     ["anunciar", "Θα σας μιλήσω για τον εγκέφαλο.", "Les voy a hablar del cerebro."],
                     ["enumerar", "Πρώτον… Δεύτερον… Στη συνέχεια… Τέλος…", "Primero… Segundo… A continuación… Por último…"],
@@ -53,7 +57,8 @@ WEEK = {
                     ["*Συνοψίζοντας*: η πρόληψη είναι η καλύτερη θεραπεία.", "Resumiendo: la prevención es el mejor tratamiento."],
                     ["*Κλείνοντας*, θα ήθελα να σας ευχαριστήσω.", "Para cerrar, quisiera agradecerles."],
                 ],
-                "warn": "El último punto de una lista es ***τέλος***. ***Τελικά*** es «al final resultó que».",
+                "warn": ("***Τέλος***, al principio de la frase, es «por último» y anuncia el último punto de una "
+    "lista. ***Τελικά*** es «al final resultó que», y no sirve para enumerar."),
                 "q": [
                     q("En una lista, «por último, el estrés» es…", "Τέλος, το άγχος.", ["Τέλος, το άγχος.", "Τελικά, το άγχος.", "Τέλος πάντων, το άγχος."],
                       why="*Τέλος*, al principio, cierra una lista. *Τελικά* es «al final resultó que»."),
@@ -65,7 +70,10 @@ WEEK = {
             },
             {
                 "h": "Δηλαδή, με άλλα λόγια: cuando lo dicen dos veces",
-                "r": "Cuando algo es difícil, lo dicen de nuevo más fácil, y te avisan: ***δηλαδή***, o sea; ***με άλλα λόγια***, en otras palabras; ***εννοώ***, quiero decir; ***για παράδειγμα***, por ejemplo. Si te perdiste, esperá esa segunda vez.",
+                "r": ("Cuando algo es difícil, el que habla lo dice de nuevo más fácil, y te avisa. "
+    "***Δηλαδή*** es «o sea» y ***με άλλα λόγια***, «en otras palabras». ***Εννοώ*** es "
+    "«quiero decir» y ***για παράδειγμα***, «por ejemplo»."),
+  "p": ["Si te perdiste la primera vez, no trates de recordarla. Esperá uno de esos avisos y agarrá la segunda."],
                 "table": {"head": ["Griego", "Castellano", "Qué anuncia"], "rows": [
                     ["δηλαδή", "es decir, o sea", "lo mismo, más claro"],
                     ["με άλλα λόγια", "en otras palabras", "lo mismo, dicho de otro modo"],
@@ -81,7 +89,8 @@ WEEK = {
                     ["— Τι *εννοείτε* με αυτό; — *Εννοώ* ότι χρειαζόμαστε περισσότερα δεδομένα.", "— ¿Qué quiere decir con eso? — Quiero decir que necesitamos más datos."],
                     ["*Όπως είπα και πριν*, η πρόληψη είναι το πιο σημαντικό.", "Como dije antes, la prevención es lo más importante."],
                 ],
-                "warn": "«¿Qué quiere decir?» son dos. A una persona, *τι **εννοείτε**;* De una palabra, *τι **σημαίνει**;*",
+                "warn": ("«¿Qué quiere decir?» se pregunta de dos maneras. A una persona le preguntás *τι "
+    "**εννοείτε**;* Por una palabra preguntás *τι **σημαίνει**;*"),
                 "q": [
                     q("«¿Qué significa la palabra *σύμπτωμα*?» es…", "Τι σημαίνει η λέξη «σύμπτωμα»;", ["Τι σημαίνει η λέξη «σύμπτωμα»;", "Τι εννοεί η λέξη «σύμπτωμα»;", "Τι καταλαβαίνει η λέξη «σύμπτωμα»;"],
                       why="Las palabras *σημαίνουν*; las personas *εννοούν*, quieren decir."),
@@ -119,7 +128,10 @@ WEEK = {
             },
             {
                 "h": "Ε…, λοιπόν, κοιτάξτε: las muletillas y la lengua que se come sílabas",
-                "r": "Al hablar todos rellenan: ***ε…***, eh; ***λοιπόν***, bueno; ***κοιτάξτε***, mire; ***βασικά***, básicamente. No dicen nada, así que dejalas pasar y prestá atención a lo que sigue.",
+                "r": ("Al hablar, todos rellenan mientras piensan. ***Ε…*** es «eh», ***λοιπόν*** es «bueno», "
+    "***κοιτάξτε*** es «mire» y ***βασικά***, «básicamente». No dicen nada: dejalas pasar y "
+    "prestá atención a lo que sigue."),
+  "p": ["También se comen letras, como viste en la semana 38: *θα 'ρθει* es *θα έρθει*, va a venir."],
                 "table": {"head": ["Muletilla", "Para qué", "Castellano"], "rows": [
                     ["ε…", "pensar", "eh…"],
                     ["λοιπόν", "abrir, retomar", "bueno, entonces"],
@@ -135,7 +147,8 @@ WEEK = {
                     ["*Μου 'πε* ότι *θα 'ρθει* αύριο.", "Me dijo que viene mañana."],
                     ["*Το 'χω* ακούσει, αλλά δεν ξέρω *πού 'ναι*.", "Lo escuché nombrar, pero no sé dónde queda."],
                 ],
-                "warn": "Al escribir, ninguna.",
+                "warn": ("Son para hablar. Al escribir no va ninguna. En un texto formal, «por lo tanto» es "
+    "*επομένως*, y no *λοιπόν*."),
                 "q": [
                     q("¿Cuál de estas palabras no trae información y podés dejar fuera de tus notas?", "βασικά", ["βασικά", "εμβόλιο", "δύο χρόνια"],
                       why="*βασικά* es una muletilla, «básicamente»; las otras dos son datos."),
@@ -147,7 +160,11 @@ WEEK = {
             },
             {
                 "h": "Η διάγνωση, ο ασθενής: la ciencia habla griego, con trampas",
-                "r": "En las notas de salud el castellano te ayuda: *η διάγνωση*, el diagnóstico; *το σύμπτωμα*, el síntoma; *η θεραπεία*, la terapia. Otras hay que aprenderlas: *ο ασθενής*, el paciente; *η εγχείρηση*, la operación.",
+                "r": ("Muchas palabras de la salud ya las conocés. *Η διάγνωση* es el diagnóstico, *το "
+    "σύμπτωμα*, el síntoma, y *η θεραπεία*, la terapia. Otras se aprenden de cero: *ο "
+    "ασθενής* es el paciente y *η εγχείρηση*, la operación."),
+  "p": [("*Το άτομο* es el átomo y también una persona: quiere decir «lo que no se divide». "
+     "*Τριάντα ευρώ **το άτομο*** es «treinta euros por persona».")],
                 "table": {"head": ["Griego", "Formas", "Castellano"], "rows": [
                     ["η μέθοδος", "της μεθόδου, οι μέθοδοι", "el método (¡femenino!)"],
                     ["ο ασθενής", "του ασθενούς, οι ασθενείς", "el paciente"],
@@ -164,7 +181,9 @@ WEEK = {
                     ["Το δείπνο κοστίζει τριάντα ευρώ *το άτομο*.", "La cena cuesta treinta euros por persona."],
                     ["Ο παππούς μου έπαθε *εγκεφαλικό* πέρσι.", "Mi abuelo tuvo un ACV el año pasado."],
                 ],
-                "warn": "Los géneros engañan: ***η** διάγνωση*, ***η** μέθοδος*. Y «los pacientes» es *οι ασθεν**είς***.",
+                "warn": ("La palabra se parece, pero el género engaña. «El diagnóstico» y «el método» son "
+    "femeninos: ***η** διάγνωση*, ***η** μέθοδος*. Y «los pacientes» termina en *-είς*: *οι "
+    "ασθεν**είς***."),
                 "q": [
                     q("«Un método nuevo» es…", "μια καινούργια μέθοδος", ["μια καινούργια μέθοδος", "ένας καινούργιος μέθοδος", "ένα καινούργιο μέθοδο"],
                       why="*μέθοδος* es femenina aunque termine en *-ος*: *μια καινούργια*."),

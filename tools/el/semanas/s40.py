@@ -116,7 +116,12 @@ WEEK = {
             },
             {
                 "h": "Λόγω, μέσω, βάσει, προς",
-                "r": "Tres más con la forma de «del»: ***λόγω** της απεργίας*, debido a la huelga; ***μέσω** του υπουργείου*, por medio del ministerio; ***βάσει** του νόμου*, según la ley. *Προς*, hacia, lleva la de *τον*.",
+                "r": ("Tres palabras más llevan detrás la forma de «del», como *υπέρ*. ***Λόγω** της απεργίας* "
+    "es «debido a la huelga». ***Μέσω** του υπουργείου* es «por medio del ministerio». "
+    "***Βάσει** του νόμου* es «según la ley»."),
+  "p": ["*Μέσω* sirve también para un viaje: ***μέσω** Αθήνας* es «vía Atenas».",
+    ("*Προς*, hacia, es distinta. Lleva la forma de *τον* y *την*: *περπατάμε **προς τη** "
+     "θάλασσα*, caminamos hacia el mar.")],
                 "table": {"head": ["Preposición", "Caso", "Castellano", "Ejemplo", "De todos los días"], "rows": [
                     ["λόγω", "genitivo", "debido a", "λόγω της απεργίας", "εξαιτίας, γιατί…"],
                     ["μέσω", "genitivo", "por medio de, vía", "μέσω Αθήνας", "από"],
@@ -130,7 +135,7 @@ WEEK = {
                     ["*Βάσει του* νόμου, το κατάστημα πρέπει να κλείνει στις εννέα.", "Según la ley, el local tiene que cerrar a las nueve."],
                     ["Περπατούσαμε αργά *προς τη* θάλασσα.", "Caminábamos despacio hacia el mar."],
                 ],
-                "warn": "*Λόγω* es «debido a». *Ο λόγος*, con *ο*, es la razón o el discurso.",
+                "warn": "*Λόγω*, con *ω*, es «debido a». *Ο λόγος*, con su artículo, es la razón o el discurso.",
                 "q": [
                     q("«Vía Atenas» es…", "μέσω Αθήνας", ["μέσω Αθήνας", "λόγω Αθήνας", "προς Αθήνας"],
                       why="*μέσω* es «a través de», y pide genitivo: *Αθήνας*."),
@@ -168,7 +173,12 @@ WEEK = {
             },
             {
                 "h": "Ο ισχύων νόμος: el participio activo",
-                "r": "Es nuestro «-nte» de «vigente» o «interesante»: *ο ισχύ**ων** νόμος*, la ley vigente; *μια ενδιαφέρ**ουσα** ιδέα*, una idea interesante; *το παρ**όν** έγγραφο*, el presente documento.",
+                "r": ("«La ley que rige» es «la ley vige**nte**». Ese final nuestro cambia en griego con la "
+    "palabra que acompaña. Con *ο* es *-ων*: *ο ισχύ**ων** νόμος*, la ley vigente. Con *η* "
+    "es *-ουσα*: *μια ενδιαφέρ**ουσα** ιδέα*, una idea interesante."),
+  "p": [("Con *το* es *-ον*, a veces con la fuerza ahí: *ένα ενδιαφέρ**ον** βιβλίο*, un libro "
+     "interesante; *το παρ**όν** έγγραφο*, el presente documento."),
+    "Solos, *το παρόν* es el presente y *το παρελθόν*, el pasado. «Del pasado» es *του παρελθ**όντος***."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Nominativo", "ο υπάρχων", "η υπάρχουσα", "το υπάρχον"],
                     ["Genitivo", "του υπάρχοντος", "της υπάρχουσας", "του υπάρχοντος"],
@@ -183,7 +193,8 @@ WEEK = {
                     ["Διάβασα ένα πολύ *ενδιαφέρον* βιβλίο.", "Leí un libro muy interesante."],
                     ["Οι ιστορικοί γράφουν για τα λάθη του *παρελθόντος*.", "Los historiadores escriben sobre los errores del pasado."],
                 ],
-                "warn": "No los armes con cualquier verbo. Aprendé los que veas, y al hablar decí *ο νόμος **που ισχύει***.",
+                "warn": ("No los armes vos con cualquier verbo. Aprendé los que veas escritos. Al hablar se dice "
+    "con *που*: *ο νόμος **που ισχύει***, la ley que rige."),
                 "q": [
                     q("«Una idea interesante» es…", "μια ενδιαφέρουσα ιδέα", ["μια ενδιαφέρουσα ιδέα", "μια ενδιαφέρον ιδέα", "μια ενδιαφέρων ιδέα"],
                       why="*Ιδέα* es femenina: *ενδιαφέρουσα*. *Ενδιαφέρων* es de un hombre, y *ενδιαφέρον*, neutro."),

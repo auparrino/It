@@ -91,8 +91,11 @@ WEEK = {
             },
             {
                 "h": "Los verbos de dar: έδωσα, έστειλα, έφερα, έδειξα",
-                "r": "Cuatro verbos para aprender de memoria: *δίνω*, ***έδωσα***, di; *στέλνω*, ***έστειλα***, mandé; *φέρνω*, ***έφερα***, traje; *δείχνω*, ***έδειξα***, mostré.",
-                "p": ["La *έ-* del principio se cae con «nosotros» y «ustedes»: *δώσαμε*. También con *θα* y *να*: *θα **δώσω***, *να **στείλω***."],
+                "r": ("Hay cuatro pasados para aprender de memoria. *Δίνω* da ***έδωσα***, di. *Στέλνω* da "
+    "***έστειλα***, mandé. *Φέρνω* da ***έφερα***, traje. *Δείχνω* da ***έδειξα***, mostré."),
+                "p": [("La *έ-* del principio se cae con «nosotros» y con «ustedes»: *δώσαμε*, dimos. También "
+     "se cae con *θα* y con *να*: *θα **δώσω***, voy a dar, y *θέλω να **στείλω***, quiero "
+     "mandar.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["δίνω", "έδωσα", "δώσαμε", "να δώσω", "dar"],
                     ["στέλνω", "έστειλα", "στείλαμε", "να στείλω", "mandar"],
@@ -109,7 +112,7 @@ WEEK = {
                     ["Θα σας *δείξω* το σπίτι.", "Les voy a mostrar la casa."],
                     ["Της *δάνεισα* το αυτοκίνητό μου και δεν το *επέστρεψε* ακόμα.", "Le presté mi auto y todavía no lo devolvió."],
                 ],
-                "warn": "*Επιστρέφω*, devolver, la lleva en el medio: *επ**έ**στρεψα*.",
+                "warn": "En *επιστρέφω*, devolver, esa *έ* aparece en el medio y no al principio: *επ**έ**στρεψα*, devolví.",
                 "more": ["*φέρνω* es traer y también llevar a donde está el otro: *Τι να φέρω στο πάρτι;* es «¿qué llevo a la fiesta?»."],
                 "q": [
                     q("¿Cuál es el aoristo de *δίνω* (yo)?", "έδωσα", ["έδωσα", "έδωσε", "δώσω"],

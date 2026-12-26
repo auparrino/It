@@ -124,6 +124,204 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Ein Jahr nach dem Abi",
+  "genre": "Gespräch an der Haltestelle",
+  "es": "Lena y Malte terminaron juntos el secundario. Un año después se cruzan a las seis y media de la mañana en la parada: ella va a la biblioteca de la facultad; él, a trabajar a un techo.",
+  "speakers": [
+   "Lena",
+   "Malte"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Malte? Das gibt's doch nicht! Was machst du denn um halb sieben an der Haltestelle?"
+   ],
+   [
+    "B",
+    "Na, zur Arbeit fahren! Und du? Kommst du von einer Party, oder kannst du nicht schlafen?"
+   ],
+   [
+    "A",
+    "Weder noch. Ich hole mir einen Platz in der Bibliothek. Um acht ist da schon alles voll. Am Freitag habe ich Prüfung, Strafrecht."
+   ],
+   [
+    "B",
+    "Stimmt, du studierst ja Jura. Und, wie ist es so?"
+   ],
+   [
+    "A",
+    "Na ja. Sowohl spannend als auch furchtbar. Aber sag mal, du warst doch der mit der Eins in Mathe. Ich dachte, du bist auch an der Uni."
+   ],
+   [
+    "B",
+    "War ich ja, ein Semester Informatik. Dann habe ich abgebrochen. Jetzt lerne ich Dachdecker."
+   ],
+   [
+    "A",
+    "Echt? Und was haben deine Eltern gesagt?"
+   ],
+   [
+    "B",
+    "Meine Mutter war froh. Und mein Vater hat zwar nichts gesagt, aber er hat drei Tage lang sehr laut nichts gesagt."
+   ],
+   [
+    "A",
+    "Oje! Und ist das nicht hart, so im Winter?"
+   ],
+   [
+    "B",
+    "Klar. Im Januar spürst du da oben weder Finger noch Füße. Aber um vier habe ich Feierabend, und ich verdiene schon Geld. Nicht viel, aber halt jeden Monat."
+   ],
+   [
+    "A",
+    "Ich kellnere am Wochenende, und Ende des Monats gibt es bei mir nur noch Nudeln."
+   ],
+   [
+    "B",
+    "Siehst du! Und je höher das Dach, desto schöner die Aussicht."
+   ],
+   [
+    "A",
+    "Und du vermisst die Uni gar nicht?"
+   ],
+   [
+    "B",
+    "Doch, manchmal schon. Nicht die Vorlesungen, eher die Leute. In der Firma bin ich mit Abstand der Jüngste. In der Pause wird entweder über Fußball geredet oder gar nicht."
+   ],
+   [
+    "A",
+    "Weißt du, was mich stört? In meiner Familie fragen immer alle, was ich später mal verdiene. Keiner fragt, ob es mir Spaß macht."
+   ],
+   [
+    "B",
+    "Und? Macht es dir Spaß?"
+   ],
+   [
+    "A",
+    "Hm. Frag mich das mal am Samstag."
+   ],
+   [
+    "B",
+    "Weißt du was? Wir decken gerade das Dach vom alten Theater, gleich neben deiner Uni. Komm doch in der Mittagspause vorbei, ich winke dir von oben."
+   ],
+   [
+    "A",
+    "Abgemacht! Und wenn ich durchfalle, fängst du mich auf?"
+   ],
+   [
+    "B",
+    "Ach was, du fällst nicht durch. Und wenn doch: Wir suchen noch Lehrlinge!"
+   ]
+  ],
+  "gloss": {
+   "gibt's": "(das gibt's doch nicht!) ¡no lo puedo creer!",
+   "strafrecht": "(das Strafrecht) derecho penal",
+   "dachdecker": "(der Dachdecker) techista, el que hace techos",
+   "oje": "uy",
+   "spürst": "(spüren) sentís",
+   "feierabend": "(der Feierabend) la hora de salir del trabajo",
+   "halt": "(aber halt jeden Monat) pero eso sí, todos los meses",
+   "kellnere": "(kellnern) trabajo de moza",
+   "aussicht": "(die Aussicht) vista",
+   "doch": "(vermisst du die Uni nicht? — Doch) sí, la extraño: contesta que sí a una pregunta con «no»",
+   "abstand": "(mit Abstand) por lejos",
+   "decken": "(ein Dach decken) techar, poner las tejas",
+   "winke": "(winken) saludo con la mano",
+   "abgemacht": "¡trato hecho!",
+   "fängst": "(auffangen) me atajás",
+   "lehrlinge": "(der Lehrling) aprendices"
+  },
+  "questions": [
+   [
+    "Warum ist Lena so früh unterwegs?",
+    [
+     "Ihre Prüfung beginnt um acht Uhr",
+     "Später findet sie dort keinen Platz mehr",
+     "Sie kommt gerade von der Arbeit im Restaurant",
+     "Sie will Malte an der Haltestelle treffen"
+    ],
+    "Später findet sie dort keinen Platz mehr"
+   ],
+   [
+    "Wie reagierte Maltes Vater, als sein Sohn das Studium abbrach?",
+    [
+     "Er war froh und zeigte es auch",
+     "Er schimpfte drei Tage lang laut",
+     "Er suchte ihm schnell eine neue Uni",
+     "Er sprach nicht, aber man merkte den Ärger"
+    ],
+    "Er sprach nicht, aber man merkte den Ärger"
+   ],
+   [
+    "Was fehlt Malte in seiner neuen Arbeit?",
+    [
+     "Leute in seinem Alter",
+     "Ein fester Lohn jeden Monat",
+     "Ein früher Feierabend",
+     "Eine schöne Aussicht"
+    ],
+    "Leute in seinem Alter"
+   ],
+   [
+    "Was stört Lena an ihrer Familie?",
+    [
+     "Niemand glaubt, dass sie die Prüfung schafft",
+     "Alle wollen, dass sie mehr arbeitet",
+     "Es geht immer nur um das Geld von morgen",
+     "Keiner fragt, wann sie fertig wird"
+    ],
+    "Es geht immer nur um das Geld von morgen"
+   ],
+   [
+    "Was antwortet Lena auf die Frage, ob ihr das Studium Spaß macht?",
+    [
+     "Sie sagt sofort und deutlich Ja",
+     "Sie will erst die Prüfung hinter sich haben",
+     "Sie möchte das Studium lieber heute noch abbrechen",
+     "Sie findet die Frage nicht wichtig"
+    ],
+    "Sie will erst die Prüfung hinter sich haben"
+   ]
+  ],
+  "vf": [
+   [
+    "Malte hat nach dem Abitur zuerst studiert.",
+    "richtig"
+   ],
+   [
+    "Malte bekommt während der Ausbildung noch kein Geld.",
+    "falsch"
+   ],
+   [
+    "Malte arbeitet gerade in der Nähe von Lenas Uni.",
+    "richtig"
+   ],
+   [
+    "Lena möchte später Richterin werden.",
+    "steht nicht im Text"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Um acht ist da schon alles voll.",
+    "er hat drei Tage lang sehr laut nichts gesagt",
+    "In der Firma bin ich mit Abstand der Jüngste.",
+    "In meiner Familie fragen immer alle, was ich später mal verdiene.",
+    "Am Freitag habe ich Prüfung, Strafrecht. […] Frag mich das mal am Samstag."
+   ],
+   "vf": [
+    "War ich ja, ein Semester Informatik. Dann habe ich abgebrochen.",
+    "ich verdiene schon Geld. Nicht viel, aber halt jeden Monat.",
+    "Wir decken gerade das Dach vom alten Theater, gleich neben deiner Uni.",
+    ""
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -166,5 +364,117 @@
   "t": "Im Forum einer Zeitung wird über den Kommentar «Meister oder Master?» diskutiert. Schreib einen Beitrag: Fass die These des Autors in einem Satz zusammen, sag, ob du zustimmst, vergleiche mit deinem Land und gib jungen Leuten einen Rat.",
   "es": "Aporte a un foro: la tesis del autor en una oración, tu posición, la comparación con tu país y un consejo. Usá dos conectores de dos partes.",
   "model": "Hallo zusammen,\n\nder Autor des Kommentars meint, dass eine Lehre genauso viel wert ist wie ein Studium, dass wir das aber nicht wirklich glauben. Ich stimme ihm zu, allerdings nicht in allen Punkten.\n\nBei uns in Argentinien ist es noch extremer. Dort studiert, wer kann, und wer nicht studiert, muss es ständig erklären. Mein Cousin ist Elektriker. Er hat sowohl mehr Arbeit als auch mehr Geld als ich, aber meine Oma fragt ihn jedes Jahr, wann er «etwas Richtiges» lernt. Der Blick ist also auch bei uns das Problem, nicht der Beruf.\n\nEinerseits verstehe ich die Eltern: Sie wollen Sicherheit für ihre Kinder. Andererseits gibt es diese Sicherheit nirgends mehr, weder an der Universität noch im Betrieb.\n\nMein Rat ist deshalb einfach: Ihr solltet zuerst ein Praktikum machen, am besten zwei, und dann entscheiden. Man merkt schnell, ob man lieber mit den Händen oder mit Büchern arbeitet.\n\nViele Grüße\nNico"
+ },
+ "breve": {
+  "title": "Nachricht von der Tischlerei",
+  "genre": "Nachricht auf der Mailbox",
+  "es": "Un mensaje de voz: la dueña de una carpintería llama a un chico que se postuló para aprender el oficio.",
+  "speaker": "Sabine Brandner",
+  "voice": 1,
+  "text": [
+   "Guten Tag, Herr Kessler, hier ist Sabine Brandner von der Tischlerei Brandner. Sie haben sich bei uns für eine Ausbildung beworben, und uns haben sowohl Ihr Zeugnis als auch die Fotos von Ihrem Tisch gut gefallen.",
+   "Bevor wir uns entscheiden, möchten wir Sie aber kennenlernen. Können Sie nächste Woche drei Tage bei uns mitarbeiten, von Dienstag bis Donnerstag? Wir fangen um sieben Uhr an, und um Viertel nach vier ist Schluss. Das Mittagessen bezahlen wir.",
+   "Mitbringen müssen Sie weder Werkzeug noch Handschuhe, das bekommen Sie alles von uns. Wichtig sind nur feste Schuhe und, na ja, gute Laune. Sie finden uns in der Gartenstraße 18, im Hof hinter der Bäckerei.",
+   "Rufen Sie mich doch bitte bis Freitag zurück, entweder im Büro oder auf dem Handy. Die Nummern stehen in unserem Brief, meine Durchwahl im Büro ist die 24. Vielen Dank und auf Wiederhören!"
+  ],
+  "tabella": [
+   [
+    "Beginn der Arbeit (Uhrzeit)",
+    "7",
+    [
+     "sieben",
+     "7 Uhr",
+     "sieben Uhr",
+     "um 7 Uhr",
+     "um sieben"
+    ]
+   ],
+   [
+    "Ende der Arbeit (Uhrzeit)",
+    "16.15",
+    [
+     "16:15",
+     "16.15 Uhr",
+     "16 Uhr 15",
+     "Viertel nach vier",
+     "4.15",
+     "um Viertel nach vier"
+    ]
+   ],
+   [
+    "Hausnummer in der Gartenstraße",
+    "18",
+    [
+     "achtzehn",
+     "Nummer 18"
+    ]
+   ],
+   [
+    "Tag, bis zu dem Herr Kessler zurückrufen soll",
+    "Freitag",
+    [
+     "bis Freitag",
+     "am Freitag"
+    ]
+   ],
+   [
+    "Durchwahl im Büro",
+    "24",
+    [
+     "vierundzwanzig",
+     "die 24"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Herr Kessler hat Fotos von einem Tisch geschickt.",
+    true
+   ],
+   [
+    "Er hat den Ausbildungsplatz schon sicher.",
+    false
+   ],
+   [
+    "Er soll sein eigenes Werkzeug mitbringen.",
+    false
+   ],
+   [
+    "Das Mittagessen kostet ihn nichts.",
+    true
+   ],
+   [
+    "Er soll eine ganze Woche mitarbeiten.",
+    false
+   ],
+   [
+    "Er braucht feste Schuhe.",
+    true
+   ]
+  ],
+  "gloss": {
+   "tischlerei": "(die Tischlerei) carpintería",
+   "werkzeug": "(das Werkzeug) herramientas",
+   "handschuhe": "(der Handschuh) guantes",
+   "laune": "(die Laune) humor, ánimo",
+   "durchwahl": "(die Durchwahl) número de interno"
+  },
+  "citas": {
+   "tabella": [
+    "Wir fangen um sieben Uhr an",
+    "um Viertel nach vier ist Schluss",
+    "Sie finden uns in der Gartenstraße 18",
+    "Rufen Sie mich doch bitte bis Freitag zurück",
+    "meine Durchwahl im Büro ist die 24"
+   ],
+   "info": [
+    "die Fotos von Ihrem Tisch",
+    "Bevor wir uns entscheiden, möchten wir Sie aber kennenlernen.",
+    "Mitbringen müssen Sie weder Werkzeug noch Handschuhe",
+    "Das Mittagessen bezahlen wir.",
+    "von Dienstag bis Donnerstag",
+    "Wichtig sind nur feste Schuhe"
+   ]
+  }
  }
 }

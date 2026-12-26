@@ -135,7 +135,13 @@ WEEK = {
             },
             {
                 "h": "Ο συγγενής y los femeninos en -ος",
-                "r": "*Ο συγγενής*, el pariente, hace *οι συγγεν**είς***. Y hay femeninos en *-ος*: ***η** είσοδος*, la entrada; ***η** έξοδος*, la salida; ***η** μέθοδος*, el método; ***η** ψήφος*, el voto.",
+                "r": ("Algunas palabras en *-ος* van con *η*, porque son femeninas. ***Η** είσοδος* es la "
+    "entrada y ***η** έξοδος*, la salida. También ***η** μέθοδος*, el método, y ***η** "
+    "ψήφος*, el voto, que para nosotros son masculinas."),
+  "p": [("El final cambia como el de *ο δρόμος*. Solo el artículo es femenino: *δεν βρίσκω "
+     "**την** είσοδ**ο***, no encuentro la entrada."),
+    ("*Ο συγγενής*, el pariente, es de otro grupo. En plural termina en *-είς*: *οι "
+     "συγγεν**είς***, los parientes.")],
                 "table": {"head": ["Caso", "ο συγγενής", "η είσοδος"], "rows": [
                     ["Nominativo singular", "ο συγγενής", "η είσοδος"],
                     ["Acusativo singular", "τον συγγενή", "την είσοδο"],
@@ -151,7 +157,8 @@ WEEK = {
                     ["Δεν βρίσκω την *έξοδο*.", "No encuentro la salida."],
                     ["Αυτή η *μέθοδος* είναι πολύ καλή για τα ελληνικά.", "Este método es muy bueno para el griego."],
                 ],
-                "warn": "Los finales son los de *ο δρόμος*, pero el artículo es femenino: ***την** είσοδ**ο***.",
+                "warn": ("El *-ος* te empuja a poner *ο*. Acá el final no sirve para saber el género. Aprendé la "
+    "palabra junto con su *η*."),
                 "q": [
                     q("«La salida» es…", "η έξοδος", ["η έξοδος", "ο έξοδος", "το έξοδο"],
                       why="*Έξοδος*, como *οδός*, es femenina aunque acabe en *-ος*. Se ve en el artículo."),
@@ -191,7 +198,11 @@ WEEK = {
             },
             {
                 "h": "Βαθύς, βαθιά, βαθύ: adjetivos en -ύς",
-                "r": "Un grupo chico y muy usado: *βαθύς*, profundo; *βαρύς*, pesado; *μακρύς*, largo; *ελαφρύς*, liviano. La *-ύ* está solo en *ο βαθ**ύς*** y *το βαθ**ύ***. En lo demás hay una *-ι-*: *η βαθ**ιά***, *οι βαθ**ιοί***.",
+                "r": ("Algunos adjetivos muy usados terminan en *-ύς*. *Βαθύς* es profundo y *βαρύς*, pesado. "
+    "*Μακρύς* es largo y *ελαφρύς*, liviano. Con una palabra de *η* terminan en *-ιά*: *η "
+    "θάλασσα είναι βαθ**ιά***, el mar es profundo."),
+  "p": [("La *ύ* está cuando hablás de una sola cosa con *ο*, *τον* o *το*: *ο βαθ**ύς***, *τον "
+     "βαθ**ύ***, *το βαθ**ύ***. En lo demás hay una *ι*: *οι βαθ**ιοί***, *οι βαθ**ιές***.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Nominativo singular", "βαθύς", "βαθιά", "βαθύ"],
                     ["Acusativo singular", "βαθύ", "βαθιά", "βαθύ"],
@@ -207,7 +218,8 @@ WEEK = {
                     ["Οι δρόμοι της πόλης είναι *πλατιοί*.", "Las calles de la ciudad son anchas."],
                     ["Το βράδυ τρώω κάτι *ελαφρύ*.", "A la noche como algo liviano."],
                 ],
-                "warn": "*Μακριά* es «larga» y también «lejos». Lo aclara la frase.",
+                "warn": ("*Μακριά* es «larga» y también «lejos». Lo aclara la frase. Si describe una cosa, es "
+    "«larga». Si dice dónde está algo, es «lejos»."),
                 "more": ["*ταχύς* (veloz) es culto y tiene otro femenino: *ο ταχύς, η ταχεία, το ταχύ*. Está adentro de *το ταχυδρομείο* (el correo): *ταχύ* + *δρόμος*, el camino rápido."],
                 "q": [
                     q("«El mar profundo» es…", "η βαθιά θάλασσα", ["η βαθιά θάλασσα", "η βαθύ θάλασσα", "η βαθύς θάλασσα"],

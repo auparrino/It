@@ -158,7 +158,8 @@ WEEK = {
             },
             {
                 "h": "¿A qué hora? – στις",
-                "r": "«A las cinco» es *στις πέντε*, y «a la una», *στη μία*. Para preguntar, *τι ώρα;*, ¿a qué hora?, o *πότε;*, ¿cuándo?",
+                "r": ("«A las cinco» es *στις πέντε* y «a la una» es *στη μία*. Para preguntarlo, *τι ώρα;* es "
+    "«¿a qué hora?» y *πότε;* es «¿cuándo?»."),
                 "ex": [
                     ["Τι ώρα πάμε στο λιμάνι; – *Στις επτά*.", "¿A qué hora vamos al puerto? – A las siete."],
                     ["Το μάθημα είναι *στις έξι και μισή*.", "La clase es a las seis y media."],
@@ -166,8 +167,10 @@ WEEK = {
                     ["Πότε έχεις μάθημα; – *Στις δέκα παρά τέταρτο*.", "¿Cuándo tenés clase? – A las diez menos cuarto."],
                     ["Έχω *ραντεβού* στις τρεις.", "Tengo una cita a las tres."],
                 ],
-                "warn": "*Είναι πέντε* es «son las cinco», y *στις πέντε*, «a las cinco». La primera dice la hora; la segunda, cuándo pasa algo.",
-                "tip": "*στις* es de la familia de *στον, στην, στο*: es *σε* + el artículo femenino en plural (las horas son varias; la una, una sola). El plural llega en la semana 8 y ese artículo, *τις*, en la 9; por ahora, aprendelo pegado a la hora.",
+                "warn": "*Είναι πέντε* es «son las cinco» y dice qué hora es. *Στις πέντε* es «a las cinco» y dice cuándo pasa algo.",
+                "tip": ("*Στις* es otro *σε* pegado a un artículo, como *στην* y *στο*, pero para varias cosas. "
+    "Las cinco son varias horas y la una es una sola, por eso va con *στη*. Por ahora "
+    "aprendé *στις* pegado a la hora."),
                 "more": [
                     "*το ραντεβού* es la cita o el turno: con un amigo, con el médico, en el banco. Es neutro y no cambia nunca: *Έχω ραντεβού στις πέντε*.",
                     "Para reconocer: «como a las cinco» es *κατά τις πέντε* y «hasta las cinco», *μέχρι τις πέντε*.",

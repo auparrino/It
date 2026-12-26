@@ -196,8 +196,10 @@ WEEK = {
             },
             {
                 "h": "Θα γράφω ή θα γράψω;: una vez o seguido",
-                "r": "Detrás de *θα* y *να* elegís. Una vez, *αύριο θα σου **γράψω***. Seguido, *θα σου **γράφω** κάθε μέρα*.",
-                "p": ["Con «cuando llegue» no va *θα*: ***όταν φτάσω**, θα σου τηλεφωνήσω*."],
+                "r": ("Detrás de *θα* y de *να* elegís según cuántas veces. Una vez es *αύριο θα σου "
+    "**γράψω***, mañana te escribo. Seguido es *θα σου **γράφω** κάθε μέρα*, te voy a "
+    "escribir todos los días."),
+                "p": ["Con «cuando llegue» no va *θα*: ***όταν φτάσω**, θα σου τηλεφωνήσω*, cuando llegue, te llamo."],
                 "table": {"head": ["", "Una vez", "Seguido, todos los días"], "rows": [
                     ["γράφω", "θα γράψω", "θα γράφω"],
                     ["τρώω", "θα φάω", "θα τρώω"],
@@ -212,7 +214,8 @@ WEEK = {
                     ["*Μόλις δεις* τη θέα, θα καταλάβεις.", "Apenas veas la vista, vas a entender."],
                     ["Πρέπει *να γυμνάζομαι* τακτικά.", "Tengo que hacer ejercicio regularmente."],
                 ],
-                "tip": "Probá con «todos los días». Si entra, la de seguido. Si entra «mañana a las ocho», la de una vez.",
+                "tip": ("Probá agregar «todos los días». Si entra, va *γράφω*, la forma de seguido. Si lo que "
+    "entra es «mañana a las ocho», va *γράψω*, la de una vez."),
                 "q": [
                     q("«Te voy a escribir todos los días» es *κάθε μέρα…*", "θα σου γράφω", ["θα σου γράφω", "θα σου γράψω", "σου έγραψα"],
                       why="Todos los días pide *γράφω*, con φ. *Θα γράψω* sería una sola vez."),

@@ -90,7 +90,9 @@ WEEK = {
             },
             {
                 "h": "Θα είμαι, θα έχω y cómo se niega",
-                "r": "*Είμαι* y *έχω* no cambian: *θα είμαι στο σπίτι*, voy a estar en casa; *θα έχω χρόνο*, voy a tener tiempo. Con *κάνω*, *ξέρω* y *περιμένω* pasa lo mismo.",
+                "r": ("*Είμαι* y *έχω* no cambian de forma detrás de *θα*. *Θα είμαι στο σπίτι* es «voy a "
+    "estar en casa» y *θα έχω χρόνο* es «voy a tener tiempo». Con *κάνω*, *ξέρω* y "
+    "*περιμένω* pasa lo mismo."),
                 "p": ["Para decir que no, *δεν* va adelante de todo: ***δεν θα** έρθω*, no voy a venir."],
                 "table": {"head": ["", "θα είμαι", "θα έχω"], "rows": [
                     ["εγώ", "θα είμαι", "θα έχω"],
@@ -106,7 +108,8 @@ WEEK = {
                     ["*Δεν θα είμαστε* στο σπίτι το βράδυ.", "No vamos a estar en casa a la noche."],
                     ["Τι *θα κάνεις* την Κυριακή;", "¿Qué vas a hacer el domingo?"],
                 ],
-                "warn": "Con *να* aprendiste *μην*, y ahora se mezclan. *Θα* va con *δεν*, y *να*, con *μην*.",
+                "warn": ("Con *να* aprendiste *μην*, y ahora es fácil mezclarlos. *Θα* se niega con *δεν*: *δεν "
+    "θα έρθω*. *Να* se niega con *μην*: *να μην έρθω*."),
                 "tip": "Para quedar con alguien: *θα είμαι εκεί στις οκτώ*, voy a estar ahí a las ocho.",
                 "more": ["Acá *ο χρόνος* es el tiempo del reloj (*δεν έχω χρόνο*, no tengo tiempo); en la semana 8 lo viste como «año». Es la misma palabra."],
                 "q": [
@@ -210,9 +213,13 @@ WEEK = {
             },
             {
                 "h": "Salir, viajar, nadar y volver",
-                "r": "Para las vacaciones, cuatro verbos: *θα ταξιδέψω*, voy a viajar; *θα φύγω*, me voy a ir; *θα κολυμπήσω*, voy a nadar; *θα γυρίσω*, voy a volver.",
-                "p": ["Tres siguen modelos que ya sabés. *Ταξιδεύω* va como *δουλεύω* y *δουλέψω*; *γυρίζω*, como *αγοράζω*; *κολυμπάω*, como *μιλάω*. *Φεύγω* es el irregular: *θα φύγω*.",
-                 "«Salir para» un lugar es *φεύγω **για***: *φεύγω για τη Νάξο*."],
+                "r": ("Para contar tus vacaciones te sirven cuatro verbos. *Θα ταξιδέψω* es «voy a viajar» y "
+    "*θα φύγω* es «me voy a ir». *Θα κολυμπήσω* es «voy a nadar» y *θα γυρίσω* es «voy a "
+    "volver»."),
+                "p": [("Tres siguen modelos que ya sabés. *Ταξιδεύω* cambia como *δουλεύω*, que da *δουλέψω*. "
+     "*Γυρίζω* cambia como *αγοράζω*, y *κολυμπάω* como *μιλάω*. El irregular es *φεύγω*, que "
+     "da *θα φύγω*."),
+    "«Salir para» un lugar es *φεύγω **για***: *φεύγω για τη Νάξο*, salgo para Naxos."],
                 "table": {"head": ["Presente", "Futuro (yo)", "Nosotros", "Castellano"], "rows": [
                     ["ταξιδεύω", "θα ταξιδέψω", "θα ταξιδέψουμε", "viajar"],
                     ["φεύγω", "θα φύγω", "θα φύγουμε", "irse, salir"],
@@ -226,8 +233,10 @@ WEEK = {
                     ["Αύριο *θα κολυμπήσουμε* στη θάλασσα.", "Mañana vamos a nadar en el mar."],
                     ["Είσαι *έτοιμος*; Το ταξί είναι εδώ.", "¿Estás listo? El taxi está acá."],
                 ],
-                "warn": "*Φεύγω **από** το σπίτι* es irte de donde estás. *Πάω στο λιμάνι* es ir hacia otro lado.",
-                "tip": "Para despedir a alguien, *καλό ταξίδι!*, buen viaje, y *καλές διακοπές!*, felices vacaciones.",
+                "warn": ("*Φεύγω **από** το σπίτι* es irte de donde estás. *Πάω στο λιμάνι* es ir hacia otro "
+    "lado. Nuestro «me voy» sirve para las dos cosas."),
+                "tip": ("A alguien que viaja se le dice *καλό ταξίδι!*, buen viaje. Si se va de vacaciones, "
+    "*καλές διακοπές!*, felices vacaciones."),
                 "q": [
                     q("«Vamos a volver» es…", "θα γυρίσουμε", ["θα γυρίσουμε", "θα φύγουμε", "θα γυρίσουν"],
                       why="*γυρίζω* es volver y *-ουμε*, «nosotros»; *θα φύγουμε* es «nos vamos a ir»."),

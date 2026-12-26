@@ -30,7 +30,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Tres géneros, tres artículos",
-                "r": "Nosotros tenemos «el» y «la». El griego tiene tres: *ο* (masculino), *η* (femenino) y *το* (neutro, ni uno ni otro). *Ο δρόμος*, la calle; *η πόρτα*, la puerta; *το σπίτι*, la casa.",
+                "r": ("Nosotros tenemos «el» y «la». El griego tiene uno más. *Ο* es el masculino: *ο δρόμος*, "
+    "la calle. *Η* es el femenino: *η πόρτα*, la puerta. *Το* es el neutro, que no es ni uno "
+    "ni otro: *το σπίτι*, la casa."),
                 "p": ["El neutro no es «el de las cosas». Hay cosas en los tres grupos, y hay personas en el neutro: un chico es *το παιδί*.",
                  "Por eso cada palabra se aprende con su artículo, como si fueran una sola."],
                 "table": {"head": ["Género", "Artículo", "Suena", "Ejemplo"], "rows": [
@@ -56,8 +58,11 @@ WEEK = {
             },
             {
                 "h": "La terminación avisa",
-                "r": "El final de la palabra casi siempre te dice el género. Si termina en *-ς*, es masculina: *ο δρόμος*. En *-α* o *-η*, femenina: *η πόρτα*. En *-ο* o *-ι*, neutra: *το σπίτι*.",
-                "p": ["Hay un cuarto grupo que engaña: las que terminan en *-μα* parecen femeninas y son neutras, *το πρόβλημα*."],
+                "r": ("El final de la palabra casi siempre te dice el género. Si termina en *-ς*, es "
+    "masculina, como *ο δρόμος*. Si termina en *-α* o en *-η*, es femenina, como *η πόρτα*. "
+    "Si termina en *-ο* o en *-ι*, es neutra, como *το σπίτι*."),
+                "p": [("Hay un grupo que engaña. Las que terminan en *-μα* parecen femeninas, por la *α* del "
+     "final, pero son neutras: *το πρόβλημα*, el problema, y *το όνομα*, el nombre.")],
                 "table": {"head": ["Género", "Termina en", "Ejemplos"], "rows": [
                     ["masculino (ο)", "-ος, -ας, -ης", "ο δρόμος, ο ήλιος · ο άντρας, ο ταμίας · ο χάρτης"],
                     ["femenino (η)", "-α, -η", "η πόρτα, η καρέκλα, η θάλασσα · η φίλη, η Αργεντινή"],
@@ -70,8 +75,11 @@ WEEK = {
                     ["το κλειδ*ί*", "la llave: «to klidí»"],
                     ["το μάθη*μα*", "la lección, la clase: «to máthima»"],
                 ],
-                "warn": "Las masculinas terminan en *-ς*: por eso *ο χάρτης* (el mapa) y *ο ταμίας* «tamías» (el cajero) son masculinas aunque se parezcan a una femenina. Y las que terminan en *-μα* son **neutras**: *το πρόβλημα, το δράμα, το όνομα*.",
-                "tip": "Las palabras en *-μα* pasaron al castellano como masculinas justamente por eso: «el problema, el drama, el tema, el clima». Si en castellano es «el …ma», en griego lleva *το*.",
+                "warn": ("Fijate si hay una *-ς* al final. *Ο χάρτης*, el mapa, y *ο ταμίας* «tamías», el cajero, "
+    "se parecen a una femenina, pero esa *-ς* avisa que son masculinas."),
+                "tip": ("A muchas de *-μα* las reconocés porque también son nuestras: «el problema», «el drama», "
+    "«el tema», «el clima». Si en castellano la palabra termina en «-ma» y lleva «el», en "
+    "griego casi seguro va con *το*: *το δράμα*."),
                 "more": [
                     "Hay masculinas con otra vocal delante de la *-ς*: *ο καφές*, *ο μπαμπάς*. La pista sigue siendo la *-ς*.",
                     "Unas pocas femeninas terminan en *-ος*, sobre todo islas: *η Νάξος, η Πάρος, η Μύκονος, η Ρόδος*.",

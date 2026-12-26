@@ -94,8 +94,11 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: έλα, πάρε, πες…",
-                "r": "Los de todos los días son cortos y se saben de memoria: ***πες***, decí; ***δες***, mirá; ***πάρε***, tomá; ***μπες***, entrá; ***βγες***, salí.",
-                "p": ["Tres no se parecen a su verbo: ***έλα***, vení; ***κάτσε***, sentate; ***πήγαινε***, andá. A varios, ***ελάτε***."],
+                "r": ("Las órdenes de todos los días son cortas y se saben de memoria. ***Πες*** es «decí», "
+    "***δες*** es «mirá» y ***πάρε*** es «agarrá». ***Μπες*** es «entrá» y ***βγες*** es "
+    "«salí»."),
+                "p": [("Tres no se parecen a su verbo. ***Έλα*** es «vení», ***κάτσε*** es «sentate» y "
+     "***πήγαινε*** es «andá». Si les hablás a varios, «vengan» es ***ελάτε***.")],
                 "table": {"head": ["Verbo", "εσύ", "εσείς", "Castellano"], "rows": [
                     ["έρχομαι", "έλα", "ελάτε", "vení"],
                     ["πάω", "πήγαινε", "πηγαίνετε", "andá"],
@@ -118,8 +121,9 @@ WEEK = {
                     ["*Ελάτε* στο σπίτι μας το Σάββατο.", "Vengan a casa el sábado."],
                     ["*Βγες* από την κουζίνα!", "¡Salí de la cocina!"],
                 ],
-                "warn": "*Πες* es «decí», y *πιες*, con *ι*, «tomá» algo para beber.",
-                "tip": "*Έλα* se oye todo el día. Es «vení», es «dale», y es lo que se dice al atender el teléfono.",
+                "warn": ("*Πες*, sin *ι*, es «decí». *Πιες*, con *ι*, es «tomá», pero solo para beber. Si es "
+    "«tomá» de agarrar, va *πάρε*."),
+                "tip": "*Έλα* se oye todo el día. Quiere decir «vení», también «dale», y es lo que se dice al atender el teléfono.",
                 "more": [
                     "En plural vas a oír también *πέστε, δέστε, πιέστε* y *κάτσετε*: son las mismas formas, más coloquiales.",
                     "Otros que conviene reconocer: *ανέβα* (subí), *κατέβα* (bajá), *βρες* (encontrá), *μάθε* (aprendé), *κάνε* (hacé) y *άσε* (dejá), el corto de *άφησε*.",

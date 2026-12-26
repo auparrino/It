@@ -107,7 +107,11 @@ WEEK = {
             },
             {
                 "h": "Μου τη δίνει, την πάτησα: el τη fijo",
-                "r": "Otras llevan *την*, como nuestro «la» de «**la** embarré»: ***μου τη δίνει***, me saca; ***την πάτησα***, caí como un gil; ***την κάνω***, me las tomo.",
+                "r": ("En «**la** embarré», ese «la» no es ninguna cosa. El griego tiene frases así con *την*. "
+    "***Την πάτησα*** es «caí como un gil» y ***την κάνω***, «me las tomo». ***Μου τη "
+    "δίνει*** es «me saca», me pone de mal humor."),
+  "p": [("Adelante va la persona que se enoja, y cambia: ***σου** τη δίνει* es «te saca» y "
+     "***της** τη δίνει*, «la saca a ella». El *τη* queda siempre igual.")],
                 "table": {"head": ["Expresión", "Quiere decir", "Ejemplo"], "rows": [
                     ["μου τη δίνει", "me saca", "Μου τη δίνει όταν αργείς."],
                     ["σου τη δίνει", "te saca", "Σου τη δίνει η κίνηση;"],
@@ -122,7 +126,9 @@ WEEK = {
                     ["Βαρέθηκα και *την έκανα* νωρίς από το πάρτι.", "Me aburrí y me las tomé temprano de la fiesta."],
                     ["Χτες *μου την έδωσε* που δεν μου τηλεφώνησε.", "Ayer me sacó que no me llamara."],
                 ],
-                "warn": "*Μου **τη** δίνει* no es «me la da». Y *μου **το** δίνει* sí es «me lo da».",
+                "warn": ("Palabra por palabra, *μου **τη** δίνει* es «me la da». Si nadie venía hablando de una "
+    "cosa que se dé, quiere decir «me saca». Con *το* no hay duda: *μου **το** δίνει* es «me "
+    "lo da»."),
                 "q": [
                     q("«Me saca» es…", "μου τη δίνει", ["μου τη δίνει", "μου το δίνει", "μου δίνει"],
                       why="La expresión lleva siempre *τη*, aunque no se refiera a nada femenino."),
@@ -132,7 +138,12 @@ WEEK = {
             },
             {
                 "h": "Του κουτιού, στο πι και φι: las expresiones que no cambian",
-                "r": "Las que no tienen verbo no cambian nunca: ***του κουτιού***, flamante; ***στο πι και φι***, en un santiamén; ***μια χαρά***, bárbaro; ***άνω κάτω***, patas para arriba; ***δεν βαριέσαι***, qué importa.",
+                "r": ("Estas frases se dicen siempre igual, hables de quien hables. ***Του κουτιού*** es "
+    "«flamante», como recién salido de la caja. ***Στο πι και φι*** es «en un santiamén». "
+    "***Μια χαρά*** es «bárbaro». ***Άνω κάτω*** es «patas para arriba»."),
+  "p": [("***Δεν βαριέσαι*** tiene un verbo adentro y tampoco cambia. Palabra por palabra es «no "
+     "te aburrís», y quiere decir «qué importa, dejá»: *δεν βαριέσαι, θα πάμε άλλη φορά*, "
+     "dejá, vamos otro día.")],
                 "table": {"head": ["Expresión", "Literal", "Quiere decir", "Ejemplo"], "rows": [
                     ["του κουτιού", "de la caja", "flamante, impecable", "Ήταν ντυμένος του κουτιού."],
                     ["στο πι και φι", "en la pi y la fi", "en un santiamén", "Το έφτιαξε στο πι και φι."],
@@ -147,7 +158,8 @@ WEEK = {
                     ["Μετά το πάρτι το σπίτι ήταν *άνω κάτω*.", "Después de la fiesta la casa estaba patas para arriba."],
                     ["Έχασες το λεωφορείο; *Δεν βαριέσαι*, θα πάρεις το επόμενο.", "¿Perdiste el colectivo? Qué importa, tomás el próximo."],
                 ],
-                "warn": "***Πάνω κάτω*** es otra: «más o menos».",
+                "warn": ("***Άνω κάτω*** y ***πάνω κάτω*** se diferencian en una letra. La primera es «patas para "
+    "arriba». La segunda es «más o menos»."),
                 "q": [
                     q("«Patas para arriba» es…", "άνω κάτω", ["άνω κάτω", "πάνω κάτω", "του κουτιού"],
                       why="*Άνω κάτω* es todo dado vuelta. *Πάνω κάτω* es «más o menos»."),

@@ -110,7 +110,13 @@ WEEK = {
             },
             {
                 "h": "Ακόμα κι αν, ό,τι κι αν, θα πρέπει να έφυγε: suponer y conceder",
-                "r": "Un hecho, *αν και βρέχει*, aunque llueve. Algo que puede pasar, ***ακόμα κι αν βρέξει***, aunque llueva. «Hagas lo que hagas», ***ό,τι κι αν κάνεις***. «Debe de haberse ido», ***θα πρέπει να έφυγε***.",
+                "r": ("Un hecho va con *αν και*: *αν και βρέχει*, aunque llueve. Algo que puede pasar va con "
+    "*ακόμα κι αν*: ***ακόμα κι αν βρέξει***, aunque llueva. Nosotros cambiamos solo el "
+    "verbo. El griego cambia también lo de adelante."),
+  "p": [("«Hagas lo que hagas» es ***ό,τι κι αν κάνεις***, con el verbo una sola vez. «Vengas o "
+     "no» es *είτε έρθεις είτε όχι*."),
+    ("«Debe de haberse ido» es ***θα πρέπει να έφυγε***, con el pasado, porque ya ocurrió. "
+     "*Θα πρέπει να φύγει* es otra cosa: «va a tener que irse».")],
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["aunque llueve (es un hecho)", "αν και βρέχει"],
                     ["aunque llueva (puede pasar)", "ακόμα κι αν βρέξει"],
@@ -126,7 +132,8 @@ WEEK = {
                     ["Η Άννα δεν απαντάει. *Θα πρέπει να* μπήκε ήδη στο διαγώνισμα.", "Anna no contesta. Ya debe de haber entrado al examen."],
                     ["*Αν είχα διαβάσει* περισσότερο, *θα είχα πάρει* καλύτερο βαθμό.", "Si hubiera estudiado más, habría sacado mejor nota."],
                 ],
-                "warn": "Detrás de *ακόμα κι αν* no va *θα*.",
+                "warn": ("«Aunque llueva mañana» habla del futuro, y por eso tienta el *θα*. Detrás de *ακόμα κι "
+    "αν* no va: *ακόμα κι αν **βρέξει** αύριο*."),
                 "q": [
                     q("«Aunque llueva mañana, salimos» es…", "Ακόμα κι αν βρέξει αύριο, θα βγούμε.", ["Ακόμα κι αν βρέξει αύριο, θα βγούμε.", "Αν και βρέχει αύριο, θα βγούμε.", "Ακόμα κι αν θα βρέξει αύριο, θα βγούμε."],
                       why="Puede pasar o no: *Ακόμα κι αν* y el tema de *θα*, sin el *θα*."),
@@ -136,7 +143,12 @@ WEEK = {
             },
             {
                 "h": "Τα έκανα θάλασσα, σιγά μην, καν: frases hechas y partículas",
-                "r": "Las frases hechas se aprenden enteras, y solo cambia el verbo: *τα **έκανα** θάλασσα*, *τα **έκανε** θάλασσα*. Las palabritas dan el tono: *καν*, siquiera; *μάλιστα*, incluso; *άραγε*, me pregunto si.",
+                "r": ("Las frases hechas se aprenden enteras, y el verbo cambia con la persona: *τα **έκανα** "
+    "θάλασσα* es «hice un desastre» y *τα **έκανε** θάλασσα*, «hizo un desastre». Si hay un "
+    "«mi», también cambia: *έβαλε τα δυνατά **της***, dio lo mejor de sí."),
+  "p": [("Las palabritas dan el tono. *Δεν… καν* es «ni siquiera»: ***δεν** μου τηλεφώνησε "
+     "**καν***, ni siquiera me llamó. *Μάλιστα*, en el medio de una frase, es «incluso». "
+     "*Άραγε* es «me pregunto si».")],
                 "table": {"head": ["Expresión", "Castellano", "Registro"], "rows": [
                     ["τα κάνω θάλασσα", "hacer un desastre", "charla"],
                     ["βάζω τα δυνατά μου", "dar lo mejor de uno", "neutro"],
@@ -153,7 +165,8 @@ WEEK = {
                     ["Θα περάσω *άραγε*;", "¿Aprobaré? Me pregunto…"],
                     ["— Θα διαβάσει ο Κώστας το Σαββατοκύριακο; — *Σιγά μην* διαβάσει!", "—¿Va a estudiar Kostas el fin de semana? —¡Ni ahí!"],
                 ],
-                "warn": "En el examen, ni *ρε* ni *βρε*. De usted.",
+                "warn": ("En el examen se habla de usted, así que *ρε* y *βρε* no van. En una carta tampoco va "
+    "*μου τη δίνει*: ahí se escribe *με ενοχλεί*, me molesta."),
                 "q": [
                     q("«Ni siquiera me llamó» es…", "Δεν μου τηλεφώνησε καν.", ["Δεν μου τηλεφώνησε καν.", "Δεν μου τηλεφώνησε μάλιστα.", "Δεν μου τηλεφώνησε άραγε."],
                       why="«Ni siquiera» es *δεν … καν*; *μάλιστα* es «encima» y *άραγε*, «me pregunto»."),

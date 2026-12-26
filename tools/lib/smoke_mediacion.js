@@ -3,11 +3,11 @@
    - después de entregar el episodio de la semana 6 aparece «Tu amiga no
      entendió», plegado; se abre, una respuesta sin datos no pasa, la
      versión modelo pasa, queda en state.mediacion y suma xp;
-   - el resultado de la lectura ep4 (una de las que traen la tarea) también
+   - el resultado de una lectura de las que traen la tarea (la primera de MEDIACION_DATA) también
      lo trae, y el de una lectura sin tarea no;
    - sin errores de la página y sin desborde horizontal.
      NODE_PATH=/opt/node-tools/node_modules node tools/lib/smoke_mediacion.js
-     LANGS=it,pt   SHOTS=dir (capturas)   DARK=1 (modo oscuro) */
+     LANGS=it,pt,de   SHOTS=dir (capturas)   DARK=1 (modo oscuro) */
 "use strict";
 const { chromium } = require("playwright");
 const { spawn } = require("child_process");
@@ -23,7 +23,7 @@ function chromiumPath() {
 
 (async () => {
   const port = +(process.env.PORT || 8767), shots = process.env.SHOTS || "";
-  const langs = (process.env.LANGS || "it,pt").split(",");
+  const langs = (process.env.LANGS || "it,pt,de").split(",");
   if (shots) fs.mkdirSync(shots, { recursive: true });
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: path.join(__dirname, "..", "..", "docs"), stdio: "ignore" });
   await require("./esperar.js")(port);
@@ -86,26 +86,27 @@ function chromiumPath() {
     await snap(page, code + "-mediacion-radio");
 
     // a reading with the task, and one without
-    await page.evaluate(() => window.__test.start("lettura", "ep4", 11));
+    const lec = await page.evaluate(() => { const id = window.MEDIACION_DATA.letture.ep4 ? "ep4" : Object.keys(window.MEDIACION_DATA.letture)[0], w = window.Letture.byId(id).week, s = window.__test.state(); s.unlocked = Math.max(s.unlocked, w); return [id, w]; });
+    await page.evaluate((l) => window.__test.start("lettura", l[0], l[1]), lec);
     for (let k = 0; k < 40 && (await page.evaluate(() => window.__test.screen())) === "gioco"; k++) {
       await page.evaluate(() => window.__test.solve());
       await page.waitForTimeout(60);
     }
     if ((await page.evaluate(() => window.__test.screen())) !== "risultato") fail("la lectura no llegó al resultado");
     else {
-      if (!(await page.$("#med"))) fail("el resultado de la lectura ep4 no trae la mediación");
+      if (!(await page.$("#med"))) fail("el resultado de la lectura " + lec[0] + " no trae la mediación");
       else {
         await page.click("#med summary");
-        await page.fill("#medtext", await page.evaluate(() => window.Mediacion.task("lettura:ep4").modelo));
+        await page.fill("#medtext", await page.evaluate((id) => window.Mediacion.task("lettura:" + id).modelo, lec[0]));
         await page.click("#medcheck");
         await page.waitForTimeout(200);
         if (!/Se entiende/.test(await page.textContent("#medout"))) fail("el modelo de la lectura no pasa");
         if (await overflow(page)) fail("el resultado de la lectura desborda a lo ancho");
         await snap(page, code + "-mediacion-lectura");
-        note(code + " · lectura ep4: la mediación está y corrige");
+        note(code + " · lectura " + lec[0] + ": la mediación está y corrige");
       }
     }
-    await page.evaluate(() => window.__test.start("lettura", "ep1", 1));
+    await page.evaluate(() => window.__test.start("lettura", window.Letture.EPISODI[0].id, window.Letture.EPISODI[0].week));
     for (let k = 0; k < 40 && (await page.evaluate(() => window.__test.screen())) === "gioco"; k++) {
       await page.evaluate(() => window.__test.solve());
       await page.waitForTimeout(60);

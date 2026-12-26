@@ -2301,5 +2301,81 @@
    "haviam voltado",
    "voltaram"
   ]
+ },
+ "porque": {
+  "col-32-2": {
+   "sacam-se": "«Sacar fotocopias» no se dice con *sacar*, que es sacar plata del banco. Las copias y las fotos se «tiran»: *tirar*.",
+   "tomam-se": "*Tomar* es beber, o tomar un remedio. Las copias y las fotos van con *tirar*."
+  },
+  "gr2-17-02": {
+   "Te estou": "Al hablar en Brasil, la palabrita va pegada a *esperando*, después de *estou*: *estou te esperando*.",
+   "Estou-te": "Con el guion es la forma de Portugal. Acá te piden cómo se habla en Brasil: *te* suelto, antes de *esperando*."
+  },
+  "gr2-33-01": {
+   "Me informaram": "Así se dice al hablar. En un texto formal la oración no empieza con *me*: va atrás, con guion."
+  },
+  "gr2-36-01": {
+   "Nos comunicaram": "Así se dice al hablar. En un texto formal la oración no empieza con *nos*: va atrás, con guion."
+  },
+  "gr3-4-01": {
+   "Obrigado!": "*Obrigado* lo dice un varón. Acá habla una chica, y no importa que el mozo sea varón."
+  },
+  "gr3-49-01": {
+   "O prefeito, ele afirmou que a obra atrasará.": "Cambió el verbo, pero sigue diciendo dos veces quién habla: *o prefeito* y *ele*. Al escribir alcanza con una."
+  },
+  "s1-03-04": {
+   "Os": "*Os* es «los», para varios. El Cristo es uno solo: *o*."
+  },
+  "s3-33-01": {
+   "Me disse": "Es lo que se oye en Brasil al hablar. Acá piden lo formal, y ahí la oración no empieza con *me*."
+  },
+  "s3-33-11": {
+   "Dá-me um café?": "Con el *me* atrás y guion suena a libro. Al hablar en Brasil va adelante, como en «me das»."
+  },
+  "s4-40-12": {
+   "Se observam": "El plural está bien, pero en la norma escrita la oración no empieza con *se*: va atrás, con guion."
+  },
+  "s4-46-02": {
+   "Passa-me": "Con el *me* atrás y guion suena a libro. Entre amigos va adelante, como en «me pasás»."
+  },
+  "s4-49-08": {
+   "Me disseram": "Es la misma forma de la charla que había que cambiar. En lo formal, el *me* pasa atrás, con guion."
+  },
+  "s4-49-09": {
+   "Te direi": "El futuro está bien, pero en lo muy formal la oración no empieza con *te*. Con el futuro va en el medio: *dir-te-ei*."
+  },
+  "s4-51-12": {
+   "Tem": "*Tem* por «hay» es de la charla. Un *ofício* es una carta formal, y ahí va *há*."
+  },
+  "t4pt40-48-07": {
+   "Os moradores do bairro, reclamaram da obra.": "Esa coma separa a los que reclamaron del verbo. Entre quién lo hace y qué hace no va una coma sola.",
+   "Os moradores, do bairro reclamaram da obra.": "*Do bairro* dice qué vecinos son: va pegado a *moradores*, sin coma en el medio."
+  },
+  "t4pt40-48-08": {
+   "O projeto porém, não avançou.": "Falta la coma de adelante. *Porém* en el medio de la oración va encerrado entre dos.",
+   "O projeto, porém não avançou.": "Falta la coma de atrás. *Porém* en el medio de la oración va encerrado entre dos."
+  },
+  "pr01-006": {
+   "Obrigado!": "*Obrigado* lo dice un varón. Acá agradece una mujer."
+  },
+  "pr01-007": {
+   "Obrigada!": "*Obrigada* lo dice una mujer. El que habla es un hombre, aunque le agradezca a una mujer."
+  },
+  "pr03-043": {
+   "Os": "*Os* es «los», para varios. João es uno solo: *o*."
+  },
+  "pr09-019": {
+   "Chego no aeroporto às dez.": "Es lo que casi todos dicen al hablar. En un texto escrito, *chegar* lleva *a*: *ao aeroporto*.",
+   "Chego pro aeroporto às dez.": "*Pro* es *para o* dicho rápido, y no va en un texto escrito. Además, *chegar* no lleva *para*."
+  },
+  "pr33-001": {
+   "Ela disse-me a verdade.": "Existe, pero es de lo escrito. Al hablar en Brasil, *me* va antes del verbo, como en castellano."
+  },
+  "pr36-012": {
+   "Vou no mercado.": "Se oye al hablar, pero no sirve de prueba: *no* no tiene ninguna *a* adentro. Hay que buscar si sale *ao*."
+  },
+  "pr41-018": {
+   "Eu já havia ido embora.": "Está bien y quiere decir lo mismo, pero es de lo escrito. En la charla se usa *tinha*."
+  }
  }
 }

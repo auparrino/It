@@ -13,7 +13,7 @@
  * - lo que guarda: state.mediacion, que el guardado descarta si está roto;
  *   xp una sola vez;
  * - dónde aparece: el resultado de la Radio (tramo.js) y el de una lectura
- *   (app.js); boot.js lo carga (y el alemán todavía no lo tiene); el núcleo
+ *   (app.js); boot.js lo carga; el núcleo
  *   no nombra ningún idioma.
  *   Run: node tools/lib/test_mediacion.js */
 "use strict";
@@ -24,12 +24,11 @@ var T = require("./testkit.js")("es"), ok = T.ok;
 
 var SRC = fs.readFileSync(path.join(pack.DOCS, "js", "mediacion.js"), "utf8");
 var code0 = SRC.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "");
-ok(!/italian|portugu|brasil|\bLa Via\b|Rumo C1|Radio Portici|Calçadão/i.test(code0), "mediacion.js no nombra ningún idioma");
+ok(!/italian|portugu|brasil|\bLa Via\b|Rumo C1|Weg C1|Radio Portici|Calçadão|Kastanie/i.test(code0), "mediacion.js no nombra ningún idioma");
 ok(Boot.coreFiles().indexOf("js/mediacion.js") >= 0, "el service worker guarda mediacion.js");
 var names = Boot.ORDER.map(function (e) { return e.lang || e.core || e.shared; });
 ok(names.indexOf("mediacion_data.js") > names.indexOf("radio.js") && names.indexOf("mediacion.js") < names.indexOf("app.js"),
   "boot.js carga los datos y el módulo después de radio.js y antes de app.js");
-ok((Boot.LANGS.de.missing || []).indexOf("mediacion_data.js") >= 0, "el alemán todavía no tiene mediacion_data.js (sin Radio)");
 var APP = fs.readFileSync(path.join(pack.DOCS, "js", "app.js"), "utf8");
 var TRAMO = fs.readFileSync(path.join(pack.DOCS, "js", "tramo.js"), "utf8");
 ok(/round\.kind === "lettura" && window\.Mediacion\) html \+= Mediacion\.html\(state, "lettura:" \+ round\.arg\)/.test(APP), "el resultado de una lectura trae la mediación");
@@ -39,7 +38,7 @@ ok(/rad && root\.Mediacion \? root\.Mediacion\.html\(H\.state\(\), "radio:" \+ c
 var ENGINE = fs.readFileSync(path.join(pack.DOCS, "js", "engine.js"), "utf8");
 ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
 
-["it", "pt"].forEach(function (code) {
+["it", "pt", "de"].forEach(function (code) {
   var L = code + " · ";
   ok(Boot.langFiles(code).indexOf("lang/" + code + "/mediacion_data.js") >= 0, L + "mediacion_data.js en los archivos del idioma");
   var ctx = pack(code, { upTo: "app.js" });

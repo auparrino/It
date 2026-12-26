@@ -31,8 +31,12 @@ WEEK = {
         "blocks": [
             {
                 "h": "Τους, τις, τα: lo que comprás, en plural",
-                "r": "Cuando comprás o querés varias cosas, *οι* también cambia. Para los masculinos es *τους*, *ξέρω **τους** φίλους σου*; para los femeninos, *τις*, *αγοράζω **τις** ντομάτες*. *Τα* queda igual.",
-                "p": ["Es lo mismo que viste en la semana 5 con *τον* y *την*, pero para varios. Fijate que acá «los» y «las» se separan."],
+                "r": ("Cuando comprás o querés varias cosas, el artículo *οι* también cambia. Para los "
+    "masculinos pasa a *τους*: *ξέρω **τους** φίλους σου*, conozco a tus amigos. Para los "
+    "femeninos pasa a *τις*: *αγοράζω **τις** ντομάτες*, compro los tomates. *Τα* queda "
+    "igual."),
+                "p": [("Es lo mismo que viste en la semana 5 con *τον* y *την*, pero para varios. Con *οι*, "
+     "«los» y «las» eran una sola palabra. Acá se separan.")],
                 "table": {"head": ["Género", "Nominativo (quién)", "Acusativo (qué, a quién)"], "rows": [
                     ["masculino", "οι φίλοι", "τους φίλους"],
                     ["femenino", "οι ντομάτες", "τις ντομάτες"],
@@ -44,8 +48,11 @@ WEEK = {
                     ["Θέλω *τα* μήλα.", "Quiero las manzanas."],
                     ["Η Μαρία αγαπάει *τις* γάτες.", "María quiere a los gatos."],
                 ],
-                "warn": "*τους* ya lo conocías como posesivo («de ellos»). Se distinguen por el lugar: el artículo va **delante** del sustantivo (*τους φίλους*), el posesivo **después** (*οι φίλοι τους*).",
-                "tip": "El neutro no cambia nunca entre nominativo y acusativo, ni en singular ni en plural: *το μήλο, τα μήλα*, siempre igual.",
+                "warn": ("*Τους* ya lo conocías como «de ellos». Mirá en qué lugar está. Delante de la cosa es el "
+    "artículo: *τους φίλους*, los amigos. Detrás dice de quién es: *οι φίλοι τους*, los "
+    "amigos de ellos."),
+                "tip": ("Con los neutros no hay nada que pensar. *Το μήλο* y *τα μήλα* se dicen igual si hablás "
+    "de las manzanas o si las comprás."),
                 "more": ["Con *σε* también se pegan: *στους, στις, στα*. *Πάω στα νησιά* (voy a las islas), *Μιλάω στους φίλους μου* (les hablo a mis amigos)."],
                 "q": [
                     q("¿Cuál es el artículo del acusativo plural femenino?", "τις", ["τις", "τους", "οι"],
@@ -144,9 +151,13 @@ WEEK = {
             },
             {
                 "h": "¿A quién le gusta?",
-                "r": "A quién le gusta se dice antes del verbo: ***μου** αρέσει*, me gusta; ***σου** αρέσει*, te gusta; ***μας** αρέσει*, nos gusta.",
-                "p": ["Son las mismas palabritas de «mi», «tu», «nuestro», pero en otro lugar. Detrás de una cosa dicen de quién es: *η μητέρα **μου***. Delante del verbo, a quién: ***μου** αρέσει*.",
-                 "«Le gusta» se parte en dos, como «su»: ***του** αρέσει* a él y ***της** αρέσει* a ella. «Les gusta» es *τους αρέσει*."],
+                "r": ("A quién le gusta se dice antes del verbo. ***Μου** αρέσει* es «me gusta», ***σου** "
+    "αρέσει* es «te gusta» y ***μας** αρέσει* es «nos gusta»."),
+                "p": [("Son las mismas palabritas de «mi», «tu» y «nuestro», pero en otro lugar. Detrás de una "
+     "cosa dicen de quién es: *η μητέρα **μου***, mi madre. Delante del verbo dicen a quién: "
+     "***μου** αρέσει*, me gusta."),
+    ("«Le gusta» se parte en dos, como «su». ***Του** αρέσει* es «a él le gusta» y ***της** "
+     "αρέσει* es «a ella le gusta». «Les gusta» es ***τους** αρέσει*.")],
                 "table": {"head": ["A quién", "Una cosa", "Varias cosas"], "rows": [
                     ["a mí", "μου αρέσει", "μου αρέσουν"],
                     ["a vos", "σου αρέσει", "σου αρέσουν"],
@@ -162,7 +173,8 @@ WEEK = {
                     ["*Μας* αρέσει η αγορά.", "Nos gusta el mercado."],
                     ["*Σας* αρέσουν οι ελιές; – Όχι, δεν *μας* αρέσουν.", "¿Les gustan las aceitunas? – No, no nos gustan."],
                 ],
-                "warn": "El verbo mira lo que gusta, no a cuántos les gusta: *τους **αρέσει** το κρασί*, a ellos les gusta el vino.",
+                "warn": ("El verbo mira lo que gusta, no a cuántos les gusta. «A ellos les gusta el vino» es "
+    "*τους **αρέσει** το κρασί*, en singular, porque el vino es uno solo."),
                 "more": ["Con un nombre se dice de otra manera (*Στον Νίκο αρέσει το ψάρι*): se ve más adelante."],
                 "q": [
                     q("¿Cómo decís «a ella le gusta el vino»?", "Της αρέσει το κρασί.", ["Της αρέσει το κρασί.", "Του αρέσει το κρασί.", "Αυτή αρέσει το κρασί."],
@@ -175,7 +187,9 @@ WEEK = {
             },
             {
                 "h": "Los colores",
-                "r": "Los colores van como *μεγάλος*, con un final para cada género: *η **κόκκινη** ντομάτα*, el tomate rojo; *το **πράσινο** μήλο*, la manzana verde; *οι **μαύρες** ελιές*, las aceitunas negras.",
+                "r": ("Los colores cambian como *μεγάλος*, con un final para cada género. El tomate rojo es *η "
+    "**κόκκινη** ντομάτα*. La manzana verde es *το **πράσινο** μήλο*. Las aceitunas negras "
+    "son *οι **μαύρες** ελιές*."),
                 "p": ["Hay uno que no cambia nunca, *μπλε*, azul: *η μπλε πόρτα*, *το μπλε παράθυρο*."],
                 "table": {"head": ["Color", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["rojo", "κόκκινος", "κόκκινη", "κόκκινο"],
@@ -192,7 +206,8 @@ WEEK = {
                     ["το *άσπρο* κρασί / το *κόκκινο* κρασί", "el vino blanco / el vino tinto"],
                     ["η *μπλε* πόρτα, το *μπλε* παράθυρο", "la puerta azul, la ventana azul"],
                 ],
-                "warn": "El vino tinto es «vino rojo», *κόκκινο κρασί*. Y para el color mirá el género griego: el tomate es *η ντομάτα*.",
+                "warn": ("El vino tinto se llama «vino rojo», *κόκκινο κρασί*. Y para el final del color mirá el "
+    "género griego: el tomate es femenino, *η ντομάτα*, y por eso es *κόκκινη*."),
                 "q": [
                     q("Completá: *η ___ ντομάτα*", "κόκκινη", ["κόκκινη", "κόκκινος", "κόκκινο"],
                       why="*ντομάτα* es femenina: *κόκκινη*, aunque digamos «el tomate rojo»."),
@@ -204,7 +219,9 @@ WEEK = {
             },
             {
                 "h": "Τις κόκκινες ντομάτες: el adjetivo copia todo",
-                "r": "El adjetivo va delante y cambia junto con la palabra: *οι κόκκινες ντομάτες*, *αγοράζω τις κόκκινες ντομάτες*. Con un masculino, también pierde la *ς*: *ο φρέσκος χυμός*, *θέλω έναν φρέσκο χυμό*.",
+                "r": ("El adjetivo va delante de la cosa y cambia junto con ella: *οι κόκκινες ντομάτες*, los "
+    "tomates rojos. Con un masculino también pierde la *ς* cuando es lo que querés: *ο "
+    "φρέσκος χυμός* es «el jugo fresco», pero decís *θέλω έναν φρέσκο χυμό*."),
                 "p": ["En la práctica alcanza con mirar el final de la palabra y ponerle al adjetivo el que hace juego."],
                 "table": {"head": ["", "Nominativo", "Acusativo"], "rows": [
                     ["masculino singular", "ο φτηνός καφές", "τον φτηνό καφέ"],
@@ -220,8 +237,12 @@ WEEK = {
                     ["Οι ντομάτες είναι *ακριβές* σήμερα.", "Los tomates están caros hoy."],
                     ["Αγοράζουμε *φτηνά* φρούτα στην αγορά.", "Compramos fruta barata en el mercado."],
                 ],
-                "warn": "En castellano el adjetivo va atrás («tomates rojos»); en griego, adelante: *κόκκινες ντομάτες*. Y ojo con *φρέσκος*: su femenino singular más usado es *φρέσκια* (también existe *φρέσκη*; el plural es regular: *φρέσκες*).",
-                "tip": "Después de *είναι* el adjetivo va solo y en nominativo: *Οι ελιές είναι μαύρες*. Después de *θέλω, αγοράζω, τρώω*, todo el grupo va en acusativo: *Θέλω μαύρες ελιές*.",
+                "warn": ("Nosotros decimos «tomates rojos», con el color atrás, y en griego va adelante. Y ojo "
+    "con *φρέσκος*, fresco. «Fresca» es casi siempre *φρέσκια*, aunque *φρέσκη* también "
+    "existe. En plural es *φρέσκες*, como las demás."),
+                "tip": ("Detrás de *είναι* solo describís y el masculino guarda la *ς*: *ο χυμός είναι φρέσκος*. "
+    "Detrás de *θέλω*, *αγοράζω* o *τρώω* cambia todo junto, el artículo, el adjetivo y la "
+    "cosa: *θέλω τον φρέσκο χυμό*."),
                 "q": [
                     q("¿Cuál está bien?", "οι κόκκινες ντομάτες", ["οι κόκκινες ντομάτες", "οι ντομάτες κόκκινοι", "οι κόκκινοι ντομάτες"],
                       why="*ντομάτες* es femenino plural: *κόκκινες*, y el color va antes."),

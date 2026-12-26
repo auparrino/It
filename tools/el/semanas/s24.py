@@ -86,8 +86,11 @@ WEEK = {
             },
             {
                 "h": "Ότι y πως: lo que se sabe, se dice o se cree",
-                "r": "Detrás de *νομίζω*, *λέω* o *ξέρω*, «que» es ***ότι***: *νομίζω **ότι** θα βρέξει*, creo que va a llover. *Πως*, sin tilde, es lo mismo, más de la calle.",
-                "p": ["Nosotros cambiamos el verbo en «no creo que **venga**». El griego no: *δεν νομίζω ότι **θα έρθει***."],
+                "r": ("Detrás de *νομίζω*, creo, *λέω*, digo, o *ξέρω*, sé, nuestro «que» es ***ότι***: "
+    "*νομίζω **ότι** θα βρέξει*, creo que va a llover. *Πως*, sin tilde, quiere decir lo "
+    "mismo y se usa más al hablar."),
+                "p": [("Al negar, nosotros cambiamos el verbo: «creo que **viene**», pero «no creo que "
+     "**venga**». El griego no lo cambia: *δεν νομίζω ότι **θα έρθει***, no creo que venga.")],
                 "table": {"head": ["Verbo", "Ejemplo", "Castellano"], "rows": [
                     ["νομίζω", "Νομίζω ότι έχεις δίκιο.", "Creo que tenés razón."],
                     ["πιστεύω", "Πιστεύω ότι θα αλλάξει γνώμη.", "Creo que va a cambiar de opinión."],
@@ -102,8 +105,9 @@ WEEK = {
                     ["*Συμφωνώ* μαζί σου: *πιστεύω πως* είναι λάθος.", "Estoy de acuerdo con vos: creo que es un error."],
                     ["*Δεν νομίζω ότι* θα έρθει.", "No creo que venga."],
                 ],
-                "warn": "Hay otro casi igual, *ό,τι*, con una coma en el medio. Es «lo que», y lo ves en esta misma lección.",
-                "tip": "Para opinar: *κατά τη γνώμη μου*, en mi opinión; *έχεις δίκιο*, tenés razón; *συμφωνώ*, estoy de acuerdo; *διαφωνώ*, no estoy de acuerdo.",
+                "warn": "Hay otra palabra casi igual, *ό,τι*, con una coma en el medio. Es «lo que», y la ves en esta misma lección.",
+                "tip": ("Para opinar, *κατά τη γνώμη μου* es «en mi opinión» y *έχεις δίκιο* es «tenés razón». "
+    "*Συμφωνώ* es «estoy de acuerdo» y *διαφωνώ* es «no estoy de acuerdo»."),
                 "more": [
                     "Después de los verbos de sentimiento, el «que» es *που*: *Χαίρομαι που ήρθες* (me alegro de que hayas venido), *Συγγνώμη που άργησα* (perdón por llegar tarde). Lo que alegra o molesta es un hecho, no una opinión.",
                     "Vas a oír también *δεν νομίζω να έρθει*: con la negación, *νομίζω* acepta *να*. Para escribir, quedate con *ότι*.",
@@ -199,8 +203,11 @@ WEEK = {
             },
             {
                 "h": "Ό,τι, όποιος, όπου: lo que, el que, donde",
-                "r": "Tres que dejan abierto: ***ό,τι** θέλεις*, lo que quieras; ***όποιος** θέλει*, el que quiera; ***όπου** θέλεις*, donde quieras.",
-                "p": ["*Όποιος* cambia como un adjetivo: *όπ**οια***, *όπ**οιον***. Las otras dos, no."],
+                "r": ("Estas tres no dicen cuál, lo dejan abierto. ***Ό,τι** θέλεις* es «lo que quieras», "
+    "***όποιος** θέλει* es «el que quiera» y ***όπου** θέλεις* es «donde quieras»."),
+                "p": [("*Όποιος* cambia como un adjetivo. Por una mujer es *όπ**οια*** y, si es a quien llamás "
+     "o buscás, *όπ**οιον***: *κάλεσε όποιον θέλεις*, invitá a quien quieras. *Ό,τι* y *όπου* "
+     "no cambian.")],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["ό,τι", "lo que, todo lo que", "Κάνε ό,τι θέλεις."],
                     ["όποιος, όποια, όποιο", "el que, la que, quien", "Όποιος διαφωνεί, μπορεί να μιλήσει."],
@@ -214,7 +221,8 @@ WEEK = {
                     ["*Όπου* πάω, παίρνω μαζί μου τον υπολογιστή.", "A donde voy, llevo la computadora."],
                     ["*Αυτό που* λες είναι σωστό, αλλά δεν συμφωνώ.", "Lo que decís es correcto, pero no estoy de acuerdo."],
                 ],
-                "warn": "Una coma cambia todo. *Ξέρω **ότι** θέλεις*, sé que querés. *Ξέρω **ό,τι** θέλεις*, sé lo que querés.",
+                "warn": ("Una coma cambia todo. *Ξέρω **ότι** θέλεις* es «sé que querés». *Ξέρω **ό,τι** θέλεις* "
+    "es «sé lo que querés»."),
                 "q": [
                     q("«Hacé lo que quieras» es *Κάνε … θέλεις*.", "ό,τι", ["ό,τι", "ότι", "που"],
                       why="«Lo que» es *ό,τι*, con coma; *ότι* es el «que» de «dijo que»."),

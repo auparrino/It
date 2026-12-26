@@ -99,7 +99,9 @@ WEEK = {
             },
             {
                 "h": "Γεννήθηκα το…: cuándo y dónde naciste",
-                "r": "«Nací» es ***γεννήθηκα***. El año va con *το*, *γεννήθηκα **το** 1990*. El día, con *στις*, y el lugar, con *σε*: *γεννήθηκα **στο** Ροσάριο*.",
+                "r": ("«Nací» es ***γεννήθηκα***. El año va con *το*: *γεννήθηκα **το** 1990*. El día va con "
+    "*στις*: *γεννήθηκα **στις** 3 Μαΐου*, nací el 3 de mayo. El lugar va con *σε*: "
+    "*γεννήθηκα **στο** Ροσάριο*, nací en Rosario."),
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Γεννήθηκα το 1990.", "Nací en 1990."],
                     ["Γεννήθηκα στις 3 Μαΐου.", "Nací el 3 de mayo."],
@@ -113,8 +115,9 @@ WEEK = {
                     ["Η κόρη μου *γεννήθηκε* τον Μάιο.", "Mi hija nació en mayo."],
                     ["Τα παιδιά μας *γεννήθηκαν* στην Ισπανία.", "Nuestros hijos nacieron en España."],
                 ],
-                "warn": "El año no lleva «en»: *το 1990*, no *στο 1990*.",
-                "tip": "Para preguntarlo: *Πότε γεννήθηκες;*, *Πού γεννήθηκες;*",
+                "warn": ("Nosotros decimos «nací **en** 1990», y da ganas de poner *στο*. En griego el año va "
+    "solo con su artículo: *το 1990*."),
+                "tip": "Para preguntarlo, *πότε γεννήθηκες;* es «¿cuándo naciste?» y *πού γεννήθηκες;* es «¿dónde naciste?».",
                 "q": [
                     q("¿Cómo preguntás «¿cuándo naciste?»?", "Πότε γεννήθηκες;", ["Πότε γεννήθηκες;", "Πότε γεννήθηκα;", "Πού γεννήθηκες;"],
                       why="*-θηκες* es «vos» y *πότε*, «cuándo»; *πού* es «dónde»."),
@@ -154,7 +157,8 @@ WEEK = {
             },
             {
                 "h": "Χάρηκα, φάνηκα, στάθηκα, βρέθηκα",
-                "r": "Cuatro para saber de memoria: ***χάρηκα***, me alegré; ***φάνηκα***, parecí; ***στάθηκα***, me quedé parado; ***βρέθηκα***, estuve en un lugar.",
+                "r": ("Hay cuatro pasados para saber de memoria. ***Χάρηκα*** es «me alegré» y ***φάνηκα*** es "
+    "«parecí». ***Στάθηκα*** es «me quedé parado» y ***βρέθηκα*** es «estuve en un lugar»."),
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Castellano"], "rows": [
                     ["χαίρομαι", "χάρηκα", "χαρήκαμε", "alegrarse"],
                     ["φαίνομαι", "φάνηκα", "φανήκαμε", "parecer; verse"],
@@ -168,8 +172,10 @@ WEEK = {
                     ["Ο Πέτρος *φάνηκε* κουρασμένος.", "A Petros se lo vio cansado."],
                     ["Χθες *βρεθήκαμε* σε ένα ωραίο πάρτι.", "Ayer estuvimos en una linda fiesta."],
                 ],
-                "warn": "*Βρήκα* es encontrar algo: *βρήκα τα κλειδιά*. *Βρέθηκα* es encontrarte en un lugar: *βρέθηκα στην Αθήνα*.",
-                "tip": "Cuando te presentan a alguien se dice ***Χάρηκα!***, encantado.",
+                "warn": ("*Βρήκα* es encontrar algo: *βρήκα τα κλειδιά*, encontré las llaves. *Βρέθηκα* es estar "
+    "en un lugar, casi «me encontré ahí»: *βρέθηκα στην Αθήνα*, estuve en Atenas."),
+                "tip": ("Cuando te presentan a alguien se dice ***Χάρηκα!***, que es «encantado». Palabra por "
+    "palabra es «me alegré»."),
                 "q": [
                     q("Te presentan a alguien. ¿Qué decís?", "Χάρηκα!", ["Χάρηκα!", "Χάρισα!", "Φάνηκα!"],
                       why="*Χάρηκα* es de *χαίρομαι*, alegrarse; *χάρισα* es «regalé»."),
@@ -240,8 +246,12 @@ WEEK = {
             },
             {
                 "h": "Un día difícil: el despertador, la cola, la firma",
-                "r": "Para darle ánimo a lo que contás: ***δυστυχώς***, lamentablemente; ***ευτυχώς***, por suerte; ***αμέσως***, enseguida; ***επιτέλους***, por fin.",
-                "p": ["Y para los trámites, *η ουρά*, la cola; *ο υπάλληλος*, el empleado; *η υπογραφή*, la firma. El despertador, *το ξυπνητήρι*, suena con *χτυπάω*."],
+                "r": ("Hay palabras que le dan ánimo a lo que contás. ***Δυστυχώς*** es «lamentablemente» y "
+    "***ευτυχώς*** es «por suerte». ***Αμέσως*** es «enseguida» y ***επιτέλους*** es «por "
+    "fin»."),
+                "p": ["Para contar un trámite te sirven *η ουρά*, la cola, *ο υπάλληλος*, el empleado, y *η υπογραφή*, la firma.",
+    ("El despertador es *το ξυπνητήρι*. Para decir que suena se usa *χτυπάω*, que también es "
+     "«golpear»: *το ξυπνητήρι χτύπησε*, el despertador sonó.")],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Το ξυπνητήρι δεν χτύπησε.", "El despertador no sonó."],
                     ["Σηκώθηκα αμέσως.", "Me levanté enseguida."],
@@ -256,7 +266,8 @@ WEEK = {
                     ["*Ευτυχώς*, χρειάστηκα μόνο μία υπογραφή.", "Por suerte, necesité una sola firma."],
                     ["Στην ουρά *συνάντησα* τον Νίκο.", "En la cola me encontré con Nikos."],
                 ],
-                "warn": "«Me encontré **con** Nikos» va directo: *συνάντησα **τον** Νίκο*.",
+                "warn": ("Nosotros nos encontramos **con** alguien. En griego no va nada en el medio: *συνάντησα "
+    "**τον** Νίκο* es «me encontré con Nikos»."),
                 "more": ["*το λεπτό* es «el minuto»: *σε δέκα λεπτά*, en diez minutos."],
                 "q": [
                     q("¿Cómo se dice «por suerte»?", "ευτυχώς", ["ευτυχώς", "δυστυχώς", "επιτέλους"],

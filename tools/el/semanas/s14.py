@@ -182,9 +182,15 @@ WEEK = {
             },
             {
                 "h": "Ocho aoristos de memoria: βγήκα, μπήκα…",
-                "r": "Cuatro verbos de moverse terminan igual: *βγήκα*, salí; *μπήκα*, entré; *ανέβηκα*, subí; *κατέβηκα*, bajé. Aprendelos de a dos, con su contrario.",
-                "p": ["Otros tres pierden un pedacito del presente: *μαθαίνω*, *έμαθα*; *καταλαβαίνω*, *κατάλαβα*; *πηγαίνω*, *πήγα*.",
-                 "Se entra y se sube con *σε*, *μπαίνω **στο** σπίτι*. Se sale y se baja con *από*, *βγαίνω **από το** σπίτι*. Con *θα* y *να* van cortos: *θέλω να **μπω***."],
+                "r": ("Hay cuatro verbos de moverse que terminan igual. *Βγήκα* es «salí» y *μπήκα* es "
+    "«entré». *Ανέβηκα* es «subí» y *κατέβηκα* es «bajé». Aprendelos de a dos, cada uno con "
+    "su contrario."),
+                "p": [("Otros tres pierden un pedacito del presente. *Μαθαίνω* da *έμαθα*, aprendí. "
+     "*Καταλαβαίνω* da *κατάλαβα*, entendí. *Πηγαίνω* da *πήγα*, fui."),
+    ("Se entra y se sube con *σε*: *μπαίνω **στο** σπίτι*, entro a la casa. Se sale y se baja "
+     "con *από*: *βγαίνω **από το** σπίτι*, salgo de la casa."),
+    ("Con *θα* y *να* los dos primeros quedan muy cortos: *θέλω να **μπω***, quiero entrar, y "
+     "*θέλω να **βγω***, quiero salir.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["βγαίνω", "βγήκα", "βγήκαμε", "να βγω", "salí"],
                     ["μπαίνω", "μπήκα", "μπήκαμε", "να μπω", "entré"],
@@ -202,7 +208,7 @@ WEEK = {
                     ["Πού *έβαλες* τα κλειδιά;", "¿Dónde pusiste las llaves?"],
                     ["Συγγνώμη, δεν *κατάλαβα*. Θέλω να *καταλάβω*!", "Perdón, no entendí. ¡Quiero entender!"],
                 ],
-                "warn": "*Βγήκα* es «salí», y *βρήκα*, «encontré». Cambia una letra.",
+                "warn": "*Βγήκα* es «salí» y *βρήκα* es «encontré». Cambia una sola letra.",
                 "more": [
                     "*ανεβαίνω* y *κατεβαίνω* son el mismo verbo con dos comienzos: *ανα-* (arriba) y *κατα-* (abajo). El castellano los tiene en «ánodo» y «cátodo», el camino de subida y el de bajada; y el verbo de base, que es «andar», está en «acróbata», el que anda en puntas de pie.",
                     "*έμαθα* es «aprendí» y también «me enteré»: *Το έμαθες;* (¿te enteraste?).",
@@ -218,8 +224,10 @@ WEEK = {
             },
             {
                 "h": "Buscar, perder, encontrar",
-                "r": "Con estos verbos contás una búsqueda entera: *το **έχασα***, lo perdí; *το **έψαξα***, lo busqué; *το **βρήκα***, lo encontré. Y *ξέχασα*, me olvidé.",
-                "p": ["Buscar a alguien y olvidarse de algo van directo, sin «a» ni «de»: *ψάχνω **τον** Νίκο*, *ξέχασα **τα** κλειδιά*."],
+                "r": ("Con estos verbos contás una búsqueda entera. *Το **έχασα*** es «lo perdí», *το "
+    "**έψαξα*** es «lo busqué» y *το **βρήκα*** es «lo encontré». *Ξέχασα* es «me olvidé»."),
+                "p": [("Buscar a alguien y olvidarse de algo van sin ninguna palabra en el medio. *Ψάχνω "
+     "**τον** Νίκο* es «busco a Nikos» y *ξέχασα **τα** κλειδιά* es «me olvidé de las llaves».")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Con να / θα", "Castellano"], "rows": [
                     ["ψάχνω", "έψαξα", "να ψάξω", "buscar"],
                     ["κοιτάζω", "κοίταξα", "να κοιτάξω", "mirar"],

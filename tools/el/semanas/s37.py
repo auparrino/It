@@ -145,7 +145,11 @@ WEEK = {
             },
             {
                 "h": "Θυμώνω με, ερωτεύομαι, εμπιστεύομαι: con qué van",
-                "r": "Algunos llevan lo mismo que en castellano: *θυμώνω **με***, enojarse con; *τσακώνομαι **με***, pelearse con. Otros van directo: ***την** ερωτεύτηκα*, me enamoré de ella; ***σε** εμπιστεύομαι*, confío en vos.",
+                "r": ("Enojarse y pelearse llevan *με*, como nuestro «con»: *θυμώνω **με***, *τσακώνομαι "
+    "**με***. Enamorarse y confiar no llevan nada en el medio: ***την** ερωτεύτηκα* es «me "
+    "enamoré de ella» y ***σε** εμπιστεύομαι*, «confío en vos»."),
+  "p": [("Con un nombre pasa lo mismo: *θύμωσα **με τον** Νίκο*, me enojé con Nikos, pero "
+     "*ερωτεύτηκα **την** Άννα*, me enamoré de Anna.")],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["θυμώνω με κάποιον", "enojarse con alguien", "Θύμωσα με τον Νίκο."],
                     ["τσακώνομαι / μαλώνω με κάποιον", "pelearse con alguien", "Τσακώθηκα με τη Μαρία."],
@@ -162,7 +166,8 @@ WEEK = {
                     ["Τα παιδιά *τσακώνονται* όλη την ώρα.", "Los chicos se pelean todo el tiempo."],
                     ["*Ντράπηκα για* αυτό που είπα.", "Me dio vergüenza lo que dije."],
                 ],
-                "warn": "Nuestros «de» y «en» no aparecen en los dos últimos. Pensalos como «la quiero», «te creo».",
+                "warn": ("«Enamorarse **de**» y «confiar **en**» te empujan a buscar una palabra griega para ese "
+    "«de» y ese «en». No va ninguna. Pensalos como «la quiero» y «te creo»."),
                 "q": [
                     q("«Me enamoré de Anna» es…", "Ερωτεύτηκα την Άννα.", ["Ερωτεύτηκα την Άννα.", "Ερωτεύτηκα από την Άννα.", "Ερωτεύτηκα της Άννας."],
                       why="*ερωτεύομαι* va directo, con acusativo y sin «de»."),

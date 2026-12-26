@@ -1133,6 +1133,218 @@
      ]
     }
    },
+   "ascolto": {
+    "title": "Das kann doch weg!",
+    "genre": "Gespräch im Keller",
+    "es": "Nora y Timo, dos hermanos, vacían el sótano de la casa del padre. Ella quiere tirar; él encuentra una razón para guardar cada cosa.",
+    "speakers": [
+     "Nora",
+     "Timo"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Puh, Timo, schau dir das mal an! In diesem Keller wird seit dreißig Jahren alles gesammelt und nichts weggeworfen."
+     ],
+     [
+      "B",
+      "Na ja, das ist halt Papa. Womit fangen wir an?"
+     ],
+     [
+      "A",
+      "Mit dem großen Haufen da. Am Donnerstag wird der Sperrmüll abgeholt, und bis dahin muss das alles an der Straße stehen."
+     ],
+     [
+      "B",
+      "Moment mal! Die alte Nähmaschine kommt doch nicht auf den Müll. Damit wurden früher unsere Karnevalskostüme genäht."
+     ],
+     [
+      "A",
+      "Timo, das Ding ist kaputt."
+     ],
+     [
+      "B",
+      "Ja und? Ich lasse sie reparieren. Und bis dahin nehme ich sie mit."
+     ],
+     [
+      "A",
+      "In deine Wohnung? Mit achtundzwanzig Quadratmetern?"
+     ],
+     [
+      "B",
+      "Hm. Gut, darüber reden wir später. Was ist mit den Stühlen?"
+     ],
+     [
+      "A",
+      "Vier Stühle, und kein einziger mit vier Beinen. Die können doch weg, oder?"
+     ],
+     [
+      "B",
+      "Einverstanden. Aber das Holz wird nicht weggeworfen! Daraus baue ich ein Regal."
+     ],
+     [
+      "A",
+      "Das hast du bei dem alten Tisch auch gesagt. Vor fünf Jahren."
+     ],
+     [
+      "B",
+      "Stimmt. Okay, die Stühle kommen weg."
+     ],
+     [
+      "A",
+      "Na also, geht doch! Und hier: eine ganze Kiste mit Kabeln."
+     ],
+     [
+      "B",
+      "Die bleibt! Kabel werden immer gebraucht."
+     ],
+     [
+      "A",
+      "Weißt du überhaupt, wofür die sind?"
+     ],
+     [
+      "B",
+      "Nein. Aber das ist ja das Problem: Kaum ist so ein Kabel im Müll, brauchst du es."
+     ],
+     [
+      "A",
+      "Du redest schon wie Papa. Das wird eine lange Woche."
+     ],
+     [
+      "B",
+      "Dann machen wir es doch so: drei Haufen. Links, was verschenkt wird, in der Mitte, was repariert wird, und rechts, was wirklich weg muss."
+     ],
+     [
+      "A",
+      "Gute Idee. Aber dein Haufen in der Mitte bekommt ein Datum: Was bis Weihnachten nicht repariert ist, fliegt raus."
+     ],
+     [
+      "B",
+      "Bis Ostern?"
+     ],
+     [
+      "A",
+      "Bis Weihnachten, Timo."
+     ],
+     [
+      "B",
+      "Na gut. Warte mal, was ist denn das hier? Dein altes Puppenhaus!"
+     ],
+     [
+      "A",
+      "Finger weg! Das bleibt natürlich."
+     ],
+     [
+      "B",
+      "Ach so! Weißt du was, Nora? Du bist halt auch Papas Tochter."
+     ]
+    ],
+    "gloss": {
+     "halt": "(das ist halt Papa) y bueno, papá es así: «halt» dice que no hay nada que hacerle",
+     "doch": "(die können doch weg, oder?) esas se pueden tirar, ¿no?: «doch» busca que el otro te dé la razón",
+     "haufen": "(der Haufen) montón, pila",
+     "sperrmüll": "(der Sperrmüll) muebles y cosas grandes que el camión se lleva de la vereda un día fijo",
+     "nähmaschine": "(die Nähmaschine) máquina de coser",
+     "karnevalskostüme": "(das Karnevalskostüm) disfraces de carnaval",
+     "genäht": "(nähen) cosidos",
+     "quadratmetern": "(der Quadratmeter) metros cuadrados",
+     "kiste": "(die Kiste) caja, cajón",
+     "kaum": "(kaum ist das Kabel im Müll) apenas el cable está en la basura",
+     "verschenkt": "(verschenken) regalado",
+     "fliegt": "(fliegt raus) vuela, se va a la basura",
+     "puppenhaus": "(das Puppenhaus) casa de muñecas",
+     "finger": "(Finger weg!) ¡no se toca!"
+    },
+    "questions": [
+     [
+      "Warum haben die Geschwister nur bis Donnerstag Zeit?",
+      [
+       "Dann ist das Haus schon verkauft",
+       "Dann kommt der Wagen für den Sperrmüll",
+       "Dann fährt Timo wieder nach Hause",
+       "Dann kommt der Vater aus dem Urlaub zurück"
+      ],
+      "Dann kommt der Wagen für den Sperrmüll"
+     ],
+     [
+      "Was will Nora mit der Frage nach den achtundzwanzig Quadratmetern sagen?",
+      [
+       "Sie möchte Timo beim Umzug helfen",
+       "Sie findet Timos Miete viel zu hoch",
+       "Bei Timo ist kein Platz für die Maschine",
+       "Die Maschine gehört eigentlich ihr und nicht Timo"
+      ],
+      "Bei Timo ist kein Platz für die Maschine"
+     ],
+     [
+      "Warum will Timo die Kabel behalten?",
+      [
+       "Er denkt, dass sie ihm sonst bald fehlen",
+       "Er weiß genau, zu welchen Geräten sie gehören",
+       "Er kann sie auf dem Flohmarkt verkaufen",
+       "Er hat es seinem Vater versprochen"
+      ],
+      "Er denkt, dass sie ihm sonst bald fehlen"
+     ],
+     [
+      "Was passiert mit den Sachen auf dem mittleren Haufen?",
+      [
+       "Sie bleiben für immer im Keller",
+       "Sie werden an Freunde verschenkt",
+       "Sie kommen am Donnerstag an die Straße",
+       "Sie müssen bis Weihnachten repariert sein"
+      ],
+      "Sie müssen bis Weihnachten repariert sein"
+     ],
+     [
+      "Warum nennt Timo seine Schwester am Ende «Papas Tochter»?",
+      [
+       "Sie sieht ihrem Vater sehr ähnlich",
+       "Sie räumt genauso gern auf wie früher ihr Vater",
+       "Auch sie will etwas Altes nicht hergeben",
+       "Sie möchte im Haus des Vaters wohnen"
+      ],
+      "Auch sie will etwas Altes nicht hergeben"
+     ]
+    ],
+    "vf": [
+     [
+      "Timo weiß genau, wofür die Kabel gebraucht werden.",
+      "falsch"
+     ],
+     [
+      "Mit der Nähmaschine wurden früher Kostüme gemacht.",
+      "richtig"
+     ],
+     [
+      "Der Vater ist in eine kleinere Wohnung gezogen.",
+      "steht nicht im Text"
+     ],
+     [
+      "Timo gibt bei den Stühlen am Ende nach.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Am Donnerstag wird der Sperrmüll abgeholt, und bis dahin muss das alles an der Straße stehen.",
+      "In deine Wohnung? Mit achtundzwanzig Quadratmetern?",
+      "Kaum ist so ein Kabel im Müll, brauchst du es.",
+      "Was bis Weihnachten nicht repariert ist, fliegt raus.",
+      "Dein altes Puppenhaus! […] Finger weg! Das bleibt natürlich."
+     ],
+     "vf": [
+      "Weißt du überhaupt, wofür die sind? […] Nein.",
+      "Damit wurden früher unsere Karnevalskostüme genäht.",
+      "",
+      "Okay, die Stühle kommen weg."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1175,12 +1387,306 @@
     "t": "In deiner Stadt gibt es noch kein Repair-Café. Schreib einen Leserbrief an die Zeitung: Beschreib kurz die Idee aus der Reportage, sag, warum sie sinnvoll ist, nenn auch ein Problem und mach einen konkreten Vorschlag.",
     "es": "Carta al diario: contás la idea del texto, das una razón, reconocés un problema y proponés algo concreto. Usá la pasiva: *es wird repariert*.",
     "model": "Sehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Reportage über das Repair-Café in Leipzig gelesen. Dort werden einmal im Monat kaputte Geräte repariert, und zwar gemeinsam mit den Besuchern. Bezahlt wird nichts.\n\nIch finde diese Idee ausgezeichnet. Erstens wird weniger Müll produziert, zweitens sparen die Leute Geld. Außerdem lernt man etwas dabei: Wer einmal einen Toaster geöffnet hat, wirft den nächsten nicht so schnell weg. Zwar kann nicht alles gerettet werden, denn viele Geräte werden heute geklebt. Trotzdem ist jeder Versuch besser als die Mülltonne.\n\nDeshalb habe ich einen Vorschlag. Unsere Schule in der Lindenstraße steht am Samstag leer. Dort könnte man einmal im Monat ein paar Tische aufstellen. Freiwillige findet man sicher, zum Beispiel unter den Rentnern und Studenten. Was fehlt, ist nur jemand, der anfängt. Ich wäre dabei.\n\nMit freundlichen Grüßen\nLaura Benítez"
+   },
+   "breve": {
+    "title": "Der große Tauschtag",
+    "genre": "Radiowerbung",
+    "es": "La propaganda de radio de una feria de trueque: qué se puede llevar, a qué hora y cómo funciona.",
+    "speaker": "Sprecherin",
+    "voice": 1,
+    "text": [
+     "Zu schade für den Müll? Dann ab auf den Tauschtag! Am Samstag, dem 14. September, wird der Marktplatz wieder zum größten Kleiderschrank der Stadt.",
+     "So geht es: Von neun bis elf Uhr werden die Sachen abgegeben. Angenommen werden Kleidung, Bücher, Spielzeug und Geschirr, aber höchstens zwanzig Teile pro Person. Möbel und große Geräte werden leider nicht angenommen. Für jedes Teil bekommen Sie eine Karte, und ab elf wird getauscht: eine Karte, ein Teil.",
+     "Geld wird nicht gebraucht, nur am Kuchenstand. Um 15 Uhr wird auf der kleinen Bühne gezeigt, wie aus einer alten Jeans eine Tasche gemacht wird. Und was am Ende übrig bleibt? Das wird nicht weggeworfen, sondern von einem Sozialkaufhaus abgeholt.",
+     "Der Tauschtag am 14. September: Bringen Sie mit, was Sie nicht mehr brauchen. Und nehmen Sie mit, was Ihnen fehlt!"
+    ],
+    "tabella": [
+     [
+      "Datum des Tauschtags",
+      "14. September",
+      [
+       "14 September",
+       "14.9.",
+       "am 14. September",
+       "vierzehnter September",
+       "Samstag, 14. September"
+      ]
+     ],
+     [
+      "Uhrzeit, ab der getauscht wird",
+      "11",
+      [
+       "elf",
+       "11 Uhr",
+       "elf Uhr",
+       "ab 11 Uhr",
+       "ab elf"
+      ]
+     ],
+     [
+      "Höchstzahl der Teile pro Person",
+      "20",
+      [
+       "zwanzig",
+       "20 Teile",
+       "zwanzig Teile"
+      ]
+     ],
+     [
+      "Uhrzeit auf der kleinen Bühne",
+      "15",
+      [
+       "15 Uhr",
+       "um 15 Uhr",
+       "fünfzehn",
+       "drei Uhr",
+       "3 Uhr"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Alte Möbel darf man auch mitbringen.",
+      false
+     ],
+     [
+      "Für jedes Teil bekommt man eine Karte.",
+      true
+     ],
+     [
+      "Kuchen kostet Geld.",
+      true
+     ],
+     [
+      "Um neun Uhr wird schon getauscht.",
+      false
+     ],
+     [
+      "Der Tauschtag findet in einer Schule statt.",
+      false
+     ],
+     [
+      "Was übrig bleibt, wird abgeholt.",
+      true
+     ]
+    ],
+    "gloss": {
+     "tauschtag": "(der Tauschtag) día de trueque",
+     "zu schade": "(zu schade für den Müll) demasiado bueno para la basura, una lástima tirarlo",
+     "geschirr": "(das Geschirr) vajilla",
+     "höchstens": "como máximo",
+     "übrig": "(übrig bleiben) sobrar",
+     "sozialkaufhaus": "(das Sozialkaufhaus) tienda solidaria que vende barato cosas usadas"
+    },
+    "citas": {
+     "tabella": [
+      "Am Samstag, dem 14. September",
+      "ab elf wird getauscht",
+      "höchstens zwanzig Teile pro Person",
+      "Um 15 Uhr wird auf der kleinen Bühne gezeigt, wie aus einer alten Jeans eine Tasche gemacht wird."
+     ],
+     "info": [
+      "Möbel und große Geräte werden leider nicht angenommen.",
+      "Für jedes Teil bekommen Sie eine Karte",
+      "Geld wird nicht gebraucht, nur am Kuchenstand.",
+      "Von neun bis elf Uhr werden die Sachen abgegeben.",
+      "wird der Marktplatz wieder zum größten Kleiderschrank der Stadt",
+      "Das wird nicht weggeworfen, sondern von einem Sozialkaufhaus abgeholt."
+     ]
+    }
    }
   },
   {
    "week": 28,
    "level": "B2",
    "fuente": "w-28",
+   "ascolto": {
+    "title": "Zwei Straßen weiter",
+    "genre": "Gespräch mit der Großmutter",
+    "es": "Para un trabajo de la escuela, Paul graba a su abuela Renate. En agosto de 1961 ella vivía en el oeste de Berlín, y su hermana Helga, a dos cuadras, en el este.",
+    "speakers": [
+     "Paul",
+     "Oma Renate"
+    ],
+    "sexes": [
+     "m",
+     "f"
+    ],
+    "turns": [
+     [
+      "A",
+      "Oma, für die Schule machen wir ein Projekt über die Mauer. Darf ich das hier aufnehmen?"
+     ],
+     [
+      "B",
+      "Na klar. Aber du musst mich schon was fragen, sonst erzähle ich dir mein Kuchenrezept."
+     ],
+     [
+      "A",
+      "Also gut: Wo warst du am 13. August 1961?"
+     ],
+     [
+      "B",
+      "Im Bett! Das war doch ein Sonntag. Ich war einundzwanzig und war am Abend vorher tanzen gegangen. Als ich aufstand, hatten sie die Grenze schon geschlossen."
+     ],
+     [
+      "A",
+      "Und woher habt ihr das gewusst?"
+     ],
+     [
+      "B",
+      "Aus dem Radio. Bevor ich richtig wach war, stand meine Mutter schon im Mantel an der Tür. Meine Schwester Helga wohnte ja drüben, im Osten. Zwei Straßen weiter!"
+     ],
+     [
+      "A",
+      "Konntet ihr sie nicht anrufen?"
+     ],
+     [
+      "B",
+      "Ach, Junge! Telefonieren ging zwischen Ost- und West-Berlin schon seit 1952 nicht mehr. Wir sind also losgelaufen. Da lag Stacheldraht, und dahinter standen Soldaten. Nachdem wir eine Stunde gewartet hatten, kam Helga auf der anderen Seite aus dem Haus. Wir haben gewinkt. Mehr ging halt nicht."
+     ],
+     [
+      "A",
+      "Und wann habt ihr euch wieder umarmt?"
+     ],
+     [
+      "B",
+      "Weihnachten 1963. Mehr als zwei Jahre später! Da durften wir aus West-Berlin zum ersten Mal mit einem Passierschein rüber. Aber nur, wenn wir drüben Verwandte hatten."
+     ],
+     [
+      "A",
+      "Zum Glück hattest du eine Schwester."
+     ],
+     [
+      "B",
+      "Eben. Bevor ich den Schein bekam, habe ich sechs Stunden in der Kälte gestanden. Ich hatte Kaffee, Schokolade und Strümpfe eingepackt. Und während ich auf der Treppe noch überlegte, was ich sagen sollte, ging oben schon die Tür auf."
+     ],
+     [
+      "A",
+      "Und was hast du gesagt?"
+     ],
+     [
+      "B",
+      "«Du hast ja eine neue Frisur.» Stell dir das mal vor! Zwei Jahre gewartet, und dann so was."
+     ],
+     [
+      "A",
+      "Oh nein! Und Helga?"
+     ],
+     [
+      "B",
+      "Helga hat gesagt: «Und du bist zu spät, der Kaffee ist kalt.» Danach haben wir beide geweint. Am selben Abend musste ich wieder zurück."
+     ],
+     [
+      "A",
+      "Und heute wohnt sie einen Stock über dir."
+     ],
+     [
+      "B",
+      "Genau. Seitdem sie da oben wohnt, streiten wir jede Woche. Herrlich!"
+     ]
+    ],
+    "gloss": {
+     "drüben": "del otro lado (así se decía de un lado y del otro de la frontera)",
+     "rüber": "(wir durften rüber) para el otro lado: forma hablada de «hinüber»",
+     "stacheldraht": "(der Stacheldraht) alambre de púas",
+     "gewinkt": "(winken) saludado con la mano",
+     "halt": "(mehr ging halt nicht) más no se podía, y no había vuelta que darle",
+     "passierschein": "(der Passierschein) permiso para cruzar por el día",
+     "verwandte": "(der Verwandte) parientes",
+     "eben": "exacto, por eso mismo",
+     "strümpfe": "(der Strumpf) medias",
+     "frisur": "(die Frisur) peinado",
+     "ja": "(du hast ja eine neue Frisur) ¡pero si tenés…!: «ja» muestra sorpresa",
+     "vor": "(stell dir das mal vor!) ¡imaginate!",
+     "herrlich": "¡una maravilla!"
+    },
+    "questions": [
+     [
+      "Wie erfuhr die Familie, dass die Grenze zu war?",
+      [
+       "Durch einen Anruf von Helga",
+       "Durch einen Soldaten auf der Straße",
+       "Durch das Radio",
+       "Durch die Zeitung vom Montag"
+      ],
+      "Durch das Radio"
+     ],
+     [
+      "Warum lief die Familie sofort zur Grenze?",
+      [
+       "Sie wollte noch am selben Tag in den Osten ziehen",
+       "Helga hatte im Radio etwas gesagt",
+       "Renate arbeitete auf der anderen Seite",
+       "Helga konnte man nicht anrufen"
+      ],
+      "Helga konnte man nicht anrufen"
+     ],
+     [
+      "Wer durfte Weihnachten 1963 in den Osten?",
+      [
+       "Nur Leute mit Familie auf der anderen Seite",
+       "Alle, die lange genug in der Kälte gewartet hatten",
+       "Nur Leute über zwanzig Jahre",
+       "Alle, die Geschenke mitbrachten"
+      ],
+      "Nur Leute mit Familie auf der anderen Seite"
+     ],
+     [
+      "Warum sagt Renate zu Helga nur etwas über die Frisur?",
+      [
+       "Sie ist noch böse auf ihre Schwester",
+       "Vor Aufregung fällt ihr nichts Besseres ein",
+       "Sie erkennt ihre Schwester zuerst nicht",
+       "Ein Soldat steht neben den beiden und hört alles"
+      ],
+      "Vor Aufregung fällt ihr nichts Besseres ein"
+     ],
+     [
+      "Wie ist es heute zwischen den Schwestern?",
+      [
+       "Sie streiten oft und mögen sich trotz allem",
+       "Sie sehen sich nur noch an Weihnachten",
+       "Sie sprechen seit Jahren nicht mehr miteinander",
+       "Sie schreiben sich jede Woche einen Brief"
+      ],
+      "Sie streiten oft und mögen sich trotz allem"
+     ]
+    ],
+    "vf": [
+     [
+      "Renate war am Abend vor dem 13. August tanzen.",
+      "richtig"
+     ],
+     [
+      "Helga hatte 1961 schon zwei Kinder.",
+      "steht nicht im Text"
+     ],
+     [
+      "Helga wohnte in einem anderen Teil Deutschlands.",
+      "falsch"
+     ],
+     [
+      "Bei ihrem ersten Besuch durfte Renate eine Woche bleiben.",
+      "falsch"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Aus dem Radio.",
+      "Telefonieren ging zwischen Ost- und West-Berlin schon seit 1952 nicht mehr.",
+      "Aber nur, wenn wir drüben Verwandte hatten.",
+      "Zwei Jahre gewartet, und dann so was.",
+      "Seitdem sie da oben wohnt, streiten wir jede Woche. Herrlich!"
+     ],
+     "vf": [
+      "Ich war einundzwanzig und war am Abend vorher tanzen gegangen.",
+      "",
+      "Zwei Straßen weiter!",
+      "Am selben Abend musste ich wieder zurück."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1220,6 +1726,109 @@
     "t": "Schreib für ein Geschichtsprojekt eine Zusammenfassung von «Tunnel 29»: wann und wo, wer den Tunnel gebaut hat und warum, welche Probleme es gab und wie es ausging. Keine eigene Meinung, eigene Worte.",
     "es": "Resumen para un trabajo de historia: cuándo y dónde, quién hizo el túnel y por qué, qué problemas hubo y cómo terminó. Sin opinar, con tus palabras. Usá *nachdem, bevor, während*.",
     "model": "Der Text erzählt von einer Flucht aus Ostberlin im Jahr 1962. Nachdem die Grenze im August 1961 geschlossen worden war, lebten viele Familien getrennt.\n\nHasso Herschel war in den Westen gekommen, seine Schwester Anita dagegen wohnte mit Mann und Baby noch im Osten. Um sie zu holen, schloss er sich einer Gruppe von Studenten an, die einen Tunnel bauen wollten. Ungefähr dreißig Personen halfen mit. Sie begannen in einem Keller nahe der Mauer und arbeiteten mehrere Monate lang unter der Erde.\n\nDabei gab es große Schwierigkeiten. Immer wieder lief Wasser in den Gang, und außerdem fehlte das Geld. Erst als ein Fernsehsender aus den USA für die Filmrechte bezahlte, konnte es weitergehen. Einige Helfer kritisierten das später.\n\nIm September 1962 war der Tunnel endlich fertig. Innerhalb von zwei Tagen erreichten 29 Menschen den Westen, darunter auch Anita mit ihrer Familie. Heute erinnert eine Tafel an diese Flucht. Die damals kleine Tochter Astrid hat später sogar einen Film darüber gemacht."
+   },
+   "breve": {
+    "title": "Der Bahnhof, an dem kein Zug hielt",
+    "genre": "Audioguide",
+    "es": "La audioguía de la estación Nordbahnhof, en Berlín: por qué durante años los trenes pasaron sin parar.",
+    "speaker": "Audioguide",
+    "voice": 0,
+    "text": [
+     "Willkommen im Nordbahnhof. Bevor Sie zum Bahnsteig hinuntergehen, bleiben Sie bitte einen Moment stehen. Neunundzwanzig Jahre lang ist hier niemand ausgestiegen.",
+     "Am 13. August 1961 schloss die DDR die Grenze. Danach wurden die Eingänge des Bahnhofs zugemauert. Die Züge aus dem Westen fuhren aber weiter, denn die Linie begann und endete im Westen, und nur der Tunnel in der Mitte lag unter Ost-Berlin. Langsam und ohne Halt rollten sie durch den dunklen Bahnhof, während auf dem Bahnsteig bewaffnete Posten standen. Bald sprachen die Leute von Geisterbahnhöfen.",
+     "Rund fünfzehn solche Bahnhöfe gab es in der Stadt. Als Erste wurde die Station Jannowitzbrücke wieder geöffnet, zwei Tage nachdem die Mauer gefallen war. Der Nordbahnhof musste länger warten: Hier hielt erst am 1. September 1990 wieder ein Zug.",
+     "Die Ausstellung finden Sie im Zwischengeschoss. Der Eintritt ist frei. Nehmen Sie sich Zeit! Ihr Zug wartet zwar nicht, aber der nächste hält bestimmt."
+    ],
+    "tabella": [
+     [
+      "So viele Jahre lang ist hier niemand ausgestiegen",
+      "29",
+      [
+       "neunundzwanzig",
+       "29 Jahre",
+       "neunundzwanzig Jahre"
+      ]
+     ],
+     [
+      "Zahl der Geisterbahnhöfe in Berlin (ungefähr)",
+      "15",
+      [
+       "fünfzehn",
+       "rund 15",
+       "rund fünfzehn"
+      ]
+     ],
+     [
+      "Station, die als Erste wieder geöffnet wurde",
+      "Jannowitzbrücke",
+      [
+       "Jannowitz-Brücke",
+       "Station Jannowitzbrücke",
+       "Jannowitz"
+      ]
+     ],
+     [
+      "Tag, an dem im Nordbahnhof wieder ein Zug hielt",
+      "1. September 1990",
+      [
+       "1.9.1990",
+       "1 September 1990",
+       "am 1. September 1990",
+       "September 1990",
+       "1. September"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Die Züge fuhren langsam durch den Bahnhof.",
+      true
+     ],
+     [
+      "Die Fahrgäste konnten hier umsteigen.",
+      false
+     ],
+     [
+      "Auf dem Bahnsteig standen Posten mit Waffen.",
+      true
+     ],
+     [
+      "Der Nordbahnhof wurde als Erster wieder geöffnet.",
+      false
+     ],
+     [
+      "Für die Ausstellung muss man nichts bezahlen.",
+      true
+     ],
+     [
+      "Die Ausstellung ist unten auf dem Bahnsteig.",
+      false
+     ]
+    ],
+    "gloss": {
+     "zugemauert": "(zumauern) tapiadas",
+     "rollten": "(rollen) rodaban, pasaban despacio",
+     "bewaffnete": "armados",
+     "posten": "(der Posten) guardias",
+     "geisterbahnhöfen": "(der Geisterbahnhof) estaciones fantasma",
+     "zwischengeschoss": "(das Zwischengeschoss) entrepiso"
+    },
+    "citas": {
+     "tabella": [
+      "Neunundzwanzig Jahre lang ist hier niemand ausgestiegen.",
+      "Rund fünfzehn solche Bahnhöfe gab es in der Stadt.",
+      "Als Erste wurde die Station Jannowitzbrücke wieder geöffnet",
+      "Hier hielt erst am 1. September 1990 wieder ein Zug."
+     ],
+     "info": [
+      "Langsam und ohne Halt rollten sie durch den dunklen Bahnhof",
+      "Neunundzwanzig Jahre lang ist hier niemand ausgestiegen.",
+      "während auf dem Bahnsteig bewaffnete Posten standen",
+      "Als Erste wurde die Station Jannowitzbrücke wieder geöffnet",
+      "Der Eintritt ist frei.",
+      "Die Ausstellung finden Sie im Zwischengeschoss."
+     ]
+    }
    }
   },
   {
@@ -1348,6 +1957,204 @@
      ]
     }
    },
+   "ascolto": {
+    "title": "Ein Jahr nach dem Abi",
+    "genre": "Gespräch an der Haltestelle",
+    "es": "Lena y Malte terminaron juntos el secundario. Un año después se cruzan a las seis y media de la mañana en la parada: ella va a la biblioteca de la facultad; él, a trabajar a un techo.",
+    "speakers": [
+     "Lena",
+     "Malte"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Malte? Das gibt's doch nicht! Was machst du denn um halb sieben an der Haltestelle?"
+     ],
+     [
+      "B",
+      "Na, zur Arbeit fahren! Und du? Kommst du von einer Party, oder kannst du nicht schlafen?"
+     ],
+     [
+      "A",
+      "Weder noch. Ich hole mir einen Platz in der Bibliothek. Um acht ist da schon alles voll. Am Freitag habe ich Prüfung, Strafrecht."
+     ],
+     [
+      "B",
+      "Stimmt, du studierst ja Jura. Und, wie ist es so?"
+     ],
+     [
+      "A",
+      "Na ja. Sowohl spannend als auch furchtbar. Aber sag mal, du warst doch der mit der Eins in Mathe. Ich dachte, du bist auch an der Uni."
+     ],
+     [
+      "B",
+      "War ich ja, ein Semester Informatik. Dann habe ich abgebrochen. Jetzt lerne ich Dachdecker."
+     ],
+     [
+      "A",
+      "Echt? Und was haben deine Eltern gesagt?"
+     ],
+     [
+      "B",
+      "Meine Mutter war froh. Und mein Vater hat zwar nichts gesagt, aber er hat drei Tage lang sehr laut nichts gesagt."
+     ],
+     [
+      "A",
+      "Oje! Und ist das nicht hart, so im Winter?"
+     ],
+     [
+      "B",
+      "Klar. Im Januar spürst du da oben weder Finger noch Füße. Aber um vier habe ich Feierabend, und ich verdiene schon Geld. Nicht viel, aber halt jeden Monat."
+     ],
+     [
+      "A",
+      "Ich kellnere am Wochenende, und Ende des Monats gibt es bei mir nur noch Nudeln."
+     ],
+     [
+      "B",
+      "Siehst du! Und je höher das Dach, desto schöner die Aussicht."
+     ],
+     [
+      "A",
+      "Und du vermisst die Uni gar nicht?"
+     ],
+     [
+      "B",
+      "Doch, manchmal schon. Nicht die Vorlesungen, eher die Leute. In der Firma bin ich mit Abstand der Jüngste. In der Pause wird entweder über Fußball geredet oder gar nicht."
+     ],
+     [
+      "A",
+      "Weißt du, was mich stört? In meiner Familie fragen immer alle, was ich später mal verdiene. Keiner fragt, ob es mir Spaß macht."
+     ],
+     [
+      "B",
+      "Und? Macht es dir Spaß?"
+     ],
+     [
+      "A",
+      "Hm. Frag mich das mal am Samstag."
+     ],
+     [
+      "B",
+      "Weißt du was? Wir decken gerade das Dach vom alten Theater, gleich neben deiner Uni. Komm doch in der Mittagspause vorbei, ich winke dir von oben."
+     ],
+     [
+      "A",
+      "Abgemacht! Und wenn ich durchfalle, fängst du mich auf?"
+     ],
+     [
+      "B",
+      "Ach was, du fällst nicht durch. Und wenn doch: Wir suchen noch Lehrlinge!"
+     ]
+    ],
+    "gloss": {
+     "gibt's": "(das gibt's doch nicht!) ¡no lo puedo creer!",
+     "strafrecht": "(das Strafrecht) derecho penal",
+     "dachdecker": "(der Dachdecker) techista, el que hace techos",
+     "oje": "uy",
+     "spürst": "(spüren) sentís",
+     "feierabend": "(der Feierabend) la hora de salir del trabajo",
+     "halt": "(aber halt jeden Monat) pero eso sí, todos los meses",
+     "kellnere": "(kellnern) trabajo de moza",
+     "aussicht": "(die Aussicht) vista",
+     "doch": "(vermisst du die Uni nicht? — Doch) sí, la extraño: contesta que sí a una pregunta con «no»",
+     "abstand": "(mit Abstand) por lejos",
+     "decken": "(ein Dach decken) techar, poner las tejas",
+     "winke": "(winken) saludo con la mano",
+     "abgemacht": "¡trato hecho!",
+     "fängst": "(auffangen) me atajás",
+     "lehrlinge": "(der Lehrling) aprendices"
+    },
+    "questions": [
+     [
+      "Warum ist Lena so früh unterwegs?",
+      [
+       "Ihre Prüfung beginnt um acht Uhr",
+       "Später findet sie dort keinen Platz mehr",
+       "Sie kommt gerade von der Arbeit im Restaurant",
+       "Sie will Malte an der Haltestelle treffen"
+      ],
+      "Später findet sie dort keinen Platz mehr"
+     ],
+     [
+      "Wie reagierte Maltes Vater, als sein Sohn das Studium abbrach?",
+      [
+       "Er war froh und zeigte es auch",
+       "Er schimpfte drei Tage lang laut",
+       "Er suchte ihm schnell eine neue Uni",
+       "Er sprach nicht, aber man merkte den Ärger"
+      ],
+      "Er sprach nicht, aber man merkte den Ärger"
+     ],
+     [
+      "Was fehlt Malte in seiner neuen Arbeit?",
+      [
+       "Leute in seinem Alter",
+       "Ein fester Lohn jeden Monat",
+       "Ein früher Feierabend",
+       "Eine schöne Aussicht"
+      ],
+      "Leute in seinem Alter"
+     ],
+     [
+      "Was stört Lena an ihrer Familie?",
+      [
+       "Niemand glaubt, dass sie die Prüfung schafft",
+       "Alle wollen, dass sie mehr arbeitet",
+       "Es geht immer nur um das Geld von morgen",
+       "Keiner fragt, wann sie fertig wird"
+      ],
+      "Es geht immer nur um das Geld von morgen"
+     ],
+     [
+      "Was antwortet Lena auf die Frage, ob ihr das Studium Spaß macht?",
+      [
+       "Sie sagt sofort und deutlich Ja",
+       "Sie will erst die Prüfung hinter sich haben",
+       "Sie möchte das Studium lieber heute noch abbrechen",
+       "Sie findet die Frage nicht wichtig"
+      ],
+      "Sie will erst die Prüfung hinter sich haben"
+     ]
+    ],
+    "vf": [
+     [
+      "Malte hat nach dem Abitur zuerst studiert.",
+      "richtig"
+     ],
+     [
+      "Malte bekommt während der Ausbildung noch kein Geld.",
+      "falsch"
+     ],
+     [
+      "Malte arbeitet gerade in der Nähe von Lenas Uni.",
+      "richtig"
+     ],
+     [
+      "Lena möchte später Richterin werden.",
+      "steht nicht im Text"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Um acht ist da schon alles voll.",
+      "er hat drei Tage lang sehr laut nichts gesagt",
+      "In der Firma bin ich mit Abstand der Jüngste.",
+      "In meiner Familie fragen immer alle, was ich später mal verdiene.",
+      "Am Freitag habe ich Prüfung, Strafrecht. […] Frag mich das mal am Samstag."
+     ],
+     "vf": [
+      "War ich ja, ein Semester Informatik. Dann habe ich abgebrochen.",
+      "ich verdiene schon Geld. Nicht viel, aber halt jeden Monat.",
+      "Wir decken gerade das Dach vom alten Theater, gleich neben deiner Uni.",
+      ""
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1390,12 +2197,319 @@
     "t": "Im Forum einer Zeitung wird über den Kommentar «Meister oder Master?» diskutiert. Schreib einen Beitrag: Fass die These des Autors in einem Satz zusammen, sag, ob du zustimmst, vergleiche mit deinem Land und gib jungen Leuten einen Rat.",
     "es": "Aporte a un foro: la tesis del autor en una oración, tu posición, la comparación con tu país y un consejo. Usá dos conectores de dos partes.",
     "model": "Hallo zusammen,\n\nder Autor des Kommentars meint, dass eine Lehre genauso viel wert ist wie ein Studium, dass wir das aber nicht wirklich glauben. Ich stimme ihm zu, allerdings nicht in allen Punkten.\n\nBei uns in Argentinien ist es noch extremer. Dort studiert, wer kann, und wer nicht studiert, muss es ständig erklären. Mein Cousin ist Elektriker. Er hat sowohl mehr Arbeit als auch mehr Geld als ich, aber meine Oma fragt ihn jedes Jahr, wann er «etwas Richtiges» lernt. Der Blick ist also auch bei uns das Problem, nicht der Beruf.\n\nEinerseits verstehe ich die Eltern: Sie wollen Sicherheit für ihre Kinder. Andererseits gibt es diese Sicherheit nirgends mehr, weder an der Universität noch im Betrieb.\n\nMein Rat ist deshalb einfach: Ihr solltet zuerst ein Praktikum machen, am besten zwei, und dann entscheiden. Man merkt schnell, ob man lieber mit den Händen oder mit Büchern arbeitet.\n\nViele Grüße\nNico"
+   },
+   "breve": {
+    "title": "Nachricht von der Tischlerei",
+    "genre": "Nachricht auf der Mailbox",
+    "es": "Un mensaje de voz: la dueña de una carpintería llama a un chico que se postuló para aprender el oficio.",
+    "speaker": "Sabine Brandner",
+    "voice": 1,
+    "text": [
+     "Guten Tag, Herr Kessler, hier ist Sabine Brandner von der Tischlerei Brandner. Sie haben sich bei uns für eine Ausbildung beworben, und uns haben sowohl Ihr Zeugnis als auch die Fotos von Ihrem Tisch gut gefallen.",
+     "Bevor wir uns entscheiden, möchten wir Sie aber kennenlernen. Können Sie nächste Woche drei Tage bei uns mitarbeiten, von Dienstag bis Donnerstag? Wir fangen um sieben Uhr an, und um Viertel nach vier ist Schluss. Das Mittagessen bezahlen wir.",
+     "Mitbringen müssen Sie weder Werkzeug noch Handschuhe, das bekommen Sie alles von uns. Wichtig sind nur feste Schuhe und, na ja, gute Laune. Sie finden uns in der Gartenstraße 18, im Hof hinter der Bäckerei.",
+     "Rufen Sie mich doch bitte bis Freitag zurück, entweder im Büro oder auf dem Handy. Die Nummern stehen in unserem Brief, meine Durchwahl im Büro ist die 24. Vielen Dank und auf Wiederhören!"
+    ],
+    "tabella": [
+     [
+      "Beginn der Arbeit (Uhrzeit)",
+      "7",
+      [
+       "sieben",
+       "7 Uhr",
+       "sieben Uhr",
+       "um 7 Uhr",
+       "um sieben"
+      ]
+     ],
+     [
+      "Ende der Arbeit (Uhrzeit)",
+      "16.15",
+      [
+       "16:15",
+       "16.15 Uhr",
+       "16 Uhr 15",
+       "Viertel nach vier",
+       "4.15",
+       "um Viertel nach vier"
+      ]
+     ],
+     [
+      "Hausnummer in der Gartenstraße",
+      "18",
+      [
+       "achtzehn",
+       "Nummer 18"
+      ]
+     ],
+     [
+      "Tag, bis zu dem Herr Kessler zurückrufen soll",
+      "Freitag",
+      [
+       "bis Freitag",
+       "am Freitag"
+      ]
+     ],
+     [
+      "Durchwahl im Büro",
+      "24",
+      [
+       "vierundzwanzig",
+       "die 24"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Herr Kessler hat Fotos von einem Tisch geschickt.",
+      true
+     ],
+     [
+      "Er hat den Ausbildungsplatz schon sicher.",
+      false
+     ],
+     [
+      "Er soll sein eigenes Werkzeug mitbringen.",
+      false
+     ],
+     [
+      "Das Mittagessen kostet ihn nichts.",
+      true
+     ],
+     [
+      "Er soll eine ganze Woche mitarbeiten.",
+      false
+     ],
+     [
+      "Er braucht feste Schuhe.",
+      true
+     ]
+    ],
+    "gloss": {
+     "tischlerei": "(die Tischlerei) carpintería",
+     "werkzeug": "(das Werkzeug) herramientas",
+     "handschuhe": "(der Handschuh) guantes",
+     "laune": "(die Laune) humor, ánimo",
+     "durchwahl": "(die Durchwahl) número de interno"
+    },
+    "citas": {
+     "tabella": [
+      "Wir fangen um sieben Uhr an",
+      "um Viertel nach vier ist Schluss",
+      "Sie finden uns in der Gartenstraße 18",
+      "Rufen Sie mich doch bitte bis Freitag zurück",
+      "meine Durchwahl im Büro ist die 24"
+     ],
+     "info": [
+      "die Fotos von Ihrem Tisch",
+      "Bevor wir uns entscheiden, möchten wir Sie aber kennenlernen.",
+      "Mitbringen müssen Sie weder Werkzeug noch Handschuhe",
+      "Das Mittagessen bezahlen wir.",
+      "von Dienstag bis Donnerstag",
+      "Wichtig sind nur feste Schuhe"
+     ]
+    }
    }
   },
   {
    "week": 30,
    "level": "B2",
    "fuente": "w-30",
+   "ascolto": {
+    "title": "Das Ticket im Kochbuch",
+    "genre": "Familiengespräch",
+    "es": "De un libro de cocina viejo se cae un pasaje de barco a Buenos Aires, de 1924, sin usar. Mara le pregunta a su tío Rolf qué pasó.",
+    "speakers": [
+     "Mara",
+     "Onkel Rolf"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Onkel Rolf, schau mal, was aus dem alten Kochbuch gefallen ist! Eine Schiffskarte. Hamburg – Buenos Aires, 12. April 1924, dritte Klasse."
+     ],
+     [
+      "B",
+      "Ach, die gibt es noch! Das ist die Karte von deinem Urgroßvater Emil."
+     ],
+     [
+      "A",
+      "Emil war in Argentinien?"
+     ],
+     [
+      "B",
+      "Eben nicht! Er ist nie gefahren. Schau mal genau hin: Die Karte ist wie neu."
+     ],
+     [
+      "A",
+      "Und warum nicht? Hatte er Angst?"
+     ],
+     [
+      "B",
+      "Ach was! Der Koffer war gepackt, er hatte sich von allen verabschiedet. Und auf dem Weg zum Hafen sieht er eine junge Frau mit einem kaputten Fahrrad."
+     ],
+     [
+      "A",
+      "Nein! Uroma Grete?"
+     ],
+     [
+      "B",
+      "Genau die. Er hat ihr die Kette repariert. Eine Viertelstunde, hat er immer gesagt. Na ja, es waren wohl eher zwei Stunden. Und als er endlich am Hafen ankam, war das Schiff weg."
+     ],
+     [
+      "A",
+      "Oh nein! Da hätte ich geweint."
+     ],
+     [
+      "B",
+      "Er auch! Grete hat mir erzählt, er hat auf seinem Koffer gesessen, als wäre die Welt untergegangen."
+     ],
+     [
+      "A",
+      "Und wenn das Fahrrad nicht kaputt gewesen wäre?"
+     ],
+     [
+      "B",
+      "Dann wäre Emil nach Buenos Aires gefahren, hätte dort vielleicht eine Bäckerei aufgemacht, und uns beide würde es gar nicht geben."
+     ],
+     [
+      "A",
+      "Komische Vorstellung. Hat er es denn später mal bereut? Ich meine, drüben hätte er vielleicht ein besseres Leben gehabt."
+     ],
+     [
+      "B",
+      "Weißt du, das habe ich ihn auch mal gefragt. Er hat lange überlegt, und dann hat er gesagt: «Ich wäre gern Argentinier geworden. Aber nicht ohne Grete.»"
+     ],
+     [
+      "A",
+      "Ist das schön! Hätte ich ihn doch bloß kennengelernt!"
+     ],
+     [
+      "B",
+      "Du hättest ihn gemocht. Und das Beste kommt ja noch: Weißt du, was er Grete jedes Jahr am 12. April geschenkt hat?"
+     ],
+     [
+      "A",
+      "Blumen?"
+     ],
+     [
+      "B",
+      "Eine Fahrradkette."
+     ],
+     [
+      "A",
+      "Nein! Also, die Karte muss in einen Rahmen. An die Wand, über das Sofa."
+     ],
+     [
+      "B",
+      "Unbedingt. Das ist schließlich die beste Reise, die unsere Familie nie gemacht hat."
+     ]
+    ],
+    "gloss": {
+     "schiffskarte": "(die Schiffskarte) pasaje de barco",
+     "urgroßvater": "(der Urgroßvater) bisabuelo",
+     "uroma": "(die Uroma) bisabuela",
+     "eben": "(eben nicht) justamente no",
+     "was": "(ach was!) ¡qué va!",
+     "verabschiedet": "(sich verabschieden) despedido",
+     "kette": "(die Kette) cadena",
+     "wohl": "(es waren wohl eher zwei Stunden) habrán sido más bien dos horas",
+     "bereut": "(bereuen) lamentado, arrepentido",
+     "kennengelernt": "(hätte ich ihn doch bloß kennengelernt!) ¡ojalá lo hubiera conocido!",
+     "rahmen": "(der Rahmen) marco",
+     "unbedingt": "sin falta, obvio",
+     "schließlich": "al fin y al cabo"
+    },
+    "questions": [
+     [
+      "Woran sieht man, dass die Schiffskarte nie benutzt wurde?",
+      [
+       "Auf der Rückseite steht ein Brief",
+       "Das Datum der Reise fehlt",
+       "Sie sieht noch ganz neu aus",
+       "Es steht kein Name darauf"
+      ],
+      "Sie sieht noch ganz neu aus"
+     ],
+     [
+      "Warum kam Emil zu spät zum Hafen?",
+      [
+       "Er half einer Frau mit ihrem Rad",
+       "Er hatte seinen Koffer nicht gepackt",
+       "Er hatte im letzten Moment Angst",
+       "Er hatte den falschen Tag im Kopf"
+      ],
+      "Er half einer Frau mit ihrem Rad"
+     ],
+     [
+      "Was will Rolf mit «eher zwei Stunden» sagen?",
+      [
+       "Emil konnte keine Fahrräder reparieren",
+       "Die junge Frau hat Emil gut gefallen",
+       "Der Weg zum Hafen war sehr lang",
+       "Das Schiff ist zu früh losgefahren"
+      ],
+      "Die junge Frau hat Emil gut gefallen"
+     ],
+     [
+      "Wie dachte Emil später über die verpasste Reise?",
+      [
+       "Er wollte nie wieder darüber sprechen",
+       "Er war sein Leben lang böse auf Grete",
+       "Er wollte sie als alter Mann noch machen",
+       "Mit Grete war ihm das Leben hier lieber"
+      ],
+      "Mit Grete war ihm das Leben hier lieber"
+     ],
+     [
+      "Warum bekam Grete jedes Jahr eine Fahrradkette?",
+      [
+       "Zur Erinnerung an ihren ersten Tag",
+       "Weil ihr Rad so oft kaputt war",
+       "Weil Emil in einem Fahrradladen arbeitete",
+       "Als Ersatz für die Reise nach Argentinien"
+      ],
+      "Zur Erinnerung an ihren ersten Tag"
+     ]
+    ],
+    "vf": [
+     [
+      "Mara hat ihren Urgroßvater noch gekannt.",
+      "falsch"
+     ],
+     [
+      "Rolf hat mit Emil über die Reise gesprochen.",
+      "richtig"
+     ],
+     [
+      "Grete wollte auch nach Argentinien auswandern.",
+      "steht nicht im Text"
+     ],
+     [
+      "Mara möchte die Karte an die Wand hängen.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Die Karte ist wie neu.",
+      "Er hat ihr die Kette repariert.",
+      "Eine Viertelstunde, hat er immer gesagt. Na ja, es waren wohl eher zwei Stunden.",
+      "«Ich wäre gern Argentinier geworden. Aber nicht ohne Grete.»",
+      "Er hat ihr die Kette repariert. […] Weißt du, was er Grete jedes Jahr am 12. April geschenkt hat?"
+     ],
+     "vf": [
+      "Hätte ich ihn doch bloß kennengelernt!",
+      "Weißt du, das habe ich ihn auch mal gefragt.",
+      "",
+      "Also, die Karte muss in einen Rahmen. An die Wand, über das Sofa."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1437,6 +2551,115 @@
     "t": "Du hast «Ein Tag zu spät» gelesen. Schreib einer Freundin eine Mail: Erzähl ihr kurz, was Walter Benjamin passiert ist, überleg, was gewesen wäre, wenn …, und erzähl von einem Zufall in deinem eigenen Leben (er darf klein sein).",
     "es": "Mail a una amiga: contale qué le pasó a Benjamin, qué habría pasado si…, y una casualidad de tu vida, aunque sea chica. Usá *wäre … gekommen, hätte … gewusst*. Registro informal.",
     "model": "Liebe Sofía,\n\nich muss dir von einem Text erzählen, der mir nicht aus dem Kopf geht. Er handelt von Walter Benjamin, dem Philosophen. 1940 floh er zu Fuß über die Berge nach Spanien, denn in Frankreich war er nicht mehr sicher. Er war krank, trotzdem trug er eine schwere Tasche. Als er ankam, durfte plötzlich niemand mehr ins Land. In der Nacht hat er sich wahrscheinlich das Leben genommen. Am nächsten Tag konnten die anderen weiterfahren.\n\nWäre er einen Tag früher gekommen, hätte er alles geschafft! Er wäre nach New York gereist und hätte vielleicht noch zehn Bücher geschrieben. Ist das nicht furchtbar? Ein einziger Tag.\n\nSeitdem denke ich über Zufälle nach. Mein größter Zufall war zum Glück ein schöner: Wenn ich damals den Bus nicht verpasst hätte, hätte ich Lucas nie kennengelernt. Er stand auch zu spät an der Haltestelle und fluchte. Jetzt sind wir seit vier Jahren zusammen.\n\nUnd du? Gibt es bei dir auch so einen Tag?\n\nIch umarme dich\nDeine Paula"
+   },
+   "breve": {
+    "title": "Glück im Altpapier",
+    "genre": "Radionachrichten",
+    "es": "El cierre de un noticiero de radio: dos casualidades con final feliz y el pronóstico.",
+    "speaker": "Nachrichtensprecherin",
+    "voice": 1,
+    "text": [
+     "Zum Schluss noch zwei Meldungen über den Zufall. Kassel: Eine Rentnerin hätte beinahe einen Millionengewinn weggeworfen. Die Achtundsechzigjährige hatte im Juli einen Lottoschein gekauft und ihn dann in einer Zeitung vergessen.",
+     "Am Dienstag brachte sie ihr Altpapier zum Container. Hätte es nicht geregnet, wäre der Schein wohl für immer verschwunden. So aber wurde die oberste Zeitung nass, die Frau nahm sie noch einmal in die Hand, und der Schein fiel auf die Straße. Der Gewinn: 1,8 Millionen Euro. «Ich hätte mich mein Leben lang geärgert», sagte sie. Kaufen will sie erst mal nur eins: eine neue Lesebrille.",
+     "Auch in Bremen hat der Zufall geholfen. Ein Musiker hatte seine Trompete im Zug liegen lassen. Eine Reisende nahm sie mit, und weil sie am Abend ins Konzert ging, stand sie plötzlich vor dem Mann, dem das Instrument gehörte. Das Konzert begann nur zwölf Minuten später als geplant.",
+     "Und das Wetter: Morgen regnet es im Norden weiter. Passen Sie also gut auf Ihr Altpapier auf!"
+    ],
+    "tabella": [
+     [
+      "Alter der Rentnerin",
+      "68",
+      [
+       "achtundsechzig",
+       "68 Jahre",
+       "Achtundsechzigjährige"
+      ]
+     ],
+     [
+      "Gewinn (in Millionen Euro)",
+      "1,8",
+      [
+       "1.8",
+       "1,8 Millionen",
+       "1,8 Millionen Euro",
+       "eins Komma acht",
+       "1 800 000"
+      ]
+     ],
+     [
+      "Tag, an dem sie das Altpapier wegbrachte",
+      "Dienstag",
+      [
+       "am Dienstag"
+      ]
+     ],
+     [
+      "Stadt, in der das Konzert stattfand",
+      "Bremen",
+      [
+       "in Bremen"
+      ]
+     ],
+     [
+      "Das Konzert begann so viele Minuten später",
+      "12",
+      [
+       "zwölf",
+       "12 Minuten",
+       "zwölf Minuten"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Der Lottoschein lag in einer Zeitung.",
+      true
+     ],
+     [
+      "Die Frau will jetzt eine Weltreise machen.",
+      false
+     ],
+     [
+      "Ohne den Regen wäre der Schein weg gewesen.",
+      true
+     ],
+     [
+      "Der Musiker musste das Konzert absagen.",
+      false
+     ],
+     [
+      "Morgen ist es im Norden trocken.",
+      false
+     ],
+     [
+      "Der Musiker hatte sein Instrument im Zug vergessen.",
+      true
+     ]
+    ],
+    "gloss": {
+     "beinahe": "casi",
+     "lottoschein": "(der Lottoschein) boleta de la lotería",
+     "gewinn": "(der Gewinn) premio",
+     "altpapier": "(das Altpapier) papel para reciclar",
+     "lesebrille": "(die Lesebrille) anteojos para leer",
+     "trompete": "(die Trompete) trompeta"
+    },
+    "citas": {
+     "tabella": [
+      "Die Achtundsechzigjährige",
+      "Der Gewinn: 1,8 Millionen Euro.",
+      "Am Dienstag brachte sie ihr Altpapier zum Container.",
+      "Auch in Bremen hat der Zufall geholfen.",
+      "Das Konzert begann nur zwölf Minuten später als geplant."
+     ],
+     "info": [
+      "hatte im Juli einen Lottoschein gekauft und ihn dann in einer Zeitung vergessen",
+      "Kaufen will sie erst mal nur eins: eine neue Lesebrille.",
+      "Hätte es nicht geregnet, wäre der Schein wohl für immer verschwunden.",
+      "Das Konzert begann nur zwölf Minuten später als geplant.",
+      "Morgen regnet es im Norden weiter.",
+      "Ein Musiker hatte seine Trompete im Zug liegen lassen."
+     ]
+    }
    }
   },
   {
@@ -1567,6 +2790,212 @@
      ]
     }
    },
+   "ascolto": {
+    "title": "Da muss nur Luft raus",
+    "genre": "Gespräch mit dem Hausmeister",
+    "es": "La calefacción de la señora Albers no anda desde el viernes. Por fin llega el señor Kowalski, el encargado del edificio.",
+    "speakers": [
+     "Frau Albers, Mieterin",
+     "Herr Kowalski, Hausmeister"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Herr Kowalski, endlich! Kommen Sie rein, aber lassen Sie die Jacke lieber an. Im Wohnzimmer sind es vierzehn Grad."
+     ],
+     [
+      "B",
+      "Na, dann schauen wir mal. Seit wann ist die Heizung denn kalt?"
+     ],
+     [
+      "A",
+      "Seit Freitag. Und sie gluckert! Nachts klingt das, als würde jemand unter Wasser reden."
+     ],
+     [
+      "B",
+      "Das ist doch ein gutes Zeichen."
+     ],
+     [
+      "A",
+      "Ein gutes Zeichen?"
+     ],
+     [
+      "B",
+      "Ja, klar. Wenn es gluckert, ist Luft drin. Da muss nichts ausgetauscht werden, da muss nur Luft raus. Haben Sie so einen kleinen Schlüssel für die Heizung?"
+     ],
+     [
+      "A",
+      "Einen was?"
+     ],
+     [
+      "B",
+      "Macht nichts, ich habe immer drei dabei. Aber ein Glas brauche ich, und einen alten Lappen."
+     ],
+     [
+      "A",
+      "Hier, bitte. Muss die Heizung nicht zuerst ausgeschaltet werden?"
+     ],
+     [
+      "B",
+      "Doch, doch. Ist schon erledigt: Die Pumpe unten im Keller ist vorhin ausgeschaltet worden, von mir. So, jetzt halten Sie mal das Glas unter das Ventil. Nicht so weit weg!"
+     ],
+     [
+      "A",
+      "Es zischt! Ist das gefährlich?"
+     ],
+     [
+      "B",
+      "Ach was, das ist nur die Luft. Und jetzt kommt gleich Wasser. Sehen Sie? Fertig, Ventil zu."
+     ],
+     [
+      "A",
+      "Wie, das war's schon? Und dafür habe ich drei Nächte im Skianzug geschlafen?"
+     ],
+     [
+      "B",
+      "Tja, das wird einem halt nicht gesagt. Eigentlich sollte das jeden Herbst gemacht werden, in jeder Wohnung. Und das können Sie sogar selbst."
+     ],
+     [
+      "A",
+      "Aber in der Anleitung steht: «Das Gerät darf nur vom Fachmann geöffnet werden.»"
+     ],
+     [
+      "B",
+      "Damit ist der große Kessel im Keller gemeint, nicht Ihr Heizkörper hier."
+     ],
+     [
+      "A",
+      "Und was kostet mich das jetzt?"
+     ],
+     [
+      "B",
+      "Nichts. Aber eins muss noch erledigt werden: Unten muss der Wasserdruck geprüft werden. Wenn viel Luft rauskommt, fehlt nämlich oft Wasser."
+     ],
+     [
+      "A",
+      "Trinken Sie vorher wenigstens einen Kaffee?"
+     ],
+     [
+      "B",
+      "Da sage ich nicht Nein. Sagen Sie mal, der Wasserhahn da in der Küche, tropft der schon lange?"
+     ],
+     [
+      "A",
+      "Der? Na ja, seit ungefähr zwei Jahren."
+     ],
+     [
+      "B",
+      "Zwei Jahre! Frau Albers, der Kaffee muss warten."
+     ]
+    ],
+    "gloss": {
+     "gluckert": "(gluckern) hace glu glu",
+     "raus": "(da muss nur Luft raus) solo hay que sacarle el aire: forma hablada de «heraus»",
+     "lappen": "(der Lappen) trapo",
+     "vorhin": "hace un rato",
+     "ventil": "(das Ventil) válvula",
+     "zischt": "(zischen) hace «pssss»",
+     "tja": "y bueno…",
+     "halt": "(das wird einem halt nicht gesagt) eso, claro, nadie te lo dice",
+     "skianzug": "(der Skianzug) traje de esquí",
+     "fachmann": "(der Fachmann) especialista, técnico",
+     "kessel": "(der Kessel) caldera",
+     "gemeint": "(damit ist … gemeint) eso se refiere a…",
+     "heizkörper": "(der Heizkörper) radiador",
+     "wasserdruck": "(der Wasserdruck) presión del agua",
+     "nämlich": "es que",
+     "tropft": "(tropfen) gotea"
+    },
+    "questions": [
+     [
+      "Warum gefällt dem Hausmeister das Geräusch?",
+      [
+       "Er hört daran, dass die Heizung neu ist",
+       "Er weiß jetzt, dass nur Luft drin ist",
+       "Er merkt so, dass die Pumpe läuft",
+       "Er findet die Wohnung dadurch schneller"
+      ],
+      "Er weiß jetzt, dass nur Luft drin ist"
+     ],
+     [
+      "Was muss Frau Albers bei der Reparatur tun?",
+      [
+       "Das Glas unter das Ventil halten",
+       "Im Keller die Pumpe ausschalten",
+       "Den Schlüssel aus dem Keller holen",
+       "Einen Fachmann anrufen"
+      ],
+      "Das Glas unter das Ventil halten"
+     ],
+     [
+      "Warum erwähnt Frau Albers den Skianzug?",
+      [
+       "Sie will am Wochenende in die Berge",
+       "Herr Kowalski soll sich wärmer anziehen",
+       "Sie sucht ihn schon seit drei Nächten",
+       "Sie hat lange für eine Kleinigkeit gefroren"
+      ],
+      "Sie hat lange für eine Kleinigkeit gefroren"
+     ],
+     [
+      "Für welches Gerät gilt der Satz aus der Anleitung?",
+      [
+       "Für den Heizkörper im Wohnzimmer",
+       "Für den Wasserhahn in der Küche",
+       "Für den Kessel im Keller",
+       "Für alle Heizkörper im Haus"
+      ],
+      "Für den Kessel im Keller"
+     ],
+     [
+      "Warum muss der Kaffee am Ende warten?",
+      [
+       "Herr Kowalski will gleich den Wasserhahn reparieren",
+       "Herr Kowalski muss sofort zu einer anderen Mieterin",
+       "Herr Kowalski trinkt bei der Arbeit nie Kaffee",
+       "Herr Kowalski findet den Kaffee noch zu heiß"
+      ],
+      "Herr Kowalski will gleich den Wasserhahn reparieren"
+     ]
+    ],
+    "vf": [
+     [
+      "Frau Albers wohnt allein in der Wohnung.",
+      "steht nicht im Text"
+     ],
+     [
+      "Die Pumpe wurde vor der Reparatur ausgeschaltet.",
+      "richtig"
+     ],
+     [
+      "Frau Albers muss vierzig Euro bezahlen.",
+      "falsch"
+     ],
+     [
+      "Im Keller muss noch etwas geprüft werden.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Wenn es gluckert, ist Luft drin. Da muss nichts ausgetauscht werden, da muss nur Luft raus.",
+      "So, jetzt halten Sie mal das Glas unter das Ventil.",
+      "Wie, das war's schon? Und dafür habe ich drei Nächte im Skianzug geschlafen?",
+      "Damit ist der große Kessel im Keller gemeint, nicht Ihr Heizkörper hier.",
+      "der Wasserhahn da in der Küche, tropft der schon lange? […] Zwei Jahre! Frau Albers, der Kaffee muss warten."
+     ],
+     "vf": [
+      "",
+      "Die Pumpe unten im Keller ist vorhin ausgeschaltet worden, von mir.",
+      "Und was kostet mich das jetzt? […] Nichts.",
+      "Unten muss der Wasserdruck geprüft werden."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1607,12 +3036,313 @@
     "t": "Du bist der Erzähler. Schreib einen Beschwerdebrief an die Firma: Schildere kurz, was passiert ist, erkläre, warum du mit dem Kundendienst unzufrieden bist, und fordere das Geld für den Kostenvoranschlag zurück. Setz eine Frist.",
     "es": "Carta de reclamo a la empresa: qué pasó, por qué no estás conforme, qué pedís y hasta cuándo. Registro formal, con *Sie*. Usá *muss … werden* o *ist zu*.",
     "model": "Sehr geehrte Damen und Herren,\n\nam 6. Mai blieb meine Waschmaschine mit der Meldung «E18» stehen. Laut Anleitung muss in diesem Fall der Kundendienst gerufen werden. Das habe ich getan.\n\nIhr Techniker war elf Minuten in meiner Wohnung und erklärte, die Pumpe müsse ausgetauscht werden. Dafür erhielt ich einen Kostenvoranschlag über 312 Euro. Zwei Tage später hat mein Nachbar das Sieb gereinigt. Seitdem funktioniert das Gerät wieder. Die Pumpe war also nie kaputt.\n\nIch bin sehr unzufrieden. Ein Fachmann hätte zuerst das Sieb prüfen müssen, denn in Ihrer eigenen Anleitung steht, dass es regelmäßig zu reinigen ist. Dass man mir stattdessen eine teure Reparatur anbietet, kann ich nicht akzeptieren.\n\nDeshalb fordere ich Sie auf, mir die 79 Euro für den Kostenvoranschlag zu erstatten. Bitte überweisen Sie den Betrag bis zum 30. Mai auf mein Konto. Eine Kopie der Rechnung liegt bei. Sollte ich bis dahin nichts von Ihnen hören, werde ich mich an die Verbraucherzentrale wenden.\n\nMit freundlichen Grüßen\nMartín Pereyra"
+   },
+   "breve": {
+    "title": "Bitte bleiben Sie am Apparat",
+    "genre": "Bandansage",
+    "es": "El contestador automático del servicio técnico de una marca de lavarropas.",
+    "speaker": "Automatische Stimme",
+    "voice": 1,
+    "text": [
+     "Herzlich willkommen beim Kundendienst der Firma Waschblitz. Ihr Anruf ist uns wichtig. Bitte halten Sie Ihre Gerätenummer bereit. Sie steht auf der Rückseite des Geräts und besteht aus neun Ziffern.",
+     "Wenn Ihr Gerät repariert werden muss, drücken Sie die Eins. Wenn ein Termin verschoben werden soll, drücken Sie die Zwei. Für Fragen zu einer Rechnung drücken Sie die Drei.",
+     "Bitte beachten Sie: Geräte, die älter als zehn Jahre sind, können nicht immer repariert werden, weil manche Ersatzteile nicht mehr hergestellt werden. Der Besuch des Technikers kostet 59 Euro. Dieser Betrag muss auch dann bezahlt werden, wenn Sie den Auftrag nicht erteilen.",
+     "Zurzeit sind alle Plätze besetzt. Die Wartezeit beträgt ungefähr 25 Minuten. Schneller geht es im Internet: Dort können Termine Tag und Nacht gebucht werden. Bleiben Sie bitte am Apparat. Und öffnen Sie das Gerät bis dahin nicht selbst!"
+    ],
+    "tabella": [
+     [
+      "Zahl der Ziffern in der Gerätenummer",
+      "9",
+      [
+       "neun",
+       "9 Ziffern",
+       "neun Ziffern"
+      ]
+     ],
+     [
+      "Taste, um einen Termin zu verschieben",
+      "2",
+      [
+       "zwei",
+       "die Zwei",
+       "die 2"
+      ]
+     ],
+     [
+      "Preis für den Besuch des Technikers (Euro)",
+      "59",
+      [
+       "neunundfünfzig",
+       "59 Euro",
+       "59 €"
+      ]
+     ],
+     [
+      "Wartezeit (Minuten)",
+      "25",
+      [
+       "fünfundzwanzig",
+       "25 Minuten",
+       "ungefähr 25"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Die Gerätenummer steht hinten am Gerät.",
+      true
+     ],
+     [
+      "Wer keine Reparatur will, muss nichts bezahlen.",
+      false
+     ],
+     [
+      "Für alte Geräte gibt es manchmal keine Teile mehr.",
+      true
+     ],
+     [
+      "Bei Fragen zur Rechnung drückt man die Eins.",
+      false
+     ],
+     [
+      "Im Internet kann man auch nachts einen Termin buchen.",
+      true
+     ],
+     [
+      "Man soll das Gerät schon einmal öffnen.",
+      false
+     ]
+    ],
+    "gloss": {
+     "ziffern": "(die Ziffer) cifras, dígitos",
+     "verschoben": "(verschieben) pasado para otro día",
+     "betrag": "(der Betrag) monto",
+     "erteilen": "(den Auftrag erteilen) encargar el trabajo",
+     "beträgt": "(betragen) es de",
+     "apparat": "(am Apparat bleiben) no cortar, seguir en línea"
+    },
+    "citas": {
+     "tabella": [
+      "besteht aus neun Ziffern",
+      "Wenn ein Termin verschoben werden soll, drücken Sie die Zwei.",
+      "Der Besuch des Technikers kostet 59 Euro.",
+      "Die Wartezeit beträgt ungefähr 25 Minuten."
+     ],
+     "info": [
+      "Sie steht auf der Rückseite des Geräts",
+      "Dieser Betrag muss auch dann bezahlt werden, wenn Sie den Auftrag nicht erteilen.",
+      "weil manche Ersatzteile nicht mehr hergestellt werden",
+      "Für Fragen zu einer Rechnung drücken Sie die Drei.",
+      "Dort können Termine Tag und Nacht gebucht werden.",
+      "Und öffnen Sie das Gerät bis dahin nicht selbst!"
+     ]
+    }
    }
   },
   {
    "week": 32,
    "level": "B2",
    "fuente": "w-32",
+   "ascolto": {
+    "title": "Der Zaun kommt zur Sprache",
+    "genre": "Sitzung im Gartenverein",
+    "es": "En Alemania mucha gente de la ciudad alquila una quinta chiquita en un club de jardines, con reglas para todo. En la reunión de hoy, el señor Brandl se queja de lo que armó su vecina nueva.",
+    "speakers": [
+     "Frau Yilmaz, Vorsitzende",
+     "Herr Brandl",
+     "Nele, seine neue Nachbarin"
+    ],
+    "sexes": [
+     "f",
+     "m",
+     "f"
+    ],
+    "turns": [
+     [
+      "A",
+      "So, liebe Gartenfreunde, kommen wir zum letzten Punkt der Tagesordnung: der Zaun zwischen Garten zwölf und Garten dreizehn. Herr Brandl, Sie wollten das zur Sprache bringen."
+     ],
+     [
+      "B",
+      "Allerdings! Seit vierzig Jahren gilt bei uns die Regel: höchstens ein Meter zwanzig. Und auf Nummer dreizehn steht jetzt so ein, na ja, so ein Ding aus Ästen, fast zwei Meter hoch!"
+     ],
+     [
+      "C",
+      "Das ist eine Hecke aus totem Holz, Herr Brandl. Da wohnen Igel drin."
+     ],
+     [
+      "B",
+      "Das ist ein Haufen Holz!"
+     ],
+     [
+      "A",
+      "Moment mal, bitte einer nach dem anderen. Nele, möchten Sie dazu Stellung nehmen?"
+     ],
+     [
+      "C",
+      "Gern. Also, von den ein Meter zwanzig wusste ich ehrlich gesagt nichts. Mir hat ja keiner Bescheid gesagt. Und ich finde, wir sollten mehr Rücksicht auf die Tiere nehmen."
+     ],
+     [
+      "B",
+      "Und wer nimmt Rücksicht auf mich? Seit drei Wochen haben meine Tomaten keine Sonne mehr!"
+     ],
+     [
+      "C",
+      "Oh. Die Tomaten? Das ist natürlich was anderes. Warum haben Sie denn nichts gesagt?"
+     ],
+     [
+      "B",
+      "Ich habe doch laut genug gehustet."
+     ],
+     [
+      "A",
+      "Husten ist aber kein Antrag, Herr Brandl."
+     ],
+     [
+      "C",
+      "Wissen Sie was? Ich mache die Hecke morgen niedriger. Ein Meter zwanzig, versprochen. Und die Igel bekommen bei mir hinten ein neues Haus."
+     ],
+     [
+      "B",
+      "Hm. Na ja. So schlimm sind die Igel ja auch nicht. Die fressen wenigstens die Schnecken."
+     ],
+     [
+      "A",
+      "Das klingt doch nach einem Kompromiss! Dann müssen wir heute ja gar keine Entscheidung mehr treffen."
+     ],
+     [
+      "B",
+      "Doch, doch. Ich möchte noch einen Antrag stellen."
+     ],
+     [
+      "A",
+      "Jetzt noch? Herr Brandl, es ist halb zehn."
+     ],
+     [
+      "B",
+      "Es geht ganz schnell. Ich stelle den Antrag, dass die Igel bleiben. Und dass man neuen Mitgliedern in Zukunft vorher Bescheid sagt."
+     ],
+     [
+      "A",
+      "Wer ist dafür? Alle. Schön, dann kommt das so ins Protokoll."
+     ],
+     [
+      "C",
+      "Danke, Herr Brandl! Und darf ich Sie noch um etwas bitten? Allein schaffe ich das morgen mit der Hecke nicht."
+     ],
+     [
+      "B",
+      "Um acht bin ich da. Ich bringe die Säge mit. Und Tomaten, falls noch welche rot werden."
+     ],
+     [
+      "A",
+      "Das schreibe ich jetzt nicht ins Protokoll. Aber schade ist es schon: So eine Säge sagt manchmal mehr als zwei Stunden Sitzung."
+     ]
+    ],
+    "gloss": {
+     "zur": "(zur Sprache bringen) plantear, poner el tema sobre la mesa",
+     "allerdings": "¡ya lo creo!",
+     "höchstens": "como máximo",
+     "ästen": "(der Ast) ramas",
+     "hecke": "(die Hecke) cerco (de plantas o de ramas)",
+     "igel": "(der Igel) erizos",
+     "haufen": "(der Haufen) montón",
+     "stellung": "(Stellung nehmen zu) dar su opinión sobre algo",
+     "rücksicht": "(Rücksicht nehmen auf) tener consideración con",
+     "gehustet": "(husten) tosido",
+     "antrag": "(einen Antrag stellen) presentar una moción, un pedido",
+     "schnecken": "(die Schnecke) caracoles, babosas",
+     "ja": "(so schlimm sind sie ja auch nicht) bueno, tan terribles no son",
+     "doch": "(Doch, doch) sí, sí: contradice un «no»",
+     "säge": "(die Säge) serrucho",
+     "falls": "por si, si es que"
+    },
+    "questions": [
+     [
+      "Was ärgert Herrn Brandl am meisten?",
+      [
+       "Die Igel haben seine Tomaten gefressen",
+       "Nele hat ihn nie am Zaun gegrüßt",
+       "Seine Tomaten stehen im Schatten",
+       "Sein eigener Zaun ist zu niedrig"
+      ],
+      "Seine Tomaten stehen im Schatten"
+     ],
+     [
+      "Warum ist Neles Hecke zu hoch?",
+      [
+       "Sie kannte die Regel nicht",
+       "Sie wollte Herrn Brandl nicht sehen",
+       "Frau Yilmaz hatte es ihr erlaubt",
+       "Sie hatte falsch gemessen"
+      ],
+      "Sie kannte die Regel nicht"
+     ],
+     [
+      "Was meint Frau Yilmaz mit «Husten ist aber kein Antrag»?",
+      [
+       "Kranke sollen lieber zu Hause bleiben",
+       "Anträge schickt man mit der Post",
+       "Herr Brandl hat heute genug geredet",
+       "Man muss klar sagen, was man möchte"
+      ],
+      "Man muss klar sagen, was man möchte"
+     ],
+     [
+      "Wofür stimmen am Ende alle?",
+      [
+       "Die Zäune dürfen höher werden",
+       "Die Igel dürfen im Garten bleiben",
+       "Nele muss ihren Garten abgeben",
+       "Herr Brandl leitet die nächste Sitzung"
+      ],
+      "Die Igel dürfen im Garten bleiben"
+     ],
+     [
+      "Woran merkt man, dass der Streit vorbei ist?",
+      [
+       "Herr Brandl hilft Nele bei der Arbeit",
+       "Herr Brandl schenkt Nele seinen Garten",
+       "Nele will keine Tiere mehr im Garten",
+       "Beide unterschreiben das Protokoll"
+      ],
+      "Herr Brandl hilft Nele bei der Arbeit"
+     ]
+    ],
+    "vf": [
+     [
+      "Herr Brandl hatte schon vorher mit Nele über die Tomaten gesprochen.",
+      "falsch"
+     ],
+     [
+      "Nele will die Hecke niedriger machen.",
+      "richtig"
+     ],
+     [
+      "Nele hat zwei kleine Kinder.",
+      "steht nicht im Text"
+     ],
+     [
+      "Herr Brandl sieht am Ende auch etwas Gutes an den Igeln.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Seit drei Wochen haben meine Tomaten keine Sonne mehr!",
+      "Also, von den ein Meter zwanzig wusste ich ehrlich gesagt nichts.",
+      "Warum haben Sie denn nichts gesagt? […] Ich habe doch laut genug gehustet.",
+      "Ich stelle den Antrag, dass die Igel bleiben. […] Wer ist dafür? Alle.",
+      "Um acht bin ich da. Ich bringe die Säge mit."
+     ],
+     "vf": [
+      "Warum haben Sie denn nichts gesagt?",
+      "Ich mache die Hecke morgen niedriger.",
+      "",
+      "Die fressen wenigstens die Schnecken."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1655,6 +3385,118 @@
     "t": "Eine Zeitschrift fragt: «Können Gesten in der Politik mehr bewirken als Worte?» Schreib einen Leserbrief: Nimm den Kniefall von Willy Brandt als Beispiel, sag, wie die Leute damals reagierten, nimm Stellung und nenn ein Beispiel von heute oder aus deinem Land.",
     "es": "Carta de lector sobre si los gestos pueden más que las palabras: el ejemplo de Brandt, cómo reaccionó la gente, tu posición y un ejemplo tuyo. Usá *eine Entscheidung treffen, eine Rolle spielen, zum Ausdruck bringen*.",
     "model": "Sehr geehrte Redaktion,\n\nSie fragen, ob Gesten in der Politik mehr bewirken als Worte. Meiner Meinung nach lautet die Antwort: manchmal schon.\n\nDas beste Beispiel ist der Kniefall von Willy Brandt in Warschau 1970. In Deutschland war er damals umstritten. Laut einer Umfrage fand fast die Hälfte der Befragten die Geste übertrieben, und die Opposition übte scharfe Kritik. Trotzdem hat sie eine größere Rolle gespielt als viele Reden. Den Vertrag kennt heute kaum noch jemand, das Bild kennen Millionen.\n\nDer Grund ist einfach: Brandt traf die Entscheidung in diesem Moment, und das hat man ihm geglaubt. Er brachte etwas zum Ausdruck, was man nicht sagen konnte. Eine geplante Geste mit zehn Kameras wirkt dagegen oft leer. Auch in Argentinien gibt es Politiker, die gern Kinder umarmen, sobald ein Fotograf in der Nähe ist. Daran erinnert sich niemand.\n\nEine Geste ersetzt keinen Vertrag. Aber ohne sie bleibt ein Vertrag nur Papier.\n\nMit freundlichen Grüßen\nDiego Ferrari"
+   },
+   "breve": {
+    "title": "Die Altstadt wird autofrei",
+    "genre": "Lokalnachrichten",
+    "es": "El informativo de una radio local: la ciudad decidió sacar los autos del centro histórico.",
+    "speaker": "Nachrichtensprecher",
+    "voice": 0,
+    "text": [
+     "Radio Nordstadt, die Nachrichten um acht. Der Stadtrat hat gestern Abend nach langer Diskussion eine Entscheidung getroffen: Die Altstadt wird autofrei. Die neue Regel tritt am 1. Mai in Kraft.",
+     "Vor der Abstimmung hatten vor allem die Geschäfte Kritik geübt. Die Stadt stellt nun am Stadtrand 300 kostenlose Parkplätze zur Verfügung. Von dort fährt alle zehn Minuten ein Bus ins Zentrum.",
+     "Für den Vorschlag stimmten 27 Mitglieder des Stadtrats, 19 waren dagegen. Eine wichtige Rolle spielte ein Kompromiss: Wer in der Altstadt wohnt, darf weiter mit dem Auto bis vor die Tür fahren, aber nur bis zehn Uhr morgens.",
+     "Fragen können die Bürger am Donnerstag stellen. Dann nimmt die Bürgermeisterin im Rathaus Stellung. Beginn ist um 18 Uhr 30, eine Anmeldung ist nicht nötig. Die nächsten Nachrichten hören Sie um neun."
+    ],
+    "tabella": [
+     [
+      "Tag, an dem die Regel in Kraft tritt",
+      "1. Mai",
+      [
+       "1 Mai",
+       "1.5.",
+       "am 1. Mai",
+       "erster Mai"
+      ]
+     ],
+     [
+      "Zahl der kostenlosen Parkplätze",
+      "300",
+      [
+       "dreihundert",
+       "300 Parkplätze"
+      ]
+     ],
+     [
+      "Der Bus fährt alle … Minuten",
+      "10",
+      [
+       "zehn",
+       "10 Minuten",
+       "alle zehn Minuten",
+       "alle 10 Minuten"
+      ]
+     ],
+     [
+      "Stimmen für den Vorschlag",
+      "27",
+      [
+       "siebenundzwanzig"
+      ]
+     ],
+     [
+      "Beginn am Donnerstag (Uhrzeit)",
+      "18.30",
+      [
+       "18:30",
+       "18.30 Uhr",
+       "18 Uhr 30",
+       "halb sieben",
+       "um halb sieben",
+       "6.30"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Die Geschäfte waren mit dem Plan nicht zufrieden.",
+      true
+     ],
+     [
+      "Die Parkplätze am Stadtrand kosten etwas.",
+      false
+     ],
+     [
+      "Wer dort wohnt, darf morgens noch mit dem Auto fahren.",
+      true
+     ],
+     [
+      "Der ganze Stadtrat war für den Vorschlag.",
+      false
+     ],
+     [
+      "Die Bürgermeisterin beantwortet am Donnerstag Fragen.",
+      true
+     ],
+     [
+      "Man muss sich für den Donnerstag anmelden.",
+      false
+     ]
+    ],
+    "gloss": {
+     "stadtrat": "(der Stadtrat) concejo deliberante",
+     "tritt": "(in Kraft treten) entrar en vigencia",
+     "kritik": "(Kritik üben an) criticar",
+     "verfügung": "(zur Verfügung stellen) poner a disposición",
+     "rolle": "(eine Rolle spielen) tener un papel, pesar"
+    },
+    "citas": {
+     "tabella": [
+      "Die neue Regel tritt am 1. Mai in Kraft.",
+      "300 kostenlose Parkplätze",
+      "Von dort fährt alle zehn Minuten ein Bus ins Zentrum.",
+      "Für den Vorschlag stimmten 27 Mitglieder des Stadtrats",
+      "Beginn ist um 18 Uhr 30"
+     ],
+     "info": [
+      "Vor der Abstimmung hatten vor allem die Geschäfte Kritik geübt.",
+      "Die Stadt stellt nun am Stadtrand 300 kostenlose Parkplätze zur Verfügung.",
+      "Wer in der Altstadt wohnt, darf weiter mit dem Auto bis vor die Tür fahren, aber nur bis zehn Uhr morgens.",
+      "19 waren dagegen",
+      "Dann nimmt die Bürgermeisterin im Rathaus Stellung.",
+      "eine Anmeldung ist nicht nötig"
+     ]
+    }
    }
   },
   {
@@ -1787,6 +3629,228 @@
      ]
     }
    },
+   "ascolto": {
+    "title": "Vor dem Nebelmeer",
+    "genre": "Gespräch im Museum",
+    "es": "En la Kunsthalle de Hamburgo, Hanna quiere mostrarle a Ben un cuadro famoso de Caspar David Friedrich. Ben tiene hambre y le duelen los pies.",
+    "speakers": [
+     "Hanna",
+     "Ben"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Ben, jetzt komm doch mal her! Das hier musst du dir ansehen."
+     ],
+     [
+      "B",
+      "Noch ein Bild? Hanna, ich habe brennende Füße und einen knurrenden Magen."
+     ],
+     [
+      "A",
+      "Nur fünf Minuten. Das ist Caspar David Friedrich, «Der Wanderer über dem Nebelmeer». Dafür sind wir doch hier!"
+     ],
+     [
+      "B",
+      "Ach, das kenne ich. Das hängt bei meinem Zahnarzt."
+     ],
+     [
+      "A",
+      "Eben. Jeder kennt es, und keiner guckt hin. Also: Was siehst du?"
+     ],
+     [
+      "B",
+      "Na ja, einen Mann von hinten."
+     ],
+     [
+      "A",
+      "Und weiter?"
+     ],
+     [
+      "B",
+      "Er steht auf einem dunklen Felsen, in einem grünen Mantel, mit einem Stock in der Hand. Und beim Friseur war er auch schon lange nicht mehr."
+     ],
+     [
+      "A",
+      "Da oben weht halt Wind! Und was ist im Hintergrund?"
+     ],
+     [
+      "B",
+      "Nebel. Ein paar Felsen ragen da raus, und ganz hinten sind Berge."
+     ],
+     [
+      "A",
+      "Und jetzt die Preisfrage: Was macht der Mann für ein Gesicht?"
+     ],
+     [
+      "B",
+      "Woher soll ich das wissen? Er steht doch mit dem Rücken zu uns."
+     ],
+     [
+      "A",
+      "Genau das ist das Überraschende! Du siehst nicht ihn an, du siehst mit ihm in die Landschaft. Vielleicht lächelt er, vielleicht weint er."
+     ],
+     [
+      "B",
+      "Oder er denkt: Mist, und wo ist jetzt das versprochene Restaurant?"
+     ],
+     [
+      "A",
+      "Du bist unmöglich!"
+     ],
+     [
+      "B",
+      "Nein, im Ernst, das hat was. Wenn man länger hinschaut, wird es richtig still im Kopf. Wo ist das eigentlich?"
+     ],
+     [
+      "A",
+      "In Sachsen, im Elbsandsteingebirge. Aber genau so gibt es den Ort nicht. Friedrich hat draußen einzelne Felsen gezeichnet und sie dann zu Hause im Atelier neu zusammengesetzt."
+     ],
+     [
+      "B",
+      "Also hat er geschummelt?"
+     ],
+     [
+      "A",
+      "Er hat gemalt, Ben. Nicht fotografiert."
+     ],
+     [
+      "B",
+      "Auch wieder wahr. Hast du eben die zwei Leute vor uns gesehen? Die haben ein Foto gemacht und sind sofort weitergelaufen."
+     ],
+     [
+      "A",
+      "Elf Sekunden. Ich habe mitgezählt."
+     ],
+     [
+      "B",
+      "Warte mal, bleib so stehen. Vor dem Bild, mit dem Rücken zu mir."
+     ],
+     [
+      "A",
+      "Wieso denn?"
+     ],
+     [
+      "B",
+      "Na, jetzt habe ich zwei Wanderer: einen gemalten und eine lachende. So. Und was ist das für ein Bild da drüben, das mit dem Schiff?"
+     ],
+     [
+      "A",
+      "Ben! Du wolltest doch essen gehen."
+     ],
+     [
+      "B",
+      "Gleich. Nur noch fünf Minuten."
+     ]
+    ],
+    "gloss": {
+     "brennende": "(brennende Füße) los pies que me arden",
+     "knurrenden": "(einen knurrenden Magen) la panza que me hace ruido de hambre",
+     "nebelmeer": "(das Nebelmeer) mar de niebla",
+     "eben": "justamente (y en «hast du eben gesehen?», recién)",
+     "guckt": "(hingucken) mira con atención; hablado, por «hinsehen»",
+     "felsen": "(der Felsen) roca, peñasco",
+     "halt": "(da oben weht halt Wind) y sí, ahí arriba sopla viento",
+     "ragen": "(Felsen ragen da raus) asoman unas rocas",
+     "preisfrage": "(die Preisfrage) la pregunta del millón",
+     "mist": "¡maldición! (suave)",
+     "hat": "(das hat was) tiene lo suyo, algo tiene",
+     "atelier": "(das Atelier) taller del pintor",
+     "zusammengesetzt": "(zusammensetzen) armado, combinado",
+     "geschummelt": "(schummeln) hecho trampa",
+     "wieso": "¿por qué?",
+     "mitgezählt": "(mitzählen) contado mientras tanto"
+    },
+    "questions": [
+     [
+      "Warum hat Ben am Anfang keine Lust auf das Bild?",
+      [
+       "Er hat gleich einen Termin beim Zahnarzt",
+       "Er mag keine Bilder ohne Farben",
+       "Er war gestern schon in diesem Museum",
+       "Er ist müde und möchte etwas essen"
+      ],
+      "Er ist müde und möchte etwas essen"
+     ],
+     [
+      "Was meint Hanna mit «Jeder kennt es, und keiner guckt hin»?",
+      [
+       "Das Bild hängt an einer schlechten Stelle im Saal",
+       "Berühmte Bilder sieht man kaum richtig an",
+       "Die meisten Besucher mögen nur neue Kunst",
+       "Das Original ist kleiner als die Kopien"
+      ],
+      "Berühmte Bilder sieht man kaum richtig an"
+     ],
+     [
+      "Was findet Hanna an dem Mann überraschend?",
+      [
+       "Man schaut mit ihm zusammen in die Ferne",
+       "Man erkennt sofort, was er denkt",
+       "Man sieht ihn auch auf vielen anderen Bildern",
+       "Man weiß genau, wer er war"
+      ],
+      "Man schaut mit ihm zusammen in die Ferne"
+     ],
+     [
+      "Wie ist die Landschaft auf dem Bild entstanden?",
+      [
+       "Friedrich hat einen Ort genau abgemalt",
+       "Friedrich hat nach einem Foto gemalt",
+       "Friedrich hat echte Felsen neu kombiniert",
+       "Friedrich hat alles im Kopf erfunden"
+      ],
+      "Friedrich hat echte Felsen neu kombiniert"
+     ],
+     [
+      "Was hat sich am Ende geändert?",
+      [
+       "Ben kauft eine Kopie des Bildes für seinen Zahnarzt",
+       "Ben ist böse, weil Hanna über ihn lacht",
+       "Ben geht allein ins Restaurant",
+       "Ben möchte jetzt selbst noch Bilder ansehen"
+      ],
+      "Ben möchte jetzt selbst noch Bilder ansehen"
+     ]
+    ],
+    "vf": [
+     [
+      "Der Mann auf dem Bild hat einen Stock in der Hand.",
+      "richtig"
+     ],
+     [
+      "Zwei Besucher haben lange vor dem Bild gestanden.",
+      "falsch"
+     ],
+     [
+      "Hanna hat an der Universität Kunst studiert.",
+      "steht nicht im Text"
+     ],
+     [
+      "Den gemalten Ort findet man in Sachsen genau so wieder.",
+      "falsch"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Hanna, ich habe brennende Füße und einen knurrenden Magen.",
+      "Das hängt bei meinem Zahnarzt. […] Jeder kennt es, und keiner guckt hin.",
+      "Du siehst nicht ihn an, du siehst mit ihm in die Landschaft.",
+      "Friedrich hat draußen einzelne Felsen gezeichnet und sie dann zu Hause im Atelier neu zusammengesetzt.",
+      "Und was ist das für ein Bild da drüben, das mit dem Schiff? […] Gleich. Nur noch fünf Minuten."
+     ],
+     "vf": [
+      "Er steht auf einem dunklen Felsen, in einem grünen Mantel, mit einem Stock in der Hand.",
+      "Die haben ein Foto gemacht und sind sofort weitergelaufen.",
+      "",
+      "Aber genau so gibt es den Ort nicht."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1827,12 +3891,303 @@
     "t": "Schreib für das Schülermagazin eine Rezension der Erzählung «Die Nachtwache»: Worum geht es (ohne das Ende zu verraten), was gefällt dir, was weniger, und wem würdest du sie empfehlen? Erste Zeile: ein Titel.",
     "es": "Reseña del cuento: de qué trata, sin contar el final; qué te gustó y qué no; a quién se lo recomendás. En la primera línea, un título. Usá participios como adjetivo.",
     "model": "Ein Mann, ein Bild, ein Zettel\n\n«Die Nachtwache» erzählt von Herrn Lindner, der seit einunddreißig Jahren nachts ein Museum bewacht. Er versteht nichts von Kunst, aber er kennt jedes Bild wie einen alten Nachbarn. In seiner vorletzten Nacht findet er vor der lesenden Frau in Saal sieben einen gefalteten Zettel. Was darauf steht und was er damit macht, soll hier nicht verraten werden.\n\nBesonders gelungen finde ich die Sprache. Mit wenigen Worten sieht man die verlassenen Säle und hört den tropfenden Wasserhahn. Die Erzählung ist leise, und gerade deshalb berührt sie. Mir gefällt auch der Humor: Die Hauptfigur nimmt ihre Vorschriften sehr ernst und bricht sie dann doch.\n\nWeniger überzeugt hat mich der Brief des Kindes. So klug schreibt in der fünften Klasse kaum jemand. Allerdings stört das nicht lange, denn es geht hier weniger um das Kind als um den Blick des alten Mannes.\n\nEmpfehlen würde ich die Geschichte allen, die im Museum zu schnell gehen. Nach dem Lesen bleibt man automatisch stehen. Und wer Deutsch lernt, findet nebenbei schöne Beispiele für Partizipien."
+   },
+   "breve": {
+    "title": "Eine Mutter unter dem Himmel",
+    "genre": "Audioguide",
+    "es": "La audioguía de la Neue Wache, en Berlín, un edificio casi vacío con una sola escultura, de Käthe Kollwitz.",
+    "speaker": "Audioguide",
+    "voice": 1,
+    "text": [
+     "Sie stehen in der Neuen Wache, mitten in Berlin. Geplant hat das Haus der Architekt Schinkel, und 1818 wurde es fertig. Heute erinnert es an die Opfer von Krieg und Gewalt.",
+     "Der Raum ist fast leer. In der Mitte sehen Sie eine sitzende Frau, die ihren toten Sohn zwischen den Knien hält. Die trauernde Mutter ist ein Werk von Käthe Kollwitz. Die Künstlerin hatte im Ersten Weltkrieg selbst einen Sohn verloren.",
+     "Das Original ist nur knapp 40 Zentimeter hoch und passt auf einen Tisch. Die vergrößerte Figur, die Sie hier sehen, ist ungefähr viermal so groß und steht seit 1993 in diesem Raum.",
+     "Schauen Sie jetzt nach oben. Genau über der Figur ist in der Decke eine runde Öffnung ohne Glas. Im Sommer fällt die Sonne auf die schweigende Frau, im Winter liegt manchmal Schnee auf ihren Schultern. Das ist kein Fehler: Die Mutter soll nicht geschützt sein. Bitte sprechen Sie hier leise."
+    ],
+    "tabella": [
+     [
+      "Jahr, in dem das Haus fertig wurde",
+      "1818",
+      [
+       "im Jahr 1818"
+      ]
+     ],
+     [
+      "Höhe des Originals (Zentimeter)",
+      "40",
+      [
+       "vierzig",
+       "knapp 40",
+       "knapp vierzig",
+       "40 Zentimeter",
+       "40 cm"
+      ]
+     ],
+     [
+      "Name der Künstlerin",
+      "Käthe Kollwitz",
+      [
+       "Kollwitz",
+       "Kaethe Kollwitz"
+      ]
+     ],
+     [
+      "Die große Figur steht hier seit …",
+      "1993",
+      [
+       "seit 1993"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Der Raum ist voll mit Bildern.",
+      false
+     ],
+     [
+      "Kollwitz verlor selbst einen Sohn im Krieg.",
+      true
+     ],
+     [
+      "Die Figur hier ist genauso groß wie das Original.",
+      false
+     ],
+     [
+      "Die Öffnung in der Decke hat kein Glas.",
+      true
+     ],
+     [
+      "Auf die Figur kann Schnee fallen.",
+      true
+     ],
+     [
+      "Im Winter ist das Haus geschlossen.",
+      false
+     ]
+    ],
+    "gloss": {
+     "opfer": "(das Opfer) víctimas",
+     "trauernde": "(die trauernde Mutter) la madre que está de duelo",
+     "knapp": "(knapp 40 Zentimeter) casi 40, un poquito menos",
+     "vergrößerte": "(vergrößern) ampliada",
+     "schweigende": "(die schweigende Frau) la mujer que calla"
+    },
+    "citas": {
+     "tabella": [
+      "1818 wurde es fertig",
+      "Das Original ist nur knapp 40 Zentimeter hoch",
+      "Die trauernde Mutter ist ein Werk von Käthe Kollwitz.",
+      "steht seit 1993 in diesem Raum"
+     ],
+     "info": [
+      "Der Raum ist fast leer.",
+      "Die Künstlerin hatte im Ersten Weltkrieg selbst einen Sohn verloren.",
+      "Die vergrößerte Figur, die Sie hier sehen, ist ungefähr viermal so groß",
+      "eine runde Öffnung ohne Glas",
+      "im Winter liegt manchmal Schnee auf ihren Schultern",
+      ""
+     ]
+    }
    }
   },
   {
    "week": 34,
    "level": "B2",
    "fuente": "w-34",
+   "ascolto": {
+    "title": "Der Koffer auf dem Schrank",
+    "genre": "Podcast über Familiengeschichten",
+    "es": "En un podcast sobre objetos que nadie se anima a tirar, Cem lleva la valija de su abuelo Hasan, que llegó de Turquía a Colonia en 1965 «por dos años».",
+    "speakers": [
+     "Jana, Moderatorin",
+     "Cem"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Willkommen bei «Familienstücke», dem Podcast über Dinge, die keiner wegwerfen kann. Heute ist Cem hier, und er hat einen Koffer mitgebracht. Cem, was ist da drin?"
+     ],
+     [
+      "B",
+      "Nichts! Also, heute ist nichts mehr drin. Das ist der Koffer von meinem Opa Hasan."
+     ],
+     [
+      "A",
+      "Erzähl mal."
+     ],
+     [
+      "B",
+      "Mein Opa ist 1965 aus der Türkei nach Köln gekommen, zu Ford, ans Band. Er wollte nur zwei Jahre bleiben, Geld verdienen, zurückgehen und ein Haus bauen. Deshalb hat er den Koffer nie richtig ausgepackt. Der lag immer oben auf dem Schrank."
+     ],
+     [
+      "A",
+      "Zwei Jahre lang?"
+     ],
+     [
+      "B",
+      "Zweiundvierzig!"
+     ],
+     [
+      "A",
+      "Nein!"
+     ],
+     [
+      "B",
+      "Doch. Obwohl er längst eine Wohnung hatte, obwohl meine Mutter hier zur Schule ging. Jedes Jahr hat er gesagt: «Nächsten Sommer gehen wir zurück.» Und meine Oma hat jedes Jahr gesagt: «Ja, ja, Hasan», und neue Gardinen gekauft."
+     ],
+     [
+      "A",
+      "Deine Oma wusste also Bescheid."
+     ],
+     [
+      "B",
+      "Klar. Die hat viel früher verstanden, dass sie bleiben. Sie hat auch Deutsch gelernt, auf dem Markt, beim Streiten über Tomatenpreise. Mein Opa stand am Band, und da war es so laut, dass sowieso niemand geredet hat."
+     ],
+     [
+      "A",
+      "Und hat ihm denn keiner einen Kurs angeboten?"
+     ],
+     [
+      "B",
+      "Nö. Das hat damals kaum jemanden interessiert. Man dachte halt: Die gehen ja wieder. Und er selbst dachte das ja auch!"
+     ],
+     [
+      "A",
+      "Und was war nun in dem Koffer?"
+     ],
+     [
+      "B",
+      "Den haben wir erst nach seinem Tod aufgemacht. Ein weißes Hemd, ein Paar Schuhe, ein Schlüssel für ein Haus, das es gar nicht gab, und ein Zettel mit deutschen Wörtern. «Morgen» stand da, «Feierabend», «bitte langsam»."
+     ],
+     [
+      "A",
+      "Puh. Das berührt mich jetzt."
+     ],
+     [
+      "B",
+      "Mich auch, jedes Mal. Weißt du, er hat sich immer ein bisschen geschämt, weil er nicht so gut Deutsch sprach. Trotzdem hat er vierzig Jahre lang allen Nachbarn die Fahrräder repariert. Ganz ohne Grammatik."
+     ],
+     [
+      "A",
+      "Und wo liegt der Koffer jetzt?"
+     ],
+     [
+      "B",
+      "Na, auf meinem Schrank natürlich! Aber ich benutze ihn. Nächste Woche fahre ich in die Türkei und sehe mir den Ort an, wo das Haus stehen sollte."
+     ],
+     [
+      "A",
+      "Und danach?"
+     ],
+     [
+      "B",
+      "Danach komme ich zurück und packe aus. Sofort! Das habe ich meiner Oma versprochen."
+     ]
+    ],
+    "gloss": {
+     "band": "(ans Band) a la línea de montaje",
+     "längst": "desde hacía rato",
+     "doch": "¡sí!: contradice el «no» del otro",
+     "gardinen": "(die Gardine) cortinas",
+     "sowieso": "igual, de todos modos",
+     "nö": "no, forma hablada",
+     "halt": "(man dachte halt) y, se pensaba nomás que…",
+     "nun": "(was war nun in dem Koffer?) entonces, ¿qué había?",
+     "zettel": "(der Zettel) papelito",
+     "berührt": "(berühren) me toca, me conmueve",
+     "geschämt": "(sich schämen) tenido vergüenza",
+     "puh": "uf"
+    },
+    "questions": [
+     [
+      "Warum packte der Großvater seinen Koffer nie aus?",
+      [
+       "Er hatte im Schrank keinen Platz mehr",
+       "Er wollte vor der Familie etwas verstecken",
+       "Er dachte, dass er bald zurückgeht",
+       "Er musste oft die Wohnung wechseln"
+      ],
+      "Er dachte, dass er bald zurückgeht"
+     ],
+     [
+      "Was zeigt sich daran, dass die Großmutter Gardinen kaufte?",
+      [
+       "Für sie war klar, dass sie bleiben",
+       "Sie gab das Geld für das Haus aus",
+       "Sie wollte ihren Mann ärgern",
+       "Sie zog jedes Jahr mit der Familie um"
+      ],
+      "Für sie war klar, dass sie bleiben"
+     ],
+     [
+      "Warum lernte der Großvater bei der Arbeit kein Deutsch?",
+      [
+       "Die Kollegen am Band sprachen alle nur Türkisch",
+       "Der Chef hatte das Reden verboten",
+       "Er arbeitete immer ganz allein",
+       "Der Lärm war so groß, dass alle schwiegen"
+      ],
+      "Der Lärm war so groß, dass alle schwiegen"
+     ],
+     [
+      "Zu welchem Haus gehört der Schlüssel im Koffer?",
+      [
+       "Zu dem Haus, in dem die Oma heute wohnt",
+       "Zu einem Haus, das nie gebaut wurde",
+       "Zu dem Haus eines Nachbarn in Köln",
+       "Zu dem Haus, in dem Hasan geboren wurde"
+      ],
+      "Zu einem Haus, das nie gebaut wurde"
+     ],
+     [
+      "Was will Cem anders machen als sein Großvater?",
+      [
+       "Den Koffer nach der Reise gleich auspacken",
+       "Für immer in die Türkei ziehen",
+       "Den Koffer endlich wegwerfen",
+       "Das Haus dort zu Ende bauen"
+      ],
+      "Den Koffer nach der Reise gleich auspacken"
+     ]
+    ],
+    "vf": [
+     [
+      "Cems Mutter ging in Deutschland zur Schule.",
+      "richtig"
+     ],
+     [
+      "Die Familie wusste schon früh, was in dem Koffer war.",
+      "falsch"
+     ],
+     [
+      "Cem arbeitet heute auch in der Autofabrik.",
+      "steht nicht im Text"
+     ],
+     [
+      "Der Großvater half den Nachbarn mit ihren Fahrrädern.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Er wollte nur zwei Jahre bleiben, Geld verdienen, zurückgehen und ein Haus bauen. Deshalb hat er den Koffer nie richtig ausgepackt.",
+      "Die hat viel früher verstanden, dass sie bleiben.",
+      "Mein Opa stand am Band, und da war es so laut, dass sowieso niemand geredet hat.",
+      "ein Schlüssel für ein Haus, das es gar nicht gab",
+      "Danach komme ich zurück und packe aus. Sofort!"
+     ],
+     "vf": [
+      "obwohl meine Mutter hier zur Schule ging",
+      "Den haben wir erst nach seinem Tod aufgemacht.",
+      "",
+      "Trotzdem hat er vierzig Jahre lang allen Nachbarn die Fahrräder repariert."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -1872,6 +4227,114 @@
     "t": "Schreib für die Webseite deiner Sprachschule einen kurzen Artikel über Armando Rodrigues de Sá: Wer war er, warum wurde er berühmt, was sieht man auf dem Foto nicht, und warum ist seine Geschichte heute noch wichtig? Erste Zeile: ein Titel.",
     "es": "Nota para la web de la escuela: quién fue, por qué se hizo famoso, qué no muestra la foto y por qué importa hoy. En la primera línea, un título. Usá *obwohl, trotzdem, deshalb, so … dass*.",
     "model": "Ein Moped und eine vergessene Geschichte\n\nIm September 1964 stieg der Zimmermann Armando Rodrigues de Sá in Köln aus dem Zug. Er kam aus Portugal, sprach kaum Deutsch und wollte nur arbeiten. Plötzlich rief man seinen Namen: Er war der millionste Gastarbeiter. Obwohl er keinen Führerschein hatte, schenkte man ihm ein Moped. Das Foto ging durch alle Zeitungen, deshalb kennen es viele Deutsche bis heute.\n\nWas das Bild nicht zeigt, ist der Rest des Lebens. Rodrigues arbeitete jahrelang und schickte sein Geld nach Hause. Dann wurde er schwer krank und kehrte in sein Dorf zurück. Die Behandlung war so teuer, dass seine Familie alles Ersparte verlor. Dabei war er in Deutschland versichert. Offenbar hatte ihm das niemand erklärt. Er starb mit nur 53 Jahren.\n\nSeine Geschichte ist noch immer aktuell. Damals sprach man von «Gästen» und dachte weder an Sprachkurse noch an Wohnungen. Trotzdem blieben etwa drei Millionen Menschen. Wer heute neue Arbeitskräfte sucht, sollte deshalb nicht nur Blumen mitbringen, sondern auch Informationen."
+   },
+   "breve": {
+    "title": "Heute ohne Kaffee",
+    "genre": "Durchsage im Zug",
+    "es": "El jefe del tren habla por los parlantes: hay demora, cambia el recorrido y pasó algo en el coche comedor.",
+    "speaker": "Zugchef",
+    "voice": 0,
+    "text": [
+     "Meine Damen und Herren, hier spricht Ihr Zugchef. Obwohl wir in Köln pünktlich abgefahren sind, kommen wir in Frankfurt heute mit einer Verspätung von rund 40 Minuten an. Der Grund ist ein technisches Problem auf der Strecke. Unser Zug fährt deshalb nicht über Montabaur, sondern am Rhein entlang.",
+     "Fahrgäste nach Montabaur steigen bitte in Koblenz aus. Dort wartet vor dem Bahnhof ein Bus auf Sie.",
+     "Und nun zu Ihren Anschlüssen in Frankfurt: Der Zug nach München um 17 Uhr 50 kann leider nicht warten. Sie kommen heute trotzdem noch an: Der nächste fährt um 18 Uhr 54 von Gleis 8. Ihre Fahrkarte gilt auch dort, Sie müssen also nichts ändern.",
+     "Unser Restaurant in Wagen 6 ist geöffnet. Die Kaffeemaschine ist aber so heiß geworden, dass wir sie ausschalten mussten. Deshalb bekommen Sie dort heute kaltes Wasser, und zwar kostenlos. Ich weiß, das ist nicht dasselbe. Ich hätte jetzt auch gern einen Kaffee."
+    ],
+    "tabella": [
+     [
+      "Verspätung in Frankfurt (Minuten)",
+      "40",
+      [
+       "vierzig",
+       "40 Minuten",
+       "rund 40",
+       "rund 40 Minuten"
+      ]
+     ],
+     [
+      "Stadt, in der der Bus wartet",
+      "Koblenz",
+      [
+       "in Koblenz"
+      ]
+     ],
+     [
+      "Abfahrt des nächsten Zugs nach München",
+      "18.54",
+      [
+       "18:54",
+       "18 Uhr 54",
+       "18.54 Uhr",
+       "um 18.54 Uhr"
+      ]
+     ],
+     [
+      "Gleis des Zugs nach München",
+      "8",
+      [
+       "acht",
+       "Gleis 8"
+      ]
+     ],
+     [
+      "Wagen mit dem Restaurant",
+      "6",
+      [
+       "sechs",
+       "Wagen 6"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Der Zug ist in Köln pünktlich losgefahren.",
+      true
+     ],
+     [
+      "Der Zug fährt heute eine andere Strecke.",
+      true
+     ],
+     [
+      "Der Zug um 17 Uhr 50 wartet auf die Fahrgäste.",
+      false
+     ],
+     [
+      "Man braucht für den nächsten Zug eine neue Fahrkarte.",
+      false
+     ],
+     [
+      "Das Wasser im Restaurant kostet nichts.",
+      true
+     ],
+     [
+      "Das Restaurant ist heute geschlossen.",
+      false
+     ]
+    ],
+    "gloss": {
+     "strecke": "(die Strecke) tramo, recorrido",
+     "entlang": "(am Rhein entlang) a lo largo del Rin",
+     "anschlüssen": "(der Anschluss) combinaciones",
+     "gilt": "(gelten) sirve, vale",
+     "und zwar": "y además, más precisamente"
+    },
+    "citas": {
+     "tabella": [
+      "mit einer Verspätung von rund 40 Minuten",
+      "Fahrgäste nach Montabaur steigen bitte in Koblenz aus. Dort wartet vor dem Bahnhof ein Bus auf Sie.",
+      "Der nächste fährt um 18 Uhr 54 von Gleis 8.",
+      "Der nächste fährt um 18 Uhr 54 von Gleis 8.",
+      "Unser Restaurant in Wagen 6 ist geöffnet."
+     ],
+     "info": [
+      "Obwohl wir in Köln pünktlich abgefahren sind",
+      "Unser Zug fährt deshalb nicht über Montabaur, sondern am Rhein entlang.",
+      "Der Zug nach München um 17 Uhr 50 kann leider nicht warten.",
+      "Ihre Fahrkarte gilt auch dort, Sie müssen also nichts ändern.",
+      "Deshalb bekommen Sie dort heute kaltes Wasser, und zwar kostenlos.",
+      "Unser Restaurant in Wagen 6 ist geöffnet."
+     ]
+    }
    }
   },
   {
@@ -2009,6 +4472,196 @@
      ]
     }
    },
+   "ascolto": {
+    "title": "Der Laden gehört uns",
+    "genre": "Reportage im Radio",
+    "es": "En un pueblo cerró el último almacén. Dos años después, los vecinos abren uno propio. Una periodista cuenta desde ahí, en vivo, lo que dice la gente.",
+    "speakers": [
+     "Florian, Moderator",
+     "Carla, Reporterin"
+    ],
+    "sexes": [
+     "m",
+     "f"
+    ],
+    "turns": [
+     [
+      "A",
+      "Sie hören «Land und Leute». In Ellenbach hat vor zwei Jahren der letzte Laden zugemacht. Heute Morgen ist dort wieder einer eröffnet worden, und zwar von den Bewohnern selbst. Unsere Reporterin Carla Voss ist vor Ort. Carla, was ist da los?"
+     ],
+     [
+      "B",
+      "Hallo, Florian! Hier ist richtig was los. Ich stehe zwischen Äpfeln und Zahnpasta, und die Schlange geht bis auf die Straße."
+     ],
+     [
+      "A",
+      "Wie haben die das denn geschafft? So ein kleiner Laden lohnt sich doch nicht, heißt es immer."
+     ],
+     [
+      "B",
+      "Genau das hat man den Leuten hier auch gesagt. Frau Kühn, die Ortsvorsteherin, hat mir erzählt, fünf Supermärkte hätten abgesagt: Das Dorf sei zu klein. Da habe sie sich gedacht: Na gut, dann machen wir es halt selbst."
+     ],
+     [
+      "A",
+      "Und woher kam das Geld?"
+     ],
+     [
+      "B",
+      "Das ist eine Genossenschaft. Jeder kann also Anteile kaufen, einer kostet hundert Euro. 312 von 640 Einwohnern haben mitgemacht. Frau Kühn sagt, der Laden gehöre jetzt dem halben Dorf, und deshalb werde hier auch keiner klauen."
+     ],
+     [
+      "A",
+      "Nicht schlecht! Und wer sitzt an der Kasse?"
+     ],
+     [
+      "B",
+      "Eine Verkäuferin ist fest angestellt, die anderen helfen freiwillig. Herr Moll zum Beispiel, ein Rentner, räumt jeden Dienstag die Regale ein. Er sagt, seit der Rente habe er kaum noch jemanden getroffen. Jetzt kenne er sogar die Namen von allen Hunden."
+     ],
+     [
+      "A",
+      "Schön. Gibt es denn auch kritische Stimmen?"
+     ],
+     [
+      "B",
+      "Ja, natürlich. Eine Frau hat mir gesagt, die Milch sei hier zwanzig Cent teurer als im Supermarkt. Sie wisse noch nicht, ob sie jede Woche komme. Und ein junger Vater meinte, am ersten Tag sei immer alles voll. Aber wie sehe das im Februar aus?"
+     ],
+     [
+      "A",
+      "Und was antwortet Frau Kühn darauf?"
+     ],
+     [
+      "B",
+      "Sie sagt, sie habe keine Angst vor dem Februar. Wer für eine Packung Milch zwölf Kilometer fahre, der spare ja auch nichts. Außerdem gebe es hier etwas, was kein Supermarkt habe."
+     ],
+     [
+      "A",
+      "Nämlich?"
+     ],
+     [
+      "B",
+      "Einen Tisch mit vier Stühlen. Da sitzen seit acht Uhr dieselben vier Leute, trinken Kaffee und reden über alle, die reinkommen. Über mich übrigens auch."
+     ],
+     [
+      "A",
+      "Und was sagen sie über dich?"
+     ],
+     [
+      "B",
+      "Die Frau vom Radio habe die falschen Schuhe an. Und na ja, sie haben recht: Draußen ist alles voller Matsch."
+     ],
+     [
+      "A",
+      "Dann kauf dir doch welche! Carla Voss, vielen Dank nach Ellenbach."
+     ],
+     [
+      "B",
+      "Gummistiefel gibt es hier wirklich, für 29 Euro. Ich stehe schon in der Schlange!"
+     ]
+    ],
+    "gloss": {
+     "eröffnet": "(eröffnen) inaugurado",
+     "schlange": "(die Schlange) cola, fila",
+     "lohnt": "(sich lohnen) vale la pena, rinde",
+     "heißt": "(heißt es immer) eso dicen siempre",
+     "ortsvorsteherin": "(die Ortsvorsteherin) la que está al frente del pueblo",
+     "halt": "(dann machen wir es halt selbst) entonces lo hacemos nosotros y listo",
+     "genossenschaft": "(die Genossenschaft) cooperativa",
+     "klauen": "robar, afanar",
+     "angestellt": "(fest angestellt) con contrato fijo",
+     "freiwillig": "como voluntarios",
+     "räumt": "(die Regale einräumen) acomoda la mercadería en los estantes",
+     "rente": "(die Rente) jubilación",
+     "wisse": "(sie wisse nicht) que no sabe: lo dice ella, no la periodista",
+     "nämlich": "¿a saber?, ¿qué cosa?",
+     "matsch": "(der Matsch) barro",
+     "gummistiefel": "(der Gummistiefel) botas de goma"
+    },
+    "questions": [
+     [
+      "Warum haben die Bewohner selbst einen Laden gegründet?",
+      [
+       "Der alte Besitzer hatte die Bewohner darum gebeten",
+       "Kein Supermarkt wollte in das kleine Dorf",
+       "Die Supermärkte waren ihnen zu teuer",
+       "Das Dorf hatte viel Geld bekommen"
+      ],
+      "Kein Supermarkt wollte in das kleine Dorf"
+     ],
+     [
+      "Warum wird laut Frau Kühn im Laden niemand klauen?",
+      [
+       "Es hängen dort überall kleine Kameras",
+       "Eine Verkäuferin ist immer da",
+       "Der Laden gehört den Kunden selbst",
+       "Es gibt dort nichts Teures"
+      ],
+      "Der Laden gehört den Kunden selbst"
+     ],
+     [
+      "Was hat sich für Herrn Moll geändert?",
+      [
+       "Er hat wieder Kontakt zu anderen Leuten",
+       "Er verdient neben der Rente etwas Geld",
+       "Er hat sich einen Hund gekauft",
+       "Er arbeitet wieder in seinem alten Beruf"
+      ],
+      "Er hat wieder Kontakt zu anderen Leuten"
+     ],
+     [
+      "Welche Sorge hat der junge Vater?",
+      [
+       "Dass die Milch noch teurer wird",
+       "Dass die Helfer bald Geld verlangen",
+       "Dass es im Winter im Laden kalt ist",
+       "Dass später weniger Kunden kommen"
+      ],
+      "Dass später weniger Kunden kommen"
+     ],
+     [
+      "Was gibt es nach Meinung von Frau Kühn nur in Ellenbach?",
+      [
+       "Einen Platz zum Sitzen und Reden",
+       "Die billigste Milch der Region",
+       "Einen Parkplatz vor der Tür",
+       "Frisches Obst aus den Gärten der Nachbarn"
+      ],
+      "Einen Platz zum Sitzen und Reden"
+     ]
+    ],
+    "vf": [
+     [
+      "Fast die Hälfte der Einwohner hat Anteile gekauft.",
+      "richtig"
+     ],
+     [
+      "Der Laden hat auch am Sonntag geöffnet.",
+      "steht nicht im Text"
+     ],
+     [
+      "Im Laden arbeiten nur freiwillige Helfer.",
+      "falsch"
+     ],
+     [
+      "Eine Kundin sagt, die Milch koste hier mehr als im Supermarkt.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "fünf Supermärkte hätten abgesagt: Das Dorf sei zu klein",
+      "Frau Kühn sagt, der Laden gehöre jetzt dem halben Dorf, und deshalb werde hier auch keiner klauen.",
+      "Er sagt, seit der Rente habe er kaum noch jemanden getroffen. Jetzt kenne er sogar die Namen von allen Hunden.",
+      "Und ein junger Vater meinte, am ersten Tag sei immer alles voll. Aber wie sehe das im Februar aus?",
+      "Einen Tisch mit vier Stühlen."
+     ],
+     "vf": [
+      "312 von 640 Einwohnern haben mitgemacht.",
+      "",
+      "Eine Verkäuferin ist fest angestellt, die anderen helfen freiwillig.",
+      "Eine Frau hat mir gesagt, die Milch sei hier zwanzig Cent teurer als im Supermarkt."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -2047,12 +4700,340 @@
     "t": "Du warst bei der Sitzung und schreibst für die Webseite deiner Schule einen Bericht: Gib wieder, was die Bürgermeisterin, Herr Demir und Greta gesagt haben (indirekte Rede), und erkläre, wie es jetzt weitergeht. Keine eigene Meinung. Erste Zeile: ein Titel.",
     "es": "Crónica para la web de la escuela: qué dijeron la intendenta, Demir y Greta (en discurso indirecto, con Konjunktiv I), y cómo sigue. Sin opinar. En la primera línea, un título.",
     "model": "Ein Plan für das Freibad\n\nAm Dienstagabend diskutierten rund dreihundert Bürger im Rathaus über die Zukunft des Freibads. Zunächst erklärte die Bürgermeisterin Heike Sander, das Bad sei seit den Neunzigerjahren kaum erneuert worden. Die Reparatur koste 2,8 Millionen Euro, und dieses Geld habe die Stadt nicht.\n\nYusuf Demir vom Schwimmverein widersprach. Es gehe um die Sicherheit der Kinder, sagte er. Jedes dritte Kind in der Grundschule könne nicht richtig schwimmen. Außerdem sei das Freibad ein Ort für alle, auch für Familien mit wenig Geld.\n\nDann stellte unsere Mitschülerin Greta Lohmann einen Plan vor. Sie schlug vor, eine Genossenschaft zu gründen: Jeder Bürger könne für fünfzig Euro einen Anteil kaufen und dürfe dann mitentscheiden. Mehr als sechshundert Personen hätten schon unterschrieben. In anderen Orten funktioniere dieses Modell seit Jahren.\n\nDie Bürgermeisterin sagte nach der Sitzung, sie wolle den Vorschlag prüfen lassen. Allerdings löse eine Genossenschaft nicht alle Probleme. In diesem Sommer bleibt das Bad auf jeden Fall geöffnet. Die endgültige Entscheidung fällt im November. Bis dahin können sich alle Schüler, die mitmachen möchten, bei Greta in der 10a melden."
+   },
+   "breve": {
+    "title": "Ein Pinguin auf Reisen",
+    "genre": "Radionachrichten",
+    "es": "El noticiero de las doce: una biblioteca, los trenes después de la tormenta y un pingüino que volvió.",
+    "speaker": "Nachrichtensprecher",
+    "voice": 0,
+    "text": [
+     "Zwölf Uhr, die Nachrichten. Bad Hallbach: Die Stadtbibliothek wird nun doch nicht geschlossen. Das teilte eine Sprecherin der Stadt mit. Ein ehemaliger Schüler habe der Stadt 400 000 Euro geschenkt, sagte sie. Der Mann wolle seinen Namen nicht nennen. Er habe nur einen Wunsch: Die Bibliothek müsse auch am Sonntag öffnen.",
+     "Zugverkehr: Nach dem Sturm in der Nacht fahren auf der Strecke nach Norden seit neun Uhr wieder Züge. Ein Sprecher der Bahn sagte, es könne aber noch bis zum Abend Verspätungen geben.",
+     "Und im Zoo ist der Pinguin wieder da, der seit Montag verschwunden war. Er sei nie weit weg gewesen, erklärte die Direktorin. Eine Besucherin habe ihn gestern bei den Flamingos entdeckt. Es gehe ihm gut, er habe allerdings zwei Kilo zugenommen.",
+     "Das Wetter: am Nachmittag viele Wolken, höchstens 16 Grad. Die nächsten Nachrichten hören Sie um 13 Uhr."
+    ],
+    "tabella": [
+     [
+      "Geschenk für die Bibliothek (Euro)",
+      "400 000",
+      [
+       "400000",
+       "400.000",
+       "vierhunderttausend",
+       "400 000 Euro",
+       "400.000 Euro",
+       "400000 Euro"
+      ]
+     ],
+     [
+      "Neuer Öffnungstag der Bibliothek",
+      "Sonntag",
+      [
+       "am Sonntag",
+       "sonntags"
+      ]
+     ],
+     [
+      "Uhrzeit, seit der wieder Züge fahren",
+      "9",
+      [
+       "neun",
+       "9 Uhr",
+       "neun Uhr",
+       "seit neun Uhr",
+       "seit 9 Uhr"
+      ]
+     ],
+     [
+      "So viele Kilo hat der Pinguin zugenommen",
+      "2",
+      [
+       "zwei",
+       "2 Kilo",
+       "zwei Kilo"
+      ]
+     ],
+     [
+      "Höchste Temperatur am Nachmittag (Grad)",
+      "16",
+      [
+       "sechzehn",
+       "16 Grad"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Die Bibliothek wird geschlossen.",
+      false
+     ],
+     [
+      "Man kennt den Namen des Mannes, der das Geld gab.",
+      false
+     ],
+     [
+      "Am Nachmittag können Züge noch zu spät kommen.",
+      true
+     ],
+     [
+      "Eine Besucherin hat den Pinguin gefunden.",
+      true
+     ],
+     [
+      "Der Pinguin ist krank.",
+      false
+     ],
+     [
+      "Der Pinguin war in der Nähe geblieben.",
+      true
+     ]
+    ],
+    "gloss": {
+     "nun doch nicht": "al final no, contra lo que se decía",
+     "ehemaliger": "ex, antiguo",
+     "strecke": "(die Strecke) tramo, recorrido",
+     "allerdings": "eso sí",
+     "zugenommen": "(zunehmen) engordado"
+    },
+    "citas": {
+     "tabella": [
+      "Ein ehemaliger Schüler habe der Stadt 400 000 Euro geschenkt",
+      "Die Bibliothek müsse auch am Sonntag öffnen.",
+      "seit neun Uhr wieder Züge",
+      "er habe allerdings zwei Kilo zugenommen",
+      "höchstens 16 Grad"
+     ],
+     "info": [
+      "Die Stadtbibliothek wird nun doch nicht geschlossen.",
+      "Der Mann wolle seinen Namen nicht nennen.",
+      "es könne aber noch bis zum Abend Verspätungen geben",
+      "Eine Besucherin habe ihn gestern bei den Flamingos entdeckt.",
+      "Es gehe ihm gut",
+      "Er sei nie weit weg gewesen, erklärte die Direktorin."
+     ]
+    }
    }
   },
   {
    "week": 36,
    "level": "B2",
    "fuente": "w-36",
+   "ascolto": {
+    "title": "Was ist da im Korb?",
+    "genre": "Gespräch in der Pilzberatung",
+    "es": "En Alemania hay expertos que revisan gratis los hongos que juntaste en el bosque. Jonas llega con un canasto lleno y seis amigos invitados a cenar.",
+    "speakers": [
+     "Jonas, Pilzsammler",
+     "Frau Petri, Pilzberaterin"
+    ],
+    "sexes": [
+     "m",
+     "f"
+    ],
+    "turns": [
+     [
+      "A",
+      "Guten Tag! Bin ich hier richtig bei der Pilzberatung?"
+     ],
+     [
+      "B",
+      "Goldrichtig. Stellen Sie den Korb mal hier auf den Tisch. Oh, da war aber jemand fleißig!"
+     ],
+     [
+      "A",
+      "Ja, drei Stunden im Wald. Und heute Abend kommen sechs Freunde zum Essen. Da dachte ich, ich frage lieber mal nach."
+     ],
+     [
+      "B",
+      "Sehr vernünftig. So, was haben wir denn da? Die hier sind Maronen, die kann man gut essen. Das ist ein Steinpilz, gratuliere! Und diese weißen hier, was ist das Ihrer Meinung nach?"
+     ],
+     [
+      "A",
+      "Champignons. Das sagt jedenfalls die App. Zu 92 Prozent."
+     ],
+     [
+      "B",
+      "Aha. Und die restlichen acht Prozent?"
+     ],
+     [
+      "A",
+      "Äh, na ja."
+     ],
+     [
+      "B",
+      "Drehen Sie den mal um. Bei einem Champignon werden die Lamellen hier unten rosa und später braun. Diese sind schneeweiß. Und sehen Sie die in der Erde versteckte Knolle? Das ist ein Knollenblätterpilz. Der ist tödlich."
+     ],
+     [
+      "A",
+      "Um Gottes willen! Aber das merkt man doch sofort, oder? Am Geschmack?"
+     ],
+     [
+      "B",
+      "Eben nicht. Er soll sogar gut schmecken. Und schlecht wird einem erst viele Stunden später. Das Gefährliche ist ja, dass man die Gefahr weder sieht noch schmeckt."
+     ],
+     [
+      "A",
+      "Mir wird schon beim Zuhören schlecht."
+     ],
+     [
+      "B",
+      "Das ist ein gesundes Gefühl. An Ihrer Stelle würde ich den ganzen Korb wegwerfen."
+     ],
+     [
+      "A",
+      "Auch den Steinpilz?"
+     ],
+     [
+      "B",
+      "Auch den. Die lagen ja alle zusammen, da reicht schon ein kleines Stück. Nächstes Mal nehmen Sie für unbekannte Pilze halt einen zweiten Korb."
+     ],
+     [
+      "A",
+      "Sagen Sie, stimmt es eigentlich, dass manche Pilze noch radioaktiv sind? Meine Mutter sagt das immer. Wegen Tschernobyl."
+     ],
+     [
+      "B",
+      "Da hat Ihre Mutter nicht ganz unrecht. In manchen Gegenden, vor allem im Bayerischen Wald und ganz im Süden, findet man das 1986 mit dem Regen gefallene Cäsium noch heute, auch in Maronen. Nach dreißig Jahren ist ja erst die Hälfte davon weg."
+     ],
+     [
+      "A",
+      "Und so was essen Sie?"
+     ],
+     [
+      "B",
+      "Ab und zu eine Portion, ja. In normalen Mengen ist das kein großes Problem, sagen die Fachleute. Jeden Tag würde ich es nicht machen. Wissen Sie, ganz ohne Risiko gibt es halt nichts. Man muss nur wissen, welches groß ist und welches klein."
+     ],
+     [
+      "A",
+      "Also: Cäsium klein, weißer Pilz mit Knolle groß."
+     ],
+     [
+      "B",
+      "Sie lernen schnell! Und die App?"
+     ],
+     [
+      "A",
+      "Die lösche ich noch heute."
+     ],
+     [
+      "B",
+      "Ach, behalten Sie sie ruhig. Für Blumen ist sie prima."
+     ],
+     [
+      "A",
+      "Gut. Und was koche ich jetzt heute Abend für sechs Leute?"
+     ],
+     [
+      "B",
+      "Nudeln, junger Mann. Nudeln gehen immer."
+     ]
+    ],
+    "gloss": {
+     "goldrichtig": "justo donde tenía que venir",
+     "korb": "(der Korb) canasto",
+     "denn": "(was haben wir denn da?) a ver, ¿qué tenemos acá?",
+     "maronen": "(die Marone) un hongo marrón comestible, muy común",
+     "steinpilz": "(der Steinpilz) hongo porcini",
+     "restlichen": "(die restlichen acht Prozent) el ocho por ciento que falta",
+     "lamellen": "(die Lamelle) laminitas de abajo del sombrero",
+     "knolle": "(die Knolle) bulbo, bulto en la base",
+     "knollenblätterpilz": "(der Knollenblätterpilz) Amanita phalloides, el hongo más peligroso",
+     "eben": "(eben nicht) justamente no",
+     "soll": "(er soll gut schmecken) dicen que es rico (semana 37)",
+     "schlecht": "(mir wird schlecht) me descompongo",
+     "reicht": "(reichen) alcanza",
+     "gegenden": "(die Gegend) zonas",
+     "cäsium": "(das Cäsium) cesio",
+     "lösche": "(löschen) borro",
+     "ruhig": "(behalten Sie sie ruhig) quédesela tranquilo"
+    },
+    "questions": [
+     [
+      "Warum geht Jonas zur Pilzberatung?",
+      [
+       "Er will seine Pilze dort verkaufen",
+       "Er möchte vor dem Essen sicher sein",
+       "Er hat nach dem Essen Bauchschmerzen",
+       "Er möchte selbst Pilzberater werden"
+      ],
+      "Er möchte vor dem Essen sicher sein"
+     ],
+     [
+      "Warum fragt Frau Petri nach den restlichen acht Prozent?",
+      [
+       "Sie möchte auch so eine App haben",
+       "Sie findet, dass im Korb ein paar Pilze fehlen",
+       "Sie kann nicht gut rechnen",
+       "Sie weiß, wie gefährlich dieser Rest ist"
+      ],
+      "Sie weiß, wie gefährlich dieser Rest ist"
+     ],
+     [
+      "Warum soll auch der Steinpilz weg?",
+      [
+       "Er war neben dem giftigen Pilz im Korb",
+       "Er ist schon zu alt und schmeckt nicht mehr gut",
+       "Er enthält zu viel Cäsium",
+       "Er ist nur ein falscher Steinpilz"
+      ],
+      "Er war neben dem giftigen Pilz im Korb"
+     ],
+     [
+      "Was denkt Frau Petri über das Cäsium in den Pilzen?",
+      [
+       "Sie glaubt, dass es schon ganz weg ist",
+       "Sie isst deshalb schon lange keine Pilze mehr",
+       "Sie hält ein wenig davon für nicht schlimm",
+       "Sie hält das für ein altes Märchen"
+      ],
+      "Sie hält ein wenig davon für nicht schlimm"
+     ],
+     [
+      "Was rät Frau Petri am Ende zu der App?",
+      [
+       "Er soll sie sofort löschen",
+       "Er soll eine bessere kaufen",
+       "Er soll sie seinen Freunden zeigen",
+       "Er soll sie nur für Blumen benutzen"
+      ],
+      "Er soll sie nur für Blumen benutzen"
+     ]
+    ],
+    "vf": [
+     [
+      "Der Knollenblätterpilz schmeckt sofort bitter.",
+      "falsch"
+     ],
+     [
+      "Jonas war mit seiner Mutter im Wald.",
+      "steht nicht im Text"
+     ],
+     [
+      "Frau Petri isst manchmal selbst Pilze aus dem Wald.",
+      "richtig"
+     ],
+     [
+      "Das Cäsium von 1986 ist in keinem Pilz mehr zu finden.",
+      "falsch"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Da dachte ich, ich frage lieber mal nach.",
+      "Das ist ein Knollenblätterpilz. Der ist tödlich.",
+      "Die lagen ja alle zusammen, da reicht schon ein kleines Stück.",
+      "In normalen Mengen ist das kein großes Problem, sagen die Fachleute.",
+      "Ach, behalten Sie sie ruhig. Für Blumen ist sie prima."
+     ],
+     "vf": [
+      "Er soll sogar gut schmecken.",
+      "",
+      "Und so was essen Sie? […] Ab und zu eine Portion, ja.",
+      "findet man das 1986 mit dem Regen gefallene Cäsium noch heute, auch in Maronen"
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -2095,6 +5076,109 @@
     "t": "«Not ist hierarchisch, Smog ist demokratisch», schrieb Ulrich Beck. Schreib eine kurze Erörterung: Erklär den Satz, nenn ein Argument dafür und eines dagegen, jeweils mit einem Beispiel, und zieh am Ende einen Schluss.",
     "es": "Texto argumentativo breve: explicá la frase de Beck, un argumento a favor y uno en contra, con ejemplos, y una conclusión. Usá al menos un atributo largo (*die vom Wind getragene Wolke*).",
     "model": "Der Soziologe Ulrich Beck meinte, dass Not hierarchisch sei, Smog dagegen demokratisch. Mit diesem Satz wollte er sagen: Armut trifft nicht alle, die moderne Gefahr aber schon.\n\nEinerseits spricht vieles dafür. Die 1986 vom Wind nach Westen getragene Wolke aus Tschernobyl machte an keiner Grenze halt. Sie fragte weder nach dem Pass noch nach dem Konto. Auch der Klimawandel betrifft am Ende alle, denn niemand kann sich eine eigene Atmosphäre kaufen.\n\nAndererseits stimmt der Satz nur zum Teil. Wer genug Geld hat, wohnt nicht direkt an der Autobahn. In meiner Heimatstadt liegen die ärmsten Viertel genau dort, wo der Fluss am schmutzigsten ist. Außerdem können reiche Familien nach einer Katastrophe schneller umziehen. Der Smog mag demokratisch sein, die Klimaanlage ist es jedenfalls nicht.\n\nZusammenfassend lässt sich sagen, dass Beck etwas Wichtiges gesehen hat: Vor manchen Gefahren kann man sich nicht verstecken. Trotzdem sollte man immer fragen, wer sie verursacht und wer am stärksten darunter leidet. Das sind selten dieselben Personen."
+   },
+   "breve": {
+    "title": "Gewitter über dem Schwarzwald",
+    "genre": "Wetterbericht",
+    "es": "El pronóstico para el sur de Alemania, con alerta por tormentas y un aviso para los que quieren ir a nadar.",
+    "speaker": "Wetterdienst",
+    "voice": 1,
+    "text": [
+     "Das Wetter für Süddeutschland, heute ist Freitag. Ein aus Frankreich kommendes Gewitter erreicht am Nachmittag den Schwarzwald und gegen 19 Uhr die Donau. Der Wetterdienst warnt vor starkem Wind mit bis zu 100 Kilometern pro Stunde.",
+     "Gehen Sie heute bitte nicht mehr in den Wald. In der vom Regen aufgeweichten Erde stehen die Bäume nicht sicher. Und holen Sie auf dem Balkon stehende Pflanzen und Stühle ins Haus.",
+     "In der Nacht wird es ruhiger. Die Temperatur, am Mittag noch 31 Grad, fällt bis zum Morgen auf 14 Grad. Am Samstag scheint wieder die Sonne, nur in den Alpen regnet es noch bis zum Mittag.",
+     "Zum Schluss ein Hinweis für alle, die schwimmen wollen: Der seit Montag geschlossene Badesee bei Ulm bleibt gesperrt. Das am Donnerstag untersuchte Wasser war noch nicht sauber genug. Das nächste Ergebnis kommt am Mittwoch."
+    ],
+    "tabella": [
+     [
+      "Uhrzeit, zu der das Gewitter an der Donau ist",
+      "19",
+      [
+       "19 Uhr",
+       "gegen 19 Uhr",
+       "neunzehn",
+       "neunzehn Uhr",
+       "sieben Uhr abends"
+      ]
+     ],
+     [
+      "Stärkster Wind (Kilometer pro Stunde)",
+      "100",
+      [
+       "hundert",
+       "einhundert",
+       "100 Kilometer",
+       "100 km/h",
+       "bis zu 100"
+      ]
+     ],
+     [
+      "Temperatur am Samstagmorgen (Grad)",
+      "14",
+      [
+       "vierzehn",
+       "14 Grad"
+      ]
+     ],
+     [
+      "Tag des nächsten Ergebnisses für den See",
+      "Mittwoch",
+      [
+       "am Mittwoch"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Das Gewitter kommt aus Frankreich.",
+      true
+     ],
+     [
+      "Ein Spaziergang im Wald ist heute kein Problem.",
+      false
+     ],
+     [
+      "Man soll die Pflanzen vom Balkon holen.",
+      true
+     ],
+     [
+      "In der Nacht wird der Wind noch stärker.",
+      false
+     ],
+     [
+      "Am Samstag regnet es in den Alpen noch.",
+      true
+     ],
+     [
+      "Im See bei Ulm darf man wieder schwimmen.",
+      false
+     ]
+    ],
+    "gloss": {
+     "gewitter": "(das Gewitter) tormenta",
+     "donau": "(die Donau) el Danubio",
+     "warnt": "(warnen vor) alerta por",
+     "aufgeweichten": "(die vom Regen aufgeweichte Erde) la tierra que ablandó la lluvia",
+     "gesperrt": "(sperren) cerrado, clausurado",
+     "hinweis": "(der Hinweis) aviso",
+     "badesee": "(der Badesee) lago para bañarse"
+    },
+    "citas": {
+     "tabella": [
+      "gegen 19 Uhr die Donau",
+      "starkem Wind mit bis zu 100 Kilometern pro Stunde",
+      "fällt bis zum Morgen auf 14 Grad",
+      "Das nächste Ergebnis kommt am Mittwoch."
+     ],
+     "info": [
+      "Ein aus Frankreich kommendes Gewitter",
+      "Gehen Sie heute bitte nicht mehr in den Wald.",
+      "Und holen Sie auf dem Balkon stehende Pflanzen und Stühle ins Haus.",
+      "In der Nacht wird es ruhiger.",
+      "nur in den Alpen regnet es noch bis zum Mittag",
+      "Der seit Montag geschlossene Badesee bei Ulm bleibt gesperrt."
+     ]
+    }
    }
   },
   {
@@ -2221,6 +5305,221 @@
      ]
     }
    },
+   "ascolto": {
+    "title": "Der Neue im dritten Stock",
+    "genre": "Gespräch im Treppenhaus",
+    "es": "Dos vecinos hablan en la escalera del que se mudó anoche al tercer piso. La señora Stern vio y oyó cosas muy raras, y ya tiene su teoría.",
+    "speakers": [
+     "Frau Stern",
+     "Herr Wagner",
+     "Herr Novak"
+    ],
+    "sexes": [
+     "f",
+     "m",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "Herr Wagner, psst! Haben Sie den Neuen schon gesehen? Den aus dem dritten Stock?"
+     ],
+     [
+      "B",
+      "Nur von hinten. Er muss gestern Nacht eingezogen sein. Um elf war im Treppenhaus noch ein Riesenlärm."
+     ],
+     [
+      "A",
+      "Eben! Wer zieht denn nachts ein? Da stimmt doch was nicht."
+     ],
+     [
+      "B",
+      "Na ja, vielleicht arbeitet er tagsüber."
+     ],
+     [
+      "A",
+      "Frau Klein hat gesagt, er soll aus Prag kommen. Und zwölf Kisten soll er gehabt haben. Zwölf! Und wissen Sie, was draufstand? «Vorsicht, Köpfe»!"
+     ],
+     [
+      "B",
+      "Köpfe? Das kann nicht sein. Sie müssen sich verlesen haben."
+     ],
+     [
+      "A",
+      "Ich hatte meine Brille auf! Und dann diese Stimmen. Gestern hat da oben eine Frau geweint, ein König hat geschimpft, und danach hat ein Hund gebellt. Dabei will er allein wohnen! Das hat er jedenfalls der Vermieterin erzählt."
+     ],
+     [
+      "B",
+      "Moment mal, ein König? Woher wissen Sie denn, dass das ein König war?"
+     ],
+     [
+      "A",
+      "Er hat gerufen: «Ich bin der König!» Das Fenster war ja offen."
+     ],
+     [
+      "B",
+      "Dann dürfte es der Fernseher gewesen sein, Frau Stern."
+     ],
+     [
+      "A",
+      "Er hat keinen Fernseher. Den hätte ich gesehen."
+     ],
+     [
+      "B",
+      "Sie haben also die halbe Nacht am Fenster gestanden?"
+     ],
+     [
+      "A",
+      "Ich kann halt schlecht schlafen. Und ich sage Ihnen: Der Mann könnte ein Verbrecher sein. Oder ein Zauberer!"
+     ],
+     [
+      "B",
+      "Oder einfach Schauspieler. Psst, da kommt jemand die Treppe runter. Guten Morgen!"
+     ],
+     [
+      "C",
+      "Guten Morgen! Sie müssen die Nachbarn sein. Novak, dritter Stock. Entschuldigen Sie bitte den Lärm gestern. Mein Wagen hatte eine Panne, und so bin ich erst nachts angekommen."
+     ],
+     [
+      "A",
+      "Ach, das haben wir kaum gehört. Nicht wahr, Herr Wagner?"
+     ],
+     [
+      "B",
+      "Kaum. Sagen Sie mal, Herr Novak, meine Nachbarin interessiert sich sehr für Ihre, äh, Kisten."
+     ],
+     [
+      "C",
+      "Ach so, die Köpfe! Die sind aus Holz. Ich bin Puppenspieler. Am Samstag spiele ich im Stadtpark «Der König und der Hund», und da habe ich gestern noch ein bisschen geübt. Ich mache alle Stimmen selbst."
+     ],
+     [
+      "A",
+      "Puppenspieler! Das habe ich mir ja gleich gedacht."
+     ],
+     [
+      "B",
+      "So, so. Das haben Sie sich gleich gedacht."
+     ],
+     [
+      "C",
+      "Kommen Sie doch beide! Ich lege Ihnen zwei Karten in den Briefkasten. Und wenn ich abends zu laut bin, dann klopfen Sie einfach."
+     ],
+     [
+      "A",
+      "Das ist aber nett! Haben Sie gehört, Herr Wagner? Ein reizender Mensch. Ich habe es ja immer gesagt."
+     ],
+     [
+      "B",
+      "Ja, ja, Frau Stern. Und der Herr aus dem zweiten Stock, der mit den vielen Blumen?"
+     ],
+     [
+      "A",
+      "Der? Der soll heimlich geheiratet haben!"
+     ]
+    ],
+    "gloss": {
+     "eingezogen": "(einziehen) mudado acá",
+     "riesenlärm": "(der Riesenlärm) un ruido bárbaro",
+     "stimmt": "(da stimmt doch was nicht) acá hay algo raro",
+     "verlesen": "(sich verlesen) leído mal",
+     "gebellt": "(bellen) ladrado",
+     "dabei": "y eso que, y sin embargo",
+     "will": "(dabei will er allein wohnen) y él dice que vive solo",
+     "dürfte": "(es dürfte der Fernseher gewesen sein) habrá sido la tele",
+     "verbrecher": "(der Verbrecher) delincuente",
+     "zauberer": "(der Zauberer) mago",
+     "panne": "(die Panne) desperfecto: se le quedó el auto",
+     "puppenspieler": "(der Puppenspieler) titiritero",
+     "ja": "(das habe ich mir ja gleich gedacht) si yo ya me lo imaginaba",
+     "reizender": "encantador",
+     "heimlich": "en secreto"
+    },
+    "questions": [
+     [
+      "Was findet Frau Stern zuerst verdächtig?",
+      [
+       "Der neue Nachbar grüßt nicht",
+       "Der neue Nachbar kam mitten in der Nacht",
+       "Die Vermieterin hat alle Mieter vor ihm gewarnt",
+       "Die Polizei hat nach ihm gefragt"
+      ],
+      "Der neue Nachbar kam mitten in der Nacht"
+     ],
+     [
+      "Wie reagiert Herr Wagner auf ihre Geschichten?",
+      [
+       "Er bekommt Angst vor dem Mann",
+       "Er glaubt ihr jedes Wort",
+       "Er sucht eine einfache Erklärung",
+       "Er will gleich die Polizei ins Haus rufen"
+      ],
+      "Er sucht eine einfache Erklärung"
+     ],
+     [
+      "Woher kamen die Stimmen in der Wohnung?",
+      [
+       "Herr Novak übte für seine Vorstellung",
+       "Herr Novak hatte Besuch von Freunden aus Prag",
+       "Der Fernseher lief die ganze Nacht",
+       "Ein Paar stritt oben im Treppenhaus"
+      ],
+      "Herr Novak übte für seine Vorstellung"
+     ],
+     [
+      "Warum sagt Frau Stern «Das habe ich mir ja gleich gedacht»?",
+      [
+       "Sie kennt Herrn Novak schon lange",
+       "Sie hat das Plakat für Samstag im Park gesehen",
+       "Herr Wagner hatte es ihr verraten",
+       "Sie will ihren Irrtum nicht zugeben"
+      ],
+      "Sie will ihren Irrtum nicht zugeben"
+     ],
+     [
+      "Was zeigt ihr letzter Satz?",
+      [
+       "Sie erzählt schon das nächste Gerücht",
+       "Sie freut sich auf eine Hochzeit",
+       "Sie will sich bei allen entschuldigen",
+       "Sie hat Blumen bekommen"
+      ],
+      "Sie erzählt schon das nächste Gerücht"
+     ]
+    ],
+    "vf": [
+     [
+      "Herr Novak ist wegen eines Problems mit dem Auto so spät gekommen.",
+      "richtig"
+     ],
+     [
+      "In den Kisten waren Köpfe aus Holz.",
+      "richtig"
+     ],
+     [
+      "Frau Stern hat in dieser Nacht gut geschlafen.",
+      "falsch"
+     ],
+     [
+      "Herr Novak hat schon in vielen Ländern gespielt.",
+      "steht nicht im Text"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Wer zieht denn nachts ein? Da stimmt doch was nicht.",
+      "Na ja, vielleicht arbeitet er tagsüber. […] Dann dürfte es der Fernseher gewesen sein, Frau Stern.",
+      "da habe ich gestern noch ein bisschen geübt. Ich mache alle Stimmen selbst.",
+      "Der Mann könnte ein Verbrecher sein. Oder ein Zauberer! […] Puppenspieler! Das habe ich mir ja gleich gedacht.",
+      "Der soll heimlich geheiratet haben!"
+     ],
+     "vf": [
+      "Mein Wagen hatte eine Panne, und so bin ich erst nachts angekommen.",
+      "Ach so, die Köpfe! Die sind aus Holz.",
+      "Ich kann halt schlecht schlafen.",
+      ""
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -2261,12 +5560,371 @@
     "t": "Du bist Kommissarin Adler (oder ein Kollege, eine Kollegin von ihr) und schreibst einer Freundin von dem Fall: Was war verschwunden, wen hast du zuerst verdächtigt, wie bist du auf die Lösung gekommen, und was hast du der Familie gesagt? Sag am Ende, was dich berührt hat.",
     "es": "Mail a una amiga: qué faltaba, de quién sospechaste primero, cómo te diste cuenta, qué le dijiste a la familia y qué te conmovió. Usá *soll, will, dürfte, muss … haben*. Registro informal.",
     "model": "Liebe Jana,\n\ndu glaubst nicht, was ich heute erlebt habe! In einer Villa war eine alte Geige verschwunden. Sie soll achtzigtausend Euro wert sein. Im Kasten lag statt der Geige ein Kochbuch.\n\nZuerst habe ich an den Sohn gedacht. Moritz soll Schulden haben, und er will bis Mitternacht telefoniert haben, aber er wusste nicht mehr, mit wem. Komisch, oder? Dann habe ich das Kochbuch in die Hand genommen und gemerkt, dass es so schwer ist wie eine Geige. Wer hebt denn einen Kasten hoch, ohne ihn aufzumachen? Doch nur jemand, der Staub wischt. Es musste also die Haushälterin gewesen sein.\n\nUnd jetzt kommt das Schöne: Sie hat die Geige gar nicht gestohlen, sie hat sie reparieren lassen, und zwar mit ihrem eigenen Geld! Der alte Herr hatte den Kasten seit dem Tod seiner Frau nie geöffnet. Ich habe der Familie nichts verraten. Ich habe nur gesagt, dass die Geige am Freitag wieder da sein dürfte.\n\nAm meisten hat mich berührt, dass die Frau früher jeden Abend in der Küche gespielt hat, beim Abwasch. Seitdem denke ich an die Geige meiner Oma. Wo ist die eigentlich?\n\nRuf mich an, ja?\nDeine Vera"
+   },
+   "breve": {
+    "title": "Wo ist die goldene Uhr?",
+    "genre": "Suchmeldung der Polizei",
+    "es": "La policía pide ayuda por radio: desapareció un reloj de un museo chico.",
+    "speaker": "Radiosprecherin",
+    "voice": 1,
+    "text": [
+     "Die Polizei bittet um Ihre Hilfe. In der Nacht zum Sonntag ist aus dem kleinen Uhrenmuseum in Altenried eine goldene Taschenuhr verschwunden. Sie soll einem bayerischen König gehört haben und dürfte rund 50 000 Euro wert sein.",
+     "Der Täter muss gegen drei Uhr morgens durch ein Fenster im Erdgeschoss gekommen sein. Eine Nachbarin will um diese Zeit einen großen Mann mit einem roten Rucksack gesehen haben. Er soll zu Fuß in Richtung Bahnhof gegangen sein.",
+     "Aus den anderen Räumen fehlt nichts. Der Täter könnte sich also im Museum gut ausgekannt haben. Die Alarmanlage war in dieser Nacht ausgeschaltet. Ob das ein Zufall war, weiß die Polizei noch nicht.",
+     "Haben Sie etwas gesehen oder gehört? Dann melden Sie sich bitte bei der Polizei in Altenried. Für den entscheidenden Hinweis zahlt das Museum 2 000 Euro. Ihr Name wird nicht veröffentlicht."
+    ],
+    "tabella": [
+     [
+      "Wert der Uhr (Euro, ungefähr)",
+      "50 000",
+      [
+       "50000",
+       "50.000",
+       "fünfzigtausend",
+       "50 000 Euro",
+       "50.000 Euro",
+       "50000 Euro",
+       "rund 50 000 Euro"
+      ]
+     ],
+     [
+      "Uhrzeit, zu der der Täter kam (ungefähr)",
+      "3",
+      [
+       "drei",
+       "3 Uhr",
+       "drei Uhr",
+       "gegen drei Uhr",
+       "gegen 3 Uhr"
+      ]
+     ],
+     [
+      "Farbe des Rucksacks",
+      "rot",
+      [
+       "roten",
+       "roter",
+       "rote"
+      ]
+     ],
+     [
+      "Geld für den entscheidenden Hinweis (Euro)",
+      "2 000",
+      [
+       "2000",
+       "2.000",
+       "zweitausend",
+       "2 000 Euro",
+       "2000 Euro",
+       "2.000 Euro"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Es ist sicher, dass die Uhr einem König gehörte.",
+      false
+     ],
+     [
+      "Eine Nachbarin sagt, sie habe einen Mann gesehen.",
+      true
+     ],
+     [
+      "Der Mann soll mit einem Auto geflohen sein.",
+      false
+     ],
+     [
+      "Aus den anderen Räumen ist nichts verschwunden.",
+      true
+     ],
+     [
+      "Die Alarmanlage hat die Polizei gerufen.",
+      false
+     ],
+     [
+      "Wer hilft, bleibt für die Öffentlichkeit unbekannt.",
+      true
+     ]
+    ],
+    "gloss": {
+     "taschenuhr": "(die Taschenuhr) reloj de bolsillo",
+     "rucksack": "(der Rucksack) mochila",
+     "ausgekannt": "(sich auskennen) conocido bien el lugar",
+     "alarmanlage": "(die Alarmanlage) alarma",
+     "hinweis": "(der Hinweis) dato, pista",
+     "entscheidenden": "decisivo"
+    },
+    "citas": {
+     "tabella": [
+      "dürfte rund 50 000 Euro wert sein",
+      "Der Täter muss gegen drei Uhr morgens durch ein Fenster im Erdgeschoss gekommen sein.",
+      "mit einem roten Rucksack",
+      "Für den entscheidenden Hinweis zahlt das Museum 2 000 Euro."
+     ],
+     "info": [
+      "Sie soll einem bayerischen König gehört haben",
+      "Eine Nachbarin will um diese Zeit einen großen Mann mit einem roten Rucksack gesehen haben.",
+      "Er soll zu Fuß in Richtung Bahnhof gegangen sein.",
+      "Aus den anderen Räumen fehlt nichts.",
+      "Die Alarmanlage war in dieser Nacht ausgeschaltet.",
+      "Ihr Name wird nicht veröffentlicht."
+     ]
+    }
    }
   },
   {
    "week": 38,
    "level": "B2",
    "fuente": "w-38",
+   "ascolto": {
+    "title": "So redet doch kein Mensch!",
+    "genre": "Gespräch unter Schülern",
+    "es": "Amelie tiene que exponer en la escuela sobre el elemento químico que lleva el nombre de Lise Meitner. Tarek la escucha practicar y le corrige el estilo.",
+    "speakers": [
+     "Amelie",
+     "Tarek"
+    ],
+    "sexes": [
+     "f",
+     "m"
+    ],
+    "turns": [
+     [
+      "A",
+      "So, hör mal zu. Erster Satz vom Referat: «Nach der Herstellung des Elements 109 im August 1982 in Darmstadt erfolgte fünfzehn Jahre später die offizielle Benennung nach der Physikerin Lise Meitner.»"
+     ],
+     [
+      "B",
+      "Äh. Und jetzt noch mal auf Deutsch?"
+     ],
+     [
+      "A",
+      "Das ist Deutsch!"
+     ],
+     [
+      "B",
+      "Das ist Behördendeutsch. So redet doch kein Mensch! Sag mal einfach, was passiert ist."
+     ],
+     [
+      "A",
+      "Na ja, 1982 haben sie in Darmstadt ein neues Element hergestellt, und 1997 hat es endlich offiziell seinen Namen bekommen: Meitnerium."
+     ],
+     [
+      "B",
+      "Siehst du? Geht doch. Und wie haben die das hergestellt?"
+     ],
+     [
+      "A",
+      "«Durch den Beschuss von Bismut mit ...»"
+     ],
+     [
+      "B",
+      "Amelie!"
+     ],
+     [
+      "A",
+      "Okay, okay. Sie haben ganz schnelle Eisenatome auf Bismut geschossen. Und weißt du, wie viele Atome vom neuen Element am Ende da waren?"
+     ],
+     [
+      "B",
+      "Keine Ahnung. Eine Million?"
+     ],
+     [
+      "A",
+      "Eins."
+     ],
+     [
+      "B",
+      "Was? Ein einziges Atom?"
+     ],
+     [
+      "A",
+      "Ja, und nach ein paar Tausendstelsekunden war es schon wieder weg."
+     ],
+     [
+      "B",
+      "Das ist ja super! Damit musst du anfangen! Da hören alle zu, sogar Jonas in der letzten Reihe."
+     ],
+     [
+      "A",
+      "Und Lise Meitner? Die kommt dann erst später?"
+     ],
+     [
+      "B",
+      "Klar. Zuerst fragen sich alle: Warum so viel Theater um ein einziges Atom? Und dann sagst du, wie es heißt und wer diese Frau war."
+     ],
+     [
+      "A",
+      "Meinst du? Ich finde das ein bisschen unwissenschaftlich."
+     ],
+     [
+      "B",
+      "Ach was. Auf dem Blatt, das du verteilst, kannst du ja so schreiben wie vorhin. Da passt das, da muss alles kurz sein. Aber beim Reden musst du halt Geschichten erzählen."
+     ],
+     [
+      "A",
+      "Hm. Dann habe ich noch eine, aber die ist ein bisschen gemein. Otto Hahn hat doch damals den Nobelpreis bekommen, und Meitner nicht."
+     ],
+     [
+      "B",
+      "Ja, das weiß ich noch. Total unfair."
+     ],
+     [
+      "A",
+      "Genau. Und die Amerikaner haben das Element 105 jahrelang «Hahnium» genannt, nach Hahn. Der Name stand sogar schon in Büchern. Aber bei der endgültigen Entscheidung 1997 ist er rausgeflogen."
+     ],
+     [
+      "B",
+      "Moment mal. Das heißt, Meitner hat heute ein Element, und Hahn hat keins?"
+     ],
+     [
+      "A",
+      "So ist es."
+     ],
+     [
+      "B",
+      "Wahnsinn! Das ist doch dein Schluss! Damit hörst du auf."
+     ],
+     [
+      "A",
+      "«Trotz des fehlenden Nobelpreises ...»"
+     ],
+     [
+      "B",
+      "Amelie, bitte!"
+     ],
+     [
+      "A",
+      "War nur ein Scherz. Also: «Den Preis hat Hahn bekommen. Aber von den beiden steht nur eine im Periodensystem.»"
+     ],
+     [
+      "B",
+      "Jetzt habe ich Gänsehaut. Du brauchst nur noch einen Titel."
+     ],
+     [
+      "A",
+      "«Die Bedeutung der ...» Nein, warte: «Ein Atom für Lise»."
+     ],
+     [
+      "B",
+      "Siehst du, du kannst es ja doch! Und was kriege ich für meine Beratung?"
+     ],
+     [
+      "A",
+      "Nach dem Ende des Referats erfolgt der gemeinsame Verzehr eines Eises."
+     ],
+     [
+      "B",
+      "Den Satz verstehe sogar ich!"
+     ]
+    ],
+    "gloss": {
+     "referat": "(das Referat) exposición oral",
+     "erfolgte": "(erfolgen) tuvo lugar, se hizo: verbo de oficina",
+     "benennung": "(die Benennung) el acto de ponerle nombre",
+     "behördendeutsch": "(das Behördendeutsch) alemán de trámite, de oficina pública",
+     "doch": "(geht doch!) ¡viste que se puede!",
+     "theater": "(so viel Theater um etwas) tanto lío por algo",
+     "beschuss": "(der Beschuss) bombardeo",
+     "bismut": "(das Bismut) bismuto",
+     "tausendstelsekunden": "(die Tausendstelsekunde) milésimas de segundo",
+     "verteilst": "(verteilen) repartís",
+     "vorhin": "hace un rato",
+     "halt": "(du musst halt Geschichten erzählen) y, tenés que contar historias",
+     "gemein": "malo, cruel",
+     "rausgeflogen": "(rausfliegen) quedó afuera, voló",
+     "wahnsinn": "¡qué locura!",
+     "scherz": "(der Scherz) chiste",
+     "gänsehaut": "(die Gänsehaut) piel de gallina",
+     "kriege": "(kriegen) recibo: hablado, por «bekommen»",
+     "verzehr": "(der Verzehr) consumo (de comida)"
+    },
+    "questions": [
+     [
+      "Was stört Tarek am ersten Satz?",
+      [
+       "Er enthält zwei falsche Jahreszahlen",
+       "Er klingt wie ein Brief vom Amt",
+       "Er sagt nicht, um wen es geht",
+       "Er ist für ein Referat zu kurz"
+      ],
+      "Er klingt wie ein Brief vom Amt"
+     ],
+     [
+      "Womit soll das Referat nach Tareks Meinung beginnen?",
+      [
+       "Mit dem Leben von Otto Hahn",
+       "Mit der Frage nach dem fehlenden Nobelpreis",
+       "Mit dem Namen des Labors",
+       "Mit der Zahl der hergestellten Atome"
+      ],
+      "Mit der Zahl der hergestellten Atome"
+     ],
+     [
+      "Wo passt der schwere Stil laut Tarek gut?",
+      [
+       "Auf dem Blatt für die Mitschüler",
+       "Am Anfang des Referats",
+       "Am Schluss des Referats",
+       "Nirgends, er ist in der Schule immer falsch"
+      ],
+      "Auf dem Blatt für die Mitschüler"
+     ],
+     [
+      "Warum findet Amelie die zweite Geschichte «ein bisschen gemein»?",
+      [
+       "Meitner wollte den Namen gar nicht",
+       "Hahn musste den Preis zurückgeben",
+       "Hahn hat am Ende kein Element bekommen",
+       "Die Amerikaner haben Meitner vergessen"
+      ],
+      "Hahn hat am Ende kein Element bekommen"
+     ],
+     [
+      "Was macht Amelie mit ihrem Satz über das Eis?",
+      [
+       "Sie zeigt, dass sie nichts gelernt hat",
+       "Sie macht Witze über ihren eigenen Stil",
+       "Sie sagt Tarek, dass er jetzt nach Hause gehen soll",
+       "Sie übt noch einmal den Schluss"
+      ],
+      "Sie macht Witze über ihren eigenen Stil"
+     ]
+    ],
+    "vf": [
+     [
+      "Das neue Atom blieb mehrere Tage lang stabil.",
+      "falsch"
+     ],
+     [
+      "Der Name «Meitnerium» wurde erst Jahre nach der Entdeckung offiziell.",
+      "richtig"
+     ],
+     [
+      "Amelie hat das Labor in Darmstadt besucht.",
+      "steht nicht im Text"
+     ],
+     [
+      "«Hahnium» stand eine Zeit lang in Büchern.",
+      "richtig"
+     ]
+    ],
+    "citas": {
+     "questions": [
+      "Das ist Behördendeutsch. So redet doch kein Mensch!",
+      "Was? Ein einziges Atom? […] Damit musst du anfangen!",
+      "Auf dem Blatt, das du verteilst, kannst du ja so schreiben wie vorhin. Da passt das, da muss alles kurz sein.",
+      "Aber bei der endgültigen Entscheidung 1997 ist er rausgeflogen.",
+      "Nach dem Ende des Referats erfolgt der gemeinsame Verzehr eines Eises. […] Den Satz verstehe sogar ich!"
+     ],
+     "vf": [
+      "nach ein paar Tausendstelsekunden war es schon wieder weg",
+      "1982 haben sie in Darmstadt ein neues Element hergestellt, und 1997 hat es endlich offiziell seinen Namen bekommen",
+      "",
+      "Der Name stand sogar schon in Büchern."
+     ]
+    }
+   },
    "compito": {
     "punti": [
      [
@@ -2307,6 +5965,114 @@
     "t": "Eine Schule in deiner Stadt sucht einen neuen Namen. Schreib der Schulleitung einen formellen Brief: Schlag Lise Meitner vor, stell ihr Leben und ihre Leistung kurz vor, begründe, warum sie ein gutes Vorbild ist, und schlag vor, wie man die Schüler beteiligen kann.",
     "es": "Carta formal a la dirección de una escuela que busca nombre: proponés a Lise Meitner, contás su vida y su logro, justificás y sugerís cómo sumar a los alumnos. Usá estilo nominal: *nach der Flucht, trotz ihrer Leistung*.",
     "model": "Sehr geehrte Frau Direktorin Hartmann,\n\nmit Freude habe ich gelesen, dass Ihre Schule einen neuen Namen sucht. Ich möchte Ihnen Lise Meitner vorschlagen.\n\nDie Physikerin arbeitete mehr als dreißig Jahre in Berlin. Wegen ihrer jüdischen Herkunft musste sie 1938 fliehen. Trotz dieser schwierigen Lage fand sie noch im selben Winter gemeinsam mit ihrem Neffen die Erklärung für die Kernspaltung. Den Nobelpreis erhielt jedoch allein ihr Kollege Otto Hahn.\n\nMeiner Ansicht nach ist sie aus zwei Gründen ein Vorbild. Erstens zeigt ihr Leben, dass Mut und Neugier stärker sein können als Ungerechtigkeit. Zweitens hat sie Verantwortung übernommen: Die Mitarbeit am Bau der Atombombe lehnte sie ab. Gerade für junge Menschen, die sich für Naturwissenschaften interessieren, ist diese Haltung wichtig.\n\nAußerdem möchte ich anregen, die Schüler an der Entscheidung zu beteiligen. Jede Klasse könnte eine Person vorstellen, und am Ende würde gemeinsam abgestimmt. So wäre der neue Name von Anfang an auch ihr Name.\n\nÜber eine Antwort würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nValentina Ríos"
+   },
+   "breve": {
+    "title": "Vor der Prüfung",
+    "genre": "Hinweise vor einer Prüfung",
+    "es": "El que toma un examen de alemán da las instrucciones antes de empezar.",
+    "speaker": "Prüfer",
+    "voice": 0,
+    "text": [
+     "Guten Morgen und herzlich willkommen zur Prüfung. Bitte hören Sie vor dem Öffnen der Hefte genau zu.",
+     "Die schriftliche Prüfung dauert ohne Pausen 190 Minuten. Nach dem Leseteil gibt es eine Pause von 15 Minuten. Während der Prüfung ist die Benutzung von Handys und Wörterbüchern verboten. Wer sein Handy trotz des Verbots benutzt, muss den Raum sofort verlassen.",
+     "Schreiben Sie bitte mit Kugelschreiber, nicht mit Bleistift. Zur Korrektur eines Fehlers genügt ein einfacher Strich, Sie brauchen kein neues Blatt. Beim Hören haben Sie am Ende fünf Minuten Zeit für die Übertragung Ihrer Lösungen.",
+     "Beim Verlassen des Raums geben Sie bitte Ihren Ausweis ab. Nach Ihrer Rückkehr bekommen Sie ihn wieder. Die Ergebnisse erfahren Sie drei Wochen nach der Prüfung im Büro, Zimmer 204. Und nach der Abgabe der Hefte wartet im Flur ein Kaffee auf Sie. Viel Erfolg!"
+    ],
+    "tabella": [
+     [
+      "Dauer der schriftlichen Prüfung (Minuten)",
+      "190",
+      [
+       "hundertneunzig",
+       "einhundertneunzig",
+       "190 Minuten"
+      ]
+     ],
+     [
+      "Pause nach dem Leseteil (Minuten)",
+      "15",
+      [
+       "fünfzehn",
+       "15 Minuten"
+      ]
+     ],
+     [
+      "Zeit für die Übertragung der Lösungen (Minuten)",
+      "5",
+      [
+       "fünf",
+       "5 Minuten",
+       "fünf Minuten"
+      ]
+     ],
+     [
+      "Die Ergebnisse gibt es nach … Wochen",
+      "3",
+      [
+       "drei",
+       "3 Wochen",
+       "drei Wochen"
+      ]
+     ],
+     [
+      "Zimmer, in dem man die Ergebnisse erfährt",
+      "204",
+      [
+       "Zimmer 204"
+      ]
+     ]
+    ],
+    "info": [
+     [
+      "Ein Wörterbuch ist erlaubt.",
+      false
+     ],
+     [
+      "Man soll mit Kugelschreiber schreiben.",
+      true
+     ],
+     [
+      "Für jeden Fehler bekommt man ein neues Blatt.",
+      false
+     ],
+     [
+      "Wer hinausgeht, gibt vorher seinen Ausweis ab.",
+      true
+     ],
+     [
+      "Nach der Prüfung gibt es einen Kaffee.",
+      true
+     ],
+     [
+      "Die Pause ist nach dem Hören.",
+      false
+     ]
+    ],
+    "gloss": {
+     "hefte": "(das Heft) cuadernillos",
+     "benutzung": "(die Benutzung) uso",
+     "kugelschreiber": "(der Kugelschreiber) birome",
+     "strich": "(der Strich) raya, tachón",
+     "übertragung": "(die Übertragung) acá, pasar las respuestas a la hoja final",
+     "abgabe": "(die Abgabe) entrega"
+    },
+    "citas": {
+     "tabella": [
+      "Die schriftliche Prüfung dauert ohne Pausen 190 Minuten.",
+      "Nach dem Leseteil gibt es eine Pause von 15 Minuten.",
+      "Beim Hören haben Sie am Ende fünf Minuten Zeit für die Übertragung Ihrer Lösungen.",
+      "Die Ergebnisse erfahren Sie drei Wochen nach der Prüfung im Büro, Zimmer 204.",
+      "Die Ergebnisse erfahren Sie drei Wochen nach der Prüfung im Büro, Zimmer 204."
+     ],
+     "info": [
+      "Während der Prüfung ist die Benutzung von Handys und Wörterbüchern verboten.",
+      "Schreiben Sie bitte mit Kugelschreiber, nicht mit Bleistift.",
+      "Sie brauchen kein neues Blatt",
+      "Beim Verlassen des Raums geben Sie bitte Ihren Ausweis ab.",
+      "Und nach der Abgabe der Hefte wartet im Flur ein Kaffee auf Sie.",
+      "Nach dem Leseteil gibt es eine Pause von 15 Minuten."
+     ]
+    }
    }
   },
   {
@@ -3645,6 +7411,39 @@
     "model": "Der Text beschäftigt sich mit der Frage, warum über einzelne Wörter der deutschen Sprache so heftig gestritten wird. Als Beispiele dienen Österreich und die Schweiz.\n\nVor der Volksabstimmung über den Beitritt zur Europäischen Union fürchteten 1994 viele Österreicher, ihre Eigenart zu verlieren. Aus diesem Grund wurde dem Vertrag ein Protokoll mit 23 Ausdrücken beigefügt, die in der EU den bundesdeutschen gleichgestellt sind. Kritiker bemängelten allerdings, dass es darin nur um Lebensmittel geht. Der Text erklärt das Bedürfnis nach eigenen Wörtern auch historisch: Nach 1945 wollte sich das Land von Deutschland abgrenzen, nicht zuletzt, um weniger über die eigene Beteiligung sprechen zu müssen.\n\nIn der Schweiz ist die Lage komplizierter, denn dort unterscheiden sich Schrift und gesprochene Sprache. 2011 entschied sich eine knappe Mehrheit im Kanton Zürich dafür, dass im Kindergarten Mundart gesprochen wird. Die Befürworter verwiesen auf Kultur und Identität. Die Gegner gaben zu bedenken, dass Kinder aus anderssprachigen Familien so später mit der Sprache der Schule in Kontakt kommen.\n\nDer Text kommt zu dem Schluss, dass die deutsche Sprache mehrere gleichberechtigte Zentren hat. Als Vergleich nennt er das Spanische in Argentinien, das ebenfalls keine Erlaubnis aus Europa brauche. Wer umzieht, wird mit dem Wortschatz aus Deutschland zwar verstanden, gewinnt aber Sympathie, wenn er die Wörter des Ortes benutzt."
    }
   }
+ ],
+ "cellStop": [
+  "um",
+  "uhr",
+  "am",
+  "im",
+  "in",
+  "der",
+  "die",
+  "das",
+  "den",
+  "dem",
+  "ab",
+  "bis",
+  "gegen",
+  "seit",
+  "etwa",
+  "rund",
+  "ungefähr",
+  "knapp",
+  "cent",
+  "prozent",
+  "grad",
+  "minuten",
+  "stunden",
+  "jahr",
+  "jahre",
+  "wochen",
+  "kilo",
+  "gleis",
+  "zimmer",
+  "wagen",
+  "nummer"
  ]
 };
   if (typeof module === "object" && module.exports) module.exports = root.TRAMO_DATA;

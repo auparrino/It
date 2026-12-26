@@ -61,7 +61,7 @@ var pend = 0;
   var fc = C1[l].filter(function (r) { return !r.test(txt); });
   di(7, !fc.length, "gramática C1 anotada: " + (C1[l].length - fc.length) + " de " + C1[l].length + (fc.length ? " (" + fc.join(" ") + ")" : ""));
   if (l === "de" || l === "el") {
-    var c = { frasi: n(l, "frasi_data.js", /\bweek: ?\d+/g), ascolto: n(l, "ascolto_data.js", /\bweek: ?\d+/g), mediacion: n(l, "mediacion_data.js", /\bid: ?"/g), calcos: (x.CALCOS_DATA && JSON.stringify(x.CALCOS_DATA).match(/\[\d+,/g) || []).length, idee: n(l, "idee_data.js", /\bweek: ?\d+/g), variaciones: n(l, "variaciones_data.js", /^\s*\[?\{? ?/gm) > 5 ? 25 : 0, fuera: n(l, "fuera_data.js", /\bweek: ?\d+/g), dictogloss: n(l, "dictogloss_data.js", /\bweek: ?\d+/g) };
+    var c = { frasi: n(l, "frasi_data.js", /\bweek: ?\d+/g), ascolto: n(l, "ascolto_data.js", /\bweek: ?\d+/g), mediacion: x.MEDIACION_DATA ? Object.keys(x.MEDIACION_DATA.radio).length + Object.keys(x.MEDIACION_DATA.letture).length : 0, calcos: (x.CALCOS_DATA || []).length, idee: n(l, "idee_data.js", /\bweek: ?\d+/g), variaciones: n(l, "variaciones_data.js", /^\s*\[?\{? ?/gm) > 5 ? 25 : 0, fuera: n(l, "fuera_data.js", /\bweek: ?\d+/g), dictogloss: n(l, "dictogloss_data.js", /\bweek: ?\d+/g) };
     c.frasiBanca = fs.existsSync(path.join(RAIZ, "docs/lang", l, "data/bank.json")) ? (P.data(l, "bank.json").sentences || P.data(l, "bank.json").frasi || []).length : 0;
     var fa = Object.keys(PAR).filter(function (k) { return c[k] < PAR[k]; });
     di(8, !fa.length, "parejo con el italiano" + (fa.length ? ": falta " + fa.map(function (k) { return k + " " + c[k] + "/" + PAR[k]; }).join(", ") : ""));

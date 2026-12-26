@@ -218,7 +218,11 @@ WEEK = {
             },
             {
                 "h": "Cómo se arma un mail formal",
-                "r": "Primero el tema, *θέμα*. Después el saludo, ***Αγαπητέ** κύριε* o ***Αγαπητή** κυρία*. En el cuerpo, de usted. Si mandás algo, ***σας επισυνάπτω**…*, le adjunto. Y para cerrar, ***Με εκτίμηση***, atentamente.",
+                "r": ("Primero va el asunto, *θέμα*. Después el saludo: ***Αγαπητέ** κύριε* a un señor y "
+    "***Αγαπητή** κυρία* a una señora. El cuerpo va todo de usted. Para cerrar, ***Με "
+    "εκτίμηση***, atentamente."),
+  "p": [("Si mandás un archivo, lo decís con ***σας επισυνάπτω***: *σας επισυνάπτω την απόδειξη*, "
+     "le adjunto el recibo. El archivo que va con el mail es *το συνημμένο*, el adjunto.")],
                 "table": {"head": ["Pieza", "Griego", "En castellano"], "rows": [
                     ["el asunto", "Θέμα: Ακύρωση κράτησης", "Asunto: cancelación de reserva"],
                     ["el saludo (a un señor)", "Αγαπητέ κύριε Παπαδόπουλε,", "Estimado señor Papadópulos:"],
@@ -235,7 +239,7 @@ WEEK = {
                     ["Ο *παραλήπτης* δεν απάντησε ακόμα.", "El destinatario todavía no contestó."],
                     ["*Με εκτίμηση*, Μαρία Παπαδοπούλου", "Atentamente, María Papadopulu"],
                 ],
-                "warn": "*Γεια σου* y *Τα λέμε* son de amigos.",
+                "warn": "*Γεια σου* y *Τα λέμε* son para amigos. En un mail formal no van, ni para abrir ni para cerrar.",
                 "more": [
                     "Las palabras de la lectura de Aristóteles también te suenan: *η φύση* (física), *η πολιτική* (política), *η φιλία* (bibliófilo, filosofía), *ο σκοπός* (telescopio: para «mirar» lejos; el *σκοπός* es adonde mirás), *κοινός* (cenobio: vida en común).",
                     "*η διεύθυνση* es la dirección de una casa y también la de un mail: *η ηλεκτρονική διεύθυνση*. Y es además «la dirección» de una empresa.",

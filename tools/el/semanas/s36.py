@@ -141,7 +141,12 @@ WEEK = {
             },
             {
                 "h": "Η ποιότητα: la «-dad» del castellano",
-                "r": "Nuestro «-dad» es *-τητα*, siempre femenino: *δυνατός*, *η δυνατό**τητα***, la posibilidad; *η ποιό**τητα***, la calidad; *η ποσό**τητα***, la cantidad; *η ταχύ**τητα***, la velocidad.",
+                "r": ("Muchas palabras que en castellano terminan en «-dad» terminan en griego en *-τητα*, y "
+    "son siempre femeninas. De *δυνατός* sale *η δυνατό**τητα***, la posibilidad. De "
+    "*ταχύς*, veloz, sale *η ταχύ**τητα***, la velocidad."),
+  "p": [("Dos salen de preguntas que ya sabés. De *πόσο*, cuánto, sale *η ποσό**τητα***, la "
+     "cantidad. De *ποιος*, cuál, sale *η ποιό**τητα***, la calidad."),
+    "«De buena calidad» va sin «de», y cambian las dos palabras: *καλ**ής** ποιότητ**ας***."],
                 "table": {"head": ["Adjetivo", "Sustantivo", "Castellano"], "rows": [
                     ["ποιος", "η ποιότητα", "la calidad"],
                     ["πόσος", "η ποσότητα", "la cantidad"],
@@ -157,7 +162,8 @@ WEEK = {
                     ["Το όνειρο είναι ωραίο, αλλά η *πραγματικότητα* είναι άλλη.", "El sueño es lindo, pero la realidad es otra."],
                     ["Μια μικρή *ποσότητα* ζάχαρης φτάνει.", "Alcanza con una cantidad chica de azúcar."],
                 ],
-                "warn": "*Ποι-* sale de «cuál» y es la calidad. *Ποσ-* sale de «cuánto» y es la cantidad.",
+                "warn": ("*Ποιότητα* y *ποσότητα* se diferencian en una sola letra. Buscá la pregunta de adentro: "
+    "*ποι-* es «cuál», y es la calidad. *Ποσ-* es «cuánto», y es la cantidad."),
                 "q": [
                     q("«La cantidad» es…", "η ποσότητα", ["η ποσότητα", "η ποιότητα", "η ισότητα"],
                       why="*ποσότητα* sale de *πόσο*, «cuánto»; *ποιότητα*, de *ποιος*, es la calidad."),

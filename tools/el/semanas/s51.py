@@ -65,7 +65,11 @@ WEEK = {
             },
             {
                 "h": "Καταρχάς… εν κατακλείδι: los conectores que cosen el texto",
-                "r": "Para empezar, ***καταρχάς***, en primer lugar. Para seguir, *επιπλέον* y *ωστόσο*. Para achicar, ***εν ολίγοις***, en pocas palabras. Para cerrar, ***εν κατακλείδι***, para concluir.",
+                "r": ("Estas palabras llevan al que lee de una idea a la otra. ***Καταρχάς***, en primer "
+    "lugar, abre. *Επιπλέον*, además, suma. *Ωστόσο*, sin embargo, opone. ***Εν ολίγοις***, "
+    "en pocas palabras, achica. ***Εν κατακλείδι***, para concluir, cierra."),
+  "p": ["Para dar un ejemplo va *ενδεικτικά*, a modo de ejemplo: mostrás uno o dos casos, no todos.",
+    "Cuando las frases quedan bien enlazadas, el texto tiene *συνοχή*."],
                 "table": {"head": ["Para qué", "Griego", "Castellano"], "rows": [
                     ["abrir", "καταρχάς", "en primer lugar, ante todo"],
                     ["sumar", "επιπλέον, επίσης, εξάλλου", "además, también, por otra parte"],
@@ -82,7 +86,8 @@ WEEK = {
                     ["*Εν ολίγοις*: η ψήφος είναι δικαίωμα και ευθύνη.", "En pocas palabras: el voto es un derecho y una responsabilidad."],
                     ["*Εν κατακλείδι*, η αποχή δεν λύνει κανένα πρόβλημα.", "Para concluir, la abstención no resuelve ningún problema."],
                 ],
-                "warn": "*Εν κατακλείδι* y ***συμπερασματικά*** van solo al final.",
+                "warn": ("*Εν κατακλείδι* y ***συμπερασματικά***, en conclusión, van solo al final. Si las usás "
+    "antes, el que lee cree que ya terminaste."),
                 "q": [
                     q("¿Cuál abre el primer argumento?", "Καταρχάς", ["Καταρχάς", "Εν κατακλείδι", "Συμπερασματικά"],
                       why="*Καταρχάς* lleva adentro *αρχή*, comienzo; las otras dos cierran."),
@@ -117,7 +122,11 @@ WEEK = {
             },
             {
                 "h": "Τεκμηριώνω, παραθέτω: fundamentar y citar",
-                "r": "Cada cosa que afirmás necesita una prueba: *τεκμηριώνω*, fundamentar; *αιτιολογώ*, dar el porqué; *παραθέτω*, citar las palabras de otro.",
+                "r": ("En un ensayo no alcanza con decir lo que pensás. *Τεκμηριώνω* es fundamentar, mostrar "
+    "las pruebas. *Αιτιολογώ* es dar el porqué. *Παραθέτω* es citar, copiar las palabras de "
+    "otro."),
+  "p": ["Para acordarte de *αιτιολογώ*, buscá adentro *αιτία*, la causa.",
+    "Participar es *συμμετέχω*. Adentro está *έχω*, y por eso su pasado es *συμμετ**είχα***, participé."],
                 "table": {"head": ["Presente", "Aoristo", "να…", "Castellano"], "rows": [
                     ["αναπτύσσω", "ανέπτυξα", "να αναπτύξω", "desarrollar"],
                     ["παραθέτω", "παρέθεσα", "να παραθέσω", "citar"],
@@ -132,7 +141,7 @@ WEEK = {
                     ["Στις εκλογές *συμμετείχε* λίγο παραπάνω από το μισό των ψηφοφόρων.", "En las elecciones participó un poco más de la mitad de los votantes."],
                     ["Κάθε *παράθεμα* μπαίνει σε *εισαγωγικά* και έχει την *παραπομπή* του.", "Cada cita va entre comillas y tiene su referencia."],
                 ],
-                "warn": "En pasado la *έ-* va adentro: *παρ**έ**θεσα*, *αν**έ**πτυξα*.",
+                "warn": "En pasado la *έ-* va adentro: *παρ**έ**θεσα* es «cité» y *αν**έ**πτυξα*, «desarrollé».",
                 "q": [
                     q("El aoristo de *αναπτύσσω* es…", "ανέπτυξα", ["ανέπτυξα", "αναπτύξω", "ανάπτυξη"],
                       why="El aumento va adentro, *αν-έ-πτυξα*, y *-σσω* da *-ξα*."),

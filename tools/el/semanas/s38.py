@@ -92,7 +92,10 @@ WEEK = {
             },
             {
                 "h": "Να para exclamar: «¡si supieras!», «¿qué sé yo?»",
-                "r": "*Να* también exclama: ***να ήξερες** πόσο κουράστηκα!*, ¡si supieras cuánto me cansé! ***Να δεις που** θα έρθει!*, ¡vas a ver que viene! Y ***πού να ξέρω;***, ¿qué sé yo?",
+                "r": ("*Να* también sirve para exclamar. ***Να ήξερες** πόσο κουράστηκα!* es «¡si supieras "
+    "cuánto me cansé!». ***Να δεις που** θα έρθει!* es «¡vas a ver que viene!»."),
+  "p": [("También va en preguntas que no esperan respuesta. ***Πού να ξέρω;*** es «¿qué sé yo?». "
+     "***Τι να κάνουμε;*** es «¿qué le vamos a hacer?».")],
                 "table": {"head": ["Griego", "Castellano", "Qué hace"], "rows": [
                     ["Να ήξερες…!", "¡Si supieras…!", "exclama lo que el otro no sabe"],
                     ["Να έβλεπες…!", "¡Si vieras…!", "exclama lo que el otro no ve"],
@@ -107,7 +110,8 @@ WEEK = {
                     ["— Πού είναι ο Πέτρος; — *Πού να ξέρω;*", "— ¿Dónde está Petros? — ¿Qué sé yo?"],
                     ["Χάσαμε το πλοίο. *Τι να κάνουμε;*", "Perdimos el barco. ¿Qué le vamos a hacer?"],
                 ],
-                "warn": "*Να **ήξερες*** es «si supieras». *Να **ξέρεις***, «que sepas».",
+                "warn": ("*Να **ήξερες*** es «si supieras», porque el otro no lo sabe. *Να **ξέρεις*** es «que "
+    "sepas», porque se lo estás diciendo."),
                 "q": [
                     q("«¡Si supieras cuánto me cansé!» es…", "Να ήξερες πόσο κουράστηκα!",
                       ["Να ήξερες πόσο κουράστηκα!", "Να ξέρεις πόσο κουράστηκα!", "Αν ξέρεις πόσο κουράστηκα!"],
@@ -147,7 +151,12 @@ WEEK = {
             },
             {
                 "h": "Μου 'πε, το 'χω, σ' αγαπώ: con los pronombres",
-                "r": "Pasa también con las palabritas: *μου είπε*, ***μου 'πε***; *το έχω*, ***το 'χω***; *πού είναι*, ***πού 'ναι***. A veces la que se achica es la palabrita: ***σ' αγαπώ***, te quiero; ***μ' αρέσει***, me gusta.",
+                "r": ("Con *μου*, *το* y *πού* pasa lo mismo. *Μου είπε*, me dijo, queda ***μου 'πε***. *Το "
+    "έχω*, lo tengo, queda ***το 'χω***. *Πού είναι*, dónde está, queda ***πού 'ναι***."),
+  "p": [("A veces la que se corta es la palabrita de adelante: ***σ' αγαπώ*** es *σε αγαπώ*, te "
+     "quiero, y ***μ' αρέσει*** es *μου αρέσει*, me gusta. El apóstrofo está siempre donde "
+     "falta la letra."),
+    "Si la letra que se fue tenía la fuerza, la fuerza pasa a la palabra de adelante. *Μου 'πε* se dice «múpe»."],
                 "table": {"head": ["Entero", "Hablado", "Qué se cae"], "rows": [
                     ["μου είπε", "μου 'πε", "la ει del verbo"],
                     ["το έχω", "το 'χω", "la ε del verbo"],
@@ -163,7 +172,8 @@ WEEK = {
                     ["*Σ' αγαπώ* πολύ.", "Te quiero mucho."],
                     ["*Μ' αρέσει* αυτό το τραγούδι.", "Me gusta esta canción."],
                 ],
-                "tip": "Las canciones griegas están llenas de esto.",
+                "tip": ("Las canciones griegas están llenas de esto. Si algo no te suena, buscá el apóstrofo y "
+    "devolvele la letra que falta."),
                 "q": [
                     q("*μου 'πε* es…", "μου είπε", ["μου είπε", "μου έπεσε", "μου λέει"],
                       why="Falta la *εί-* de *είπε*, «dijo»; *λέει* es «dice»."),
@@ -227,7 +237,9 @@ WEEK = {
             },
             {
                 "h": "Συγχαρητήρια, περαστικά, συλλυπητήρια: la vida y la muerte",
-                "r": "***Συγχαρητήρια!***, felicitaciones. ***Περαστικά!***, que te mejores, a un enfermo. ***Συλλυπητήρια***, mi pésame, en un entierro.",
+                "r": ("***Συγχαρητήρια!*** es «¡felicitaciones!», por un título o un casamiento. "
+    "***Περαστικά!*** es «¡que te mejores!», y se le dice a un enfermo. ***Συλλυπητήρια*** "
+    "es «mi pésame», y se dice en un entierro."),
                 "table": {"head": ["Momento", "Qué decís", "Castellano"], "rows": [
                     ["un título, un casamiento", "Συγχαρητήρια!", "¡Felicitaciones!"],
                     ["alguien enfermo", "Περαστικά!", "¡Que te mejores!"],
@@ -240,7 +252,9 @@ WEEK = {
                     ["*Συλλυπητήρια* για τον πατέρα σας.", "Mis condolencias por su padre."],
                     ["Στην κηδεία ήρθε όλο το χωριό.", "Al entierro vino todo el pueblo."],
                 ],
-                "warn": "La primera y la última se parecen mucho. Buscá adentro *χαρ-*, de alegría, o *λυπ-*, de pena.",
+                "warn": ("La primera y la última se parecen mucho, y no conviene confundirlas. Mirá el medio de "
+    "la palabra. *Συγ**χαρ**ητήρια* tiene *χαρ-*, de alegría. *Συλ**λυπ**ητήρια* tiene "
+    "*λυπ-*, de pena."),
                 "q": [
                     q("En un entierro:", "Συλλυπητήρια.", ["Συλλυπητήρια.", "Συγχαρητήρια!", "Περαστικά!"],
                       why="*Συλλυπητήρια* son las condolencias; *Συγχαρητήρια* son las felicitaciones."),

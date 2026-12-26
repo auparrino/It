@@ -94,7 +94,14 @@ WEEK = {
             },
             {
                 "h": "Οποιοσδήποτε, οτιδήποτε: «cualquiera»",
-                "r": "Nuestro «cualquier» es *-δήποτε*, pegado al final: ***οποιοσδήποτε***, cualquiera; ***οτιδήποτε***, cualquier cosa; ***οπουδήποτε***, en cualquier lado; ***οποτεδήποτε***, en cualquier momento.",
+                "r": ("Nuestro «cualquier» es un final fijo, *-δήποτε*. Lo de adelante dice de qué hablás. "
+    "***Οποιοσδήποτε*** es «cualquiera». ***Οτιδήποτε*** es «cualquier cosa». "
+    "***Οπουδήποτε*** es «en cualquier lado» y ***οποτεδήποτε***, «en cualquier momento»."),
+  "p": [("Adentro hay una palabra más corta. *Όπου* es «donde», y por eso *οπουδήποτε* es de "
+     "lugar. *Ό,τι* es «lo que», y por eso *οτιδήποτε* es de cosas. Para una persona va "
+     "*οποιοσδήποτε*."),
+    ("*Οποιοσδήποτε* cambia en el medio, según de quién o de qué hables: *οποι**α**δήποτε* va "
+     "con una palabra de *η*, y «a cualquiera» es *οποι**ον**δήποτε*.")],
                 "table": {"head": ["Forma", "Castellano", "Ejemplo"], "rows": [
                     ["οποιοσδήποτε / οποιαδήποτε / οποιοδήποτε", "cualquiera", "Οποιοσδήποτε μπορεί να το κάνει."],
                     ["οποιονδήποτε (acusativo)", "a cualquiera", "Ρώτα οποιονδήποτε."],
@@ -110,7 +117,8 @@ WEEK = {
                     ["Έλα *οποτεδήποτε*· είμαι σπίτι όλη μέρα.", "Vení en cualquier momento: estoy en casa todo el día."],
                     ["Δεν δίνω το κλειδί μου σε *οποιονδήποτε*.", "No le doy mi llave a cualquiera."],
                 ],
-                "warn": "***Οπωσδήποτε*** no es «de cualquier modo». Es «sí o sí»: *θα έρθω **οπωσδήποτε***.",
+                "warn": ("***Οπωσδήποτε*** parece «de cualquier modo», y es «sí o sí», «sin falta»: *θα έρθω "
+    "**οπωσδήποτε***, voy a ir sí o sí."),
                 "q": [
                     q("«Cualquiera puede venir» es…", "Οποιοσδήποτε μπορεί να έρθει.", ["Οποιοσδήποτε μπορεί να έρθει.", "Κανένας μπορεί να έρθει.", "Οτιδήποτε μπορεί να έρθει."],
                       why="Es una persona: *Οποιοσδήποτε*; *οτιδήποτε* es «cualquier cosa»."),
@@ -122,7 +130,12 @@ WEEK = {
             },
             {
                 "h": "Ό,τι κι αν, όποιος κι αν, όσο κι αν: «hagas lo que hagas»",
-                "r": "«Hagas lo que hagas» es ***ό,τι κι αν** κάνεις*; «sea quien sea», ***όποιος κι αν** είναι*; «por más que me esfuerce», ***όσο κι αν** προσπαθώ*.",
+                "r": ("«Hagas lo que hagas» es ***ό,τι κι αν** κάνεις*. El *κι αν* queda fijo, y cambia la "
+    "palabra de adelante. ***Όποιος κι αν** είναι* es «sea quien sea». ***Όσο κι αν** "
+    "προσπαθώ* es «por más que lo intento»."),
+  "p": ["Para un lugar va *όπου*: ***όπου κι αν** πας*, vayas donde vayas.",
+    ("*Όποτε* va sin *κι αν*, y es «cuando» o «cada vez que»: ***όποτε** έρχεται, μας φέρνει "
+     "γλυκά*, cada vez que viene, nos trae dulces.")],
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["hagas lo que hagas", "ό,τι κι αν κάνεις"],
                     ["pase lo que pase", "ό,τι κι αν γίνει"],
@@ -139,7 +152,8 @@ WEEK = {
                     ["*Όσο κι αν* προσπαθώ, δεν τον καταλαβαίνω.", "Por más que lo intento, no lo entiendo."],
                     ["*Όποτε* έρχεται στην Αθήνα, μας φέρνει γλυκά.", "Cada vez que viene a Atenas, nos trae dulces."],
                 ],
-                "warn": "Nosotros repetimos el verbo. En griego va una sola vez, al final.",
+                "warn": ("Nosotros repetimos el verbo: «**hagas** lo que **hagas**». En griego va una sola vez, "
+    "al final. Y *ό,τι* lleva una coma en el medio, porque *ότι* sin coma es «que»."),
                 "q": [
                     q("«Pase lo que pase» es…", "ό,τι κι αν γίνει", ["ό,τι κι αν γίνει", "ότι κι αν γίνει", "ό,τι γίνει κι αν γίνει"],
                       why="«Lo que» es *ό,τι*, con coma, y *κι αν* va una sola vez."),
@@ -230,7 +244,12 @@ WEEK = {
             },
             {
                 "h": "Υποθέτω, φαντάζομαι, υποψιάζομαι: suponer en voz alta",
-                "r": "***Υποθέτω ότι***, supongo que; ***φαντάζομαι ότι***, me imagino que; ***υποψιάζομαι ότι***, sospecho que. Y para jugar con una idea, ***ας υποθέσουμε ότι***, supongamos que.",
+                "r": ("***Υποθέτω ότι*** es «supongo que» y ***φαντάζομαι ότι***, «me imagino que». Si "
+    "desconfiás de algo, ***υποψιάζομαι ότι***, «sospecho que»."),
+  "p": [("Para jugar con una idea va ***ας υποθέσουμε ότι***, supongamos que: *ας υποθέσουμε ότι "
+     "έχεις δίκιο*, supongamos que tenés razón."),
+    ("También podés mostrar cuánta seguridad tenés. *Πιθανότατα* es «muy probablemente», "
+     "*μάλλον* es «probablemente» e *ίσως*, apenas «quizás».")],
                 "table": {"head": ["Griego", "Seguridad", "Castellano"], "rows": [
                     ["σίγουρα", "toda", "seguro"],
                     ["προφανώς / είναι προφανές ότι", "casi toda", "evidentemente"],
@@ -247,7 +266,8 @@ WEEK = {
                     ["*Πιθανότατα* θα έρθει αύριο.", "Muy probablemente venga mañana."],
                     ["*Ας υποθέσουμε ότι* έχεις δίκιο.", "Supongamos que tenés razón."],
                 ],
-                "warn": "*Η υπόθεση* es «la hipótesis» y también «el asunto»: *είναι δική μου **υπόθεση***.",
+                "warn": ("*Η υπόθεση* es «la hipótesis» y también «el asunto»: *είναι δική μου **υπόθεση*** "
+    "quiere decir «es asunto mío»."),
                 "q": [
                     q("«Supongamos que tenés razón» es…", "Ας υποθέσουμε ότι έχεις δίκιο.", ["Ας υποθέσουμε ότι έχεις δίκιο.", "Ας υποψιαστούμε ότι έχεις δίκιο.", "Ας φανταστούμε έχεις δίκιο."],
                       why="Suponer es *υποθέτω*; *υποψιάζομαι* es sospechar y *φαντάζομαι*, imaginar."),

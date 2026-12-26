@@ -4,7 +4,8 @@
  *   - cada pregunta de comprensión, también la de los textos reales, el que la contesta;
  *   - cada hueco de un texto (cloze y C-test, porque_hueco.js) tiene su porqué;
  *   - cada oración de «Entender la gramática» tiene su porqué;
- *   - cada chequeo de lección, el suyo.
+ *   - cada chequeo de lección, el suyo;
+ *   - cada opción mala de un ejercicio de elegir, el suyo (`porque` en tools/lib/alternativas/<idioma>.json).
  *   node tools/lib/test_porque_propio.js [it|pt|de|el] */
 "use strict";
 var pack = require("./pack.js"), solo = pack.ALL.indexOf(process.argv[2]) >= 0 ? process.argv[2] : "", n = 0, mal = 0;
@@ -15,6 +16,22 @@ var MES = /^(januar|februar|märz|april|mai|juni|juli|august|september|oktober|n
 function entera(t, c) { var q = plano(c), i = t.indexOf(q); return !(MES.test(q) && /\d\.\s*$/.test(t.slice(0, i))); }
 (solo ? [solo] : pack.ALL).forEach(function (l) {
   var x = pack(l), course = pack.data(l, "course.json");
+  // cada opción mala de un ejercicio de elegir dice por qué esa no va: el suyo (pq) o el que arma el juez
+  var J = x.Juez, sem = {}; J.dic = pack.data(l, l === "it" || l === "pt" ? "glossario.json" : "toque.json");
+  x.Drills.itemsById(course); if (x.Rivales && x.Rivales.learn) x.Rivales.learn(course);
+  course.weeks.forEach(function (w) { (w.items || []).forEach(function (i) { if (!sem[i]) sem[i] = w.week; }); });
+  course.items.forEach(function (i) {
+    if (i.type !== "choice") return;
+    Object.keys(i.pq || {}).forEach(function (o) {
+      var t = i.pq[o]; ok((i.options || []).indexOf(o) >= 0 && o !== i.answer, l + " " + i.id + ": el porqué de «" + o + "» no es de una opción mala");
+      ok(t.length >= 20 && t.length <= 190 && (t.split("*").length - 1) % 2 === 0, l + " " + i.id + ": el porqué de «" + o + "» es muy corto, muy largo o deja un asterisco abierto");
+    });
+    (i.options || []).forEach(function (o) {
+      if (o === i.answer) return;
+      var r = J.juzga(i, o, { semana: sem[i.id] || 52 }) || {}, p = r.pista || {}, d = r.d || {};
+      ok(r.porque || r.tropiezo || r.no || p.explain || p.exp || d.explain || d.exp, l + " " + i.id + ": «" + o + "» no dice por qué no va");
+    });
+  });
   x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
     var t = plano(typeof e.text === "string" ? e.text : JSON.stringify(e.text || e.dialog || ""));
     (e.vf || []).forEach(function (a, i) {

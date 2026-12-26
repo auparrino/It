@@ -15,7 +15,7 @@ d.items.forEach(function (i) {
     if (o === i.answer) return;
     tot++;
     var r = J.juzga(i, o, { semana: wk[i.id] || 52 }) || {}, p = r.pista || {}, d2 = r.d || {};
-    if (r.tropiezo || r.no || p.explain || p.exp || d2.explain || d2.exp) { ok++; return; }
+    if (r.porque || (i.pq && i.pq[o]) || r.tropiezo || r.no || p.explain || p.exp || d2.explain || d2.exp) { ok++; return; }
     sin.push(o);
     var k = o + " → " + i.answer; (par[k] = par[k] || []).push(i.id);
   });

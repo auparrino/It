@@ -427,3 +427,7 @@ Verwandter = der Verwandte | un pariente
 Bekannter = der Bekannte | un conocido
 Deutsche = der Deutsche | el alemán, la alemana (la gente)
 Deutscher = der Deutsche | un alemán (una persona)
+Altstadt = die Altstadt | el centro viejo, el casco antiguo
+verlaufen = sich verlaufen | perderse (a pie)
+hineingesteckt = hineinstecken | meter adentro
+Rufst = rufen; anrufen | llamar
