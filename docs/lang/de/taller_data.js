@@ -273,7 +273,15 @@
         ["Und ___ warst du? — Beim Arzt.", "wo", "¿Y dónde estabas? — En lo del médico.", "Estaba ahí: *wo*."],
         ["Und ___ fährst du? — Nach Berlin.", "wohin", "¿Y adónde vas? — A Berlín.", "Al hablar decimos «dónde vas»; en alemán no se puede: *wohin*."],
         ["Und ___ hast du das Brot? — Vom Bäcker.", "woher", "¿Y de dónde sacaste el pan? — De la panadería.", "De ahí viene el pan: *woher*."],
-        ["Und ___ bleibst du? — Zu Hause.", "wo", "¿Y dónde te quedás? — En casa.", "Quedarse es estar: *wo*."]] }
+        ["Und ___ bleibst du? — Zu Hause.", "wo", "¿Y dónde te quedás? — En casa.", "Quedarse es estar: *wo*."]] },
+      { id: "de-hatte", week: 25, b: 2, t: "Dos puntitos: tenía o tendría, pude o podría", q: "¿Pasó de verdad, o lo imaginás?", es: "hatte, hätte, konnte, könnte", ops: ["hatte", "hätte", "konnte", "könnte"],
+        dice: { "hatte": "*Hatte*, sin puntitos, es «tenía» o «tuve»: pasó.", "hätte": "*Hätte*, con puntitos, es «tendría» o «tuviera»: lo imaginás.", "konnte": "*Konnte*, sin puntitos, es «podía» o «pude»: pasó.", "könnte": "*Könnte*, con puntitos, es «podría»: lo imaginás." }, pasos: [
+        ["Als Kind ___ ich einen Hund.", "hatte", "De chico tenía un perro.", "Pasó de verdad: sin puntitos."],
+        ["Ich ___ gern mehr Zeit.", "hätte", "Me gustaría tener más tiempo.", "No lo tenés, lo querrías: con puntitos."],
+        ["Gestern ___ er nicht kommen.", "konnte", "Ayer no pudo venir.", "Pasó ayer: sin puntitos."],
+        ["Mit mehr Geld ___ ich reisen.", "könnte", "Con más plata podría viajar.", "Lo estás imaginando: con puntitos."],
+        ["Wenn ich ein Auto ___, würde ich ans Meer fahren.", "hätte", "Si tuviera un auto, iría al mar.", "No lo tenés: con puntitos."],
+        ["Gestern ___ ich keine Zeit.", "hatte", "Ayer no tuve tiempo.", "Pasó ayer: sin puntitos."]] }
     ],
     crece: [
       { id: "de-guter", week: 19, b: 3, t: "Un buen trabajo", de: "Der Job ist gut.", es: "el mismo adjetivo, cuatro finales", pasos: [

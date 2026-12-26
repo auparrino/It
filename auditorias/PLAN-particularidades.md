@@ -69,9 +69,10 @@ na, do, da* · los cuatro *por que* · *seu, dele* · *for, vier, vir, tiver* ·
 - **El camino de la semana:** cada recorrido, cada frase que crece, una ronda de
   taller y una de contestar, opcionales.
 - **El repaso:** lo que falla vuelve solo.
-- **Falta:** que las lecturas y las tareas de escribir los pidan a propósito
-  (un texto con partitivos, una carta que obligue a usar subordinadas), y
-  «Dominala».
+- **Las tareas de escribir** ya los piden y los cuentan: *ne* y *ci* (it 21),
+  *per / da*, subordinadas (de 18), *που, ότι* (el). Faltaba el partitivo: está
+  en la 9.
+- **Falta:** que las lecturas los tengan a propósito, y «Dominala».
 
 ## Registro: qué le cuesta a un castellanohablante
 
@@ -98,7 +99,7 @@ Los que duran hasta B1, según la primera: mayúsculas, casos y lugar del verbo.
 | *warten auf* y los verbos con su palabra | F | hecho: de-darauf; falta uno por verbo |
 | *haben / sein* en el pasado | F | hecho: de-perfekt (`crece`) |
 | *du / Sie* mezclados en un mismo texto | F | falta: corregir una carta |
-| *ß / ss* y los puntitos: *schon / schön* | F | falta |
+| Los puntitos: *hatte / hätte*, *konnte / könnte* | F | hecho: de-hatte; *ß / ss* falta |
 | Engañosas: *Bibliothek, fressen, Kleidung* | F | en parte: 1.2 y «calcos» |
 | *der, die, das* y el plural | F | falta un recorrido por final de palabra |
 | *nicht, kein* · *schon, noch, erst* · *weil, deshalb* | C | hecho |
