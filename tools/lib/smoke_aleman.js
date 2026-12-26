@@ -42,7 +42,11 @@ function chromiumPath() {
       if (await page.$("#next")) { await page.click("#next"); continue; }
       const it = await page.evaluate(() => window.__test.item());
       if (!it) break;
-      if (await page.$("[data-opt]")) {
+      // the Taller: the place of a word, or the syllable (taller.js)
+      if (await page.$("[data-op]")) {
+        const k = await page.$$eval("[data-op]", (bs, a) => bs.findIndex(b => b.dataset.op === a), it.answer);
+        await page.click("[data-op] >> nth=" + Math.max(0, k)).catch(() => {});
+      } else if (await page.$("[data-opt]")) {
         const k = await page.$$eval("[data-opt]", (bs, a) => bs.findIndex(b => b.textContent.trim() === a), it.answer);
         await page.click("[data-opt] >> nth=" + Math.max(0, k)).catch(() => {});
       } else if (await page.$("#ans")) { await page.fill("#ans", it.answer); await page.click("#send"); }
