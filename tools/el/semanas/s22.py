@@ -160,7 +160,8 @@ WEEK = {
             {
                 "h": "Όταν φτάσω: «cuando llegue»",
                 "r": "«Cuando llegue, te llamo» es ***όταν φτάσω**, θα σου τηλεφωνήσω*. Detrás de *όταν* va el verbo solo, sin *θα* y sin *να*.",
-                "p": ["Igual con *μόλις*, apenas, y *αφού*, después de que: ***μόλις φτάσω***, apenas llegue. En la otra mitad va el futuro."],
+                "p": [("Igual con *μόλις*, apenas, y *αφού*, después de que: ***μόλις φτάσω***, apenas llegue. "
+     "En la otra mitad va el futuro o una orden.")],
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["όταν", "Όταν φτάσω, θα σου τηλεφωνήσω.", "Cuando llegue, te llamo."],
                     ["όταν", "Όταν γυρίσεις, θα φάμε μαζί.", "Cuando vuelvas, comemos juntos."],

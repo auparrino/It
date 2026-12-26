@@ -97,7 +97,7 @@ WEEK = {
                 "r": ("Las órdenes de todos los días son cortas y se saben de memoria. ***Πες*** es «decí», "
     "***δες*** es «mirá» y ***πάρε*** es «agarrá». ***Μπες*** es «entrá» y ***βγες*** es "
     "«salí»."),
-                "p": [("Tres no se parecen a su verbo. ***Έλα*** es «vení», ***κάτσε*** es «sentate» y "
+                "p": [("Tres no salen de la forma de *θα*. ***Έλα*** es «vení», ***κάτσε*** es «sentate» y "
      "***πήγαινε*** es «andá». Si les hablás a varios, «vengan» es ***ελάτε***.")],
                 "table": {"head": ["Verbo", "εσύ", "εσείς", "Castellano"], "rows": [
                     ["έρχομαι", "έλα", "ελάτε", "vení"],
@@ -123,7 +123,8 @@ WEEK = {
                 ],
                 "warn": ("*Πες*, sin *ι*, es «decí». *Πιες*, con *ι*, es «tomá», pero solo para beber. Si es "
     "«tomá» de agarrar, va *πάρε*."),
-                "tip": "*Έλα* se oye todo el día. Quiere decir «vení», también «dale», y es lo que se dice al atender el teléfono.",
+                "tip": ("*Έλα* se oye todo el día. Quiere decir «vení», también «dale», y muchas veces se dice "
+    "al atender el teléfono a un conocido."),
                 "more": [
                     "En plural vas a oír también *πέστε, δέστε, πιέστε* y *κάτσετε*: son las mismas formas, más coloquiales.",
                     "Otros que conviene reconocer: *ανέβα* (subí), *κατέβα* (bajá), *βρες* (encontrá), *μάθε* (aprendé), *κάνε* (hacé) y *άσε* (dejá), el corto de *άφησε*.",
@@ -140,7 +141,8 @@ WEEK = {
             {
                 "h": "El pronombre va detrás: πες μου, πάρ' το",
                 "r": "En una orden, la palabrita va detrás, igual que en castellano: ***πες μου***, decime; ***πάρε το***, tomalo; ***φέρε μου το***, traémelo. Se escribe separada.",
-                "p": ["Al hablar, los cortos pierden la *-ε* delante de *το*, *τον* o *την*, y se pone un apóstrofo: ***πάρ' το***."],
+                "p": [("Al hablar, los cortos pierden la *-ε* delante de *το*, *τον*, *την* o *τα*, y se pone "
+     "un apóstrofo: ***πάρ' το***, ***πάρ' τα***.")],
                 "table": {"head": ["Castellano", "Griego", "Qué pasa"], "rows": [
                     ["decime", "πες μου", "a quién: μου, σου, του, της, μας, τους"],
                     ["tomalo", "πάρ' το", "πάρε + το"],
@@ -157,7 +159,8 @@ WEEK = {
                     ["Ωραίο βιβλίο! *Διάβασέ το*.", "¡Lindo libro! Leelo."],
                     ["Δεν ξέρω τον δρόμο. *Δείξε μου* τον χάρτη.", "No conozco el camino. Mostrame el mapa."],
                 ],
-                "warn": "Si la palabra es larga, aparece una segunda fuerza al final: *άνοιξ**έ** το*, *περίμεν**έ** με*.",
+                "warn": ("Si la fuerza está en la tercera sílaba contando desde el final, aparece una segunda al "
+    "final: *άνοιξ**έ** το*, *περίμεν**έ** με*."),
                 "more": [
                     "Con dos pronombres vas a oír los dos órdenes: *φέρ' μου το* y *φέρ' το μου*. Están bien los dos.",
                     "Sin apóstrofo también se entiende: *πάρε το, φέρε το*. Si escribís entero *φέρε μου το*, la norma pide un acento en *μου*: *φέρε μού το*.",

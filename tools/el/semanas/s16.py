@@ -77,7 +77,7 @@ WEEK = {
                     ["Η Ελένη μιλάει *στους καλεσμένους*.", "Eleni les habla a los invitados."],
                     ["Έγραψα *στην Άννα*, αλλά δεν *της* είπα τίποτα.", "Le escribí a Anna, pero no le dije nada."],
                 ],
-                "warn": "Nosotros lo decimos dos veces, «**le** di el libro **a María**». El griego elige una: *έδωσα το βιβλίο **στη Μαρία*** o ***της** έδωσα το βιβλίο*.",
+                "warn": "Nosotros lo decimos dos veces, «**le** di el libro **a María**». En griego alcanza con decirlo una vez: *έδωσα το βιβλίο **στη Μαρία*** o ***της** έδωσα το βιβλίο*.",
                 "tip": "A varios, siempre *τους*, sean ellos o ellas.",
                 "more": ["También vas a oír el nombre en genitivo, sin *σε*: *Έδωσα της Μαρίας το βιβλίο.* Quiere decir lo mismo, pero es menos común. Vos usá *στη Μαρία*."],
                 "q": [
@@ -85,8 +85,8 @@ WEEK = {
                       why="El que recibe va con *σε*: *σε + τον* es *στον Νίκο*."),
                     q("*Δίνω το δώρο στις φίλες μου.* Con pronombre: *… δίνω το δώρο.*", "Τους", ["Τους", "Τις", "Της"],
                       why="«A ellas» también es *τους*; *τις* es «las», las cosas."),
-                    q("¿Cuál está bien?", "Έδωσα το βιβλίο στη Μαρία.", ["Έδωσα το βιβλίο στη Μαρία.", "Της έδωσα το βιβλίο στη Μαρία.", "Έδωσα το βιβλίο τη Μαρία."],
-                      why="O *στη Μαρία* o *της*, no los dos juntos como en castellano."),
+                    q("¿Cuál está bien?", "Έδωσα το βιβλίο στη Μαρία.", ["Έδωσα το βιβλίο στη Μαρία.", "Του έδωσα το βιβλίο στη Μαρία.", "Έδωσα το βιβλίο τη Μαρία."],
+                      why="A quien recibe va con *σε*, *στη Μαρία*. *Του* es «a él» y no sirve para María."),
                 ],
             },
             {

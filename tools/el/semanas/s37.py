@@ -193,7 +193,8 @@ WEEK = {
                     ["Με τους φίλους μου είμαι *ο εαυτός μου*.", "Con mis amigos soy yo mismo."],
                     ["Πρόσεχε *τον εαυτό σου*!", "¡Cuidate!"],
                 ],
-                "warn": "Es siempre masculino, aunque hable una mujer. Y «lo hice yo solo» es otra cosa: *το έκανα **μόνος μου***.",
+                "warn": ("Es siempre masculino, aunque hable una mujer. Y «lo hice yo solo» es otra cosa: *το "
+    "έκανα **μόνος μου***, o ***μόνη μου*** si habla una mujer."),
                 "more": ["*είμαι ο εαυτός μου* es «soy yo mismo, me muestro como soy»; *δεν είμαι ο εαυτός μου* es «no ando bien, no me reconozco»."],
                 "q": [
                     q("«María se quiere a sí misma» es…", "Η Μαρία αγαπάει τον εαυτό της.", ["Η Μαρία αγαπάει τον εαυτό της.", "Η Μαρία την αγαπάει.", "Η Μαρία αγαπάει τον εαυτό μου."],

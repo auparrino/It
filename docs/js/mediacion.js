@@ -1,8 +1,7 @@
 /*
  * Mediación: «Tu amiga no entendió: contale en castellano, en 2 frases, qué
- * pasó».  Una tarea opcional después de la escucha de la serie Radio (en la
- * pantalla del resultado del reproductor, js/tramo.js) y de algunas lecturas
- * (en el resultado de la ronda de la lectura, app.js).  Es la Sprachmittlung
+ * pasó».  Una tarea opcional después de algunas lecturas (en el resultado de la
+ * ronda, app.js).  De lo que se escucha no se pide un resumen (6.0).  Es la Sprachmittlung
  * del MCER 2020 (Begleitband): pasar a la propia lengua lo esencial de un
  * texto en la otra, para alguien que lo necesita.
  *
@@ -14,7 +13,7 @@
  * como consejo, que sea corto (dos o tres frases).  Con clave, la IA lo lee
  * además como lo leería la amiga: si se entiende qué pasó.
  *
- *   Mediacion.task(key)              la tarea: "radio:12" o "lettura:ep4"
+ *   Mediacion.task(key)              la tarea: "lettura:ep4"
  *   Mediacion.evaluate(task, text)   {claves: [{label, ok}], hit, need, words,
  *                                     sentences, foreign: [...], ok, long}
  *   Mediacion.html(state, key)       el bloque plegado (vacío si no hay tarea)
@@ -60,9 +59,9 @@
   }
 
   function task(key) {
-    var d = D(), m = /^(radio|lettura):(.+)$/.exec(String(key || ""));
+    var d = D(), m = /^lettura:(.+)$/.exec(String(key || ""));
     if (!d || !m) return null;
-    var t = m[1] === "radio" ? (d.radio || {})[m[2]] : (d.letture || {})[m[2]];
+    var t = (d.letture || {})[m[1]];
     return t && t.claves && t.claves.length ? t : null;
   }
   function need(t) { return t.need || Math.max(2, t.claves.length - 1); }
@@ -85,15 +84,11 @@
     return s.mediacion;
   }
 
-  // The source text, for the AI: the episode's transcript or the reading.
+  // The source text, for the AI: the reading.
   function source(key) {
-    var m = /^(radio|lettura):(.+)$/.exec(String(key || ""));
+    var m = /^lettura:(.+)$/.exec(String(key || ""));
     if (!m) return "";
-    if (m[1] === "radio") {
-      var R = root.Radio, e = R && R.episode(+m[2]);
-      return e ? R.transcript(e) : "";
-    }
-    var L = root.Letture, ep = L && L.byId ? L.byId(m[2]) : null;
+    var L = root.Letture, ep = L && L.byId ? L.byId(m[1]) : null;
     return ep ? String(ep.text || "") : "";
   }
 
@@ -110,7 +105,7 @@
     return '<details class="card med" id="med" data-med="' + esc(key) + '"' + (cur.r ? " open" : "") + ">" +
       "<summary>🗣️ <b>" + esc(d.amiga || "Tu amiga") + " no entendió</b>: contale en castellano qué pasó" +
         ' <span class="muted small" id="medstate">' + (rec && rec.ok ? "· ✓ hecho" : "· opcional") + "</span></summary>" +
-      '<p class="muted small">No escuchó (o no leyó) y no sabe el idioma. Contáselo en <b>2 frases</b>, con tus palabras, ' +
+      '<p class="muted small">No lo leyó y no sabe el idioma. Contáselo en <b>2 frases</b>, con tus palabras, ' +
         "como se lo dirías por mensaje: lo importante, no todo.</p>" +
       '<p><b>Quiere saber:</b> ' + esc(t.pide) + "</p>" +
       '<textarea id="medtext" class="grow scrivi" rows="4" lang="es" data-es="1" spellcheck="true" autocapitalize="sentences" placeholder="Mirá, lo que pasó es que…">' + esc(cur.text) + "</textarea>" +
@@ -135,7 +130,7 @@
     out += r.ok
       ? '<p class="note">✅ Se entiende: ' + r.hit + " de " + r.claves.length + " cosas importantes." + (r.hit < r.claves.length ? " Lo que falta no es imprescindible." : "") + "</p>"
       : '<p class="note">' + (r.hit < r.need ? "Le faltan datos: tu amiga necesita al menos " + r.need + " de estas " + r.claves.length + " cosas (tienen ✗ las que no encontré). " : "") +
-        "Volvé a mirar " + (/^radio:/.test(cur.key) ? "la transcripción" : "el texto") + " y probá de nuevo.</p>";
+        "Volvé a mirar el texto y probá de nuevo.</p>";
     notes.forEach(function (x) { out += '<p class="muted small">' + x + "</p>"; });
     out += '<details><summary>Una versión posible</summary><p lang="es">' + esc(t.modelo) + "</p>" +
       '<p class="muted small">Hay muchas formas de contarlo: esta es una. La corrección busca las ideas, no estas palabras.</p></details>';

@@ -140,7 +140,7 @@ WEEK = {
                     q("¿Cómo decís «Conozco a Kostas»?", "Ξέρω τον Κώστα.", ["Ξέρω τον Κώστα.", "Ξέρω ο Κώστας.", "Ξέρω τον Κώστας."],
                       why="Kostas es el conocido: *τον*, y su nombre pierde la *-ς*, *Κώστα*."),
                     q("*Τον Γιώργο ξέρει η Άννα.* ¿Quién conoce a quién?", "Anna conoce a Yorgos.", ["Anna conoce a Yorgos.", "Yorgos conoce a Anna.", "No se puede saber."],
-                      why="*η Άννα* está en nominativo: ella conoce; *τον Γιώργο* es el conocido, aunque vaya primero."),
+                      why="*η Άννα* lleva la forma del que hace la acción: ella conoce; *τον Γιώργο* es el conocido, aunque vaya primero."),
                 ],
             },
             {

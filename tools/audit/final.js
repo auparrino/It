@@ -39,7 +39,7 @@ var C1 = { it: [/difettiv|urge|\bsuole\b/i, /en los diarios.*una sola vez/i], pt
 /* frases: escenas con sus oraciones para traducir (el italiano las tiene además en un banco aparte);
  * las fichas de «Fuera de la app» no se muestran en ningún idioma: no cuentan;
  * las variaciones de una frase necesitan un conjugador: acá ese trabajo lo hace «la frase que crece». */
-var PAR = { escenas: 20, frases: 300, ascolto: 24, breve: 24, mediacion: 20, calcos: 50, idee: 15, crece: 25, dictogloss: 40 };
+var PAR = { escenas: 20, frases: 300, ascolto: 24, breve: 24, mediacion: 4, calcos: 50, idee: 15, crece: 25, dictogloss: 40 };
 function n(l, f, re) { var p = path.join(RAIZ, "docs/lang", l, f); return fs.existsSync(p) ? (fs.readFileSync(p, "utf8").match(re) || []).length : 0; }
 var pend = 0;
 (solo.length ? solo : ["it", "pt", "de", "el"]).forEach(function (l) {
@@ -67,7 +67,7 @@ var pend = 0;
     var F = x.Frasi || {}, tr = [], te = x.Tramo; W.forEach(function (w) { var t = te && te.week(w.week); if (t) tr.push(t); });
     var c = { escenas: (F.SCENES || []).length, frases: (F.ALL || F.LIST || []).length || (F.SCENES || []).reduce(function (a, e) { return a + F.ofScene(e.id).length; }, 0),
       ascolto: tr.filter(function (t) { return t.ascolto; }).length, breve: tr.filter(function (t) { return t.breve; }).length,
-      mediacion: x.MEDIACION_DATA ? Object.keys(x.MEDIACION_DATA.radio).length + Object.keys(x.MEDIACION_DATA.letture).length : 0,
+      mediacion: x.MEDIACION_DATA ? Object.keys(x.MEDIACION_DATA.letture).length : 0,
       calcos: (x.CALCOS_DATA || []).length, idee: n(l, "idee_data.js", /\bweek: ?\d+/g), crece: T.CRECE.length, dictogloss: n(l, "dictogloss_data.js", /\bweek: ?\d+/g) };
     var fa = Object.keys(PAR).filter(function (k) { return c[k] < PAR[k]; });
     di(8, !fa.length, "parejo con el italiano" + (fa.length ? ": falta " + fa.map(function (k) { return k + " " + c[k] + "/" + PAR[k]; }).join(", ") : ""));

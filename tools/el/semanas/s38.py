@@ -73,7 +73,7 @@ WEEK = {
                     ["al que cumple años o tiene su santo", "Να ζήσεις! Να τα εκατοστίσεις!", "¡Que vivas! ¡Que llegues a los cien!"],
                     ["al que cumple, entre amigos", "Να μας ζήσεις!", "¡Que vivas (para nosotros)!"],
                     ["a los novios", "Να ζήσετε!", "¡Que vivan!"],
-                    ["a los padres (bautismo, casamiento)", "Να σας ζήσει!", "¡Que les viva (el hijo)!"],
+                    ["a los padres (nacimiento, bautismo)", "Να σας ζήσει!", "¡Que les viva (el hijo)!"],
                     ["a un soltero, en un casamiento", "Και στα δικά σου!", "¡Que pronto sea el tuyo!"],
                 ]},
                 "ex": [
@@ -124,7 +124,9 @@ WEEK = {
             },
             {
                 "h": "Να 'σαι, να 'ρθεις: el verbo pierde su vocal",
-                "r": "Al hablar rápido, el verbo pierde su primera letra y se escribe un apóstrofo: *να είσαι*, ***να 'σαι***; *να έρθεις*, ***να 'ρθεις***; *θα είναι*, ***θα 'ναι***.",
+                "r": ("Al hablar rápido, el verbo pierde el sonido del principio y en su lugar se escribe un "
+    "apóstrofo: *να είσαι*, ***να 'σαι***; *να έρθεις*, ***να 'ρθεις***; *θα είναι*, ***θα "
+    "'ναι***."),
                 "table": {"head": ["Entero", "Hablado", "Castellano"], "rows": [
                     ["να είσαι", "να 'σαι", "que estés / que seas"],
                     ["να είναι", "να 'ναι", "que esté / que sea"],

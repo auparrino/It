@@ -208,7 +208,7 @@ WEEK = {
                     q("Para presentar a una colega en una reunión decís…", "Σας συστήνω την Ελένη.", ["Σας συστήνω την Ελένη.", "Σας συστήνω η Ελένη.", "Σας συστήνομαι την Ελένη."],
                       why="Ella es la presentada: acusativo, *την Ελένη*."),
                     q("*το ακροατήριο* es…", "el público que escucha", ["el público que escucha", "el que da la charla", "la sala de conciertos"],
-                      why="Es de *ακούω*, oír, como «auditorio»: los que escuchan."),
+                      why="Es de *ακροώμαι*, escuchar con atención, como «auditorio» viene de «oír»: los que escuchan."),
                 ],
             },
             {

@@ -58,7 +58,10 @@ WEEK = {
             },
             {
                 "h": "Συν-, προ-, υπερ-, αντι-: los que el castellano ya conoce",
-                "r": "Cuatro que ya usás en castellano. *Συν-* es «co-»: ***συν**εργάζομαι*, colaborar. *Προ-* es «pre-»: ***προ**βλέπω*, prever. *Υπερ-* es «hiper-»: ***υπερ**βάλλω*, exagerar. *Αντι-* es «contra»: ***αντι**δράω*, reaccionar.",
+                "r": ("Cuatro que ya usás en castellano. *Συν-* es «co-»: ***συν**εργάζομαι*, colaborar. "
+    "Delante de *φ*, *π* o *β* se escribe *συμ-*: ***συμ**φωνώ*, estar de acuerdo. *Προ-* es "
+    "«pre-»: ***προ**βλέπω*, prever. *Υπερ-* es «hiper-»: ***υπερ**βάλλω*, exagerar. *Αντι-* "
+    "es «contra»: ***αντι**δράω*, reaccionar."),
                 "table": {"head": ["Prefijo", "Castellano", "Presente", "Aoristo"], "rows": [
                     ["συν-", "con-, co-", "συνεργάζομαι", "συνεργάστηκα (να συνεργαστώ)"],
                     ["προ-", "pre-, pro-", "προβλέπω", "προέβλεψα (να προβλέψω)"],
@@ -230,7 +233,9 @@ WEEK = {
             },
             {
                 "h": "Palabras compuestas: ασπρόμαυρος, μακρυμάλλης",
-                "r": "Dos palabras se pegan con una *-ο-* en el medio: *άσπρος* y *μαύρος* hacen *ασπρ**ό**μαυρος*, blanco y negro; *αλάτι* y *πιπέρι*, *αλατ**ο**πίπερο*. Nosotros usamos una «i»: «pelirrojo».",
+                "r": ("Casi siempre dos palabras se pegan con una *-ο-* en el medio: *άσπρος* y *μαύρος* hacen "
+    "*ασπρ**ό**μαυρος*, blanco y negro; *αλάτι* y *πιπέρι*, *αλατ**ο**πίπερο*. Nosotros "
+    "usamos una «i»: «pelirrojo». A veces la *-ο-* no está: *μακρυμάλλης*, de pelo largo."),
                 "table": {"head": ["Piezas", "Compuesto", "Castellano"], "rows": [
                     ["άσπρος + μαύρος", "ασπρόμαυρος", "blanco y negro"],
                     ["το αλάτι + το πιπέρι", "το αλατοπίπερο", "la sal y la pimienta"],

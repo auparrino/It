@@ -58,8 +58,10 @@ WEEK = {
             {
                 "h": "Los masculinos: -ου, o sin la ς",
                 "r": "Los que terminan en *-ος* pasan a *-ου*: *ο φίλος*, *του φίλ**ου***. Los demás solo pierden la *ς*: *ο πατέρας*, *του πατέρα*; *ο καφές*, *του καφέ*.",
-                "p": ["Si la palabra es larga, la fuerza se corre un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*.",
-                      "Cuando llamás a alguien, el nombre va sin artículo y también pierde la *ς*: *Νίκο!*, *Κώστα!*, *Γιάννη!* Con «amigo» y «señor» termina en *-ε*: *φίλε*, *κύριε*."],
+                "p": [("Muchas palabras largas en *-ος* que tienen la fuerza en la tercera sílaba contando "
+     "desde el final la corren un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*."),
+    ("Cuando llamás a alguien, el nombre va sin artículo y también pierde la *ς*: *Νίκο!*, "
+     "*Κώστα!*, *Γιάννη!* Con «amigo» y «señor» termina en *-ε*: *φίλε*, *κύριε*.")],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["ο φίλος", "του φίλου", "del amigo"],
                     ["ο Νίκος", "του Νίκου", "de Nikos"],
@@ -77,7 +79,7 @@ WEEK = {
                     ["Το σπίτι *του παππού* είναι στο χωριό.", "La casa del abuelo está en el pueblo."],
                     ["Ο σκύλος *του γείτονα* είναι στον κήπο μας.", "El perro del vecino está en nuestro jardín."],
                     ["Το όνομα *του δρόμου* είναι μεγάλο.", "El nombre de la calle es largo."],
-                    ["Η εξουσία *του δήμου*: αυτό είναι η δημοκρατία.", "El poder del pueblo: eso es la democracia."],
+                    ["Η εξουσία *του δήμου*: αυτό είναι η δημοκρατία.", "El poder del *δήμος*, que en griego antiguo era «el pueblo» (hoy es «el municipio»): eso es la democracia."],
                 ],
                 "warn": "La *ς* no se queda. *Του Νίκος* no existe.",
                 "more": [
@@ -96,7 +98,9 @@ WEEK = {
             {
                 "h": "Los femeninos suman una ς; los neutros",
                 "r": "Los femeninos hacen lo contrario y suman una *ς*: *η Μαρία*, *της Μαρία**ς***; *η πόλη*, *της πόλη**ς***.",
-                "p": ["Los de *το* tienen tres finales. *-ο* pasa a *-ου*: *του βιβλί**ου***. *-ι* pasa a *-ιού*, con la fuerza al final: *του σπιτ**ιού***. Y *-μα* pasa a *-ματος*: *του μαθή**ματος***."],
+                "p": [("Los de *το* más comunes tienen tres finales. *-ο* pasa a *-ου*: *του βιβλί**ου***. *-ι* "
+     "pasa a *-ιού*, con la fuerza al final: *του σπιτ**ιού***. Y *-μα* pasa a *-ματος*: *του "
+     "μαθή**ματος***.")],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["η Μαρία", "της Μαρίας", "de María"],
                     ["η μητέρα", "της μητέρας", "de la madre"],

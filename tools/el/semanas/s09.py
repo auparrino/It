@@ -95,7 +95,8 @@ WEEK = {
             },
             {
                 "h": "El femenino y el neutro: no cambian",
-                "r": "Con los femeninos y los neutros cambia a lo sumo el artículo, nunca la palabra: *οι ντομάτες*, *θέλω τις ντομάτες*; *τα μήλα*, *θέλω τα μήλα*.",
+                "r": ("Con los neutros y con los femeninos en *-α* o en *-η* cambia a lo sumo el artículo, no "
+    "la palabra: *οι ντομάτες*, *θέλω τις ντομάτες*; *τα μήλα*, *θέλω τα μήλα*."),
                 "table": {"head": ["Singular", "Nominativo plural", "Acusativo plural"], "rows": [
                     ["η ντομάτα", "οι ντομάτες", "τις ντομάτες"],
                     ["η πατάτα", "οι πατάτες", "τις πατάτες"],
@@ -119,7 +120,7 @@ WEEK = {
                     q("¿De qué género es *το πορτοκάλι*?", "neutro", ["neutro", "femenino", "masculino"],
                       why="Termina en *-ι* y lleva *το*: es neutro, aunque digamos «la naranja»."),
                     q("¿Cuál es el acusativo plural de *το ψάρι*?", "τα ψάρια", ["τα ψάρια", "τις ψάρια", "τα ψάρι"],
-                      why="En neutro plural van *τα* y *-ια*, y el acusativo es igual al nominativo."),
+                      why="En neutro plural van *τα* y *-ια*, y la forma no cambia si es lo que querés o comprás."),
                 ],
             },
             {
@@ -274,7 +275,7 @@ WEEK = {
                 "warn": "No pongas *από* para traducir «de»: «ένα κιλό από ντομάτες» está mal. Es *ένα κιλό ντομάτες*, las dos palabras pegadas.",
                 "tip": "*το κιλό* y *το μπουκάλι* son neutros y hacen el plural como ya sabés: *δύο κιλά*, *τρία μπουκάλια*. *το ευρώ* no cambia nunca: *ένα ευρώ, δέκα ευρώ*.",
                 "q": [
-                    q("¿Cómo decís «un kilo de tomates»?", "ένα κιλό ντομάτες", ["ένα κιλό ντομάτες", "ένα κιλό από ντομάτες", "ένα κιλό ντομάτα"],
+                    q("¿Cómo decís «un kilo de tomates»?", "ένα κιλό ντομάτες", ["ένα κιλό ντομάτες", "ένα κιλό από ντομάτες", "ένας κιλό ντομάτες"],
                       why="La cantidad y la cosa van pegadas, sin «de», y los tomates en plural."),
                     q("Completá: *δύο ___ πατάτες* (kilos)", "κιλά", ["κιλά", "κιλό", "μισό"],
                       why="*κιλό* es neutro: el plural es en *-ά*, *κιλά*."),

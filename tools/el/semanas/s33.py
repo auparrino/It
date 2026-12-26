@@ -124,7 +124,8 @@ WEEK = {
             },
             {
                 "h": "Πού, πότε, τι: la palabra que pregunta se queda",
-                "r": "Si la pregunta tenía su palabra, queda, con tilde: *«**Πού** μένεις;»*, *με ρώτησε **πού** μένω*. No se agrega nada más.",
+                "r": ("Si la pregunta tenía su palabra, esa palabra se queda igual: *«**Πού** μένεις;»*, *με "
+    "ρώτησε **πού** μένω*. No se agrega nada más."),
                 "table": {"head": ["Lo que preguntó", "Lo que contás", "Castellano"], "rows": [
                     ["«Πού μένεις;»", "Με ρώτησε πού μένω.", "Me preguntó dónde vivía."],
                     ["«Τι ώρα είναι;»", "Με ρώτησε τι ώρα είναι.", "Me preguntó qué hora era."],

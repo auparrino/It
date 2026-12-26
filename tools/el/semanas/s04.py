@@ -29,9 +29,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "El verbo termina en -ω",
-                "r": ("El verbo griego se nombra por la forma de «yo», que termina en *-ω*: *μέν**ω*** es "
-    "«vivo». Para «vos» el final pasa a *-εις*: *μέν**εις***, vivís. Para él o ella pasa a "
-    "*-ει*: *μέν**ει***, vive."),
+                "r": ("El verbo griego se nombra por la forma de «yo», que casi siempre termina en *-ω*: "
+    "*μέν**ω*** es «vivo». Para «vos» el final pasa a *-εις*: *μέν**εις***, vivís. Para él o "
+    "ella pasa a *-ει*: *μέν**ει***, vive."),
                 "p": [("No hay una forma como «vivir». Cuando busques un verbo en el diccionario, buscalo como "
      "si dijeras «yo vivo»."),
     ("El «yo» termina en «o», igual que en castellano. Compará «viv**o**» con *μένω* y "
@@ -162,8 +162,8 @@ WEEK = {
             {
                 "h": "Preguntar",
                 "r": ("Si la pregunta se contesta con sí o no, la frase queda igual y sube la voz: *έχεις "
-    "δουλειά;*, ¿tenés trabajo? Si querés un dato, empezás por la palabra que pregunta y "
-    "enseguida va el verbo: *πού μένεις;*, ¿dónde vivís?"),
+    "δουλειά;*, ¿tenés trabajo? Si querés un dato, empezás por lo que preguntás y enseguida "
+    "va el verbo: *πού μένεις;*, ¿dónde vivís?; *τι δουλειά κάνεις;*, ¿de qué trabajás?"),
                 "table": {"head": ["Pregunta", "Suena", "Quiere decir"], "rows": [
                     ["Πού μένεις;", "«pu ménis»", "¿Dónde vivís?"],
                     ["Πού δουλεύετε;", "«pu dulévete»", "¿Dónde trabaja (usted)? / ¿Dónde trabajan?"],

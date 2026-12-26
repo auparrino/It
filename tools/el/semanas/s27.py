@@ -146,12 +146,13 @@ WEEK = {
                     ["Το 2020 *πέτυχε* μια θέση σε μια μεγάλη εταιρεία.", "En 2020 consiguió un puesto en una empresa grande."],
                     ["Σήμερα το πρωί *ξύπνησα* στις έξι.", "Hoy a la mañana me desperté a las seis."],
                 ],
-                "warn": "En España dicen «hoy **he comido**». En griego con una fecha eso no va.",
+                "warn": ("En España dicen «hoy **he comido**». En griego, para contar lo que hiciste a una hora o "
+    "en un momento del día, va el pasado común: *σήμερα το μεσημέρι **έφαγα** ψάρι*."),
                 "q": [
                     q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."],
                       why="*Πέρσι* dice cuándo: va el aoristo, *πήγα*."),
-                    q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta ποτέ", "porque φάει va con θα solamente"],
-                      why="*Σήμερα* dice cuándo: *σήμερα έφαγα ψάρι*. El perfecto no lleva fecha."),
+                    q("¿Por qué *πέρσι έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta ποτέ", "porque φάει va con θα solamente"],
+                      why="*Πέρσι* señala un momento que ya terminó: *πέρσι έφαγα ψάρι*."),
                     q("«Aprobé los exámenes» es…", "Πέρασα τις εξετάσεις.", ["Πέρασα τις εξετάσεις.", "Έχασα τις εξετάσεις.", "Πέρασα από τις εξετάσεις."],
                       why="*περνάω* va directo, sin *από*; *έχασα* es «perdí»."),
                 ],
@@ -177,7 +178,7 @@ WEEK = {
                 "q": [
                     q("«Cuando llegué, se había ido» es *Όταν έφτασα, …*", "είχε φύγει", ["είχε φύγει", "έχει φύγει", "θα φύγει"],
                       why="Cuando llegaste ya había pasado: *είχε φύγει*; *έχει φύγει* es «se fue», visto desde hoy."),
-                    q("¿Cómo se arma el pluscuamperfecto?", "είχα + la forma de θα para «él»", ["είχα + la forma de θα para «él»", "είχα + el aoristo", "έχω + el aoristo"],
+                    q("¿Cómo se arma «había escrito»?", "είχα + la forma de θα para «él»", ["είχα + la forma de θα para «él»", "είχα + el aoristo", "έχω + el aoristo"],
                       why="Es el perfecto con *έχω* en pasado; la segunda palabra no cambia."),
                 ],
             },

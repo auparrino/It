@@ -46,7 +46,7 @@ WEEK = {
                 "warn": "*Πού*, con tilde, pregunta dónde: ***πού** μένεις;*",
                 "more": [
                     "Cuando *που* es el objeto, vas a oír muchas veces un pronombre de más: *ο φίλος που τον ξέρεις* (el amigo que conocés), *ένα βιβλίο που το διάβασα πέρσι*. Está bien dicho, sobre todo al hablar. Sin el pronombre también está bien: empezá por ahí.",
-                    "En los diarios y en los textos formales vas a leer *ο οποίος, η οποία, το οποίο* («el cual, la cual, lo cual»), que se declina como un adjetivo: *ο άνθρωπος ο οποίος μένει εδώ*. Por ahora alcanza con reconocerlo: al hablar, *που*.",
+                    "En los diarios y en los textos formales vas a leer *ο οποίος, η οποία, το οποίο* («el cual, la cual, lo cual»), que cambia como un adjetivo: *ο άνθρωπος ο οποίος μένει εδώ*. Por ahora alcanza con reconocerlo: al hablar, *που*.",
                 ],
                 "q": [
                     q("«El libro que leo» es *το βιβλίο … διαβάζω*.", "που", ["που", "ότι", "να"],
@@ -124,8 +124,12 @@ WEEK = {
             },
             {
                 "h": "Να: lo que se quiere, se pide o se espera",
-                "r": "Si es algo que querés o pedís, «que» es *να*: *θέλω **να** έρθεις*, quiero que vengas. Si el que viene sos vos, lo mismo con otro final: *θέλω **να** έρθω*, quiero venir.",
-                "p": ["La prueba está en el castellano. Si el verbo cambia, «que **vengas**», en griego va *να*. Si no cambia, «que **viene**», va *ότι*."],
+                "r": ("Si es algo que querés o pedís, «que» es *να*: *θέλω **να** έρθεις*, quiero que vengas. "
+    "Si el que va a venir es el mismo que quiere, va lo mismo con otro final: *θέλω **να** "
+    "έρθω*, quiero venir."),
+                "p": [("Con «querer», «pedir» y «esperar», donde nosotros decimos «que **vengas**», en griego "
+     "va *να*. Si contás o pensás algo, «que **viene**», va *ότι*. Ojo: «no creo que venga» "
+     "sigue con *ότι*.")],
                 "table": {"head": ["Con ότι: una información", "Con να: un deseo o un pedido"], "rows": [
                     ["Λέει ότι έρχεται. (Dice que viene.)", "Μου λέει να έρθω. (Me dice que vaya.)"],
                     ["Ξέρω ότι διαβάζεις. (Sé que estudiás.)", "Θέλω να διαβάσεις. (Quiero que estudies.)"],
@@ -206,9 +210,9 @@ WEEK = {
                 "h": "Ό,τι, όποιος, όπου: lo que, el que, donde",
                 "r": ("Estas tres no dicen cuál, lo dejan abierto. ***Ό,τι** θέλεις* es «lo que quieras», "
     "***όποιος** θέλει* es «el que quiera» y ***όπου** θέλεις* es «donde quieras»."),
-                "p": [("*Όποιος* cambia como un adjetivo. Por una mujer es *όπ**οια*** y, si es a quien llamás "
-     "o buscás, *όπ**οιον***: *κάλεσε όποιον θέλεις*, invitá a quien quieras. *Ό,τι* y *όπου* "
-     "no cambian.")],
+                "p": [("*Όποιος* cambia como un adjetivo. Por una mujer es *όπ**οια***. Si es a quien llamás o "
+     "buscás y no es una mujer, es *όπ**οιον***: *κάλεσε όποιον θέλεις*, invitá a quien "
+     "quieras. *Ό,τι* y *όπου* no cambian.")],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["ό,τι", "lo que, todo lo que", "Κάνε ό,τι θέλεις."],
                     ["όποιος, όποια, όποιο", "el que, la que, quien", "Όποιος διαφωνεί, μπορεί να μιλήσει."],

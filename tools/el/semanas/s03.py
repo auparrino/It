@@ -200,7 +200,8 @@ WEEK = {
                     ["*Αυτό το* βιβλίο είναι καλό.", "Este libro es bueno."],
                     ["*Αυτή η* καρέκλα είναι μικρή.", "Esta silla es chica."],
                 ],
-                "warn": "No digas *αυτό σπίτι*: entre el demostrativo y el sustantivo va siempre el artículo, *αυτό το σπίτι*. Y cuidado con el género: «esta casa» es neutro en griego.",
+                "warn": ("No digas *αυτό σπίτι*: entre «este» y la cosa va siempre el artículo, *αυτό το σπίτι*. "
+    "Y cuidado con el género: «esta casa» es neutro en griego."),
                 "tip": "Si no sabés qué es la cosa (y entonces tampoco su género), usá el neutro: *Τι είναι αυτό;*",
                 "q": [
                     q("¿Cómo preguntás «¿Qué es esto?»?", "Τι είναι αυτό;", ["Τι είναι αυτό;", "Τι είναι αυτός;", "Πού είναι αυτό;"],
@@ -230,10 +231,10 @@ WEEK = {
                 ],
                 "warn": "El femenino común termina en *-η*, no en *-α*: *μικρή*, *καλή*. El impulso del castellano es ponerle una «a».",
                 "tip": "*ωραίος* hace el femenino en *-α*, *ωραία*, porque antes de la terminación hay una vocal. Les pasa a todos los adjetivos así; por ahora alcanza con este.",
-                "more": [
-                    "El acento no se mueve: *μικρός, μικρή, μικρό*; *μεγάλος, μεγάλη, μεγάλο*.",
-                    "*καλά* (bien), de la semana 1, es el adverbio de *καλός*: *Είμαι καλά* (estoy bien), pero *Ο καφές είναι καλός* (el café es bueno).",
-                ],
+                "more": ["El acento no se mueve: *μικρός, μικρή, μικρό*; *μεγάλος, μεγάλη, μεγάλο*.",
+    ("*καλά* (bien), de la semana 1, sale de *καλός*, pero dice cómo está o cómo se hace algo "
+     "y no cambia: *Είμαι καλά* (estoy bien). En cambio *Ο καφές είναι καλός* (el café es "
+     "bueno).")],
                 "q": [
                     q("¿Cuál va?", "μικρή", ["μικρή", "μικρό", "μικρός"], stem="Η καρέκλα είναι ___.",
                       why="*καρέκλα* es femenina: el adjetivo termina en *-η*, *μικρή*."),

@@ -259,7 +259,8 @@ WEEK = {
                     ["Ο *δημοσιογράφος* ρώτησε πού *βρέθηκε* το *θύμα*.", "El periodista preguntó dónde encontraron a la víctima."],
                     ["Μετά την *επιστροφή* του, ο κλέφτης *συνελήφθη* στο αεροδρόμιο.", "A su regreso, el ladrón fue detenido en el aeropuerto."],
                 ],
-                "warn": "En un accidente o una guerra no se dice *πέθανε*, que es morir de viejo o enfermo. Es ***σκοτώθηκε***.",
+                "warn": ("Para quien muere en un accidente o una guerra, lo más común es ***σκοτώθηκε***. "
+    "*Πέθανε* es «murió», y se usa sobre todo para quien muere de viejo o enfermo."),
                 "q": [
                     q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα από την αστυνομία", "σύμφωνα της αστυνομίας"],
                       why="*Σύμφωνα* pide *με* y acusativo: «de acuerdo con». No es *από*."),

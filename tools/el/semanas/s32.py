@@ -101,7 +101,8 @@ WEEK = {
                     ["Πώς μπορώ να *σας* εξυπηρετήσω;", "¿En qué puedo atenderlo?"],
                 ],
                 "warn": "*Κύριε, **θέλει** καφέ;* pregunta si otro quiere café.",
-                "tip": "Para llamar a un señor, la *-ς* se vuelve *-ε*: *κύρι**ε** Παπαδόπουλ**ε***.",
+                "tip": ("Para llamar a un señor, el apellido en *-ος* cambia a *-ε*: *κύρι**ε** "
+    "Παπαδόπουλ**ε***. Muchos nombres solo pierden la *-ς*: *κύριε Νίκο*."),
                 "more": ["*συγχωρώ* es «perdonar»: *με συγχωρείτε* (disculpe) es la fórmula de usted; a un amigo, *συγγνώμη* o *με συγχωρείς*."],
                 "q": [
                     q("¿Cómo le preguntás a un señor «¿quiere un café?»?", "Θέλετε έναν καφέ;", ["Θέλετε έναν καφέ;", "Θέλει έναν καφέ;", "Θέλεις έναν καφέ;"],

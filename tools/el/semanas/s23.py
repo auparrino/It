@@ -99,7 +99,8 @@ WEEK = {
             {
                 "h": "Los irregulares: καλύτερος, χειρότερος…",
                 "r": "Nuestros «mejor» y «peor» son ***καλύτερος*** y ***χειρότερος***. «Más grande» y «más chico», ***μεγαλύτερος*** y ***μικρότερος***, que sirven también para la edad.",
-                "p": ["Con cosas que contás, «más» es ***περισσότερος***, y «menos», ***λιγότερος***. Copian a la cosa: *περισσότερ**η** δουλειά*, *περισσότερ**α** λεφτά*."],
+                "p": [("Delante de una cosa, «más» es ***περισσότερος***, y «menos», ***λιγότερος***. Copian a "
+     "la cosa: *περισσότερ**η** δουλειά*, *περισσότερ**α** λεφτά*.")],
                 "table": {"head": ["Adjetivo", "Comparativo", "Castellano"], "rows": [
                     ["καλός", "καλύτερος, καλύτερη, καλύτερο", "mejor"],
                     ["κακός", "χειρότερος, χειρότερη, χειρότερο", "peor"],
@@ -161,7 +162,9 @@ WEEK = {
             },
             {
                 "h": "Los adverbios en -α: γρήγορα, καλύτερα",
-                "r": "Nuestro «-mente» es una *-α*: *γρήγορος*, *γρήγορ**α***, rápidamente; *εύκολος*, *εύκολ**α***, fácilmente. Para comparar, *πιο γρήγορα*, y «mejor», *καλύτερα*.",
+                "r": ("Nuestro «-mente» suele ser una *-α*: *γρήγορος*, *γρήγορ**α***, rápidamente; *εύκολος*, "
+    "*εύκολ**α***, fácilmente. Para comparar, *πιο γρήγορα*, y «mejor», *καλύτερα*. Algunos "
+    "que ya conocés terminan en *-ως*: *αμέσως*, *δυστυχώς*."),
                 "table": {"head": ["Adjetivo", "Adverbio", "Comparativo", "Castellano"], "rows": [
                     ["καλός", "καλά", "καλύτερα", "bien → mejor"],
                     ["κακός", "άσχημα", "χειρότερα", "mal → peor"],
@@ -225,7 +228,10 @@ WEEK = {
             },
             {
                 "h": "Σαν y όπως: como",
-                "r": "Nuestro «como» son dos. Delante de una persona o una cosa, *σαν*: ***σαν** παιδί*, como un chico. Delante de un verbo, *όπως*: ***όπως** είπες*, como dijiste.",
+                "r": ("Nuestro «como» son dos. Para decir que algo se parece a una persona o una cosa, *σαν*: "
+    "***σαν** παιδί*, como un chico. Delante de un verbo, *όπως*: ***όπως** είπες*, como "
+    "dijiste. Para dar un ejemplo, «como la Argentina», también es *όπως*: ***όπως** η "
+    "Αργεντινή*."),
                 "p": ["Parecerse a alguien es *μοιάζω με*: *μοιάζει **με τον** πατέρα του*."],
                 "table": {"head": ["", "Griego", "Castellano"], "rows": [
                     ["σαν + sustantivo sin artículo", "Κολυμπάει σαν ψάρι.", "Nada como un pez."],

@@ -60,7 +60,8 @@ WEEK = {
             {
                 "h": "¿-θηκα, -στηκα o -τηκα? Depende de cómo termina el verbo",
                 "r": "La letra de antes cambia según el verbo: *σηκώ**θ**ηκα*, me levanté; *χρειά**στ**ηκα*, necesité; *παντρεύ**τ**ηκα*, me casé. No hace falta la regla: aprendé cada verbo con su pasado.",
-                "p": ["Si querés una pista, los de *-ζομαι* llevan *στ*, y los de *-εύομαι* y *-φτομαι*, *τ*. Los demás, *θ*."],
+                "p": [("Si querés una pista, los de *-ζομαι* llevan *στ*, y los de *-εύομαι* y *-φτομαι*, *τ*. "
+     "Muchos de los demás llevan *θ*, pero no todos: *δέχομαι* da *δέχτηκα*.")],
                 "table": {"head": ["Presente", "Aoristo", "Castellano"], "rows": [
                     ["σηκώνομαι", "σηκώθηκα", "me levanté"],
                     ["ντύνομαι", "ντύθηκα", "me vestí"],
@@ -266,8 +267,8 @@ WEEK = {
                     ["*Ευτυχώς*, χρειάστηκα μόνο μία υπογραφή.", "Por suerte, necesité una sola firma."],
                     ["Στην ουρά *συνάντησα* τον Νίκο.", "En la cola me encontré con Nikos."],
                 ],
-                "warn": ("Nosotros nos encontramos **con** alguien. En griego no va nada en el medio: *συνάντησα "
-    "**τον** Νίκο* es «me encontré con Nikos»."),
+                "warn": ("Nosotros nos encontramos **con** alguien. Con *συναντάω* no va nada en el medio: "
+    "*συνάντησα **τον** Νίκο* es «me encontré con Nikos»."),
                 "more": ["*το λεπτό* es «el minuto»: *σε δέκα λεπτά*, en diez minutos."],
                 "q": [
                     q("¿Cómo se dice «por suerte»?", "ευτυχώς", ["ευτυχώς", "δυστυχώς", "επιτέλους"],

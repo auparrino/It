@@ -60,7 +60,9 @@ WEEK = {
             },
             {
                 "h": "La serie completa: με, σε, μας, σας, τους, τις, τα",
-                "r": "«Me» es *με*, «te» es *σε*, «nos» es *μας*, y «los» o «las», *τους*, *τις* o *τα*. Dos ya los usabas: ***με** λένε Νίκο* es «me llaman Nikos».",
+                "r": ("«Me» es *με*, «te» es *σε*, «nos» es *μας*, y «los» o «las», *τους*, *τις* o *τα*. Dos "
+    "ya los usabas: ***με** λένε Νίκο* es «me llaman Nikos» y *πώς **σε** λένε;*, «¿cómo te "
+    "llaman?»."),
                 "p": ["*Σας* es «los» cuando hablás con varios, y también «lo» o «la» de usted."],
                 "table": {"head": ["Pronombre", "Castellano", "Ejemplo", "Traducción"], "rows": [
                     ["με", "me", "Με ξέρει.", "Me conoce."],
@@ -189,8 +191,8 @@ WEEK = {
      "*Καταλαβαίνω* da *κατάλαβα*, entendí. *Πηγαίνω* da *πήγα*, fui."),
     ("Se entra y se sube con *σε*: *μπαίνω **στο** σπίτι*, entro a la casa. Se sale y se baja "
      "con *από*: *βγαίνω **από το** σπίτι*, salgo de la casa."),
-    ("Con *θα* y *να* los dos primeros quedan muy cortos: *θέλω να **μπω***, quiero entrar, y "
-     "*θέλω να **βγω***, quiero salir.")],
+    ("Con *θα* y *να*, «entrar» y «salir» quedan muy cortos: *θέλω να **μπω***, quiero "
+     "entrar, y *θέλω να **βγω***, quiero salir.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["βγαίνω", "βγήκα", "βγήκαμε", "να βγω", "salí"],
                     ["μπαίνω", "μπήκα", "μπήκαμε", "να μπω", "entré"],

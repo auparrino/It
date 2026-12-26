@@ -60,7 +60,9 @@ WEEK = {
             },
             {
                 "h": "Αγοράζω, αγοράσω: las dos formas de cada verbo",
-                "r": "Cada verbo griego tiene dos formas. *Αγοράζω* es comprar como algo que dura o que se repite. *Αγοράσω* es comprar una vez, y listo. Después de *να* va casi siempre la segunda: *θέλω να αγοράσω ψωμί*, quiero comprar pan.",
+                "r": ("Casi todos los verbos griegos tienen dos formas. *Αγοράζω* es comprar como algo que "
+    "dura o que se repite. *Αγοράσω* es comprar una vez, y listo. Después de *να* va casi "
+    "siempre la segunda: *θέλω να αγοράσω ψωμί*, quiero comprar pan."),
                 "p": ["Nosotros hacemos esa diferencia solo en el pasado, con «compraba» y «compré». El griego la hace también cuando querés o tenés que hacer algo.",
                  "Pensá si es una vez o una costumbre. Una vez, la forma nueva. Con «todos los días» o «siempre», la de antes.",
                  "Cada una tiene un nombre, que vas a ver en los ejercicios. La de antes, *αγοράζω*, es el **tema del presente**. La nueva, *αγοράσω*, es el **tema del aoristo**."],
@@ -144,9 +146,10 @@ WEEK = {
             },
             {
                 "h": "-ήσω, μείνω y los que no cambian",
-                "r": "Los verbos en *-άω* hacen la forma nueva en *-ήσω*: *μιλάω*, *να μιλ**ήσω***; *ρωτάω*, *να ρωτ**ήσω***; *βοηθάω* (ayudar), *να βοηθ**ήσω***.",
-                "p": ["*Μένω* cambia por adentro: *να **μείνω***, quedarme. Suena casi igual, y al escribir se ve.",
-                 "Y algunos no cambian nada: *να κάνω*, *να έχω*, *να ξέρω*, *να περιμένω* y *να είμαι*."],
+                "r": ("Casi todos los verbos en *-άω* hacen la forma nueva en *-ήσω*: *μιλάω*, *να "
+    "μιλ**ήσω***; *ρωτάω*, *να ρωτ**ήσω***; *βοηθάω* (ayudar), *να βοηθ**ήσω***."),
+                "p": ["*Μένω* cambia por adentro: *να **μείνω***, quedarme. Cambia una sola vocal, y suena «míno».",
+    "Y algunos no cambian nada: *να κάνω*, *να έχω*, *να ξέρω*, *να περιμένω* y *να είμαι*."],
                 "table": {"head": ["Presente", "Tema del aoristo", "Ejemplo"], "rows": [
                     ["μιλάω", "μιλήσω", "Θέλω να μιλήσω με τη Μαρία."],
                     ["ρωτάω", "ρωτήσω", "Θέλω να ρωτήσω κάτι."],
@@ -162,10 +165,11 @@ WEEK = {
                     ["Θέλω να *έχω* έναν σκύλο.", "Quiero tener un perro."],
                 ],
                 "warn": "*Περιμένω* parece de la familia de *μένω*, pero no lo sigue: es *να περιμένω*, igual que siempre.",
-                "tip": "*Πεινάω* y *διψάω* hacen *-άσω*. Son los dos que se escapan.",
+                "tip": ("*Πεινάω* y *διψάω* hacen *-άσω*. No son los únicos que se escapan: a los otros los vas "
+    "a ir aprendiendo de a uno."),
                 "q": [
                     q("¿Cuál es el tema del aoristo de *μιλάω*?", "μιλήσω", ["μιλήσω", "μιλάω", "μιλάει"],
-                      why="Los en *-άω* hacen *-ήσω*: *μιλάω, να μιλήσω*. *Μιλάω* es el tema del presente."),
+                      why="La mayoría de los en *-άω* hacen *-ήσω*: *μιλάω, να μιλήσω*. *Μιλάω* es el tema del presente."),
                     q("¿Cuál de estos verbos NO cambia después de *να*?", "περιμένω", ["περιμένω", "μένω", "ρωτάω"],
                       why="*Περιμένω* da *να περιμένω*, igual. Ojo, *μένω* sí cambia: *να μείνω*."),
                     q("¿Cómo se dice «queremos quedarnos»?", "θέλουμε να μείνουμε", ["θέλουμε να μείνουμε", "θέλουμε μείνουμε", "θέλουμε να μείνω"],

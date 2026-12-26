@@ -108,10 +108,10 @@ WEEK = {
                 ],
                 "warn": "Con *θα* y *να* no va nunca: *θα γράψω*.",
                 "tip": "Otros que la llevan: *έπαιξα* (jugué), *έκανα* (hice), *έμεινα* (me quedé), *έκλεισα* (cerré) y *έφυγα* (me fui).",
-                "more": [
-                    "Los verbos que empiezan con vocal tampoco llevan aumento: *ανοίγω* → *άνοιξα*, *αγοράζω* → *αγόρασα*.",
-                    "Los verbos en -μαι (*σηκώνομαι, κοιμάμαι*) hacen el aoristo de otra manera, que se ve en la temporada que viene. Por ahora, para contar tu día usá los demás.",
-                ],
+                "more": [("Los verbos regulares que empiezan con vocal tampoco llevan aumento: *ανοίγω* → "
+     "*άνοιξα*, *αγοράζω* → *αγόρασα*."),
+    ("Los verbos en -μαι (*σηκώνομαι, κοιμάμαι*) hacen el aoristo de otra manera, que se ve "
+     "en la temporada que viene. Por ahora, para contar tu día usá los demás.")],
                 "q": [
                     q("¿Cuál es el aoristo de *παίζω* (yo)?", "έπαιξα", ["έπαιξα", "παίξω", "έπαιξε"],
                       why="*παίξ-* más *-α* da dos sílabas: falta una para el acento y se agrega *έ-*."),
@@ -305,7 +305,9 @@ WEEK = {
                     ["Αύριο *θα πιω* τσάι.", "Mañana voy a tomar té."],
                     ["Χθες *ήπια* έναν χυμό.", "Ayer tomé un jugo."],
                 ],
-                "tip": "Cuando aprendas un verbo nuevo, aprendé dos formas juntas: *αγοράζω, αγοράσω*. Con esas dos armás el resto.",
+                "tip": ("Cuando aprendas un verbo nuevo, aprendé dos formas juntas: *αγοράζω, αγοράσω*. Con esas "
+    "dos armás el resto en los verbos regulares. En los irregulares, aprendé también el "
+    "pasado."),
                 "q": [
                     q("«Quiero ver» es…", "θέλω να δω", ["θέλω να δω", "θέλω θα δω", "θέλω είδα"],
                       why="Después de «quiero» va *να* y el tema de *θα*: *να δω*."),

@@ -92,7 +92,9 @@ WEEK = {
             },
             {
                 "h": "Λέγεται ότι, αναμένεται να: el «se dice» de la prensa",
-                "r": "***Λέγεται ότι***, se dice que; ***εκτιμάται ότι***, se estima que; ***αναμένεται να***, se espera que. Con un dato va *ότι*, y con algo que todavía no pasó, *να*.",
+                "r": ("***Λέγεται ότι***, se dice que; ***εκτιμάται ότι***, se estima que; ***αναμένεται "
+    "να***, se espera que. Los dos primeros van con *ότι*, aunque hablen de algo que va a "
+    "pasar. *Αναμένεται* va con *να*."),
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["λέγεται ότι", "se dice que", "Λέγεται ότι ο υπουργός θα παραιτηθεί."],
                     ["πιστεύεται ότι", "se cree que", "Πιστεύεται ότι η φωτιά ξεκίνησε από ένα σπίτι."],
@@ -174,7 +176,7 @@ WEEK = {
                 "h": "Γεγονός, δήλωση ή φήμη: dato, declaración o rumor",
                 "r": "Al leer una noticia, fijate qué te están contando. Un hecho: *επιβεβαίωσε ότι*, confirmó que. Lo que alguien dice: *δήλωσε ότι*, declaró que. Un rumor: *φέρεται να*, *λέγεται ότι*.",
                 "table": {"head": ["Qué es", "Marcas", "Ejemplo"], "rows": [
-                    ["dato", "ανακοίνωσε, επιβεβαίωσε, indicativo solo", "Η αστυνομία επιβεβαίωσε ότι δεν υπάρχουν τραυματίες."],
+                    ["dato", "ανακοίνωσε, επιβεβαίωσε, o la frase sola, como un hecho", "Η αστυνομία επιβεβαίωσε ότι δεν υπάρχουν τραυματίες."],
                     ["declaración", "δήλωσε, τόνισε, «…»", "«Δεν ήξερα τίποτα», δήλωσε ο δήμαρχος."],
                     ["rumor", "λέγεται, φέρεται να, φήμες, ανεπιβεβαίωτες πληροφορίες", "Κυκλοφορούν φήμες ότι το κανάλι θα κλείσει."],
                     ["rumor desmentido", "διέψευσε, η διάψευση", "Το κανάλι διέψευσε τις φήμες."],

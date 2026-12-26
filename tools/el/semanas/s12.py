@@ -176,7 +176,8 @@ WEEK = {
                     ["Μου αρέσει *το φθινόπωρο*.", "Me gusta el otoño."],
                 ],
                 "warn": "El verano y el otoño son de *το*, aunque para nosotros sean «el».",
-                "tip": "*Καλοκαίρι* tiene adentro *καλός*, bueno, y *καιρός*, el tiempo que hace: el buen tiempo. Y en Grecia cae en julio y agosto.",
+                "tip": ("*Καλοκαίρι* tiene adentro *καλός*, bueno, y *καιρός*, el tiempo que hace: el buen "
+    "tiempo. Y en Grecia el verano va de junio a agosto."),
                 "q": [
                     q("¿Cuál de estas estaciones es neutra?", "το καλοκαίρι", ["το καλοκαίρι", "ο χειμώνας", "η άνοιξη"],
                       why="Lleva *το*: es neutra; *ο* es masculino y *η*, femenino."),

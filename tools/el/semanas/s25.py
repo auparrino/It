@@ -155,7 +155,9 @@ WEEK = {
             },
             {
                 "h": "Ασχολούμαι: los verbos en -ούμαι",
-                "r": "El último grupo termina en *-ούμαι*: *ασχολ**ούμαι***, me ocupo; *ασχολ**είσαι***, te ocupás; *ασχολ**είται***, se ocupa. Son los finales de *μπορώ* con un *-μαι* pegado.",
+                "r": ("El último grupo termina en *-ούμαι*: *ασχολ**ούμαι***, me ocupo; *ασχολ**είσαι***, te "
+    "ocupás; *ασχολ**είται***, se ocupa. Con «vos» y «él» aparece el *-εί-* de *μπορείς*, y "
+    "detrás van *-σαι* y *-ται*."),
                 "p": ["Van así *μιμούμαι*, imitar, y *διηγούμαι*, contar una historia."],
                 "table": {"head": ["", "ασχολούμαι", "En castellano"], "rows": [
                     ["εγώ", "ασχολούμαι", "me dedico, me ocupo"],

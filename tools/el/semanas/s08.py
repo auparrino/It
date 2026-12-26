@@ -50,7 +50,9 @@ WEEK = {
                 ],
                 "warn": "No digas «μου πατέρας» ni «ο μου πατέρας»: el posesivo va atrás y el artículo no se saca. *Ο πατέρας μου*.",
                 "tip": "Dos ya las habías visto: en *Γεια σου* y *Γεια σας* están el *σου* y el *σας* de esta tabla.",
-                "more": ["Con un adjetivo, el posesivo sigue yendo después del sustantivo: *ο μεγάλος αδελφός μου*, mi hermano mayor."],
+                "more": [("Con un adjetivo, el posesivo puede ir después del sustantivo, *ο μεγάλος αδελφός μου*, "
+     "o después del adjetivo, *ο μεγάλος μου αδελφός*. Las dos quieren decir «mi hermano "
+     "mayor».")],
                 "q": [
                     q("¿Cómo se dice «mi madre»?", "η μητέρα μου", ["η μητέρα μου", "μου μητέρα", "η μου μητέρα"],
                       why="El posesivo va al final y la cosa conserva su artículo: *η μητέρα μου*."),
@@ -142,8 +144,10 @@ WEEK = {
             {
                 "h": "El plural de los masculinos",
                 "r": "Los que terminan en *-ος* hacen el plural en *-οι*: *ο φίλος*, *οι φίλ**οι***. Los que terminan en *-ας* o en *-ης*, en *-ες*: *ο πατέρας*, *οι πατέρ**ες***; *ο χάρτης*, *οι χάρτ**ες***.",
-                "p": ["*Οι* se lee «i», así que *οι φίλοι* suena «i fíli». La *-ς* del final se perdió: en griego no es señal de plural.",
-                 "Unos pocos se alargan una sílaba, sobre todo los de la familia: *ο παππούς*, *οι παππούδες*; *ο μπαμπάς*, *οι μπαμπάδες*."],
+                "p": [("*Οι* se lee «i», así que *οι φίλοι* suena «i fíli». En estas la *-ς* del final se va. "
+     "Ojo: en griego una *-ς* al final no te dice sola si es uno o son varios."),
+    ("Unos pocos se alargan una sílaba, sobre todo los de la familia: *ο παππούς*, *οι "
+     "παππούδες*; *ο μπαμπάς*, *οι μπαμπάδες*.")],
                 "table": {"head": ["Singular", "Plural", "En castellano"], "rows": [
                     ["ο αδελφός", "οι αδελφοί", "los hermanos"],
                     ["ο σκύλος", "οι σκύλοι", "los perros"],
@@ -158,14 +162,14 @@ WEEK = {
                     ["Οι σκύλ*οι* είναι στον δρόμο.", "Los perros están en la calle."],
                     ["Οι άντρ*ες* δουλεύουν στο λιμάνι.", "Los hombres trabajan en el puerto."],
                 ],
-                "warn": "En castellano la s es de varios. Acá es al revés: *φίλο**ς*** es uno solo.",
+                "warn": "En castellano la *s* es de varios. Con *φίλο**ς*** es al revés: es uno solo, y varios son *φίλοι*, sin *ς*.",
                 "q": [
                     q("¿Cuál es el plural de *ο σκύλος*?", "οι σκύλοι", ["οι σκύλοι", "οι σκύλες", "οι σκύλος"],
                       why="Los masculinos en *-ος* hacen el plural en *-οι*: *οι σκύλοι*."),
                     q("¿Cuál es el plural de *ο άντρας*?", "οι άντρες", ["οι άντρες", "οι άντρας", "ο άντρες"],
                       why="El artículo plural es *οι*, y los masculinos en *-ας* cambian a *-ες*: *οι άντρες*."),
                     q("¿Cómo se lee *οι αδελφοί*?", "«i adelfí»", ["«i adelfí»", "«oi adelfói»", "«i adelfós»"],
-                      why="*οι* es un solo sonido, «i», y el plural no lleva s: «i adelfí»."),
+                      why="*οι* es un solo sonido, «i», y este plural no lleva s: «i adelfí»."),
                 ],
             },
             {
@@ -190,11 +194,12 @@ WEEK = {
                 ],
                 "warn": "Un neutro plural termina en *-α* y al ojo parece un femenino singular del castellano: *τα βιβλία* son «los libros». Mirá el artículo: *τα* es siempre plural.",
                 "tip": "En los neutros en *-ι*, si el acento está en la última, pasa a la *ά* del final: *το παιδί → τα παιδιά*, *το κλειδί → τα κλειδιά*, *το νησί → τα νησιά*. Si no, se queda: *το σπίτι → τα σπίτια*.",
-                "more": [
-                    "En *-μα → -ματα* la palabra gana una sílaba y el acento baja una: *το όνομα → τα ονόματα*, *το μάθημα → τα μαθήματα*, *το πρόβλημα → τα προβλήματα*.",
-                    "*η γιαγιά → οι γιαγιάδες* y *η μαμά → οι μαμάδες* agregan una sílaba, como *οι παππούδες*.",
-                    "Unos pocos femeninos en *-η* hacen el plural en *-εις*: *η πόλη → οι πόλεις*. Se ven más adelante.",
-                ],
+                "more": [("En *-μα → -ματα* la palabra gana una sílaba. Si la fuerza estaba en la tercera sílaba "
+     "contando desde atrás, se corre una: *το όνομα → τα ονόματα*, *το μάθημα → τα μαθήματα*, "
+     "*το πρόβλημα → τα προβλήματα*. Si estaba en la anteúltima, no se mueve: *το κύμα → τα "
+     "κύματα*."),
+    "*η γιαγιά → οι γιαγιάδες* y *η μαμά → οι μαμάδες* agregan una sílaba, como *οι παππούδες*.",
+    "Unos pocos femeninos en *-η* hacen el plural en *-εις*: *η πόλη → οι πόλεις*. Se ven más adelante."],
                 "q": [
                     q("¿Cuál es el plural de *η αδελφή*?", "οι αδελφές", ["οι αδελφές", "οι αδελφοί", "οι αδελφή"],
                       why="Es femenina, en *-η*: el plural es *-ές*; *οι αδελφοί* son los hermanos."),

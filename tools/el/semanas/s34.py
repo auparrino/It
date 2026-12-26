@@ -63,7 +63,9 @@ WEEK = {
             },
             {
                 "h": "Του προβλήματος: el acento que se corre en -μα",
-                "r": "Los de *-μα* suman una sílaba, y la fuerza se corre para no quedar tan atrás: *το **πρό**βλημα*, *του προ**βλή**ματος*, *τα προ**βλή**ματα*. En griego la fuerza nunca cae más allá de la tercera desde el final.",
+                "r": ("Los de *-μα* suman una sílaba. La fuerza nunca puede caer más allá de la tercera desde "
+    "el final, así que a veces se corre: *το **πρό**βλημα*, *του προ**βλή**ματος*, *τα "
+    "προ**βλή**ματα*. En *το **θέ**μα*, *του **θέ**ματος* no hace falta moverla."),
                 "p": ["En «de los problemas» se corre otra vez: *των προβλη**μά**των*."],
                 "table": {"head": ["Caso", "το θέμα", "το πρόβλημα"], "rows": [
                     ["Nominativo singular", "το θέμα", "το πρόβλημα"],
@@ -291,7 +293,8 @@ WEEK = {
                "Lleva una pollera marrón."
               ]
              ],
-             "warn": "En plural suman *-δες*, como los abuelos: *οι τεμπέλη**δες***.",
+             "warn": ("En plural, *τεμπέλης* y *φαγάς* suman *-δες*, como los abuelos: *οι τεμπέλη**δες***, "
+    "*οι φαγά**δες***. Los colores no: *οι καφετ**ιοί***."),
              "q": [
               {
                "prompt": "«Mi hermana es una dormilona» es…",

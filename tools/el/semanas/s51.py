@@ -227,7 +227,10 @@ WEEK = {
                     ["*Αιτιολογώ* την άποψή μου με ένα *τεκμήριο*.", "Justifico mi punto de vista con una prueba."],
                     ["Η *έκθεση* είχε καλή *στίξη*, αλλά δύο λάθη *ορθογραφίας*.", "La redacción tenía buena puntuación, pero dos errores de ortografía."],
                 ],
-                "more": ["Hay pares que suenan casi igual: *θα απαντήσει* (va a contestar) y *η απάντηση* (la respuesta), *να λύσει* y *η λύση*. Detrás de *θα, να, έχει, πριν, όταν* o *αν* va el verbo, *-ει*; con un artículo o un adjetivo, el sustantivo, *-η*."],
+                "more": [("Hay pares que suenan casi igual: *θα απαντήσει* (va a contestar) y *η απάντηση* (la "
+     "respuesta), *να λύσει* y *η λύση*. Detrás de *θα* o de *να* va el verbo, *-ει*. Con un "
+     "artículo o un adjetivo va la cosa, *-η*. Con *έχει* mirá bien: *έχει λύσει* es "
+     "«resolvió», y *έχει λύση*, «tiene solución».")],
                 "q": [
                     q("«Él corrige» es…", "διορθώνει", ["διορθώνει", "διορθώνη", "διορθώνι"],
                       why="La terminación de «él» es siempre *-ει*."),

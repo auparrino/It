@@ -208,7 +208,9 @@ WEEK = {
             },
             {
                 "h": "Los cientos, el mil y los años",
-                "r": "Cien es *εκατό*, y con algo detrás, *εκατόν*: *εκατόν είκοσι*. Los demás terminan en *-κόσια*: *διακόσια*, *τριακόσια*. Mil es *χίλια*, y dos mil, *δύο χιλιάδες*.",
+                "r": ("Cien es *εκατό*, y delante de otro número, *εκατόν*: *εκατόν είκοσι*. Los demás "
+    "terminan en *-κόσια*: *διακόσια*, *τριακόσια*. Mil es *χίλια*, y dos mil, *δύο "
+    "χιλιάδες*."),
                 "p": ["Un año se dice entero, con *το*: ***το** χίλια εννιακόσια ογδόντα*, en 1980. Sin ninguna palabra para «en».",
                  "Del 200 al 1000 cambian con lo que contás: *διακόσι**ες** φορές*, *διακόσι**οι** άνθρωποι*."],
                 "table": {"head": ["Número", "Griego"], "rows": [

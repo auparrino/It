@@ -172,8 +172,9 @@ WEEK = {
             {
                 "h": "κάθε: todos los días",
                 "r": "«Todos los días» es *κάθε μέρα*, como decir «cada día». Igual *κάθε πρωί*, todas las mañanas, y *κάθε Σάββατο*, todos los sábados.",
-                "p": ["*Κάθε* no cambia nunca. Lo que sigue va en singular y sin artículo.",
-                 "Con los días hay dos sentidos: *τη Δευτέρα* es este lunes, y *κάθε Δευτέρα*, todos los lunes."],
+                "p": [("*Κάθε* no cambia nunca. Lo que sigue va en singular y sin artículo, salvo que cuentes "
+     "de a varios: *κάθε δύο μέρες*, cada dos días."),
+    "Con los días hay dos sentidos: *τη Δευτέρα* es este lunes, y *κάθε Δευτέρα*, todos los lunes."],
                 "ex": [
                     ["*Κάθε μέρα* σηκώνομαι στις επτά.", "Todos los días me levanto a las siete."],
                     ["*Κάθε βράδυ* διαβάζω λίγο.", "Todas las noches leo un poco."],
@@ -190,7 +191,9 @@ WEEK = {
             },
             {
                 "h": "ποτέ + δεν: nunca",
-                "r": "«Nunca» es *ποτέ*, y necesita siempre a *δεν*: ***δεν** πίνω **ποτέ** καφέ*, no tomo nunca café. Si lo ponés adelante, *δεν* se queda: ***ποτέ δεν** πίνω καφέ*.",
+                "r": ("«Nunca» es *ποτέ*, y en una frase con verbo necesita a *δεν*: ***δεν** πίνω **ποτέ** "
+    "καφέ*, no tomo nunca café. Si lo ponés adelante, *δεν* se queda: ***ποτέ δεν** πίνω "
+    "καφέ*."),
                 "p": ["Solo, como respuesta, va sin *δεν*: *ποτέ!*, ¡nunca!"],
                 "ex": [
                     ["*Δεν* τρώω *ποτέ* κρέας.", "No como nunca carne."],
@@ -216,7 +219,7 @@ WEEK = {
                     ["Κάνω μπάνιο *πριν από το πρωινό*.", "Me baño antes del desayuno."],
                     ["Σηκώνομαι *πριν από τις επτά*.", "Me levanto antes de las siete."],
                 ],
-                "tip": "También vas a oír *μετά από τη δουλειά*, con *από*: las dos formas valen.",
+                "tip": "También vas a oír *πριν το πρωινό*, sin *από*, y *μετά από τη δουλειά*, con *από*: todas valen.",
                 "more": ["Para «antes de comer» o «después de comer», con un verbo, hace falta algo que todavía no viste. Por ahora usá sustantivos: *πριν από το πρωινό*, *μετά το μάθημα*."],
                 "q": [
                     q("¿Cómo se dice «después del trabajo»?", "μετά τη δουλειά", ["μετά τη δουλειά", "μετά η δουλειά", "μετά στη δουλειά"],

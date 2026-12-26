@@ -934,7 +934,6 @@
       on("trdeliver", screen === "tramo-brv" ? deliverBrv : deliverAsc);
       on("trwrite", function () { open("scr", cur.week, cur.from); });
       on("trredo", function () { open(cur.kind, cur.week, cur.from); root.scrollTo(0, 0); });
-      if (root.Mediacion) root.Mediacion.wire();
       document.querySelectorAll("[data-trrate]").forEach(function (b) {
         b.onclick = function () { cur.rate = +b.dataset.trrate; stop(); H.render(); };
       });

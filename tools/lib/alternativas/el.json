@@ -430,7 +430,8 @@
    "Επιτέλους τη θυμήθηκα την απάντηση."
   ],
   "el19-047": [
-   "Χθες πέτυχα τον Νίκο στην ουρά."
+   "Χθες πέτυχα τον Νίκο στην ουρά.",
+   "Χθες συναντήθηκα με τον Νίκο στην ουρά."
   ],
   "el20-016": [
    "Κάθε μέρα πηγαίναμε σχολείο με τα πόδια.",
@@ -756,7 +757,8 @@
    "Άφησέ"
   ],
   "el24-055": [
-   "Τα θέλω και τα δύο"
+   "Τα θέλω και τα δύο",
+   "Θέλω και τα δύο βιβλία."
   ],
   "el28-101": [
    "Συμφωνήσαμε να πάμε στον κινηματογράφο."
@@ -821,6 +823,213 @@
   ],
   "el51-049": [
    "Γράφω το πρόχειρο της έκθεσής μου."
+  ],
+  "el02-107": [
+   "Λέγεται Σοφία."
+  ],
+  "el03-104": [
+   "Είναι ωραίο το σπίτι."
+  ],
+  "el03-105": [
+   "Είναι μικρό το νησί."
+  ],
+  "el04-058": [
+   "Εγώ διαβάζω ένα βιβλίο."
+  ],
+  "el05-067": [
+   "Είναι καλός ο χυμός."
+  ],
+  "el05-093": [
+   "Τι τρως εσύ;"
+  ],
+  "el05-108": [
+   "Η Ελένη γνωρίζει τον Γιάννη."
+  ],
+  "el06-091": [
+   "Είναι μακριά το λιμάνι."
+  ],
+  "el06-099": [
+   "Η τράπεζα είναι δίπλα από το ξενοδοχείο."
+  ],
+  "el07-108": [
+   "Σήμερα έχω μάθημα το απόγευμα."
+  ],
+  "el08-016": [
+   "Είναι μεγάλη η οικογένειά μας."
+  ],
+  "el08-066": [
+   "Ο σκύλος σου πού είναι;"
+  ],
+  "el08-100": [
+   "Είναι ψηλές οι κόρες μου."
+  ],
+  "el08-101": [
+   "Είναι μικρά τα σπίτια."
+  ],
+  "el09-077": [
+   "Το κρασί μου αρέσει."
+  ],
+  "el09-078": [
+   "Οι ελιές μου αρέσουν."
+  ],
+  "el09-084": [
+   "Το ψάρι σου αρέσει;"
+  ],
+  "el09-085": [
+   "Τα φρούτα της αρέσουν."
+  ],
+  "el10-076": [
+   "Ο Νίκος θα έρθει αύριο."
+  ],
+  "el10-088": [
+   "Έρχεται συχνά η Μαρία."
+  ],
+  "el12-083": [
+   "Δεν θα έχω καιρό."
+  ],
+  "el13-104": [
+   "Δεν είχα καιρό."
+  ],
+  "el19-054": [
+   "συμβεί"
+  ],
+  "el22-054": [
+   "έπαψε"
+  ],
+  "el22-055": [
+   "Άφησα τα κλειδιά σπίτι."
+  ],
+  "el22-089": [
+   "Όταν φτάσω στο σπίτι, θα σε πάρω τηλέφωνο."
+  ],
+  "el23-101": [
+   "Αυτή η καρέκλα είναι πιο βολική.",
+   "Αυτή η καρέκλα είναι πιο αναπαυτική."
+  ],
+  "el23-108": [
+   "Είναι πολύς κόσμος στην παραλία."
+  ],
+  "el23-109": [
+   "Κολυμπάει σαν ένα ψάρι."
+  ],
+  "el24-063": [
+   "Η ταινία που είδα χθες ήταν πολύ ωραία."
+  ],
+  "el24-078": [
+   "πως θα"
+  ],
+  "el26-078": [
+   "Ήρθαμε αργά."
+  ],
+  "el28-110": [
+   "ταιριάζει"
+  ],
+  "el29-076": [
+   "κλέφτηκε"
+  ],
+  "el29-100": [
+   "Κλέφτηκε"
+  ],
+  "el33-011": [
+   "επόμενη"
+  ],
+  "el41-050": [
+   "Αμφιβάλλω ότι θα έρθει ο Νίκος."
+  ],
+  "el41-101": [
+   "Αμφιβάλλω να έρθει."
+  ],
+  "el34-107": [
+   "Η βαλίτσα είναι ελαφρά."
+  ],
+  "el35-010": [
+   "ωστόσο"
+  ],
+  "el35-069": [
+   "ωστόσο"
+  ],
+  "el35-070": [
+   "Εγώ ωστόσο δεν το ήξερα."
+  ],
+  "el35-043": [
+   "το καλύτερο"
+  ],
+  "el44-032": [
+   "Παρακαλούνται οι ενδιαφερόμενοι να υποβάλλουν τα δικαιολογητικά."
+  ],
+  "el44-050": [
+   "Κάθε πολίτης δικαιούται να υποβάλλει αίτηση στις υπηρεσίες."
+  ],
+  "el45-011": [
+   "με το τουλούμι"
+  ],
+  "el52-033": [
+   "Αμφιβάλλω ότι θα περάσει το διαγώνισμα."
+  ],
+  "el-ex-081": [
+   "Μόλις",
+   "Όταν"
+  ],
+  "el-ex-007": [
+   "παρά"
+  ],
+  "el-ex-042": [
+   "μόνο"
+  ],
+  "el-ex-022": [
+   "αδύνατον"
+  ],
+  "el52-036": [
+   "λέγαν"
+  ],
+  "el52-083": [
+   "λέγαν"
+  ],
+  "el48-064": [
+   "λέγαν"
+  ],
+  "el48-023": [
+   "λέγαν"
+  ],
+  "el48-080": [
+   "απάγγειλε"
+  ],
+  "el47-084": [
+   "έχουν κοιμηθεί"
+  ],
+  "el47-085": [
+   "έχει ξεχάσει"
+  ],
+  "el47-109": [
+   "έχω ξεχάσει"
+  ],
+  "el52-072": [
+   "έχει κοιμηθεί"
+  ],
+  "el52-103": [
+   "έχει δει"
+  ],
+  "el50-074": [
+   "γεγονός"
+  ],
+  "el50-029": [
+   "Στην Αργεντινή οι τράπεζες έκλεισαν, γεγονός που φόβισε τον κόσμο."
+  ],
+  "el50-009": [
+   "ολίγοις"
+  ],
+  "el51-005": [
+   "συντομία"
+  ],
+  "el51-008": [
+   "αναμφισβήτητα",
+   "σίγουρα"
+  ],
+  "el52-019": [
+   "Γι' αυτό"
+  ],
+  "el51-062": [
+   "Λόγου χάρη"
   ]
  },
  "quitar": {
@@ -1004,6 +1213,335 @@
   },
   "el51-088": {
    "note": "Es una cosa y va con *η*: ese sonido «i» del final se escribe *-η*."
+  },
+  "el02-017": {
+   "note": "*αυτός* «aftós»: *αυ* delante de *τ* suena «af»."
+  },
+  "el02-034": {
+   "prompt": "Encontrá el error en el verbo: tocalo y corregilo. El pronombre está bien."
+  },
+  "el02-092": {
+   "prompt": "Encontrá el error en el verbo: tocalo y corregilo. El pronombre está bien."
+  },
+  "el04-076": {
+   "prompt": "Encontrá el error en el verbo: tocalo y corregilo. El pronombre está bien."
+  },
+  "el04-077": {
+   "prompt": "Encontrá el error en el verbo: tocalo y corregilo. El pronombre está bien."
+  },
+  "el06-035": {
+   "prompt": "Encontrá el error en el verbo: tocalo y corregilo. El pronombre está bien."
+  },
+  "el07-110": {
+   "prompt": "Encontrá el error en el verbo: tocalo y corregilo. El pronombre está bien."
+  },
+  "el04-047": {
+   "note": "*ελληνικά* «eliniká»: con minúscula. Detrás de *μαθαίνω* suele ir sin artículo."
+  },
+  "el06-033": {
+   "note": "*μακριά* no cambia: dice dónde está, no cómo es."
+  },
+  "el07-063": {
+   "note": "De 20 a 90, es la única decena que no termina en *-ντα*."
+  },
+  "el14-006": {
+   "note": "*η τσάντα*: la cartera, el bolso. *η τσέπη* es el bolsillo. Las tres empiezan con τσ, que suena «ts», como en «tsunami»."
+  },
+  "el17-010": {
+   "note": "Para varios va *-τε*. El acento se corre una sílaba hacia el final: *διάβασε*, pero *διαβάστε*."
+  },
+  "el19-052": {
+   "stem": "Η κόρη μου θέλει να ___ γιατρός. (llegar a ser)"
+  },
+  "el19-009": {
+   "note": "*θυμάμαι* → *θυμήθηκα*. Y aquello de lo que te acordás va directo, sin «de»: *το όνομά του*."
+  },
+  "el10-075": {
+   "note": "*Χρειάζομαι* termina en *-ομαι*, como *σηκώνομαι*, aunque en castellano «necesito» no lleve «me»."
+  },
+  "el11-070": {
+   "note": "*Κλείνω* es «cierro». La *ν* pasa a *σ*: *κλείσω*."
+  },
+  "el17-055": {
+   "note": "«Traer» es *φέρνω*. Para pedirlo, *φέρε*."
+  },
+  "el17-111": {
+   "note": "«Traer» es *φέρνω*. Para pedirlo, *φέρε*."
+  },
+  "el21-055": {
+   "note": "«La primera vez» es *την πρώτη φορά*: «vez» se dice *φορά*."
+  },
+  "el15-076": {
+   "note": "En el «de» de varios, todos terminan en *-ων*."
+  },
+  "el15-077": {
+   "note": "En el «de» de varios, todos terminan en *-ων*."
+  },
+  "el09-089": {
+   "note": "*Το μήλο* es neutro: *-ο*."
+  },
+  "el09-098": {
+   "note": "*Το ψάρι* es neutro: *ακριβό*."
+  },
+  "el14-057": {
+   "note": "*Το κινητό* es neutro: *το*."
+  },
+  "el14-059": {
+   "note": "*Το βιβλίο* es neutro: *το*, aunque en castellano sea «el»."
+  },
+  "el14-066": {
+   "note": "*Οι γείτονες* es masculino y son varios: *τους*."
+  },
+  "el14-070": {
+   "note": "*Τα κλειδιά* es neutro: *τα*, aunque en castellano sean «las»."
+  },
+  "el16-088": {
+   "note": "*Ο αριθμός* es masculino: *τον*."
+  },
+  "el16-093": {
+   "note": "*Ο καφές* es masculino: *δικός*."
+  },
+  "el16-109": {
+   "note": "*Τα κλειδιά* es neutro y plural: *τα*."
+  },
+  "el16-110": {
+   "note": "*Τα κλειδιά*, neutro y plural: *δικά*."
+  },
+  "el17-029": {
+   "note": "*πάρε* + *το* → *πάρ' το*. El pronombre es neutro porque *το κλειδί* es neutro, aunque «la llave» sea femenina."
+  },
+  "el18-085": {
+   "note": "*Οι αδελφοί* es masculino: *τρεις*."
+  },
+  "el18-086": {
+   "note": "*Τα βιβλία* es neutro: *τέσσερα*."
+  },
+  "el18-087": {
+   "note": "*Τα χάπια* es neutro: *τρία*."
+  },
+  "el18-096": {
+   "note": "*Το παιδί* es neutro: *τρίτο*."
+  },
+  "el18-100": {
+   "note": "*Το βιβλίο* es neutro: *ποιο*."
+  },
+  "el18-101": {
+   "note": "*Τα παιδιά* es neutro y plural: *πόσα*."
+  },
+  "el18-103": {
+   "note": "*Ο γιατρός* es masculino: *ποιος*."
+  },
+  "el21-101": {
+   "note": "*Οι φίλοι* es masculino: *όλοι*."
+  },
+  "el21-102": {
+   "note": "*Το βιβλίο* es neutro: *άλλο*."
+  },
+  "el21-103": {
+   "note": "*Το ψωμί* es neutro: *όλο*."
+  },
+  "el23-058": {
+   "note": "*Ο καφές* es masculino: *ακριβός*."
+  },
+  "el23-061": {
+   "note": "*Το λεωφορείο* es neutro: *φτηνότερο*."
+  },
+  "el23-067": {
+   "note": "*Το κρασί* es neutro: *καλύτερο*."
+  },
+  "el23-085": {
+   "note": "*Τα αυτοκίνητα* son neutros: *πολλά*."
+  },
+  "el23-086": {
+   "note": "*Ο κόσμος* es masculino, y acá *κόσμο*: *πολύ*."
+  },
+  "el23-097": {
+   "note": "*Οι ταινίες* son femeninas y están en plural: *τέτοιες*."
+  },
+  "el23-098": {
+   "note": "*Τόσο ακριβό όσο*, y *το ξενοδοχείο* es neutro."
+  },
+  "el23-102": {
+   "note": "*Εύκολος* pasa a *ευκολότερος*, y *μάθημα* es neutro."
+  },
+  "el24-100": {
+   "note": "*Τα βιβλία* son neutros: *και τα δύο*."
+  },
+  "el24-109": {
+   "note": "*Τα ποτήρια* son neutros: *και τα δύο*."
+  },
+  "el26-053": {
+   "note": "*Το ημερολόγιο* es neutro: *το*."
+  },
+  "el26-096": {
+   "note": "*Πιο γρήγορο από*, y *το πλοίο* es neutro."
+  },
+  "el30-059": {
+   "note": "*Οι γονείς* es masculino y plural: *-μένοι*."
+  },
+  "el30-060": {
+   "note": "*Τα παράθυρα* son neutros y están en plural: *-μένα*."
+  },
+  "el30-062": {
+   "note": "*Ο σωλήνας* es masculino: *-μένος*."
+  },
+  "el30-064": {
+   "note": "*Το λεωφορείο* es neutro: *χαλασμένο*."
+  },
+  "el30-082": {
+   "note": "*Το ψυγείο* es neutro: *άδειο*."
+  },
+  "el30-083": {
+   "note": "*Το εστιατόριο* es neutro: *κλειστό*."
+  },
+  "el23-093": {
+   "note": "«Como un chico»: se parece, pero no lo es. Va *σαν παιδί*."
+  },
+  "el29-035": {
+   "note": "*συνεχιστεί*: ει al final, como *σταλεί* y *χτιστεί*, las otras formas de «él» o «ella» que van con *θα*. Y *ανασκαφή* con φ."
+  },
+  "el32-042": {
+   "stem": "Σας ___ το εισιτήριο. (adjuntar, yo, presente)"
+  },
+  "el33-082": {
+   "note": "*Ισχυρίζεται* es «sostiene». Lo que sigue va con *ότι* o con *πως*."
+  },
+  "el41-050": {
+   "stem": "Αμφιβάλλω που θα έρθει ο Νίκος.",
+   "answer": "Αμφιβάλλω αν θα έρθει ο Νίκος.",
+   "note": "«Dudo que» no se dice con *που*. Con *αμφιβάλλω* va *αν* (o *ότι*): *Αμφιβάλλω αν θα έρθει ο Νίκος*.",
+   "bad": "που",
+   "good": "αν"
+  },
+  "el41-043": {
+   "note": "«Dudo» es *αμφιβάλλω*, con doble λ. Acá se duda de si dice la verdad, y por eso sigue *αν*."
+  },
+  "el41-009": {
+   "note": "Para «sino», acá el griego usa *αλλά*, la misma de «pero». El «también» lo pone el *και* que sigue."
+  },
+  "el34-010": {
+   "note": "*το μάθημα → του μαθήματος*: se agrega *-τος* (*-μα* pasa a *-ματος*) y el acento se corre una sílaba, a *-θή-*."
+  },
+  "el34-012": {
+   "note": "Las femeninas como *η παράδοση*, *η λύση* o *η λέξη* hacen el genitivo plural en *-εων*, con el acento en la antepenúltima: *πα-ρα-δό-σε-ων*."
+  },
+  "el34-033": {
+   "note": "El plural de *ο συγγραφέας* es *οι συγγραφείς*, terminado en *-είς*."
+  },
+  "el35-031": {
+   "note": "La condición formal: *με την προϋπόθεση ότι* + el verbo entero. Acá es *θα πληρώνεις*, porque se paga todos los meses."
+  },
+  "el36-107": {
+   "note": "*Ξοδεύω* pasa a *ξοδέψαμε*. En «nosotros» no se agrega ninguna *ε-* adelante."
+  },
+  "el37-034": {
+   "note": "*Εμένα* y *εσένα* empiezan con ε, no con αι. *θάλασσα* lleva doble σ."
+  },
+  "el37-094": {
+   "note": "Literalmente «cuidá a tu propia persona»: *τον εαυτό σου*."
+  },
+  "el39-004": {
+   "note": "Repaso de la semana 27: «todavía no la hice» va acá en perfecto: *έχω* + la forma de *θα φτιάξει*. Y fijate: «hacer la valija» es *φτιάχνω τη βαλίτσα*."
+  },
+  "el39-013": {
+   "note": "Repaso de las semanas 27 y 29: «todavía no se anunció» va acá en perfecto pasivo: *έχει* + la forma de *θα ανακοινωθεί*, o sea *έχει ανακοινωθεί*."
+  },
+  "el39-050": {
+   "note": "Repaso de la semana 35: en *παρόλο που*, *παρόλο* se escribe junto. *υπήρχε* lleva υ y η. *απεργία* termina en -ία."
+  },
+  "el39-100": {
+   "note": "*Είχε φύγει*: el barco se fue antes de que llegáramos."
+  },
+  "el40-014": {
+   "note": "*στο μεταξύ* es la forma de todos los días y la culta es *εν τω μεταξύ*. *τω* es una forma antigua de «el» que hoy no se usa sola. El resto de la frase no cambia."
+  },
+  "el40-015": {
+   "note": "La expresión está congelada: *εν τω μεταξύ*, con *τω*, una forma antigua que hoy no se usa sola. *εν το μεταξύ* mezcla lo viejo con lo nuevo. La forma de hoy sería *στο μεταξύ*."
+  },
+  "el40-045": {
+   "note": "*εργάζομαι → ο εργαζόμενος, οι εργαζόμενοι*: los que trabajan."
+  },
+  "el43-084": {
+   "note": "*Οι μισοί εργαζόμενοι*: *μισός* es «medio», y en plural quiere decir «la mitad de»."
+  },
+  "el44-010": {
+   "note": "Una sola vez, antes del viernes: *να υποβάλω*, con una sola λ. Con doble λ (*να υποβάλλω*) sería presentarla seguido."
+  },
+  "el44-032": {
+   "note": "*παρακαλούνται* con ου y αι. *ενδιαφερόμενοι* termina en οι. *να υποβάλουν*, con una λ, es presentarlos una vez."
+  },
+  "el44-050": {
+   "note": "*δικαιούται* con ου y αι. *υποβάλει*, con una λ, es presentarla una vez, y con λλ suena igual y es cada vez. *υπηρεσίες* lleva η, ε y termina en -ίες."
+  },
+  "el44-039": {
+   "note": "*δικαιούμαι* es «tengo derecho»: *δικαιούσαι*, *δικαιούται* y, para ellos, *δικαιούνται*. Es el «tienen derecho a» de la ley."
+  },
+  "el52-033": {
+   "stem": "Αμφιβάλλω γιατί θα περάσει το διαγώνισμα.",
+   "note": "Repaso de la semana 41: «dudo que» es *αμφιβάλλω αν*, como una pregunta. También se oye *αμφιβάλλω ότι*. *γιατί* quiere decir «porque» y acá no va.",
+   "bad": "γιατί",
+   "good": "αν"
+  },
+  "el-ex-081": {
+   "stem": "Σκούπισε και μετά βγήκε. → ___ σκούπισε, βγήκε.",
+   "note": "«Después de barrer»: *αφού* + el pasado, *αφού σκούπισε*. *Πριν* daría vuelta el orden."
+  },
+  "el-ex-001": {
+   "note": "«Se plantó un jardín»: pasó una vez y no se dice quién. *φυτεύω* hace *φυτεύτηκε*."
+  },
+  "el-ex-007": {
+   "note": "Acá «pero» y «sino» se dicen igual: *αλλά*. Después de un «no», también se puede decir *παρά*."
+  },
+  "el52-011": {
+   "note": "Repaso de la semana 43: de dónde a dónde, *από … σε …*. Cuánto cambió se dice con *κατά*: *μειώθηκε κατά 6 μονάδες* (6 puntos)."
+  },
+  "el52-036": {
+   "prompt": "Escribí la otra forma, la que empieza con ε-."
+  },
+  "el52-083": {
+   "prompt": "Escribí la otra forma, la que empieza con ε-."
+  },
+  "el48-064": {
+   "prompt": "Escribí la otra forma, la que empieza con ε-."
+  },
+  "el48-023": {
+   "note": "*λέγανε* = *έλεγαν*. En la forma que termina en -αν se suele poner *ε-* adelante. Hablando también se oye *λέγαν*."
+  },
+  "el48-071": {
+   "note": "Hoy *ο ποιητής* solo pierde la *ς*: *του ποιητή*."
+  },
+  "el47-066": {
+   "note": "*Βιβλίο* es una palabra neutra: *οποιοδήποτε*."
+  },
+  "el48-103": {
+   "note": "*Μυθιστόρημα* es una palabra neutra: *ενδιαφέρον*."
+  },
+  "el49-075": {
+   "note": "*Με* va delante del verbo. El verbo va en plural porque les hablás a varios: *ακούτε*."
+  },
+  "el51-090": {
+   "note": "Con «él», *γράφω* termina en *-ει*: *θα γράψει*."
+  },
+  "el51-092": {
+   "note": "Con «ella», *γράφω* termina en *-ει*: *γράφει*."
+  },
+  "el51-110": {
+   "note": "Con «vos», *γράφω* termina en *-εις*: *γράφεις*."
+  },
+  "el51-093": {
+   "note": "*Η έκθεση* termina en *-η*, como todos los nombres que terminan en *-ση*."
+  },
+  "el51-104": {
+   "note": "*Διόρθωση* termina en *-η*, como todos los nombres que terminan en *-ση*."
+  },
+  "el51-096": {
+   "note": "Muchos nombres de lugares terminan en *-είο*, con *ει*: *σχολείο*, *γραφείο*."
+  },
+  "el51-101": {
+   "note": "*Υπουργείο* termina en *-είο*, con *ει*, como *σχολείο* y *γραφείο*."
+  },
+  "el51-045": {
+   "note": "El nombre termina en *-η*: *η διόρθωση*. El verbo termina en *-ει*: *διορθώνει*. Las dos terminaciones suenan «i»."
   }
  },
  "sacar": {
@@ -1249,6 +1787,15 @@
   ],
   "el14-055": [
    "τη"
+  ],
+  "el07-089": [
+   "Τη"
+  ],
+  "el18-106": [
+   "Δε μπορώ."
+  ],
+  "el18-070": [
+   "Τη"
   ]
  },
  "porque": {

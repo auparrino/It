@@ -1,10 +1,8 @@
-/* La mediación (docs/js/mediacion.js) en el navegador, en los idiomas con
-   Radio, a 390×844:
-   - después de entregar el episodio de la semana 6 aparece «Tu amiga no
-     entendió», plegado; se abre, una respuesta sin datos no pasa, la
-     versión modelo pasa, queda en state.mediacion y suma xp;
-   - el resultado de una lectura de las que traen la tarea (la primera de MEDIACION_DATA) también
-     lo trae, y el de una lectura sin tarea no;
+/* La mediación (docs/js/mediacion.js) en el navegador, a 390×844:
+   - después de escuchar la Radio no se pide ningún resumen;
+   - el resultado de una lectura de las que traen la tarea (la primera de MEDIACION_DATA) trae «Tu
+     amiga no entendió», plegado; se abre, una respuesta sin datos no pasa, la versión modelo pasa,
+     queda en state.mediacion y suma xp; el de una lectura sin tarea no lo trae;
    - sin errores de la página y sin desborde horizontal.
      NODE_PATH=/opt/node-tools/node_modules node tools/lib/smoke_mediacion.js
      LANGS=it,pt,de,el   SHOTS=dir (capturas)   DARK=1 (modo oscuro) */
@@ -44,46 +42,11 @@ function chromiumPath() {
     // fast: the guard against double taps does not swallow the test's clicks
     await page.evaluate(() => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, 14); delete s.radio; delete s.mediacion; window.__test.fast = true; });
 
-    // the Radio, week 6: deliver, and the block appears
+    // the Radio, week 6: after listening no summary is asked
     await page.evaluate(() => window.Tramo.open("rad", 6, "leggi"));
     await page.waitForSelector("#trdeliver", { timeout: 5000 });
-    if (await page.$("#med")) fail("la mediación aparece antes de entregar");
-    const ep = await page.evaluate(() => window.Radio.episode(6));
-    await page.evaluate((e) => {
-      e.questions.forEach((q, i) => {
-        const r = Array.from(document.querySelectorAll('input[name="tq' + i + '"]')).find((x) => x.value === q[2]);
-        if (r) r.checked = true;
-      });
-    }, ep);
-    await page.click("#trdeliver");
-    await page.waitForSelector("#med", { timeout: 4000 }).catch(() => fail("después de entregar no aparece la mediación"));
-    if (!(await page.$("#med"))) { await ctx.close(); continue; }
-    if (await page.$eval("#med", (d) => d.open)) fail("la mediación no empieza plegada");
-    await page.click("#med summary");
-    await page.waitForTimeout(200);
-    if ((await page.getAttribute("#medtext", "lang")) !== "es") fail("la caja no es lang=es");
-    if (await page.getAttribute("#medtext", "data-kb")) fail("la caja lleva el teclado de la app");
-    await page.fill("#medtext", "No sé, no entendí nada de lo que dijeron.");
-    await page.click("#medcheck");
-    await page.waitForTimeout(200);
-    const out1 = await page.textContent("#medout");
-    if (!/Le faltan datos/.test(out1)) fail("sin datos no dice que faltan: " + out1.slice(0, 120));
-    const xp0 = await page.evaluate(() => window.__test.state().xp);
-    const model = await page.evaluate(() => window.Mediacion.task("radio:6").modelo);
-    await page.fill("#medtext", model);
-    if (!/palabras/.test(await page.textContent("#medcount"))) fail("el contador no cuenta");
-    await page.click("#medcheck");
-    await page.waitForTimeout(250);
-    const out2 = await page.textContent("#medout");
-    if (!/Se entiende/.test(out2)) fail("el modelo no pasa: " + out2.slice(0, 160));
-    const rec = await page.evaluate(() => (window.__test.state().mediacion || {})["radio:6"]);
-    if (!rec || !rec.ok) fail("no quedó en state.mediacion: " + JSON.stringify(rec));
-    const xp1 = await page.evaluate(() => window.__test.state().xp);
-    if (!(xp1 > xp0)) fail("no sumó xp (" + xp0 + " → " + xp1 + ")");
-    if (await overflow(page)) fail("la pantalla de la radio desborda a lo ancho");
-    note(code + " · radio 6: «" + (await page.textContent("#med summary")).trim().replace(/\s+/g, " ") + "»");
-    await page.$eval("#medout", (e) => e.scrollIntoView());
-    await snap(page, code + "-mediacion-radio");
+    await page.click("#trdeliver"); await page.waitForTimeout(300);
+    if (await page.$("#med")) fail("después de escuchar pide un resumen");
 
     // a reading with the task, and one without
     const lec = await page.evaluate(() => { const id = window.MEDIACION_DATA.letture.ep4 ? "ep4" : Object.keys(window.MEDIACION_DATA.letture)[0], w = window.Letture.byId(id).week, s = window.__test.state(); s.unlocked = Math.max(s.unlocked, w); return [id, w]; });
@@ -96,11 +59,24 @@ function chromiumPath() {
     else {
       if (!(await page.$("#med"))) fail("el resultado de la lectura " + lec[0] + " no trae la mediación");
       else {
-        await page.click("#med summary");
+        if (await page.$eval("#med", (d) => d.open)) fail("la mediación no empieza plegada");
+        await page.click("#med summary"); await page.waitForTimeout(200);
+        if ((await page.getAttribute("#medtext", "lang")) !== "es") fail("la caja no es lang=es");
+        if (await page.getAttribute("#medtext", "data-kb")) fail("la caja lleva el teclado de la app");
+        await page.fill("#medtext", "No sé, no entendí nada de lo que dijeron.");
+        await page.click("#medcheck"); await page.waitForTimeout(200);
+        const out1 = await page.textContent("#medout");
+        if (!/Le faltan datos/.test(out1)) fail("sin datos no dice que faltan: " + out1.slice(0, 120));
+        const xp0 = await page.evaluate(() => window.__test.state().xp);
         await page.fill("#medtext", await page.evaluate((id) => window.Mediacion.task("lettura:" + id).modelo, lec[0]));
+        if (!/palabras/.test(await page.textContent("#medcount"))) fail("el contador no cuenta");
         await page.click("#medcheck");
         await page.waitForTimeout(200);
         if (!/Se entiende/.test(await page.textContent("#medout"))) fail("el modelo de la lectura no pasa");
+        const rec = await page.evaluate((id) => (window.__test.state().mediacion || {})["lettura:" + id], lec[0]);
+        if (!rec || !rec.ok) fail("no quedó en state.mediacion: " + JSON.stringify(rec));
+        const xp1 = await page.evaluate(() => window.__test.state().xp);
+        if (!(xp1 > xp0)) fail("no sumó xp (" + xp0 + " → " + xp1 + ")");
         if (await overflow(page)) fail("el resultado de la lectura desborda a lo ancho");
         await snap(page, code + "-mediacion-lectura");
         note(code + " · lectura " + lec[0] + ": la mediación está y corrige");

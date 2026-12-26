@@ -113,7 +113,8 @@ WEEK = {
             },
             {
                 "h": "Αφενός… αφετέρου: «por un lado… por el otro»",
-                "r": "«Por un lado, por el otro»: ***αφενός** είναι φτηνό, **αφετέρου** είναι κοντά στο κέντρο*. En griego suma dos razones para el mismo lado.",
+                "r": ("«Por un lado, por el otro»: ***αφενός** είναι φτηνό, **αφετέρου** είναι κοντά στο "
+    "κέντρο*. Se usa sobre todo para juntar dos razones para el mismo lado."),
                 "p": ["Si una va en contra de la otra, agregá *όμως*: ***αφετέρου όμως** είναι μακριά*."],
                 "table": {"head": ["Para qué", "Griego", "Ejemplo"], "rows": [
                     ["dos razones que se suman", "αφενός… αφετέρου", "Το μέτρο αφενός είναι φτηνό, αφετέρου είναι γρήγορο."],
@@ -233,7 +234,8 @@ WEEK = {
                     ["*Χωρίς αμφιβολία*, αυτό είναι το καλύτερο επιχείρημα.", "Sin duda, ese es el mejor argumento."],
                     ["*Προφανώς* δεν διάβασες το μήνυμά μου.", "Evidentemente no leíste mi mensaje."],
                 ],
-                "warn": "Nuestro «que venga» tienta con *να*. Acá va *αν*, como una pregunta.",
+                "warn": ("Nuestro «que venga» tienta con *να*. Acá lo más común es *αν*, como en una pregunta. "
+    "También se oye *αμφιβάλλω **ότι** θα έρθει*."),
                 "q": [
                     q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
                       why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. En castellano va un subjuntivo."),
@@ -291,7 +293,7 @@ WEEK = {
                "El hecho de que no contestó dice mucho."
               ]
              ],
-             "warn": "«Vivir» no existe sin persona. Va con el final de «vos», que ahí quiere decir cualquiera: *ζ**εις***.",
+             "warn": "«Vivir» no existe sin persona. Cuando hablás de cualquiera, suele ir con el final de «vos»: *ζ**εις***.",
              "q": [
               {
                "prompt": "«Encontrar casa es difícil» es…",

@@ -152,7 +152,8 @@ WEEK = {
                     ["*Σιγά μην* έρθει στην ώρα του!", "¡Ni ahí que llega a horario!"],
                     ["*Σιγά μην* το ήξερε!", "¡Qué lo iba a saber!"],
                 ],
-                "warn": "*Σιγά*, solo, es «despacio». Con *μην* no tiene nada que ver. Y va sin *να*.",
+                "warn": ("*Σιγά* sin *μην* es «despacio», o un «¡qué tanto!» que le quita importancia. *Σιγά μην* "
+    "es un «no» con ironía, y va sin *να*."),
                 "q": [
                     q("«¡Ni ahí que viene!» es…", "Σιγά μην έρθει!", ["Σιγά μην έρθει!", "Σιγά μην να έρθει!", "Άντε μην έρθει!"],
                       why="*Σιγά μην* va directo con el verbo, sin *να*: *έρθει*."),

@@ -198,10 +198,9 @@ function modulos(c, code) {
   var eg = mod("estrategia_data.js").ESTRATEGIA_DATA.GROUPS;
   Object.keys(eg).forEach(function (g) { c.add("estrategia", idx(eg[g], function (x) { return g + "." + x.id; })); });
   c.add("radio", byWeek(mod("radio_data.js").RADIO_DATA.EPISODI));
-  // la mediación (mediacion_data.js): una tarea por episodio de la radio y por lectura
+  // la mediación (mediacion_data.js): una tarea por lectura que la trae
   var md = mod("mediacion_data.js").MEDIACION_DATA;
-  c.add("mediacion", entries(md.radio, function (k) { return "radio-w" + pad(+k); })
-    .concat(entries(md.letture, function (k) { return "lectura-" + k; })));
+  c.add("mediacion", entries(md.letture, function (k) { return "lectura-" + k; }));
 
   var t = mod("tramo_data.js").TRAMO_DATA;
   c.add("tramo", byWeek(t.SETTIMANE));

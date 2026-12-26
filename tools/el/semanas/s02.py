@@ -81,10 +81,10 @@ WEEK = {
                 "p": ["No hace falta una lista, porque la boca elige sola. Apoyá los dedos en la garganta: con *ρ*, *ν* o una vocal vibra, y sale «v»; con *τ*, *κ* o *χ* no vibra, y sale «f».",
                  "Si tratás de decir «avtós» rápido, vas a terminar diciendo «aftós»."],
                 "table": {"head": ["Se escribe", "Delante de…", "Suena", "Ejemplo"], "rows": [
-                    ["αυ", "vocal o consonante sonora", "«av»", "αύριο «ávrio», mañana"],
-                    ["αυ", "consonante sorda", "«af»", "αυτός «aftós», él"],
-                    ["ευ", "vocal o consonante sonora", "«ev»", "ευρώ «evró», euro"],
-                    ["ευ", "consonante sorda", "«ef»", "ευχαριστώ «efjaristó», gracias"],
+                    ["αυ", "vocal, o consonante que hace vibrar la garganta", "«av»", "αύριο «ávrio», mañana"],
+                    ["αυ", "consonante que no hace vibrar la garganta", "«af»", "αυτός «aftós», él"],
+                    ["ευ", "vocal, o consonante que hace vibrar la garganta", "«ev»", "ευρώ «evró», euro"],
+                    ["ευ", "consonante que no hace vibrar la garganta", "«ef»", "ευχαριστώ «efjaristó», gracias"],
                 ]},
                 "ex": [
                     ["*αυ*τός, *αυ*τή", "él, ella: «aftós», «aftí»"],
@@ -96,9 +96,9 @@ WEEK = {
                 "more": ["El acento, si lo llevan, se escribe sobre la segunda letra, la *υ*: *αύριο* «ávrio»."],
                 "q": [
                     q("¿Cómo se lee *αυτή* (ella)?", "«aftí»", ["«aftí»", "«autí»", "«avtí»"],
-                      why="Delante de *τ*, que es sorda, *αυ* suena «af»: *αυτή*, «aftí»."),
+                      why="Delante de *τ*, que no hace vibrar la garganta, *αυ* suena «af»: *αυτή*, «aftí»."),
                     q("¿Cómo se lee *ευρώ* (euro)?", "«evró»", ["«evró»", "«euró»", "«efró»"],
-                      why="Delante de *ρ*, que es sonora, *ευ* suena «ev»: *ευρώ*, «evró»."),
+                      why="Delante de *ρ*, que hace vibrar la garganta, *ευ* suena «ev»: *ευρώ*, «evró»."),
                     q("En *αύριο* «ávrio», ¿dónde se escribe el acento?", "sobre la segunda letra del par", ["sobre la segunda letra del par", "sobre la primera letra del par", "no se escribe"],
                       why="El acento de un par de letras se escribe siempre en la segunda: *αύριο*, *ούζο*."),
                 ],
@@ -122,14 +122,16 @@ WEEK = {
                 ],
                 "warn": "*αυτή* (ella) y *αυτοί* (ellos) suenan idéntico: al oído las separa el contexto; por escrito, la terminación. En los dictados, mirá dos veces qué «i» va.",
                 "tip": "Una pista que sirve desde ya: *-η* al final suele ser femenino (*φίλη, αυτή*) y *-οι*, masculino plural (*αυτοί*).",
-                "more": ["Dos consonantes iguales se leen como una sola: *Ελλάδα* «eláda», *Άννα* «ána», *θάλασσα* «thálasa». Y *γι* delante de vocal es una «y»: *Γιάννης* «yánis», como en *γεια* «ya»."],
+                "more": [("Dos consonantes iguales casi siempre se leen como una sola: *Ελλάδα* «eláda», *Άννα* "
+     "«ána», *θάλασσα* «thálasa». La excepción es *γγ*, que suena «ng». Y *γι* delante de "
+     "vocal es una «y»: *Γιάννης* «yánis», como en *γεια* «ya».")],
                 "q": [
                     q("¿Cuál de estas NO suena «i»?", "ε", ["ε", "υ", "οι"],
                       why="La *ε* suena «e»; *υ* y *οι* suenan «i», igual que *η*, *ι* y *ει*."),
                     q("¿Cómo se lee *εμείς* (nosotros)?", "«emís»", ["«emís»", "«eméis»", "«emés»"],
                       why="*ει* es un solo sonido, «i»: *εμείς*, «emís»."),
                     q("¿Cómo se lee *Ελλάδα*?", "«eláda»", ["«eláda»", "«el-láda»", "«eyáda»"],
-                      why="Las letras dobles suenan como una sola, y *λλ* nunca es nuestra ll: «eláda»."),
+                      why="Las dos *λ* suenan como una sola, nunca como nuestra ll: «eláda»."),
                 ],
             },
             {
@@ -156,7 +158,7 @@ WEEK = {
                 "more": ["*αυτοί* sirve para un grupo de varones o mixto. Para un grupo solo de mujeres es *αυτές* «aftés», y hay un tercer género, el neutro (*αυτό*), que llega en la semana 3."],
                 "q": [
                     q("¿Qué significa *εμείς*?", "nosotros", ["nosotros", "ustedes", "ellos"],
-                      why="*Εμείς* tiene la μ de *μου*: nosotros. «Ustedes» es *εσείς*, con la σ de *σου*."),
+                      why="*Εμείς* tiene la *μ* de «me»: nosotros. «Ustedes» es *εσείς*, con la *σ* de *εσύ*."),
                     q("¿Cómo se dice «ella»?", "αυτή", ["αυτή", "αυτός", "εσύ"],
                       why="*Αυτή*, con *-ή*, es ella. *Αυτός*, con *-ός*, es él."),
                     q("¿Hace falta decir siempre el pronombre?", "no: el verbo ya dice quién es", ["no: el verbo ya dice quién es", "sí, siempre", "solo en las preguntas"],
@@ -249,7 +251,9 @@ WEEK = {
                 "warn": ("No mezcles las dos maneras de presentarte. Decís *με λένε Μαρία* o decís *είμαι η "
     "Μαρία*, pero nunca las dos cosas juntas."),
                 "tip": "«El nombre» es *το όνομα*, «to ónoma». En un hotel o en un trámite te lo piden así: *Το όνομα, παρακαλώ;*",
-                "more": ["Los nombres de varón que terminan en *-ς* la pierden después de *με λένε* y *τον λένε*: *Νίκος* → *Με λένε Νίκο*; *Γιώργος* → *Τον λένε Γιώργο*. Los de mujer y los extranjeros (*Μαρτίν*) no cambian. El porqué (el acusativo) llega en la semana 5; por ahora, sacale la *ς*."],
+                "more": [("Los nombres de varón que terminan en *-ς* la pierden después de *με λένε* y *τον λένε*: "
+     "*Νίκος* → *Με λένε Νίκο*; *Γιώργος* → *Τον λένε Γιώργο*. Los de mujer y los extranjeros "
+     "(*Μαρτίν*) no cambian. El porqué llega en la semana 5; por ahora, sacale la *ς*.")],
                 "q": [
                     q("¿Cómo le preguntás el nombre a un chico de tu edad?", "Πώς σε λένε;", ["Πώς σε λένε;", "Πώς σας λένε;", "Πώς με λένε;"],
                       why="A un chico de tu edad le decís de vos, *σε*; *σας* es para usted o para varios."),

@@ -181,7 +181,7 @@ WEEK = {
                 "warn": "*Έχω **πληρώσει** τον λογαριασμό* es otra cosa, «ya pagué la cuenta», y ahí *πληρώσει* no cambia nunca.",
                 "q": [
                     q("«Tengo la cuenta pagada»: *Έχω τον λογαριασμό…*", "πληρωμένο", ["πληρωμένο", "πληρωμένος", "πληρώσει"],
-                      why="La cuenta es masculina y es lo que tenés, acusativo: *πληρωμένο*, sin *-ς*."),
+                      why="*Λογαριασμός* es masculino y es lo que tenés, acusativo: *πληρωμένο*, sin *-ς*."),
                     q("*Έχω τα κλειδιά κρυμμένα* quiere decir…", "tengo las llaves escondidas", ["tengo las llaves escondidas", "escondí las llaves ayer", "se perdieron las llaves"],
                       why="*έχω* con participio dice cómo están ahora; «las escondí» es *τα έκρυψα*."),
                     q("«Tenés la luz prendida»: *Έχεις το φως…*", "αναμμένο", ["αναμμένο", "αναμμένη", "ανάψει"],
