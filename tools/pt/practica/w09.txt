@@ -1,0 +1,64 @@
+# 0
+E | Moro ___ Brasil. | no / em / na | *O Brasil* lleva artículo: *no Brasil*.
+E | Moro ___ Argentina. | na / em / no | *A Argentina* lleva artículo: *na Argentina*.
+E | Moro ___ São Paulo. | em / no / na | Las ciudades van sin artículo, salvo unas pocas: *em São Paulo*.
+E | Os meus pais moram ___ Rio. | no / em / na | *O Rio* es de las pocas ciudades con artículo.
+H | Estou ___ Portugal. | em | *Portugal* no lleva artículo: *em Portugal*.
+X | Moro {em Brasil=no Brasil}. | Casi todos los países llevan artículo: *o Brasil, no Brasil*.
+X | Ele é {de Brasil=do Brasil}. | *De + o Brasil* = *do Brasil*.
+T | Vivo en la Argentina. | Moro na Argentina. ~ Eu moro na Argentina. | *Na Argentina*, con artículo siempre.
+T | Ella trabaja en Buenos Aires. | Ela trabalha em Buenos Aires. | *Buenos Aires* va sin artículo: *em*.
+# 1
+E | Vou ___ praia. | à / a / na | *A + a praia* = *à praia*.
+E | Vou ___ cinema hoje. | ao / à / a | *A + o cinema* = *ao cinema*.
+E | Ela vai morar no Chile: vai ___ Santiago. | para / em / de | Se va a vivir: *para*, que dice que te quedás.
+H | A gente vai ___ mercado. (a + o) | ao | *A + o* = *ao*.
+X | Vou {a la=à} praia. | «A la» es una sola letra: *à*.
+P | *Vou para o Brasil* o *vou ao Brasil*: ¿cuál suena a mudanza? | (te vas a vivir) | Vou para o Brasil. / Vou ao Brasil. / Vou no Brasil. | *Para* dice que te quedás; *a*, que vas y volvés.
+T | Hoy voy al cine. | Hoje vou ao cinema. ~ Hoje eu vou ao cinema. ~ Vou ao cinema hoje. ~ Eu vou ao cinema hoje. | *A* y *o* se juntan: «al» es *ao*, que suena «au».
+T | Voy a casa. | Vou para casa. ~ Vou pra casa. ~ Eu vou para casa. ~ Eu vou pra casa. | «A casa» es *para casa*, sin artículo.
+# 2
+E | Quando você ___ em casa? | chega / vai / fica | Llegar es *chegar*, y al hablar, *em casa*.
+P | ¿Cuál va en un texto escrito? | (llego al aeropuerto a las diez) | Chego ao aeroporto às dez. / Chego no aeroporto às dez. / Chego pro aeroporto às dez. | Al escribir, *chegar a*. Al hablar, casi todos dicen *chegar em*.
+# 3
+E | A gente vai ___ pé. | a / de / em | Caminando es *a pé*, la única con *a*.
+X | Vou {em=de} metrô para o trabalho. | No es «en subte»: *de metrô*.
+X | Ela vai {en=de} carro. | El transporte lleva *de*: *de carro*.
+T | Voy al trabajo en auto. | Vou para o trabalho de carro. ~ Vou ao trabalho de carro. ~ Vou de carro para o trabalho. ~ Vou de carro ao trabalho. ~ Eu vou para o trabalho de carro. ~ Eu vou de carro para o trabalho. | *De carro*, y el auto es *carro*.
+T | ¿Vas a pie o en subte? | Você vai a pé ou de metrô? ~ Vai a pé ou de metrô? | *A pé*, pero *de metrô*.
+# 4
+E | O ônibus passa ___ centro. | pelo / no / para o | Por dónde pasa: *por + o* = *pelo*.
+E | Eu passo ___ praça todo dia. | pela / na / para a | *Por + a* = *pela*.
+E | Você mora ___ aqui? | por / pelo / para | *Aqui* no lleva artículo: *por aqui*.
+T | El colectivo pasa por la playa. | O ônibus passa pela praia. | «Por la» = *pela*.
+# 5
+E | Saio ___ casa às oito. | de / da / em | «Salgo de casa»: *de casa*, sin artículo.
+E | Vou a pé ___ o metrô. | até / para até / a | «Hasta» es *até*, con tilde.
+X | Vou {hasta=até} a praia. | «Hasta» es *até*.
+T | Camino hasta la plaza. (caminar: andar) | Eu ando até a praça. ~ Ando até a praça. | *Até a praça*, sin «hasta».
+# 6
+E | Vire à ___. (izquierda) | esquerda / direita / frente | *Esquerda* es izquierda; *direita*, derecha.
+P | Te dicen «Segue em frente». ¿Qué hacés? | Segue em frente. | sigo derecho / doblo a la derecha / me quedo enfrente | *Em frente* es para adelante: derecho.
+P | *Vira à direita*. ¿Qué hacés? | Vira à direita. | doblo a la derecha / sigo derecho / doy la vuelta | *Direita* es derecha. «Derecho» es *em frente*.
+Q | Preguntá cómo llegar. | (al Maracaná) Como eu ___ ao Maracanã? | chego | *Como eu chego ao…?*: «¿cómo llego a…?».
+T | ¿Dónde queda la terminal de micros? | Onde fica a rodoviária? | La terminal es *a rodoviária*, y dónde queda, *onde fica*.
+# 7
+E | Obrigado ___ ajuda! | pela / para a / por a | «Gracias por la» = *obrigado pela*.
+E | Este presente é ___ você. | para / por / pelo | El destino, *para*.
+E | Chego ___ das oito. (a eso de) | por volta / pela volta / para | «A eso de las ocho»: *por volta das oito*.
+X | Obrigado {por la=pela} comida! | «Por la» es *pela*.
+T | Gracias por el café. (habla un hombre) | Obrigado pelo café. ~ Obrigado pelo café! | *Por + o* = *pelo café*.
+D | O ônibus passa pela praça. | *Pela*, corta, pegada a *praça*.
+D | Eu vou de metrô até a praia. | *De metrô* y *até a*: las dos que más cuestan.
+# 0
+E | Sou ___ Argentina. | da / de / do | *De + a Argentina* = *da Argentina*. En castellano también decís «de la Argentina».
+# 3
+Q | Decí en qué vas. | (el tren: o trem) Vou para o trabalho ___. | de trem | El transporte va con *de*, y sin artículo.
+# 5
+Q | Decí de dónde a dónde. | (de Copacabana hasta Ipanema) Vou a pé ___ Copacabana ___ Ipanema. | de || até ~ de || a | *De… até…*: «desde… hasta…».
+# 6
+T | Seguí derecho y doblá a la izquierda. (con «você») | Você segue em frente e vira à esquerda. ~ Segue em frente e vira à esquerda. ~ Siga em frente e vire à esquerda. | *Em frente* es derecho, y *à esquerda*, a la izquierda.
+# 1
+E | A gente vai ___ parque. | ao / à / na | *O parque*: *a + o* = *ao*.
+# 7
+E | Estudo português ___ trabalhar no Brasil. | para / por / pelo | Para qué: *para* + infinitivo.

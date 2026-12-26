@@ -1,0 +1,62 @@
+# 0
+E | A minha irmã é ___. | alegre / alegra / alegres | Los que terminan en *-e* no cambian: *alegre*.
+Q | Pasalo al plural. | uma pessoa feliz → duas pessoas ___ | felizes | *Feliz* suma *-es*, y la *z* no pasa a *c*.
+X | Elas são {felices=felizes}. | En portugués la *z* se queda: *felizes*.
+T | Las calles son lindas. | As ruas são lindas. ~ As ruas são bonitas. | *Rua* es femenina: *lindas*.
+# 1
+Q | Escribí el plural. | fácil → ___ | fáceis | Sin la fuerza al final, *-il* pasa a *-eis*: *fáceis*.
+Q | Escribí el plural. | legal → ___ | legais | *-al* → *-ais*: *legais*.
+Q | Escribí el plural. | espanhol → ___ | espanhóis | *-ol* → *-óis*, con tilde.
+E | Os olhos dela são ___. | azuis / azules / azul | La *l* se va: *azul, azuis*.
+# 2
+Q | Escribí la forma para una mujer. | inglês → ___ | inglesa | El sombrerito se va y entra *-a*: *inglesa*.
+Q | Escribí la forma para una mujer. | alemão → ___ | alemã | *-ão* → *-ã*: *alemã*.
+X | A Ana é {argentino=argentina}. | Ana es mujer: *argentina*. Va con minúscula, como en castellano.
+T | Mis amigos son alemanes. | Os meus amigos são alemães. ~ Meus amigos são alemães. | «Alem**anes**» → *alemães*.
+# 3
+E | O carro é ___. (rojo) | vermelho / roxo / rosa | Rojo es *vermelho*. *Roxo* es violeta: un clásico para confundirse.
+E | A blusa é ___. (violeta) | roxa / vermelha / rosa | Violeta es *roxo, roxa*. No es «rojo».
+H | A casa é ___. (blanco: branco) | branca | Blanco es *branco*, con *r*.
+H | Os sapatos são ___. (negro) | pretos | Negro, de color, es *preto*. En plural, *pretos*.
+H | O céu está ___. (gris) | cinza | Gris es *cinza*, como la ceniza, y no cambia nunca.
+X | A camisa é {roja=vermelha}. | Rojo es *vermelho*. *Roxa* es violeta.
+P | *Uma blusa roxa*. ¿De qué color es? | roxo, roxa | violeta / roja / rosa | *Roxo* parece «rojo», pero es violeta.
+T | El auto es amarillo. | O carro é amarelo. | *Amarelo*, con *e*: no lleva «ll».
+T | Tengo una camisa roja. | Tenho uma camisa vermelha. ~ Eu tenho uma camisa vermelha. | *Camisa* es femenina: *vermelha*.
+# 4
+E | A Bia é ___ simpática. | muito / muita / mui | Cuando es «muy» no cambia nunca: *muito simpática*.
+E | Tem ___ gente na rua. | muita / muito / muitas | Cuando es «mucha» concuerda: *a gente*, *muita gente*.
+E | Tenho ___ amigos no Rio. | muitos / muito / muitas | «Muchos amigos»: *muitos*.
+H | A praia é ___ linda. (muy) | muito | «Muy» es *muito*, igual para todo.
+H | Ela tem ___ livros. (muchos) | muitos | «Muchos» concuerda: *muitos livros*.
+X | A água está {mui=muito} fria. | «Muy» es *muito*, entero. *Mui* no se usa.
+X | Elas são {muitas=muito} altas. | «Muy» no cambia, aunque sean ellas: *muito altas*.
+T | La casa es muy linda. | A casa é muito linda. ~ A casa é muito bonita. | «Muy» = *muito*, sin cambiar a *muita*.
+T | Hay muchas playas lindas. | Tem muitas praias lindas. ~ Há muitas praias lindas. ~ Tem muitas praias bonitas. | «Muchas» = *muitas*.
+# 5
+E | O João ___ alto e magro. | é / está / tem | Cómo es alguien: *ser*.
+E | Hoje a Bia ___ triste. | está / é / tem | Cómo está hoy: *estar*.
+E | Ela ___ cabelo loiro. | tem / é / está | Lo que tiene: *tem cabelo loiro*.
+P | *Ele é esquisito*. ¿Qué te dicen de él? | Ele é esquisito. | que es raro / que es exquisito / que es elegante | *Esquisito* es raro. «Exquisito» es *delicioso*.
+P | *Que cara chato!* ¿Qué opina? | Que cara chato! | que es un pesado / que es bajito / que tiene la cara chata | *Cara* es «tipo» y *chato*, «pesado, aburrido».
+T | Él es bajo y flaco. | Ele é baixo e magro. | Bajo es *baixo*, con *x*, y flaco, *magro*.
+T | Ella tiene los ojos verdes. | Ela tem olhos verdes. ~ Ela tem os olhos verdes. | *Olhos*, sin necesidad de artículo.
+# 7
+P | *Um ovo, dois ovos*. ¿Qué cambia al hablar? | ovo, ovos | la primera «o» se abre / la primera «o» se cierra / no cambia nada | En singular va cerrada y en plural se abre; al escribir no se nota.
+# 8
+E | O Rio é mais bonito ___ São Paulo. | do que / de que / como | «Más… que» es *mais… do que*, o solo *que*.
+E | O meu irmão é ___ do que eu. (más grande, de edad) | mais velho / maior / mais grande | De edad, *mais velho*. *Maior* es de tamaño.
+E | Esta praia é ___ do que a outra. (mejor) | melhor / mais boa / mais bem | «Mejor» es *melhor*, con *lh*.
+X | A minha casa é {mais grande=maior} do que a sua. | «Más grande» es una sola palabra: *maior*.
+T | Bia es más alta que Ana. | A Bia é mais alta do que a Ana. ~ A Bia é mais alta que a Ana. ~ Bia é mais alta do que Ana. ~ Bia é mais alta que Ana. | *Mais… do que*, y los nombres pueden llevar artículo.
+D | Ela é muito mais alta do que eu. | *Muito* se dice por la nariz: «múintu».
+# 0
+H | O João e a Bia são ___. (feliz) | felizes | *Feliz* suma *-es*, y la *z* se queda.
+# 3
+T | Las playas son blancas. | As praias são brancas. | *Branco* lleva *r*, y concuerda: *brancas*.
+# 4
+Q | Agregá «muito» donde va. | A sua casa é bonita. | A sua casa é muito bonita. | «Muy» es *muito* y va delante del adjetivo.
+# 5
+P | *Ela é engraçada*. ¿Qué te dicen? | Ela é engraçada. | que es graciosa / que está engrasada / que es agradecida | *Engraçado* es gracioso, divertido.
+# 8
+X | Ela é mais {grande=velha} do que eu. (tiene más años) | De edad se dice *mais velha*. *Maior* es de tamaño.

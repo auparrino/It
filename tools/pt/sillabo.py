@@ -34,7 +34,7 @@ def lexicon():
 
 # Formas que el alumno conoce desde la semana 1 aunque sean de un tiempo
 # posterior o irregulares: saludos y fórmulas.
-FIXED = {"chamo", "chama", "chamas", "gosto", "gosta", "gostaria", "obrigado", "obrigada",
+FIXED = {"escreve", "verdes", "chamo", "chama", "chamas", "gosto", "gosta", "gostaria", "obrigado", "obrigada",
          "tudo", "bem", "prazer", "desculpe", "desculpa", "licença", "tchau", "oi", "olá",
          # expresiones fijas y formas que casi siempre son otra cosa
          # (sustantivos, contracciones): tomara que, há, deste, o trabalho

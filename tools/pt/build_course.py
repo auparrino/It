@@ -144,6 +144,35 @@ def load_authored():
     return out
 
 
+ES = r"\b(?:el|la|los|las|una?|y|en|con|del|al|lo|su|mi|hay|es|muy|suena|abierta|cerrada|tengo|sigo|doblo|sí|cenan|despierta|violeta)\b|[ñ¿¡]|ción"
+
+
+def load_practica(authored, lessons):
+    """Los ejercicios escritos en renglones (tools/pt/practica/wNN.txt)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "lib"))
+    import practica
+    out = []
+    for spec in WEEKS:
+        w = spec["w"]
+        if w not in lessons:
+            continue
+        ya = [i for i in authored if int(i["w"]) == w and i.get("stem")]
+        for k, it in enumerate(practica.leer("pt", w, lessons[w], ya), 1):
+            it.pop("bloque", None)
+            # una respuesta en castellano («¿qué quiere decir?») no pide ningún tiempo
+            es = it["type"] == "choice" and re.search(ES, it["answer"], re.I)
+            if es:
+                it["es"] = True
+            it.update(id="pr%02d-%03d" % (w, k), w=w, level=spec["level"], topic="prática", src="autore")
+            pt = consignas.consigna(it["prompt"], w)
+            if pt != it["prompt"]:
+                it["prompt_es"], it["prompt"] = it["prompt"], pt
+            if it["type"] == "choice" or "accept" not in it:
+                it["accept"] = [it["answer"]]
+            out.append(it)
+    return out
+
+
 def _words(s):
     return len(re.sub(r"[*]", "", s).split())
 
@@ -224,6 +253,7 @@ def main():
     vocab = load_vocab()
     import regional
     authored = regional.aplicar(load_authored(), lessons)
+    authored += load_practica(authored, lessons)
     problems = []
     for it in authored:
         problems += check_item(it)
@@ -240,7 +270,7 @@ def main():
         import sillabo
         moved = []
         for it in authored:
-            if it.get("type") in ("listen", "scopri") or it.get("prova"):
+            if it.get("type") in ("listen", "scopri") or it.get("prova") or it.get("es"):
                 continue
             wk, feats = sillabo.min_week(it)
             if wk > int(it["w"]):

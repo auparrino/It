@@ -1,0 +1,51 @@
+# 0
+E | ___ você quer comer? | O que / Que é / Qual | «Qué» delante del verbo: *o que*.
+E | ___ é o seu nome? | Qual / O que / Quem | El nombre se pregunta con *qual*: «¿cuál es tu nombre?».
+E | ___ você mora? | Onde / De onde / Quando | Dónde vivís: *onde*.
+E | ___ você é? | De onde / Onde / Quem é | De dónde sos: *de onde*.
+Q | Preguntá por lo que está entre paréntesis. | A festa é (no sábado). | Quando é a festa? ~ Quando vai ser a festa? ~ A festa é quando? ~ Que dia é a festa? | Preguntás cuándo: *quando*, sin tilde.
+Q | Preguntá por lo que está entre paréntesis. | Ela mora (em Botafogo). | Onde ela mora? ~ Ela mora onde? | *Ela* se queda delante del verbo.
+T | ¿Cuántos hermanos tenés? | Quantos irmãos você tem? ~ Você tem quantos irmãos? | *Quantos* concuerda con *irmãos*.
+T | ¿Quién es ella? | Quem é ela? | *Quem*, sin tilde.
+X | {Que=O que} você faz no domingo? | Delante del verbo, «qué» es *o que*.
+# 1
+E | ___ você estuda português? | Por que / Porque / Porquê | Es una pregunta: separado, *por que*.
+E | Estudo português ___ gosto do Brasil. | porque / por que / porquê | Es la respuesta: junto, *porque*.
+X | — Por que você não vem? — {Por que=Porque} estou cansado. | Para dar la razón, *porque* va junto.
+Q | Uní las dos con «porque». | Estou cansado. Trabalho muito. | Estou cansado porque trabalho muito. ~ Eu estou cansado porque trabalho muito. | La razón va con *porque*, junto y sin tilde.
+T | ¿Por qué no salís hoy? | Por que você não sai hoje? ~ Por que não sai hoje? | *Por que* separado, y sin tilde.
+# 2
+E | Eu ___ viajar amanhã. | vou / vou a / vou de | *Vou* y el verbo, sin «a» en el medio.
+E | A gente ___ jantar fora hoje. | vai / vamos / vai a | *A gente* lleva *vai*.
+Q | Decí que lo vas a hacer, con «ir». | Eu trabalho no sábado. | Eu vou trabalhar no sábado. ~ Vou trabalhar no sábado. | *Vou* + infinitivo, sin «a».
+Q | Decí que lo van a hacer, con «ir». | Eles compram a casa. | Eles vão comprar a casa. | *Vão comprar*: nada entre los dos verbos.
+X | Vou {a comer=comer} em casa. | No lleva «a»: *vou comer*. Es la trampa más común para nosotros.
+X | A gente vai {a sair=sair} hoje. | *Vai sair*, pegados.
+T | Voy a estudiar hoy. | Vou estudar hoje. ~ Eu vou estudar hoje. | *Vou estudar*, sin «a».
+T | ¿Vas a trabajar mañana? | Você vai trabalhar amanhã? ~ Vai trabalhar amanhã? | *Vai trabalhar*, sin nada en el medio.
+T | Ella no va a venir. | Ela não vai vir. ~ Ela não vem. | *Vai vir*: los dos verbos pegados.
+# 3
+H | No domingo ___ ter churrasco. (ir) | vai | «Va a haber» es *vai ter*.
+E | O que você vai ___ no fim de semana? | fazer / faz / fazendo | Detrás de *vai* va el infinitivo.
+T | Me voy a quedar en casa. | Vou ficar em casa. ~ Eu vou ficar em casa. | «Quedarse» es *ficar*, sin *me*.
+# 4
+Q | Escribí la forma en -ndo. | dizer → ___ | dizendo | Sale del infinitivo: *dizer, dizendo*. La vocal no cambia.
+Q | Escribí la forma en -ndo. | dormir → ___ | dormindo | No cambia la *o*: *dormindo*, y no «durm-».
+Q | Escribí la forma en -ndo. | pôr → ___ | pondo | *Pôr* es raro: *pondo*.
+Q | Escribí la forma en -ndo. | ler → ___ | lendo | *Ler, lendo*: sin la «y» de «leyendo».
+X | Ela está {durmiendo=dormindo}. | Del infinitivo: *dormir, dormindo*.
+# 5
+E | O João está ___ agora. | trabalhando / trabalhar / trabalha | Lo que pasa ahora: *está* + *-ndo*.
+E | O que vocês ___ fazendo? | estão / são / estão a | *Estar* + *-ndo*, como en castellano.
+Q | Decí que está pasando ahora. | Eu como uma maçã. | Eu estou comendo uma maçã. ~ Estou comendo uma maçã. | *Estou* + *comendo*.
+Q | Decí que está pasando ahora. | A gente espera o ônibus. | A gente está esperando o ônibus. | *A gente está*, en singular.
+# 6
+P | *Tá calor hoje, né?* ¿Qué hace *né*? | Tá calor hoje, né? | busca que estés de acuerdo / niega lo que dijo / llama tu atención | *Né* sale de *não é?*: «¿no?», «¿viste?».
+P | *Então, vamos?* ¿Qué hace *então*? | Então, vamos? | da por hecho y arranca / dice en qué momento / da una razón | «Bueno, ¿vamos?»: *então* pone la charla en marcha.
+P | *Tá bom!* ¿Qué te contestan? | — Te ligo amanhã. — Tá bom! | que sí, dale / que está rico / que hace buen tiempo | *Tá bom* acepta, como «dale».
+# 8
+P | ¿Cómo pregunta un brasileño si venís? | (¿Venís mañana?) | Você vem amanhã? / Vem você amanhã? / Vem amanhã você? | *Você* queda adelante y la voz sube al final.
+X | Onde {mora você=você mora}? | En la pregunta, *você* va delante del verbo.
+X | O que {quer você=você quer}? | Primero *você* y después el verbo, también al preguntar.
+D | O que você vai fazer amanhã? | *Você* antes de *vai*, y nada de «a».
+D | Eu estou esperando o ônibus. | *Ônibus* tiene la fuerza en la *ô*.

@@ -1,0 +1,49 @@
+# 0
+P | Entrás a una panadería a las nueve de la mañana. | ¿Qué decís? | Bom dia! / Boa noite! / Tchau! | *Dia* es masculino: *bom dia*. Se usa hasta el mediodía.
+P | Son las cuatro de la tarde. | ¿Qué decís? | Boa tarde! / Bom dia! / Bom tarde! | *A tarde* es femenina: *boa tarde*.
+P | Llegás a una cena a las nueve. | ¿Qué decís? | Boa noite! / Boa tarde! / Tchau! | *Boa noite* sirve para llegar y para irse a dormir. En singular, no «buenas».
+P | Alguien te dice «Oi, tudo bem?». | ¿Qué contestás? | Tudo bem, e você? / Tchau, até logo! / Muito prazer! | Se contesta con las mismas palabras, y devolvés la pregunta: *e você?*
+P | Te presentan a alguien. | ¿Qué decís? | Muito prazer! / Muito obrigado! / Até logo! | «Mucho gusto» es *muito prazer*.
+P | Una mujer agradece. | ¿Qué dice? | Obrigada! / Obrigado! / Obrigadas! | La palabra cambia con **quien habla**: una mujer dice siempre *obrigada*.
+P | Un hombre le agradece a una mujer. | ¿Qué dice? | Obrigado! / Obrigada! / Obrigados! | Cuenta quién habla, no a quién: un hombre dice *obrigado*.
+H | ___ noite! | Boa | *Noite* es femenina: *boa*. Es singular, aunque acá digamos «buenas noches».
+H | — Oi, tudo bem? — ___ bem, e você? | Tudo | Se contesta repitiendo: *tudo bem*.
+X | {Bom=Boa} tarde, tudo bem? | *A tarde* es femenina, como en castellano: *boa tarde*.
+Q | Despedite. | «¡Chau, hasta luego!» | Tchau, até logo! ~ Tchau! Até logo! | *Até* es «hasta», y lleva tilde en la *e*.
+D | Oi, tudo bem? | *Bem* termina por la nariz: no llega a cerrar en «m».
+# 1
+E | Vocês ___ de Rosario? | são / é / somos | *Vocês* es «ustedes»: *são*.
+X | Você {és=é} professor? | «Vos» es *você*, pero el verbo es el de «él»: *é*.
+T | ¿Ustedes son argentinos? | Vocês são argentinos? | *Vocês*, y no se deja afuera: *são* solo puede ser «ellos».
+P | Le hablás a un señor de ochenta años que no conocés. | ¿Cómo le decís? | o senhor / você / tu | *O senhor* es el «usted» de respeto. *Você* es el trato normal.
+# 2
+P | Deletreás «Peña». ¿Qué letras van donde nosotros ponemos la ñ? | Pe__a | nh / lh / nn | El portugués no tiene *ñ*: escribe *nh*.
+P | ¿Cómo se llama la letra H? | H | agá / hache / ache | *Agá*. Al deletrear importa, porque aparece en *nh* y *lh*.
+P | Te deletrean «jota, o, a, o com til». ¿Qué nombre es? | J-O-Ã-O | João / Juan / Joana | *Til* es la rayita de *ã*: *João*.
+P | ¿Cómo se pide que te deletreen? | (¿cómo se escribe?) | Como se escreve? / Como se diz? / Como se chama? | *Escrever*, escribir. *Como se diz?* pregunta por la palabra, no por las letras.
+# 3
+P | ¿Cuál es la abuela? | avó o avô | avó / avô / avo | *Avó*, con la boca abierta, es la abuela; *avô*, cerrada, el abuelo.
+P | ¿Con qué boca se dice *café*? | café | abierta / cerrada / por la nariz | La tilde *´* marca la *e* abierta: *café, pé, avó*.
+P | ¿Con qué boca se dice *você*? | você | cerrada / abierta / por la nariz | El sombrerito *^* marca la *e* cerrada: *você, três, avô*.
+H | O pai do meu pai é o meu ___. (abuelo) | avô | El abuelo, con el sombrerito: *avô*. *Avó* es la abuela.
+# 4
+P | ¿Cuál se dice por la nariz? | (mirá la tilde y la letra final) | pão / pau / pé | *ão* sale por la nariz: *pão*, pan. *Pau* es «palo».
+P | ¿Qué pasa con la «m» de *bom* y *sim*? | bom, sim | no se cierran los labios / suena como nuestra n / no se oye nada | La *m* final avisa que la vocal va por la nariz; los labios no se juntan.
+H | Eu ___ sou brasileiro. (no) | não | *Não* lleva la tilde sobre la *a*: suena por la nariz.
+# 5
+H | Eu gosto do meu trabal___o. (trabajo) | h | *Trabalho*: la *lh* está donde nosotros tenemos «j».
+P | *Filho, trabalho, mulher, olho*. ¿Qué letra castellana reemplaza *lh*? | filho, trabalho, mulher | j / ll / ñ | *Filho* hijo, *trabalho* trabajo, *mulher* mujer, *olho* ojo.
+X | A minha {cabeza=cabeça} está mal. | Delante de *a, o, u*, ese sonido se escribe con *ç*: *cabeça*.
+# 6
+P | ¿Cómo suena *tia*? | tia (tía) | «chía» / «tía» / «tsía» | *Ti* se dice «chi» en casi todo Brasil.
+P | ¿Cómo suena la *l* de *Brasil*? | Brasil | como una u / como una l / no suena | La *l* al final suena «u»: «Brasiu».
+P | ¿Cómo empieza *Rio*? | Rio | como una j suave / como nuestra rr / como una r corta | La *r* del comienzo se sopla, casi como nuestra jota.
+P | ¿Cómo suena la *s* de *casa*? | casa | como un zumbido / como nuestra s / como «sh» | Entre vocales zumba: «caza», con *z* de abeja.
+# 7
+E | Eu ___ fome. (tengo) | estou com / tenho com / sou | El hambre va con *estar com*: *estou com fome*. También se dice *tenho fome*.
+E | O banco ___ na praça. | fica / está sendo / tem | Dónde está un edificio se dice con *ficar*: *fica na praça*.
+T | Ella tiene sed. | Ela está com sede. ~ Ela tem sede. ~ Está com sede. | *Estar com* + *sede*: «está con sed».
+D | Eu não sou brasileiro, sou argentino. | *Não* va por la nariz, y la *l* de *brasileiro* suena entera, porque no está al final.
+# 8
+P | ¿Dónde cae la fuerza en *polícia*? | polícia | po-LÍ-cia / po-li-CÍ-a / PO-li-cia | Al revés que «policía»: *po-LÍ-cia*, y por eso lleva la tilde ahí.
+P | *Vou à academia*. ¿Adónde va? | Vou à academia. | al gimnasio / a una escuela de arte / a la universidad | *Academia* es el gimnasio, y la fuerza cae en *MI*.

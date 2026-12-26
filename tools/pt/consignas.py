@@ -54,6 +54,12 @@ SIMPLES = {
 
 # Todas (desde la 27).  Incluye las simples.
 PT = dict(SIMPLES)
+# las de la práctica escrita en renglones (tools/lib/practica.py)
+PT.update({
+    "Completá con lo que falta.": "Complete com o que falta.",
+    "Elegí lo que va.": "Escolha o que completa a frase.",
+    "Elegí cómo se dice.": "Escolha como se diz.",
+})
 PT.update({
     # --- examen (semana 52)
     "Completá con una sola palabra o con la forma pedida del verbo entre paréntesis.":
@@ -209,6 +215,14 @@ def consigna(prompt, week):
     w = int(week)
     if w >= CORTE and prompt in PT:
         return PT[prompt]
+    if w >= CORTE:
+        import re
+        m = re.match(r"^Uní las dos oraciones con «(.*)»\.$", prompt)
+        if m:
+            return "Junte as duas frases com «%s»." % m.group(1)
+        m = re.match(r"^Decí lo mismo empezando por «(.*)…»\.$", prompt)
+        if m:
+            return "Reformule a frase começando por «%s…»." % m.group(1)
     if w >= CORTE_SIMPLES and prompt in SIMPLES:
         return SIMPLES[prompt]
     return prompt

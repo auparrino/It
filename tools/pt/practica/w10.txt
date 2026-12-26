@@ -1,0 +1,70 @@
+# 0
+E | ___ mãe é professora. | Minha / Meu / Minhas | *Mãe* es femenina: *minha*.
+E | ___ amigos são do Rio. | Meus / Minhas / Meu | *Amigos*: *meus*.
+E | Essa mala é ___. (mía) | minha / meu / a mim | *A mala*: *minha*, igual que delante de la cosa.
+H | A ___ casa é pequena. (nuestra) | nossa | «Nuestra» es *nossa*, con doble *s*.
+H | Onde estão as ___ chaves? (mis) | minhas | *Chaves* es femenino plural: *minhas*.
+X | {Mi=Meu} pai mora em Rosario. | «Mi» cambia con la cosa: *meu pai*.
+X | {Mis=Minhas} irmãs são médicas. | *Irmãs*: *minhas*.
+T | Mis padres viven en Córdoba. | Os meus pais moram em Córdoba. ~ Meus pais moram em Córdoba. | *Pais* son papá y mamá.
+T | Nuestro perro se llama Tango. | O nosso cachorro se chama Tango. ~ Nosso cachorro se chama Tango. ~ O nosso cão se chama Tango. ~ Nosso cão se chama Tango. | Perro es *cachorro*, y «nuestro», *nosso*.
+# 1
+P | *Minha casa* o *a minha casa*: ¿cuál está bien? | (mi casa) | las dos / solo «minha casa» / solo «a minha casa» | El artículo se pone o no, y significa lo mismo.
+H | Estou ___ minha casa. (em + a) | na ~ em | Con artículo, *em + a* = *na*. Sin él, *em minha casa*.
+X | O carro {de o meu=do meu} pai é novo. | Con artículo se juntan: *do meu pai*.
+# 2
+E | Falo com o João: qual é o ___ telefone? | seu / dele / dela | Hablás con él: *seu* es «tu».
+E | O João não está. Você tem o telefone ___? | dele / seu / dela | «Su», de él: *dele*, y va detrás.
+E | A Ana e o marido ___. | dela / dele / sua | «Su», de ella: *dela*.
+P | *Onde está o seu carro?* ¿El auto de quién? | Onde está o seu carro? | el tuyo / el de él / el de ella | En una charla, *seu* es «tu». El de él sería *o carro dele*.
+Q | Decí que es de ella. | a casa da Ana → a casa ___ | dela | *Dela*, detrás de la cosa, y no cambia.
+Q | Decí que es de ellos. | o carro dos meus pais → o carro ___ | deles | *Deles*: de ellos.
+X | Este é o Pedro, e esta é a mulher {seu=dele}. | «Su mujer», de él, es *a mulher dele*: va detrás y no cambia.
+T | Juan y su hermana. (de él) | O João e a irmã dele. ~ João e a irmã dele. ~ O Juan e a irmã dele. ~ Juan e a irmã dele. | *A irmã dele*: «la hermana de él».
+T | ¿Cuál es tu número? | Qual é o seu número? ~ Qual o seu número? ~ Qual é seu número? ~ Qual é o teu número? | Le hablás a él o a ella: *seu*.
+# 3
+E | ___ livro aqui é meu. (lo tengo en la mano) | Este / Esse / Aquele | Cerca de mí: *este*.
+E | ___ camisa que você está usando é linda. (cerca de vos) | Essa / Esta / Aquela | Cerca del otro: *essa*, con doble *s*.
+E | ___ prédio lá longe é o hotel. | Aquele / Este / Esse | Lejos de los dos: *aquele*.
+H | ___ praia é linda. (esta) | Esta | *A praia*: *esta*.
+X | {Aquel=Aquele} homem é o meu tio. | «Aquel» en portugués termina en *-e*: *aquele*.
+T | Esos zapatos son lindos. | Esses sapatos são lindos. ~ Esses sapatos são bonitos. | *Esse, esses*, con doble *s*.
+# 4
+E | O que é ___? (eso) | isso / esse / essa | No nombrás la cosa: *isso*, que no cambia.
+E | ___ é meu. (esto) | Isto / Este / Esta | Sin nombrar la cosa: *isto*.
+X | O que é {eso=isso}? | «Eso» es *isso*, con *i*.
+P | *Isso mesmo!* ¿Qué te dicen? | Isso mesmo! | ¡Exacto! / ¡Lo mismo de siempre! / ¡Eso no! | «Eso mismo»: te dan la razón.
+T | ¿Qué es esto? | O que é isto? ~ O que é isso? | *Isto*, y al hablar mucha gente dice *isso*.
+# 5
+E | Moro ___ prédio. (en este) | neste / em este / nesta | *Em + este* = *neste*.
+E | Não gosto ___ cor. (de esa) | dessa / de essa / desse | *De + essa* = *dessa*.
+H | ___ rua tem uma padaria. (en aquella) | Naquela | *Em + aquela* = *naquela*.
+H | Gosto ___ praia. (de esta) | desta | *De + esta* = *desta*.
+X | Trabalho {em este=neste} banco. | Se juntan siempre: *neste*.
+T | Vivo en esta calle. | Moro nesta rua. ~ Eu moro nesta rua. ~ Moro nessa rua. ~ Eu moro nessa rua. | *Em + esta* = *nesta*.
+# 6
+E | Os meus ___ moram na Argentina. (papá y mamá) | pais / padres / países | *Pais* son los padres. *Padre* es el cura.
+E | O pai do meu marido é o meu ___. | sogro / genro / avô | *Sogro* es el suegro.
+P | *O padre é muito velho*. ¿De quién hablan? | O padre é muito velho. | del cura / del papá / del padrino | *Padre* es el cura. El papá es *o pai*.
+P | *Ele está no quarto*. ¿Dónde está? | Ele está no quarto. | en el dormitorio / en el cuarto piso / en un cuarto de hora | *Quarto* es la pieza donde se duerme.
+H | A irmã da minha mãe é a minha ___. | tia | *Tia*, que suena «chía».
+T | Mi abuela tiene ochenta años. | A minha avó tem oitenta anos. ~ Minha avó tem oitenta anos. | *Avó*, con la *ó* abierta. *Avô* es el abuelo.
+D | A minha avó mora com o meu avô. | *Avó*, abierta; *avô*, cerrada: escuchá la última vocal.
+D | O carro dele está na rua. | *Dele* suena «dêli», con la *e* cerrada.
+# 2
+E | Os vizinhos vendem o carro ___. (de ellos) | deles / dele / seus | «De ellos»: *deles*, en plural, por los dueños.
+X | A Bia mora com {seus=os pais dela}. | «Con sus padres», de ella: *os pais dela*.
+Q | Decí de quién es, sin repetir el nombre. | o quarto do Pedro → o quarto ___ | dele | *De + ele* = *dele*.
+# 3
+E | ___ mulheres ali são minhas tias. (allá) | Aquelas / Estas / Aqueles | *Mulheres* es femenino plural: *aquelas*.
+Q | Pasalo al plural. | este livro → ___ livros | estes | *Este, estes*, como en castellano.
+# 5
+Q | Juntá las dos palabras. | Moro (em + esse) bairro. | nesse | *Em + esse* = *nesse*.
+Q | Juntá las dos palabras. | Gosto (de + aquele) bar. | daquele | *De + aquele* = *daquele*.
+# 6
+E | O filho da minha irmã é o meu ___. | sobrinho / primo / neto | El hijo de tu hermana es *sobrinho*, con *nh*.
+X | Os meus {padres=pais} têm uma casa na praia. | *Padres* son curas. Los padres son *pais*.
+P | *Onde está a minha carteira?* ¿Qué busca? | Onde está a minha carteira? | la billetera / la cartera / al cartero | *Carteira* es la billetera, y también el registro de conducir. La cartera es *a bolsa*.
+# 0
+E | Esses óculos são ___. (míos) | meus / meu / minhas | *Óculos* va siempre en plural: *meus óculos*.
+T | Esta es nuestra casa. | Esta é a nossa casa. ~ Esta é nossa casa. ~ Essa é a nossa casa. ~ Essa é nossa casa. | *Nossa*, con doble *s*.

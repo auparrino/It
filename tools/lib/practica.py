@@ -27,7 +27,7 @@ import re
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LENGUA = {"de": "alemán", "el": "griego", "pt": "portugués"}
 # lo que se escribe de dos maneras y vale igual
-GEMELAS = {"de": [("zu Hause", "zuhause"), ("nach Hause", "nachhause"), ("gern", "gerne")]}
+GEMELAS = {"pt": [], "de": [("zu Hause", "zuhause"), ("nach Hause", "nachhause"), ("gern", "gerne")]}
 CAMPOS = {"T": 3, "U": 4, ">": 4, "H": 3, "E": 3, "O": 3, "X": 2, "D": 2, "Q": 4, "P": 4}
 
 
