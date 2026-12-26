@@ -68,10 +68,18 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
   unos 50 lugares; está todo corregido.
 - De paso: «das ist mir wurst» va con minúscula (Duden); el curso lo tenía con
   mayúscula.
+- **Portugués, ejercicios:** las 52 semanas tienen 110 o más. Son 1.897 nuevos,
+  en `tools/pt/practica/`. Lo propio del portugués va primero: *na, pelo, à*, el
+  futuro del subjuntivo (*quando eu for*), el infinitivo con persona (*para eles
+  lerem*), *tenho ido* y *fui*, *todo* y *tudo*, los falsos amigos, los géneros
+  que cambian y lo que se habla frente a lo que se escribe. El revisor aparte
+  marcó 141 renglones de 2.352; están corregidos. De paso se suavizaron tres
+  reglas de lecciones que eran más tajantes que el idioma: *outro* sin *um*
+  (semana 20) y *acredito que* con el verbo sin cambiar (28 y 47).
+- **Griego, ejercicios, semanas 1 a 13:** 110 o más (726 nuevos). El revisor
+  aparte marcó 57 renglones; están corregidos.
 
 ## Sigue
 
-Portugués y griego a 110 por semana (faltan unos 1.770 y 2.950), cada uno con lo
-suyo: en portugués, el futuro del subjuntivo, el infinitivo con persona, las
-contracciones, los falsos amigos y los géneros que cambian; en griego, el
-aspecto con *θα* y *να*, los acentos, los casos y las palabritas *μου, σου, το*.
+Griego, semanas 14 a 52, a 110 por semana (faltan unos 2.200): el aspecto con
+*θα* y *να*, los acentos, los casos y las palabritas *μου, σου, το*.
