@@ -1364,6 +1364,10 @@
       var tb = (state.taller || {})["s" + wk];
       out.push({ kind: "taller", arg: "", done: !!tb && tb.pct >= 80, half: !!tb && tb.pct < 80, opt: true, ico: "🧰", title: "Taller: dónde va y dónde suena", sub: tb ? "Tu mejor: " + tb.pct + " %" : "Opcional · tocás el lugar de la palabra en la oración, o la sílaba más fuerte" });
     }
+    if (window.Taller) Taller.piezas(wk).forEach(function (x) {
+      var pb = (state.pieza || {})[x.id];
+      out.push({ kind: "pieza", arg: x.id, done: !!pb && pb.pct >= 80, half: !!pb && pb.pct < 80, opt: true, ico: "🧷", title: "Una pieza por vez: " + esc(x.t), sub: pb ? "Tu mejor: " + pb.pct + " %" : "Opcional · " + x.pasos.length + " situaciones: " + esc(x.es) });
+    });
     if (window.Taller) Taller.escaleras(wk).forEach(function (x) {
       var cb = (state.crece || {})[x.id];
       out.push({ kind: "crece", arg: x.id, done: !!cb && cb.pct >= 60, half: !!cb && cb.pct < 60, opt: true, ico: "🪜", title: "La frase que crece: " + esc(x.t), sub: cb ? "Tu mejor: " + cb.pct + " %" : "Opcional · " + x.pasos.length + " vueltas a la misma oración: " + esc(x.es) });
@@ -3604,7 +3608,7 @@
     else if (kind === "repleer") startRepLeer(arg);
     else if (kind === "sentido") startRound("sentido");
     else if (kind === "verbos") startRound("verbos", arg);
-    else if (kind === "oido" || kind === "calcos" || kind === "taller" || kind === "crece") startRound(kind, arg);
+    else if (kind === "oido" || kind === "calcos" || kind === "taller" || kind === "crece" || kind === "pieza") startRound(kind, arg);
     else if (kind === "expediente" || kind === "enigma" || kind === "enredo" || kind === "cadena") { view.ep = arg; showScreen(kind); }
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
     else if (kind === "crase") showScreen("crase");
@@ -3884,6 +3888,7 @@
     else if (kind === "verbos") items = arg ? Verbos.items(arg, state.unlocked || 1) : Verbos.semana(state.unlocked || 1, state.cards);
     else if (kind === "taller") items = Taller.semana(Math.min(view.week || 1, state.unlocked || 1), state.cards);
     else if (kind === "crece") items = Taller.sube(arg);
+    else if (kind === "pieza") items = Taller.pasa(arg);
     else if (kind === "oido") items = Finos.oido(state.unlocked || 1, state.cards);
     else if (kind === "calcos") items = Finos.calcos(state.unlocked || 1, state.cards);
     else if (kind === "fusion") items = Prep.fusion(state.unlocked || 1);
@@ -4186,6 +4191,7 @@
     }
     // «Taller»: the places between the words, or the syllables (taller.js)
     if (it.crece) lead = '<p class="tl-paso">Paso ' + (it.crece.k + 1) + " de " + it.crece.n + (it.crece.k ? " · desde lo que quedó" : "") + '</p><p class="tl-es">' + esc(it.es) + "</p>";
+    if (it.pieza) lead = '<p class="tl-paso">' + esc(it.pieza.t) + (round.kind === "pieza" ? " · " + (it.pieza.k + 1) + " de " + it.pieza.n : "") + '</p><p class="tl-es">' + esc(it.es) + "</p>";
     if (it.lugar || it.fuerza) { body = Taller.html(it); stem = ""; }
     else if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
       body = '<div class="options' + (it.type === "scopri" ? " rules" : "") + '">' + it.options.map(function (o, k) {
@@ -4402,6 +4408,8 @@
      feedback: Shute 2008), not only the right one. */
   function chosenHtml(it, given, verdict) {
     if (it.src === "oido" || verdict === Engine.VERDICT.RIGHT || !given || !it.options) return "";
+    // what the chosen piece would have said (taller.js, «dice»)
+    if (it.dice && it.dice[given]) return '<div class="diff chosen"><span class="k">vos</span> ' + markWords(given, it.answer, "bad") + '<p class="quees">' + mk(it.dice[given]) + "</p></div>";
     return '<div class="diff chosen"><span class="k">vos</span> ' + markWords(given, it.answer, "bad") + (asksMeaning(it) ? "" : queEsHtml(given, it.answer, it.note, it.week)) + "</div>";
   }
   // What the option tapped is («*hätte*: Konjunktiv II, con *ich*»): the rule says
@@ -5754,7 +5762,7 @@
       return p;
     } catch (e) { return null; }
   }
-  var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", mas: "Más ejercicios", taller: "Taller", crece: "La frase que crece", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
+  var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", mas: "Más ejercicios", taller: "Taller", crece: "La frase que crece", pieza: "Una pieza por vez", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
                     scene: "Frases", vocab: "Palabras de la semana", vocab2: "Más palabras", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
@@ -5959,7 +5967,7 @@
       duelExtra = pct >= 80 ? "🧶 Desenredados. Volvé en unos días: repartido es como queda." : "🧶 Vuelve en unos días, empezando por los que confundiste.";
     }
     // the card of a preposition and the pairs with another meaning: the best round is kept
-    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos" || round.kind === "oido" || round.kind === "calcos" || round.kind === "taller" || round.kind === "crece") {
+    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos" || round.kind === "oido" || round.kind === "calcos" || round.kind === "taller" || round.kind === "crece" || round.kind === "pieza") {
       var box = state[round.kind] = state[round.kind] || {}, bk = round.arg || "s" + view.week, was = box[bk];
       box[bk] = { pct: Math.max(pct, was ? was.pct : 0), last: pct, at: Date.now() };
     }

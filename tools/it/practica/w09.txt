@@ -1,0 +1,6 @@
+# 8
+T | Necesito agua. | Ho bisogno di acqua. ~ Ho bisogno d'acqua. ~ Mi serve dell'acqua. ~ Mi serve acqua. | Detrás de *ho bisogno* va *di* solo.
+Q | Decí que no comprás. | Compro delle uova. → Non compro ___. | uova | Con *non*, el *delle* se va.
+Q | Decí un kilo. | Compro della frutta. → Compro un chilo ___. | di frutta | Ya dijiste cuánto: *di* solo.
+H | Compro ___ zucchero. (un poco de) | dello | *Lo zucchero*: con *z*, *lo*; entonces, *dello*.
+X | Un chilo {della=di} pasta, per favore. | Con la cantidad dicha, *di* solo: *un chilo di pasta*.

@@ -7,6 +7,7 @@
  */
 (function (root) {
   "use strict";
+  var PART = { "del": "*Del* es «un poco de», sin decir cuánto.", "il": "*Il* es «el»: ése que los dos ya saben cuál es.", "di": "*Di* solo va cuando ya hay una cantidad delante, o detrás de *ho bisogno*.", "(nada)": "Sin nada va con *non*: cuando no hay o no querés." };
   root.TALLER_DATA = {
     lugar: [
       [3, 7, "Dov'è {il} mio libro?", "¿Dónde está mi libro?", "El italiano pone el artículo delante de *mio*: «el mi libro»."],
@@ -70,7 +71,50 @@
       [37, 0, "par·*la*·ro·no", "hablaron", "La fuerza va en *la*, como en «ha**bla**ron». Detrás quedan dos sílabas flojas: *-rono*."],
       [37, 1, "*dis*·se·ro", "dijeron", "*Disse*, *dissero*: la fuerza se queda en *dis*."]
     ],
+    pieza: [
+      { id: "it-panetteria", week: 3, b: 12, t: "El pan, en la panadería", es: "del pane, il pane, un chilo di pane, o nada", ops: ["del", "il", "di", "(nada)"], dice: PART, pasos: [
+        ["Compro ___ pane.", "del", "Compro un poco de pan.", "No decís cuánto: *del*. En castellano alcanza con «compro pan»."],
+        ["Non compro ___ pane.", "(nada)", "No compro pan.", "Con *non* no va nada: *non compro pane*."],
+        ["Dov'è ___ pane?", "il", "¿Dónde está el pan?", "Es ese pan, el que ya se sabe: *il*, como nuestro «el»."],
+        ["Un chilo ___ pane, per favore.", "di", "Un kilo de pan, por favor.", "Ya dijiste cuánto: *di* solo, sin artículo."],
+        ["Vorrei ___ pane.", "del", "Quisiera un poco de pan.", "Otra vez, una cantidad que no decís: *del*."],
+        ["Un po' ___ pane, grazie.", "di", "Un poco de pan, gracias.", "*Un po'* ya dice cuánto: detrás va *di* solo."]] },
+      { id: "it-spesa", week: 9, b: 8, t: "La lista de las compras", q: "No decís cuánto. ¿Qué forma pide cada cosa?", es: "del, dello, della, dell', dei, degli, delle", ops: ["del", "dello", "della", "dell'", "dei", "degli", "delle"], pasos: [
+        ["Compro ___ acqua.", "dell'", "Compro agua.", "*L'acqua*: el artículo se acorta, y *dell'* también."],
+        ["Compro ___ zucchero.", "dello", "Compro azúcar.", "*Lo zucchero*: con *z*, *lo*; entonces, *dello*."],
+        ["Compro ___ uova.", "delle", "Compro huevos.", "*Le uova*: en plural es femenino; entonces, *delle*."],
+        ["Compro ___ vino.", "del", "Compro vino.", "*Il vino* lleva *il*; entonces, *del*."],
+        ["Compro ___ frutta.", "della", "Compro fruta.", "*La frutta*: *della*, aunque sean varias."],
+        ["Compro ___ biscotti.", "dei", "Compro galletitas.", "*I biscotti*: *dei*."],
+        ["Compro ___ spaghetti.", "degli", "Compro fideos.", "*Gli spaghetti*: *s* y otra consonante; entonces, *degli*."],
+        ["Compro ___ olio.", "dell'", "Compro aceite.", "*L'olio*, como *l'acqua*: *dell'*."]] },
+      { id: "it-frigo", week: 9, b: 8, t: "¿Qué hay en la heladera?", es: "cuando hay, cuando no hay y cuando necesitás", ops: ["del", "il", "di", "(nada)"], dice: PART, pasos: [
+        ["In frigo c'è ___ latte.", "del", "En la heladera hay un poco de leche.", "Hay algo, y no decís cuánto: *del*."],
+        ["In frigo non c'è ___ latte.", "(nada)", "En la heladera no hay leche.", "No hay leche: con *non* no va nada."],
+        ["Ho bisogno ___ latte.", "di", "Necesito leche.", "*Ho bisogno di*: el *di* ya está, y no se pega a ningún artículo."],
+        ["Oggi ___ latte è finito.", "il", "Hoy la leche se terminó.", "La leche de la heladera, esa: *il*. Y es masculina."],
+        ["Un litro ___ latte, per favore.", "di", "Un litro de leche, por favor.", "*Un litro* ya dice cuánto: *di* solo."],
+        ["Non bevo mai ___ latte.", "(nada)", "Nunca tomo leche.", "Con *non… mai*, tampoco va nada."]] },
+      { id: "it-ne", week: 21, b: 0, t: "Hablando de manzanas", es: "ne, le, o nada", ops: ["ne", "le", "(nada)"], dice: { "ne": "*Ne* es «de eso»: una parte, o cuántos, sin nombrarlos.", "le": "*Le* es «las»: todas esas, enteras.", "(nada)": "Sin nada, falta decir de qué hablás." }, pasos: [
+        ["Quante mele vuoi? — Oggi ___ prendo tre.", "ne", "¿Cuántas manzanas querés? — Hoy llevo tres.", "Decís cuántas y no las nombrás: hace falta *ne*."],
+        ["Oggi ___ prendo tre mele.", "(nada)", "Hoy llevo tres manzanas.", "Las nombraste: *ne* sobra."],
+        ["Queste mele sono buone: ___ prendo tutte.", "le", "Estas manzanas están ricas: las llevo todas.", "Todas, esas: *le*, «las». *Ne* es para una parte."],
+        ["Hai mele? — No, non ___ ho.", "ne", "¿Tenés manzanas? — No, no tengo.", "En castellano no decimos nada; en italiano, *non ne ho*."],
+        ["Le mele? Mia madre ___ compra al mercato.", "le", "¿Las manzanas? Mi mamá las compra en el mercado.", "Esas manzanas, enteras: *le*."],
+        ["Ti piacciono le mele? — Sì, ___ mangio molte.", "ne", "¿Te gustan las manzanas? — Sí, como muchas.", "Muchas, sin nombrarlas: *ne*."]] },
+      { id: "it-qualche", week: 47, b: 7, t: "Algunos, y cuántos son", q: "«Algunos» o «un poco»: ¿cuál va con esta palabra?", es: "qualche, alcuni, alcune, un po' di", ops: ["qualche", "alcuni", "alcune", "un po' di"], dice: { "qualche": "*Qualche* pide la palabra en singular.", "alcuni": "*Alcuni* pide una palabra masculina y en plural.", "alcune": "*Alcune* pide una palabra femenina y en plural.", "un po' di": "*Un po' di* es para lo que no se cuenta de a uno." }, pasos: [
+        ["Ho invitato ___ amico.", "qualche", "Invité a algunos amigos.", "*Amico* está en singular: solo puede ser *qualche*."],
+        ["Ho invitato ___ amici.", "alcuni", "Invité a algunos amigos.", "*Amici* está en plural: *alcuni*. Dice lo mismo que *qualche amico*."],
+        ["Ho ancora ___ tempo.", "un po' di", "Todavía tengo un poco de tiempo.", "El tiempo no se cuenta de a uno: *un po' di*."],
+        ["Ho scritto ___ lettere.", "alcune", "Escribí algunas cartas.", "*Lettere* es femenina y plural: *alcune*."],
+        ["Fra ___ giorno parto.", "qualche", "En algunos días me voy.", "*Giorno* en singular, aunque sean varios: *qualche*."],
+        ["C'è ancora ___ caffè?", "un po' di", "¿Queda un poco de café?", "El café no se cuenta: *un po' di*."]] }
+    ],
     crece: [
+      { id: "it-dipane", week: 21, b: 0, t: "El pan, un poco, nada, un kilo", de: "Compro il pane.", es: "il, del, nada, ne", pasos: [
+        ["Cambiá: comprás un poco, sin decir cuánto.", "Compro del pane. ~ Compro un po' di pane.", "Compro un poco de pan.", "Una cantidad que no decís: *del pane*."],
+        ["Decí que no comprás.", "Non compro pane. ~ Non compro il pane. ~ Non compro del pane.", "No compro pan.", "Con *non*, lo normal es que no vaya nada."],
+        ["Contestá «Vuoi del pane?»: comprás un kilo, sin nombrarlo.", "Ne compro un chilo. ~ Sì, ne compro un chilo.", "Compro un kilo.", "Decís cuánto y no nombrás la cosa: *ne*."]] },
       { id: "it-lo", week: 10, b: 3, t: "Lo veo, no lo veo, quiero verlo", de: "Vedo Marco.", es: "la palabrita y su lugar", pasos: [
         ["Cambiá «Marco» por la palabrita.", "Lo vedo.", "Lo veo.", "*Lo*, delante del verbo."],
         ["Decí que no.", "Non lo vedo.", "No lo veo.", "*Non* va antes de *lo*."],

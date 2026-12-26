@@ -44,6 +44,20 @@ pack.ALL.forEach(function (code) {
       var r = x.Drills.reviewItem({}, it.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
     });
   });
+  // one piece at a time: each form used, and «nothing» only where it can be
+  T.PIEZA.forEach(function (c) {
+    var q = c.id, usa = {}; bloque(c.week, c.b, q);
+    ok(!ids[c.id] && c.t && c.es && c.ops.length >= 3 && c.ops.length <= 7 && new Set(c.ops).size === c.ops.length && c.pasos.length >= 5 && c.pasos.length <= 9, code + " " + q + ": armado"); ids[c.id] = 1;
+    T.pasa(c.id).forEach(function (it, k) {
+      usa[it.answer] = 1;
+      ok(c.pasos[k].length === 4 && (it.stem.match(/_{3,}/g) || []).length === 1 && it.es && it.note.length >= 20, code + " " + q + " " + (k + 1) + ": le falta algo");
+      ok(c.ops.indexOf(it.answer) >= 0 && it.options.every(function (o) { return E.grade(o, it) === V.RIGHT ? o === it.answer : true; }), code + " " + q + " " + (k + 1) + ": la buena, una y de las que se ofrecen");
+      ok(!/_|\(/.test(it.say), code + " " + q + " " + (k + 1) + ": lo que se escucha: " + it.say);
+      var r = x.Drills.reviewItem({}, it.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
+    });
+    ok(c.ops.every(function (o) { return usa[o]; }), code + " " + q + ": hay una opción que nunca es la buena (" + c.ops.filter(function (o) { return !usa[o]; }).join(", ") + ")");
+    ok(T.pasa(c.id).every(function (it, k, l) { return k < 2 || it.answer !== l[k - 1].answer || it.answer !== l[k - 2].answer; }), code + " " + q + ": tres veces seguidas la misma");
+  });
   // the rounds: ten, none twice, nothing of a week to come
   [T.LUGAR[0].week + 8, 26, 50].forEach(function (w) {
     var l = T.semana(w, {});

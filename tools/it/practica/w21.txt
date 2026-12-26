@@ -1,0 +1,5 @@
+# 0
+P | Te preguntan: «Vuoi del pane?» | (querés, pero poco) | Sì, ne prendo un po'. / Sì, lo prendo un po'. / Sì, prendo un po'. | Una parte, sin nombrarlo: *ne*.
+P | Te preguntan: «Hai sigarette?» | (no tenés) | No, non ne ho. / No, non le ho. / No, non ho. | En castellano alcanza con «no tengo»; en italiano, *non ne ho*.
+Q | Contestá sin nombrar la cosa. | Quante mele compri? (tres) → ___ tre. | Ne compro | Cuántas, sin nombrarlas: *ne* delante del verbo.
+T | ¿Cuántos hermanos tenés? — Tengo dos. | Quanti fratelli hai? — Ne ho due. ~ Quanti fratelli hai? Ne ho due. ~ Quanti fratelli hai? Ne ho 2. | *Ne ho due*: sin *ne*, queda coja.
