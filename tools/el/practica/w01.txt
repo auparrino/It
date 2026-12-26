@@ -62,7 +62,7 @@ T | Buenas noches. (te vas a dormir) | Καληνύχτα! ~ Καληνύχτα 
 # 7
 P | ¿Qué decís? | Pisás a alguien sin querer. | Συγγνώμη! / Παρακαλώ! / Ευχαριστώ! | *Συγγνώμη* es «perdón».
 T | Gracias. – De nada. | Ευχαριστώ. – Παρακαλώ. ~ Ευχαριστώ! – Παρακαλώ! | «De nada» es *παρακαλώ*.
-T | No, gracias. | Όχι, ευχαριστώ. ~ Όχι, ευχαριστώ! | *Όχι* es «no» y *ναι* es «sí», aunque suene al revés.
+T | Muchas gracias. | Ευχαριστώ πολύ. ~ Ευχαριστώ πολύ! ~ Ευχαριστώ πάρα πολύ! | *Πολύ* va detrás: «gracias mucho».
 # 8
 P | ¿Qué contestás? | Τι κάνεις; (andás más o menos) | Έτσι κι έτσι. / Πολύ καλά! / Παρακαλώ. | *Έτσι κι έτσι*: «así y así», más o menos.
 T | ¿Cómo andás? (a un amigo) | Τι κάνεις; ~ Τι κάνεις ~ Εσύ τι κάνεις; | *Τι κάνεις;* Y la pregunta termina con «;».
