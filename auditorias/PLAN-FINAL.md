@@ -46,6 +46,24 @@ Contenido, 26/12/2026 (lo que mide `final.js`; las voces van aparte, abajo):
 - **Dos errores del corrector que salieron de paso:** en una respuesta con coma
   valía la mitad sola («Non toccarlo»), y en los ejercicios de elegir el porqué
   de cada opción estaba escrito y no se veía en más de la mitad.
-- **Pedido del dueño del 26/12:** cuánto de cuántos en todos los ejercicios.
-  Lo controla `smoke_cuenta.js`.
+- **Pedidos del dueño del 26/12:** cuánto de cuántos en todos los ejercicios
+  (`smoke_cuenta.js`); al terminar, «¿Cómo seguís?» dice qué viene y si es lo
+  mismo u otra cosa, y desde una semana anterior se vuelve a esa semana
+  (`smoke_sigue.js`); escuchas sin escribir ni resumir: 188 textos con «El texto
+  cambió» y «¿Cómo lo dijo?», y los dictados con fichas (`test_escucha.js`).
+- **Lectura completa (26/12):** una muestra al azar dio 1 cosa mal de cada 25.
+  Entonces se leyó todo lo que se ejercita, de punta a punta, en los cuatro
+  idiomas: 47 archivos con los ejercicios, los bloques, los duelos, las palabras
+  y las fichas (10 MB). Salieron unos 1.500 cambios: reglas con un «siempre» o un
+  «nunca» falso, opciones «malas» que estaban bien, respuestas buenas que se
+  rechazaban, opciones inventadas y 430 notas con palabras de gramática sin
+  explicar. Todo aplicado.
+- **Otra muestra después** (78 cosas por idioma, revisor nuevo): en unas 28 de 312
+  había algo para cambiar. Más de la mitad eran respuestas buenas que faltaban
+  aceptar; datos o reglas falsas quedaban en unas 12 (4 de cada 100). Corregidas
+  esas. No está en cero, y por muestra no va a dar cero: lo que quede se corrige
+  cuando aparezca al usarla.
+- **Corrector de textos sin IA, alemán y griego:** el griego pasó de ver 46 a ver
+  307 de los 429 errores del curso, sin marcar ninguna oración buena de la app; el alemán,
+  de unas 30 reglas a 119, con la misma condición.
 
