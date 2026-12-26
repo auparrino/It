@@ -35,7 +35,7 @@ function fakeVoices(list) {
 (async () => {
   const port = +(process.env.PORT || 8769), errors = [], note = s => console.log("· " + s);
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: path.join(__dirname, "..", "..", "docs"), stdio: "ignore" });
-  await new Promise(r => setTimeout(r, 1200));
+  await require("./esperar.js")(port);
   const browser = await chromium.launch();
   const base = "http://localhost:" + port + "/?test";
 

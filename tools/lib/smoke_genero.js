@@ -24,7 +24,7 @@ function chromiumPath() {
   const port = +(process.env.PORT || 8771), shots = process.env.SHOTS || "";
   if (shots) fs.mkdirSync(shots, { recursive: true });
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: path.join(__dirname, "..", "..", "docs"), stdio: "ignore" });
-  await new Promise(r => setTimeout(r, 1200));
+  await require("./esperar.js")(port);
   const browser = await chromium.launch().catch(() => chromium.launch({ executablePath: chromiumPath() }));
   const errors = [], base = "http://localhost:" + port + "/";
   const note = (s) => console.log("· " + s);

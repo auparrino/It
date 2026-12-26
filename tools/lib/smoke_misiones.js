@@ -47,7 +47,7 @@ const NEEDS_DAYS = { scene: 1 };
   const weeks = (process.env.WEEKS || "1,3,5,6,9,11,13,14,17,20,22,24,26,27,30,33,36,39,40,44,48").split(",").map(Number);
   const docs = path.join(__dirname, "..", "..", "docs");
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: docs, stdio: "ignore" });
-  await new Promise(r => setTimeout(r, 1200));
+  await require("./esperar.js")(port);
   const browser = await chromium.launch().catch(() => chromium.launch({ executablePath: chromiumPath() }));
   const errors = [], notes = [], jsErrors = [];
 

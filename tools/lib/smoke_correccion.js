@@ -46,7 +46,7 @@ function aiAnswer(body) {
   if (shots) fs.mkdirSync(shots, { recursive: true });
   const docs = path.join(__dirname, "..", "..", "docs");
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: docs, stdio: "ignore" });
-  await new Promise(r => setTimeout(r, 1200));
+  await require("./esperar.js")(port);
   const browser = await chromium.launch().catch(() => chromium.launch({ executablePath: chromiumPath() }));
   const errors = [], seen = [];
   const base = "http://localhost:" + port + "/";

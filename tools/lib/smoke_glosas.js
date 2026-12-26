@@ -41,7 +41,7 @@ async function toca() {
 
 (async () => {
   const srv = spawn("python3", ["-m", "http.server", String(PORT), "--directory", path.join(__dirname, "..", "..", "docs")], { stdio: "ignore" });
-  await new Promise(r => setTimeout(r, 1200));
+  await require("./esperar.js")(PORT);
   let mal = 0, browser;
   try {
     browser = await chromium.launch(fs.existsSync(EXE) ? { executablePath: EXE } : {});

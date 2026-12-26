@@ -172,7 +172,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
   const langs = (process.env.LANGS || "it,pt").split(",");
   if (shots) fs.mkdirSync(shots, { recursive: true });
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: docs, stdio: "ignore" });
-  await new Promise(r => setTimeout(r, 1200));
+  await require("./esperar.js")(port);
   // Playwright's own Chromium (the CI installs it); otherwise the one in
   // /opt/pw-browsers, whatever Playwright version is around.
   const browser = await chromium.launch().catch((e) => {
@@ -292,27 +292,30 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     // «Tus errores» keeps the why of each error.
     await page.evaluate(() => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked || 1, 15); window.__test.fast = true; window.__test.start("b-tr", null, 15); });
     await page.waitForTimeout(400);
+    const wrongOption = async (it) => {
+      const opts = await page.$$eval("[data-opt]", els => els.map(e => e.textContent));
+      const k = opts.findIndex(o => o.trim().toLowerCase() !== String(it.answer).trim().toLowerCase());
+      await page.click("[data-opt] >> nth=" + k);
+      await page.waitForSelector("#fb .feedback");
+      const fb = await page.evaluate(() => {
+        const box = document.querySelector("#fb .feedback"), all = Array.from(box.querySelectorAll(".sol, .diag, .diff"));
+        return { cls: box.className, live: document.querySelector("#fb").getAttribute("aria-live"),
+                 focus: document.activeElement && document.activeElement.id,
+                 solFirst: all.length > 0 && all[0].classList.contains("sol") };
+      });
+      if (/quasi/.test(fb.cls)) errors.push(code + ": una opción equivocada salió «Casi» (" + opts[k] + ")");
+      if (fb.live !== "polite") errors.push(code + ": la devolución sin aria-live");
+      if (fb.focus !== "next") errors.push(code + ": el foco después de responder está en «" + fb.focus + "», no en «Siguiente»");
+      if (!fb.solFirst) errors.push(code + ": la devolución no empieza por la forma correcta");
+      await snap(page, P("correccion-opcion"));
+      note(code + " · corrección de una opción: " + fb.cls);
+    };
     let sawChoice = false, sawTyped = false;
     for (let i = 0; i < 12 && !(sawChoice && sawTyped); i++) {
       const it = await page.evaluate(() => { const x = window.__test.item(); return x && JSON.parse(JSON.stringify(x)); });
       if (!it) break;
       if (!sawChoice && await page.$("[data-opt]")) {
-        const opts = await page.$$eval("[data-opt]", els => els.map(e => e.textContent));
-        const k = opts.findIndex(o => o.trim().toLowerCase() !== String(it.answer).trim().toLowerCase());
-        await page.click("[data-opt] >> nth=" + k);
-        await page.waitForSelector("#fb .feedback");
-        const fb = await page.evaluate(() => {
-          const box = document.querySelector("#fb .feedback"), all = Array.from(box.querySelectorAll(".sol, .diag, .diff"));
-          return { cls: box.className, live: document.querySelector("#fb").getAttribute("aria-live"),
-                   focus: document.activeElement && document.activeElement.id,
-                   solFirst: all.length > 0 && all[0].classList.contains("sol") };
-        });
-        if (/quasi/.test(fb.cls)) errors.push(code + ": una opción equivocada salió «Casi» (" + opts[k] + ")");
-        if (fb.live !== "polite") errors.push(code + ": la devolución sin aria-live");
-        if (fb.focus !== "next") errors.push(code + ": el foco después de responder está en «" + fb.focus + "», no en «Siguiente»");
-        if (!fb.solFirst) errors.push(code + ": la devolución no empieza por la forma correcta");
-        await snap(page, P("correccion-opcion"));
-        note(code + " · corrección de una opción: " + fb.cls);
+        await wrongOption(it);
         sawChoice = true;
       } else if (!sawTyped && await page.$("#ans") && it.type === "translate") {
         await page.fill("#ans", it.stem); await page.click("#send");
@@ -329,8 +332,16 @@ async function smokeEsame(page, code, P, snap, note, errors) {
       await page.waitForTimeout(300);
       if (await page.$("#next")) { await page.click("#next"); await page.waitForTimeout(300); }
     }
-    if (!sawChoice) note(code + " · (sin opción equivocada que probar en la ronda)");
     if (await page.$("#quit")) { await page.click("#quit"); await page.waitForTimeout(300); }
+    // The round is drawn at random and may bring no choice: then a fixed one,
+    // or «Tus errores» (below) has nothing to show.
+    if (!sawChoice) {
+      await page.evaluate((id) => window.__test.play([id]), { it: "d03-001", pt: "gr0-1-01" }[code]);
+      await page.waitForSelector("[data-opt]");
+      await wrongOption(await page.evaluate(() => JSON.parse(JSON.stringify(window.__test.item()))));
+      if (await page.$("#next")) { await page.click("#next"); await page.waitForTimeout(300); }
+      if (await page.$("#quit")) { await page.click("#quit"); await page.waitForTimeout(300); }
+    }
 
     // The right answers: brief by default, more when it helps.  A trap
     // dodged is named; another accepted form shows as the answer and brings
