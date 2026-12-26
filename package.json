@@ -19,6 +19,7 @@
     "smoke": "NODE_PATH=$(npm root -g) node tools/lib/smoke_browser.js && npm run smoke:correccion",
     "smoke:correccion": "NODE_PATH=$(npm root -g) node tools/lib/smoke_correccion.js",
     "smoke:misiones": "NODE_PATH=$(npm root -g) node tools/lib/smoke_misiones.js",
+    "smoke:glosas": "NODE_PATH=$(npm root -g) node tools/lib/smoke_glosas.js",
     "smoke:teclado": "NODE_PATH=$(npm root -g) node tools/lib/smoke_teclado.js",
     "smoke:pc": "NODE_PATH=$(npm root -g) node tools/lib/smoke_pc.js",
     "smoke:puedo": "NODE_PATH=$(npm root -g) node tools/lib/smoke_puedo.js",

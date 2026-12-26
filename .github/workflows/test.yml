@@ -104,6 +104,8 @@ jobs:
         run: node tools/lib/smoke_browser.js
       - name: Cada misión jugada entera queda hecha (tools/lib/smoke_misiones.js)
         run: node tools/lib/smoke_misiones.js
+      - name: Cada palabra de los casos y enigmas dice lo suyo (tools/lib/smoke_glosas.js)
+        run: node tools/lib/smoke_glosas.js
       - name: El teclado de la app en cada idioma (tools/lib/smoke_teclado.js)
         run: node tools/lib/smoke_teclado.js
       - name: El alemán en Chromium (tools/lib/smoke_aleman.js)
