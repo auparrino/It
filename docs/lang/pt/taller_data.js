@@ -58,6 +58,23 @@
       [17, 0, "fa·la·*rão*", "hablarán", "La fuerza va al final: en *la* sería *falaram*, «hablaron»."],
       [29, 0, "sa·*í*·rem", "salir (ellos)", "La fuerza va en la *i*, y ahí sí lleva tilde."]
     ],
+    contesta: [
+      [6, 7, "Você gosta de samba?", "Que sí, en una palabra.", "Gosto. ~ Gosto, sim. ~ Eu gosto. ~ Gosto muito.", "Sí.", "Para decir que sí se repite el verbo: *Gosto*. Un *sim* solo suena seco."],
+      [6, 7, "Você fala português?", "Que sí, en una palabra.", "Falo. ~ Falo, sim. ~ Eu falo.", "Sí.", "*Fala* pasa a *falo*: contestás vos."],
+      [6, 2, "Você quer um café?", "Que sí, en una palabra.", "Quero. ~ Quero, sim. ~ Eu quero.", "Sí.", "*Quer* pasa a *quero*."],
+      [6, 2, "Você sabe nadar?", "Que sí, en una palabra.", "Sei. ~ Sei, sim. ~ Eu sei.", "Sí.", "*Sabe* pasa a *sei*, y *nadar* no se repite."],
+      [6, 2, "Você pode vir amanhã?", "Que sí, en una palabra.", "Posso. ~ Posso, sim. ~ Eu posso.", "Sí.", "*Pode* pasa a *posso*, y lo demás no se repite."],
+      [6, 0, "Vocês vão à festa?", "Que sí, ustedes, en una palabra.", "Vamos. ~ Vamos, sim. ~ Nós vamos. ~ A gente vai.", "Sí.", "Preguntan por *vocês* y contesta «nosotros»: *vamos*."],
+      [6, 7, "Tem pão?", "Que sí, en una palabra.", "Tem. ~ Tem, sim.", "Sí, hay.", "«Hay» es *tem*, y no cambia al contestar."],
+      [11, 2, "Você foi à praia?", "Que sí, en una palabra.", "Fui. ~ Fui, sim. ~ Eu fui.", "Sí.", "*Foi* pasa a *fui*: el tiempo queda, y cambia la persona."],
+      [11, 0, "Você já comeu?", "Que sí, en una palabra.", "Já. ~ Comi. ~ Já comi. ~ Já, sim. ~ Comi, sim. ~ Eu já comi.", "Sí, ya.", "Con *já* en la pregunta, alcanza con *já*."],
+      [14, 2, "Você gostou do show?", "Que sí, en una palabra.", "Gostei. ~ Gostei, sim. ~ Eu gostei. ~ Gostei muito.", "Sí.", "*Gostou* pasa a *gostei*."],
+      [15, 1, "Você estava em casa?", "Que sí, en una palabra.", "Estava. ~ Estava, sim. ~ Eu estava.", "Sí.", "*Estava* es igual con *você* y con *eu*."],
+      [20, 4, "Vocês trouxeram o vinho?", "Que sí, ustedes, en una palabra.", "Trouxemos. ~ Trouxemos, sim. ~ Nós trouxemos. ~ A gente trouxe.", "Sí.", "*Trouxeram* pasa a *trouxemos*: contestan ustedes."],
+      [20, 4, "Posso entrar?", "Dale permiso, en una palabra.", "Pode. ~ Pode, sim. ~ Claro. ~ Pode entrar.", "Sí, pasá.", "Al revés que siempre: pregunta *posso* y le contestás *pode*."],
+      [20, 4, "Você não vai?", "Que no vas, en dos palabras.", "Não vou. ~ Não, não vou. ~ Vou não. ~ Eu não vou.", "No.", "Para el «no», *não* y el verbo: *não vou*."],
+      [27, 2, "Se der, você vem?", "Que sí, en una palabra.", "Venho. ~ Venho, sim. ~ Eu venho.", "Sí.", "*Vem* pasa a *venho*."]
+    ],
     crece: [
       { id: "pt-vou", week: 8, b: 2, t: "Voy a viajar", de: "Eu viajo amanhã.", es: "vou, sin «a»", pasos: [
         ["Decilo con «vou».", "Eu vou viajar amanhã. ~ Vou viajar amanhã.", "Voy a viajar mañana.", "*Vou viajar*, sin nuestra «a»."],

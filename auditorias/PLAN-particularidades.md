@@ -34,7 +34,7 @@ De a una por vez.
 | [x] 1 | it | Partitivo: *del pane*, nada, *il pane*, *di*, *ne* | pieza | rondas, «¿Dónde va?», crece, calcos |
 | [x] 2 | de | El final del adjetivo: *der gute*, *ein guter*, *mit gutem* | pieza | crece, rondas |
 | [x] 3 | el | Las cinco «i» (y *αι/ε*, *ο/ω*): *φίλοι, φίλη* | cómo se escribe | dictados, rondas |
-| [ ] 4 | pt | Contestar con el verbo: *Gosto. Tenho. Fui.* | contestar | diálogos, rondas |
+| [x] 4 | pt | Contestar con el verbo: *Gosto. Tenho. Fui.* (y en los otros: *doch*, *ce le ho*, *της το έδωσα*) | contestar | diálogos, rondas |
 | [ ] 5 | it | El artículo mira a la palabra de al lado: *lo zio, il vecchio zio* | pieza | rondas |
 | [ ] 6 | de | ¿Dónde o adónde?: *im, ins, auf dem, auf den* | pieza | crece |
 | [ ] 7 | el | Llamar a alguien, y las otras caras del nombre: *Νίκος, Νίκο, Νίκου* | pieza | crece |

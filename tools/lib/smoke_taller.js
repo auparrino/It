@@ -63,6 +63,11 @@ const fs = require("fs"), path = require("path");
       for (let k = 0; k < 60; k++) { if ((await page.evaluate(() => window.__test.solve())) === "none") break; await page.waitForTimeout(12); }
       if (!(await page.evaluate((i) => (window.__test.state().pieza || {})[i], pz))) errors.push(code + " " + pz + ": no queda hecha");
     }
+    // the short answers, written: the first one wrong on purpose
+    await page.evaluate(() => window.__test.start("contesta", "", 27)); await page.waitForSelector("#ans"); await snap("contesta");
+    await page.fill("#ans", "xx"); await page.click("#send"); await page.waitForTimeout(200); await snap("contesta-mal");
+    for (let k = 0; k < 80; k++) { if ((await page.evaluate(() => window.__test.solve())) === "none") break; await page.waitForTimeout(12); }
+    if (!(await page.evaluate(() => (window.__test.state().contesta || {}).s27))) errors.push(code + ": contestar no queda hecha");
     const n = await page.evaluate(() => { window.__test.start("practica", "elegir", 20); return window.__test.round().items.filter(x => x.src === "taller").length; });
     if (n !== 2) errors.push(code + ": la ronda de elegir trae " + n + " del taller");
     console.log("· " + code + ": lugar y sílaba, bien y mal · " + id + " en " + pasos + " pasos · " + n + " en la ronda de elegir");

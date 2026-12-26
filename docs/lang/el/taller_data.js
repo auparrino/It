@@ -58,6 +58,18 @@
       [34, 1, "προ·*βλή*·μα·τος", "del problema", "*Πρόβλημα*, pero *του προβλήματος*: se corre."],
       [34, 1, "*πρό*·βλη·μα", "problema", "*Πρόβλημα*: en griego va al principio, no como en castellano."]
     ],
+    contesta: [
+      [5, 0, "Τι θέλεις;", "Que un café.", "Έναν καφέ. ~ Θέλω έναν καφέ. ~ Έναν καφέ, παρακαλώ.", "Un café.", "Aunque falte *θέλω*, *ένας* pasa a *έναν*, y *καφές* pierde la *-ς*."],
+      [6, 0, "Πού είσαι;", "Que en casa. (το σπίτι)", "Στο σπίτι. ~ Είμαι στο σπίτι. ~ Σπίτι. ~ Είμαι σπίτι.", "En casa.", "*Σε* más *το*: *στο*."],
+      [9, 3, "Σου αρέσει ο καφές;", "Que sí, en tres palabras.", "Ναι, μου αρέσει. ~ Μου αρέσει.", "Sí, me gusta.", "*Σου* pasa a *μου*, y el verbo no cambia."],
+      [9, 3, "Σου αρέσουν οι ντομάτες;", "Que sí, en tres palabras.", "Ναι, μου αρέσουν. ~ Μου αρέσουν.", "Sí, me gustan.", "Son varias: *αρέσουν*."],
+      [14, 2, "Ξέρεις τον Νίκο;", "Que sí, sin repetir «Νίκο».", "Ναι, τον ξέρω. ~ Τον ξέρω.", "Sí, lo conozco.", "*Τον* va delante del verbo."],
+      [14, 2, "Ξέρεις τη Μαρία;", "Que no, sin repetir «Μαρία».", "Όχι, δεν την ξέρω. ~ Δεν την ξέρω.", "No, no la conozco.", "*Δεν*, después *την*, y el verbo."],
+      [15, 5, "Τίνος είναι το βιβλίο;", "Que de María.", "Της Μαρίας. ~ Είναι της Μαρίας.", "De María.", "«De María»: *της*, y la palabra suma una *-ς*."],
+      [15, 5, "Τίνος είναι το αυτοκίνητο;", "Que de Nikos.", "Του Νίκου. ~ Είναι του Νίκου.", "De Nikos.", "«De Nikos»: *του*, y *Νίκος* pasa a *Νίκου*."],
+      [16, 3, "Έδωσες το βιβλίο στη Μαρία;", "Que sí, sin repetir ni el libro ni María.", "Ναι, της το έδωσα. ~ Της το έδωσα.", "Sí, se lo di.", "Primero *της*, después *το*, y el verbo."],
+      [27, 1, "Έχεις δει την ταινία;", "Que sí, sin repetir «την ταινία».", "Ναι, την έχω δει. ~ Την έχω δει. ~ Ναι, την είδα.", "Sí, la vi.", "*Την* va delante de *έχω*."]
+    ],
     pieza: [
       { id: "el-i", week: 8, b: 4, t: "Las cinco «i»", q: "Suenan igual. ¿Cuál se escribe acá?", oir: 1, es: "η, ι, οι, ει, υ: la elige la palabra, no el oído", ops: ["η", "ι", "οι", "ει", "υ"],
         dice: { "η": "*-η* es de las femeninas: *η φίλη*, *η πόλη*.", "ι": "*-ι* es de las que llevan *το*: *το σπίτι*, *το παιδί*.", "οι": "*-οι* es de varios masculinos: *οι φίλοι*.", "ει": "*-ει* es de un verbo con «él» o «ella»: *μένει*.", "υ": "*-υ* al final hay pocas, y se aprenden: *βράδυ*, *πολύ*." }, pasos: [

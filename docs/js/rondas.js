@@ -101,7 +101,8 @@
       // what was recognised in the first round comes first, now without options
       var seen = state.recog || {}, wr = own.filter(function (it) { return WRITE[it.type]; });
       // (three of them: the other five are new sentences of the same rules)
-      out = take(wr.filter(function (it) { return seen[it.id]; }), 3);
+      out = de(root.Taller, "contesta", w.week, state, 1);      // one short answer (taller.js)
+      out = out.concat(take(wr.filter(function (it) { return seen[it.id]; }), 3));
       out = out.concat(take(wr.filter(function (it) { return it.type === "fixerr"; }), 2));
       out = out.concat(take(wr, r.n - out.length));
     } else {

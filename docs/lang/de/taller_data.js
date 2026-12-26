@@ -88,6 +88,21 @@
       [39, 8, "*um*·zie·hen", "mudarse", "*Ich ziehe um*: se separa, y la fuerza va en *um*."],
       [39, 0, "*un*·freund·lich", "poco amable", "*Un-* suele llevarse la fuerza: da vuelta la palabra."]
     ],
+    contesta: [
+      [4, 9, "Hast du keinen Hunger?", "Que sí tenés, en una palabra.", "Doch. ~ Doch, ich habe Hunger.", "Sí, tengo.", "Te preguntan con «no» y es que sí: *doch*, no *ja*."],
+      [4, 9, "Hast du Hunger?", "Que sí, en una palabra.", "Ja. ~ Ja, ich habe Hunger.", "Sí.", "Sin «no» en la pregunta, *ja*."],
+      [4, 9, "Kommst du nicht aus Argentinien?", "Que sí venís de ahí, en una palabra.", "Doch. ~ Doch, ich komme aus Argentinien.", "Sí.", "La pregunta tiene *nicht*: para decir que sí, *doch*."],
+      [6, 2, "Wann kommst du?", "Que el lunes.", "Am Montag. ~ Ich komme am Montag.", "El lunes.", "Con los días, *am*: *am Montag*."],
+      [10, 7, "Hast du einen Stift?", "Que sí, sin repetir «Stift».", "Ja, ich habe einen. ~ Ich habe einen.", "Sí, tengo una.", "En castellano alcanza con «tengo»; en alemán, *einen* no se puede sacar."],
+      [10, 7, "Hast du ein Auto?", "Que no, sin repetir «Auto».", "Nein, ich habe keins. ~ Nein, ich habe keines. ~ Ich habe keins.", "No, no tengo.", "*Das Auto*: sin nombrarlo, *keins*."],
+      [13, 7, "Gibst du mir das Buch?", "Que sí, sin repetir «das Buch».", "Ja, ich gebe es dir. ~ Ich gebe es dir.", "Sí, te lo doy.", "Primero *es*, después *dir*: al revés que «te lo»."],
+      [14, 6, "Wohin gehst du?", "Que al cine. (das Kino)", "Ins Kino. ~ Ich gehe ins Kino.", "Al cine.", "Vas hacia ahí: *ins*."],
+      [14, 6, "Wo bist du?", "Que en el cine. (das Kino)", "Im Kino. ~ Ich bin im Kino.", "En el cine.", "Ya estás ahí, no vas hacia ahí: *im*."],
+      [15, 7, "Wie findest du den Mantel?", "Que te gusta, sin repetir «Mantel». (gut)", "Den finde ich gut. ~ Ich finde ihn gut.", "Me gusta.", "*Den* solo, adelante: «ese». Y el verbo segundo."],
+      [20, 9, "Seit wann lernst du Deutsch?", "Que hace dos años.", "Seit zwei Jahren. ~ Ich lerne seit zwei Jahren Deutsch.", "Desde hace dos años.", "*Seit* pide *-n*: *Jahren*. Y el verbo va en presente."],
+      [22, 5, "Wartest du auf den Bus?", "Que sí, sin repetir «den Bus».", "Ja, ich warte darauf. ~ Ich warte darauf.", "Sí, lo espero.", "Una cosa: *auf* más *da*, *darauf*."],
+      [22, 5, "Wartest du auf Anna?", "Que sí, sin repetir «Anna».", "Ja, ich warte auf sie. ~ Ich warte auf sie.", "Sí, la espero.", "Una persona: *auf sie*, nunca *darauf*."]
+    ],
     pieza: [
       { id: "de-mantel", week: 15, b: 2, t: "El abrigo nuevo", q: "¿Con qué final va el adjetivo?", es: "neu, neue o neuen, según lo que tiene adelante", ops: ["neu", "neue", "neuen"],
         dice: { "neu": "*Neu*, pelado, va solo detrás de *ist* o *sind*.", "neue": "*Neue* va detrás de *der, die, das*, si es una sola cosa y no cambió el artículo.", "neuen": "*Neuen* va detrás de *den* y de *dem*, y siempre que son varios." }, pasos: [

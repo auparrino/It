@@ -71,6 +71,20 @@
       [37, 0, "par·*la*·ro·no", "hablaron", "La fuerza va en *la*, como en «ha**bla**ron». Detrás quedan dos sílabas flojas: *-rono*."],
       [37, 1, "*dis*·se·ro", "dijeron", "*Disse*, *dissero*: la fuerza se queda en *dis*."]
     ],
+    contesta: [
+      [10, 2, "Conosci Marco?", "Que sí, sin repetir «Marco».", "Sì, lo conosco. ~ Lo conosco.", "Sí, lo conozco.", "*Marco* pasa a *lo*, delante del verbo."],
+      [10, 1, "Telefoni ad Anna?", "Que sí, sin repetir «Anna».", "Sì, le telefono. ~ Le telefono.", "Sí, la llamo.", "*Telefonare a*: a ella es *le*, no *la*."],
+      [10, 2, "Compri tu le uova?", "Que sí, vos, sin repetir «le uova».", "Sì, le compro io. ~ Le compro io. ~ Sì, le compro.", "Sí, los compro yo.", "*Le uova* es femenina en plural: *le*. Y *io* atrás remarca."],
+      [11, 7, "Hai visto le ragazze?", "Que sí, sin repetir «le ragazze».", "Sì, le ho viste. ~ Le ho viste.", "Sí, las vi.", "*Le* adelante, y *viste* las copia."],
+      [14, 0, "Ti piacciono i gatti?", "Que sí, en tres palabras.", "Sì, mi piacciono. ~ Mi piacciono. ~ Sì, mi piacciono molto.", "Sí, me gustan.", "Son varios: *piacciono*. *Ti* pasa a *mi*."],
+      [21, 0, "Quanti fratelli hai?", "Que dos, sin repetir «fratelli».", "Ne ho due. ~ Due. ~ Ho due fratelli.", "Tengo dos.", "Decís cuántos sin nombrarlos: *ne ho due*."],
+      [21, 2, "Vai al mercato?", "Que sí, sin repetir «al mercato».", "Sì, ci vado. ~ Ci vado.", "Sí, voy.", "En castellano alcanza con «voy»; en italiano, *ci vado*."],
+      [21, 1, "Parlate di politica?", "Que sí, ustedes, sin repetir «di politica».", "Sì, ne parliamo. ~ Ne parliamo.", "Sí, hablamos de eso.", "*Parlare di*: «de eso» es *ne*."],
+      [21, 3, "Pensi al lavoro?", "Que sí, sin repetir «al lavoro».", "Sì, ci penso. ~ Ci penso.", "Sí, pienso en eso.", "*Pensare a*: «en eso» es *ci*."],
+      [22, 2, "Mi dai il libro?", "Que sí, sin repetir «il libro».", "Sì, te lo do. ~ Te lo do.", "Sí, te lo doy.", "*Mi* pasa a *te*, y *il libro*, a *lo*."],
+      [22, 3, "Hai dato le chiavi a Marco?", "Que sí, sin repetir ni las llaves ni Marco.", "Sì, gliele ho date. ~ Gliele ho date.", "Sí, se las di.", "*Gli* más *le*: *gliele*, y *date* las copia."],
+      [45, 4, "Hai la penna?", "Que sí, sin repetir «la penna».", "Sì, ce l'ho. ~ Ce l'ho.", "Sí, la tengo.", "*Avere* con *la* suma *ce*: *ce l'ho*."]
+    ],
     pieza: [
       { id: "it-panetteria", week: 3, b: 12, t: "El pan, en la panadería", es: "del pane, il pane, un chilo di pane, o nada", ops: ["del", "il", "di", "(nada)"], dice: PART, pasos: [
         ["Compro ___ pane.", "del", "Compro un poco de pan.", "No decís cuánto: *del*. En castellano alcanza con «compro pan»."],

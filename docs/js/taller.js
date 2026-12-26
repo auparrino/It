@@ -1,5 +1,5 @@
 /*
- * «Taller»: cuatro ejercicios que piden lo que más cuesta en cada idioma, con
+ * «Taller»: cinco ejercicios que piden lo que más cuesta en cada idioma, con
  * otra tarea que elegir una palabra o llenar un hueco.  Los datos son de cada
  * paquete (docs/lang/<código>/taller_data.js, uno por renglón).
  *
@@ -17,16 +17,22 @@
  *                      compro pane*, *un chilo di pane*).  Un hueco suelto
  *                      pregunta la forma; éste, cuándo hace falta.
  *
+ *   Contestá           te preguntan y contestás corto, como se contesta ahí:
+ *                      *Você gosta? — Gosto.*, *Hast du keine Zeit? — Doch.*,
+ *                      *Hai le chiavi? — Sì, ce le ho.*
+ *
  *   Taller.semana(week, cards)   una ronda de lugar, fuerza y piezas sueltas
  *   Taller.escaleras(week)       las frases que crecen de esa semana
  *   Taller.sube(id)              los pasos de una, en orden
  *   Taller.piezas(week)          las de «una pieza por vez» de esa semana
  *   Taller.pasa(id)              las situaciones de una, en orden
+ *   Taller.contesta(week, cards) una ronda de contestar
  *   Taller.reviewItem(id)        uno solo, para el repaso
  *
  * Un renglón de «lugar»: [semana, bloque, "Ich denke, dass er heute {kommt}.",
  * castellano, por qué].  «{}» suelto marca otro lugar que también vale.
  * De «fuerza»: [semana, bloque, "te·*le*·fo·no", castellano, por qué].
+ * De «contesta»: [semana, bloque, la pregunta, qué contestar, "respuesta ~ otra", castellano, por qué].
  * De «crece»: { id, week, b, t, de, es, pasos: [[qué hacer, respuesta ~ otra, castellano, por qué]] }.
  * De «pieza»: { id, week, b, t, es, ops: [las formas, y "(nada)" si puede no ir],
  * dice: { forma: qué habrías dicho con ella }, oir: 1 si las formas suenan igual, pasos: [[frase con ___, la que va, castellano, por qué]] }.
@@ -36,6 +42,7 @@
   var D = root.TALLER_DATA || {}, LG = root.LANG || {};
   var L = (D.lugar || []).map(function (x, k) { return { id: "lug:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], es: x[3], why: x[4], t: "lugar" }; });
   var F = (D.fuerza || []).map(function (x, k) { return { id: "fza:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], es: x[3], why: x[4], t: "fuerza" }; });
+  var K = (D.contesta || []).map(function (x, k) { return { id: "rsp:" + LG.code + "-" + k, week: x[0], b: x[1], s: x[2], q: x[3], a: x[4], es: x[5], why: x[6], t: "contesta" }; });
   var C = D.crece || [], P = D.pieza || [], PS = [];
   P.forEach(function (x) { x.pasos.forEach(function (_, k) { PS.push({ id: "pieza:" + x.id + ":" + k, week: x.week, b: x.b, t: "pieza", x: x, k: k }); }); });
 
@@ -88,7 +95,12 @@
     return { id: "pieza:" + x.id + ":" + k, src: "taller", type: "choice", topic: "taller", week: x.week, bl: x.week + "." + x.b, pieza: { t: x.t, k: k, n: x.pasos.length },
              prompt: x.q || "¿Qué va acá? Puede ser que no vaya nada.", stem: p[0], es: p[2], options: x.ops.slice(), mixed: 1, answer: p[1], accept: [p[1]], note: p[3], dice: x.dice || null, oir: !!x.oir, say: dicho };
   }
-  function item(x) { return x.t === "lugar" ? lugarItem(x) : x.t === "pieza" ? piezaItem(x.x, x.k) : fuerzaItem(x); }
+  function contestaItem(x) {
+    var a = gemelas(x.a.split("~").map(function (s) { return s.trim(); }));
+    return { id: x.id, src: "taller", type: "typed", topic: "taller", week: x.week, bl: x.week + "." + x.b, contesta: { q: x.q }, prompt: "Te preguntan. Contestá corto.", stem: x.s, es: x.es,
+             answer: a[0], accept: a, note: x.why, say: a[0] };
+  }
+  function item(x) { return x.t === "contesta" ? contestaItem(x) : x.t === "lugar" ? lugarItem(x) : x.t === "pieza" ? piezaItem(x.x, x.k) : fuerzaItem(x); }
 
   /* Due first, then the week's and those of the three before, then what was
      never seen, and last what is firm.  A third of stress, a third of pieces
@@ -108,6 +120,14 @@
     // short of places: more of the others
     l.forEach(function (x) { if (out.length < n && out.indexOf(x) < 0 && x.t !== "pieza") out.push(x); });
     return mezcla(out, rnd).slice(0, n).map(item);
+  }
+  function contesta(week, cards, rnd, n) {
+    var now = Date.now(), r = rnd || Math.random;
+    cards = cards || {};
+    return K.filter(function (x) { return x.week <= (week || 1); }).map(function (x) {
+      var c = cards[x.id];
+      return { x: x, s: (c ? (c.due <= now ? 0 : 6) : x.week === week ? 0.5 : x.week >= week - 3 ? 1.5 : 3) + r() };
+    }).sort(function (a, b) { return a.s - b.s; }).slice(0, n || 8).map(function (e) { return item(e.x); });
   }
   function hay(week) { return L.concat(F, PS).filter(function (x) { return x.week <= (week || 1); }).length; }
   function propios(week) { return L.concat(F, PS).filter(function (x) { return x.week === week; }).length; }
@@ -141,7 +161,7 @@
     var p = String(id).split(":");
     if (p[0] === "crece") { var x = byId(p[1]); return x && x.pasos[+p[2]] ? paso(x, +p[2]) : null; }
     if (p[0] === "pieza") { var q = piezaDe(p[1]); return q && q.pasos[+p[2]] ? piezaItem(q, +p[2]) : null; }
-    var y = L.concat(F).filter(function (z) { return z.id === id; })[0];
+    var y = L.concat(F, K).filter(function (z) { return z.id === id; })[0];
     return y ? item(y) : null;
   }
 
@@ -172,7 +192,7 @@
     });
   }
 
-  var api = { LUGAR: L, FUERZA: F, CRECE: C, PIEZA: P, semana: semana, hay: hay, propios: propios, piezas: piezas, pasa: pasa, piezaDe: piezaDe, escaleras: escaleras, byId: byId, sube: sube, reviewItem: reviewItem, item: item, partes: partes, html: html, marca: marca };
+  var api = { LUGAR: L, FUERZA: F, CRECE: C, PIEZA: P, CONTESTA: K, contesta: contesta, semana: semana, hay: hay, propios: propios, piezas: piezas, pasa: pasa, piezaDe: piezaDe, escaleras: escaleras, byId: byId, sube: sube, reviewItem: reviewItem, item: item, partes: partes, html: html, marca: marca };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Taller = api;
 })(typeof window !== "undefined" ? window : globalThis);

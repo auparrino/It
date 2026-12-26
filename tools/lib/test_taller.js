@@ -58,6 +58,15 @@ pack.ALL.forEach(function (code) {
     ok(c.ops.every(function (o) { return usa[o]; }), code + " " + q + ": hay una opción que nunca es la buena (" + c.ops.filter(function (o) { return !usa[o]; }).join(", ") + ")");
     ok(T.pasa(c.id).every(function (it, k, l) { return k < 2 || it.answer !== l[k - 1].answer || it.answer !== l[k - 2].answer; }), code + " " + q + ": tres veces seguidas la misma");
   });
+  // the short answers: each of them graded right, and none of them the question again
+  ok(T.CONTESTA.length >= 8, code + ": contestar tiene material");
+  T.CONTESTA.forEach(function (y) {
+    var it = T.item(y), q = y.id + " «" + y.s + "»"; bloque(y.week, y.b, q);
+    ok(/[?;]$/.test(y.s) && y.q.length > 6 && y.es && y.why.length >= 20, code + " " + q + ": le falta algo");
+    ok(it.accept.every(function (a) { return E.grade(a, it) === V.RIGHT; }) && E.grade(y.s, it) !== V.RIGHT, code + " " + q + ": corrige mal");
+    var r = x.Drills.reviewItem({}, y.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
+  });
+  ok(new Set(T.contesta(52, {}).map(function (i) { return i.id; })).size === Math.min(8, T.CONTESTA.length), code + ": la ronda de contestar");
   // the rounds: ten, none twice, nothing of a week to come
   [T.LUGAR[0].week + 8, 26, 50].forEach(function (w) {
     var l = T.semana(w, {});
