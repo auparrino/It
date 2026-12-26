@@ -24,7 +24,7 @@ T | la llave | το κλειδί ~ Το κλειδί | Neutra: termina en *-ι*.
 T | la calle | ο δρόμος ~ Ο δρόμος | Masculina en griego: *ο δρόμος*.
 X | {Η=Το} νησί είναι μικρό. | «La isla» es neutra: *το νησί*.
 # 3
-E | ___ καφές, παρακαλώ. | Ένας / Μία / Ένα | *Ο καφές*: masculina, *ένας*.
+E | Αυτός είναι ___ καλός καφές. | ένας / μία / ένα | *Ο καφές* es masculina: *ένας*.
 E | Αυτό είναι ___ νησί. | ένα / ένας / μία | *Το νησί*: neutra, *ένα*.
 H | ___ θάλασσα (un mar) | μία ~ μια ~ Μία ~ Μια | *Η θάλασσα*: femenina, *μία*.
 H | Αυτός είναι ___ φίλος. (un) | ένας | *Ο φίλος*: masculina, *ένας*.
@@ -55,12 +55,12 @@ X | Το τραπέζι είναι {μικρή=μικρό}. | «La mesa» es neu
 T | La casa es linda. | Το σπίτι είναι ωραίο. ~ Το σπίτι είναι όμορφο. | *Το σπίτι* es neutra: *ωραίο*.
 T | La isla es chica. | Το νησί είναι μικρό. | *Το νησί* es neutra: *μικρό*.
 # 7
-O | (una puerta grande) | μία μεγάλη πόρτα / μία πόρτα μεγάλη / μεγάλη μία πόρτα | El adjetivo va antes de la cosa y detrás de *μία*.
+O | (la puerta grande) | η μεγάλη πόρτα / η πόρτα μεγάλη / μεγάλη η πόρτα | El adjetivo va antes de la cosa y detrás de *η*.
 Q | Ordená: poné el adjetivo en su lugar. | το σπίτι + μικρό → το ___ | μικρό σπίτι | El adjetivo va antes de la cosa.
 T | la isla grande | το μεγάλο νησί ~ Το μεγάλο νησί | El adjetivo, entre el artículo y la cosa.
-T | un amigo bueno | ένας καλός φίλος ~ Ένας καλός φίλος | «Un buen amigo»: *καλός* va antes.
+T | un amigo bueno | ένας καλός φίλος ~ Ένας καλός φίλος ~ ένας φίλος καλός | «Un buen amigo»: *καλός* va antes.
 # 8
-E | Καφές ___ τσάι; | ή / η / και | Dás a elegir: *ή*, con acento, es «o». Sin acento es «la».
+E | Καφές ___ τσάι; (o) | ή / η / και | Das a elegir: *ή*, con acento, es «o». Sin acento es «la».
 T | ¿Es grande o chico? (el celular) | Είναι μεγάλο ή μικρό; ~ Είναι μεγάλο ή μικρό ~ Το κινητό είναι μεγάλο ή μικρό; | *Το κινητό* es neutra: *μεγάλο ή μικρό*.
 D | Το σπίτι είναι μεγάλο. | *Σπίτι* es neutra: *το* y *μεγάλο*.
 D | Αυτή η πόρτα είναι μικρή. | *Αυτή η*: suenan dos «i» seguidas.

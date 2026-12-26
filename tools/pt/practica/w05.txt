@@ -37,7 +37,7 @@ T | Conozco a Pedro. | Eu conheço o Pedro. ~ Conheço o Pedro. ~ Eu conheço Pe
 P | «Mi papá es médico.» | O meu pai é ___. | médico / um médico / o médico | El oficio va sin artículo: *é médico*.
 E | Trabalho num ___. (oficina, con computadoras) | escritório / oficina / ofício | La oficina es *o escritório*. *A oficina* es el taller mecánico.
 P | *O carro está na oficina*. ¿Dónde está el auto? | O carro está na oficina. | en el taller / en la oficina / en el garaje de casa | *Oficina* es el taller mecánico.
-T | Él es mozo en un bar. | Ele é garçom num bar. ~ Ele é garçom em um bar. | Mozo es *garçom*, sin «un», y *em + um* = *num*.
+T | Él es mozo en un bar. | Ele é garçom num bar. ~ Ele é garçom em um bar. | Mozo es *garçom*, y el oficio va sin «un». «En un» se pega: *num*.
 X | A Ana trabalha {numa oficina=num escritório} de advogados. | *Oficina* es un taller de autos. Donde trabajan los abogados es *o escritório*.
 # 6
 E | ___ eu corro na praia. | De manhã / Na manhã / A manhã | «A la mañana» es *de manhã*.

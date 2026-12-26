@@ -47,5 +47,5 @@ E | Começou ___ chover. | a / de / em | Empezar **a**: igual que en castellano.
 E | Parei ___ fumar no ano passado. | de / a / em | «Dejar de» es *parar de*.
 E | Ela voltou ___ estudar. (otra vez) | a / de / em | «Volvió **a** estudiar»: *voltou a*.
 X | {Deixei a=Deixei de} comer carne. | *Deixar de*, como «dejar de».
-T | De repente empezó a llover. | De repente começou a chover. | *Começou a*, con *ç*.
+T | De repente empezó a llover. | De repente começou a chover. ~ De repente, começou a chover. | *Começou a*, con *ç*.
 D | Eu estava dormindo quando você ligou. | *Estava dormindo* y *ligou*: el fondo y lo que lo corta.

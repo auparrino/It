@@ -28,12 +28,12 @@ E | Você ___ descansar mais. (consejo) | deveria / devia ter / deverá | «Debe
 E | ___ ir à praia hoje? (lo proponés) | Que tal / Por que / Quanto | Para proponer: *que tal* + infinitivo.
 Q | Aconsejalo con «No seu lugar». | (yo tomaría un taxi: pegar um táxi) | No seu lugar, eu pegaria um táxi. ~ No seu lugar eu pegaria um táxi. | «En tu lugar»: *no seu lugar*.
 T | Deberías hablar con ella. | Você deveria falar com ela. ~ Você devia falar com ela. ~ Deveria falar com ela. | *Deveria* + infinitivo.
-T | Yo que vos, no iría. | No seu lugar, eu não iria. ~ No seu lugar eu não iria. ~ Se eu fosse você, não iria. ~ Se eu fosse você, eu não iria. ~ No seu lugar, eu não ia. | «Yo que vos» es *no seu lugar*.
+T | Yo que vos, esperaría. | No seu lugar, eu esperaria. ~ No seu lugar, esperaria. ~ No seu lugar eu esperaria. ~ No seu lugar, eu esperava. ~ Se eu fosse você, esperaria. ~ Se eu fosse você, eu esperaria. ~ Se eu fosse você, eu esperava. | *No seu lugar*, «en tu lugar», y *esperaria*.
 # 5
 Q | Contalo: empezá con «Ela disse que». | «Vou chegar tarde.» | Ela disse que chegaria tarde. ~ Ela disse que ia chegar tarde. | *Vou chegar* pasa a *chegaria* o *ia chegar*.
 Q | Contalo: empezá con «Eles disseram que». | «Vamos ajudar.» | Eles disseram que ajudariam. ~ Eles disseram que iam ajudar. | *Vamos* pasa a *iam*, o el verbo a *-iam*.
 E | Ele prometeu que ___ no sábado. | ligaria / ligou / ligue | Desde el pasado, el futuro es *ligaria*, o *ia ligar*.
-T | Dijo que vendría. (él) | Ele disse que viria. ~ Ele disse que ia vir. ~ Ele falou que viria. ~ Ele falou que ia vir. ~ Ele disse que vinha. | *Vir* + *-ia* = *viria*, sin «d».
+T | Dijo que vendría el lunes. (él) | Ele disse que viria na segunda. ~ Ele disse que ia vir na segunda. ~ Ele disse que vinha na segunda. ~ Ele falou que viria na segunda. ~ Ele falou que ia vir na segunda. ~ Disse que viria na segunda. ~ Ele disse que viria na segunda-feira. | *Vir* entero y *-ia*: *viria*, sin la «d» de «vendría».
 # 6
 P | Te invitan y no podés. | ¿Cuál suena bien brasileño? | Poxa, adoraria, mas não vai dar. / Não posso, obrigado, tchau. / Não quero, estou cansado. | Lamentás, das una razón y dejás la puerta abierta.
 P | *Não vai dar*. ¿Qué te dicen? | — Vamos ao cinema? — Não vai dar. | que no puede / que no te lo presta / que no pasa nada | *Não dá* es «no se puede».

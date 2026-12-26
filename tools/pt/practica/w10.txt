@@ -10,7 +10,7 @@ T | Mis padres viven en Córdoba. | Os meus pais moram em Córdoba. ~ Meus pais 
 T | Nuestro perro se llama Tango. | O nosso cachorro se chama Tango. ~ Nosso cachorro se chama Tango. ~ O nosso cão se chama Tango. ~ Nosso cão se chama Tango. | Perro es *cachorro*, y «nuestro», *nosso*.
 # 1
 P | *Minha casa* o *a minha casa*: ¿cuál está bien? | (mi casa) | las dos / solo «minha casa» / solo «a minha casa» | El artículo se pone o no, y significa lo mismo.
-H | Estou ___ minha casa. (em + a) | na ~ em | Con artículo, *em + a* = *na*. Sin él, *em minha casa*.
+H | Estou ___ minha casa. (em + a) | na ~ em | Con el artículo, *em* y *a* se pegan: *na minha casa*. Sin él, *em minha casa*.
 X | O carro {de o meu=do meu} pai é novo. | Con artículo se juntan: *do meu pai*.
 # 2
 E | Falo com o João: qual é o ___ telefone? | seu / dele / dela | Hablás con él: *seu* es «tu».
@@ -34,14 +34,14 @@ E | O que é ___? (eso) | isso / esse / essa | No nombrás la cosa: *isso*, que 
 E | ___ é meu. (esto) | Isto / Este / Esta | Sin nombrar la cosa: *isto*.
 X | O que é {eso=isso}? | «Eso» es *isso*, con *i*.
 P | *Isso mesmo!* ¿Qué te dicen? | Isso mesmo! | ¡Exacto! / ¡Lo mismo de siempre! / ¡Eso no! | «Eso mismo»: te dan la razón.
-T | ¿Qué es esto? | O que é isto? ~ O que é isso? | *Isto*, y al hablar mucha gente dice *isso*.
+T | ¿Qué es esto? | O que é isto? ~ O que é isso? ~ Que parada é essa? | *Isto*, y al hablar mucha gente dice *isso*.
 # 5
-E | Moro ___ prédio. (en este) | neste / em este / nesta | *Em + este* = *neste*.
-E | Não gosto ___ cor. (de esa) | dessa / de essa / desse | *De + essa* = *dessa*.
-H | ___ rua tem uma padaria. (en aquella) | Naquela | *Em + aquela* = *naquela*.
-H | Gosto ___ praia. (de esta) | desta | *De + esta* = *desta*.
+E | Moro ___ prédio. (en este) | neste / em este / nesta | «En» es *em*, y con *este* se pega en una sola palabra: *neste*.
+E | Não gosto ___ cor. (de esa) | dessa / de essa / desse | «De» es *de*, y con *essa* se pega en una sola palabra: *dessa*.
+H | ___ rua tem uma padaria. (en aquella) | Naquela | «En» es *em*, y con *aquela* se pega en una sola palabra: *naquela*.
+H | Gosto ___ praia. (de esta) | desta | «De» es *de*, y con *esta* se pega en una sola palabra: *desta*.
 X | Trabalho {em este=neste} banco. | Se juntan siempre: *neste*.
-T | Vivo en esta calle. | Moro nesta rua. ~ Eu moro nesta rua. ~ Moro nessa rua. ~ Eu moro nessa rua. | *Em + esta* = *nesta*.
+T | Vivo en esta calle. | Moro nesta rua. ~ Eu moro nesta rua. ~ Moro nessa rua. ~ Eu moro nessa rua. | «En» es *em*, y con *esta* se pega en una sola palabra: *nesta*.
 # 6
 E | Os meus ___ moram na Argentina. (papá y mamá) | pais / padres / países | *Pais* son los padres. *Padre* es el cura.
 E | O pai do meu marido é o meu ___. | sogro / genro / avô | *Sogro* es el suegro.
@@ -54,13 +54,13 @@ D | O carro dele está na rua. | *Dele* suena «dêli», con la *e* cerrada.
 # 2
 E | Os vizinhos vendem o carro ___. (de ellos) | deles / dele / seus | «De ellos»: *deles*, en plural, por los dueños.
 Q | Decilo como al hablar, con «dela». | A Bia mora com seus pais. | A Bia mora com os pais dela. | «Con sus padres», de ella: *os pais dela*.
-Q | Decí de quién es, sin repetir el nombre. | o quarto do Pedro → o quarto ___ | dele | *De + ele* = *dele*.
+Q | Decí de quién es, sin repetir el nombre. | o quarto do Pedro → o quarto ___ | dele | «De» es *de*, y con *ele* se pega en una sola palabra: *dele*.
 # 3
 E | ___ mulheres ali são minhas tias. (allá) | Aquelas / Estas / Aqueles | *Mulheres* es femenino plural: *aquelas*.
 Q | Pasalo al plural. | este livro → ___ livros | estes | *Este, estes*, como en castellano.
 # 5
-Q | Juntá las dos palabras. | Moro (em + esse) bairro. | nesse | *Em + esse* = *nesse*.
-Q | Juntá las dos palabras. | Gosto (de + aquele) bar. | daquele | *De + aquele* = *daquele*.
+Q | Juntá las dos palabras. | Moro (em + esse) bairro. | nesse | «En» es *em*, y con *esse* se pega en una sola palabra: *nesse*.
+Q | Juntá las dos palabras. | Gosto (de + aquele) bar. | daquele | «De» es *de*, y con *aquele* se pega en una sola palabra: *daquele*.
 # 6
 E | O filho da minha irmã é o meu ___. | sobrinho / primo / neto | El hijo de tu hermana es *sobrinho*, con *nh*.
 X | Os meus {padres=pais} têm uma casa na praia. | *Padres* son curas. Los padres son *pais*.

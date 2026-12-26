@@ -1,12 +1,12 @@
 # 0
 E | Vou ___ praia. | à / a / ao | *Ir a* + *a praia*: dos *a* en una, *à praia*.
-E | Fomos ___ lojas do centro. | às / as / aos | *A* + *as lojas* = *às lojas*.
+E | Fomos ___ lojas do centro. | às / as / aos | «A» es *a*, y con *as lojas* las dos *a* se escriben en una, con tilde: *às lojas*.
 E | Conheço ___ praia de Ipanema. | a / à / ao | *Conhecer* va directo: solo el artículo, sin tilde.
 Q | Complete com «a» ou «à». | Entreguei o livro ___ professora. | à | «Le entregué **a la** profesora»: *à*.
 Q | Complete com «a» ou «à». | Visitei ___ minha avó. | a | *Visitar* va directo: queda solo el artículo.
 X | Todo domingo vou {a=à} feira. | «Voy **a la** feria»: *à feira*.
 X | Comprei {à=a} camisa azul. | «Compré **la** camisa»: solo el artículo, sin tilde.
-T | Voy a la playa. (ahora) | Vou à praia. ~ Eu vou à praia. ~ Estou indo à praia. ~ Vou para a praia. ~ Vou pra praia. | «A la» se escribe *à*.
+T | Voy a la farmacia. (ahora) | Vou à farmácia. ~ Eu vou à farmácia. ~ Estou indo à farmácia. ~ Eu estou indo à farmácia. ~ Vou para a farmácia. ~ Vou pra farmácia. ~ Vou na farmácia. | «A la» se escribe *à*.
 # 1
 Q | Troque «cinema» por «praia». | Fui ao cinema. | Fui à praia. ~ Eu fui à praia. | Donde con el masculino va *ao*, con el femenino va *à*.
 Q | Troque «o Rafa» por «a Bia». | Conheço o Rafa. | Conheço a Bia. ~ Eu conheço a Bia. | Con el masculino va *o*, sin *a*: entonces *a Bia*, sin tilde.
@@ -30,8 +30,8 @@ E | Nunca fui ___ Salvador. | a / à / ao | Volto **de** Salvador: *a Salvador*,
 Q | Complete pensando na volta. | Volto da Argentina. → Vou ___ Argentina. | à | *Da* en la vuelta, *à* en la ida.
 Q | Complete pensando na volta. | Volto de Roma. → Vou ___ Roma. | a | *De* en la vuelta, *a* sin tilde en la ida.
 # 5
-E | Ontem voltamos ___ bar da Lapa. («a aquel») | àquele / aquele / àquela | *A* + *aquele* = *àquele*. *Bar* es masculino.
-E | Não dei importância ___. («a aquello») | àquilo / aquilo / àquele | *A* + *aquilo* = *àquilo*.
+E | Ontem voltamos ___ bar da Lapa. («a aquel») | àquele / aquele / àquela | «A» es *a*, y con *aquele* las dos *a* se escriben en una, con tilde: *àquele*. *Bar* es masculino.
+E | Não dei importância ___. («a aquello») | àquilo / aquilo / àquele | «A» es *a*, y con *aquilo* las dos *a* se escriben en una, con tilde: *àquilo*.
 X | Refiro-me {aquela=àquela} reunião de ontem. | «Me refiero **a** aquella»: *a* + *aquela* = *àquela*.
 # 6
 E | Fique ___ vontade! | à / a / ao | «Ponete cómodo»: *à vontade*, frase hecha.
@@ -49,5 +49,5 @@ E | A obra termina daqui ___ três meses. | a / há / à | Mira para adelante: *
 E | O metrô fica ___ cem metros daqui. | a / há / à | Mide una distancia: *a*, sin tilde.
 X | Moro aqui {a=há} dez anos. | «Hace diez años»: *há*, con *h*.
 T | Vuelvo dentro de una semana. | Volto daqui a uma semana. ~ Eu volto daqui a uma semana. ~ Volto em uma semana. | «Dentro de» es *daqui a*.
-E | O voo atrasou devido ___ chuva. | à / a / há | *Devido a* + *a chuva* = *devido à chuva*.
+E | O voo atrasou devido ___ chuva. | à / a / há | Acá *devido* pide *a*, y *a* con *a chuva* se pega: *devido à chuva*.
 D | Às vezes a gente vai à praia. | *À* suena igual que *a*: la tilde es solo para escribir.

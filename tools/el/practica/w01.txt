@@ -55,18 +55,18 @@ H | ___αλάτα (ensalada) | σ | Al principio de la palabra va *σ*.
 H | σεισμό___ (terremoto) | ς | Al final de la palabra va *ς*.
 # 6
 P | ¿Qué decís? | Entrás a un negocio a la mañana y hay varias personas. | Καλημέρα σας! / Καλημέρα σου! / Καληνύχτα σας! | A varios se les dice *σας*. Y a la mañana, *καλημέρα*.
-P | ¿Qué decís? | Te despedís de un amigo. | Γεια σου! / Γεια σας! / Καλημέρα! | *Γεια* sirve también de chau. A uno solo, *σου*.
+P | ¿Qué decís? | Te despedís de un amigo. | Γεια σου! / Γεια σας! / Συγγνώμη! | *Γεια* sirve también de chau. A uno solo, *σου*.
 T | ¡Buen día! | Καλημέρα! ~ Καλημέρα ~ Καλημέρα σας! ~ Καλημέρα σου! | *Καλημέρα*, todo junto: hasta el mediodía.
 T | ¡Hola! (a varias personas) | Γεια σας! ~ Γεια σας | A varios, *σας*.
 T | Buenas noches. (te vas a dormir) | Καληνύχτα! ~ Καληνύχτα ~ Καληνύχτα σας! ~ Καληνύχτα σου! | *Καληνύχτα* es para despedirse.
 # 7
 P | ¿Qué decís? | Pisás a alguien sin querer. | Συγγνώμη! / Παρακαλώ! / Ευχαριστώ! | *Συγγνώμη* es «perdón».
-T | Gracias. – De nada. | Ευχαριστώ. – Παρακαλώ. ~ Ευχαριστώ! – Παρακαλώ! | «De nada» es *παρακαλώ*.
+T | Gracias. – De nada. | Ευχαριστώ. – Παρακαλώ. ~ Ευχαριστώ! – Παρακαλώ! ~ Ευχαριστώ. Παρακαλώ. ~ Ευχαριστώ. - Παρακαλώ. ~ Ευχαριστώ - Παρακαλώ ~ Ευχαριστώ, παρακαλώ. ~ Ευχαριστώ παρακαλώ | «De nada» es *παρακαλώ*.
 T | Muchas gracias. | Ευχαριστώ πολύ. ~ Ευχαριστώ πολύ! ~ Ευχαριστώ πάρα πολύ! | *Πολύ* va detrás: «gracias mucho».
 # 8
 P | ¿Qué contestás? | Τι κάνεις; (andás más o menos) | Έτσι κι έτσι. / Πολύ καλά! / Παρακαλώ. | *Έτσι κι έτσι*: «así y así», más o menos.
-T | ¿Cómo andás? (a un amigo) | Τι κάνεις; ~ Τι κάνεις ~ Εσύ τι κάνεις; | *Τι κάνεις;* Y la pregunta termina con «;».
-T | Bien, gracias. ¿Y vos? | Καλά, ευχαριστώ. Εσύ; ~ Καλά, ευχαριστώ. Εσύ ~ Καλά, ευχαριστώ, εσύ; ~ Καλά, ευχαριστώ. Κι εσύ; | *Εσύ;* solo ya pregunta «¿y vos?».
+T | ¿Cómo andás? (a un amigo) | Τι κάνεις; ~ Τι κάνεις ~ Εσύ τι κάνεις; ~ Πώς είσαι; | *Τι κάνεις;* Y la pregunta termina con «;».
+T | Bien, gracias. ¿Y vos? | Καλά, ευχαριστώ. Εσύ; ~ Καλά, ευχαριστώ. Εσύ ~ Καλά, ευχαριστώ, εσύ; ~ Καλά, ευχαριστώ. Κι εσύ; ~ Καλά, ευχαριστώ, κι εσύ; ~ Καλά, ευχαριστώ. Και εσύ; ~ Καλά, ευχαριστώ, και εσύ; ~ Καλά ευχαριστώ, κι εσύ; ~ Καλά ευχαριστώ, εσύ; | *Εσύ;* solo ya pregunta «¿y vos?».
 D | Τι κάνεις; | «Ti kánis»: *ει* suena «i».
 D | Καλησπέρα! | La «i» de *καλησπέρα* se escribe con *η*.
 D | Παρακαλώ! | Termina en *ώ*, con la otra «o».

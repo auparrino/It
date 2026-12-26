@@ -47,3 +47,28 @@ cx-c-8-02 | Que tu vai fazer no sábado? | la consigna pide «é que»
 cx-c-8-02 | Tu vai fazer o quê no sábado? | la consigna pide «é que»
 cx-c-8-02 | O que você vai fazer neste sábado? | la consigna pide «é que»
 cx-c-8-02 | O que você vai fazer este sábado? | la consigna pide «é que»
+# práctica nueva (tools/pt/practica)
+s4 b7 «Ovo, ovos: la o que se abre» | como una u | habla de la «o» de *ovo*; en pr01-032 se pregunta por la «l» final de *Brasil*
+pr01-004 | Tchau, até logo! | acá te saludan al llegar: despedirse no contesta «Oi, tudo bem?»
+pr06-033 | Fica para a próxima! | la situación es otra: acá te prendés al plan
+pr07-019 | Hoje é terça-feira. | la consigna pide el miércoles
+pr09-019 | Chego no aeroporto às dez. | pide la de un texto escrito; al hablar vale *no*, y la nota lo dice
+pr09-032 | Vire à direita. | la consigna pide la izquierda
+pr09-033 | doblo a la derecha | es otra indicación: acá dicen «segue em frente»
+pr12-003 | Fala devagar, por favor. | acá se le habla a un desconocido: va *fale*
+pr12-021 | que no puede | es otra frase: *pode deixar* dice que se ocupa él
+pr16-015 | Eu o vi ontem. | pregunta cuál se oye en la calle; *eu o vi* es de texto
+pr28-019 | se eu tivesse tempo | pregunta cuál todavía puede pasar; las dos frases son correctas
+pr32-026 | Dizem que o bairro vai mudar. | pregunta cuál es la más formal; las tres son correctas
+pr32-026 | O pessoal tá falando que o bairro vai mudar. | pregunta cuál es la más formal; las tres son correctas
+pr32-027 | Precisa-se de garçom. | pregunta cuál se oye en la calle; esta es de cartel
+pr32-045 | Diz-se que o bairro vai mudar. | pide la del habla; *diz-se* es de texto
+pr33-001 | Ela disse-me a verdade. | pide la del habla en Brasil; esta es de escritura
+pr33-001 | Dir-me-á a verdade. | pide la del habla en Brasil; esta es de texto muy formal
+pr35-010 | A Bia namora com o Rafa. | pide la del texto escrito; al hablar se dice con *com*
+pr35-026 | Esqueci da senha. | pide la del texto escrito; al hablar se dice con *de*
+pr36-012 | Vou no mercado. | acá es la prueba del masculino para saber si va *à*, y esa sale con *ao*
+pr49-023 | O show foi demais. | pide la versión formal; *demais* es de charla
+pr24-012 | Apesar de ser caro, vale a pena. | la consigna pide *embora*
+pr43-013 | Envio em anexo o currículo. | la consigna pide *segue*
+pr43-013 | Eu envio em anexo o currículo. | la consigna pide *segue*

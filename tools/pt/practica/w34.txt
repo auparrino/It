@@ -29,7 +29,7 @@ T | Es barato y, además, está cerca. | É barato e, além disso, fica perto. ~
 # 5
 E | ___ da chuva forte, o jogo continuou. | Apesar / Embora / Mesmo | Sigue *da* y una cosa, sin verbo: *apesar da chuva*.
 E | ___ chova muito, falta água. | Embora / Apesar de / No entanto | Sigue un verbo cambiado: *embora chova*.
-Q | Troque «embora» por «apesar de». | Embora faça calor, ela usa casaco. → Apesar ___ calor, ela usa casaco. | do | *Apesar de* + *o calor* = *apesar do calor*, sin verbo.
+Q | Troque «embora» por «apesar de». | Embora faça calor, ela usa casaco. → Apesar ___ calor, ela usa casaco. | do | Acá *apesar* pide *de*, y *de* con *o calor* se pega: *apesar do calor*. Y va sin verbo.
 Q | Troque «apesar de» por «embora». | Apesar do preço alto, vendeu muito. → Embora o preço ___ alto, vendeu muito. | fosse ~ seja | *Embora* pide un verbo cambiado: *fosse*, porque ya pasó.
 T | A pesar de estar cansada, fui a la fiesta. | Apesar de estar cansada, fui à festa. ~ Apesar de estar cansada, eu fui à festa. ~ Apesar de cansada, fui à festa. | *Apesar de* + infinitivo: la misma persona hace las dos cosas.
 # 6

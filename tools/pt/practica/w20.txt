@@ -15,7 +15,7 @@ E | ___ vi ninguém na festa. | Não / Nada / Nenhum | Con *ninguém* detrás de
 T | No comí nada. | Não comi nada. ~ Eu não comi nada. | Igual que en castellano: *não… nada*.
 # 3
 E | — Não gosto de frio. — Eu também ___. | não / nem / nada | «Yo tampoco»: *eu também não*.
-T | Yo tampoco. (con «também») | Eu também não. | «Yo también no», palabra por palabra.
+T | — No voy. — Yo tampoco. (con «também») | — Não vou. — Eu também não. ~ Não vou. Eu também não. ~ — Eu não vou. — Eu também não. ~ Eu não vou. Eu também não. | «Yo también no», palabra por palabra.
 X | — Não vou. — Eu {tampouco não=também não}. | Lo que se dice es *eu também não* o *nem eu*.
 # 5
 E | Comi ___, estou cheio. | demais / muita / muitos | «Demasiado» es *demais*, y va detrás.

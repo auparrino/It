@@ -16,14 +16,14 @@ E | Eu queria que você ___. | viesse / viera / vier | «Que vinieras» es *vies
 X | Se eu {falara=falasse} francês, moraria em Paris. | «Si hablara» es *falasse*. *Falara* es «había hablado».
 X | Eu queria que ele {dissera=dissesse} a verdade. | «Que dijera» es *dissesse*.
 P | «Ele dissera a verdade.» Mentiu? | Ele dissera a verdade. | no: había dicho la verdad / sí: ojalá la dijera / no se sabe: quizás la diga | *Dissera* es «había dicho».
-T | Si supiera la respuesta, te la diría. (sin «la») | Se eu soubesse a resposta, te diria. ~ Se eu soubesse a resposta, eu te diria. ~ Se soubesse a resposta, te diria. ~ Se eu soubesse a resposta, eu te dizia. ~ Se eu soubesse a resposta, diria a você. | «Supiera» es *soubesse*, no *soubera*.
+T | Si supiera la respuesta, te la diría. (sin «la») | Se eu soubesse a resposta, te diria. ~ Se eu soubesse a resposta, eu te diria. ~ Se soubesse a resposta, te diria. ~ Se eu soubesse a resposta, eu te dizia. ~ Se eu soubesse a resposta, diria a você. ~ Eu te diria se soubesse a resposta. ~ Se soubesse a resposta, eu te diria. | «Supiera» es *soubesse*, no *soubera*.
 # 2
 P | Qual é a da conversa? | (ya me había ido) | Eu já tinha ido embora. / Eu já havia ido embora. / Eu já fora embora. | *Tinha* se habla, *havia* se escribe, y *fora* es de novela.
 Q | Passe para um texto cuidado, com «haver». | O governo tinha prometido obras. | O governo havia prometido obras. | *Tinha* pasa a *havia*.
 Q | Passe para a fala. | A moça partira sem dizer nada. | A moça tinha partido sem dizer nada. | *Partira* es *tinha partido*.
 E | Quando o ônibus passou, eu já ___ ido embora. | tinha / tenho / terei | Pasó antes: *tinha ido*.
 T | Cuando llamaste, yo ya había comido. | Quando você ligou, eu já tinha comido. ~ Quando você ligou, eu já havia comido. | *Tinha comido* al hablar; *havia comido* en un texto.
-T | Nunca había visto tanta gente. | Nunca tinha visto tanta gente. ~ Eu nunca tinha visto tanta gente. ~ Nunca havia visto tanta gente. ~ Eu nunca havia visto tanta gente. | *Tinha visto*: «había visto».
+T | Nunca había estado acá. | Nunca tinha estado aqui. ~ Eu nunca tinha estado aqui. ~ Nunca havia estado aqui. ~ Eu nunca havia estado aqui. ~ Nunca tinha vindo aqui. ~ Eu nunca tinha vindo aqui. | *Tinha estado*: «había estado».
 # 3
 P | Num jornal: «o incêndio começara de madrugada». Quando começou? | O jornal informou que o incêndio começara de madrugada. | antes de la noticia / mientras lo contaban / todavía no empezó | *Começara* es «había empezado».
 P | Num conto: «Quando ele voltou, o pai já morrera.» O que aconteceu primeiro? | Quando ele voltou, o pai já morrera. | la muerte del padre / la vuelta / las dos cosas juntas | *Morrera* es «había muerto»: pasó antes.

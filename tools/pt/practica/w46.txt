@@ -44,7 +44,7 @@ X | A ponte tem dois quilômetros de {cumprimento=comprimento}. | El largo, con 
 P | «A ideia veio de encontro ao que eu queria.» Gostou? | A ideia veio de encontro ao que eu queria. | no: choca con lo que quería / sí: es justo lo que quería / no se sabe: falta información | *De encontro a* es «contra». A favor sería *ao encontro de*.
 Q | Complete: «senão» ou «se não»? | ___ chover, a gente sai. Corre, ___ a gente se atrasa! | Se não || senão | «Si no llueve», separado; «de lo contrario», junto.
 T | Apurate, si no perdemos el tren. (apurarse: correr; con «a gente») | Corre, senão a gente perde o trem. ~ Corre, senão a gente perde o trem! ~ Corra, senão a gente perde o trem. ~ Corre, senão a gente vai perder o trem. | *Senão*, todo junto: «de lo contrario».
-T | Si no llueve, vamos a la playa. (con «a gente») | Se não chover, a gente vai à praia. ~ Se não chover, a gente vai para a praia. ~ Se não chover, a gente vai pra praia. | *Se não*, separado, y *chover*, que mira para adelante.
+T | Si no llueve, vamos a la plaza. (con «a gente») | Se não chover, a gente vai à praça. ~ Se não chover, a gente vai para a praça. ~ Se não chover, a gente vai pra praça. | *Se não*, separado, y *chover*, que mira para adelante.
 # 2
 Q | Escreva como hoje, sem o acento que perdeu. | idéia → ___ | ideia | Desde el último acuerdo va sin tilde: *ideia*.
 Q | Escreva como hoje, sem o acento que perdeu. | vôo → ___ | voo | Perdió el sombrerito: *voo*.

@@ -11,39 +11,39 @@ H | Moro com ___ amigos do trabalho. (unos) | uns | «Unos» es *uns*: la *m* de
 H | Tem ___ lojas na praça. (unas) | umas | «Unas» es *umas*.
 # 2
 E | Estou ___ hotel. | no / na / em o | *Em* + *o* se juntan siempre: *no*.
-E | A Bia está ___ praia. | na / no / em a | *Em* + *a* = *na*.
+E | A Bia está ___ praia. | na / no / em a | «En» es *em*, y con *a* se pega en una sola palabra: *na*.
 E | Tem uma padaria ___ minha rua. | na / no / da | *A rua*: «en mi calle», *na minha rua*.
-E | Moro ___ prédio antigo. (en un) | num / numa / no | *Em* + *um* = *num*. *Prédio* es masculino.
-E | Ele trabalha ___ loja. (en una) | numa / num / na | *Em* + *uma* = *numa*, con *m*.
+E | Moro ___ prédio antigo. (en un) | num / numa / no | «En» es *em*, y con *um* se pega en una sola palabra: *num*. *Prédio* es masculino.
+E | Ele trabalha ___ loja. (en una) | numa / num / na | «En» es *em*, y con *uma* se pega en una sola palabra: *numa*. Con *m*.
 H | As chaves estão ___ mesa. (en la) | na | «En la» es una sola palabra: *na*.
-H | Os turistas estão ___ hotéis. (en los) | nos | *Em* + *os* = *nos*.
+H | Os turistas estão ___ hotéis. (en los) | nos | «En» es *em*, y con *os* se pega en una sola palabra: *nos*.
 X | Estou {en el=no} banco. | «En el» es *no*, una sola palabra. No quiere decir «no».
 X | O café está {em a=na} mesa. | *Em* nunca queda suelta delante de *a*: *na*.
 T | Estoy en el hotel. | Estou no hotel. ~ Eu estou no hotel. | *No* es «en el». El «no» de negar es *não*.
-T | La panadería está en la plaza. | A padaria fica na praça. ~ A padaria está na praça. ~ A padaria é na praça. | «En la» = *na*. Para un edificio, lo más usado es *fica*.
+T | La panadería está en la plaza. | A padaria fica na praça. ~ A padaria está na praça. ~ A padaria é na praça. | «En la» se dice en una palabra: *na*. Para un edificio, lo más usado es *fica*.
 T | No estoy en casa. | Não estou em casa. ~ Eu não estou em casa. | *Não* niega. *Em casa* va sin artículo, como acá.
 P | ¿Qué quiere decir *no*? | Estou no bar. | en el / no / del | *No* es *em + o*, «en el». Para negar, *não*.
 D | Ela está na loja da praça. | *Na* y *da*, cortitas y pegadas a lo que sigue.
 # 3
 E | A casa ___ Bia é linda. | da / do / de a | Con el nombre de una mujer va artículo: *de + a* = *da*.
-E | O carro ___ João é preto. | do / da / de o | *De + o* = *do*: *o João*.
+E | O carro ___ João é preto. | do / da / de o | «De» es *de*, y con *o* se pega en una sola palabra: *do*. El nombre va con *o*: *o João*.
 E | Sou ___ Buenos Aires. | de / do / da | Las ciudades van casi siempre sin artículo: *de*.
 E | Sou ___ Rio. | do / de / da | *O Rio* sí lleva artículo: *do Rio*.
-H | O nome ___ rua é Lapa. (de la) | da | *De + a* = *da*.
-H | A praia ___ turistas é Copacabana. (de los) | dos | *De + os* = *dos*. No es el número: «dos» es *dois*.
+H | O nome ___ rua é Lapa. (de la) | da | «De» es *de*, y con *a* se pega en una sola palabra: *da*.
+H | A praia ___ turistas é Copacabana. (de los) | dos | «De» es *de*, y con *os* se pega en una sola palabra: *dos*. No es el número: «dos» es *dois*.
 X | É a casa {de la=da} Ana. | «De la» es una sola palabra: *da*.
 X | O dono {de o=do} bar é argentino. (dono: dueño) | *De* y *o* se juntan siempre: *do*.
 P | ¿Qué quiere decir *dos*? | a casa dos amigos | de los / dos / de ellos | *De + os*. El número es *dois* o *duas*.
-T | La casa de los amigos es grande. | A casa dos amigos é grande. | «De los» = *dos*.
+T | La casa de los amigos es grande. | A casa dos amigos é grande. | «De los» se dice en una palabra: *dos*, de *de* y *os*.
 T | La llave del hotel está acá. | A chave do hotel está aqui. | *De* y *o* se juntan: «del» es *do*.
 # 4
-E | Um passeio ___ praça. (por la) | pela / pelo / por a | *Por + a* = *pela*.
-E | Um passeio ___ centro. (por el) | pelo / pela / por o | *Por + o* = *pelo*. No tiene nada que ver con el pelo.
-E | Uma visita ___ museu. (al) | ao / à / no | *A + o* = *ao*.
-H | Uma visita ___ praia. (a la) | à | *A + a* = *à*, con la tilde para el otro lado.
-X | Um passeio {por el=pelo} parque. | *Por + o* = *pelo*, una sola palabra.
+E | Um passeio ___ praça. (por la) | pela / pelo / por a | «Por» es *por*, y con *a* se pega en una sola palabra: *pela*.
+E | Um passeio ___ centro. (por el) | pelo / pela / por o | «Por» es *por*, y con *o* se pega en una sola palabra: *pelo*. No tiene nada que ver con el pelo.
+E | Uma visita ___ museu. (al) | ao / à / no | «A» es *a*, y con *o* se pega en una sola palabra: *ao*.
+H | Uma visita ___ praia. (a la) | à | «A» es *a*, y con *a* las dos *a* se escriben en una, con tilde: *à*.
+X | Um passeio {por el=pelo} parque. | «Por» es *por*, y con *o* se pega en una sola palabra: *pelo*.
 P | ¿Qué avisa la tilde de *à*? | um passeio à praia | que hay dos «a» juntas / que se dice más fuerte / que es una pregunta | La *a* de «a» y la *a* de «la»: *a + a = à*.
-T | Un paseo por la playa. | Um passeio pela praia. | «Por la» = *pela*.
+T | Un paseo por la playa. | Um passeio pela praia. | «Por la» se dice en una palabra: *pela*, de *por* y *a*.
 # 5
 E | ___ minha casa é pequena. | A / O / As | El artículo delante de «mi» es opcional; si va, concuerda con la cosa: *a casa*.
 E | ___ João está no bar. | O / A / Os | En buena parte de Brasil los nombres llevan artículo: *o João*.
@@ -55,15 +55,15 @@ E | O hotel fica perto ___ praia. | da / na / a | *Perto de* + *a praia*: *perto
 E | O banco fica em frente ___ hotel. | ao / à / no | *Em frente a* + *o*: *em frente ao*.
 E | A chave está ___ da mesa. (arriba) | em cima / embaixo / atrás | «Arriba de» es *em cima de*.
 H | A loja fica ___ do banco. (al lado) | ao lado ~ do lado | «Al lado del»: *ao lado do*. Al hablar también se oye *do lado do*.
-X | O bar está perto {de el=do} hotel. | *De + o* = *do*: *perto do hotel*.
-T | El bar está lejos del hotel. | O bar fica longe do hotel. ~ O bar está longe do hotel. ~ O bar é longe do hotel. | *Longe de* + *o* = *longe do*.
-T | La panadería está cerca de la plaza. | A padaria fica perto da praça. ~ A padaria está perto da praça. ~ A padaria é perto da praça. | *Perto de* + *a* = *perto da*.
+X | O bar está perto {de el=do} hotel. | «De» es *de*, y con *o* se pega en una sola palabra: *perto do hotel*.
+T | El bar está lejos del hotel. | O bar fica longe do hotel. ~ O bar está longe do hotel. ~ O bar é longe do hotel. | Acá *longe* pide *de*, y *de* con *o* se pega: *longe do*.
+T | La panadería está cerca de la plaza. | A padaria fica perto da praça. ~ A padaria está perto da praça. ~ A padaria é perto da praça. | Acá *perto* pide *de*, y *de* con *a* se pega: *perto da*.
 D | O hotel fica em frente ao banco. | *Ao* suena «au».
 # 2
-Q | Uní las dos partes. | Estou + em + o + centro. → Estou ___ centro. | no | *Em + o* = *no*, siempre en una palabra.
-E | Tem muita gente ___ ruas. | nas / nos / em as | *Em + as* = *nas*.
+Q | Uní las dos partes. | Estou + em + o + centro. → Estou ___ centro. | no | «En» es *em*, y con *o* se pega en una sola palabra: *no*.
+E | Tem muita gente ___ ruas. | nas / nos / em as | «En» es *em*, y con *as* se pega en una sola palabra: *nas*.
 # 5
 E | Estou na casa ___ Pedro. | do / da / de o | *O Pedro*: *de + o* = *do*.
 # 6
-E | A escola fica longe ___ centro. | do / no / da | *Longe de* + *o centro* = *longe do centro*.
-T | El hotel está enfrente de la playa. | O hotel fica em frente à praia. ~ O hotel está em frente à praia. ~ O hotel é em frente à praia. ~ O hotel fica em frente da praia. ~ O hotel está em frente da praia. | *Em frente a* + *a* = *em frente à*.
+E | A escola fica longe ___ centro. | do / no / da | Acá *longe* pide *de*, y *de* con *o centro* se pega: *longe do centro*.
+T | El hotel está enfrente de la playa. | O hotel fica em frente à praia. ~ O hotel está em frente à praia. ~ O hotel é em frente à praia. ~ O hotel fica em frente da praia. ~ O hotel está em frente da praia. | Acá *em frente* pide *a*, y *a* con *a* se pega: *em frente à*.

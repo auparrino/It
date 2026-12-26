@@ -8,7 +8,7 @@ X | Eu {lo=o} vi ontem. | «Lo» es *o*: la *l* no va.
 E | ___ passa o sal? | Me / Mim / Eu | Al hablar, *me* abre la frase: *me passa*.
 Q | Pedíselo a un amigo, empezando por «Me». | (que te preste la birome: emprestar a caneta) | Me empresta a caneta? ~ Me empresta sua caneta? ~ Me empresta a sua caneta? ~ Me empresta a caneta, por favor? | *Me* adelante: nada de «prestame».
 Q | Decilo como en una charla, empezando por «Me». | Dá-me um copo d'água. | Me dá um copo d'água. | En una charla, en Brasil, *me* va delante.
-T | Llamame mañana. (llamar: ligar; a un amigo) | Me liga amanhã. ~ Me liga amanhã! ~ Me ligue amanhã. | *Me* primero, y después el verbo.
+T | Llamame el lunes. (llamar: ligar; a un amigo) | Me liga na segunda. ~ Me liga na segunda! ~ Me ligue na segunda. ~ Me liga na segunda-feira. ~ Me ligue na segunda-feira. ~ Liga pra mim na segunda. ~ Liga para mim na segunda. | *Me* primero, y después el verbo.
 T | Te voy a llamar más tarde. | Vou te ligar mais tarde. ~ Eu vou te ligar mais tarde. ~ Te ligo mais tarde. ~ Eu te ligo mais tarde. | *Te* va entre los dos verbos: *vou te ligar*.
 E | Ela não ___ escutou. (a mí) | me / mim / eu | *Me*, delante del verbo.
 # 2
@@ -31,7 +31,7 @@ E | Este café é para ___? | mim / eu / me | Detrás de *para*, «mí» es *mim
 E | Você quer ir ___? (conmigo) | comigo / com mim / com eu | «Conmigo» es *comigo*, una sola palabra.
 E | Eles vão ___. (con nosotros) | conosco / comigo / com nós | *Conosco*, una sola palabra. Al hablar, *com a gente*.
 X | Isso é para {eu=mim}. | Al final, detrás de *para*, *mim*.
-P | *Isso é para eu fazer?* ¿Por qué *eu* y no *mim*? | Isso é para eu fazer? | porque *eu* hace la acción / porque es una pregunta / porque es más formal | Cuando sigue un verbo y lo hacés vos, *para eu fazer*.
+P | *Isso é para eu fazer?* ¿Por qué *eu* y no *mim*? | Isso é para eu fazer? | porque «eu» hace la acción / porque es una pregunta / porque es más formal | Cuando sigue un verbo y lo hacés vos, *para eu fazer*.
 T | Ella vino conmigo. | Ela veio comigo. | *Comigo*, y «vino» es *veio*.
 T | Sin vos no voy. | Sem você eu não vou. ~ Sem você não vou. ~ Eu não vou sem você. ~ Não vou sem você. | *Sem você*, con *m* final.
 # 6
@@ -39,7 +39,7 @@ P | *Eram tipo umas dez pessoas*. ¿Qué hace *tipo*? | Eram tipo umas dez pesso
 P | *Aí ela foi embora, entendeu?* ¿Qué busca *entendeu*? | Aí ela foi embora, entendeu? | saber si lo seguís / saber si aprobás / tomarte examen | «¿Me seguís?»: chequea que el otro lo acompaña.
 # 7
 P | Te dicen «Que casa linda!». | ¿Qué contestás? | Obrigada! É pequena, mas a gente gosta. / Sim, eu sei: é a mais bonita da rua. / De nada, você também! | Agradecés y le bajás el precio, como hacemos nosotros.
-D | Me liga quando você chegar em casa. | *Me* al principio: en Brasil, la palabrita va adelante.
+D | Me liga amanhã de manhã, por favor. | *Me* al principio: en Brasil, la palabrita va adelante.
 D | Ela não quis ir conosco. | *Conosco*: «con nosotros», una sola palabra.
 # 0
 T | Ella nos invitó. (invitar: convidar) | Ela nos convidou. ~ Ela convidou a gente. | *Nos*, delante del verbo. Al hablar también se oye *convidou a gente*.

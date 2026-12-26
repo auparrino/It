@@ -1,13 +1,13 @@
 # 0
-E | Assistimos ___ jogo na casa do Rafa. (texto escrito) | ao / o / no | *Assistir a* + *o jogo* = *ao jogo*.
-H | Ontem assisti ___ novela. (assistir a + a) | à | *A* + *a novela* = *à novela*.
+E | Assistimos ___ jogo na casa do Rafa. (texto escrito) | ao / o / no | Acá *assistir* pide *a*, y *a* con *o jogo* se pega: *ao jogo*.
+H | Ontem assisti ___ novela. (assistir a + a) | à | «A» es *a*, y con *a novela* las dos *a* se escriben en una, con tilde: *à novela*.
 P | Que quer dizer? | O enfermeiro assiste os doentes. | los atiende / los mira / los visita | Sin *a*, *assistir* es atender a un enfermo.
 T | Vimos la película en casa. (con «assistir») | Assistimos ao filme em casa. ~ Nós assistimos ao filme em casa. ~ A gente assistiu ao filme em casa. ~ Assistimos o filme em casa. ~ A gente assistiu o filme em casa. | Al escribir, *assistir **a***: *ao filme*. Hablando se oye también *o filme*.
 # 1
 E | Prefiro praia ___ montanha. (texto escrito) | a / do que / que | Se arma como «prefiero la playa **a** la montaña».
 Q | Reformule com «preferir». | Gosto mais de café do que de chá. | Prefiro café a chá. ~ Eu prefiro café a chá. | *Prefiro* una cosa *a* otra, sin *mais* ni *do que*.
 X | Prefiro {mais café=café} a chá. | *Preferir* ya quiere decir «gustar más»: el *mais* sobra.
-E | Os motoristas devem obedecer ___ sinais. (texto escrito) | aos / os / nos | *Obedecer a* + *os sinais* = *aos sinais*.
+E | Os motoristas devem obedecer ___ sinais. (texto escrito) | aos / os / nos | Acá *obedecer* pide *a*, y *a* con *os sinais* se pega: *aos sinais*.
 T | Prefiero caminar a tomar el colectivo. (tomar: pegar) | Prefiro andar a pegar o ônibus. ~ Prefiro caminhar a pegar o ônibus. ~ Prefiro andar a pegar ônibus. ~ Prefiro caminhar a pegar ônibus. ~ Prefiro ir a pé a pegar ônibus. ~ Prefiro ir a pé a pegar o ônibus. | *Prefiro* + verbo + *a* + verbo.
 # 2
 E | A Bia namora ___ Rafa. (texto escrito) | o / com o / do | *Namorar*, al escribir, va sin nada en el medio.

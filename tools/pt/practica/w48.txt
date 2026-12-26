@@ -5,8 +5,8 @@ P | Qual verbo é neutro? | O autor ___ que a cidade cresceu. | afirma / alega /
 P | «O ministro admitiu que houve erros.» Que quer dizer «admitiu»? | O ministro admitiu que houve erros. | lo reconoció / lo negó / lo prohibió | *Admitir* es conceder algo que molesta.
 # 1
 E | Concordo ___ o autor. | com / a / de | *Concordar com*: estar de acuerdo con.
-E | Ele discorda ___ proposta. | da / com a / na | *Discordar de* + *a proposta* = *da proposta*.
-E | O texto se refere ___ crise. | à / a / da | *Referir-se a* + *a crise* = *à crise*.
+E | Ele discorda ___ proposta. | da / com a / na | Acá *discordar* pide *de*, y *de* con *a proposta* se pega: *da proposta*.
+E | O texto se refere ___ crise. | à / a / da | Acá *referir-se* pide *a*, y *a* con *a crise* se pega: *à crise*.
 T | No estoy de acuerdo con la propuesta. (con «concordar») | Não concordo com a proposta. ~ Eu não concordo com a proposta. | «Estar de acuerdo» es un solo verbo: *concordar*.
 # 2
 Q | Diga de onde sai o dado, com «segundo». | (el diario: o jornal) ___, choveu muito. | Segundo o jornal | *Segundo*, sin preposición detrás.
@@ -16,7 +16,7 @@ E | Chego às oito, ___, às nove. | ou melhor / ou seja / isto é | Te corregí
 E | A loja abre às segundas; ___, amanhã está aberta. (hoje é domingo) | ou seja / ou melhor / por outro lado | Sacás lo que se entiende: «o sea».
 Q | Complete: «en otras palabras». | ___, o projeto parou. | Em outras palavras ~ Noutras palavras | *Em outras palavras*: lo decís de nuevo, más claro.
 # 4
-E | O texto trata ___ lixo na praia. | do / o / no | *Tratar de* + *o lixo* = *do lixo*.
+E | O texto trata ___ lixo na praia. | do / o / no | Acá *tratar* pide *de*, y *de* con *o lixo* se pega: *do lixo*.
 Q | Passe para o resumo, no presente. | No fim, a autora concluiu que faltava verba. → Por fim, a autora ___ que ___ verba. | conclui || falta | Un texto se cuenta en presente: *conclui*, *falta*.
 # 5
 P | «O jogador teria pedido aumento.» O jornal tem certeza? | O jogador teria pedido aumento. | no: es lo que dicen / sí: está confirmado / sí: el jugador lo dijo | *Teria pedido* avisa que no está confirmado.

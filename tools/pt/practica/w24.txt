@@ -2,7 +2,7 @@
 E | Vou falar devagar ___ você entenda. | para que / para / porque | Son dos personas, y el verbo cambió: *para que*.
 E | Vim ao Rio ___ conhecer o Cristo. | para / para que / por | La misma persona, y el verbo sin cambiar: *para*.
 Q | Uní las dos con «para que». | Deixo a chave. Ela pode entrar. | Deixo a chave para que ela possa entrar. | *Pode* pasa a *possa*.
-T | Te lo explico para que entiendas. | Eu te explico para que você entenda. ~ Te explico para que você entenda. ~ Vou te explicar para que você entenda. ~ Eu te explico para você entender. ~ Te explico para você entender. | *Para que você entenda*, y el «lo» no se dice.
+T | Te lo explico para que entiendas. | Eu te explico para que você entenda. ~ Te explico para que você entenda. ~ Vou te explicar para que você entenda. ~ Eu te explico para você entender. ~ Te explico para você entender. ~ Vou te explicar para você entender. ~ Vou explicar para que você entenda. ~ Eu vou explicar para que você entenda. | *Para que você entenda*, y el «lo» no se dice.
 # 1
 Q | Uní las dos con «até que». | Espero aqui. Você volta. | Espero aqui até que você volte. | *Volta* pasa a *volte*.
 X | Ele sai sem que ninguém {percebe=perceba}. | *Sem que* pide el verbo cambiado: *perceba*, «se dé cuenta».
@@ -35,7 +35,7 @@ D | Me liga antes que ela chegue. | *Antes que* + *chegue*, con *gu*.
 # 1
 E | Fique aqui até que eu ___. | volte / volto / voltar | *Até que* pide el verbo cambiado: *volte*.
 # 2
-T | A pesar de la lluvia, fuimos a la playa. | Apesar da chuva, fomos à praia. ~ Apesar da chuva, a gente foi à praia. ~ Apesar da chuva, nós fomos à praia. | *Apesar de* + *a chuva* = *apesar da chuva*, sin verbo.
+T | A pesar de la lluvia, fuimos a la playa. | Apesar da chuva, fomos à praia. ~ Apesar da chuva, a gente foi à praia. ~ Apesar da chuva, nós fomos à praia. | Acá *apesar* pide *de*, y *de* con *a chuva* se pega: *apesar da chuva*. Y va sin verbo.
 Q | Cambiá «apesar de» por «embora». | Apesar do frio, saímos. → Embora ___ frio, saímos. | esteja ~ estivesse ~ fizesse ~ faça | *Embora* necesita un verbo, y cambiado.
 # 3
 T | Si llueve… (en caso de que llueva; con «caso») | Caso chova… ~ Caso chova | *Caso* + *chova*, sin *que*.

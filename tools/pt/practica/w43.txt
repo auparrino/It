@@ -25,7 +25,7 @@ T | Quisiera solicitar una reunión. | Gostaria de solicitar uma reunião. ~ Eu 
 E | Envio ___ senhora o relatório. | à / a / há | *A senhora* lleva artículo: *a + a* = *à*.
 E | Informo ___ V. Sa. que o prazo terminou. | a / à / ao | *V. Sa.* no lleva artículo: *a*, sin tilde.
 E | Fico ___ disposição. | à / a / na | Frase fija: *à disposição*.
-E | Em relação ___ seu pedido, respondo amanhã. | ao / à / o | *A* + *o seu pedido* = *ao*.
+E | Em relação ___ seu pedido, respondo amanhã. | ao / à / o | «A» es *a*, y se pega al artículo de *o seu pedido*: *ao*.
 # 6
 Q | Reformule: tire o que sobra na frase do call center. | Vou estar enviando o boleto. | Vou enviar o boleto. ~ Enviarei o boleto. ~ Eu vou enviar o boleto. | *Vou enviar*: el *estar* sobra.
 X | Amanhã {vamos estar verificando=vamos verificar} o seu pedido. | Es una sola acción: *vamos verificar*.

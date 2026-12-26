@@ -36,7 +36,7 @@ Q | Escribí la hora. | 3:30 → são três e ___ | meia | «Y media» es *e mei
 Q | Escribí la hora con «para». | 7:45 → quinze para ___ oito | as | *Quinze para as oito*: «quince para las ocho».
 P | *É meio-dia*. ¿Qué hora es? | É meio-dia. | las 12 del día / las 12 de la noche / las 12 y media | *Meio-dia* es el mediodía; la medianoche, *meia-noite*.
 T | Son las dos y media. | São duas e meia. | La hora es femenina: *duas*, y no *dois*.
-T | El show empieza a las diez. | O show começa às dez. ~ O show começa às dez horas. | «A las» = *às*, con la tilde al revés.
+T | El show empieza a las diez. | O show começa às dez. ~ O show começa às dez horas. | «A las» se escribe en una palabra, *às*, con la tilde al revés.
 X | {É=São} cinco horas. | Desde las dos va en plural: *são cinco horas*.
 # 5
 E | ___ custa o ingresso? | Quanto / Quantos / Qual | El precio se pregunta con *quanto*.

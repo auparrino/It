@@ -6,12 +6,12 @@ X | Eu {gostam=gosto} das músicas dele. | El verbo sigue a la persona, no a las
 T | Me gustan los perros. | Eu gosto de cachorros. ~ Gosto de cachorros. ~ Eu gosto dos cachorros. | Un solo «yo»: *gosto*, aunque los perros sean muchos.
 T | A Bia le gustan las playas. | A Bia gosta das praias. ~ A Bia gosta de praias. ~ Bia gosta de praias. ~ Bia gosta das praias. ~ A Bia gosta de praia. | *Gosta*, por Bia. Y las playas con *de*.
 # 1
-E | Gosto muito ___ mar. | do / de o / o | *De + o mar* = *do mar*.
-E | Você gosta ___ comida brasileira? | da / a / de a | *De + a* = *da*.
-E | O João é legal. Eu gosto ___. | dele / de ele / ele | *De + ele* = *dele*: «me cae bien».
-H | Ela não gosta ___ filmes de terror. (de + os) | dos ~ de | *De + os* = *dos*.
+E | Gosto muito ___ mar. | do / de o / o | «De» es *de*, y se pega al artículo de *o mar*: *do mar*.
+E | Você gosta ___ comida brasileira? | da / a / de a | «De» es *de*, y con *a* se pega en una sola palabra: *da*.
+E | O João é legal. Eu gosto ___. | dele / de ele / ele | «De» es *de*, y con *ele* se pega en una sola palabra: *dele*. *Gosto dele* es «me cae bien».
+H | Ela não gosta ___ filmes de terror. (de + os) | dos ~ de | «De» es *de*, y con *os* se pega en una sola palabra: *dos*.
 X | Gosto {a Bia=da Bia}. | *Gostar* nunca va sin *de*: *da Bia*.
-X | Você gosta {o café=do café} daqui? | *Gostar de* + *o* = *do*.
+X | Você gosta {o café=do café} daqui? | Acá *gostar* pide *de*, y *de* con *o* se pega: *do*.
 T | ¿Te gusta la música brasileña? | Você gosta da música brasileira? ~ Você gosta de música brasileira? ~ Gosta de música brasileira? | *Você gosta de*: nada de «te».
 # 2
 E | Eu gosto ___ dançar. | de / a / por | Delante de otro verbo también va *de*.
@@ -38,9 +38,9 @@ T | Me olvidé las llaves. | Esqueci as chaves. ~ Eu esqueci as chaves. ~ Esquec
 E | Penso muito ___ você. | em / de / a | *Pensar em*, como «pensar en».
 E | Sonhei ___ a minha avó. | com / de / em | «Soñar **con**»: *sonhar com*.
 E | Ele casou ___ uma argentina. | com / a / de | *Casar com*: «casarse con».
-H | Tudo depende ___ tempo. (de + o) | do | *Depender de* + *o* = *do tempo*.
+H | Tudo depende ___ tempo. (de + o) | do | Acá *depender* pide *de*, y *de* con *o* se pega: *do tempo*.
 X | Eu votei {a ela=nela}. | En portugués se vota *em*: *em + ela* = *nela*.
-T | Pienso mucho en mi familia. | Penso muito na minha família. ~ Eu penso muito na minha família. ~ Penso muito em minha família. | *Pensar em* + *a* = *na*.
+T | Pienso mucho en mi familia. | Penso muito na minha família. ~ Eu penso muito na minha família. ~ Penso muito em minha família. | Acá *pensar* pide *em*, y *em* con *a* se pega: *na*.
 # 6
 E | ___ que vai chover. | Acho / Gosto / Preciso | «Creo que»: *acho que*.
 P | *Achei as chaves!* ¿Qué pasó? | Achei as chaves! | las encontró / las perdió / cree que son esas | *Achar* también es encontrar.

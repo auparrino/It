@@ -1,8 +1,8 @@
 # 0
 E | Αγοράζω ___ πατάτες. | τις / τους / οι | Lo que comprás, femenina y varias: *τις*.
 E | ___ ντομάτες είναι κόκκινες. | Οι / Τις / Τους | Hablás de los tomates: *οι*. No los estás comprando.
-H | Η Άννα τρώει ___ ελιές. | τις | *Οι ελιές* pasa a *τις ελιές*.
-H | Θέλω ___ πορτοκάλια. | τα | Las neutras no cambian: *τα*.
+H | Η Άννα τρώει ___ ελιές. (las) | τις | *Οι ελιές* pasa a *τις ελιές*.
+H | Θέλω ___ πορτοκάλια. (las: las naranjas) | τα | Las neutras no cambian: *τα*.
 X | Αγοράζω {οι=τις} πατάτες. | Lo que comprás: *οι* pasa a *τις*.
 # 1
 H | Θέλουμε τρεις ___, παρακαλώ. (ο χυμός) | χυμούς | *Οι χυμοί*, y los pedís: *χυμούς*.

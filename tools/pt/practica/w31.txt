@@ -35,13 +35,13 @@ E | Ela ___ que chegaria a tempo. (com certeza) | garantiu / comentou / pergunto
 P | Qual verbo mostra que foi só de passagem? | Ela ___ que o síndico tinha saído. | comentou / declarou / garantiu | *Comentar* es mencionar al pasar.
 # 6
 E | ___ a repórter, a cidade ficou sem jornal. | Segundo / Seguindo / Segunda | «Según»: *segundo*, sin preposición.
-E | O texto trata ___ falta de jornais. | da / na / à | *Tratar de* + *a falta* = *da falta*.
+E | O texto trata ___ falta de jornais. | da / na / à | Acá *tratar* pide *de*, y *de* con *a falta* se pega: *da falta*.
 T | Según el estudio, la mitad no lee. (la mitad: a metade) | Segundo o estudo, a metade não lê. ~ Segundo o estudo, metade não lê. ~ De acordo com o estudo, a metade não lê. ~ De acordo com o estudo, metade não lê. | *Segundo* o *de acordo com*.
 # 7
 E | A gente ___ às oito na porta do cinema. (quedar) | combinou / ficou / sobrou | Quedar con alguien: *combinar*.
 E | Não ___ nenhum pedaço de bolo. (quedar) | sobrou / combinou / parou | Lo que resta: *sobrar*.
 E | Onde ___ a farmácia? | fica / sobra / combina | Quedar en un lugar: *ficar*.
-T | Quedamos en cenar el viernes. (con «a gente») | A gente combinou de jantar na sexta. ~ A gente ficou de jantar na sexta. ~ A gente combinou de jantar na sexta-feira. | *Combinar de* + infinitivo.
+T | Quedamos en cenar el martes. (con «a gente») | A gente combinou de jantar na terça. ~ A gente ficou de jantar na terça. ~ A gente combinou de jantar na terça-feira. ~ A gente ficou de jantar na terça-feira. | *Combinar de* + infinitivo.
 D | Ele disse que ia chegar tarde. | *Ia*: el *vou* dado un paso atrás.
 D | Ela pediu para eu não sair. | *Para eu não sair*: la orden, contada como se habla.
 # 1

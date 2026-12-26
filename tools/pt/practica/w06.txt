@@ -42,8 +42,8 @@ P | Te invitan y no podés. | ¿Qué es lo más amable? | Fica para a próxima! 
 E | Eu tenho ___ trabalhar amanhã. | que / de que / a | «Tengo que» es *tenho que*, igual que acá.
 # 7
 E | Eu gosto ___ samba. | de / o / a | El que gusta sos vos, y la cosa va con *de*.
-E | Você gosta ___ Rio? | do / o / de | *Gostar de* + *o Rio* = *gosta do Rio*.
-E | A gente gosta ___ praias do sul. | das / as / dos | *De* + *as* = *das*.
+E | Você gosta ___ Rio? | do / o / de | Acá *gostar* pide *de*, y *de* con *o Rio* se pega: *gosta do Rio*.
+E | A gente gosta ___ praias do sul. | das / as / dos | «De» es *de*, y con *as* se pega en una sola palabra: *das*.
 X | {Me gosta=Eu gosto de} café. | No es «me gusta»: el que gusta es *eu*, y lleva *de*.
 X | Ela gosta {muito o=muito do} João. | *Gostar* siempre arrastra su *de*: *do João*.
 Q | Decí que te gusta. | (la música) | Eu gosto de música. ~ Gosto de música. ~ Eu gosto da música. ~ Gosto da música. | *Gosto de*: «yo gusto de música».

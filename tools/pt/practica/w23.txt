@@ -22,7 +22,7 @@ E | ___ que não chova! (ojalá) | Tomara / Duvido / Acho | «Ojalá que no llue
 Q | Uní las dos con «quero que». | Você conhece o Rio. → Quero que você ___ o Rio. | conheça | *Conheço* → *conheça*, con *ç*.
 Q | Decilo como deseo, empezando por «Tomara que». | Não chove no domingo. | Tomara que não chova no domingo. | *Chove* pasa a *chova*.
 Q | Decí lo que querés que haga otro. | (Ela vem à festa.) Quero que ela ___ à festa. | venha | *Venho* → *venha*.
-T | Espero que te guste. (el regalo) | Espero que você goste. ~ Espero que goste. | El que gusta sos vos: *você goste*.
+T | Espero que te guste Brasil. | Espero que você goste do Brasil. ~ Eu espero que você goste do Brasil. | El que gusta sos vos: *você goste **do***.
 T | Ojalá que ella venga. | Tomara que ela venha. | «Ojalá» es *tomara que*, y siempre cambia el verbo.
 T | Quiero que vengas conmigo. | Quero que você venha comigo. ~ Eu quero que você venha comigo. | *Venha*, y «conmigo», *comigo*.
 X | Quero que você {vem=venha} amanhã. | Detrás de *quero que*, *venha*.
@@ -41,7 +41,7 @@ X | Talvez eu {vou=vá} ao cinema. | *Talvez* pide *vá*.
 E | Acho que ela ___ em casa. | está / esteja / estar | Opinás que sí: queda como siempre, *está*.
 E | Não acho que ___ uma boa ideia. | seja / é / será | Opinás que no: *seja*.
 Q | Negá la opinión, con «Não acho que». | Acho que ele tem razão. | Não acho que ele tenha razão. | *Tem* pasa a *tenha*, como «no creo que tenga».
-T | Creo que viene. (él) | Acho que ele vem. ~ Eu acho que ele vem. | *Acho que* + el verbo de siempre.
+T | Creo que él viene el viernes. | Acho que ele vem na sexta. ~ Eu acho que ele vem na sexta. ~ Acho que ele vem na sexta-feira. ~ Acho que ele vai vir na sexta. ~ Acredito que ele vem na sexta. | *Acho que* y el verbo de siempre: *vem*.
 T | No creo que venga. (él) | Não acho que ele venha. ~ Eu não acho que ele venha. ~ Acho que ele não vem. ~ Não acredito que ele venha. | Con el «no» adelante: *venha*.
 D | Tomara que não chova no sábado. | *Chova*, con *o* abierta: es el deseo.
 D | Espero que você goste do presente. | *Goste*, y no *gosta*: lo pide *espero que*.

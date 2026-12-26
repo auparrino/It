@@ -24,7 +24,7 @@ Q | Uní las dos con «de que». | O livro é ótimo. Eu te falei do livro. | O 
 Q | Uní las dos con «em que». | O ônibus quebrou. Eu estava no ônibus. | O ônibus em que eu estava quebrou. ~ O ônibus em que estava quebrou. | *No ônibus* pasa a *em que*.
 Q | Corregila para un texto escrito. | A cidade que moro é linda. | A cidade em que moro é linda. ~ A cidade onde moro é linda. ~ A cidade em que eu moro é linda. ~ A cidade onde eu moro é linda. | *Morar em*: ese *em* no se puede perder: *em que*, o *onde*.
 # 5
-E | A rua ___ passamos é antiga. | pela qual / pelo qual / a qual | *Por + a rua* = *pela qual*.
+E | A rua ___ passamos é antiga. | pela qual / pelo qual / a qual | Pasamos **por** la calle: *por* y *a* se pegan, *pela qual*.
 E | O projeto sobre ___ falei foi aprovado. | o qual / a qual / quem | *O projeto*: *o qual*.
 H | As pessoas sobre ___ quais escrevi são reais. | as | *As pessoas*: *as quais*.
 # 6

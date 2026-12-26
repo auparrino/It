@@ -18,3 +18,13 @@ el40-017 | Ψήφισα κατά της πρότασης. | es votar en contra; 
 el40-017 | Ψήφισα εναντίον της πρότασης. | es votar en contra; ahí se pide «a favor»
 el41-038 | Αμφιβάλλω αν θα έρθει. | está bien dicha, pero es una duda; ahí se pide la que muestra más seguridad
 el48-038 | η μητέρα μου | es el nominativo; ahí se pide la forma de hoy de un genitivo antiguo, «de mi madre»
+# práctica nueva (tools/el/practica)
+el02-020 | Αυτή είναι από την Ισπανία. | acá María habla de su papá: va *αυτός*
+s6 b5 «Acá, allá, cerca, lejos» | a la derecha | es otra palabra: allá se pregunta por *αριστερά*
+el06-023 | a la derecha | es otra palabra: acá se pregunta por *αριστερά*
+el06-090 | a la izquierda | acá la frase dice *δεξιά*
+el07-025 | Είναι πέντε και μισή. | es otra hora: el reloj de ese ejercicio marca otra cosa
+el12-105 | la semana que viene | acá la frase dice *μεθαύριο*
+el13-083 | Το πρωί πίνω έναν καφέ. | acá se pide lo que ya pasó, «tomé»
+el20-003 | δουλεύω → δούλεψα | ese ejercicio pide el que se repite; δούλεψα es el de una vez
+el20-019 | μιλάω → μίλησα | ese ejercicio pide el que se repite; μίλησα es el de una vez

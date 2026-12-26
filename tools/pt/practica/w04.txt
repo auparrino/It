@@ -31,8 +31,8 @@ H | A praia é ___ linda. (muy) | muito | «Muy» es *muito*, igual para todo.
 H | Ela tem ___ livros. (muchos) | muitos | «Muchos» concuerda: *muitos livros*.
 X | A água está {mui=muito} fria. | «Muy» es *muito*, entero. *Mui* no se usa.
 X | Elas são {muitas=muito} altas. | «Muy» no cambia, aunque sean ellas: *muito altas*.
-T | La casa es muy linda. | A casa é muito linda. ~ A casa é muito bonita. | «Muy» = *muito*, sin cambiar a *muita*.
-T | Hay muchas playas lindas. | Tem muitas praias lindas. ~ Há muitas praias lindas. ~ Tem muitas praias bonitas. | «Muchas» = *muitas*.
+T | La casa es muy linda. | A casa é muito linda. ~ A casa é muito bonita. | Delante de un adjetivo es «muy», y ahí *muito* no cambia a *muita*.
+T | Hay muchas playas lindas. | Tem muitas praias lindas. ~ Há muitas praias lindas. ~ Tem muitas praias bonitas. | Delante de una cosa concuerda con ella: «muchas» es *muitas*.
 # 5
 E | O João ___ alto e moreno. | é / está / tem | Cómo es alguien: *ser*.
 E | Hoje a Bia ___ triste. | está / é / tem | Cómo está hoy: *estar*.

@@ -23,7 +23,7 @@ E | Eu ___ um problema com o carro. | tive / teve / tinha que | Con *eu*, *tive*
 H | O que você ___ ontem? (fazer) | fez | Con *você*, *fez*. *Fiz* es «yo hice».
 H | Ontem eles ___ ao cinema. (ir) | foram | *Foram*, con *m*: «fueron».
 X | Eu {hice=fiz} um bolo. | *Fazer*: *eu fiz*.
-P | *Eu fui médico*. ¿De qué verbo es *fui*? | Eu fui médico. | de *ser* / de *ir* / de *ficar* | «Fui médico»: ser. *Ser* e *ir* tienen el mismo pasado, como en castellano.
+P | *Eu fui médico*. ¿De qué verbo es *fui*? | Eu fui médico. | de «ser» / de «ir» / de «ficar» | «Fui médico»: ser. *Ser* e *ir* tienen el mismo pasado, como en castellano.
 T | ¿Adónde fuiste ayer? | Aonde você foi ontem? ~ Onde você foi ontem? ~ Para onde você foi ontem? ~ Você foi aonde ontem? | *Você foi*, sin la «-ste».
 T | Tuve que trabajar. | Tive que trabalhar. ~ Eu tive que trabalhar. ~ Tive de trabalhar. ~ Eu tive de trabalhar. | *Tive que*: «tuve que».
 # 3
