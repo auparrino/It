@@ -1,0 +1,46 @@
+# 0
+E | ___ Lampe ist hier. | Die / Der / Das | *Die Lampe*: casi todas las palabras de dos sílabas en *-e* son femeninas.
+E | ___ Tisch ist hier. | Der / Die / Das | «La mesa» es masculina en alemán: *der Tisch*. El género se aprende con la palabra.
+E | Wo ist ___ Buch? | das / der / die | «El libro» es neutro: *das Buch*.
+E | ___ Mädchen heißt Lena. | Das / Die / Der | *-chen* es siempre neutro, aunque sea una chica: *das Mädchen*.
+H | ___ Tasche ist hier. (la cartera) | Die | *Tasche* termina en *-e*: *die*.
+H | Wo ist ___ Tür? (la puerta) | die | *Die Tür*: coincide con el castellano, y no es lo común.
+X | {Die=Der} Stuhl ist hier. | «La silla» es *der Stuhl*, masculino.
+# 1
+P | ¿Qué te dice la terminación? | Freiheit, Wohnung, Information | que son femeninas: die / que son neutras: das / que son masculinas: der | *-heit*, *-ung* y *-ion* son siempre *die*.
+P | ¿Qué te dice la terminación? | Mädchen, Brötchen | que son neutras: das / que son femeninas: die / que son masculinas: der | *-chen* es «-ito», y siempre es *das*.
+E | ___ Zeitung ist hier. (el diario) | Die / Der / Das | No la viste nunca, pero termina en *-ung*: *die*.
+# 2
+E | Wo ist das Handy? – ___ ist hier. | Es / Er / Sie | *Das Handy* → *es*.
+E | Wo ist der Stuhl? – ___ ist hier. | Er / Es / Sie | *Der Stuhl* → *er*. Una silla no es *es*: manda el género de la palabra.
+Q | Contestá con er, sie o es. | Wo ist die Tasche? – ___ ist hier. | Sie | *Die Tasche*: *sie*.
+X | Das ist mein Schlüssel. {Es=Er} ist hier. | *Der Schlüssel* es masculino: *er*. *Es* es solo para los de *das*.
+# 3
+E | Das ist ___ Stuhl. | ein / eine / einen | *Der Stuhl*: *ein*, sin nada más.
+E | Das ist ___ Kind. | ein / eine / einen | *Das Kind*: *ein*, igual que el masculino.
+H | Das ist ___ Tür. (una) | eine | *Die Tür* → *eine Tür*.
+T | Es una lámpara. | Das ist eine Lampe. | «Es» es *das ist*. *Die Lampe* → *eine Lampe*.
+# 4
+Q | Decí que no es. | Das ist ein Tisch. | Das ist kein Tisch. | *Kein* es *ein* con una *k* adelante: «ningún».
+Q | Decí que no es. | Das ist eine Lampe. | Das ist keine Lampe. | *Eine* → *keine*.
+Q | Decí que no son. | Das sind Bücher. | Das sind keine Bücher. | En plural, *ein* no existe, pero *keine* sí.
+X | Das ist {nicht ein=kein} Buch. | «No es un» se dice con una sola palabra: *kein*.
+T | No es una puerta. | Das ist keine Tür. | *Eine Tür* → *keine Tür*.
+# 5
+E | ___ Bücher sind hier. | Die / Das / Der | En plural es siempre *die*, aunque sea *das Buch*.
+E | Die Tische ___ hier. | sind / ist / sein | Son varios: *sind*.
+Q | Pasalo al plural. | Der Stuhl ist hier. | Die Stühle sind hier. | *Der* → *die*, *Stuhl* → *Stühle* y *ist* → *sind*: cambian las tres.
+Q | Pasalo al plural. | Das Kind ist hier. | Die Kinder sind hier. | *Das Kind* → *die Kinder*.
+# 6
+Q | Escribí el plural, con «die». | die Lampe → ___ | die Lampen | Los femeninos en *-e* suman *-n*.
+Q | Escribí el plural, con «die». | die Tasche → ___ | die Taschen | Femenino en *-e*: *-n*.
+Q | Escribí el plural, con «die». | das Buch → ___ | die Bücher | *-er*, y la *u* suma puntitos: *Bücher*.
+Q | Escribí el plural, con «die». | der Mann → ___ | die Männer | *-er*, y la *a* pasa a *ä*.
+P | ¿Cuál es el plural de *das Zimmer*? | das Zimmer | die Zimmer / die Zimmern / die Zimmers | Muchos en *-er* no cambian: solo cambia el artículo.
+P | ¿Cuál es el plural de *das Handy*? | das Handy | die Handys / die Handyen / die Handye | Las palabras que vienen de afuera suman *-s*.
+# 7
+P | ¿Qué es *die Haustür*? | das Haus + die Tür | la puerta de la casa / la casa de la puerta / una casa con puertas | Manda la última: es una *Tür*. La primera dice de qué.
+P | ¿Qué artículo lleva *Tischlampe*? | der Tisch + die Lampe | die / der / das | El de la última palabra: *die Lampe*.
+P | ¿Qué es *das Kinderbuch*? | die Kinder + das Buch | un libro para chicos / un chico con un libro / los chicos del libro | Es un *Buch*; *Kinder* dice para quién.
+H | das Haus + der Schlüssel = ___ Hausschlüssel | der | El artículo lo pone la última: *der Schlüssel*.
+D | Die Kinder sind hier. | *Kinder* termina en una «a» muy corta: la *-er* casi no se oye.

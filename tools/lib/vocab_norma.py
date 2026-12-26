@@ -32,7 +32,7 @@ ENDINGS = {
            "οι", "ει", "αω", "ια", "η", "α", "ο", "ε", "ι", "ω", "σ", "ν"],
 }
 NUMBER = {
-    "de": re.compile(r"^(?:ein|eins|zwei|drei|vier|fünf|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zwanzig|dreißig|"
+    "de": re.compile(r"^(?:ein|eins|zwei|drei|vier|fünf|funf|zwolf|dreissig|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zwanzig|dreißig|"
                      r"hundert|tausend|und|zig|ßig|ten|sten|ter|ste|en|e|s)+$"),
     "pt": re.compile(r"^(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|treze|catorze|quatorze|"
                      r"quinze|dezesseis|dezessete|dezoito|dezenove|vinte|trinta|quarenta|cinquenta|sessenta|setenta|"

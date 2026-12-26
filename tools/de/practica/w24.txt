@@ -36,7 +36,6 @@ H | Das ist das Thema, über ___ wir gesprochen haben. | das | *Sprechen über* 
 X | Das ist der Kollege, {den ich mit arbeite=mit dem ich arbeite}. | La preposición no se separa del relativo: *mit dem*, los dos adelante.
 T | El departamento en el que vivimos es chico. | Die Wohnung, in der wir wohnen, ist klein. ~ Die Wohnung, wo wir wohnen, ist klein. | *In* + dónde + *die Wohnung* = *in der*.
 # 6
-E | Das ist alles, ___ ich weiß. | was / das / dass | Después de *alles, etwas, nichts* va *was*.
 E | Es gibt nichts, ___ mir besser schmeckt. | was / das / der | *Nichts* no es una cosa con género: *was*.
 X | Das ist etwas, {das=was} ich nicht verstehe. | Con *etwas*, el relativo es *was*.
 T | Eso es todo lo que tengo. | Das ist alles, was ich habe. | «Todo lo que» es *alles, was*. No se traduce el «lo».

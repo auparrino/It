@@ -1,0 +1,49 @@
+# 0
+P | ¿Dónde suena una «ü», una i dicha con los labios de u? | (buscá la letra) | Tschüss / Hallo / Morgen | *Tschüss* lleva *ü*. Poné la boca para decir «u» y decí «i».
+P | ¿Cuál suena «ói»? | (dos vocales que juntas suenan distinto) | neun / nein / nie | *eu* suena «ói»: *neun*, el nueve. *Nein* suena «náin» y es «no».
+P | ¿Cuál suena «ai»? | (dos vocales que juntas suenan distinto) | nein / neun / Wien | *ei* suena «ai»: *nein*. *ie* es una i larga: *Wien*.
+P | ¿Cuál se dice con una i larga? | (mirá el orden de las letras) | sie / sei / neu | *ie* es una i larga; *ei*, al revés, suena «ai».
+P | Los dos puntitos cambian la palabra. ¿Cuál es «lindo»? | (schon es «ya») | schön / schon / Schein | *schön* con *ö* es «lindo». Sin los puntitos, *schon*, es «ya».
+# 1
+P | ¿Cómo suena la «z» de *Zeit*? | Zeit (tiempo) | «ts», como en «pizza» / como la s de «sol» / como la z de España | La *z* alemana suena siempre «ts»: *Zeit*, «tsáit».
+P | ¿Cómo suena la «w» de *Wein*? | Wein (vino) | como una v con los dientes / como la u de «hueso» / como la b de «vino» | Los dientes tocan el labio, como en el *very* inglés: *Wein*.
+P | ¿Cómo suena la «v» de *Vater*? | Vater (padre) | como una f / como una b / como una u | En las palabras alemanas la *v* suena «f»: *Vater*, «fáter».
+P | ¿Cómo empieza *Straße*? | Straße (calle) | «sht», como «sh» y «t» / «st», como en «estar» / «es», con una e adelante | Al principio, *st* suena «sht». Y sin la «e» que nos sale a nosotros.
+P | ¿Cómo suena la «j» de *ja*? | ja (sí) | como la i de «ya» en España / como la j de «jamón» / como la y de «yo» acá | La *j* es una i cortita: «iá».
+# 2
+P | ¿Cuál está bien escrita? | (la información) | die Information / die information / Die information | Todos los sustantivos van con mayúscula, también en el medio de la frase.
+P | ¿Cuál está bien escrita? | (Buen día, señor Weber.) | Guten Morgen, Herr Weber! / guten morgen, Herr Weber! / Guten morgen, herr Weber! | *Morgen* y *Herr* son sustantivos: con mayúscula.
+P | ¿Qué es *der Computer*? | der Computer | la computadora / el comedor / el comprador | Muchas palabras viajan: *Computer, Hotel, Musik, Taxi*. Cambia la mayúscula y, a veces, el sonido.
+# 3
+P | Son las ocho de la mañana y entrás a la oficina. | ¿Qué decís? | Guten Morgen! / Guten Abend! / Gute Nacht! | A la mañana, *Guten Morgen*, más o menos hasta las diez.
+P | Son las tres de la tarde y entrás a un negocio. | ¿Qué decís? | Guten Tag! / Gute Nacht! / Guten Morgen! | *Guten Tag* sirve durante todo el día: también es nuestro «buenas tardes».
+P | Llegás a una cena a las ocho de la noche. | ¿Qué decís? | Guten Abend! / Gute Nacht! / Guten Tag! | Para llegar, *Guten Abend*. *Gute Nacht* es solo para irse a dormir.
+P | Te vas a dormir y saludás a tu familia. | ¿Qué decís? | Gute Nacht! / Guten Abend! / Guten Tag! | *Gute Nacht*, sin -n: la noche es *die Nacht*.
+P | Te vas de la casa de un amigo. | ¿Qué decís? | Tschüss! / Hallo! / Auf Wiedersehen, Herr Müller! | Entre amigos, *tschüss*. *Auf Wiedersehen* es para alguien que tratás de usted.
+H | Guten ___, Frau Weber! (a la noche, al llegar) | Abend | *Guten Abend*: al llegar, desde las seis de la tarde.
+H | Auf Wiedersehen! Bis ___! (hasta mañana) | morgen | *Bis morgen* es «hasta mañana». Con minúscula: acá *morgen* no es la mañana, es el día que viene.
+Q | Escribí en alemán. | «¡Hola!» | Hallo! | *Hallo* va con cualquiera que tuteás, a cualquier hora.
+X | {Gute=Guten} Abend, Frau Klein! | *Abend* lleva *Guten*, como *Morgen* y *Tag*. Solo *Nacht* va con *Gute*.
+D | Guten Morgen, Frau Klein! | *Guten* lleva una -n que casi se pierde al hablar.
+# 4
+P | Te dan un café. | ¿Qué decís? | Danke! / Bitte! / Ja, bitte! | «Gracias» es *danke*. *Bitte* es lo que contesta el otro.
+P | Te dicen «Danke!». | ¿Qué contestás? | Bitte! / Danke! / Ja! | «De nada» es *bitte*, la misma palabra que «por favor».
+P | Te ofrecen café y querés. | Kaffee? – ___ | Ja, bitte. / Nein, danke. / Danke. | *Ja, bitte* es «sí, por favor». Ojo: *danke* solo se entiende como «no, gracias».
+P | Te ofrecen café y no querés. | Kaffee? – ___ | Nein, danke. / Ja, bitte. / Nein, bitte. | «No, gracias»: *nein, danke*.
+H | Danke! – ___! | Bitte | «De nada»: *bitte*. También es «por favor».
+D | Nein, danke. | *Nein* suena «náin»: *ei* es «ai».
+# 5
+P | Un amigo te pregunta «Wie geht's?» y estás bien. | ¿Qué contestás? | Gut, danke. Und dir? / Ich bin gut. / Gut, danke. Und Ihnen? | Con un amigo, *und dir?* *Ich bin gut* quiere decir «soy bueno».
+P | La señora Weber te pregunta «Wie geht es Ihnen?». | ¿Qué contestás? | Gut, danke. Und Ihnen? / Gut, danke. Und dir? / Gut, danke. Und du? | A alguien que tratás de usted le devolvés la pregunta con *Ihnen*.
+H | Wie geht es ___, Tom? (vos) | dir | A un amigo: *dir*. A la señora Weber: *Ihnen*.
+Q | Escribí la respuesta. | «Muy bien, gracias.» | Sehr gut, danke. ~ Sehr gut, danke! | *Sehr* es «muy», y va adelante, como acá.
+D | Wie geht es dir? | *Geht* se dice con la e larga, y *dir* con una i larga.
+# 6
+P | Te deletrean «W-I-E-N». ¿Cómo se llama la W? | W | «ve» / «doble ve» / «u doble» | La *W* se llama *We* y suena «ve». La *V* se llama *Vau*, «fau».
+P | Te dicen «i». ¿Qué letra es? | (cómo suena el nombre de la letra) | I / E / Y | La *I* se llama «i», igual que acá. La *E* se llama «e», larga.
+P | Te dicen «e». ¿Qué letra es? | (cómo suena el nombre de la letra) | E / I / A | Igual que en castellano. La trampa es para el que sabe inglés, donde «e» es la A.
+# 7
+P | Le hablás a un nene. | ¿du o Sie? | du / Sie / cualquiera de los dos | A los chicos siempre *du*.
+P | Le hablás al empleado del banco. | ¿du o Sie? | Sie / du / cualquiera de los dos | A un adulto que no conocés, *Sie*, aunque sea joven.
+P | ¿Cuál es para el señor Klein, que no conocés? | (preguntarle cómo está) | Wie geht es Ihnen? / Wie geht es dir? / Wie geht's dir? | *Ihnen*, con mayúscula, es el «le» de *Sie*.
+X | Wie geht es {dir=Ihnen}, Herr Klein? | *Herr Klein* es señor y apellido: va de usted, *Ihnen*.

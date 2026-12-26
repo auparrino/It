@@ -1,0 +1,55 @@
+# 0
+E | Das ist Paul. ___ ist hier. | Er / Sie / Es | Paul es un varón: *er*.
+E | Das ist Anna. ___ ist nett. | Sie / Er / Es | Anna es una mujer: *sie*.
+E | Das sind Anna und Paul. ___ sind Freunde. | Sie / Er / Wir | Son dos: «ellos» también es *sie*. Lo dice el verbo, *sind*.
+E | Paul und ich, ___ sind Freunde. | wir / sie / ihr | Paul y yo somos nosotros: *wir*.
+E | Tom und Lena, seid ___ hier? (ustedes, amigos) | ihr / Sie / sie | A dos amigos: *ihr*. *Sie* con mayúscula es para los que tratás de usted.
+# 1
+E | Ich ___ Lehrerin. | bin / bist / ist | Con *ich* va *bin*.
+E | Ihr ___ nett. | seid / sind / sein | Con *ihr*, *seid*. *Sind* es para *wir* y *sie*.
+E | Herr Müller, ___ Sie hier? | sind / ist / seid | *Sie*, de usted, usa la forma de «ellos»: *sind*.
+H | Berlin ___ eine Stadt. (es) | ist | Berlín es una sola cosa: *ist*.
+H | Tom und Anna ___ in Wien. (están) | sind | Son dos: *sind*. «Ser» y «estar» son el mismo verbo.
+X | Wir {seid=sind} Freunde. | *Seid* es de *ihr*. Con *wir* va *sind*.
+X | Anna {bin=ist} hier. | *Bin* es solo para *ich*. Anna es «ella»: *ist*.
+T | Estamos en Viena. | Wir sind in Wien. | «Estamos» y «somos» son *wir sind*. El *wir* no se puede sacar.
+T | Sos muy amable. | Du bist sehr nett. | *Du* tiene que estar: *bist sehr nett* solo no alcanza.
+# 2
+E | Er ___ in Berlin. | wohnt / wohne / wohnst | Con *er* la terminación es *-t*: *wohnt*.
+E | ___ kommst aus Chile. | Du / Er / Ich | La terminación *-st* es de *du*.
+E | Wir ___ aus Argentinien. | kommen / kommt / komme | Con *wir*, *-en*: igual que el infinitivo.
+E | Wie ___ Sie? | heißen / heißt / heiße | *Sie*, de usted, lleva la forma en *-en*.
+H | Sie (ella) ___ Lena. (heißen) | heißt | *Heißt* sirve para *du*, para *er* y para *sie*.
+H | Ich ___ in Köln. (wohnen) | wohne | Con *ich*, la terminación es *-e*.
+X | Tom {wohne=wohnt} in Hamburg. | Tom es «él»: *-t*. La *-e* es de *ich*.
+X | Du {kommt=kommst} aus Spanien. | Con *du* va *-st*: *kommst*.
+T | Anna y Tom viven en Hamburgo. | Anna und Tom wohnen in Hamburg. | Son dos: *-en*, *wohnen*.
+D | Er kommt aus Österreich. | *Aus* se dice «áus». *Österreich* empieza con ö.
+# 3
+Q | Presentate con «heißen»: te llamás Marta. | (Me llamo Marta.) | Ich heiße Marta. | «Me llamo» son dos palabras: *ich heiße*. No hay nada que diga «me».
+Q | Presentá a tu amigo Tom, con «Das ist». | (Este es Tom.) | Das ist Tom. | Para presentar a alguien, *das ist*, sea hombre o mujer.
+X | {Heiße ich=Ich heiße} Pablo. | En una afirmación el que hace la acción va primero. Con el verbo adelante es una pregunta.
+T | Soy Lena y vivo en Berlín. | Ich bin Lena und wohne in Berlin. ~ Ich bin Lena und ich wohne in Berlin. | Después de *und* podés repetir *ich* o no: es la misma persona.
+# 4
+E | Wie heißt ___? (a un chico) | du / Sie / ihr | La terminación de *heißt* es de *du*, y es un chico.
+E | Woher ___ Sie, Frau Klein? | kommen / kommst / kommt | *Frau Klein*: de usted, *kommen Sie*.
+Q | Pasala de vos a usted. | Wo wohnst du? | Wo wohnen Sie? | *Du wohnst* → *Sie wohnen*. *Sie* va con mayúscula.
+Q | Pasala de usted a vos. | Wie heißen Sie? | Wie heißt du? | *Sie heißen* → *du heißt*.
+# 5
+E | ___ heißt du? – Lena. | Wie / Was / Wer | «¿**Cómo** te llamás?»: *wie*. *Was* sería «qué».
+E | ___ kommt aus Wien? – Paul. | Wer / Was / Wo | Preguntás por una persona: *wer*.
+E | ___ wohnst du? – In Köln. | Wo / Woher / Wie | «Dónde»: *wo*. *Woher* es «de dónde».
+E | ___ kommt Lena? – Aus Berlin. | Woher / Wo / Wer | «De dónde»: *woher*, porque contestan con *aus*.
+Q | Preguntá por lo que está entre paréntesis. | Tom wohnt (in Wien). | Wo wohnt Tom? | *Wo*, el verbo y después Tom.
+Q | Preguntá por lo que está entre paréntesis. | Sie kommt (aus Spanien). | Woher kommt sie? | *Aus* es «de»: la pregunta es *woher*.
+# 6
+Q | Decilo empezando por «In Berlin». | Ich wohne in Berlin. | In Berlin wohne ich. | El verbo no se mueve del segundo lugar, y *ich* pasa atrás.
+Q | Decilo empezando por «Hier». | Wir wohnen hier. | Hier wohnen wir. | *Hier* ocupa el primer lugar: después el verbo.
+O | (Acá vive Tom.) | Hier wohnt Tom. / Hier Tom wohnt. / Wohnt hier Tom. | El verbo va siempre segundo: *hier*, *wohnt*, *Tom*.
+X | Hier {ich wohne=wohne ich}. | Después de *hier* va el verbo. Antes de él entra una sola cosa.
+# 7
+O | (¿Vivís en Viena?) | Wohnst du in Wien? / Du wohnst in Wien? / Wohnst in Wien du? | La pregunta de sí o no empieza por el verbo.
+O | (¿Es ella de Chile?) | Kommt sie aus Chile? / Sie kommt aus Chile? / Kommt aus Chile sie? | Verbo primero, después *sie*.
+Q | Hacela pregunta. | Du heißt Tom. | Heißt du Tom? | Se dan vuelta los dos primeros: *heißt du*.
+Q | Hacela pregunta. | Sie sind Herr Weber. | Sind Sie Herr Weber? | *Sind* adelante y *Sie* detrás.
+D | Kommst du aus Berlin? | Empieza el verbo: es de sí o no.

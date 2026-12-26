@@ -1,0 +1,41 @@
+# 2
+Q | Escribilo en letras. | 24 | vierundzwanzig | Primero la unidad: «cuatro y veinte», todo junto.
+Q | Escribilo en letras. | 58 | achtundfünfzig | «Ocho y cincuenta»: *acht-und-fünfzig*.
+Q | Escribilo en letras. | 91 | einundneunzig | El uno pierde la *-s*: *einund…*, no *einsund…*
+P | ¿Qué número es? | sechsunddreißig | 36 / 63 / 66 | *Sechs* y *dreißig*: seis y treinta, 36. Se lee al revés que acá.
+P | ¿Qué número es? | vierundachtzig | 84 / 48 / 44 | *Vier* y *achtzig*: 84.
+P | Te dicen un teléfono: «zweiundvierzig». ¿Qué anotás? | zweiundvierzig | 42 / 24 / 22 | Oís primero el dos, pero va segundo.
+D | Das Haus ist dreiundfünfzig Jahre alt. | Se oye primero el tres y después el cincuenta, y se escribe todo junto.
+# 1
+Q | Escribilo en letras. | 16 | sechzehn | *Sechs* pierde la *-s*: *sechzehn*.
+Q | Escribilo en letras. | 17 | siebzehn | *Sieben* pierde la *-en*: *siebzehn*.
+Q | Escribilo en letras. | 30 | dreißig | Es la única decena con *ß*: *dreißig*. Las demás van con *-zig*.
+P | ¿Cuál es 70? | 70 | siebzig / siebenzig / siebzehn | *Siebzig*. *Siebzehn* es 17.
+# 0
+P | ¿Qué número es? | elf | 11 / 12 / 8 | *Elf* es once y *zwölf*, doce: hay que aprenderlos sueltos.
+# 7
+P | ¿Qué año es? | neunzehnhundertneunzig | 1990 / 1919 / 1909 | Los años del siglo pasado se dicen por cientos: «diecinueve cientos noventa».
+Q | Escribilo en letras. | 500 | fünfhundert | *Fünf* + *hundert*, en una palabra.
+T | La casa cuesta mil euros. | Das Haus kostet tausend Euro. ~ Das Haus kostet 1000 Euro. ~ Das Haus kostet eintausend Euro. | *Euro* no lleva plural después de un número.
+# 3
+E | Der Kuchen ___ drei Euro. | kostet / kosten / kostest | Una sola torta: *kostet*, con una *e* por la *-t* de la raíz.
+X | Was {kosten=kostet} das Brot? | El pan es uno: *kostet*.
+Q | Preguntá el precio. | (el queso: der Käse) | Was kostet der Käse? ~ Wie viel kostet der Käse? | *Was kostet* o *wie viel kostet*: los dos.
+# 4
+E | ___ Milch ist teuer. | Die / Der / Das | *Die Milch*, como en castellano.
+E | ___ Apfel ist gut. | Der / Die / Das | «La manzana» es *der Apfel*.
+H | Ich trinke ___ Kaffee mit Milch. (el) | den | *Der Kaffee* es lo que tomás: *den*.
+T | No tomo leche. | Ich trinke keine Milch. | *Die Milch* → *keine Milch*. No va *nicht*.
+T | Ella toma té y come pan con queso. (come: isst) | Sie trinkt Tee und isst Brot mit Käse. | Sin artículo, como acá: «toma té».
+# 5
+P | En el café querés pedir un té. ¿Cuál es más amable? | (pedir un té) | Ich hätte gern einen Tee. / Ich will einen Tee. / Einen Tee! | *Ich hätte gern* es «quisiera». *Ich will* suena a chico caprichoso.
+P | El mozo pregunta «Sonst noch etwas?» y no querés nada más. | ¿Qué contestás? | Nein, danke. Das ist alles. / Ja, bitte. / Bitte schön. | «¿Algo más?» – «No, gracias, eso es todo».
+E | Ich hätte gern ___ Kuchen. | einen / ein / eine | *Der Kuchen* es lo que pedís: *einen*.
+Q | Pedí con «Ich hätte gern». | (una manzana) | Ich hätte gern einen Apfel. ~ Ich hätte gern einen Apfel, bitte. | *Der Apfel* → *einen Apfel*.
+Q | Pedí con «Ich nehme». | (un pancito: das Brötchen) | Ich nehme ein Brötchen. ~ Ich nehme ein Brötchen, bitte. | *Das Brötchen* no cambia: *ein*.
+D | Zahlen, bitte! | Así se pide la cuenta: «pagar, por favor».
+# 6
+E | Ich möchte ein ___ Kartoffeln. | Kilo / Kilos / Kilogramme | Las medidas no se ponen en plural: *ein Kilo, zwei Kilo*.
+X | Zwei {Kilos=Kilo} Äpfel, bitte. | *Kilo* queda igual después de un número.
+T | Medio kilo de queso, por favor. (medio: ein halbes) | Ein halbes Kilo Käse, bitte. | Sin «de»: el queso va pegado al kilo.
+D | Was kosten die Eier? | *Eier* suena «áier»: los huevos, en plural.

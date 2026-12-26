@@ -1,0 +1,40 @@
+# 0
+H | Die Ministerin sagt, sie ___ die Quelle nicht. (kennen) | kenne | Raíz + *-e*: *sie kenne*. La diferencia con *kennt* es que lo dice ella, no vos.
+H | Der Zeuge behauptet, er ___ nichts gesehen. | habe | *Er habe … gesehen*: la forma de citar de *haben*.
+H | Der Sprecher betont, die Regierung ___ alles tun. (können) | könne | *Er könne*: la raíz conserva la diéresis y suma *-e*.
+E | Laut dem Sprecher ___ man mehr Zeit. | brauche / braucht / brauchte | Un diario que repite lo que dijo otro: *brauche*.
+# 1
+H | Der Arzt sagt, der Patient ___ über den Berg. | sei | *Sein* tiene forma propia, sin *-e*: *er sei*.
+H | Sie sagen, sie ___ nicht verantwortlich. | seien | Para varios, *seien*.
+X | Er behauptet, er {ist=sei} unschuldig, so die Zeitung. | En una noticia, *sei*: el que asegura es él, no el diario.
+# 2
+Q | Pasalo a lo que dijo otro, como en un diario. | Die Kritiker sagen: «Wir haben keine Zeit.» | Die Kritiker sagen, sie hätten keine Zeit. | *Sie haben* sería igual que siempre y no se notaría la cita. Por eso, *hätten*.
+E | Die Bürger meinen, sie ___ zu wenig Informationen. | bekämen / bekommen / bekommt | *Bekommen* no se distingue del presente común: se pasa a *bekämen*.
+# 3
+Q | Pasalo a lo que dijo otro, como en un diario. | Der Zeuge sagt: «Ich habe den Täter erkannt.» | Der Zeuge sagt, er habe den Täter erkannt. ~ Der Zeuge sagte, er habe den Täter erkannt. | Todo pasado de la charla se vuelve *habe* + participio, y *ich* pasa a *er*.
+Q | Pasalo a lo que dijo otro, como en un diario. | Die Chefin sagt: «Ich war krank.» | Die Chefin sagt, sie sei krank gewesen. ~ Die Chefin sagte, sie sei krank gewesen. | Hay un solo pasado: *war* se vuelve *sei … gewesen*.
+Q | Pasalo a lo que dijo otro, como en un diario. | Der Minister sagt: «Wir kamen zu spät.» | Der Minister sagt, sie seien zu spät gekommen. ~ Der Minister sagte, sie seien zu spät gekommen. | *Kamen* se vuelve *seien … gekommen*, porque *kommen* va con *sein*.
+# 4
+Q | Pasalo a lo que dijo otro, como en un diario. | Der Präsident sagt: «Ich werde zurücktreten.» | Der Präsident sagt, er werde zurücktreten. ~ Der Präsident sagte, er werde zurücktreten. | El futuro se cita con *werde*.
+Q | Contá el pedido con «sollen». | Der Arzt sagt zu ihr: «Bleiben Sie im Bett!» | Der Arzt sagt, sie solle im Bett bleiben. ~ Der Arzt sagt, sie soll im Bett bleiben. ~ Der Arzt sagt ihr, sie solle im Bett bleiben. | Una orden contada va con *solle*: «que se quede en cama».
+E | Die Lehrerin sagt, wir ___ leiser sprechen. (en la charla) | sollen / würden / werden | «Que hablemos más bajo»: el pedido de otro es *sollen*.
+# 5
+Q | Contalo: empezá con «Sie sagt, dass». Cambiá lo que haga falta. | «Ich fahre morgen zu meiner Mutter.» | Sie sagt, dass sie morgen zu ihrer Mutter fährt. | *Ich* → *sie*, *meiner* → *ihrer*, y *fährt* al final.
+E | Am 3. Mai sagte er, er komme ___. (= morgen) | am nächsten Tag / morgen / gestern | Contado después, «mañana» es «al día siguiente».
+# 6
+Q | Contá la pregunta: empezá con «Der Reporter fragte». | «Wo wohnen Sie?» (a una mujer) | Der Reporter fragte, wo sie wohne. ~ Der Reporter fragte, wo sie wohnt. | La pregunta pierde su orden: *wo sie wohne*, con el verbo al final.
+Q | Contá la pregunta: empezá con «Er fragte mich». | «Hast du Zeit?» | Er fragte mich, ob ich Zeit hätte. ~ Er fragte mich, ob ich Zeit habe. | De sí o no: *ob*. *Du* se vuelve *ich*, y el verbo cierra.
+O | (Quiso saber cuándo empezaba la reunión.) | Er wollte wissen, wann die Sitzung beginne. / Er wollte wissen, wann beginne die Sitzung. / Er wollte wissen, die Sitzung wann beginne. | *Wann* abre y *beginne* cierra.
+X | Sie fragte, {wenn=ob} er die Wahrheit sage. | Una pregunta de sí o no, contada: *ob*.
+T | Me preguntó si había visto la noticia. (la noticia: die Meldung) | Er fragte mich, ob ich die Meldung gesehen hätte. ~ Sie fragte mich, ob ich die Meldung gesehen hätte. ~ Er fragte mich, ob ich die Meldung gesehen habe. ~ Sie fragte mich, ob ich die Meldung gesehen habe. ~ Er hat mich gefragt, ob ich die Meldung gesehen habe. ~ Sie hat mich gefragt, ob ich die Meldung gesehen habe. | *Ob*, y al final *gesehen hätte* o *habe*.
+# 7
+Q | Decilo como en la charla, con «dass». | Er sagte, er sei müde. | Er sagte, dass er müde ist. ~ Er sagte, dass er müde war. ~ Er hat gesagt, dass er müde ist. ~ Er hat gesagt, dass er müde war. | En la charla nadie dice *sei*: va *dass* y la forma de siempre, al final.
+Q | Decilo como en un diario, sin «dass». | Sie sagt, dass sie davon nichts weiß. | Sie sagt, sie wisse davon nichts. ~ Sie sagt, sie wisse nichts davon. | Sin *dass*, el verbo vuelve al segundo lugar, y en la forma de citar: *wisse*.
+P | ¿Con cuál el diario no se hace cargo de lo que dice? | (El hombre es inocente.) | Der Mann sei unschuldig. / Der Mann ist unschuldig. / Der Mann war unschuldig. | *Sei* avisa que alguien lo dijo. *Ist* lo afirma el diario.
+# 8
+E | Er dachte, das ___ einfacher. (gehen) | ginge / geht / gehe | *Ginge* es «iría» o «sería», la forma imaginada de *gehen*.
+H | Ich ___ gern länger geblieben. | wäre | *Bleiben* va con *sein*: *wäre … geblieben*, «me habría quedado».
+D | Er sagte, er habe keine Zeit gehabt. | *Habe* y *hatte* se parecen al oído: acá es *habe*, la cita.
+D | Die Polizei teilte mit, der Täter sei gefasst. | *Sei*, y no *ist*: lo dice la policía.
+Q | Pasalo a lo que dijo otro, como en un diario. | Die Firma teilt mit: «Der Termin fällt aus.» | Die Firma teilt mit, der Termin falle aus. ~ Die Firma teilte mit, der Termin falle aus. | *Fällt* pierde la diéresis en la forma de citar: *falle*, y *aus* sigue al final.
+T | El vocero confirmó que la reunión es mañana. (el vocero: der Sprecher; la reunión: die Sitzung) | Der Sprecher bestätigte, dass die Sitzung morgen ist. ~ Der Sprecher hat bestätigt, dass die Sitzung morgen ist. ~ Der Sprecher bestätigte, die Sitzung sei morgen. ~ Der Sprecher bestätigte, dass die Sitzung morgen sei. | Con *dass*, el verbo al final. En un diario, *sei*.

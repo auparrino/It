@@ -61,6 +61,8 @@ def main():
     vistos_f = os.path.join(ROOT, "tools", "audit", "lt_vistos", lang + ".txt")
     vistos = set(open(vistos_f, encoding="utf-8").read().split("\n")) if os.path.exists(vistos_f) else set()
 
+    # sin las respuestas en castellano (¿qué significa?)
+    frases = [x for x in frases if not re.search(r"\b(?:que|como|una?|la|el|en|de|los|son|con|algo)\b", x[1], re.I) or lang != "de"]
     # sin las copias sin coma, que se aceptan a propósito; de a muchas por pedido
     llenas = {x.replace(",", "") for _, x in frases if "," in x}
     frases = [x for x in frases if not (x[1] in llenas and "," not in x[1])]

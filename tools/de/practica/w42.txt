@@ -1,0 +1,39 @@
+# 0
+U | während | Die einen wollen sparen. Die anderen wollen investieren. | Die einen wollen sparen, während die anderen investieren wollen. | *Während* también contrasta: «mientras que». *Wollen* se va al final.
+> | Während | Er lebt gern in der Stadt, während sie lieber auf dem Land lebt. | Während er gern in der Stadt lebt, lebt sie lieber auf dem Land. | *Lebt, lebt*: el primero cierra y el segundo abre.
+E | Die Befürworter sind zufrieden, ___ die Gegner protestieren. | wohingegen / hingegen / jedoch | *Protestieren* está al final: solo *wohingegen* lo manda ahí.
+E | Die Befürworter sind zufrieden, die Gegner ___ protestieren. | hingegen / wohingegen / während | *Protestieren* está en su lugar normal: *hingegen* va en el medio y no mueve nada.
+X | Er ist dafür, wohingegen {ist seine Frau dagegen=seine Frau dagegen ist}. | *Wohingegen* es de los que mandan el verbo al final.
+T | Yo trabajo mientras que él duerme. | Ich arbeite, während er schläft. | «Mientras que», de contraste, es *während*, con el verbo al final.
+# 1
+Q | Contraponelo con «dagegen», detrás de «Berlin». | Hamburg liegt am Wasser. Berlin liegt im Osten. | Hamburg liegt am Wasser, Berlin dagegen liegt im Osten. ~ Hamburg liegt am Wasser. Berlin dagegen liegt im Osten. | *Dagegen* puede ir pegado al que contrasta, y el verbo le sigue.
+H | Im Gegensatz ___ seinem Bruder ist er sehr ruhig. | zu | «A diferencia de»: *im Gegensatz zu*, con dativo.
+T | A diferencia de mi hermana, yo no tomo café. | Im Gegensatz zu meiner Schwester trinke ich keinen Kaffee. | *Im Gegensatz zu…* ocupa el primer lugar, y el verbo le sigue: *trinke ich*.
+# 2
+Q | Uní las dos ideas con «einerseits …, andererseits». | Homeoffice spart Zeit. Man ist oft allein. | Einerseits spart Homeoffice Zeit, andererseits ist man oft allein. ~ Homeoffice spart einerseits Zeit, andererseits ist man oft allein. | Los dos ocupan el primer lugar de su frase, y el verbo les sigue.
+X | Einerseits ist es teuer, andererseits {es ist=ist es} sehr praktisch. | *Andererseits* ocupa el primer lugar: después va el verbo.
+T | Por un lado quiero ir, por otro no tengo tiempo. | Einerseits möchte ich gehen, andererseits habe ich keine Zeit. ~ Einerseits will ich gehen, andererseits habe ich keine Zeit. ~ Einerseits möchte ich hingehen, andererseits habe ich keine Zeit. | *Einerseits möchte ich*, *andererseits habe ich*: verbo segundo las dos veces.
+# 3
+Q | Unilo con «allerdings», empezando la segunda frase. | Der Vorschlag ist gut. Er ist teuer. | Der Vorschlag ist gut. Allerdings ist er teuer. ~ Der Vorschlag ist gut, allerdings ist er teuer. | *Allerdings* matiza lo de antes y lleva el verbo pegado.
+E | Das Argument ist berechtigt; es überzeugt mich ___ nicht. | jedoch / obwohl / sondern | *Jedoch* puede ir en el medio sin mover el verbo.
+# 4
+E | Die Umfrage ist umstritten. ___ wird sie oft zitiert. | Dennoch / Obwohl / Denn | «Aun así»: *dennoch*, con el verbo enseguida.
+Q | Cambiá «obwohl» por «dennoch», en dos partes. | Obwohl es viele Einwände gab, wurde der Plan angenommen. | Es gab viele Einwände, dennoch wurde der Plan angenommen. ~ Es gab viele Einwände. Dennoch wurde der Plan angenommen. | *Obwohl* va con el estorbo; *dennoch*, con lo que pasó igual, y el verbo le sigue.
+X | Er hatte recht, dennoch {niemand hörte=hörte niemand} auf ihn. | Después de *dennoch* va el verbo y recién después *niemand*.
+# 5
+Q | Sumá la segunda idea con «außerdem», al principio. | Die Wohnung ist zu klein. Sie ist zu laut. | Die Wohnung ist zu klein. Außerdem ist sie zu laut. ~ Die Wohnung ist zu klein, außerdem ist sie zu laut. | *Außerdem* abre y el verbo le sigue: *ist sie*.
+E | Der Weg ist kurz und ___ schön. | zudem / dennoch / hingegen | Suma un punto a favor: *zudem*. *Dennoch* y *hingegen* contrastan.
+H | Darüber ___ spart der Plan viel Geld. (además) | hinaus | La fórmula entera es *darüber hinaus*, «más allá de eso».
+# 6
+Q | Empezá con «Ich bin der Ansicht, dass». | Man muss mehr investieren. | Ich bin der Ansicht, dass man mehr investieren muss. | «Soy de la opinión de que»: *der Ansicht*, sin preposición, y *muss* al final.
+Q | Empezá con «Ich bin davon überzeugt, dass». | Das Gesetz hilft den Familien. | Ich bin davon überzeugt, dass das Gesetz den Familien hilft. | *Überzeugt von*: con una frase, *davon … dass*, y *hilft* al final.
+X | {Ich bin von der Meinung=Ich bin der Meinung}, dass das falsch ist. | «Soy de la opinión» va sin *von*: el «de» ya está en *der*.
+E | Meines ___ ist der Preis zu hoch. (a mi juicio) | Erachtens / Meinung / Ansicht | *Meines Erachtens* es fijo. *Meinung* y *Ansicht* van con *nach*: *meiner Meinung nach*.
+T | Estoy convencido de que es posible. | Ich bin davon überzeugt, dass es möglich ist. ~ Ich bin überzeugt, dass es möglich ist. ~ Ich bin überzeugt davon, dass es möglich ist. | *Davon* anuncia la frase, y *ist* va al final.
+# 7
+Q | Concedé y contradecí con «zwar …, aber». | Das stimmt. Es reicht nicht. | Das stimmt zwar, aber es reicht nicht. ~ Das stimmt zwar, es reicht aber nicht. | *Zwar* concede el punto y *aber* lo da vuelta.
+E | ___ gebe ich Ihnen recht, aber nur zum Teil. | Da / Dass / Obwohl | «En eso le doy la razón»: *da* abre la frase y el verbo le sigue.
+E | Da muss ich Ihnen leider ___. (contradecir) | widersprechen / zustimmen / einräumen | *Widersprechen* es contradecir, y pide dativo: *Ihnen*. *Zustimmen* sería estar de acuerdo.
+H | Es lässt sich nicht leugnen, ___ die Preise steigen. | dass | «No se puede negar **que**»: *dass*, con *steigen* al final.
+D | Ich sehe das anders als Sie. | *Anders als*, «distinto que»: la fórmula amable para no estar de acuerdo.
+D | Einerseits verstehe ich Sie, andererseits bin ich dagegen. | Después de cada uno viene el verbo: *verstehe*, *bin*.

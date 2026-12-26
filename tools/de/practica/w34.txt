@@ -1,0 +1,24 @@
+# 0
+U | obwohl | Sie spricht perfekt Deutsch. Sie wohnt erst ein Jahr hier. | Sie spricht perfekt Deutsch, obwohl sie erst ein Jahr hier wohnt. | «Aunque vive hace un año»: *obwohl*, y *wohnt* al final.
+> | Obwohl | Er bekam die Stelle nicht, obwohl er viel Erfahrung hatte. | Obwohl er viel Erfahrung hatte, bekam er die Stelle nicht. | *Hatte, bekam*: verbo, coma, verbo.
+X | Obwohl er krank ist, {er arbeitet=arbeitet er}. | La parte de *obwohl* ocupa el primer lugar. Después va el verbo.
+T | Aunque estoy cansado, voy con vos. | Obwohl ich müde bin, komme ich mit. ~ Obwohl ich müde bin, gehe ich mit dir. ~ Obwohl ich müde bin, komme ich mit dir mit. | *Bin* cierra y el verbo siguiente abre.
+# 2
+Q | Cambiá «obwohl» por «trotzdem», en dos partes. | Obwohl es regnet, gehen wir spazieren. | Es regnet, trotzdem gehen wir spazieren. ~ Es regnet. Trotzdem gehen wir spazieren. | *Obwohl* va con lo que estorba. *Trotzdem*, con lo que pasa igual, y lleva el verbo pegado.
+Q | Cambiá «trotzdem» por «obwohl», empezando por «Obwohl». | Sie hat wenig Geld, trotzdem reist sie viel. | Obwohl sie wenig Geld hat, reist sie viel. | *Hat* se va al final y *reist* queda pegado a la coma.
+E | Er lebt seit zehn Jahren hier. ___ fühlt er sich fremd. | Trotzdem / Obwohl / Deshalb | Hay un punto y enseguida un verbo: *trotzdem*. *Obwohl* lo mandaría al final.
+# 4
+Q | Cambiá «sodass» por «so … dass». | Der Film war langweilig, sodass wir gegangen sind. | Der Film war so langweilig, dass wir gegangen sind. | «Tan aburrido que»: *so* va delante del adjetivo y *dass* queda solo.
+Q | Uní las dos oraciones con «so … dass». | Er war müde. Er schlief im Zug ein. | Er war so müde, dass er im Zug einschlief. | *Schlief … ein* se junta al final: *einschlief*.
+E | Die Miete ist ___ hoch, dass wir umziehen müssen. | so / sehr / zu | «Tan alto que»: *so … dass*. *Zu … dass* no existe así.
+T | Hacía tanto frío que nos quedamos en casa. | Es war so kalt, dass wir zu Hause geblieben sind. ~ Es war so kalt, dass wir zu Hause blieben. | «Hacer frío» es *es ist kalt*. *So kalt, dass…* y el verbo al final.
+# 8
+Q | Uní las dos oraciones con «indem». | Man lernt eine Sprache. Man spricht jeden Tag. | Man lernt eine Sprache, indem man jeden Tag spricht. | «Hablando todos los días»: el gerundio de *cómo* es *indem*, con su sujeto y el verbo al final.
+Q | Uní las dos oraciones con «ohne … zu». | Er ging weg. Er sagte nichts. | Er ging weg, ohne etwas zu sagen. | «Sin decir nada»: *ohne … zu*. Como *ohne* ya niega, *nichts* pasa a *etwas*.
+Q | Uní las dos oraciones con «statt … zu». | Er arbeitet nicht. Er sieht fern. (empezá por «Er sieht fern») | Er sieht fern, statt zu arbeiten. ~ Er sieht fern, anstatt zu arbeiten. | «En vez de trabajar»: *statt … zu*, y el *nicht* desaparece.
+E | Sie hat Deutsch gelernt, ___ sie viel gelesen hat. | indem / ohne / damit | «Leyendo mucho»: dice cómo, *indem*.
+O | (Aprendió a cocinar mirando videos.) | Er lernte kochen, indem er Videos ansah. / Er lernte kochen, Videos ansehend er. / Er lernte kochen, indem er sah Videos an. | El gerundio castellano no se traduce palabra por palabra: *indem* + sujeto + verbo al final.
+T | Se fue sin despedirse. | Er ging, ohne sich zu verabschieden. ~ Sie ging, ohne sich zu verabschieden. ~ Er ist gegangen, ohne sich zu verabschieden. ~ Sie ist gegangen, ohne sich zu verabschieden. | *Ohne … zu* + infinitivo. *Sich* queda adelante.
+# 9
+Q | Completá la idea con «ob». | Kommst du mit? – Das kommt darauf an, ___ (tener tiempo, yo). | ob ich Zeit habe | «Depende de si tengo tiempo»: *darauf an, ob…*, con *habe* al final.
+T | Depende de cuánto cueste. | Es kommt darauf an, wie viel es kostet. ~ Das kommt darauf an, wie viel es kostet. ~ Es hängt davon ab, wie viel es kostet. ~ Das hängt davon ab, wie viel es kostet. | *Darauf* anuncia la pregunta que sigue, y *kostet* va al final.

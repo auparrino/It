@@ -1,0 +1,45 @@
+# 0
+Q | Decí cómo parece, con «als ob». | Er redet laut. (como si estuviera solo) | Er redet laut, als ob er allein wäre. ~ Er redet laut, als wäre er allein. | No está solo: *wäre*. Con *als ob*, al final.
+E | Sie tut so, als ___ sie nichts wüsste. | ob / dass / wie | «Hacer como si» es *so tun, als ob*.
+X | Er tut so, als ob er {versteht nichts=nichts verstünde}. | El verbo va al final y en la forma de imaginar: *verstünde*.
+T | Hacen como si no nos conocieran. | Sie tun so, als ob sie uns nicht kennen würden. ~ Sie tun so, als würden sie uns nicht kennen. ~ Sie tun so, als ob sie uns nicht kennten. | *So tun, als ob*, y la forma de imaginar: *kennen würden*, al final.
+# 1
+Q | Decí cómo parece, con «als ob», en pasado. | Du siehst müde aus. (como si no hubieras dormido) | Du siehst müde aus, als ob du nicht geschlafen hättest. ~ Du siehst müde aus, als hättest du nicht geschlafen. | Participio + *hättest*, y con *als ob* los dos al final.
+E | Er benahm sich, als ob nichts passiert ___. | wäre / hätte / sei gewesen | *Passieren* va con *sein*: *passiert wäre*.
+# 2
+Q | Acortalo: «als ob» → «als». | Sie lachte, als ob sie es geahnt hätte. | Sie lachte, als hätte sie es geahnt. | Sin *ob*, *hätte* va enseguida detrás de *als*.
+Q | Acortalo: «als ob» → «als». | Er schaut, als ob er beleidigt wäre. | Er schaut, als wäre er beleidigt. | *Als* + *wäre* + el que hace la acción.
+# 3
+Q | Decí qué tendría que haber hecho, con «sollen». | Er hat nicht angerufen. | Er hätte anrufen sollen. | «Tendría que haber llamado»: *hätte*, y al final dos infinitivos, *anrufen sollen*.
+Q | Decí qué podría haber hecho, con «können». | Du hast mich nicht gefragt. | Du hättest mich fragen können. ~ Du hättest fragen können. | «Me podrías haber preguntado»: *hättest … fragen können*.
+Q | Decí que no hacía falta, con «müssen». | Sie hat aufgeräumt. | Sie hätte nicht aufräumen müssen. | «No hacía falta que ordenara»: *hätte nicht … müssen*.
+O | (Tendríamos que haber salido antes.) | Wir hätten früher losfahren sollen. / Wir hätten früher sollen losfahren. / Wir sollten früher losgefahren haben. | El modal cierra, en infinitivo: *losfahren sollen*.
+X | Du hättest das nicht {gesagt sollen=sagen sollen}. | Con un modal al final no va el participio: van dos infinitivos.
+T | No tendrías que haber dicho eso. | Das hättest du nicht sagen sollen. ~ Du hättest das nicht sagen sollen. ~ Das hättest du nicht sagen dürfen. ~ Du hättest das nicht sagen dürfen. | *Hättest nicht sagen sollen*: el reproche clásico.
+D | Das hättest du mir sagen müssen. | Tres verbos: *hättest* segundo, y al final *sagen müssen*.
+# 4
+E | Ich ärgere mich. Ich ___ rechtzeitig kommen sollen. | hätte / wäre / würde | Con un modal, siempre *hätte*, aunque el otro verbo sea *kommen*.
+E | Sie ___ wenigstens Bescheid sagen können! (reproche) | hätten / haben / wären | «Al menos podrían haber avisado»: *hätten … können*.
+H | Man hätte besser aufpassen ___. (tener que) | müssen ~ sollen | El modal en infinitivo, al final: *aufpassen müssen*.
+# 5
+O | (…porque tendría que haber llamado.) | …, weil ich hätte anrufen sollen. / …, weil ich anrufen sollen hätte. / …, weil ich anrufen hätte sollen. | La única excepción: con dos infinitivos al final, *hätte* se pone **delante** de ellos.
+Q | Unilo con «dass», empezando por «Ich weiß». | Ich hätte dir helfen müssen. | Ich weiß, dass ich dir hätte helfen müssen. | *Hätte* no cierra: se adelanta a los dos infinitivos.
+X | Es tut mir leid, dass ich {warten müssen hätte=hätte warten müssen}. | Con dos infinitivos juntos, *hätte* va delante de ellos y no al final.
+# 6
+Q | Uní con «es sei denn». | Wir gehen spazieren. Es regnet. | Wir gehen spazieren, es sei denn, es regnet. | «A menos que llueva»: *es sei denn*, coma, y una frase con el orden normal.
+E | Ich komme, es sei ___, ich werde krank. | denn / dass / wenn | La fórmula es fija: *es sei denn*.
+T | Lo hacemos mañana, a menos que tengas otra idea. | Wir machen es morgen, es sei denn, du hast eine andere Idee. ~ Wir machen das morgen, es sei denn, du hast eine andere Idee. | *Es sei denn*, y después *du hast*, en su orden de siempre.
+# 7
+Q | Unilo con «zu …, als dass». | Er ist sehr stolz. Er entschuldigt sich nicht. | Er ist zu stolz, als dass er sich entschuldigen würde. | «Demasiado orgulloso como para disculparse»: *zu … als dass*, con *würde* al final. El *nicht* se va.
+E | Es ist zu spät, ___ dass wir noch anrufen könnten. | als / so / um | *Zu … als dass*. *So dass* diría la consecuencia, sin «demasiado».
+# 8
+P | ¿Qué está haciendo el que habla? | Du hättest mich wenigstens fragen können. | te reprocha algo / te pide permiso / supone algo | *Hättest … können* sobre algo que no hiciste: es un reproche.
+P | ¿Qué está haciendo el que habla? | Er könnte den Zug verpasst haben. | supone algo / le reprocha algo / le da permiso | *Könnte … verpasst haben*: «puede que lo haya perdido». El participio con *haben* al final es suposición.
+P | ¿Qué está haciendo el que habla? | Ich hätte es wissen müssen. | se reprocha algo / supone algo / cuenta una obligación de siempre | «Tendría que haberlo sabido»: se lo reprocha a sí mismo.
+# 9
+Q | Decí que se podría haber evitado, con «hätte». | Der Unfall … (vermeiden, können) | Der Unfall hätte vermieden werden können. | Tres verbos al final: *vermieden werden können*. Es «podría haber sido evitado».
+E | Die Rechnung ___ längst bezahlt werden müssen. | hätte / wäre / ist | Con modal, *hätte*: «ya tendría que haber sido pagada».
+D | Er tut so, als ob er schlafen würde. | *Als ob*, con *würde* al final.
+D | Das hätte nicht passieren dürfen. | «No tendría que haber pasado»: *hätte … passieren dürfen*.
+Q | Decí qué tendría que haber hecho, con «sollen». | Wir haben uns eingemischt. (no hacerlo) | Wir hätten uns nicht einmischen sollen. | *Hätten uns nicht* + *einmischen sollen*.
+E | Er hat ihr nicht geholfen. Er ___ ihr helfen können. | hätte / wäre / könnte | Podía y no lo hizo: *hätte … helfen können*.
