@@ -1,0 +1,49 @@
+# 0
+E | Assistimos ___ jogo na casa do Rafa. (texto escrito) | ao / o / no | *Assistir a* + *o jogo* = *ao jogo*.
+H | Ontem assisti ___ novela. (assistir a + a) | à | *A* + *a novela* = *à novela*.
+P | Que quer dizer? | O enfermeiro assiste os doentes. | los atiende / los mira / los visita | Sin *a*, *assistir* es atender a un enfermo.
+T | Vimos la película en casa. (con «assistir») | Assistimos ao filme em casa. ~ Nós assistimos ao filme em casa. ~ A gente assistiu ao filme em casa. ~ Assistimos o filme em casa. ~ A gente assistiu o filme em casa. | Al escribir, *assistir **a***: *ao filme*. Hablando se oye también *o filme*.
+# 1
+E | Prefiro praia ___ montanha. (texto escrito) | a / do que / que | Se arma como «prefiero la playa **a** la montaña».
+Q | Reformule com «preferir». | Gosto mais de café do que de chá. | Prefiro café a chá. ~ Eu prefiro café a chá. | *Prefiro* una cosa *a* otra, sin *mais* ni *do que*.
+X | Prefiro {mais café=café} a chá. | *Preferir* ya quiere decir «gustar más»: el *mais* sobra.
+E | Os motoristas devem obedecer ___ sinais. (texto escrito) | aos / os / nos | *Obedecer a* + *os sinais* = *aos sinais*.
+T | Prefiero caminar a tomar el colectivo. (tomar: pegar) | Prefiro andar a pegar o ônibus. ~ Prefiro caminhar a pegar o ônibus. ~ Prefiro andar a pegar ônibus. ~ Prefiro caminhar a pegar ônibus. ~ Prefiro ir a pé a pegar ônibus. ~ Prefiro ir a pé a pegar o ônibus. | *Prefiro* + verbo + *a* + verbo.
+# 2
+E | A Bia namora ___ Rafa. | o / com o / do | *Namorar* va sin nada en el medio.
+E | Sonhei ___ você. | com / em / de | «Soñé **con** vos»: *sonhei com*.
+E | Sonho ___ morar na praia. | em / a / de | Con algo que querés hacer: *sonho em* + verbo.
+E | Penso ___ você todo dia. | em / a / para | «Pienso **en** vos»: *penso em*.
+X | A Ana namora {com o=o} Pedro há um ano. | Al escribir, *namorar* va sin *com*. Al hablar, muchos lo dicen con *com*.
+T | Él sale con mi prima. (con «namorar») | Ele namora a minha prima. ~ Ele namora minha prima. ~ Ele está namorando a minha prima. ~ Ele está namorando minha prima. | «Salir con» es *namorar*, sin «con».
+T | Soñé con mi abuela. | Sonhei com a minha avó. ~ Sonhei com minha avó. ~ Eu sonhei com a minha avó. ~ Eu sonhei com minha avó. | *Sonhar com* alguien, como en castellano.
+# 3
+E | Vou visitar ___ meus avós. | os / aos / nos | «Visitar **a** mis abuelos», sin esa «a».
+X | Conheci {ao=o} Rafa no bloco. | «Conocí **a** Rafa»: en portugués esa «a» no va.
+X | Convidei {à=a} Bia para o churrasco. | «Invité **a** Bia»: solo el artículo, *a Bia*, sin tilde.
+T | Espero a Ana en la estación. | Espero a Ana na estação. ~ Eu espero a Ana na estação. ~ Estou esperando a Ana na estação. ~ Espero Ana na estação. | Esa *a* es el artículo de *a Ana*, no nuestra «a».
+T | Ayudé a mi hermano. | Ajudei o meu irmão. ~ Ajudei meu irmão. ~ Eu ajudei o meu irmão. ~ Eu ajudei meu irmão. | *Ajudar* va directo: *o meu irmão*.
+# 4
+E | Chegamos ___ Rio de madrugada. (texto escrito) | ao / no / o | Al escribir, *chegar a*: *ao Rio*.
+E | Cheguei ___ casa tarde. (na fala) | em / a / na | Al hablar, *cheguei em casa*.
+E | Moro ___ rua da praia. | na / à / a | *Morar* lleva siempre *em*: *na rua*.
+Q | Passe para um texto escrito. | Cheguei no hotel às dez. | Cheguei ao hotel às dez. ~ Eu cheguei ao hotel às dez. | *No hotel* pasa a *ao hotel*: al escribir, *chegar a*.
+# 5
+E | Esqueci ___ senha. | a / da / na | Forma corta: sin *me* y sin *de*.
+E | Esqueci-me ___ senha. | da / a / na | Con *me* va *de*: *esqueci-me da senha*.
+Q | Reformule com «me». | Lembrei o nome dela. → Lembrei-me ___ nome dela. | do | Con *me* va *de*: *de* + *o nome* = *do nome*.
+X | Paguei a conta {o=ao} garçom. | La cuenta va directa; la persona, con *a*: *ao garçom*.
+E | Simpatizei ___ ela desde o primeiro dia. | com / a / de | «Me cayó bien»: *simpatizar com*, sin *me*.
+T | Me olvidé la contraseña. | Esqueci a senha. ~ Eu esqueci a senha. ~ Esqueci a minha senha. ~ Esqueci minha senha. ~ Esqueci-me da senha. ~ Me esqueci da senha. | La corta es la más usada: *esqueci a senha*.
+# 6
+E | O filme ___ assisti era ótimo. (texto escrito) | a que / que / de que | *Assistir a*: ese *a* pasa adelante de *que*.
+E | A cidade ___ sonhamos é possível. (sonhar com; texto escrito) | com que / que / em que | *Sonhar com*: *com* pasa adelante.
+Q | Junte as duas frases. | Este é o show. Assisti ao show. → Este é o show ___ assisti. | a que ~ ao qual | *Ao show* pasa a *a que*, adelante.
+Q | Junte as duas frases. | Esta é a moça. Casei com ela. → Esta é a moça com ___ casei. | quem | Una persona detrás de *com*: *quem*.
+# 7
+P | Que quer dizer? | Atualmente moro em Recife. | hoy en día vivo ahí / en realidad vivo ahí / al final viví ahí | *Atualmente* es «actualmente», no el *actually* inglés.
+E | Parece fácil, mas ___ é difícil. | na verdade / atualmente / eventualmente | «En realidad»: *na verdade*.
+P | Que quer dizer? | Pretendo viajar em julho. | tengo pensado viajar / hago como que viajo / me obligan a viajar | *Pretender* es tener la intención, no el *pretend* inglés.
+X | {Atualmente=Na verdade}, não era ela: era a irmã. | Corrige lo que se creía: «en realidad», *na verdade*.
+D | Eu assisti ao filme ontem. | *Ao*, bien pegado: «au filme».
+D | Ela casou com um amigo meu. | *Casou com*, sin *se*: así se oye casi siempre.

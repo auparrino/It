@@ -1,0 +1,57 @@
+# 0
+E | O time ___ o primeiro lugar por um mês, e depois caiu. | manteve / mantém / mantenha | *Teve* → *manteve*: ya terminó.
+H | Ela ___ a calma na discussão de ontem. (manter) | manteve | *Teve* → *manteve*, no «mantuvo».
+H | Eu ___ o meu quarto limpo. (manter, sempre) | mantenho | *Tenho* → *mantenho*.
+H | Eles ___ o prêmio no ano passado. (obter) | obtiveram | *Tiveram* → *obtiveram*.
+H | Espero que você ___ contato. (manter) | mantenha | *Tenha* → *mantenha*.
+Q | Passe para o plural. | O professor mantém a regra. | Os professores mantêm a regra. ~ Os professores mantêm as regras. | Uno, *mantém*; varios, *mantêm*, con sombrerito.
+X | A empresa {mantuvo=manteve} os preços. | *Manter* sigue a *ter*: *teve*, *manteve*.
+X | Ele {mantia=mantinha} a porta aberta. | *Tinha* → *mantinha*.
+T | Ella mantuvo la calma. | Ela manteve a calma. | *Teve* → *manteve*.
+# 1
+H | A polícia ___ na briga de ontem. (intervir) | interveio | *Veio* → *interveio*.
+H | Espero que ninguém ___. (intervir) | intervenha | *Venha* → *intervenha*.
+E | ___ chegar cedo ao aeroporto. | Convém / Convêm / Conveio | «Conviene»: *convém*, como *vem*.
+Q | Passe para o plural. | O governo interveio. | Os governos intervieram. | *Vieram* → *intervieram*.
+X | O juiz {interviu=interveio} no jogo. | Sale de *vir*, no de *ver*: *veio*, *interveio*.
+T | Conviene reservar antes. | Convém reservar antes. ~ É bom reservar antes. | *Convém* + infinitivo, igual que «conviene».
+# 2
+H | Ela ___ uma ideia nova na reunião de ontem. (propor) | propôs | *Pôs* → *propôs*, con sombrerito.
+H | Eu ___ que a gente vá de metrô. (propor, agora) | proponho | *Ponho* → *proponho*.
+H | Eles ___ outra data ontem. (propor) | propuseram | *Puseram* → *propuseram*.
+H | Eu ___ que ela já saiu. (supor, agora) | suponho | *Ponho* → *suponho*: «supongo».
+Q | Passe para «eles». | Ele supõe que ela já saiu. | Eles supõem que ela já saiu. ~ Supõem que ela já saiu. | *Põem* → *supõem*: varios.
+X | Tom Jobim {compuso=compôs} esta música. | *Pôs* → *compôs*.
+X | Eu {propono=proponho} um acordo. | *Ponho* → *proponho*, con *nh*.
+T | Supongo que sí. (con «supor») | Suponho que sim. ~ Eu suponho que sim. | *Suponho*, y «sí» es *sim*.
+T | Él propuso otra fecha. (fecha: data) | Ele propôs outra data. | *Propôs*, y *data* es la fecha.
+# 3
+H | Ninguém ___ a tempestade de ontem. (prever) | previu | *Viu* → *previu*: «previó».
+H | Os cientistas ___ mais calor para este ano. (prever) | preveem | *Veem* → *preveem*, con dos *e*.
+H | Espero que o aplicativo ___ o trânsito. (prever) | preveja | *Veja* → *preveja*.
+X | Ninguém {preveu=previu} o problema. | *Ver* hace *viu*: *previu*.
+T | Nadie lo previó. (con «isso») | Ninguém previu isso. | *Viu* → *previu*.
+# 4
+H | Eu ___ na praia todo domingo. (passear) | passeio | La fuerza cae ahí: aparece la *i*, *passeio*.
+H | Eles ___ com o cachorro. (passear, sempre) | passeiam | *Passeiam*, con *i*.
+H | Nós ___ pelo centro. (passear, sempre) | passeamos | La fuerza se corre y la *i* no aparece.
+X | Ele {passea=passeia} no parque. | Con «él» la fuerza cae ahí: *passeia*.
+X | Nós {passeiamos=passeamos} à noite. | Con *nós* no hay *i*: *passeamos*.
+# 5
+H | Eu ___ acordar cedo. (odiar) | odeio | *Odiar* es el raro: *odeio*.
+H | Eu ___ o texto no caderno. (copiar, agora) | copio | *Copiar* es normal: *copio*.
+X | Eu {odio=odeio} fila. | «Odio» es *odeio*, con *ei*.
+Q | Passe para «nós». | Eu odeio barulho. | Nós odiamos barulho. ~ Odiamos barulho. | Con *nós* la *e* se va: *odiamos*.
+T | Odio esperar. | Odeio esperar. ~ Eu odeio esperar. | *Odeio*, con *ei*.
+# 6
+H | Eu não ___ neste carro. (caber) | caibo | Solo con *eu*: *caibo*, «quepo».
+H | Sem óculos eu ___ tudo. (perder) | perco | Solo con *eu*: *perco*.
+H | Eu ___ um metro e setenta. (medir) | meço | Solo con *eu*: *meço*, con cedilla.
+H | Ontem não ___ tudo na mala. (caber) | coube | *Caber* hace *coube*: «cupo».
+H | Espero que você não ___ o voo. (perder) | perca | Sale de *perco*: *perca*.
+X | Eu sempre {perdo=perco} as chaves. | Con *eu*, *perco*.
+X | Não {cupo=coube} tudo na geladeira. | «No cupo» es *não coube*.
+Q | Passe para «ele». | Eu meço 1,80. | Ele mede 1,80. | Solo *eu* cambia: *mede*, normal.
+T | Siempre pierdo el colectivo. | Sempre perco o ônibus. ~ Eu sempre perco o ônibus. | *Perco*: solo con *eu*.
+T | Mi valija no entra en el auto. (con «caber») | A minha mala não cabe no carro. ~ Minha mala não cabe no carro. | Con las cosas, normal: *cabe*.
+D | Eu perco o sono quando tomo café. | *Perco* tiene la *e* abierta: «pérco».

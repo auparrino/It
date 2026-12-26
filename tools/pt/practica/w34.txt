@@ -1,0 +1,46 @@
+# 0
+E | O projeto é bom; ___, custa caro. | no entanto / portanto / por isso | Lo segundo va en contra de lo primero: «sin embargo».
+Q | Reformule com «no entanto», como num texto. | O bairro é bonito, mas é perigoso. | O bairro é bonito; no entanto, é perigoso. ~ O bairro é bonito. No entanto, é perigoso. ~ O bairro é bonito, no entanto, é perigoso. ~ O bairro é bonito; é, no entanto, perigoso. | *No entanto* va entre pausas, con su coma detrás.
+P | Qual destas é a mais comum numa conversa? | mas / contudo / todavia | mas / contudo / todavia | Las otras dos son de texto escrito.
+X | O hotel é caro, {portanto=mas} vale a pena. | Lo segundo contradice: *mas*. *Portanto* saca una conclusión.
+T | Llovió mucho; sin embargo, el partido no se suspendió. (suspender: cancelar) | Choveu muito; no entanto, o jogo não foi cancelado. ~ Choveu muito; porém, o jogo não foi cancelado. ~ Choveu muito; contudo, o jogo não foi cancelado. ~ Choveu muito. No entanto, o jogo não foi cancelado. ~ Choveu muito; entretanto, o jogo não foi cancelado. | *No entanto*, *porém* o *contudo*: cualquiera sirve.
+# 1
+E | O plano, ___, falhou. | porém / mas / e | *Mas* no puede ir en el medio; *porém* sí, entre comas.
+X | O prazo, {mas=porém}, é curto. | En el medio y entre comas, *porém* o *contudo*. *Mas* abre la frase.
+Q | Escreva com «porém» no meio, entre vírgulas. | Mas o resultado foi ruim. → O resultado, ___. | porém, foi ruim | *Porém* después del sujeto, con una coma a cada lado.
+# 2
+E | Estava chovendo, ___ ficamos em casa. | por isso / porém / embora | La lluvia es la razón: *por isso*.
+E | A rua alagou; ___, a escola fechou. | portanto / contudo / todavia | Es la consecuencia: «por lo tanto».
+Q | Junte com «por isso». | Perdi o ônibus. Cheguei tarde. | Perdi o ônibus, por isso cheguei tarde. ~ Perdi o ônibus; por isso, cheguei tarde. ~ Perdi o ônibus. Por isso, cheguei tarde. ~ Perdi o ônibus, por isso eu cheguei tarde. | Primero la causa; *por isso* trae la consecuencia.
+T | El subte cerró, así que fui en colectivo. | O metrô fechou, então fui de ônibus. ~ O metrô fechou, por isso fui de ônibus. ~ O metrô fechou, então eu fui de ônibus. ~ O metrô fechou, por isso eu fui de ônibus. | «Así que» es *então*, y «en colectivo», *de ônibus*.
+P | «Penso, logo existo.» Que quer dizer «logo»? | Penso, logo existo. | por lo tanto / enseguida / más tarde | Entre dos ideas, *logo* es «luego», «por lo tanto».
+# 3
+E | Leve o casaco, ___ vai esfriar. | pois / porém / portanto | Da la razón: *pois* es «porque», de texto.
+E | ___ você está aqui, me ajuda. | Já que / Embora / Por isso | «Ya que estás acá»: *já que*.
+P | O que faz «uma vez que» aqui? | Uma vez que o metrô fechou, fomos a pé. | da la razón / dice «una sola vez» / dice «aunque» | «Dado que el subte cerró»: es una causa.
+Q | Troque «porque» por «já que», no começo. | Fomos a pé porque o metrô fechou. | Já que o metrô fechou, fomos a pé. ~ Já que o metrô fechou, nós fomos a pé. | *Já que* puede abrir la frase, igual que «ya que».
+# 4
+E | Ela é carioca, ___, nasceu no Rio. | ou seja / além disso / inclusive | Lo segundo explica lo primero: «o sea».
+E | É barato e, ___, fica perto. | além disso / ou seja / no entanto | Suma otra ventaja: «además».
+E | Todo mundo foi, ___ o meu avô. | inclusive / aliás / ou seja | «Hasta mi abuelo»: *inclusive*.
+P | Que quer dizer «aliás»? | O show foi ótimo. Aliás, você viu a Bia lá? | por cierto / alias, apodo / sin embargo | *Aliás* agrega algo al pasar.
+X | É longe e, {ademais=além disso}, é caro. | «Además» se dice *além disso*. *Ademais* existe, pero es de textos muy formales.
+T | Es barato y, además, está cerca. | É barato e, além disso, fica perto. ~ É barato e, além disso, é perto. ~ É barato e além disso fica perto. ~ É barato e, além disso, está perto. | «Está» para un lugar es *fica*.
+# 5
+E | ___ da chuva forte, o jogo continuou. | Apesar / Embora / Mesmo | Sigue *da* y una cosa, sin verbo: *apesar da chuva*.
+E | ___ chova muito, falta água. | Embora / Apesar de / No entanto | Sigue un verbo cambiado: *embora chova*.
+Q | Troque «embora» por «apesar de». | Embora faça calor, ela usa casaco. → Apesar ___ calor, ela usa casaco. | do | *Apesar de* + *o calor* = *apesar do calor*, sin verbo.
+Q | Troque «apesar de» por «embora». | Apesar do preço alto, vendeu muito. → Embora o preço ___ alto, vendeu muito. | fosse ~ seja | *Embora* pide un verbo cambiado: *fosse*, porque ya pasó.
+T | A pesar de estar cansada, fui a la fiesta. | Apesar de estar cansada, fui à festa. ~ Apesar de estar cansada, eu fui à festa. ~ Apesar de cansada, fui à festa. | *Apesar de* + infinitivo: la misma persona hace las dos cosas.
+# 6
+Q | Complete: qual vai primeiro num texto de opinião? | (abrir el primer argumento) → ___ lugar, a cidade precisa de árvores. | Em primeiro | *Em primeiro lugar*, y después *além disso*.
+E | ___ que as obras são caras; no entanto, são necessárias. | É verdade / É importante / É possível | Primero reconocés algo: *é verdade que*.
+P | Qual palavra fecha um texto de opinião? | (la conclusión) | Portanto / Além disso / Em primeiro lugar | *Portanto* saca la conclusión de todo lo anterior.
+# 7
+E | Estava ___ cansado que dormi no ônibus. | tão / tanto / muito | Con un adjetivo: *tão cansado que*.
+E | Choveu ___ que a rua alagou. | tanto / tão / muito | Con un verbo: *choveu tanto que*.
+Q | Junte com «tão … que». | O filme era chato. Eu dormi. | O filme era tão chato que eu dormi. ~ O filme era tão chato que dormi. | *Tão* delante de *chato* y *que* detrás.
+X | Tinha {tão=tanta} gente que desistimos. | Con una cosa, «tanta»: *tanta gente*.
+T | Estaba tan lleno que nos fuimos. (irse: ir embora; con «a gente») | Estava tão cheio que a gente foi embora. ~ Estava tão lotado que a gente foi embora. ~ Tava tão cheio que a gente foi embora. | *Tão cheio que*, igual que «tan lleno que».
+D | O bairro é ótimo; no entanto, é caro. | *No entanto* se dice todo junto, con una pausa detrás.
+D | Choveu tanto que o jogo foi cancelado. | *Tanto que*: la lluvia fue mucha y trajo la consecuencia.

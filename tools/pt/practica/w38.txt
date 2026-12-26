@@ -1,0 +1,26 @@
+# 0
+Q | Escreva por extenso, como num e-mail formal. | Tô cansado. | Estou cansado. ~ Eu estou cansado. | *Tô* es *estou*.
+Q | Escreva por extenso, como num e-mail formal. | Cê vai pro Rio? | Você vai para o Rio? ~ Você vai ao Rio? | *Cê* es *você*, y *pro*, *para o*.
+Q | Passe para um chat. | Estou em casa. | Tô em casa. | *Estou* se acorta a *tô*.
+# 1
+P | O que faz «aí» aqui? | Fui no bar, aí encontrei o Rafa. | hace avanzar el cuento / señala un lugar / da la razón | «Y ahí me encontré a Rafa»: es lo que sigue.
+# 3
+Q | Pergunte como na fala, com «cadê». | Onde estão as chaves? | Cadê as chaves? | *Cadê* va sin verbo, para uno y para varios.
+X | Cadê {está o=o} meu celular? | *Cadê* ya quiere decir «dónde está».
+T | ¿Dónde están todos? (como se habla) | Cadê todo mundo? | *Cadê*, sin verbo, y «todos», *todo mundo*.
+# 4
+Q | Passe para a fala. | Há um bar na esquina. | Tem um bar na esquina. | «Hay», hablando, es *tem*.
+E | ___ muita gente na festa ontem. (na fala) | Tinha / Tinham / Têm | «Había» no cambia aunque sean muchos: *tinha*.
+# 7
+Q | Comece pela coisa: «Esse filme, …». | Eu já vi esse filme. | Esse filme, eu já vi. ~ Esse filme eu já vi. | La cosa adelante, y no se retoma con nada.
+T | Esa canción ya la escuché. (canción: música; como se habla) | Essa música, eu já ouvi. ~ Essa música eu já ouvi. ~ Essa música, eu já escutei. ~ Essa música eu já escutei. | Nuestro «la» no aparece: *eu já ouvi*.
+# 8
+Q | Reformule para destacar a pessoa: «Foi … que». | A Bia me contou. | Foi a Bia que me contou. ~ Foi a Bia quem me contou. | *Foi a Bia que*: «fue Bia la que».
+E | Eu ___ que não vou! | é / sou / foi | Con *é que* se remarca, y no cambia con la persona.
+X | {Fue=Foi} o Rafa que ligou. | «Fue Rafa el que llamó»: *foi o Rafa que*.
+T | Fui yo el que llamé. | Fui eu que liguei. ~ Fui eu quem liguei. ~ Fui eu quem ligou. | *Fui eu que* + el verbo con «yo».
+# 9
+E | Dá ___ ir a pé, é pertinho. | para / a / de | «Se puede ir a pie»: *dá para ir*.
+T | No pude ir. (con «dar») | Não deu para ir. ~ Não deu pra ir. ~ Não deu pra eu ir. ~ Não deu para eu ir. | *Não deu para*: no se pudo.
+P | Que quer dizer? | O bolo dá para dez pessoas. | alcanza para diez / lo dan diez personas / es para el jueves | Con una cantidad, *dar para* es alcanzar.
+D | Cadê a chave do carro? | *Cadê*, con la fuerza al final.
