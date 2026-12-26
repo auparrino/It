@@ -1,0 +1,58 @@
+# 0
+P | ¿Qué número es? | δεκαέξι | 16 / 17 / 19 | *Δέκα* y *έξι*, pegados: dieciséis.
+Q | Escribí el número con letras. | 11 | έντεκα | *Ένα* y *δέκα*, cambiado: *έντεκα*.
+Q | Escribí el número con letras. | 13 | δεκατρία | «Diez-tres», todo pegado.
+Q | Escribí el número con letras. | 18 | δεκαοκτώ ~ δεκαοχτώ | «Diez-ocho», todo pegado.
+# 1
+P | ¿Qué número es? | πενήντα | 50 / 5 / 15 | Termina en *-ντα*: es una decena.
+P | ¿Qué número es? | ογδόντα οκτώ | 88 / 77 / 80 | Las decenas y las unidades van separadas: ochenta, ocho.
+Q | Escribí el número con letras. | 20 | είκοσι | La única decena que no termina en *-ντα*.
+Q | Escribí el número con letras. | 35 | τριάντα πέντε | Dos palabras y sin «y».
+Q | Escribí el número con letras. | 100 | εκατό | Cien es una sola palabra: *εκατό*.
+# 2
+E | Τι ώρα είναι; – Είναι ___. (3:00) | τρεις / τρία / δεκατρία | Con la hora se dice *τρεις*, no *τρία*.
+E | Είναι ___ ακριβώς. (4:00) | τέσσερις / τέσσερα / δεκατέσσερα | Con la hora se dice *τέσσερις*.
+H | Είναι ___. (1:00) | μία ~ μια | La una: *μία*, en femenino.
+T | Son las diez. | Είναι δέκα. ~ Είναι δέκα η ώρα. ~ Είναι δέκα | *Είναι* y el número, sin artículo.
+# 3
+P | ¿Qué hora es? | Είναι έξι παρά τέταρτο. | 5:45 / 6:15 / 6:45 | «Seis menos cuarto»: *παρά* es «menos».
+P | ¿Qué hora es? | Είναι δύο και τέταρτο. | 2:15 / 1:45 / 2:04 | «Dos y cuarto»: *και* suma.
+H | Είναι επτά και ___. (7:30) | μισή | «Y media»: *και μισή*.
+H | Είναι δέκα ___ πέντε. (9:55) | παρά | «Diez menos cinco»: *παρά*.
+T | Son las cinco y media. | Είναι πέντε και μισή. ~ Είναι πεντέμισι. | *Και μισή*, en el mismo orden que «y media».
+T | Son las nueve menos cuarto. | Είναι εννέα παρά τέταρτο. ~ Είναι εννιά παρά τέταρτο. | *Παρά τέταρτο*: «menos cuarto».
+# 4
+E | Το μάθημα είναι ___ πέντε. (a las) | στις / στη / στο | «A las» es *στις*.
+E | Τρώμε ___ μία. (a la) | στη / στις / στο | «A la una» es una sola: *στη μία*.
+X | Έχω ραντεβού {στη=στις} τρεις. | Son varias horas: *στις τρεις*.
+T | Trabajo a las ocho. | Δουλεύω στις οκτώ. ~ Δουλεύω στις οχτώ. ~ Εγώ δουλεύω στις οκτώ. | *Στις* + el número.
+# 5
+E | ___ πίνω καφέ. (a la mañana) | Το πρωί / Στο πρωί / Το βράδυ | Las partes del día van con *το*, sin nada adelante.
+E | ___ δεν δουλεύω. (hoy) | Σήμερα / Αύριο / Αργά | *Σήμερα* es hoy, y *αύριο*, mañana.
+X | {Στο βράδυ=Το βράδυ} διαβάζω. | «A la noche» es *το βράδυ*, sin *σε*.
+T | A la noche leo un libro. | Το βράδυ διαβάζω ένα βιβλίο. ~ Διαβάζω ένα βιβλίο το βράδυ. | *Το βράδυ*, sin nada adelante.
+T | Mañana trabajo. | Αύριο δουλεύω. ~ Αύριο εγώ δουλεύω. ~ Δουλεύω αύριο. | *Αύριο* es el día que viene. La mañana es *το πρωί*.
+# 6
+E | ___ Δευτέρα έχω μάθημα. (el lunes) | Τη / Η / Στη | El día va con *τη* o *την*, sin *σε*.
+E | ___ Σάββατο πάμε στην παραλία. | Το / Την / Στο | El sábado es el único neutro.
+P | ¿Qué día es? | Πέμπτη | jueves / viernes / martes | *Πέμπτη* sale de cinco: el quinto, contando desde el domingo.
+P | ¿Qué día viene después de Παρασκευή? | (viernes) | Σάββατο / Πέμπτη / Τετάρτη | Después del viernes, el sábado.
+H | ___ Κυριακή δεν δουλεύω. (el domingo) | Την ~ Τη | *Η Κυριακή* pasa a *την Κυριακή*.
+T | El martes voy al banco. | Την Τρίτη πάω στην τράπεζα. ~ Πάω στην τράπεζα την Τρίτη. | *Την Τρίτη*: el día va así, sin «en».
+# 7
+E | Εσύ ___ ισπανικά; | μιλάς / μιλάει / μιλάω | «Vos hablás»: *μιλάς*, casi como en castellano.
+E | Εμείς ___ αγγλικά. | μιλάμε / μιλάτε / μιλάνε | «Hablamos»: *μιλάμε*.
+H | Η Άννα ___ ελληνικά. (μιλάω) | μιλάει ~ μιλά | «Ella habla»: *μιλάει*.
+H | Εσείς ___ ελληνικά; (μιλάω) | μιλάτε | «Ustedes hablan»: *μιλάτε*.
+X | Ο Νίκος δεν {μιλάς=μιλάει} ισπανικά. | De Nikos decís *μιλάει*. *Μιλάς* es de vos.
+T | Hablo un poco de griego. (sin «de») | Μιλάω λίγο ελληνικά. ~ Μιλώ λίγο ελληνικά. ~ Εγώ μιλάω λίγο ελληνικά. ~ Μιλάω λίγα ελληνικά. | *Λίγο* y el idioma, sin «de».
+# 8
+E | Ο Πέτρος ___ στις έξι. | ξυπνάει / ξυπνάς / ξυπνάω | «Se despierta»: *ξυπνάει*, sin «se».
+P | ¿Qué le pasa? | Διψάω πολύ. | tiene mucha sed / tiene mucha hambre / tiene mucho sueño | *Διψάω* es tener sed. Con hambre, *πεινάω*.
+H | Τα παιδιά ___. Θέλουν ψωμί. (πεινάω) | πεινάνε ~ πεινούν | «Tienen hambre»: *πεινάνε*.
+H | Εμείς ___ στην παραλία. (περπατάω) | περπατάμε | «Caminamos»: *περπατάμε*.
+X | {Έχω=Πεινάω} πολύ, θέλω ψωμί. | «Tengo hambre» es una sola palabra: *πεινάω*.
+T | Tengo sed. | Διψάω. ~ Εγώ διψάω. ~ Διψώ. | Una sola palabra: *διψάω*.
+T | María quiere a Nikos. (querer: αγαπάω) | Η Μαρία αγαπάει τον Νίκο. ~ Η Μαρία αγαπά τον Νίκο. | *Τον Νίκο*, sin *-ς*: es a quien quiere.
+D | Είναι δέκα και μισή. | *Μισή* lleva *η* al final: es media hora, femenina.
+D | Τι ώρα ξυπνάς; | *Ξυπνάς*, con *υ*: «te despertás».

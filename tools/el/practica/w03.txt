@@ -1,0 +1,66 @@
+# 0
+E | ___ παιδί είναι εδώ. | Το / Ο / Η | «El chico» es neutro en griego: *το παιδί*.
+E | ___ πόρτα είναι μεγάλη. | Η / Ο / Το | *Πόρτα* termina en *-α*: femenina.
+# 1
+E | ___ καρέκλα (la silla) | η / ο / το | Termina en *-α*: femenina.
+E | ___ κινητό (el celular) | το / ο / η | Termina en *-ο*: neutra.
+E | ___ άντρας (el hombre) | ο / η / το | Termina en *-ς*: masculina.
+E | ___ όνομα (el nombre) | το / η / ο | Termina en *-μα*: neutra, aunque la última letra sea *-α*.
+P | ¿Cuál de estas es neutra? | δρόμος · τραπέζι · πόρτα | τραπέζι / δρόμος / πόρτα | Las que terminan en *-ι* son neutras.
+P | ¿Cuál de estas es femenina? | κλειδί · ήλιος · θάλασσα | θάλασσα / κλειδί / ήλιος | Las que terminan en *-α* o *-η* son femeninas.
+Q | Escribí la palabra con su artículo (ο, η, το). | κλειδί (llave) | το κλειδί | Termina en *-ι*: *το*.
+Q | Escribí la palabra con su artículo (ο, η, το). | φίλος (amigo) | ο φίλος | Termina en *-ος*: *ο*.
+Q | Escribí la palabra con su artículo (ο, η, το). | φίλη (amiga) | η φίλη | Termina en *-η*: *η*.
+X | {Η=Το} μάθημα είναι μεγάλο. | *Μάθημα* termina en *-μα*: es neutra, no femenina.
+X | {Το=Ο} ήλιος είναι μεγάλος. | *Ήλιος* termina en *-ος*: masculina.
+# 2
+E | ___ σπίτι είναι ωραίο. (la casa) | Το / Η / Ο | «La casa» es neutra: manda el final *-ι*.
+E | ___ θάλασσα είναι μεγάλη. (el mar) | Η / Ο / Το | «El mar» es femenino en griego.
+E | ___ παράθυρο είναι μικρό. (la ventana) | Το / Η / Ο | «La ventana» es neutra: termina en *-ο*.
+T | la casa | το σπίτι ~ Το σπίτι | Neutra en griego: *το*, no *η*.
+T | el mar | η θάλασσα ~ Η θάλασσα | Femenina en griego: *η*.
+T | la mesa | το τραπέζι ~ Το τραπέζι | Neutra: termina en *-ι*.
+T | la llave | το κλειδί ~ Το κλειδί | Neutra: termina en *-ι*.
+T | la calle | ο δρόμος ~ Ο δρόμος | Masculina en griego: *ο δρόμος*.
+X | {Η=Το} νησί είναι μικρό. | «La isla» es neutra: *το νησί*.
+# 3
+E | ___ καφές, παρακαλώ. | Ένας / Μία / Ένα | *Ο καφές*: masculina, *ένας*.
+E | Αυτό είναι ___ νησί. | ένα / ένας / μία | *Το νησί*: neutra, *ένα*.
+H | ___ θάλασσα (un mar) | μία ~ μια ~ Μία ~ Μια | *Η θάλασσα*: femenina, *μία*.
+H | Αυτός είναι ___ φίλος. (un) | ένας | *Ο φίλος*: masculina, *ένας*.
+T | un libro | ένα βιβλίο ~ Ένα βιβλίο | *Το βιβλίο*: neutra, *ένα*.
+T | una silla | μία καρέκλα ~ μια καρέκλα ~ Μία καρέκλα ~ Μια καρέκλα | *Η καρέκλα*: femenina, *μία*.
+X | Αυτό είναι {ένας=ένα} κινητό. | *Το κινητό*: neutra, *ένα*.
+# 4
+E | ___ Άννα είναι από την Ελλάδα. | Η / Ο / Το | Delante de un nombre de mujer va *η*.
+H | ___ Νίκος είναι εδώ. | Ο ~ ο | Delante de un nombre de hombre va *ο*.
+X | Γεια σου, {η Άννα=Άννα}! | Cuando le hablás a ella, el nombre va solo.
+T | Nikos es de Atenas. | Ο Νίκος είναι από την Αθήνα. | El nombre lleva artículo: *ο Νίκος*.
+# 5
+E | ___ είναι η Μαρία. (esta) | Αυτή / Αυτός / Αυτό | María es mujer: *αυτή*.
+E | ___ το κλειδί είναι μικρό. (esta llave) | Αυτό / Αυτή / Αυτός | *Το κλειδί* es neutra: *αυτό το κλειδί*.
+H | ___ η πόρτα είναι μεγάλη. (esta) | Αυτή ~ αυτή | *Η πόρτα*: *αυτή η πόρτα*, con los dos.
+X | Αυτό {νησί=το νησί} είναι ωραίο. | «Esta isla» lleva también el artículo: *αυτό το νησί*.
+T | Este libro es bueno. | Αυτό το βιβλίο είναι καλό. ~ Το βιβλίο αυτό είναι καλό. | *Αυτό* + *το* + la cosa.
+T | Esta es Eleni. | Αυτή είναι η Ελένη. | *Αυτή*, y el nombre con *η*.
+# 6
+E | Ο δρόμος είναι ___. | μικρός / μικρή / μικρό | *Ο δρόμος* es masculina: *-ος*.
+E | Η Αθήνα είναι ___. | ωραία / ωραίος / ωραίο | Es femenina. Detrás de una vocal, el final es *-α*.
+E | Το παράθυρο είναι ___. | μεγάλο / μεγάλος / μεγάλη | Es neutra: *-ο*.
+H | Το βιβλίο είναι ___. (ωραίος) | ωραίο | *Το βιβλίο* es neutra: el final es *-ο*.
+H | Ο ήλιος είναι ___. (μεγάλος) | μεγάλος | *Ο ήλιος*: queda como en el diccionario.
+H | Η φίλη είναι ___. (καλός) | καλή | *Η φίλη* es femenina: el final es *-η*.
+Q | Escribí lo contrario, con μεγάλος en la forma que corresponde. | Η καρέκλα είναι μικρή. | Η καρέκλα είναι μεγάλη. | *Η καρέκλα*: *μεγάλη*.
+X | Το τραπέζι είναι {μικρή=μικρό}. | «La mesa» es neutra en griego: *μικρό*.
+T | La casa es linda. | Το σπίτι είναι ωραίο. ~ Το σπίτι είναι όμορφο. | *Το σπίτι* es neutra: *ωραίο*.
+T | La isla es chica. | Το νησί είναι μικρό. | *Το νησί* es neutra: *μικρό*.
+# 7
+O | (una puerta grande) | μία μεγάλη πόρτα / μία πόρτα μεγάλη / μεγάλη μία πόρτα | El adjetivo va antes de la cosa y detrás de *μία*.
+Q | Ordená: poné el adjetivo en su lugar. | το σπίτι + μικρό → το ___ | μικρό σπίτι | El adjetivo va antes de la cosa.
+T | la isla grande | το μεγάλο νησί ~ Το μεγάλο νησί | El adjetivo, entre el artículo y la cosa.
+T | un amigo bueno | ένας καλός φίλος ~ Ένας καλός φίλος | «Un buen amigo»: *καλός* va antes.
+# 8
+E | Καφές ___ τσάι; | ή / η / και | Dás a elegir: *ή*, con acento, es «o». Sin acento es «la».
+T | ¿Es grande o chico? (el celular) | Είναι μεγάλο ή μικρό; ~ Είναι μεγάλο ή μικρό ~ Το κινητό είναι μεγάλο ή μικρό; | *Το κινητό* es neutra: *μεγάλο ή μικρό*.
+D | Το σπίτι είναι μεγάλο. | *Σπίτι* es neutra: *το* y *μεγάλο*.
+D | Αυτή η πόρτα είναι μικρή. | *Αυτή η*: suenan dos «i» seguidas.

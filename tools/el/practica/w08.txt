@@ -1,0 +1,61 @@
+# 0
+E | Η μητέρα ___ είναι από την Ιταλία. (mi) | μου / εγώ / με | «Mi» es *μου*, y va detrás.
+E | Πού μένει ο αδελφός ___; (tu) | σου / εσύ / σε | «Tu» es *σου*, detrás de la palabra.
+O | (mi perro) | ο σκύλος μου / μου ο σκύλος / μου σκύλος | El artículo queda adelante y *μου* va detrás.
+H | Η κόρη ___ μένει στην Αθήνα. (nuestra) | μας | «Nuestra» es *μας*, detrás.
+H | Πώς λένε τη γάτα ___; (de ustedes) | σας | «De ustedes» es *σας*, detrás.
+X | {Μητέρα μου=Η μητέρα μου} είναι εδώ. | El artículo no se va: *η μητέρα μου*.
+T | Mi padre trabaja en un banco. | Ο πατέρας μου δουλεύει σε μία τράπεζα. ~ Ο πατέρας μου δουλεύει σε μια τράπεζα. ~ Ο πατέρας μου δουλεύει σε τράπεζα. ~ Ο μπαμπάς μου δουλεύει σε μια τράπεζα. | *Ο πατέρας μου*: el artículo adelante y *μου* detrás.
+T | ¿Dónde está tu perro? | Πού είναι ο σκύλος σου; | *Ο σκύλος σου*, con el artículo.
+# 1
+E | Η Άννα και ο άντρας ___. (de ella) | της / του / τους | El marido es de Anna, de ella: *της*.
+E | Ο Κώστας και η κόρη ___. (de él) | του / της / τους | La hija es de Kostas, de él: *του*.
+E | Ο Νίκος και η Άννα έχουν παιδιά. Το σπίτι ___ είναι μεγάλο. | τους / του / της | De los dos: *τους*.
+P | ¿De quién es la casa? | Το σπίτι της είναι εδώ. | de ella / de él / de ellos | *Της* es de una mujer.
+T | la madre de él | η μητέρα του ~ Η μητέρα του ~ η μαμά του | «Su madre», de él: *του*.
+T | la madre de ella | η μητέρα της ~ Η μητέρα της ~ η μαμά της | «Su madre», de ella: *της*.
+# 2
+P | ¿Cuál está bien escrita? | «mi nombre» | το όνομά μου / το όνομα μου / το ονομά μου | *Όνομα* es larga: suma un segundo acento al final.
+P | ¿Cuál está bien escrita? | «mi casa» | το σπίτι μου / το σπίτί μου / μου το σπίτι | *Σπίτι* tiene dos sílabas: con un acento alcanza.
+H | Η οικογένει___ μου είναι εδώ. | ά | El segundo acento cae en la última: *οικογένειά μου*.
+X | Το {όνομα=όνομά} μου είναι Άννα. | Con *μου* detrás aparece el segundo acento.
+# 3
+E | ___ γονείς μου είναι εδώ. | Οι / Τα / Ο | Los padres son varios: *οι*.
+E | ___ παιδιά είναι στην παραλία. | Τα / Οι / Το | *Το παιδί* en plural lleva *τα*.
+H | ___ αδελφές μου μένουν στη Χιλή. (las) | Οι ~ οι | «Los» y «las» son una sola palabra: *οι*.
+H | ___ βιβλία είναι εδώ. (los) | Τα ~ τα | Las neutras llevan *τα* en plural.
+# 4
+E | Έχω δύο αδέλφια. Οι ___ μου μένουν στην Κρήτη. (hermanos varones) | αδελφοί / αδελφές / αδελφός | *Ο αδελφός* hace el plural en *-οί*.
+Q | Pasá al plural. | ο φίλος → οι ___ | φίλοι | *-ος* pasa a *-οι*.
+Q | Pasá al plural. | ο άντρας → οι ___ | άντρες | *-ας* pasa a *-ες*.
+X | Οι {φίλες=φίλοι} μου ο Νίκος και ο Πέτρος είναι εδώ. | Son varones: *οι φίλοι*. *Φίλες* son amigas.
+# 5
+E | Τα ___ είναι στο τραπέζι. | κλειδιά / κλειδί / βιβλίο | Las que terminan en *-ι* agregan una *ά*: *κλειδιά*.
+Q | Pasá al plural. | η πόρτα → οι ___ | πόρτες | *-α* pasa a *-ες*.
+Q | Pasá al plural. | το νησί → τα ___ | νησιά | *-ί* agrega *-ά*: *νησιά*.
+Q | Pasá al plural. | το βιβλίο → τα ___ | βιβλία | *-ο* pasa a *-α*.
+Q | Pasá al plural. | η φίλη → οι ___ | φίλες | *-η* pasa a *-ες*.
+Q | Pasá al plural. | το τραπέζι → τα ___ | τραπέζια | *-ι* agrega *-α*: *τραπέζια*.
+X | Τα {σπίτι=σπίτια} είναι μικρά. | Son varias: *τα σπίτια*.
+T | las casas | τα σπίτια ~ Τα σπίτια | *Το σπίτι* agrega *-α*.
+T | los gatos | οι γάτες ~ Οι γάτες | En griego el gato es femenino: *η γάτα*, *οι γάτες*.
+# 6
+E | Οι δρόμοι είναι ___. | μικροί / μικρές / μικρά | *Οι δρόμοι* es masculina: *-οί*.
+E | Οι γάτες είναι ___. | μικρές / μικροί / μικρά | *Οι γάτες* es femenina: *-ές*.
+H | Τα νησιά είναι ___. (ωραίος) | ωραία | *Τα νησιά* es neutra: *-α*.
+H | Οι πόρτες είναι ___. (μεγάλος) | μεγάλες | *Οι πόρτες* es femenina: *-ες*.
+H | Οι αδελφοί μου ___ στην Αθήνα. (μένω) | μένουν ~ μένουνε | Son varios: el verbo también va en plural.
+Q | Pasá todo al plural. | Το σπίτι είναι μεγάλο. | Τα σπίτια είναι μεγάλα. | Artículo, palabra y adjetivo: los tres cambian.
+T | Mis hijas son altas. | Οι κόρες μου είναι ψηλές. | *Οι κόρες*, femenina: *ψηλές*.
+T | Las casas son chicas. | Τα σπίτια είναι μικρά. | *Τα σπίτια*, neutra: *μικρά*.
+# 7
+P | ¿A quiénes nombra? | οι γονείς μου | a mi papá y mi mamá / a mis hermanos / a mis hijos | *Οι γονείς* son los padres, los dos.
+H | Έχω τρία ___: έναν αδελφό και δύο αδελφές. (hermanos) | αδέλφια ~ αδέρφια | Varones y mujeres juntos: *τα αδέλφια*.
+T | Mis padres viven en Argentina. | Οι γονείς μου μένουν στην Αργεντινή. | *Οι γονείς μου*, y el verbo en *-ουν*.
+T | ¿Tenés hermanos? | Έχεις αδέλφια; ~ Έχεις αδέρφια; ~ Εσύ έχεις αδέλφια; | «Hermanos», en general: *αδέλφια*.
+# 8
+E | – Πόσων χρονών είσαι; – ___ τριάντα χρονών. | Είμαι / Έχω / Κάνω | La edad va con «ser»: *είμαι*, no con «tener».
+X | {Έχω=Είμαι} είκοσι χρονών. | En griego uno *es* de tantos años.
+T | Mi hijo tiene cinco años. | Ο γιος μου είναι πέντε χρονών. ~ Ο γιος μου είναι πέντε χρόνων. ~ Ο γιος μου είναι πέντε. | *Είναι… χρονών*: «es de cinco años».
+D | Το όνομά μου είναι Μαρτίν. | *Όνομά* lleva dos acentos por el *μου*.
+D | Οι φίλοι μου μένουν εδώ. | *Οι* y *-οι* suenan las dos «i».
