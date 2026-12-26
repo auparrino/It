@@ -38,3 +38,22 @@ De cada uno se leyó la consigna, la oración, la respuesta, las opciones y la e
 ## Después de publicar la 5.2
 
 La prueba del navegador falló dos veces con «una respuesta en español salió *Casi*». La primera vez se tomó por azar, y no lo era: en 53 traducciones de italiano y portugués, copiar la consigna en castellano daba «Casi». Corregido en `docs/js/juez.js` y controlado con todas las traducciones en `tools/lib/test_jugada.js`.
+
+## Italiano: lo que no es práctica (26/12)
+
+**Leído entero:** duelos, claves, lecturas de las 52 semanas, lecturas de los
+tramos, casos, enigmas, enredos, historias, radio, oído, dictogloss, puntate,
+textos reales, examen, mediación, debate, laboratorio, estrategia, verbos,
+frases (21 escenas), trabajo (13 escenas, con sus respuestas aceptadas), guías
+de escritura, mapas, grilla, fórmulas y las 672 de «encontrá el error».
+
+**Sin leer todavía:** oraciones del banco (864), listas de palabras del banco,
+«del castellano al italiano» (1.137), falsos amigos del banco, el glosario, y
+las respuestas alternativas de los ejercicios de práctica. De portugués,
+alemán y griego, nada de esta parte.
+
+**Lo que salió:** los significados de casos y enigmas (cartel vacío o de otra
+palabra; lo encontró el alumno, no la lectura); «Lo que se juega» del italiano
+en apunte de gramática (reescrito; el del portugués sigue igual); opciones
+inventadas en el oído; un ejercicio que pedía clasificar pronombres en vez de
+usarlos; dos números que no cerraban en radio y tramo.
