@@ -216,6 +216,12 @@
       var tz = root.Tropiezos.entre(given, tg, o.semana);
       if (tz) { var tp = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: tz.hint, explain: tz.exp, nuevo: true, label: tz.label, given: (tp && tp.given) || d.given || [], fixed: (tp && tp.fixed) || d.fixed || [], target: tg, all: [] }); r.tropiezo = tz; r.no = null; }
     }
+    // written by hand for that option in that sentence: nothing says it better
+    if (v === V.WRONG && it.pq && it.pq[given]) {
+      var tq = dv ? dv.pista(given, [tg], articulos()) : null;
+      r.d = d = Object.assign({}, d, { hint: "", explain: it.pq[given], nuevo: true, label: "", cat: "", given: (tq && tq.given) || d.given || [], fixed: (tq && tq.fixed) || d.fixed || [], target: tg, all: [] });
+      r.tropiezo = null; r.enredo = null; r.no = null; r.porque = true;
+    }
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
@@ -230,7 +236,7 @@
         }
       }
       if ((r.enredo || r.tropiezo) && !D) r.pista = d;
-      if ((!r.no || r.no.que === "otra") && !r.enredo && !r.tropiezo) r.duda = puedeValer(it, given, tg, r);
+      if ((!r.no || r.no.que === "otra") && !r.enredo && !r.tropiezo && !r.porque) r.duda = puedeValer(it, given, tg, r);
     }
     return r;
   }

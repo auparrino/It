@@ -4,6 +4,7 @@
     { "sumar":  { "id del ejercicio": ["otra respuesta buena", …] },
       "quitar": { "id del ejercicio": ["pedazo de una respuesta que se aceptaba y no va", …] },
       "cambiar": { "id del ejercicio": {"prompt": …, "stem": …, "answer": …, "note": …} },
+      "porque": { "id del ejercicio de elegir": {"opción mala": "por qué esa no va, en esa oración"} },
       "sacar":  { "id del ejercicio": ["la respuesta entera que no va", …] } }
 
 Lo que un alumno escribe bien y el ejercicio no había previsto (medido en
@@ -25,7 +26,7 @@ def sumar(course, lang):
         datos = json.load(fh)
     por_id = {it["id"]: it for it in course["items"]}
     n = 0
-    for clave in ("cambiar", "quitar", "sacar", "sumar"):
+    for clave in ("cambiar", "quitar", "sacar", "sumar", "porque"):
         faltan = [i for i in datos.get(clave, {}) if i not in por_id]
         if faltan:
             raise SystemExit("alternativas/%s.json: no existe %s" % (lang, ", ".join(faltan)))
@@ -40,6 +41,12 @@ def sumar(course, lang):
         it["accept"] = [a for a in it["accept"] if a == it["answer"] or not any(t in a for t in trozos)]
         if "alt" in it:
             it["alt"] = [a for a in it["alt"] if not any(t in a for t in trozos)]
+    for i, pq in datos.get("porque", {}).items():
+        it = por_id[i]
+        sobran = [o for o in pq if o not in (it.get("options") or []) or o == it["answer"]]
+        if sobran:
+            raise SystemExit("alternativas/%s.json: %s no tiene la opción mala %s" % (lang, i, ", ".join(sobran)))
+        it["pq"] = dict(pq)
     def pelada(s):
         return " ".join("".join(" " if c in ",.;:!?¿¡·" else c for c in s.lower()).split())
     for i, enteras in datos.get("sacar", {}).items():
