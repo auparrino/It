@@ -4198,7 +4198,8 @@
     if (it.crece) lead = '<p class="tl-paso">Paso ' + (it.crece.k + 1) + " de " + it.crece.n + (it.crece.k ? " · desde lo que quedó" : "") + '</p><p class="tl-es">' + esc(it.es) + "</p>";
     if (it.contesta) lead = '<p class="tl-es">' + esc(it.contesta.q) + "</p>";
     if (it.pieza) lead = '<p class="tl-paso">' + esc(it.pieza.t) + (round.kind === "pieza" ? " · " + (it.pieza.k + 1) + " de " + it.pieza.n : "") + '</p><p class="tl-es">' + esc(it.es) + "</p>";
-    if (it.lugar || it.fuerza) { body = Taller.html(it); stem = ""; }
+    if (it.cartel) { lead = '<div class="tl-cartel" lang="' + LG.tts + '">' + esc(it.stem) + "</div>"; stem = ""; }
+    if (it.lugar || it.fuerza || it.corte) { body = Taller.html(it); stem = ""; }
     else if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
       body = '<div class="options' + (it.type === "scopri" ? " rules" : "") + '">' + it.options.map(function (o, k) {
         return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas && String(it.vin[o] || "").charAt(0) !== "=" ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
@@ -4278,7 +4279,7 @@
         '<button class="btn" id="send">' + UI.check + "</button></div>";
     }
 
-    var sayBtn = it.stemEs || it.fusion || it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" || it.lugar || it.fuerza || !/\p{L}{2,}/u.test(String(it.stem || "").replace(/\([^)]*\)|_+/g, "")) ? "" :
+    var sayBtn = it.stemEs || it.fusion || it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" || it.lugar || it.fuerza || it.corte || !/\p{L}{2,}/u.test(String(it.stem || "").replace(/\([^)]*\)|_+/g, "")) ? "" :
       ' <button class="tab" id="say" title="escuchar">🔊</button>';
 
     return hud() + fatigue +
@@ -5517,7 +5518,7 @@
         optEls[i].classList.add("wrong");
       } else if (optEls.length > 2) optEls[i].classList.add("fuera");     // the sheet needs the room: yours and the right one stay in sight
     }
-    if ((it.lugar || it.fuerza) && window.Taller) Taller.marca(it, given, app());
+    if ((it.lugar || it.fuerza || it.corte) && window.Taller) Taller.marca(it, given, app());
     var input = $("#ans");
     if (input) input.disabled = true;
     ["#tcheck", "#tclear", "#wsend", "#wans", "#easier", "#reveal", "#hcheck", "#send", "#fxsend", "#fxdel", "#fxin"].forEach(function (s) {

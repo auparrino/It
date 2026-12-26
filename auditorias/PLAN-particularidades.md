@@ -25,6 +25,9 @@ De a una por vez.
 | El oído | dos oraciones que cambian por un sonido | `oido_data.js` |
 | De caso en caso | la misma palabra en todas sus formas | `cadena_data.js` (de, el) |
 | La misma frase, otro sentido | dos frases casi iguales | `sentido_data.js` |
+| Contestá | cómo se contesta ahí: *Gosto*, *Doch*, *Ce le ho* | Taller `contesta` |
+| Desarmala | dónde empieza la última palabra de una larga (de) | Taller `corte` |
+| El cartel | leer lo de la calle, en mayúsculas | Taller `cartel` |
 | Suena bien, ¿pero se dice? | desconfiar del calco | `calcos_data.js` (it, pt) |
 
 ## Orden
@@ -40,13 +43,44 @@ De a una por vez.
 | [x] 7 | el | Llamar a alguien, y las otras caras del nombre: *Νίκος, Νίκο, Νίκου* | pieza | crece |
 | [x] 8 | pt | *Ficar*: quedarse, ponerse, estar, quedar bien | pieza | sentido |
 | [x] 9 | it | *Mi piace, mi manca, mi serve*: quién manda en el verbo | pieza | crece |
-| [ ] 10 | de | Desarmar palabras largas, y el género de la última | cortar | lecturas |
+| [x] 10 | de | Desarmar palabras largas, y el género de la última | cortar | lecturas |
 | [x] 11 | el | Una vez o seguido, con la escena a la vista | pieza | crece |
 | [x] 12 | pt | *Todo, tudo, toda, todos* | pieza | dictados |
 | [x] 13 | it | *Essere* o *avere*, y el final que copia | pieza | crece |
 | [x] 14 | de | *Darauf, worauf, auf ihn*: cosa o persona | pieza | crece |
-| [ ] 15 | el | Carteles: mayúsculas sin acento | leer | lecturas |
-| [ ] 16 | pt | *Ser, estar, ficar* con lugares y estados | pieza | sentido |
+| [x] 15 | el | Carteles: mayúsculas sin acento | leer | lecturas |
+| [x] 16 | pt | *Ser, estar, ficar* con lugares y estados | pieza | sentido |
+
+**Segunda tanda, hecha** (una pieza por vez): it *a, in, da, al* · *per, da,
+tra* · *mio, il mio* · *di, che* · *posso, so, riesco a* · *ci vuole, ci metto*;
+de *nicht, kein* · *zum, zur, nach, beim* · *schon, noch, erst* · *als, wenn,
+ob* · *weil, deshalb, obwohl, trotzdem* · *steht, liegt, stelle, lege*; pt *no,
+na, do, da* · los cuatro *por que* · *seu, dele* · *for, vier, vir, tiver* ·
+*há, a, daqui a* · los «quedar»; el *στον, στην, στο* · *δεν, μην, όχι* ·
+*τρεις, τρία* · *που, ότι, να, αν* · *πολύ, πολλή, πολλοί* · *γράφετε,
+γράφεται*.
+
+## Dónde se usan
+
+- **Las tres rondas de la semana:** dos en elegir, una respuesta corta en
+  escribir y uno en mezclar (`docs/js/rondas.js`).
+- **«Seguir con este bloque»** y «Más ejercicios»: los del Taller que son de
+  ese bloque van con los del curso (`docs/js/bloques.js`).
+- **El camino de la semana:** cada recorrido, cada frase que crece, una ronda de
+  taller y una de contestar, opcionales.
+- **El repaso:** lo que falla vuelve solo.
+- **Falta:** que las lecturas y las tareas de escribir los pidan a propósito
+  (un texto con partitivos, una carta que obligue a usar subordinadas), y
+  «Dominala».
+
+## Lo que sigue
+
+it: verbos en *-isc-*, *le uova / le dita*, *mica, magari, ormai*, *stare per*,
+*-ino / -one*, *Lei*. de: plurales, *es* que no se traduce, *man*, números al
+revés, *halb drei*, *doch / mal / ja*, *du / ihr / Sie*. pt: *s / z / x / ch*,
+falsos amigos, crase, *a gente*, *levar / trazer / buscar*, *-ão / -ões*. el:
+*-ν* que aparece y desaparece, artículo con nombres, femeninos en *-ος*,
+imperativo de dos maneras, *μου αρέσει / αρέσουν*, *μπ, ντ, γκ*.
 
 ## El inventario entero, por idioma
 

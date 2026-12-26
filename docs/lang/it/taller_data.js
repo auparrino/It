@@ -71,6 +71,17 @@
       [37, 0, "par·*la*·ro·no", "hablaron", "La fuerza va en *la*, como en «ha**bla**ron». Detrás quedan dos sílabas flojas: *-rono*."],
       [37, 1, "*dis*·se·ro", "dijeron", "*Disse*, *dissero*: la fuerza se queda en *dis*."]
     ],
+    cartel: [
+      [7, 4, "CHIUSO LA DOMENICA", "cierra los domingos", ["abre solo los domingos", "cierra este domingo, y nada más"], "*La domenica*, con artículo, es todos los domingos."],
+      [11, null, "USCITA", "salida", ["entrada", "éxito"], "*Uscita* viene de *uscire*, salir."],
+      [27, null, "VIETATO FUMARE", "prohibido fumar", ["zona para fumar", "prohibido entrar"], "*Vietato* es prohibido, y el verbo queda sin cambiar."],
+      [29, null, "AFFITTASI STANZA", "se alquila una habitación", ["se vende una habitación", "se busca una habitación"], "*Affittasi* es *si affitta*, dado vuelta: así van los carteles."],
+      [36, 0, "VENDESI", "se vende", ["se alquila", "vencido"], "*Vendesi* es *si vende*, dado vuelta."],
+      [36, 0, "OCCUPATO", "ocupado", ["libre", "fuera de servicio"], "Lo contrario es *libero*."],
+      [40, null, "GUASTO", "no funciona", ["gasto", "recién pintado"], "*Guasto* es roto: no tiene que ver con «gasto»."],
+      [43, 2, "SPINGERE", "empuje", ["tire", "espere"], "*Spingere* es empujar, y *tirare*, tirar hacia vos."],
+      [43, 2, "TIRARE", "tire hacia usted", ["empuje", "no tirar basura"], "*Tirare* es traer hacia vos; tirar basura es *buttare*."]
+    ],
     contesta: [
       [10, 2, "Conosci Marco?", "Que sí, sin repetir «Marco».", "Sì, lo conosco. ~ Lo conosco.", "Sí, lo conozco.", "*Marco* pasa a *lo*, delante del verbo."],
       [10, 1, "Telefoni ad Anna?", "Que sí, sin repetir «Anna».", "Sì, le telefono. ~ Le telefono.", "Sí, la llamo.", "*Telefonare a*: a ella es *le*, no *la*."],

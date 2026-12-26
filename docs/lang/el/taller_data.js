@@ -58,6 +58,22 @@
       [34, 1, "προ·*βλή*·μα·τος", "del problema", "*Πρόβλημα*, pero *του προβλήματος*: se corre."],
       [34, 1, "*πρό*·βλη·μα", "problema", "*Πρόβλημα*: en griego va al principio, no como en castellano."]
     ],
+    cartel: [
+      [1, 2, "ΤΑΞΙ", "taxi", ["cerrado", "banco"], "*Ταξί*: *Ξ* es «x». En mayúsculas no se escribe el acento."],
+      [6, 2, "ΦΑΡΜΑΚΕΙΟ", "farmacia", ["fábrica", "comisaría"], "*Φαρμακείο*: *Φ* es «f», y *Ρ*, «r»."],
+      [6, 2, "ΤΡΑΠΕΖΑ", "banco", ["trapecio", "mesa libre"], "*Τράπεζα* es el banco. Se parece a *τραπέζι*, la mesa."],
+      [6, 2, "ΜΕΤΡΟ", "subte", ["un metro de tela", "salida"], "*Μετρό*, con la fuerza al final: en mayúsculas no se ve."],
+      [6, 2, "ΞΕΝΟΔΟΧΕΙΟ", "hotel", ["zona de extranjeros", "restaurante"], "*Ξενοδοχείο*: *ξένος* es el de afuera, y ahí lo reciben."],
+      [15, null, "ΑΝΟΙΧΤΟ", "abierto", ["cerrado", "a la noche"], "*Ανοιχτό* viene de *ανοίγω*, abrir."],
+      [15, null, "ΚΛΕΙΣΤΟ", "cerrado", ["abierto", "con llave adentro"], "*Κλειστό* viene de *κλείνω*, cerrar."],
+      [23, null, "ΣΤΑΣΗ", "parada", ["estación de tren", "estatua"], "*Η στάση* es donde para el colectivo; la estación es *σταθμός*."],
+      [25, null, "ΕΞΟΔΟΣ", "salida", ["entrada", "éxito"], "*Έξοδος*: *έξω*, afuera, y *οδός*, camino. De ahí viene «éxodo»."],
+      [28, 5, "ΕΙΣΟΔΟΣ", "entrada", ["salida", "piso alto"], "*Είσοδος*: *εις*, hacia adentro, y *οδός*, camino."],
+      [28, 5, "ΑΠΑΓΟΡΕΥΕΤΑΙ ΤΟ ΚΑΠΝΙΣΜΑ", "prohibido fumar", ["zona para fumar", "prohibido entrar"], "*Απαγορεύεται* es «está prohibido», y *κάπνισμα*, fumar."],
+      [28, 5, "ΕΝΟΙΚΙΑΖΕΤΑΙ", "se alquila", ["se vende", "se busca"], "*Ενοικιάζεται*: *ενοίκιο* es el alquiler."],
+      [28, 5, "ΠΩΛΕΙΤΑΙ", "se vende", ["se alquila", "pulido"], "*Πωλείται*: es *πουλάω*, vender, en la forma de los carteles."],
+      [50, null, "ΠΡΟΣΟΧΗ", "cuidado, atención", ["próximamente", "prohibido el paso"], "*Προσοχή* es atención, y en un cartel, «¡cuidado!»."]
+    ],
     contesta: [
       [5, 0, "Τι θέλεις;", "Que un café.", "Έναν καφέ. ~ Θέλω έναν καφέ. ~ Έναν καφέ, παρακαλώ.", "Un café.", "Aunque falte *θέλω*, *ένας* pasa a *έναν*, y *καφές* pierde la *-ς*."],
       [6, 0, "Πού είσαι;", "Que en casa. (το σπίτι)", "Στο σπίτι. ~ Είμαι στο σπίτι. ~ Σπίτι. ~ Είμαι σπίτι.", "En casa.", "*Σε* más *το*: *στο*."],

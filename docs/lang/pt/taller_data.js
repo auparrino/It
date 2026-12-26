@@ -58,6 +58,16 @@
       [17, 0, "fa·la·*rão*", "hablarán", "La fuerza va al final: en *la* sería *falaram*, «hablaron»."],
       [29, 0, "sa·*í*·rem", "salir (ellos)", "La fuerza va en la *i*, y ahí sí lleva tilde."]
     ],
+    cartel: [
+      [6, null, "BANHEIRO", "baño", ["bañadera", "bañero"], "*Banheiro* es el baño, y el bañero es *salva-vidas*."],
+      [16, null, "LIQUIDAÇÃO", "ofertas: está todo rebajado", ["cierre definitivo", "líquidos y bebidas"], "*Liquidação* es una venta con rebajas."],
+      [22, 4, "FECHADO", "cerrado", ["con fecha", "abierto"], "*Fechado* viene de *fechar*, cerrar. La fecha es *data*."],
+      [32, 0, "VENDE-SE", "se vende", ["se alquila", "vendido"], "*Se* va atrás, con guion: así van los carteles."],
+      [32, 2, "ALUGA-SE", "se alquila", ["se vende", "alójese"], "*Alugar* es alquilar."],
+      [32, 0, "PROIBIDO ESTACIONAR", "prohibido estacionar", ["estacionamiento gratis", "prohibido entrar"], "*Proibido* y el verbo sin cambiar, igual que en castellano."],
+      [45, 2, "PUXE", "tire hacia usted", ["empuje", "pulse"], "*Puxar* suena a «pushar» y es lo contrario: tirar hacia vos."],
+      [45, 2, "EMPURRE", "empuje", ["tire hacia usted", "no pasar"], "*Empurrar* es empujar: lo contrario de *puxar*."]
+    ],
     contesta: [
       [6, 7, "Você gosta de samba?", "Que sí, en una palabra.", "Gosto. ~ Gosto, sim. ~ Eu gosto. ~ Gosto muito.", "Sí.", "Para decir que sí se repite el verbo: *Gosto*. Un *sim* solo suena seco."],
       [6, 7, "Você fala português?", "Que sí, en una palabra.", "Falo. ~ Falo, sim. ~ Eu falo.", "Sí.", "*Fala* pasa a *falo*: contestás vos."],

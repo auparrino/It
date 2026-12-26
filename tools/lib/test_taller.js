@@ -67,6 +67,15 @@ pack.ALL.forEach(function (code) {
     var r = x.Drills.reviewItem({}, y.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
   });
   ok(new Set(T.contesta(52, {}).map(function (i) { return i.id; })).size === Math.min(8, T.CONTESTA.length), code + ": la ronda de contestar");
+  // the long words, cut in one place; the signs, in capitals and never with an accent
+  T.CORTE.concat(T.CARTEL).forEach(function (y) {
+    var it = T.item(y), q = y.id + " «" + y.s + "»"; if (y.b != null) bloque(y.week, y.b, q);
+    ok(it.options.length >= 2 && new Set(it.options).size === it.options.length && it.options.indexOf(it.answer) >= 0 && y.es && y.why.length >= 20, code + " " + q + ": armado");
+    if (y.t === "corte") ok(it.corte.n === 1, code + " " + q + ": un solo corte");
+    else ok(y.s === y.s.toUpperCase() && y.mal.length === 2 && (code !== "el" || !/[ΆΈΉΊΌΎΏ]/.test(y.s)), code + " " + q + ": el cartel va en mayúsculas");
+    it.options.forEach(function (o) { if (o !== it.answer) ok(E.grade(o, it) !== V.RIGHT, code + " " + q + ": da por buena «" + o + "»"); });
+    var r = x.Drills.reviewItem({}, y.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
+  });
   // the rounds: ten, none twice, nothing of a week to come
   [T.LUGAR[0].week + 8, 26, 50].forEach(function (w) {
     var l = T.semana(w, {});

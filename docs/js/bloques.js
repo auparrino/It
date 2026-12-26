@@ -14,7 +14,8 @@
  *   Bloques.html(round, only)    lo que va en la pantalla del final
  *
  * De qué bloque es un ejercicio lo dice Reglas.ruleOf; el que no se sabe
- * entra solo en «de toda la semana».  Sin hacer: ni tarjeta ni reconocido.
+ * entra solo en «de toda la semana».  Con los del curso van los del Taller
+ * que son de ese bloque.  Sin hacer: ni tarjeta ni reconocido.
  */
 (function (root) {
   "use strict";
@@ -27,14 +28,17 @@
   function oye(it) { return it.type === "listen" || it.type === "dictation"; }
   function hecho(it) { var s = state(); return !!((s.cards || {})[it.id] || (s.recog || {})[it.id]); }
   function bloque(it, week) {
+    if (it.src === "taller") { var t = /^(\d+)\.(\d+)$/.exec(it.bl || ""); return t && +t[1] === week ? +t[2] : null; }
     var r = root.Reglas && root.Reglas.ruleOf(it), p = r && root.Reglas.parse(r);
     return p && p.week === week ? p.i : null;
   }
   // only: the exercises of the lessons already read (partItems of app.js)
   function propios(week, only) {
     var w = semana(week), map = H.map();
-    return ((w && w.items) || []).filter(function (id) { return !only || only[id]; }).map(function (id) { return map[id]; })
-      .filter(function (it) { return it && !(state().silent && oye(it)); });
+    var l = ((w && w.items) || []).filter(function (id) { return !only || only[id]; }).map(function (id) { return map[id]; });
+    // with the lesson read, what that block has in the Taller too (taller.js)
+    if (root.Taller && w && (w.items || []).every(function (id) { return !only || only[id]; })) l = l.concat(root.Taller.deSemana(week));
+    return l.filter(function (it) { return it && !(state().silent && oye(it)); });
   }
   function cuenta(week, only) {
     var its = propios(week, only), by = {}, out = { of: its.length, left: 0, list: [] };

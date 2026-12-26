@@ -88,6 +88,32 @@
       [39, 8, "*um*·zie·hen", "mudarse", "*Ich ziehe um*: se separa, y la fuerza va en *um*."],
       [39, 0, "*un*·freund·lich", "poco amable", "*Un-* suele llevarse la fuerza: da vuelta la palabra."]
     ],
+    corte: [
+      [3, 7, "Haus|schlüs·sel", "la llave de la casa", "*Schlüssel* es la llave, y *Haus* dice de dónde. *Der Schlüssel*: *der Hausschlüssel*."],
+      [3, 7, "Tisch|lam·pe", "la lámpara de mesa", "*Lampe* es la lámpara, y *Tisch* dice de qué tipo. *Die Lampe*: *die Tischlampe*."],
+      [6, 2, "Wo·chen|en·de", "el fin de semana", "*Ende* es el fin, y *Woche*, la semana. *Das Ende*: *das Wochenende*."],
+      [9, 4, "Hal·te|stel·le", "la parada", "*Stelle* es el lugar, y *halten*, parar: el lugar donde para."],
+      [9, 3, "Stra·ßen|bahn", "el tranvía", "*Bahn* es el tren, y *Straße*, la calle: el tren de la calle."],
+      [10, 5, "Schlaf|zim·mer", "el dormitorio", "*Zimmer* es la habitación, y *schlafen*, dormir. *Das Zimmer*: *das Schlafzimmer*."],
+      [17, 8, "Kran·ken|haus", "el hospital", "*Haus* es la casa, y *krank*, enfermo: la casa de los enfermos. *Das Haus*: *das Krankenhaus*."],
+      [17, 8, "Kopf|schmer·zen", "el dolor de cabeza", "*Schmerzen* son dolores, y *Kopf*, la cabeza."],
+      [19, null, "Ar·beits|zeit", "el horario de trabajo", "*Zeit* es el tiempo, y *Arbeit*, el trabajo. La *s* del medio solo pega."],
+      [20, 7, "Geld|au·to·mat", "el cajero automático", "*Automat* es la máquina, y *Geld*, la plata."],
+      [27, null, "Kli·ma|wan·del", "el cambio climático", "*Wandel* es el cambio, y *Klima*, el clima: al revés que en castellano."],
+      [31, 7, "Kos·ten|vor·an·schlag", "el presupuesto", "*Voranschlag* es el cálculo previo, y *Kosten*, los costos."],
+      [34, 7, "Auf·ent·halts|er·laub·nis", "el permiso de residencia", "*Erlaubnis* es el permiso, y *Aufenthalt*, la estadía. La *s* del medio solo pega."],
+      [39, 9, "Woh·nungs|su·che", "la búsqueda de departamento", "*Suche* es la búsqueda, y *Wohnung*, el departamento. Detrás de *-ung* va una *s*."],
+      [39, 9, "U·ni·ver·si·täts|bi·blio·thek", "la biblioteca de la universidad", "*Bibliothek* es la biblioteca: la última dice qué es, por larga que sea la palabra."]
+    ],
+    cartel: [
+      [5, 6, "KASSE", "caja: acá se paga", ["cajón de verduras", "casa en venta"], "*Die Kasse* es donde se paga."],
+      [17, 8, "GESCHLOSSEN", "cerrado", ["abierto", "completo"], "*Geschlossen* viene de *schließen*, cerrar."],
+      [21, null, "GEÖFFNET", "abierto", ["cerrado", "se alquila"], "*Geöffnet* viene de *öffnen*, abrir."],
+      [27, 6, "RAUCHEN VERBOTEN", "prohibido fumar", ["zona para fumar", "prohibido entrar"], "*Verboten* es prohibido, y *rauchen*, fumar."],
+      [31, 2, "BETRETEN DER BAUSTELLE VERBOTEN", "prohibido entrar a la obra", ["entrada a la obra por atrás", "se busca gente para la obra"], "*Baustelle* es la obra, y *betreten*, pisar, entrar."],
+      [39, null, "BESETZT", "ocupado", ["libre", "fuera de servicio"], "*Besetzt* es ocupado: un baño, un asiento, el teléfono. Lo contrario es *frei*."],
+      [40, null, "EINGANG FREIHALTEN", "no bloquear la entrada", ["entrada gratis", "la entrada es por otro lado"], "*Freihalten* es dejar libre: no estaciones ni dejes cosas ahí."]
+    ],
     contesta: [
       [4, 9, "Hast du keinen Hunger?", "Que sí tenés, en una palabra.", "Doch. ~ Doch, ich habe Hunger.", "Sí, tengo.", "Te preguntan con «no» y es que sí: *doch*, no *ja*."],
       [4, 9, "Hast du Hunger?", "Que sí, en una palabra.", "Ja. ~ Ja, ich habe Hunger.", "Sí.", "Sin «no» en la pregunta, *ja*."],

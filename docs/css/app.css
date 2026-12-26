@@ -1344,6 +1344,9 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 .tl-s b { padding: 4px 10px; border-radius: 8px; color: #fff; }
 .tl-s.bien b, .tl-sil.bien { background: var(--k-ok); color: #fff; border-color: var(--k-ok); }
 .tl-s.mal b { background: none; color: var(--rosso, var(--coral, #c4461f)); border: 2px solid var(--rosso, var(--coral, #c4461f)); text-decoration: line-through; }
+.tl-c { justify-content: center; font-size: 1.45rem; font-weight: 600; }
+.tl-c .tl-s { min-width: 28px; padding: 0 2px; }
+.tl-cartel { width: max-content; max-width: 100%; margin: 6px auto 18px; padding: 16px 24px; border: 4px solid #fff; outline: 3px solid #14365c; border-radius: 10px; background: #1b4f8a; color: #fff; font-weight: 800; font-size: 1.35rem; letter-spacing: .04em; text-align: center; line-height: 1.3; }
 .tl-f { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .tl-sil { min-width: 56px; min-height: 56px; padding: 8px 12px; border: 2px solid var(--k-line); border-radius: 12px; background: var(--k-paper); color: var(--k-ink); font: inherit; font-size: 1.35rem; font-weight: 600; cursor: pointer; }
 .tl-sil:disabled { cursor: default; }

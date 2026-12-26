@@ -41,6 +41,14 @@ const fs = require("fs"), path = require("path");
       if (!bien && !/Explicame/.test(v.t)) errors.push(code + " " + tipo + ": falta «Explicame este error»");
       if (!bien) await snap(tipo.toLowerCase() + "-mal");
     }
+    // the sign and the long word
+    for (const t of ["CARTEL", "CORTE"]) {
+      if (!(await page.evaluate((k) => { const x = window.Taller[k][2]; if (x) window.__test.play([window.Taller.item(x)], x.week); return !!x; }, t))) continue;
+      await page.waitForTimeout(80); await snap(t.toLowerCase());
+      await page.evaluate(() => { const it = window.__test.item(); const l = [...document.querySelectorAll("[data-op], [data-opt]")]; l.filter(b => (b.dataset.op || b.textContent) !== it.answer)[0].click(); });
+      await page.waitForTimeout(150); await snap(t.toLowerCase() + "-mal");
+      if (!/Explicame/.test(await page.textContent("#fb"))) errors.push(code + " " + t + ": al fallar falta «Explicame»");
+    }
     // a sentence that grows, written to the end
     const id = await page.evaluate(() => { const x = window.Taller.CRECE[3]; window.__test.start("crece", x.id, x.week); return x.id; });
     let pasos = 0;
