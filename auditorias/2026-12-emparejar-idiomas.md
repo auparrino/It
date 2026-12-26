@@ -54,7 +54,7 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
 
 - **Pruebas de etapa y examen C1** en alemán y griego (tres versiones cada uno).
 - **Alemán, ejercicios:** las 52 semanas tienen 110 o más (el promedio era 74).
-  Son unos 2.400 nuevos, en `tools/de/practica/wNN.txt`, uno por renglón, cada
+  Son 2.084 nuevos, en `tools/de/practica/wNN.txt`, uno por renglón, cada
   uno con el porqué de esa oración. Lo propio del alemán va primero: las
   subordinadas (*dass, weil, wenn, als, ob, damit, obwohl, nachdem*, los
   relativos), el verbo que se parte, los casos y las terminaciones.
