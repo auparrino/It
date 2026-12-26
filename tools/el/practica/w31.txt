@@ -1,7 +1,7 @@
 # 0
 E | ___ θέλεις, έλα μαζί μας. (si) | Αν / Όταν / Ότι | «Si querés»: *αν θέλεις*.
 H | Αν ___ κουρασμένος, κάτσε λίγο. (είμαι, vos) | είσαι | «Si estás cansado»: *είσαι*, como en castellano.
-H | Αν δεν ___, ρώτησέ με. (καταλαβαίνω, vos) | καταλαβαίνεις | «Si no entendés»: *καταλαβαίνεις*.
+H | Αν δεν ___, ρώτησέ με. (καταλαβαίνω, vos) | καταλαβαίνεις ~ καταλάβεις | «Si no entendés»: *καταλαβαίνεις*.
 T | Si querés, vamos caminando. | Αν θέλεις, πάμε με τα πόδια. ~ Αν θες, πάμε με τα πόδια. ~ Αν θέλεις, πάμε περπατώντας. ~ Πάμε με τα πόδια αν θέλεις. ~ Αν θέλεις, πηγαίνουμε με τα πόδια. | *Αν θέλεις*, y la otra mitad es libre.
 T | Si tomo café a la noche, no duermo. | Αν πιω καφέ το βράδυ, δεν κοιμάμαι. ~ Αν πίνω καφέ το βράδυ, δεν κοιμάμαι. ~ Δεν κοιμάμαι αν πίνω καφέ το βράδυ. ~ Δεν κοιμάμαι αν πιω καφέ το βράδυ. | *Αν πίνω* o *αν πιω*, y *δεν κοιμάμαι*.
 # 1
@@ -10,7 +10,7 @@ E | Αν κερδίσω το λαχείο, ___ ένα σπίτι. (voy a comprar
 H | Αν ___ τον Νίκο, πες του γεια. (βλέπω, vos, una vez) | δεις | «Si ves a Nikos»: *δεις*, sin *θα*.
 H | Αν ___ νωρίς, θα φάμε μαζί. (έρχομαι, vos, una vez) | έρθεις | «Si venís temprano»: *έρθεις*.
 Q | Uní las dos con «αν». | Ίσως έχω χρόνο αύριο. Τότε θα έρθω. → Αν ___ αύριο, θα έρθω. | έχω χρόνο | *Έχω* tiene una sola forma: *αν έχω χρόνο*.
-X | Αν {θα βρέξει=βρέξει}, δεν θα πάμε στη θάλασσα. | Detrás de *αν* no va *θα*, cuando es «si pasa».
+X | Αν {θα βρέξει=βρέξει}, δεν θα πάμε στη θάλασσα. (una vez) | Detrás de *αν* no va *θα*, cuando es «si pasa».
 T | Si llueve mañana, no vamos a ir. | Αν βρέξει αύριο, δεν θα πάμε. ~ Αν αύριο βρέξει, δεν θα πάμε. ~ Δεν θα πάμε αν βρέξει αύριο. ~ Αν βρέχει αύριο, δεν θα πάμε. | *Αν βρέξει*, y *δεν θα πάμε*.
 T | Si venís, te muestro la ciudad. (mostrar: δείχνω) | Αν έρθεις, θα σου δείξω την πόλη. ~ Θα σου δείξω την πόλη αν έρθεις. ~ Αν έρθεις, σου δείχνω την πόλη. | *Αν έρθεις*, y *θα σου δείξω*.
 # 2
@@ -29,7 +29,7 @@ T | Si tuviera tiempo, iría. | Αν είχα χρόνο, θα πήγαινα. ~
 T | Si fuera rica, no trabajaría. | Αν ήμουν πλούσια, δεν θα δούλευα. ~ Δεν θα δούλευα αν ήμουν πλούσια. | *Αν ήμουν*, y *δεν θα δούλευα*.
 # 4
 Q | Decilo como «compraría, hablaría…». | αγοράζω, yo → θα ___ | αγόραζα | *Θα* con la forma de «compraba».
-Q | Decilo como «compraría, hablaría…». | μιλάω, yo → θα ___ | μιλούσα | *Θα* con la forma de «hablaba».
+Q | Decilo como «compraría, hablaría…». | μιλάω, yo → θα ___ | μιλούσα ~ μίλαγα | *Θα* con la forma de «hablaba».
 Q | Decilo como «compraría, hablaría…». | είμαι, él → θα ___ | ήταν | *Θα* con la forma de «era».
 E | Τι θα ___ στη θέση μου; (harías) | έκανες / κάνεις / κάνατε | «Harías»: *θα* con «hacías», *έκανες*.
 H | Εγώ δεν θα ___ εδώ. (μένω, viviría) | έμενα | «Viviría»: *θα έμενα*, con «vivía».
@@ -44,11 +44,11 @@ H | Αν ___ φύγει νωρίς, δεν θα είχαμε χάσει το π�
 H | Αν μου το είχες πει, θα σε ___ βοηθήσει. (yo) | είχα | «Te habría ayudado»: *θα σε είχα βοηθήσει*.
 Q | Imaginá lo contrario, en pasado. | Δεν ήξερα τίποτα. Δεν ήρθα. → Αν το είχα μάθει, ___. | θα είχα έρθει ~ θα ερχόμουν | «Habría venido»: *θα είχα έρθει*.
 X | Αν το {έχω=είχα} μάθει, θα είχα έρθει. | Ya no fue: en las dos mitades, *είχα*.
-T | Si lo hubiera sabido, te habría llamado. (saber: μαθαίνω; llamar: τηλεφωνώ) | Αν το είχα μάθει, θα σου είχα τηλεφωνήσει. ~ Θα σου είχα τηλεφωνήσει αν το είχα μάθει. ~ Αν το μάθαινα, θα σου τηλεφωνούσα. ~ Αν το είχα μάθει, θα σου τηλεφωνούσα. | *Είχα* en las dos mitades, y *θα* en la segunda.
+T | Si lo hubiera sabido, te habría ayudado. (saber: μαθαίνω) | Αν το είχα μάθει, θα σε είχα βοηθήσει. ~ Θα σε είχα βοηθήσει αν το είχα μάθει. ~ Αν το είχα μάθει, θα σε βοηθούσα. ~ Αν το μάθαινα, θα σε βοηθούσα. ~ Αν το ήξερα, θα σε είχα βοηθήσει. ~ Αν το ήξερα, θα σε βοηθούσα. | *Είχα* en las dos mitades, y *θα* en la segunda.
 # 6
 P | ¿Todavía puede pasar? | Αν κερδίσω, θα αγοράσω αυτοκίνητο. | sí, puede pasar / no: se lo imagina / no: ya perdió | *Κερδίσω* y *θα αγοράσω*: puede pasar.
 P | ¿Todavía puede pasar? | Αν είχα κερδίσει, θα είχα αγοράσει αυτοκίνητο. | no: ya no fue / sí, puede pasar / no se sabe todavía | *Είχα* en las dos mitades: ya no fue.
-P | ¿Todavía puede pasar? | Αν κέρδιζα, θα αγόραζα αυτοκίνητο. | se lo imagina, sin mucha fe / ya no fue / va a pasar mañana | *Κέρδιζα* y *θα αγόραζα*: «si ganara, compraría».
+P | ¿Todavía puede pasar? | Αν κέρδιζα, θα αγόραζα αυτοκίνητο. | se lo imagina / ya no fue / sí, mañana mismo | *Κέρδιζα* y *θα αγόραζα*: «si ganara, compraría».
 Q | Pasá de lo posible a lo imaginado. | Αν κερδίσω, θα ταξιδέψω. → Αν κέρδιζα, θα ___. | ταξίδευα | «Si ganara, viajaría»: *ταξίδευα*.
 Q | Pasá de lo imaginado a lo que ya no fue. | Αν είχα λεφτά, θα το αγόραζα. → Αν είχα λεφτά τότε, θα το ___. | είχα αγοράσει ~ αγόραζα | «Lo habría comprado»: *είχα αγοράσει*.
 # 7

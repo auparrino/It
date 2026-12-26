@@ -8,7 +8,7 @@ X | {Αν=Αν και} έχει πυρετό, πήγε στη δουλειά. (a
 T | Aunque es caro, es lindo. (el departamento) | Αν και είναι ακριβό, είναι ωραίο. ~ Παρόλο που είναι ακριβό, είναι ωραίο. ~ Αν και είναι ακριβό, είναι όμορφο. ~ Είναι ωραίο αν και είναι ακριβό. ~ Παρότι είναι ακριβό, είναι ωραίο. | *Αν και* o *παρόλο που*, y el verbo de siempre.
 # 1
 E | Εγώ πίνω καφέ, ___ η Άννα πίνει τσάι. (mientras que) | ενώ / επειδή / για να | Comparás a las dos: *ενώ*.
-H | Στο βουνό χιονίζει, ___ στη θάλασσα έχει ήλιο. (nieva) | ενώ ~ αλλά | Comparás dos lugares: *ενώ*, «mientras que».
+H | Στο βουνό χιονίζει, ___ στη θάλασσα έχει ήλιο. (nieva; mientras que) | ενώ ~ αλλά | Comparás dos lugares: *ενώ*, «mientras que».
 P | ¿Qué hace *ενώ*? | Ο Νίκος δουλεύει, ενώ ο αδελφός του κοιμάται. | compara a los dos hermanos / da la razón de que trabaje / pone una condición | «Mientras que»: uno hace una cosa y el otro, otra.
 T | Yo vivo en Atenas, mientras que mi hermano vive en Creta. | Εγώ μένω στην Αθήνα, ενώ ο αδελφός μου μένει στην Κρήτη. ~ Εγώ μένω στην Αθήνα ενώ ο αδελφός μου μένει στην Κρήτη. ~ Εγώ ζω στην Αθήνα, ενώ ο αδελφός μου ζει στην Κρήτη. ~ Εγώ μένω στην Αθήνα, ενώ ο αδερφός μου μένει στην Κρήτη. | *Ενώ* compara a los dos.
 # 2
@@ -25,7 +25,7 @@ X | Θα σε περιμένω, εκτός {από=αν} αργήσεις. | Del
 T | Todos comieron, menos Anna. | Όλοι έφαγαν, εκτός από την Άννα. ~ Έφαγαν όλοι, εκτός από την Άννα. ~ Όλοι έφαγαν εκτός από την Άννα. ~ Έφαγαν όλοι εκτός από την Άννα. | *Εκτός από* + *την Άννα*.
 # 4
 E | Μπορείς να μπεις, ___ έχεις εισιτήριο. (siempre que) | εφόσον / ενώ / αν και | Es una condición: *εφόσον*.
-P | ¿Qué pone? | Σου δανείζω το αυτοκίνητο, εφόσον θα το προσέχεις. | una condición / una razón / una comparación | «Siempre que lo cuides»: *εφόσον*.
+P | ¿Qué pone? | Σου δανείζω το αυτοκίνητο, αλλά μόνο εφόσον το προσέχεις. | una condición / una razón / una comparación | «Pero solo si lo cuidás»: *μόνο εφόσον*.
 H | Νοικιάζουμε το σπίτι, με την ___ ότι θα πληρώνετε κάθε μήνα. (condición) | προϋπόθεση | «Con la condición de que»: *με την προϋπόθεση ότι*.
 # 5
 E | Ήρθα ___ σε δω. (para) | για να / ότι / αν και | «Para» con un verbo es *για να*.
@@ -67,6 +67,6 @@ E | Έκλεισα το παράθυρο ___ μην κρυώσεις. (para que 
 # 6
 X | Ήταν {πολύ=τόσο} ακριβό που δεν το αγόρασα. | «**Tan** caro que»: *τόσο… που*.
 # 7
-P | ¿Qué hace *δηλαδή*? | Έρχεται μεθαύριο, δηλαδή την Παρασκευή. | explica lo que acaba de decir / lo contradice / da la razón | «O sea»: lo dice de otra manera.
+P | ¿Qué hace *δηλαδή*? | Έρχεται μεθαύριο, δηλαδή την Παρασκευή. | lo explica mejor / dice lo contrario / da una razón | «O sea»: lo dice de otra manera.
 # 8
 T | Quiero agua en vez de vino. | Θέλω νερό αντί για κρασί. ~ Αντί για κρασί, θέλω νερό. | Con una cosa, *αντί για*.

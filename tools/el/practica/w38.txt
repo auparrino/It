@@ -1,21 +1,21 @@
 # 0
-E | Να ___ καλά στις διακοπές! (que la pases) | περάσεις / περνάς / πέρασες | Unas vacaciones, una vez: *να περάσεις*.
+E | Να ___ καλά στις διακοπές! (que la pases, vos) | περάσεις / πέρασες / περάσετε | A uno solo, de vos: *να περάσεις*. A varios, *να περάσετε*.
 E | Είσαι άρρωστος; Να ___ γρήγορα καλά! | γίνεις / γίνεσαι / έγινες | «Que te pongas bien»: *να γίνεις*.
 H | Να ___ καλά! (είμαι, vos) | είσαι | «Que estés bien», y también «gracias».
-H | Παιδιά, να ___! (προσέχω: tener cuidado) | προσέχετε | «Cuídense», siempre: *να προσέχετε*.
+H | Παιδιά, να ___! (προσέχω: tener cuidado) | προσέχετε ~ προσέξετε | «Cuídense», siempre: *να προσέχετε*.
 Q | Pasalo a varios. | Να περάσεις καλά! | Να περάσετε καλά! ~ Να περάσετε καλά | *Περάσεις* pasa a *περάσετε*.
-X | {Δεν=Μη} χαθούμε! (no nos perdamos de vista) | Un deseo con «no» lleva *μη*, no *δεν*.
+X | Να {δεν=μη} χαθούμε! (no nos perdamos de vista) | Un deseo con «no» lleva *μη*, no *δεν*.
 T | ¡Que la pases bien! | Να περάσεις καλά! ~ Να περάσεις καλά. ~ Να περνάς καλά! | *Να* es nuestro «¡que…!».
 T | ¡Que te mejores! (con «να») | Να γίνεις καλά! ~ Να γίνεις καλά. ~ Να γίνεις γρήγορα καλά! ~ Να γίνεις καλά γρήγορα! | «Que te pongas bien»: *να γίνεις καλά*.
 # 1
 P | ¿A quién se le dice? | Να ζήσετε! | a los novios / al que cumple años / a un enfermo | «¡Que vivan!»: en el casamiento.
-P | ¿A quién se le dice? | Να τα εκατοστήσεις! | al que cumple años / a los novios / al que se muda | «¡Que llegues a los cien!».
-P | ¿A quién se le dice? | Να σας ζήσει! | a los padres de un bebé / al que cumple años / al que viaja | «Que les viva»: el bebé.
+P | ¿A quién se le dice? | Να τα εκατοστήσεις! | al que cumple años / a los que se casan / al que se muda | «¡Que llegues a los cien!».
+P | ¿A quién se le dice? | Να σας ζήσει! | a los padres de un bebé / al que cumple años hoy / al que se va de viaje | «Que les viva»: el bebé.
 H | Χρόνια πολλά! Να ___! (ζω, vos) | ζήσεις | «¡Que vivas!»: *να ζήσεις*.
 # 2
 E | – Πού είναι ο Κώστας; – Πού ___ ξέρω; (qué sé yo) | να / θα / ότι | «¿Qué sé yo?» es *πού να ξέρω;*
 H | Να ___ πόσο κουράστηκα! (ξέρω, si supieras) | ήξερες | «¡Si supieras!»: *να ήξερες*.
-P | ¿Qué siente? | Χάσαμε το πλοίο. Τι να κάνουμε; | resignación: qué le vamos a hacer / alegría: ya llegamos / duda: no sabe qué barco | «¿Qué le vamos a hacer?».
+P | ¿Qué siente? | Χάσαμε το πλοίο. Τι να κάνουμε; | resignación / una gran alegría / mucha curiosidad | «¿Qué le vamos a hacer?».
 T | ¿Qué sé yo? | Πού να ξέρω; ~ Πού να ξέρω εγώ; ~ Τι να ξέρω; ~ Ξέρω εγώ; | *Πού να ξέρω;*: ni idea.
 # 3
 Q | Escribilo entero, sin apóstrofo. | να 'ρθεις → να ___ | έρθεις | El apóstrofo reemplaza la *έ-*.
@@ -26,7 +26,7 @@ P | ¿Qué dice? | Θέλω να 'ρθεις. | quiero que vengas / quiero verte
 Q | Escribilo entero, sin apóstrofo. | μου 'πε → μου ___ | είπε | El apóstrofo reemplaza *εί-*.
 Q | Escribilo entero, sin apóstrofo. | σ' αγαπώ → ___ αγαπώ | σε | Acá la que se achica es la palabrita: *σε*.
 Q | Escribilo entero, sin apóstrofo. | πού 'ναι; → πού ___; | είναι | El apóstrofo reemplaza *εί-*.
-P | ¿Qué dice? | Το 'χω. | lo tengo / lo quiero / lo sé | *Το 'χω* es *το έχω*, dicho rápido.
+P | ¿Qué dice? | Το 'χω. | lo tengo / lo quiero / lo veo | *Το 'χω* es *το έχω*, dicho rápido.
 P | ¿Qué dice? | Μ' αρέσει. | me gusta / me duele / me falta | *Μ' αρέσει* es *μου αρέσει*.
 # 5
 E | Η μητέρα σου φέρνει το φαγητό. Τι λες πριν φας; | Καλή όρεξη! / Καλό μήνα! / Καλή αρχή! | «Buen provecho»: *καλή όρεξη*.
@@ -72,6 +72,6 @@ H | Καλή ___! (antes de un examen: éxito) | επιτυχία | *Επιτυ�
 H | Καλό ___! (Pascua) | Πάσχα | *Το Πάσχα* es neutra: *καλό Πάσχα*.
 # 7
 H | ___ σου! (que te mejores, a un enfermo) | Περαστικά | «Que pase»: *περαστικά σου*.
-P | ¿Qué le pasó a Kostas? | Συλλυπητήρια, Κώστα. | se le murió alguien / se casó / se recibió | *Συλλυπητήρια* es «mi pésame».
+P | ¿Qué le pasó a Kostas? | Συλλυπητήρια, Κώστα. | se le murió alguien / se casó el sábado / se recibió de médico | *Συλλυπητήρια* es «mi pésame».
 # 3
 Q | Escribilo entero, sin apóstrofo. | να 'σαι καλά → να ___ καλά | είσαι | El apóstrofo reemplaza *εί-*.

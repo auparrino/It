@@ -10,7 +10,7 @@ X | {Ο=Το} μέγεθος δεν είναι σωστό. (el tamaño) | Termin
 T | El bosque es grande. | Το δάσος είναι μεγάλο. | *Το δάσος* es neutra: *μεγάλο*.
 T | Es un error. | Είναι λάθος. ~ Είναι ένα λάθος. ~ Αυτό είναι λάθος. | *Το λάθος*, neutra aunque termine en *-ος*.
 # 1
-P | ¿Dónde va la fuerza? | «del problema» | του προβλήματος / του πρόβληματος / του προβληματός | Suma una sílaba y la fuerza se corre un lugar.
+P | ¿Cómo se dice? | «del problema» (uno solo) | του προβλήματος / των προβλημάτων / τα προβλήματα | Uno solo: *του προβλήματος*, con una sílaba más y la fuerza corrida.
 Q | Decí de qué es. | το θέμα → η λύση του ___ (el tema) | θέματος | *-μα* suma *-τος*: *θέματος*.
 Q | Pasá al plural. | το πρόβλημα → τα ___ | προβλήματα | La fuerza se corre: *προβλήματα*.
 H | Η αρχή του ___ είναι στις εννέα. (το μάθημα; el comienzo) | μαθήματος | La fuerza se corre: *μαθήματος*.

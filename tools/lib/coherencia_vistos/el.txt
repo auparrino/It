@@ -28,3 +28,22 @@ el12-105 | la semana que viene | acá la frase dice *μεθαύριο*
 el13-083 | Το πρωί πίνω έναν καφέ. | acá se pide lo que ya pasó, «tomé»
 el20-003 | δουλεύω → δούλεψα | ese ejercicio pide el que se repite; δούλεψα es el de una vez
 el20-019 | μιλάω → μίλησα | ese ejercicio pide el que se repite; μίλησα es el de una vez
+s37 b6 «Ο ένας τον άλλο: «uno al otro»» | Γράφουν ο ένας στον άλλο. | allá el verbo es ayudarse, que va con *τον*; escribirse va con *στον*
+el31-092 | no: se lo imagina | acá la frase es de las que pueden pasar
+el31-093 | sí, puede pasar | acá la frase es de lo que ya no fue
+el32-084 | sí, puede pasar | acá la frase es de lo que ya no fue
+el38-059 | al que cumple años | acá la frase es la de los novios
+el38-060 | a los novios | acá la frase es la del cumpleaños
+el38-061 | al que cumple años | acá la frase es la de los padres
+el39-105 | sí, puede pasar | acá la frase es de lo que ya no fue
+el41-060 | saca la conclusión | *επιπλέον* suma; el que concluye es *συνεπώς*
+el42-037 | un dato confirmado | acá la noticia es un rumor
+el42-038 | un dato confirmado | acá la noticia es una declaración
+el42-091 | un dato confirmado | acá la noticia es un rumor
+el43-019 | είκοσι πέντε τοις εκατό | acá el número es 2,5%
+el44-089 | tiene que: es obligatorio | acá la frase habla de un derecho
+el47-097 | Θα πρέπει να έφυγε. | se pregunta cuál es la más segura; las tres son correctas
+el47-097 | Μπορεί να έφυγε. | se pregunta cuál es la más segura; las tres son correctas
+el16-031 | Δεν της το είπα. | acá se lo dijo a él
+el16-031 | Εγώ δεν της το είπα. | acá se lo dijo a él
+el16-058 | Της γράφω ένα μήνυμα. | acá le escribe a él

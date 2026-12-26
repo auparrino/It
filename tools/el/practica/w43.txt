@@ -63,3 +63,5 @@ P | ¿Cuántos son, si hay cien? | το ένα τέταρτο των εργαζ�
 H | Οι εξαγωγές έγιναν ___. (el doble; las exportaciones) | διπλάσιες | *Οι εξαγωγές* es femenina y plural.
 D | Οι τιμές αυξήθηκαν κατά τρία τοις εκατό. | *Κατά*: cuánto cambió.
 D | Η χώρα έχει δέκα εκατομμύρια κατοίκους. | *Εκατομμύρια*, y al lado lo que contás.
+# 2
+X | Η ανεργία είναι δέκα {στα=τοις} εκατό. | «Por ciento» es una frase fija: *τοις εκατό*.

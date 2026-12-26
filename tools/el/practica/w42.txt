@@ -55,3 +55,15 @@ P | ¿Qué cuenta el título? | Μείωση των φόρων από την 1η
 # 4
 D | Σύμφωνα με πληροφορίες, ο υπουργός θα παραιτηθεί. | *Σύμφωνα με πληροφορίες*: «según trascendió».
 D | Η αύξηση των τιμών συνεχίζεται. | *Των τιμών*: «de los precios».
+# 0
+P | ¿Cuándo cierra? | Κλείνει το λιμάνι λόγω απεργίας (título de hoy) | va a cerrar pronto / cerró hace mucho / nunca va a cerrar | En los títulos, el presente vale por lo que viene.
+# 1
+H | Η ___ του υπουργού προκάλεσε αντιδράσεις. (δηλώνω, la declaración) | δήλωση | *Δηλώνω* da *η δήλωση*.
+E | ___ αύξηση των τιμών ήταν μεγάλη. | Η / Ο / Το | Las que terminan en *-ση* son femeninas.
+# 2
+H | Αναμένεται ___ βρέξει το βράδυ. (que) | να | Todavía no pasó: *αναμένεται να*.
+# 3
+X | Οι δύο υπουργοί {φέρεται=φέρονται} να παραιτήθηκαν. | Son dos: *φέρονται να*.
+# 6
+H | Μου είπε ωραία ___. (palabras) | λόγια | Lo que uno dice: *τα λόγια*.
+E | Πριν από δέκα ___ έμενα στην Πάτρα. (años) | χρόνια / χρόνοι / λόγια | Los años son *τα χρόνια*.

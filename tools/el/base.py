@@ -224,6 +224,25 @@ def _acc_hueco(stem, answer, accept):
     return acc
 
 
+def practica_iguales(its):
+    """Los ejercicios de tools/el/practica con las mismas formas toleradas que
+    los de semanas/ (cz, tr, ty, fx y di las aplican al armarse)."""
+    for it in its:
+        t, a, s = it["type"], it["answer"], it.get("stem") or ""
+        if t == "cloze":
+            base = _acc(a, it["accept"]) if "||" in a else _acc_hueco(s, a, it["accept"])
+            it["accept"] = iguales(base, it["prompt"] + " " + s)
+        elif t == "translate":
+            it["accept"] = iguales(_acc(a, it["accept"]), s, tr=True)
+        elif t == "typed":
+            it["accept"] = iguales(_acc(a, it["accept"]), it["prompt"] + " " + s)
+        elif t == "fixerr":
+            it["accept"] = iguales(_acc(a, it["accept"]), it["bad"])
+        elif t == "dictation":
+            it["accept"] = _acc(a, it["accept"])
+    return its
+
+
 def ch(part, prompt, stem, answer, options, note=""):
     return {"type": "choice", "part": part, "prompt": prompt, "stem": stem,
             "answer": answer, "options": list(options), "note": note}

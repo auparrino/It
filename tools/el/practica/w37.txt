@@ -5,7 +5,7 @@ H | Τα κλειδιά ___ έχω εγώ. | τα | *Τα κλειδιά*, repet
 H | Τους φίλους μου ___ βλέπω κάθε Σάββατο. | τους | *Τους φίλους*, repetido con *τους*.
 Q | Empezá por la cosa. | Διάβασα το γράμμα. → Το γράμμα ___. | το διάβασα | Lo ponés adelante y lo repetís con *το*.
 Q | Empezá por la persona. | Είδα τον Κώστα χθες. → Τον Κώστα ___ χθες. | τον είδα | Lo ponés adelante y lo repetís con *τον*.
-X | Την ταινία {είδα=την είδα} χθες. | «La película **la** vi»: falta repetirla con *την*.
+X | Την ταινία {είδα=την είδα} χθες. (la película la vi ayer) | «La película **la** vi»: falta repetirla con *την*.
 T | A Nikos lo conozco. (empezá por él) | Τον Νίκο τον ξέρω. ~ Τον Νίκο τον ξέρω εγώ. ~ Τον Νίκο τον γνωρίζω. | *Τον Νίκο* adelante, y *τον* otra vez.
 T | Las llaves las encontré. (empezá por ellas) | Τα κλειδιά τα βρήκα. ~ Τα κλειδιά τα βρήκα εγώ. | *Τα κλειδιά* adelante, y *τα* otra vez.
 # 1
@@ -22,7 +22,7 @@ E | Έλα μαζί με ___! (conmigo) | μένα / μου / εγώ | Detrás d
 E | – Ποιον θέλετε; – ___. (a usted) | Εσάς / Σας / Εσείς | Contestando solo, la forma fuerte: *εσάς*.
 H | Το δώρο είναι για ___, όχι για σένα. (para mí) | μένα ~ εμένα | Detrás de *για*, *μένα* o *εμένα*.
 H | ___ με ξέρει, εσένα όχι. (a mí) | Εμένα | Para comparar, la forma fuerte: *εμένα*.
-X | Αυτό είναι για {εγώ=μένα}. | Detrás de *για* no va *εγώ*: *μένα*.
+X | {Εσύ=Εσένα} περιμένω, όχι τον Νίκο. (a vos) | «A vos te espero, a Nikos no»: *εσένα*, no *εσύ*.
 T | Este regalo es para vos. | Αυτό το δώρο είναι για σένα. ~ Αυτό το δώρο είναι για εσένα. ~ Το δώρο αυτό είναι για σένα. | *Για σένα*: la forma fuerte.
 T | Quiero hablar con ustedes. | Θέλω να μιλήσω με εσάς. ~ Θέλω να μιλήσω με σας. ~ Θέλω να σας μιλήσω. ~ Θέλω να μιλήσω μαζί σας. | Detrás de *με*, *εσάς* o *σας*.
 # 3
@@ -33,7 +33,7 @@ H | ___ λείπεις πολύ! (te extraño: me faltás) | Μου ~ μου | �
 P | ¿Quién extraña a quién? | Του λείπει η Άννα. | él extraña a Anna / Anna lo extraña a él / los dos se extrañan | «A él le falta Anna»: *του λείπει*.
 Q | Decilo de Petros. | Μου αρέσει ο καφές. → Στον Πέτρο ___ ο καφές. | του αρέσει | «A Petros **le** gusta»: *του αρέσει*.
 X | {Εγώ=Εμένα} μου αρέσει η μουσική. | «A mí me gusta»: *εμένα*, no *εγώ*.
-T | Te extraño. | Μου λείπεις. ~ Εμένα μου λείπεις. ~ Μου λείπεις! | «Me faltás»: *μου λείπεις*.
+T | ¿Me extrañás? | Σου λείπω; ~ Εσένα σου λείπω; ~ Σου έλειψα; | «¿Te falto?»: *σου λείπω;*
 T | A María le gusta la playa. | Στη Μαρία της αρέσει η παραλία. ~ Της Μαρίας της αρέσει η παραλία. ~ Στην Μαρία της αρέσει η παραλία. ~ Στη Μαρία της αρέσει η θάλασσα. | *Στη Μαρία*, y *της αρέσει*.
 # 4
 E | Η Άννα ___ ερωτεύτηκε. (se enamoró de él) | τον / του / της | «Se enamoró de él» va directo: *τον*.

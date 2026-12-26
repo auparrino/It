@@ -1,0 +1,77 @@
+# 0
+E | ___ τι λες; Δεν είναι αλήθεια! (¡pero…!) | Μα / Καν / Άραγε | El «pero» que protesta: *μα*.
+E | – Είστε ο κύριος Νίκου; – ___. (sí, señor) | Μάλιστα / Μπα / Αμάν | Un «sí» respetuoso: *μάλιστα*.
+P | ¿Qué agrega *μάλιστα*? | Ήρθε, και μάλιστα νωρίς. | «y encima»: algo más fuerte / «pero»: lo contrario / «quizás»: una duda | *Και μάλιστα* es «y encima», «incluso».
+H | Μου έγραψε, και ___ στα ελληνικά! (y encima) | μάλιστα | «Y encima»: *και μάλιστα*.
+H | ___ γιατί δεν μου το είπες; (¡pero…!) | Μα | El «pero» de protestar: *μα*.
+# 1
+E | Δεν με χαιρέτησε ___. (ni siquiera; saludó) | καν / δα / ρε | «Ni siquiera»: *δεν… καν*.
+E | Είναι ___ άρρωστος. (supuestamente, no le creo) | τάχα / καν / μάλιστα | «Como que»: *τάχα*, cuando no le creés.
+P | ¿Le cree? | Δεν ήρθε γιατί είχε τάχα δουλειά. | no / sí / no le importa | *Τάχα* es «supuestamente».
+H | Ούτε ___ τηλεφώνησε. (ni siquiera) | καν | Adelante del verbo: *ούτε καν*.
+X | Δεν ξέρει {τάχα=καν} το όνομά μου. (ni siquiera) | «Ni siquiera» es *καν*.
+Q | Agregá «ni siquiera». | Δεν μου είπε γεια. → Δεν μου είπε ___ γεια. | καν | *Καν* va detrás del verbo.
+T | Ni siquiera vino. (él) | Δεν ήρθε καν. ~ Ούτε καν ήρθε. | *Δεν… καν*: «ni siquiera».
+T | Ni siquiera sabe dónde vivo. (ella) | Δεν ξέρει καν πού μένω. ~ Ούτε καν ξέρει πού μένω. ~ Δεν ξέρει καν πού ζω. | *Δεν ξέρει καν* + *πού μένω*.
+# 2
+E | Θα έρθει ___; (me pregunto) | άραγε / καν / μάλιστα | Te lo preguntás a vos mismo: *άραγε*.
+E | ___ ξέρετε πού είναι ο σταθμός; (por casualidad) | Μήπως / Τάχα / Μα | Para preguntar suave: *μήπως*.
+P | ¿Qué dice? | Όχι δα! | ¡no me digas! / sí, claro / no hay más | *Δα* le da fuerza al «no».
+P | ¿Qué propone? | Μήπως να φύγουμε; | ¿y si nos vamos? / ¿por qué nos fuimos? / ¿cuándo nos vamos? | *Μήπως να* propone sin mandar.
+H | Τι να κάνει ___ ο Πέτρος; (qué será de él) | άραγε | «¿Qué estará haciendo?»: *άραγε*.
+H | ___ έχετε ώρα; (por casualidad) | Μήπως | «¿Tiene hora, por casualidad?»: *μήπως*.
+T | ¿Por casualidad sabe dónde está el banco? (de usted) | Μήπως ξέρετε πού είναι η τράπεζα; ~ Συγγνώμη, μήπως ξέρετε πού είναι η τράπεζα; ~ Μήπως γνωρίζετε πού είναι η τράπεζα; | *Μήπως* + *ξέρετε*.
+T | ¿Lloverá mañana? (con «άραγε») | Θα βρέξει άραγε αύριο; ~ Άραγε θα βρέξει αύριο; ~ Θα βρέξει αύριο άραγε; ~ Αύριο θα βρέξει άραγε; | *Άραγε* te lo preguntás a vos.
+# 3
+E | ___ Κώστα, πού είσαι; (a un amigo) | Ρε / Κύριε / Μάλιστα | El «che» para un amigo: *ρε*.
+P | ¿A quién se lo podés decir? | Ρε, έλα εδώ! | a un amigo / a un policía / a la profesora | *Ρε* es solo para gente de confianza.
+P | ¿Cuál es la más fuerte? | (los tres «che») | ρε / βρε / μωρέ | *Ρε* es la más fuerte; *βρε* es más suave.
+P | Le hablás a una señora en la calle. ¿Qué decís? | (preguntás la hora) | Συγγνώμη, μήπως έχετε ώρα; / Ρε, τι ώρα είναι; / Βρε, έχεις ώρα; | Con desconocidos no va *ρε* ni *βρε*.
+H | Άσε, ___, δεν πειράζει. (con cariño, le saca peso) | μωρέ ~ βρε | Con cariño: *μωρέ*.
+# 4
+E | ___, πάμε, είναι αργά! (dale) | Άντε / Μπα / Καν | «Dale» se dice *άντε*.
+E | ___ πια με αυτή τη ζέστη! (¡por favor!) | Αμάν / Άντε / Μάλιστα | «¡Ay, basta!»: *αμάν*.
+E | – Θα έρθει; – ___, δεν νομίζω. (qué va) | Μπα / Άντε / Αμάν | «Qué va» se dice *μπα*.
+P | ¿Va a ir? | Σιγά μην πάω! | no, ni loco / sí, seguro / quizás más tarde | *Σιγά μην* es un «no» con ironía.
+H | ___ μην σε πιστέψω! (ni ahí) | Σιγά | «¡Mirá si te voy a creer!»: *σιγά μην*.
+H | – Σου αρέσει; – ___. (qué va, no) | Μπα | Un «no» sin fuerza: *μπα*.
+T | ¡Dale, vamos! | Άντε, πάμε! ~ Άντε πάμε! ~ Έλα, πάμε! ~ Άντε, πάμε. | *Άντε* apura: «dale».
+T | ¡Mirá si va a venir! (no viene ni loco) | Σιγά μην έρθει! ~ Σιγά μην έρθει. ~ Σιγά να μην έρθει! | *Σιγά μην* + *έρθει*: no viene.
+# 5
+E | ___, ας αλλάξουμε θέμα. (en fin) | Τέλος πάντων / Που λες / Δε μου λες | Para cerrar un tema: *τέλος πάντων*.
+E | Χθες, ___, βρήκα τον Νίκο στο λεωφορείο. (resulta que) | που λες / τέλος πάντων / σιγά μην | En el medio de lo que contás: *που λες*.
+E | Ας βρεθούμε στις έξι, ___. (digamos) | ας πούμε / που λες / ούτε καν | «Digamos»: *ας πούμε*.
+P | ¿Para qué lo dice? | Δε μου λες, πού μένεις; | para abrir un tema: «decime una cosa» / para enojarse: «no me contás nada» / para cerrar la charla: «en fin» | *Δε μου λες* llama la atención antes de preguntar.
+H | Έτσι κι ___, δεν θα πήγαινα. (de todos modos) | αλλιώς | «De todos modos»: *έτσι κι αλλιώς*.
+H | Τέλος ___, δεν έγινε τίποτα. (en fin) | πάντων | «En fin»: *τέλος πάντων*.
+T | En fin, no importa. (con «πειράζει») | Τέλος πάντων, δεν πειράζει. ~ Τέλος πάντων δεν πειράζει. | *Τέλος πάντων* cierra el tema.
+# 6
+P | ¿Qué quiere decir? | (rompiste otro vaso) — Μπράβο σου! | lo contrario: te está retando / que está orgulloso / que te lo regala | Con ironía: «¡te felicito!».
+P | ¿Le cree? | — Αύριο θα σηκωθώ στις πέντε. — Ναι, καλά! | no: «sí, claro» / sí: le parece bien / no lo escuchó | *Ναι, καλά* con ironía es «sí, claro…».
+P | ¿Qué cambia entre las dos? | Ήρθε ο Νίκος. / Ήρθε ο Νίκος; | la voz, que sube al final en la pregunta / el orden de las palabras / nada: quieren decir lo mismo | En griego la pregunta se hace con la voz.
+# 2
+Q | Hacelo más suave, con «por casualidad». | Έχετε ένα στυλό; (birome) → ___ ένα στυλό; | Μήπως έχετε | *Μήπως* suaviza la pregunta.
+E | Μήπως ___ λάθος; (¿no será que me equivoqué?) | έκανα / έκανε / κάνουν | «¿No será que me equivoqué?»: yo, *έκανα*.
+# 4
+Q | Contestá con un «no» irónico. | Θα πληρώσεις εσύ; – Σιγά μην ___! | πληρώσω | *Σιγά μην* + la forma de *να*: *πληρώσω*.
+P | ¿Qué siente? | Αμάν, πάλι άργησες! | está harto / está contento / está sorprendido para bien | *Αμάν* es «¡ay, por favor!».
+# 0
+T | ¡Pero qué decís! (a un amigo) | Μα τι λες! ~ Μα τι λες; ~ Μα τι λες τώρα! ~ Μα, τι λες; | *Μα* protesta: «¡pero…!».
+# 5
+P | ¿Qué hace *ας πούμε*? | Θέλω ένα χρώμα πιο ανοιχτό, άσπρο, ας πούμε. | da un ejemplo: «digamos» / se despide / dice que no | *Ας πούμε* es «digamos», «por ejemplo».
+# 3
+H | ___ Μαρία, γιατί δεν μου το είπες; (che, más suave) | Βρε ~ Μωρέ | Más suave que *ρε*: *βρε*.
+D | Δεν ήρθε καν. | *Καν*: «ni siquiera».
+D | Άντε, πάμε! | *Άντε*: «dale».
+D | Μήπως ξέρετε τι ώρα είναι; | *Μήπως*: «por casualidad».
+# 1
+P | ¿Qué hacía? | Έκανε τάχα πως διάβαζε. | hacía como que leía / leía muy concentrado / no quería leer | *Τάχα*: «como que», y no era cierto.
+# 2
+E | – Έφυγε για πάντα. – Όχι ___! (¡no me digas!) | δα / καν / ρε | *Δα* le da fuerza al «no»: *όχι δα*.
+# 4
+E | – Είναι ακριβό; – ___, καθόλου. (qué va) | Μπα / Αμάν / Άντε | «Qué va» se dice *μπα*.
+# 5
+E | ___, πόσων χρονών είσαι; (decime una cosa) | Δε μου λες / Τέλος πάντων / Σιγά μην | Abre un tema: *δε μου λες*.
+T | De todos modos, no quería ir. (yo; con «αλλιώς») | Έτσι κι αλλιώς, δεν ήθελα να πάω. ~ Έτσι κι αλλιώς δεν ήθελα να πάω. ~ Έτσι και αλλιώς, δεν ήθελα να πάω. ~ Δεν ήθελα να πάω έτσι κι αλλιώς. | *Έτσι κι αλλιώς*: «de todos modos».
+# 6
+P | ¿Qué quiere decir con esa voz? | (se te cayó la torta) — Ωραία! | qué macana: lo dice con ironía / que quedó linda / que quiere un pedazo | Con ironía, «¡genial!» es lo contrario.

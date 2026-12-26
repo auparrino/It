@@ -1,0 +1,77 @@
+# 0
+E | Λόγω ___ κρίσης, πολλοί έφυγαν. | της / την / τη | *Λόγω* lleva la forma de «de la»: *της*.
+E | Η χώρα από την ___ έφυγε είναι μικρή. (la cual) | οποία / οποίο / οποίας | *Η χώρα*, detrás de *από*: *την οποία*.
+H | Είμαι υπέρ ___ αλλαγής. (del cambio: η αλλαγή) | της | *Υπέρ* lleva la forma de «de la»: *της*.
+H | Ο φίλος για τον ___ σου μίλησα ήρθε χθες. (el cual) | οποίο | *Ο φίλος*, detrás de *για*: *τον οποίο*.
+X | Έφυγαν λόγω {την ανεργία=της ανεργίας}. | *Λόγω* lleva la forma de «de la».
+Q | Decilo más formal, con «λόγω». | επειδή υπήρχε κρίση → λόγω ___ | της κρίσης ~ κρίσης | *Λόγω* + *της κρίσης*: «debido a la crisis».
+T | Se fueron debido a la crisis. (ellos) | Έφυγαν λόγω της κρίσης. ~ Λόγω της κρίσης, έφυγαν. ~ Έφυγαν εξαιτίας της κρίσης. ~ Λόγω της κρίσης έφυγαν. | *Λόγω της* + *κρίσης*.
+# 1
+E | ___ βροχές για αύριο. (se esperan) | Αναμένονται / Αναμένεται / Αναμένουν | Son varias: *αναμένονται*.
+E | Ήρθαν ___ γυναίκες. (mil) | χίλιες / χίλιοι / χίλια | *Οι γυναίκες* es femenina: *χίλιες*.
+H | Ο πρόεδρος φέρεται ___ παραιτήθηκε. (no está confirmado) | να | «Habría renunciado»: *φέρεται να*.
+Q | Pasalo a una cosa, como en los diarios. | οι γεννήσεις μειώθηκαν → η ___ των γεννήσεων | μείωση | *Μειώνομαι* da *η μείωση*.
+P | ¿Está confirmado? | Εκτιμάται ότι ήρθαν δύο χιλιάδες άνθρωποι. | no: es un cálculo / sí: los contaron / sí: lo dijo un testigo | *Εκτιμάται* es «se estima».
+T | Los precios bajaron un dos por ciento. (en cifras) | Οι τιμές μειώθηκαν κατά 2%. ~ Οι τιμές έπεσαν κατά 2%. ~ Οι τιμές μειώθηκαν 2%. | Cuánto cambió: *κατά*.
+# 2
+E | ___, πρέπει να ορίσουμε το πρόβλημα. (en primer lugar) | Καταρχάς / Επομένως / Εν κατακλείδι | Para abrir: *καταρχάς*.
+E | Το μέτρο είναι ακριβό. ___, βοηθάει πολλούς. (sin embargo) | Ωστόσο / Επομένως / Καταρχάς | Va en contra de lo anterior: *ωστόσο*.
+E | Δεν υπάρχουν χρήματα. ___, το έργο θα σταματήσει. (por lo tanto) | Επομένως / Ωστόσο / Επιπλέον | Es la conclusión: *επομένως*.
+H | Αφενός είναι φτηνό, ___ είναι γρήγορο. (por el otro) | αφετέρου | *Αφενός… αφετέρου*: van en pareja.
+Q | Ordenalos: ¿cuál cierra el texto? Escribilo. | καταρχάς · επιπλέον · εν κατακλείδι | εν κατακλείδι | *Εν κατακλείδι*: «para concluir».
+T | Además, es peligroso. | Επιπλέον, είναι επικίνδυνο. ~ Επιπλέον είναι επικίνδυνο. ~ Εξάλλου, είναι επικίνδυνο. ~ Επίσης, είναι επικίνδυνο. | *Επιπλέον* suma otra razón.
+# 3
+E | ___ βρέξει, θα γίνει η γιορτή. (aunque llueva) | Ακόμα κι αν / Αν και / Επειδή | Puede pasar: *ακόμα κι αν*.
+E | ___ κι αν κάνεις, δεν θα αλλάξει γνώμη. (hagas lo que hagas) | Ό,τι / Όποιος / Όπου | «Hagas lo que hagas»: *ό,τι κι αν*.
+H | Δεν απαντάει. Θα πρέπει να ___. (κοιμάμαι, él: se durmió) | κοιμήθηκε | Suponés algo que ya pasó: *κοιμήθηκε*.
+H | ___ έρθεις είτε όχι, θα αρχίσουμε. (vengas o no) | Είτε | Da lo mismo: *είτε… είτε*.
+P | ¿Obligación o suposición? | Θα πρέπει να έχασε το τρένο. | suposición: lo habrá perdido / obligación: tiene que perderlo / un dato: lo perdió delante de todos | *Να* + el pasado: lo suponés.
+T | Debe de haberse ido. (ella) | Θα πρέπει να έφυγε. ~ Πρέπει να έφυγε. ~ Θα πρέπει να έχει φύγει. ~ Πρέπει να έχει φύγει. | *Θα πρέπει να* + *έφυγε*.
+# 4
+E | Δεν με ρώτησε ___! (ni siquiera) | καν / δα / τάχα | «Ni siquiera»: *δεν… καν*.
+E | Στις εξετάσεις θα ___ τα δυνατά μου. (dar lo mejor) | βάλω / κάνω / βγάλω | «Poner mis fuertes»: *βάζω τα δυνατά μου*.
+P | ¿Va en el examen escrito formal? | σιγά μην | no: es de la charla / sí: es muy culto / sí: va en las cartas | *Σιγά μην* es irónico y de confianza.
+Q | Decilo formal. | Μου τη δίνει ο θόρυβος. → Με ___ ο θόρυβος. | ενοχλεί ~ εκνευρίζει | Formal: *με ενοχλεί*.
+H | Στο τέλος, τα ___! (καταφέρνω, nosotros, lo logramos) | καταφέραμε | *Τα καταφέρνω* pasa a *τα καταφέραμε*.
+T | Me las voy a arreglar. (con «πέρα») | Θα τα βγάλω πέρα. ~ Εγώ θα τα βγάλω πέρα. | *Τα βγάζω πέρα*, con *θα*: *βγάλω*.
+# 5
+Q | Decilo en griego de hoy. | σα βγεις → ___ | όταν βγεις | *Σα* + verbo es *όταν*.
+Q | Decilo en griego de hoy. | οι παλιοί λέγανε → οι παλιοί ___ | έλεγαν | Las dos dicen «decían».
+P | En una charla larga perdiste una frase. ¿Qué esperás? | (el que habla dice «δηλαδή») | que la repita más fácil / que cambie de tema / que se despida | *Δηλαδή* trae lo mismo, más claro.
+H | ___, ο ομιλητής είπε τρία πράγματα. (resumiendo) | Συνοψίζοντας | *Συνοψίζοντας* es «resumiendo».
+# 6
+E | Ο αρθρογράφος καταλήγει στο ___ ότι χρειάζεται αλλαγή. (conclusión) | συμπέρασμα / διαγώνισμα / επίπεδο | «Llega a la conclusión»: *στο συμπέρασμα*.
+H | Ο συγγραφέας ___ τρία επιχειρήματα. (παρουσιάζω, presenta) | παρουσιάζει | Un resumen va en presente.
+P | ¿Qué sobra en este resumen? | Ο συγγραφέας μιλάει για τη μετανάστευση. Εγώ συμφωνώ μαζί του. | la segunda oración: opina / la primera: es el tema / nada | Un resumen no opina.
+T | El autor subraya que hay que actuar. (hay que actuar: πρέπει να δράσουμε) | Ο συγγραφέας τονίζει ότι πρέπει να δράσουμε. ~ Ο συγγραφέας τονίζει πως πρέπει να δράσουμε. ~ Η συγγραφέας τονίζει ότι πρέπει να δράσουμε. ~ Ο συγγραφέας υπογραμμίζει ότι πρέπει να δράσουμε. | *Τονίζει ότι*, en presente.
+# 7
+E | ___ το κείμενο και απαντήστε στις ερωτήσεις. (lea) | Διαβάστε / Διάβασε / Διαβάζοντας | De usted: *διαβάστε*, como *απαντήστε*.
+P | ¿Qué tenés que hacer? | Ακούστε δύο φορές τον διάλογο. | escuchar dos veces / leer dos textos / hablar dos minutos | *Ακούστε* es «escuche».
+P | ¿Qué parte es? | Παραγωγή γραπτού λόγου | escribir / leer / hablar | *Παραγωγή* es producir, y *γραπτός*, escrito.
+P | ¿Qué parte es? | Κατανόηση προφορικού λόγου | escuchar / escribir / leer | *Κατανόηση* es comprender, y *προφορικός*, oral.
+H | ___ μια επιστολή 200 λέξεων. (γράφω, escriba) | Γράψτε | De usted, una vez: *γράψτε*.
+Q | Pasalo a la consigna del examen. | Απάντησε στις ερωτήσεις. → ___ στις ερωτήσεις. | Απαντήστε | De usted: *-ήστε*.
+T | Lea el texto dos veces. | Διαβάστε το κείμενο δύο φορές. ~ Διαβάστε δύο φορές το κείμενο. ~ Να διαβάσετε το κείμενο δύο φορές. | *Διαβάστε*, de usted.
+# 0
+P | ¿Qué quiere decir? | ο συγγραφέας, του οποίου το βιβλίο διαβάζουμε | el escritor cuyo libro leemos / el escritor que lee nuestro libro / el libro que leyó el escritor | *Του οποίου* es «cuyo».
+E | Ο ___ νόμος δεν αλλάζει. (vigente) | ισχύων / ισχύουσα / ισχύον | *Ο νόμος* es masculina: *-ων*.
+# 1
+H | Σύμφωνα ___ την αστυνομία, δεν υπάρχουν τραυματίες. | με | «Según» es *σύμφωνα με*.
+Q | Escribí el número con letras. | 25% | είκοσι πέντε τοις εκατό | «Por ciento» es *τοις εκατό*.
+# 2
+X | Είναι δύσκολο. {Επομένως=Ωστόσο}, δεν είναι αδύνατο. (sin embargo) | Que no sea imposible va en contra: *ωστόσο*.
+# 3
+P | ¿Está lloviendo? | Αν και βρέχει, θα βγω. | sí: es un hecho / no se sabe / no | *Αν και* cuenta un hecho.
+H | Μπορεί να ___ το μήνυμα και δεν απάντησε. (βλέπω, él: lo vio) | είδε | «Puede que lo haya visto»: *είδε*.
+# 4
+P | ¿Qué agrega *μάλιστα*? | Πέρασε τις εξετάσεις, και μάλιστα με άριστα. | «y encima», algo mejor todavía / «pero», algo peor / «quizás», una duda | *Και μάλιστα* es «y encima».
+# 7
+E | Η ___ λέει: «Γράψτε 250 λέξεις». (la consigna) | εκφώνηση / επίδοση / πιστοποίηση | *Η εκφώνηση* es el enunciado.
+D | Διαβάστε το κείμενο και απαντήστε στις ερωτήσεις. | *Διαβάστε* y *απαντήστε*: de usted.
+D | Ωστόσο, η κατάσταση είναι δύσκολη. | *Ωστόσο*: el «sin embargo» de los textos.
+# 5
+Q | Decilo en griego de hoy. | της κυβερνήσεως → της ___ | κυβέρνησης | *-εως* es la forma culta de *-ης*.
+# 6
+H | Με δυο ___, το άρθρο ζητάει αλλαγές. (en pocas palabras) | λόγια | «En dos palabras»: *με δυο λόγια*.
+# 2
+H | Εν ___, η λύση υπάρχει. (para concluir) | κατακλείδι | *Εν κατακλείδι* cierra el texto.

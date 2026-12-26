@@ -24,7 +24,7 @@ P | ¿Cómo se lee? | δέκα (diez) | «déka» / «léka» / «téka» | La *
 P | ¿Cómo se lee? | ψάρι (pescado) | «psári» / «fári» / «psáki» | La *ψ* es una sola letra que suena «ps».
 P | ¿Cómo se lee? | λεμόνι (limón) | «lemóni» / «demóni» / «lemoní» | La *λ* es la «l».
 P | ¿Cómo se lee? | ξένος (extranjero) | «ksénos» / «zénos» / «xevós» | La *ξ* suena «ks», como en «taxi».
-P | ¿Cómo se lee? | θέμα (tema) | «théma», con la z de Madrid / «féma» / «déma» | La *θ* es la «z» de Madrid: la lengua entre los dientes.
+P | ¿Cómo se lee? | θέμα (tema) | «théma» / «féma» / «déma» | La *θ* es la «z» de Madrid: la lengua entre los dientes.
 P | ¿Qué palabra es? | θέατρο | teatro / tratado / tratamiento | *Θ* es «th» y *τρ*, «tr»: «théatro».
 P | ¿Qué palabra es? | φιλοσοφία | filosofía / filología / fisiología | *Φ* es «f» y *λ*, «l»: «filosofía».
 P | ¿Qué palabra es? | κιθάρα | guitarra / quitar / cítrico | «Kithára»: de ahí viene nuestra «guitarra».

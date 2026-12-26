@@ -1,0 +1,75 @@
+# 0
+P | ¿Qué es *σα* en el poema? | Σα βγεις στον πηγαιμό για την Ιθάκη | cuando / como / sin | Delante de un verbo, en un poema: «cuando».
+P | ¿«Cuando» o «como»? | Μιλάει σαν δάσκαλος. | como / cuando / si | Delante de una persona es «como».
+P | ¿«Cuando» o «como»? | Σαν έρθει το καλοκαίρι, θα γυρίσω. | cuando / como / porque | Delante de un verbo es «cuando».
+Q | Decilo en griego de hoy. | Σα βγεις στον δρόμο → ___ βγεις στον δρόμο | Όταν | *Σα* + verbo es *όταν*.
+Q | Decilo en griego de hoy. | Σαν έφυγε ο Νίκος, έκλαψα. → ___ έφυγε ο Νίκος, έκλαψα. | Όταν ~ Μόλις | *Σαν* + verbo es *όταν*.
+E | Κολυμπάει ___ ψάρι. (como) | σαν / όταν / αν | Delante de una cosa, «como»: *σαν*.
+# 1
+Q | Separalo como se escribe hoy. | νάναι → ___ | να είναι | Se comió *εί-*: *να είναι*.
+Q | Separalo como se escribe hoy. | νάχεις → ___ | να έχεις | Se comió la *έ-*: *να έχεις*.
+Q | Separalo como se escribe hoy. | απ' τους → ___ | από τους | Se comió la *ό*: *από τους*.
+Q | Separalo como se escribe hoy. | θάβγαινες → ___ | θα έβγαινες | Se comió la *έ-*: *θα έβγαινες*.
+P | ¿Qué quiere decir? | να εύχεσαι νάναι μακρύς ο δρόμος | deseá que el camino sea largo / caminá mucho cada día / el camino es demasiado largo | *Νάναι* es *να είναι*, «que sea».
+P | ¿Qué quiere decir? | Πάντα στον νου σου νάχεις την Ιθάκη. | tené siempre a Ítaca en la mente / nunca vuelvas a Ítaca / Ítaca queda siempre lejos | *Νάχεις* es *να έχεις*, «que tengas».
+P | ¿Qué quiere decir? | Η Ιθάκη σ' έδωσε τ' ωραίο ταξίδι. | Ítaca te dio el lindo viaje / Ítaca es un lindo viaje / vos le diste a Ítaca un viaje | *Σ' έδωσε*, te dio; *τ' ωραίο*, el lindo.
+# 2
+Q | Escribilo en la forma más corta. | λέγανε → ___ | έλεγαν | Las dos dicen «decían».
+Q | Escribilo en la forma más corta. | γράφουνε → ___ | γράφουν | Las dos dicen «escriben».
+Q | Escribilo en la forma más corta. | ήρθανε → ___ | ήρθαν | Las dos dicen «vinieron».
+P | ¿Quiénes lo decían? | Οι παλιοί λέγανε πως η ξενιτιά είναι πικρή. | los de antes / los extranjeros / nosotros | *Λέγανε* es *έλεγαν*: «decían», ellos.
+P | ¿Qué quiere decir? | Τι κάνουνε τα παιδιά; | cómo están los chicos / qué hicieron los chicos / qué hacen ustedes, chicos | *Κάνουνε* es *κάνουν*, «ellos».
+# 3
+Q | Escribilo en la forma de hoy. | η σκέψις → η ___ | σκέψη | *-ις* pasó a *-η*.
+Q | Escribilo en la forma de hoy. | της πόλεως → της ___ | πόλης | *-εως* pasó a *-ης*.
+Q | Escribilo en la forma de hoy. | του ποιητού → του ___ | ποιητή | Hoy los de *-ής* solo pierden la *ς*.
+Q | Escribilo en la forma de hoy. | η λύσις → η ___ | λύση | *-ις* pasó a *-η*.
+P | ¿Una o varias? | Ο Καβάφης γράφει «η Ιθάκες». | varias: hoy se escribe «οι» / una sola: «η» es singular / no se sabe: es un error | En esa época, *η* también era «las».
+P | ¿De quién es el pecado? | «Το αμάρτημα της μητρός μου» | de mi madre / de mi padre / mío | *Της μητρός* es *της μητέρας*, en la forma antigua.
+# 4
+E | Ο ___ του βιβλίου λέει την ιστορία. (narrador) | αφηγητής / εκδότης / στίχος | El que narra: *ο αφηγητής*.
+E | Η ___ είναι απλή: ένας άντρας γυρίζει στο χωριό του. (la trama) | πλοκή / στροφή / έκδοση | Lo que pasa en el libro: *η πλοκή*.
+E | Διάβασα ένα ___: είχε τετρακόσιες σελίδες. (novela) | μυθιστόρημα / διήγημα / στίχο | Cuatrocientas páginas: una novela, *μυθιστόρημα*.
+P | ¿Qué es más corto? | (de un libro) | ο στίχος / η στροφή / το ποίημα | Un verso; varios versos hacen una estrofa.
+H | Ο συγγραφέας ___ το χωριό του. (περιγράφω, describe) | περιγράφει | «Describe»: *περιγράφει*.
+H | Η Άννα ___ ένα ποίημα στη γιορτή. (απαγγέλλω, recitó) | απήγγειλε | *Απαγγέλλω* pasa a *απήγγειλε*.
+H | Ο παππούς μάς ___ τη ζωή του. (αφηγούμαι, narró) | αφηγήθηκε | *Αφηγούμαι* pasa a *αφηγήθηκε*.
+Q | Pasá al plural. | το διήγημα → τα ___ (el cuento) | διηγήματα | *-μα* pasa a *-ματα*, y la fuerza se corre.
+T | El libro cuenta la historia de una familia. (contar: αφηγούμαι) | Το βιβλίο αφηγείται την ιστορία μιας οικογένειας. ~ Το βιβλίο διηγείται την ιστορία μιας οικογένειας. ~ Το βιβλίο λέει την ιστορία μιας οικογένειας. ~ Το βιβλίο αφηγείται την ιστορία μίας οικογένειας. | *Αφηγείται*, y «de una», *μιας*.
+T | El protagonista es un pescador. | Ο πρωταγωνιστής είναι ένας ψαράς. ~ Ο πρωταγωνιστής είναι ψαράς. | *Ο πρωταγωνιστής*, el protagonista; *ο ψαράς*, el pescador.
+T | Me gustó mucho el final. | Μου άρεσε πολύ το τέλος. ~ Το τέλος μου άρεσε πολύ. ~ Εμένα μου άρεσε πολύ το τέλος. | «Me gustó»: *μου άρεσε*.
+# 5
+P | ¿Qué es *η ξενιτιά*? | Ζει στην ξενιτιά είκοσι χρόνια. | vivir lejos de la propia tierra / una casa en el campo / la vida de soltero | Es un tema que vuelve siempre en las canciones.
+P | ¿Qué siente? | Νιώθει νοσταλγία για το χωριό του. | lo extraña / le da miedo / lo aburre | *Η νοσταλγία*, la nostalgia: volver y dolor.
+E | Ο ___ έγραψε την «Ιθάκη». | Καβάφης / Σολωμός / Βιζυηνός | Kavafis, de Alejandría.
+E | Ο ___ έγραψε τον «Ύμνον εις την Ελευθερίαν». | Σολωμός / Καβάφης / Παπαδιαμάντης | De ahí sale el himno griego.
+H | Ο ήρωας ζει μακριά από την ___ του. (patria) | πατρίδα | *Η πατρίδα* es la patria.
+# 0
+Q | Escribí el verso en griego de hoy. | Σαν έρθει η άνοιξη → ___ | Όταν έρθει η άνοιξη ~ Όταν έρθει η άνοιξη. | *Σαν* + verbo es *όταν*.
+X | {Όταν=Σαν} δάσκαλος, ήταν πολύ καλός. (como maestro) | Delante de una persona, «como»: *σαν*.
+# 1
+E | «Νάναι» είναι ___. | να είναι / να έχει / να ήταν | Se comió *εί-*: *να είναι*.
+E | «Θάρθει» είναι ___. | θα έρθει / θα πάρει / να έρθει | Se comió la *έ-*: *θα έρθει*.
+# 2
+Q | Escribilo en la forma más corta. | μιλούσανε → ___ | μιλούσαν | Las dos dicen «hablaban».
+E | «Ήσαν» σημαίνει ___. | ήταν / είναι / ήμουν | Es el *ήταν* de «ellos», en textos viejos.
+# 3
+E | «Της κυβερνήσεως» σήμερα είναι ___. | της κυβέρνησης / τις κυβερνήσεις / των κυβερνήσεων | *-εως* pasó a *-ης*.
+Q | Escribilo en la forma de hoy. | της μητρός → της ___ | μητέρας | Es la forma antigua de «de la madre».
+# 4
+E | Η ___ του χωριού είναι πολύ όμορφη. (descripción) | περιγραφή / αφήγηση / έκδοση | *Περιγράφω* da *η περιγραφή*.
+Q | Escribí el nombre de la acción. | αφηγούμαι → η ___ (la narración) | αφήγηση | *-ση* es nuestro «-ción».
+H | Το βιβλίο έχει δώδεκα ___. (διήγημα, cuentos) | διηγήματα | Son doce: *διηγήματα*.
+P | ¿Quién lo publicó? | Ο εκδότης έβγαλε νέα έκδοση του μυθιστορήματος. | el editor / el autor / el lector | *Ο εκδότης* es el editor, y *η έκδοση*, la edición.
+T | Leí una novela muy interesante. | Διάβασα ένα πολύ ενδιαφέρον μυθιστόρημα. ~ Έχω διαβάσει ένα πολύ ενδιαφέρον μυθιστόρημα. | *Το μυθιστόρημα* es neutra: *ενδιαφέρον*.
+# 5
+P | ¿De qué trata? | Το ποίημα μιλάει για τον γυρισμό στην πατρίδα. | de volver a la patria / de irse de la patria / de una guerra | *Ο γυρισμός* es el regreso.
+H | Ο Καβάφης έζησε στην Αλεξάνδρεια, μακριά ___ την Ελλάδα. | από | «Lejos **de**»: *μακριά από*.
+# 6
+P | ¿Cambia cómo se lee? | Ένα παλιό βιβλίο έχει πολλούς τόνους και πνεύματα. | no: se lee igual / sí: cambia la fuerza / sí: hay sonidos nuevos | Leelo como si tuviera una sola tilde.
+P | ¿Cuándo se dejó de usar? | Το πολυτονικό | en 1982 / en 1821 / en 1950 | Desde 1982 hay una sola tilde: *μονοτονικό*.
+# 1
+# 4
+D | Ο αφηγητής περιγράφει το χωριό του. | *Αφηγητής*, con *η* en las dos: narrador.
+# 4
+E | Το ποίημα έχει τρεις ___. (estrofas) | στροφές / πλοκές / εκδόσεις | Varios versos hacen una *στροφή*.

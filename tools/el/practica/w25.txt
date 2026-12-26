@@ -13,21 +13,21 @@ E | ___ να μαγειρέψω σήμερα. (me da fiaca) | Βαριέμαι /
 E | Παραπονιέται ___ τον καιρό. | για / με / από | Quejarse **de** algo es *παραπονιέμαι για*.
 E | Αναρωτιέμαι ___ θα έρθει. | αν / ότι / να | «Me pregunto si»: *αναρωτιέμαι αν*.
 H | Βαριέμαι ___ διαβάσω τώρα. | να | «No tengo ganas de»: *βαριέμαι να*.
-P | ¿Qué le pasa? | Βαριέμαι να πλύνω τα πιάτα. | no tiene ganas de lavar los platos / ya lavó los platos / se quejó de los platos | Con *να* es «me da fiaca».
+P | ¿Qué le pasa? | Βαριέμαι να πλύνω τα πιάτα. | no quiere lavar los platos / ya lavó todos los platos / se quejó de los platos | Con *να* es «me da fiaca».
 T | Me da fiaca cocinar. | Βαριέμαι να μαγειρέψω. ~ Βαριέμαι να μαγειρεύω. ~ Εγώ βαριέμαι να μαγειρέψω. | *Βαριέμαι να* + el verbo.
 T | Se queja del ruido. (él; el ruido: ο θόρυβος) | Παραπονιέται για τον θόρυβο. ~ Αυτός παραπονιέται για τον θόρυβο. | «Quejarse de» va con *για*, y *τον θόρυβο*.
 # 2
 H | Στο σχολείο ___ πολύ. (βαριέμαι, yo, siempre, antes) | βαριόμουν ~ βαριόμουνα | Rima con *ερχόμουν*: *βαριόμουν*.
 H | Ο παππούς δεν ___ ποτέ. (παραπονιέμαι, antes) | παραπονιόταν ~ παραπονιότανε | Rima con *ήταν*: *παραπονιόταν*.
-E | Τότε εμείς ___ κάθε Σάββατο. (nos encontrábamos) | συναντιόμασταν / συναντηθήκαμε / συναντιόμαστε | Se repetía: *συναντιόμασταν*.
-X | Όταν ήμουν παιδί, {βαρέθηκα=βαριόμουν} στο σχολείο. | «Me aburría», todo ese tiempo: *βαριόμουν*.
+E | Τότε εμείς ___ κάθε Σάββατο. (nos encontrábamos) | συναντιόμασταν / συναντηθήκαμε / συναντιόταν | Se repetía: *συναντιόμασταν*.
+X | Όταν ήμουν παιδί, {βαρέθηκα=βαριόμουν} κάθε μέρα στο σχολείο. | «Me aburría», todos los días: *βαριόμουν*.
 T | De chico me aburría los domingos. (de chico: όταν ήμουν παιδί) | Όταν ήμουν παιδί, βαριόμουν τις Κυριακές. ~ Όταν ήμουν παιδί, βαριόμουν την Κυριακή. ~ Όταν ήμουν παιδί, βαριόμουν κάθε Κυριακή. ~ Βαριόμουν τις Κυριακές όταν ήμουν παιδί. | «Me aburría»: *βαριόμουν*.
 # 3
 Q | Escribí la forma de «yo» para ayer. | βαριέμαι → ___ | βαρέθηκα | «Me aburrí»: *βαρέθηκα*, sin la *ι*.
 Q | Escribí la forma de «yo» para ayer. | στενοχωριέμαι → ___ | στενοχωρήθηκα | Como *σηκώθηκα*: *-ήθηκα*.
-H | Χθες η Άννα ___ πολύ. (στενοχωριέμαι) | στενοχωρήθηκε | «Se puso mal»: *-ήθηκε*.
+H | Χθες η Άννα ___ πολύ. (στενοχωριέμαι: «se puso mal») | στενοχωρήθηκε | «Se puso mal»: *-ήθηκε*.
 H | Χθες ___ στην πλατεία. (συναντιέμαι, nosotros) | συναντηθήκαμε | «Nos encontramos»: *συναντηθήκαμε*.
-Q | Pasá a ayer: empezá con Χθες. | Βαριέμαι στο σπίτι. | Χθες βαρέθηκα στο σπίτι. | *Βαριέμαι* pasa a *βαρέθηκα*.
+Q | Pasá a ayer («me aburrí»): empezá con Χθες. | Βαριέμαι στο σπίτι. | Χθες βαρέθηκα στο σπίτι. | *Βαριέμαι* pasa a *βαρέθηκα*.
 T | ¡Me harté! (de esperar) | Βαρέθηκα! ~ Βαρέθηκα ~ Βαρέθηκα να περιμένω! | *Βαρέθηκα* es también «me harté».
 # 4
 E | Με τι ___; – Είμαι γιατρός. (te dedicás) | ασχολείσαι / ασχολείται / ασχολούμαι | «Vos»: *-είσαι*, como *μπορείς* con *-αι*.
@@ -40,14 +40,14 @@ E | – Θα έρθεις αύριο; – ___. (depende) | Εξαρτάται / 
 E | Εξαρτάται ___ τον καιρό. | από / με / για | «Depende **de**» va con *από*.
 H | Η ομάδα ___ από έντεκα παίκτες. (está compuesto; equipo, jugadores) | αποτελείται | «Está hecho de»: *αποτελείται από*.
 H | Τον ___ καλό φίλο. (θεωρώ, yo) | θεωρώ | «Lo considero»: *τον θεωρώ*.
-P | ¿Qué dicen del lugar? | Αυτός ο δρόμος θεωρείται επικίνδυνος. | que se lo considera peligroso / que está cerrado / que es el más largo | *Θεωρείται* es «se considera».
+P | ¿Qué dicen del lugar? | Αυτός ο δρόμος θεωρείται επικίνδυνος. | que se lo considera peligroso / que está cerrado de noche / que es el más largo de todos | *Θεωρείται* es «se considera».
 T | Depende del precio. (el precio: η τιμή) | Εξαρτάται από την τιμή. | *Εξαρτάται από* + *την τιμή*.
 T | La semana está compuesta de siete días. | Η εβδομάδα αποτελείται από επτά μέρες. ~ Η εβδομάδα αποτελείται από εφτά μέρες. ~ Η εβδομάδα αποτελείται από επτά ημέρες. | *Αποτελείται από*: «está hecho de».
 # 6
 E | ___ που άργησα. (lamento) | Λυπάμαι / Βαριέμαι / Χαίρομαι | «Siento» es *λυπάμαι*, y «haber», *που*.
 E | Σήμερα δεν έχω ___ να βγω. (ánimo) | διάθεση / κίνδυνο / ψήφο | «Estar de ánimo para»: *έχω διάθεση να*.
-H | ___, δεν μπορώ να σε βοηθήσω. (lo siento) | Λυπάμαι | «Lo siento» es una sola palabra: *λυπάμαι*.
-P | ¿Cómo está? | Σήμερα έχω κέφι! | de buen humor y con ganas / cansado y con sueño / enojado con alguien | *Κέφι* son las ganas, el buen humor.
+H | ___, δεν μπορώ να σε βοηθήσω. (lo lamento) | Λυπάμαι | «Lo lamento», «lo siento», es una sola palabra: *λυπάμαι*.
+P | ¿Cómo está? | Σήμερα έχω κέφι! | de muy buen humor / cansado y con sueño / enojado con alguien | *Κέφι* son las ganas, el buen humor.
 T | Siento haber llegado tarde. | Λυπάμαι που άργησα. ~ Λυπάμαι που ήρθα αργά. ~ Συγγνώμη που άργησα. | *Λυπάμαι που* + el pasado.
 # 7
 E | Δεν ___ νοιάζει. (a mí) | με / μου / εγώ | *Νοιάζει* es de los que van con *με*.

@@ -49,7 +49,7 @@ Q | Pasá todo al plural. | Το σπίτι είναι μεγάλο. | Τα σπ
 T | Mis hijas son altas. | Οι κόρες μου είναι ψηλές. | *Οι κόρες*, femenina: *ψηλές*.
 T | Las casas son chicas. | Τα σπίτια είναι μικρά. | *Τα σπίτια*, neutra: *μικρά*.
 # 7
-P | ¿A quiénes nombra? | οι γονείς μου | a mi papá y mi mamá / a mis hermanos / a mis hijos | *Οι γονείς* son los padres, los dos.
+P | ¿A quiénes nombra? | οι γονείς μου | a mi papá y mi mamá / a todos mis hermanos / a mis hijos varones | *Οι γονείς* son los padres, los dos.
 H | Έχω τρία ___: έναν αδελφό και δύο αδελφές. (hermanos) | αδέλφια ~ αδέρφια | Varones y mujeres juntos: *τα αδέλφια*.
 T | Mis padres viven en Argentina. | Οι γονείς μου μένουν στην Αργεντινή. | *Οι γονείς μου*, y el verbo en *-ουν*.
 T | ¿Tenés hermanos? | Έχεις αδέλφια; ~ Έχεις αδέρφια; ~ Εσύ έχεις αδέλφια; | «Hermanos», en general: *αδέλφια*.

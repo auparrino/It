@@ -22,7 +22,7 @@ E | «Θα έρθεις;» → Με ρώτησε ___ θα έρθω. | αν / ό�
 Q | Contá la pregunta que te hizo. | «Θέλεις καφέ;» → Με ρώτησε ___ καφέ. | αν θέλω | De sí o no: *αν*, y la persona cambia a «yo».
 Q | Contá la pregunta. | «Έχετε δωμάτιο;» → Ρωτήσαμε ___ δωμάτιο. | αν έχουν | De sí o no: *αν*, y «ustedes» pasa a «ellos».
 X | Με ρώτησε {ότι=αν} μιλάω ελληνικά. | Pregunta de sí o no: *αν*, no *ότι*.
-T | Me preguntó si hablaba griego. (él) | Με ρώτησε αν μιλάω ελληνικά. ~ Με ρώτησε αν μιλώ ελληνικά. ~ Αυτός με ρώτησε αν μιλάω ελληνικά. ~ Με ρώτησε εάν μιλάω ελληνικά. | *Αν μιλάω*: el tiempo queda como lo preguntó.
+T | Me preguntó si hablaba griego. (él) | Με ρώτησε αν μιλάω ελληνικά. ~ Με ρώτησε αν μιλώ ελληνικά. ~ Αυτός με ρώτησε αν μιλάω ελληνικά. ~ Με ρώτησε εάν μιλάω ελληνικά. ~ Με ρώτησε αν μιλούσα ελληνικά. | *Αν μιλάω*: el tiempo queda como lo preguntó.
 T | Le pregunté a Anna si tenía hambre. | Ρώτησα την Άννα αν πεινάει. ~ Ρώτησα την Άννα αν πεινούσε. ~ Ρώτησα την Άννα αν πεινά. | En griego preguntás «a» alguien sin *σε*: *την Άννα*.
 # 4
 E | «Πού μένεις;» → Με ρώτησε ___ μένω. | πού / που / αν | La palabra que pregunta queda, con su acento.
@@ -30,13 +30,13 @@ Q | Contá la pregunta que te hizo. | «Τι κάνεις;» → Με ρώτησ
 Q | Contá la pregunta que les hizo. | «Πότε θα φύγετε;» → Μας ρώτησε ___. | πότε θα φύγουμε | *Πότε* queda, y la persona cambia a «nosotros».
 X | Με ρώτησε {αν πού=πού} μένω. | Si ya hay una palabra que pregunta, *αν* sobra.
 T | Me preguntó dónde trabajaba. (ella) | Με ρώτησε πού δουλεύω. ~ Με ρώτησε πού εργάζομαι. ~ Με ρώτησε πού δούλευα. | *Πού*, con acento, y *δουλεύω*, como lo preguntó.
-T | Me preguntó cómo me llamaba. (él) | Με ρώτησε πώς με λένε. ~ Με ρώτησε πώς λέγομαι. ~ Αυτός με ρώτησε πώς με λένε. | *Πώς* queda, y *σε* pasa a *με*.
+T | Me preguntó cómo me llamaba. (él) | Με ρώτησε πώς με λένε. ~ Με ρώτησε πώς λέγομαι. ~ Αυτός με ρώτησε πώς με λένε. ~ Με ρώτησε πώς με έλεγαν. | *Πώς* queda, y *σε* pasa a *με*.
 # 5
 E | Ο υπουργός ___ ότι δεν θα αλλάξει τον νόμο. (el ministro; declaró) | δήλωσε / ψιθύρισε / ρώτησε | «Declaró» es *δήλωσε*.
 E | Ο μάρτυρας ___ ότι είπε ψέματα. (admitió) | παραδέχτηκε / ανακοίνωσε / ισχυρίστηκε | «Admitir» es *παραδέχομαι*.
 H | «Έλα εδώ!», ___ η μητέρα του. (φωνάζω, gritó) | φώναξε | *Φωνάζω* pasa a *φώναξε*, con *ξ*.
 H | Ισχυρίζεται ___ δεν ήταν εκεί. (que) | ότι ~ πως | Todos estos van con *ότι*.
-P | ¿Quién lo cree menos? | Ο κατηγορούμενος ισχυρίστηκε ότι είναι αθώος. | el que lo cuenta: solo dice que él lo sostiene / el que lo cuenta: está seguro de que es verdad / el acusado: admitió la culpa | *Ισχυρίζομαι* es sostener algo, sin que sea seguro.
+P | ¿El que lo cuenta está seguro de que es verdad? | Ο κατηγορούμενος ισχυρίστηκε ότι είναι αθώος. | no: solo dice que el otro lo sostiene / sí: sabe que el acusado es inocente / sí: el acusado admitió la culpa | *Ισχυρίζομαι* es sostener algo, sin que sea seguro.
 # 6
 E | Ο γιατρός μου είπε ___ μείνω στο σπίτι. (que me quedara) | να / ότι / αν | Es una orden: *να*.
 E | Η Άννα μου είπε ___ θα μείνει στο σπίτι. (que se iba a quedar) | ότι / να / αν | Es un dato: *ότι*.
@@ -64,7 +64,7 @@ X | Νίκος: «Σε είδα χθες.» → Ο Νίκος μού είπε ό
 Q | Contalo meses después: cambiá «hoy». | «Σήμερα δεν δουλεύω.» → Είπε ότι ___ δεν δουλεύει. (aquel día) | εκείνη τη μέρα ~ εκείνη την ημέρα | «Hoy», contado otro día: *εκείνη τη μέρα*.
 # 3
 H | «Τελείωσες;» → Με ρώτησε αν ___. (yo) | τελείωσα | El tiempo queda; la persona pasa a «yo».
-T | Preguntaron si había habitación. (ellos) | Ρώτησαν αν υπάρχει δωμάτιο. ~ Ρώτησαν αν έχει δωμάτιο. ~ Ρώτησαν αν υπάρχει ένα δωμάτιο. ~ Ρώτησαν αν υπήρχε δωμάτιο. | *Αν υπάρχει*: el tiempo queda como lo preguntaron.
+T | Preguntaron si había habitación. (ellos) | Ρώτησαν αν υπάρχει δωμάτιο. ~ Ρώτησαν αν έχει δωμάτιο. ~ Ρώτησαν αν υπάρχει ένα δωμάτιο. ~ Ρώτησαν αν υπήρχε δωμάτιο. ~ Ρώτησαν αν είχε δωμάτιο. | *Αν υπάρχει*: el tiempo queda como lo preguntaron.
 # 4
 H | «Τι ώρα είναι;» → Με ρώτησε ___ ώρα είναι. | τι | *Τι* queda igual, y no se agrega nada.
 # 5
