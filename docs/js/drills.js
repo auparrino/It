@@ -1281,6 +1281,11 @@
     return k;
   }
   var CHOSEN = { choice: 1, scopri: 1, garden: 1, listen: 1, tiles: 1 };
+  function propiosDe(wk, n) {
+    var T = root.Taller, all = [];
+    (T.PIEZA || []).forEach(function (p) { if (p.week === wk) all = all.concat(T.pasa(p.id)); });
+    return shuffle(all).slice(0, n);
+  }
   function buildDomina(course, week, state, opts) {
     opts = opts || {};
     var full = !opts.size || opts.size >= DOMINA_SIZE;
@@ -1308,6 +1313,13 @@
       if (r && clave(r) !== clave(it) && huecos[clave(r)]) r = null;
       if (r) { chosen++; delete r.recogNote; huecos[clave(r)] = 1; }
       return r || it;
+    });
+    out = shuffle(out);
+    // What is the language's own (the Taller's «¿qué va acá?» of this week) is asked too: up to
+    // two, in the place of others to choose, in the full session
+    if (full && root.Taller) propiosDe(week.week, 2).forEach(function (it) {
+      var k = out.findIndex(function (x) { return (x.options || CHOSEN[x.type]) && x.src !== "taller"; });
+      if (k >= 0 && !huecos[clave(it)]) out[k] = it;
     });
     out = shuffle(out);
     // A few rules of a month ago or more, written, with new sentences

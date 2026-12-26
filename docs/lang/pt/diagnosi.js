@@ -2439,7 +2439,9 @@
     res = [];
     for (i = 0; i < out.length; i++) {
       t = out[i].w;
-      if (SUBJ_P[t] && !/^(ele|ela|eles|elas|você|vocês)$/.test(t)) {
+      // «se eu fosse tu, não iria»: after *ser* the pronoun is who one would be, not who goes
+      var trasSer = res.length && verbForms(res[res.length - 1].w).some(function (v) { return v.lemma === "ser"; });
+      if (SUBJ_P[t] && !trasSer && !/^(ele|ela|eles|elas|você|vocês)$/.test(t)) {
         var k2 = i + 1;
         while (out[k2] && /^(não|já|também|sempre|nunca|me|te|se|nos|lhe|lhes|o|a|os|as|só|ainda)$/.test(out[k2].w)) k2++;
         var vv = out[k2] ? verbForms(out[k2].w) : [];
