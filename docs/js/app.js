@@ -4055,7 +4055,7 @@
       arg: arg,
       // A round that starts from the week (its briefing, its challenges, its
       // lesson's «A entrenar», a reading opened from it) goes back to the week.
-      from: origen && origen.week === view.week || view.screen === "briefing" || view.screen === "sfide" || view.screen === "lezione" ||
+      from: origen && origen.week === view.week && !/^(esame|sfida)$/.test(kind) || view.screen === "briefing" || view.screen === "sfide" || view.screen === "lezione" ||
             (view.screen === "lettura" && view.epFrom === "briefing") ? "briefing" :
             view.screen === "lettura" && view.epFrom === "hoy" ? "hoy" : null,
       items: items,
@@ -10179,7 +10179,7 @@
   // the cards of the prepositions, and reading while choosing (4.0)
   var backTo = function () { return origen ? "a la semana " + origen.week : view.tab === "percorso" ? "a la semana" : view.tab === "oggi" ? UI.today : TABS[1][2]; };
   var leave = function () { if (origen) return aLaSemana(); if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
-  Prep.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
+  Prep.attach({ esc: esc, mk: mk, semana: function () { return !!origen; }, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
     open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); }, crase: function () { showScreen("crase"); } });
   Verbos.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
     open: function (v) { view.ep = v; showScreen("verbos"); }, round: function (k, arg) { startRound(k, arg); } });

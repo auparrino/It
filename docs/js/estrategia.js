@@ -134,8 +134,7 @@
     return !!(p && s && s.votes && s.votes[p.id] && s.votes[p.id].w === +week);
   }
   /* Before a mission not done yet, unless turned off: the first time that
-     week for its group; and once more, «¿Te sirvió?», if it got no 👍/👎
-     the first time (the learner has tried it by then).  One every six days at
+     week for its group, and only that one.  One every six days at
      most: who opens the app three days a week met one each time, and a sheet
      in the way at every start is a toll and not an advice. */
   var CADA = 6;

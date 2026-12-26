@@ -2,8 +2,7 @@
    390×844, en cada idioma:
    - tocar una misión del percorso abre la hoja con la estrategia; 👍 queda
      guardado; «Empezar» cierra la hoja y abre la misión;
-   - la misma misión, otra vez esa semana: directo, sin hoja; sin voto, una
-     vez más con «¿Te sirvió?»;
+   - la misma misión, otra vez esa semana: directo, sin hoja, con voto o sin él;
    - apagadas en Ajustes: no aparecen; el cierre semanal muestra los votos.
      NODE_PATH=$(npm root -g) node tools/lib/smoke_estrategia.js
      LANGS=it,pt,de   los idiomas (por defecto, todos los de boot.js)
@@ -92,7 +91,7 @@ function chromiumPath() {
       await click('.dot[data-week="' + W + '"]');
       await page.waitForTimeout(700);
     };
-    // «Superá la semana»: without a vote the first time, it asks «¿Te sirvió?» once more
+    // «Superá la semana»: once, voted or not (the second time was in the way)
     const ps = '.mission[data-m="play"]';
     await toWeek();
     const otroDia = () => page.evaluate(() => { window.__test.state().strat.day = ""; });      // one a day at most: as if it were tomorrow
@@ -100,18 +99,11 @@ function chromiumPath() {
       await otroDia();
       await page.click(ps); await page.waitForTimeout(300);
       if (!(await page.$("#stratsheet"))) errors.push(code + ": «Superá la semana» sin estrategia");
-      else { await page.click("#stratgo"); await page.waitForTimeout(300); }
+      else { await page.click('#stratsheet [data-sv="-1"]'); await page.waitForTimeout(100); await page.click("#stratgo"); await page.waitForTimeout(300); }
       await toWeek();
       await otroDia();
       await page.click(ps); await page.waitForTimeout(300);
-      const again = await page.$eval("#stratsheet .strat-vote", e => e.textContent).catch(() => "");
-      if (!/¿Te sirvió\?/.test(again)) errors.push(code + ": sin voto, no volvió a preguntar «¿Te sirvió?» (" + again + ")");
-      if (shots) await page.screenshot({ path: path.join(shots, code + "-estrategia-2.png") });
-      await page.click('#stratsheet [data-sv="-1"]'); await page.waitForTimeout(100);
-      await page.click("#stratgo"); await page.waitForTimeout(300);
-      await toWeek();
-      await page.click(ps); await page.waitForTimeout(300);
-      if (await page.$("#stratsheet")) errors.push(code + ": con voto, volvió a aparecer");
+      if (await page.$("#stratsheet")) errors.push(code + ": la misma estrategia salió dos veces la misma semana");
     } else errors.push(code + ": la semana no tiene «Superá la semana»");
     // turned off in the settings: Dominala, not seen yet, goes straight on
     await page.evaluate(() => { window.Estrategia.setOff(window.__test.state(), true); });
