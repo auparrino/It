@@ -122,7 +122,49 @@
         ["Ho ancora ___ tempo.", "un po' di", "Todavía tengo un poco de tiempo.", "El tiempo no se cuenta de a uno: *un po' di*."],
         ["Ho scritto ___ lettere.", "alcune", "Escribí algunas cartas.", "*Lettere* es femenina y plural: *alcune*."],
         ["Fra ___ giorno parto.", "qualche", "En algunos días me voy.", "*Giorno* en singular, aunque sean varios: *qualche*."],
-        ["C'è ancora ___ caffè?", "un po' di", "¿Queda un poco de café?", "El café no se cuenta: *un po' di*."]] }
+        ["C'è ancora ___ caffè?", "un po' di", "¿Queda un poco de café?", "El café no se cuenta: *un po' di*."]] },
+      { id: "it-zio", week: 3, b: 3, t: "El tío, el viejo tío", q: "¿Qué «el» o «los» va acá?", es: "el artículo mira a la palabra de al lado", ops: ["il", "lo", "l'", "i", "gli"],
+        dice: { "il": "*Il* va delante de una consonante común: *il libro*.", "lo": "*Lo* va delante de *z*, o de *s* y otra consonante.", "l'": "*L'* va delante de una vocal, si es uno solo.", "i": "*I* es el plural de *il*.", "gli": "*Gli* es el plural de *lo* y de *l'*." }, pasos: [
+        ["Marco è ___ zio di Anna.", "lo", "Marco es el tío de Anna.", "*Zio* empieza con *z*: *lo*."],
+        ["Marco è ___ vecchio zio di Anna.", "il", "Marco es el viejo tío de Anna.", "Ahora al lado está *vecchio*, no *zio*: *il*."],
+        ["Luca è ___ amico di Anna.", "l'", "Luca es el amigo de Anna.", "*Amico* empieza con vocal: *l'*."],
+        ["Luca è ___ nuovo amico di Anna.", "il", "Luca es el nuevo amigo de Anna.", "Al lado está *nuovo*: *il*. El que manda es el vecino, no la cosa."],
+        ["Dove sono ___ studenti?", "gli", "¿Dónde están los estudiantes?", "*Studenti*: *s* y otra consonante; en plural, *gli*."],
+        ["Dove sono ___ nuovi studenti?", "i", "¿Dónde están los nuevos estudiantes?", "Al lado está *nuovi*: *i*."],
+        ["Dove sono ___ altri studenti?", "gli", "¿Dónde están los otros estudiantes?", "*Altri* empieza con vocal: *gli*."]] },
+      { id: "it-uno", week: 3, b: 6, t: "Un amigo, una amiga", q: "¿Qué «un» o «una» va acá?", es: "un, uno, una, un'", ops: ["un", "uno", "una", "un'"],
+        dice: { "un": "*Un* es para una masculina, también si empieza con vocal.", "uno": "*Uno* va delante de *z*, o de *s* y otra consonante.", "una": "*Una* es para una femenina que empieza con consonante.", "un'": "*Un'*, con apóstrofo, es solo de femeninas que empiezan con vocal." }, pasos: [
+        ["Marco è ___ amico.", "un", "Marco es un amigo.", "Masculina: *un*, sin apóstrofo aunque siga una vocal."],
+        ["Anna è ___ amica.", "un'", "Anna es una amiga.", "Femenina y con vocal: *una* pierde la *a*."],
+        ["Anna è ___ vecchia amica.", "una", "Anna es una vieja amiga.", "Al lado está *vecchia*: *una*, entera."],
+        ["Luca è ___ studente.", "uno", "Luca es un estudiante.", "*S* y otra consonante: *uno*."],
+        ["Luca è ___ bravo studente.", "un", "Luca es un buen estudiante.", "Al lado está *bravo*: *un*."],
+        ["È ___ idea nuova.", "un'", "Es una idea nueva.", "*Idea* es femenina y empieza con vocal."]] },
+      { id: "it-ho-sono", week: 11, b: 1, t: "Ho, sono, è", q: "¿Con cuál se arma el pasado acá?", es: "el mismo pasado, con avere o con essere", ops: ["ho", "sono", "ha", "è"],
+        dice: { "ho": "*Ho* es «yo», con los verbos de *avere*.", "sono": "*Sono* es «yo», con los de ir, venir y quedarse.", "ha": "*Ha* es «él» o «ella», con los verbos de *avere*.", "è": "*È* es «él» o «ella», con los de ir, venir y quedarse." }, pasos: [
+        ["Ieri io ___ mangiato la pizza.", "ho", "Ayer comí pizza.", "Comer va con *avere*."],
+        ["Ieri io ___ andato al mare.", "sono", "Ayer fui al mar.", "Terminaste en otro lugar: *essere*."],
+        ["Anna ___ partita stamattina.", "è", "Anna se fue esta mañana.", "Se fue: *essere*. Y *partita* la copia a ella."],
+        ["Anna ___ dormito bene.", "ha", "Anna durmió bien.", "Dormir va con *avere*, y *dormito* no copia a nadie."],
+        ["Io ___ rimasta a casa.", "sono", "Me quedé en casa.", "Quedarse también va con *essere*."],
+        ["Marco ___ nuotato un'ora.", "ha", "Marco nadó una hora.", "Se movió, pero nadie dice adónde llegó: *avere*."],
+        ["Il film ___ cominciato.", "è", "La película empezó.", "Empezó sola, nadie la empezó: *essere*."]] },
+      { id: "it-piace", week: 14, b: 0, t: "Me gusta el mar, me gustan los gatos", q: "¿Quién manda en el verbo?", es: "piace o piacciono, y quién le gusta a quién", ops: ["piace", "piacciono", "piaci"],
+        dice: { "piace": "*Piace* es para una cosa, una persona o un verbo.", "piacciono": "*Piacciono* es para varias cosas.", "piaci": "*Piaci* es «vos gustás»." }, pasos: [
+        ["Mi ___ il mare.", "piace", "Me gusta el mar.", "Una sola cosa: *piace*."],
+        ["Mi ___ i gatti.", "piacciono", "Me gustan los gatos.", "Son varios, y mandan ellos: *piacciono*."],
+        ["Mi ___ leggere e scrivere.", "piace", "Me gusta leer y escribir.", "Con verbos, siempre *piace*, aunque sean dos."],
+        ["Tu mi ___ molto.", "piaci", "Me gustás mucho.", "Manda *tu*: *piaci*."],
+        ["A Marco ___ le canzoni italiane.", "piacciono", "A Marco le gustan las canciones italianas.", "Mandan *le canzoni*, no Marco."],
+        ["A noi ___ questo film.", "piace", "A nosotros nos gusta esta película.", "Manda *questo film*, uno solo, aunque seamos varios nosotros."]] },
+      { id: "it-manca", week: 14, b: 3, t: "Te extraño: el que falta manda", q: "¿Quién le falta a quién?", es: "manco, manchi, manca, mancano", ops: ["manco", "manchi", "manca", "mancano"],
+        dice: { "manco": "*Manco* es «yo falto»: a mí me extrañan.", "manchi": "*Manchi* es «vos faltás»: te extrañan a vos.", "manca": "*Manca* es «falta» una persona o una cosa.", "mancano": "*Mancano* es «faltan» varios." }, pasos: [
+        ["Torna presto, mi ___!", "manchi", "¡Volvé pronto, te extraño!", "«Me faltás»: el que falta sos vos."],
+        ["Ti ___ un po'?", "manco", "¿Me extrañás un poco?", "«¿Te falto?»: el que falta soy yo."],
+        ["Mi ___ mia sorella.", "manca", "Extraño a mi hermana.", "Falta ella: *manca*."],
+        ["Mi ___ i miei amici.", "mancano", "Extraño a mis amigos.", "Faltan ellos: *mancano*."],
+        ["Ci ___ Buenos Aires.", "manca", "Extrañamos Buenos Aires.", "Falta una ciudad: *manca*, aunque la extrañemos varios."],
+        ["Ti ___ due euro?", "mancano", "¿Te faltan dos euros?", "Son dos: *mancano*. Acá sí es «faltar»."]] }
     ],
     crece: [
       { id: "it-dipane", week: 21, b: 0, t: "El pan, un poco, nada, un kilo", de: "Compro il pane.", es: "il, del, nada, ne", pasos: [

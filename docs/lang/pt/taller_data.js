@@ -75,6 +75,33 @@
       [20, 4, "Você não vai?", "Que no vas, en dos palabras.", "Não vou. ~ Não, não vou. ~ Vou não. ~ Eu não vou.", "No.", "Para el «no», *não* y el verbo: *não vou*."],
       [27, 2, "Se der, você vem?", "Que sí, en una palabra.", "Venho. ~ Venho, sim. ~ Eu venho.", "Sí.", "*Vem* pasa a *venho*."]
     ],
+    pieza: [
+      { id: "pt-ficar", week: 22, b: 6, t: "Ponerse, volverse, estar", q: "¿Cuál va acá?", es: "ficou, virou, está, passou a", ops: ["ficou", "virou", "está", "passou a"],
+        dice: { "ficou": "*Ficou* es «se puso» o «se quedó»: cambió cómo está.", "virou": "*Virou* es «se hizo»: pasó a ser otra cosa.", "está": "*Está* dice cómo está ahora, sin decir que cambió.", "passou a": "*Passou a* empieza una costumbre, y detrás va un verbo." }, pasos: [
+        ["Quando viu a conta, ele ___ vermelho.", "ficou", "Cuando vio la cuenta, se puso colorado.", "Cambió cómo estaba: *ficou*."],
+        ["Ela estudou muito e ___ médica.", "virou", "Estudió mucho y se hizo médica.", "Pasó a ser otra cosa: *virou*."],
+        ["Agora a loja ___ fechada, volte amanhã.", "está", "Ahora el negocio está cerrado, vuelva mañana.", "Cómo está ahora, y nada más: *está*."],
+        ["Depois da viagem, ele ___ comer menos carne.", "passou a", "Después del viaje, empezó a comer menos carne.", "Una costumbre nueva, con un verbo detrás."],
+        ["Choveu, e todo mundo ___ em casa.", "ficou", "Llovió, y todo el mundo se quedó en casa.", "«Quedarse» también es *ficar*, y sin «se»."],
+        ["Com a chuva, a rua ___ um rio.", "virou", "Con la lluvia, la calle se volvió un río.", "La calle pasó a ser otra cosa: *virou*."]] },
+      { id: "pt-quedar", week: 31, b: 7, t: "Los «quedar» del portugués", q: "«Quedar»: ¿cuál va acá?", es: "fica, sobrou, combinamos, ficou", ops: ["fica", "ficou", "sobrou", "combinamos"],
+        dice: { "fica": "*Fica* es «queda»: dónde está, o cómo te queda algo.", "ficou": "*Ficou* es «se quedó».", "sobrou": "*Sobrou* es «quedó» de resto.", "combinamos": "*Combinamos* es «quedamos» con alguien." }, pasos: [
+        ["Onde ___ o museu?", "fica", "¿Dónde queda el museo?", "Dónde está algo: *fica*."],
+        ["Não ___ nada do bolo.", "sobrou", "No quedó nada de la torta.", "Lo que resta: *sobrou*."],
+        ["Eu e a Bia ___ às oito.", "combinamos", "Con Bia quedamos a las ocho.", "Ponerse de acuerdo: *combinar*."],
+        ["Azul ___ bem em você.", "fica", "El azul te queda bien.", "Cómo te queda algo: *fica bem em*."],
+        ["Ontem ela ___ em casa.", "ficou", "Ayer se quedó en casa.", "Quedarse, ayer: *ficou*, sin «se»."],
+        ["Fiz muita comida e ___ arroz.", "sobrou", "Hice mucha comida y quedó arroz.", "Es lo que resta: *sobrou*."]] },
+      { id: "pt-tudo", week: 20, b: 0, t: "Todo solo, todo con algo", q: "«Todo»: ¿cuál va acá?", es: "tudo, todo, toda, todos", ops: ["tudo", "todo", "toda", "todos"],
+        dice: { "tudo": "*Tudo* va solo, sin ninguna cosa al lado.", "todo": "*Todo* acompaña a una cosa masculina.", "toda": "*Toda* acompaña a una femenina.", "todos": "*Todos* acompaña a varios." }, pasos: [
+        ["Comi ___!", "tudo", "¡Me comí todo!", "Va solo, sin decir qué cosa: *tudo*."],
+        ["Comi ___ o bolo.", "todo", "Me comí toda la torta.", "Acompaña a *o bolo*, masculina: *todo*."],
+        ["Trabalho ___ dia.", "todo", "Trabajo todos los días.", "*Todo dia*, en singular, es «todos los días»."],
+        ["Conheço ___ a cidade.", "toda", "Conozco toda la ciudad.", "Acompaña a *a cidade*: *toda*."],
+        ["___ os meus amigos vieram.", "todos", "Todos mis amigos vinieron.", "Acompaña a varios: *todos*."],
+        ["Está ___ bem com você?", "tudo", "¿Está todo bien con vos?", "«Todo», sin ninguna cosa al lado: *tudo*."],
+        ["A família ___ veio à festa.", "toda", "Toda la familia vino a la fiesta.", "Detrás de *família*, y la copia: *toda*."]] }
+    ],
     crece: [
       { id: "pt-vou", week: 8, b: 2, t: "Voy a viajar", de: "Eu viajo amanhã.", es: "vou, sin «a»", pasos: [
         ["Decilo con «vou».", "Eu vou viajar amanhã. ~ Vou viajar amanhã.", "Voy a viajar mañana.", "*Vou viajar*, sin nuestra «a»."],

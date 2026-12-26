@@ -130,7 +130,32 @@
         ["Ich trinke gern ___ Wein.", "guten", "Me gusta tomar buen vino.", "Sería *den Wein*: sin artículo, la *-n* la lleva el adjetivo."],
         ["Ich koche mit ___ Wein.", "gutem", "Cocino con buen vino.", "Sería *mit dem Wein*: la *-m* pasa al adjetivo."],
         ["Ich koche mit dem ___ Wein.", "guten", "Cocino con el vino bueno.", "Ahora *dem* está: el adjetivo ya no necesita la *-m*."],
-        ["Wir suchen ___ Weine.", "gute", "Buscamos buenos vinos.", "Son varios y sin artículo: la *-e* de *die*."]] }
+        ["Wir suchen ___ Weine.", "gute", "Buscamos buenos vinos.", "Son varios y sin artículo: la *-e* de *die*."]] },
+      { id: "de-kino", week: 14, b: 0, t: "En el cine, al cine", q: "¿Ya está ahí, o va hacia ahí?", es: "im, ins, auf dem, auf den", ops: ["im", "ins", "auf dem", "auf den"],
+        dice: { "im": "*Im* es «en el»: ya está adentro.", "ins": "*Ins* es «al»: va hacia adentro.", "auf dem": "*Auf dem* es «sobre el»: ya está arriba.", "auf den": "*Auf den* es «sobre el», mientras va hacia ahí." }, pasos: [
+        ["Ich bin ___ Kino.", "im", "Estoy en el cine.", "Ya estás ahí, no vas hacia ahí: *im*."],
+        ["Ich gehe ___ Kino.", "ins", "Voy al cine.", "Vas hacia ahí: *ins*."],
+        ["Das Buch liegt ___ Tisch.", "auf dem", "El libro está sobre la mesa.", "Ya está ahí, quieto: *auf dem*."],
+        ["Ich lege das Buch ___ Tisch.", "auf den", "Pongo el libro sobre la mesa.", "El libro va hacia la mesa: *auf den*."],
+        ["Die Kinder spielen ___ Garten.", "im", "Los chicos juegan en el jardín.", "Se mueven, pero no salen de ahí: *im*."],
+        ["Heute gehen wir ___ Theater.", "ins", "Hoy vamos al teatro.", "Vamos hacia ahí: *ins*."],
+        ["Die Katze springt ___ Tisch.", "auf den", "El gato salta a la mesa.", "Termina en otro lugar: *auf den*."]] },
+      { id: "de-steht", week: 14, b: 4, t: "Parado o acostado, está o lo ponés", q: "¿Cómo está, o cómo la ponés?", es: "steht, liegt, stelle, lege", ops: ["steht", "liegt", "stelle", "lege"],
+        dice: { "steht": "*Steht*: ya está, y parada.", "liegt": "*Liegt*: ya está, y acostada.", "stelle": "*Stelle*: la pongo, y queda parada.", "lege": "*Lege*: la pongo, y queda acostada." }, pasos: [
+        ["Die Flasche ___ auf dem Tisch.", "steht", "La botella está en la mesa (parada).", "Ya está, y parada: *steht*."],
+        ["Ich ___ die Flasche auf den Tisch.", "stelle", "Pongo la botella en la mesa (parada).", "La ponés vos, y queda parada."],
+        ["Das Handy ___ auf dem Tisch.", "liegt", "El celular está en la mesa.", "Un celular queda acostado: *liegt*."],
+        ["Ich ___ das Handy auf den Tisch.", "lege", "Pongo el celular en la mesa.", "Lo ponés vos, y queda acostado."],
+        ["Das Auto ___ vor dem Haus.", "steht", "El auto está delante de la casa.", "Un auto está sobre sus ruedas: parado."],
+        ["Der Teppich ___ im Flur.", "liegt", "La alfombra está en el pasillo.", "Una alfombra está acostada."]] },
+      { id: "de-darauf", week: 22, b: 5, t: "Lo espero: ¿una cosa o una persona?", q: "¿Es una cosa o una persona? ¿Preguntás o contestás?", es: "worauf, auf wen, darauf, auf ihn", ops: ["worauf", "auf wen", "darauf", "auf ihn"],
+        dice: { "worauf": "*Worauf* pregunta por una cosa.", "auf wen": "*Auf wen* pregunta por una persona.", "darauf": "*Darauf* es «eso»: una cosa.", "auf ihn": "*Auf ihn* es «a él»: una persona." }, pasos: [
+        ["Das Paket kommt nicht. Ich warte schon lange ___.", "darauf", "El paquete no llega. Lo espero hace mucho.", "Un paquete es una cosa: *darauf*."],
+        ["Paul kommt nicht. Ich warte schon lange ___.", "auf ihn", "Paul no viene. Lo espero hace mucho.", "Paul es una persona: *auf ihn*."],
+        ["Ich weiß nicht, ___ du wartest: auf den Bus oder auf die Bahn?", "worauf", "No sé qué esperás: ¿el colectivo o el tren?", "Preguntás por una cosa: *worauf*."],
+        ["Ich weiß nicht, ___ du wartest: auf Paul oder auf Anna?", "auf wen", "No sé a quién esperás: ¿a Paul o a Anna?", "Preguntás por una persona: *auf wen*."],
+        ["Bald ist Urlaub! Ich freue mich ___.", "darauf", "¡Pronto son las vacaciones! Las espero con ganas.", "*Sich freuen auf*, y es una cosa: *darauf*."],
+        ["Mein Bruder kommt morgen. Ich freue mich ___.", "auf ihn", "Mi hermano viene mañana. Tengo ganas de verlo.", "Es una persona: *auf ihn*."]] }
     ],
     crece: [
       { id: "de-guter", week: 19, b: 3, t: "Un buen trabajo", de: "Der Job ist gut.", es: "el mismo adjetivo, cuatro finales", pasos: [

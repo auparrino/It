@@ -105,7 +105,24 @@
         ["Εσείς ___ πολύ ωραία.", "γράφετε", "Ustedes escriben muy lindo.", "Lo hacen ustedes: *-τε*, con *ε*."],
         ["Πώς ___ αυτές οι λέξεις;", "γράφονται", "¿Cómo se escriben estas palabras?", "Son varias palabras: *γράφονται*."],
         ["Η λέξη «φίλοι» ___ με «οι».", "γράφεται", "La palabra «φίλοι» se escribe con «οι».", "Una sola palabra, y se escribe: *γράφεται*."],
-        ["Παιδιά, τι ___;", "γράφετε", "Chicos, ¿qué escriben?", "Les hablás a ellos: *γράφετε*."]] }
+        ["Παιδιά, τι ___;", "γράφετε", "Chicos, ¿qué escriben?", "Les hablás a ellos: *γράφετε*."]] },
+      { id: "el-nikos", week: 15, b: 1, t: "Las caras de Nikos", q: "¿Cómo va el nombre acá?", es: "Νίκος, Νίκο, Νίκου", ops: ["Νίκος", "Νίκο", "Νίκου"],
+        dice: { "Νίκος": "*Νίκος*, con *-ς*, es cuando él hace algo o es algo.", "Νίκο": "*Νίκο*, sin la *-ς*, es cuando algo le pasa a él, o cuando lo llamás.", "Νίκου": "*Νίκου* es «de Nikos»." }, pasos: [
+        ["Ο ___ είναι στη δουλειά.", "Νίκος", "Nikos está en el trabajo.", "Habla de lo que hace él: con *-ς*."],
+        ["Ξέρω τον ___.", "Νίκο", "Conozco a Nikos.", "*Τον*, y la palabra pierde la *-ς*."],
+        ["Το σπίτι του ___ είναι μεγάλο.", "Νίκου", "La casa de Nikos es grande.", "«De Nikos»: *του*, y *-ου*."],
+        ["Καλημέρα, ___!", "Νίκο", "¡Buen día, Nikos!", "Lo llamás: sin artículo y sin la *-ς*."],
+        ["Πάω σινεμά με τον ___.", "Νίκο", "Voy al cine con Nikos.", "Detrás de *με*, igual que con *ξέρω*: sin *-ς*."],
+        ["Με λένε Άννα, και αυτός είναι ο ___.", "Νίκος", "Me llamo Anna, y él es Nikos.", "Con *είναι*, el nombre va con *-ς*."],
+        ["Η αδελφή του ___ μένει εδώ.", "Νίκου", "La hermana de Nikos vive acá.", "«De Nikos»: *του Νίκου*."]] },
+      { id: "el-grafo", week: 22, b: 0, t: "Una vez o seguido, ayer o mañana", q: "¿Una vez o seguido? ¿Ya pasó o viene?", es: "έγραψα, έγραφα, θα γράψω, θα γράφω", ops: ["έγραψα", "έγραφα", "θα γράψω", "θα γράφω"],
+        dice: { "έγραψα": "*Έγραψα*: una vez, y ya pasó.", "έγραφα": "*Έγραφα*: seguido, y ya pasó.", "θα γράψω": "*Θα γράψω*: una vez, y todavía no.", "θα γράφω": "*Θα γράφω*: seguido, de acá en más." }, pasos: [
+        ["Χθες ___ στη Μαρία.", "έγραψα", "Ayer le escribí a María.", "Ayer, una vez: *έγραψα*."],
+        ["Όταν ήμουν μικρός, ___ στη Μαρία κάθε μέρα.", "έγραφα", "Cuando era chico, le escribía a María todos los días.", "Antes, y todos los días: *έγραφα*."],
+        ["Αύριο το πρωί ___ στη Μαρία.", "θα γράψω", "Mañana a la mañana le voy a escribir a María.", "Mañana, una vez: *θα γράψω*."],
+        ["Από αύριο ___ στη Μαρία κάθε μέρα.", "θα γράφω", "Desde mañana le voy a escribir a María todos los días.", "Va a ser costumbre: *θα γράφω*."],
+        ["Το 2010 ___ ένα βιβλίο.", "έγραψα", "En 2010 escribí un libro.", "Llevó mucho, pero se cuenta como una sola cosa, terminada."],
+        ["___ ένα μήνυμα όταν χτύπησε το τηλέφωνο.", "έγραφα", "Estaba escribiendo un mensaje cuando sonó el teléfono.", "Era lo que estaba pasando de fondo: *έγραφα*."]] }
     ],
     crece: [
       { id: "el-na", week: 11, b: 0, t: "Quiero comprar, tengo que comprar", de: "Αγοράζω ψωμί.", es: "να, y la otra forma del verbo", pasos: [

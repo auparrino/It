@@ -58,7 +58,8 @@ WEEK = {
             {
                 "h": "Los masculinos: -ου, o sin la ς",
                 "r": "Los que terminan en *-ος* pasan a *-ου*: *ο φίλος*, *του φίλ**ου***. Los demás solo pierden la *ς*: *ο πατέρας*, *του πατέρα*; *ο καφές*, *του καφέ*.",
-                "p": ["Si la palabra es larga, la fuerza se corre un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*."],
+                "p": ["Si la palabra es larga, la fuerza se corre un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*.",
+                      "Cuando llamás a alguien, el nombre va sin artículo y también pierde la *ς*: *Νίκο!*, *Κώστα!*, *Γιάννη!* Con «amigo» y «señor» termina en *-ε*: *φίλε*, *κύριε*."],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["ο φίλος", "του φίλου", "del amigo"],
                     ["ο Νίκος", "του Νίκου", "de Nikos"],

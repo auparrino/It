@@ -35,16 +35,16 @@ De a una por vez.
 | [x] 2 | de | El final del adjetivo: *der gute*, *ein guter*, *mit gutem* | pieza | crece, rondas |
 | [x] 3 | el | Las cinco «i» (y *αι/ε*, *ο/ω*): *φίλοι, φίλη* | cómo se escribe | dictados, rondas |
 | [x] 4 | pt | Contestar con el verbo: *Gosto. Tenho. Fui.* (y en los otros: *doch*, *ce le ho*, *της το έδωσα*) | contestar | diálogos, rondas |
-| [ ] 5 | it | El artículo mira a la palabra de al lado: *lo zio, il vecchio zio* | pieza | rondas |
-| [ ] 6 | de | ¿Dónde o adónde?: *im, ins, auf dem, auf den* | pieza | crece |
-| [ ] 7 | el | Llamar a alguien, y las otras caras del nombre: *Νίκος, Νίκο, Νίκου* | pieza | crece |
-| [ ] 8 | pt | *Ficar*: quedarse, ponerse, estar, quedar bien | pieza | sentido |
-| [ ] 9 | it | *Mi piace, mi manca, mi serve*: quién manda en el verbo | pieza | crece |
+| [x] 5 | it | El artículo mira a la palabra de al lado: *lo zio, il vecchio zio* | pieza | rondas |
+| [x] 6 | de | ¿Dónde o adónde?: *im, ins, auf dem, auf den* | pieza | crece |
+| [x] 7 | el | Llamar a alguien, y las otras caras del nombre: *Νίκος, Νίκο, Νίκου* | pieza | crece |
+| [x] 8 | pt | *Ficar*: quedarse, ponerse, estar, quedar bien | pieza | sentido |
+| [x] 9 | it | *Mi piace, mi manca, mi serve*: quién manda en el verbo | pieza | crece |
 | [ ] 10 | de | Desarmar palabras largas, y el género de la última | cortar | lecturas |
-| [ ] 11 | el | Una vez o seguido, con la escena a la vista | pieza | crece |
-| [ ] 12 | pt | *Todo, tudo, toda, todo o*; pegar *de + ele* | pieza | dictados |
-| [ ] 13 | it | *Essere* o *avere*, y el final que copia | pieza | crece |
-| [ ] 14 | de | *Darauf, worauf, auf ihn*: cosa o persona | pieza | crece |
+| [x] 11 | el | Una vez o seguido, con la escena a la vista | pieza | crece |
+| [x] 12 | pt | *Todo, tudo, toda, todos* | pieza | dictados |
+| [x] 13 | it | *Essere* o *avere*, y el final que copia | pieza | crece |
+| [x] 14 | de | *Darauf, worauf, auf ihn*: cosa o persona | pieza | crece |
 | [ ] 15 | el | Carteles: mayúsculas sin acento | leer | lecturas |
 | [ ] 16 | pt | *Ser, estar, ficar* con lugares y estados | pieza | sentido |
 
