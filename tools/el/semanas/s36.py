@@ -198,6 +198,8 @@ WEEK = {
             {
                 "h": "Diminutivos: -άκι, -ούλα, -ίτσα",
                 "r": "Nuestro «-ito» es *-άκι*, y todo pasa a ser de *το*: *ο σκύλος*, ***το** σκυλ**άκι***; *ο καφές*, ***το** καφεδ**άκι***. Los femeninos también pueden llevar *-ούλα* o *-ίτσα*, y siguen siendo femeninos: *η γατ**ούλα***.",
+  "p": [("Para agrandar está *-άρα*, y siempre es femenina: *η ομάδα*, el equipo; *η "
+     "ομαδ**άρα***, ¡qué equipazo! Se dice con entusiasmo, no en un texto formal.")],
                 "table": {"head": ["Palabra", "Diminutivo", "Plural"], "rows": [
                     ["ο σκύλος", "το σκυλάκι", "τα σκυλάκια"],
                     ["ο καφές", "το καφεδάκι", "τα καφεδάκια"],

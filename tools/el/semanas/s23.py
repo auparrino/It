@@ -61,6 +61,8 @@ WEEK = {
             {
                 "h": "En una palabra: -τερος",
                 "r": "También se puede decir en una sola palabra: *φτηνός*, *φτην**ότερος***, más barato. Es exactamente lo mismo que *πιο φτηνός*, y cambia como cualquier adjetivo.",
+  "p": [("Con *-τατος* se dice «muy», y suena elegante: *ωραιό**τατος***, lindísimo. Al hablar es "
+     "más común *πολύ ωραίος*.")],
                 "table": {"head": ["Adjetivo", "Con πιο", "En una palabra", "Castellano"], "rows": [
                     ["φτηνός", "πιο φτηνός", "φτηνότερος", "más barato"],
                     ["ακριβός", "πιο ακριβός", "ακριβότερος", "más caro"],

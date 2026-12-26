@@ -112,10 +112,12 @@ LESSONS = {
     "answer": "nela",
     "options": ["nela", "nele", "dela"],
     "why": "*Pensar* va con *em*, y *em + ela* se funde: *nela*; *nele* sería «en él»."}],
-  "r": ("Casi todos llevan la misma palabra que en castellano: *penso **em** você*, pienso en "
-   "vos; *sonhei **com** o Rio*, soñé con Río; *depende **de** você*."),
-  "p": [("Tres no coinciden: *votar **em** alguém*, votar **a** alguien; *sentir falta **de***, "
-    "extrañar; y *namorar*, que va sin nada: *ela namora o Rafa*, es novia de Rafa.")],
+  "r": ("Cada verbo pide su palabra, y casi siempre es la misma que en castellano. *Penso **em** "
+    "você* es «pienso en vos», *sonhei **com** o Rio* es «soñé con Río» y *depende **de** "
+    "você* es «depende de vos»."),
+  "p": [("Hay tres que no coinciden. «Votar a alguien» es *votar **em** alguém*. «Extrañar» es "
+     "*sentir falta **de***. Y *namorar*, que es ser novio de alguien, va sin nada: *ela "
+     "namora o Rafa*, es novia de Rafa.")],
   "table": {"head": ["Verbo", "Español", "Ejemplo"],
    "rows": [["pensar em", "pensar en", "Penso no verão."],
     ["acreditar em", "creer en", "Acredito em você."],
@@ -132,7 +134,8 @@ LESSONS = {
    ["Tudo *depende do* tempo.", "Todo depende del clima."],
    ["*Sonhei com* você.", "Soñé con vos."],
    ["O Lucas *namora* a Sofía.", "Lucas es novio de Sofía."]],
-  "warn": "*Em* se junta también con «él» y «ella»: *penso **nele***, *penso **nela***.",
+  "warn": ("*Em* se junta también con *ele* y con *ela*. «Pienso en él» es *penso **nele*** y "
+    "«pienso en ella» es *penso **nela***."),
   "more": [("En el deporte se gana *de* alguien y se pierde *para* alguien: *meu time ganhou do "
     "Flamengo*, *perdeu para o Vasco*.")]},
 
@@ -142,10 +145,13 @@ LESSONS = {
     "answer": "acha",
     "options": ["acha", "crê", "parece"],
     "why": "Para pedir una opinión se usa *achar*, con la persona de sujeto: *o que você acha?*"}],
-  "r": ("*Achar* es «creer», para opinar, y también «encontrar»: *acho que vai chover*, creo que "
-   "va a llover; *achei a chave*, encontré la llave."),
-  "p": [("Para pedir una opinión, *o que você acha?*, ¿qué te parece? Y para decir que algo te "
-    "pareció, *achei o filme ótimo*.")],
+  "r": ("*Achar* se usa para dos cosas. Una es dar una opinión, como «creer»: *acho que vai "
+    "chover*, creo que va a llover. La otra es «encontrar»: *achei a chave*, encontré la "
+    "llave."),
+  "tip": "Fijate qué viene después. Si viene *que*, es «creer». Si viene una cosa y nada más, es «encontrar».",
+  "p": [("Para pedir una opinión se dice *o que você acha?*, ¿qué te parece? Para contar qué te "
+     "pareció algo se dice, por ejemplo, *achei o filme ótimo*, la película me pareció "
+     "buenísima.")],
   "ex": [["*Acho que* vai chover.", "Creo que va a llover."],
    ["O que você *acha*?", "¿Qué te parece? / ¿Qué opinás?"],
    ["*Acho que* não.", "Creo que no."],
@@ -415,13 +421,15 @@ LESSONS = {
     "answer": "Conheço",
     "options": ["Conheço", "Conheço ele", "Conheço-lhe"],
     "why": "Al hablar alcanza con repetir el verbo: *conheço*; y *ele* sería un hombre."}],
-  "r": ("Al hablar, «lo vi» es *vi **ele***, y «la conozco», *conheço **ela***. Y si ya se sabe "
-   "de qué hablás, no se dice nada: *comprou o pão? **Comprei***."),
+  "r": ("Al hablar, «lo vi» es *vi **ele***, como si dijeras «vi él», y «la conozco» es *conheço "
+    "**ela***. Si ya se sabe de qué hablás, alcanza con el verbo: *comprou o pão? "
+    "**Comprei***, sí, lo compré."),
   "ex": [["Eu vi *ele* ontem. (habla)", "Lo vi ayer."],
    ["Eu *o* vi ontem. (escrito)", "Lo vi ayer."],
    ["— Você comprou o pão? — *Comprei*.", "—¿Compraste el pan? —Sí, lo compré."],
    ["Leva *ela* pra casa. (habla)", "Llevala a casa."]],
-  "warn": "En un texto o en un examen, *eu o vi*. Entre amigos, *vi ele*. Lo raro es cruzarlas.",
+  "warn": ("En un texto o en un examen se escribe *eu o vi*. Entre amigos se dice *vi ele*. Lo que "
+    "suena raro es usar una en el lugar de la otra."),
   "more": [("Hay algo todavía más brasileño: —*Viu o jogo?* —*Vi.* Contestar con "
     "el verbo solo, sin «lo», es la respuesta más natural. «Lo vi» dicho como *o vi* en una "
     "charla entre amigos suena rígido.")]},
@@ -680,9 +688,11 @@ LESSONS = {
   "tip": "«Me encantaría» se dice mucho *eu **ia adorar***, con *ia* y el verbo."},
 
  {"h": "Você deveria, no seu lugar eu…",
-  "r": ("Para aconsejar, *você **deveria** conhecer a Lapa*, deberías conocer Lapa. Para ponerte "
-   "en el lugar del otro, ***no seu lugar**, eu pediria a moqueca*. Para proponer, ***que "
-   "tal** ir à praia?*"),
+  "r": ("Para aconsejar se dice *você **deveria***: *você deveria conhecer a Lapa*, deberías "
+    "conocer Lapa. Para ponerte en el lugar del otro se dice ***no seu lugar***: *no seu "
+    "lugar, eu pediria a moqueca*, en tu lugar, yo pediría la moqueca."),
+  "p": [("Para proponer algo, empezá con ***que tal***. El verbo que sigue queda como en el "
+     "diccionario: *que tal ir à praia?*, ¿qué tal si vamos a la playa?")],
   "ex": [["Você *deveria* conhecer a Lapa.", "Deberías conocer Lapa."],
    ["*Seria bom* ir de metrô.", "Estaría bueno ir en subte."],
    ["No seu lugar, eu *pediria* a moqueca.", "En tu lugar, pediría la moqueca."],
@@ -1565,9 +1575,12 @@ LESSONS = {
 
  {"h": "Palavras que não estão no dicionário (5): será que, vai que, sei lá, tomara",
   "q": [{"prompt": "¿Cómo se dice «ojalá salga todo bien»?", "answer": "Tomara que dê tudo certo!", "options": ["Tomara que dê tudo certo!", "Tomara que dá tudo certo!", "Vai que dê tudo certo!"], "why": "*Tomara que* es «ojalá» y pide subjuntivo, *dê*; *vai que* es «mirá si…»."}],
-  "r": "Para dudar y desear: *será que…?* (me pregunto si…), *vai que…* (por si…), *sei lá* (qué sé yo), *tomara que* + subjuntivo (ojalá).",
+  "r": ("*Será que…?* es «me pregunto si…», para dudar en voz alta. *Vai que…* es «por si…», "
+    "para algo que podría pasar. *Sei lá* es «qué sé yo». *Tomara que…* es «ojalá»."),
   "ex": [["*Será que* vai chover?", "¿Irá a llover?"], ["Leva o guarda-chuva, *vai que* chove.", "Llevá el paraguas, por si llueve."], ["— Onde ele está? — *Sei lá!*", "—¿Dónde está? —¡Qué sé yo!"], ["*Tomara que* dê tudo certo!", "¡Ojalá salga todo bien!"]],
-  "warn": "*vai que* va en el habla con presente de indicativo (*vai que chove*); *tomara que*, siempre con subjuntivo (*tomara que chova*)."},
+  "warn": ("Después de *vai que* el verbo queda como siempre: *vai que chove*, por si llueve. "
+    "Después de *tomara que* el verbo cambia, igual que con «ojalá»: *tomara que chova*, "
+    "ojalá llueva.")},
 
  {"h": "Interromper e pedir um favor grande",
   "q": [{"prompt": "Necesitás que una vecina te cuide el gato un mes. Elegí el pedido más adecuado.",
@@ -1765,13 +1778,15 @@ LESSONS = {
     "answer": "conosco",
     "options": ["conosco", "com nós", "consigo"],
     "why": "*Com + nós* tiene forma propia, *conosco*, como *comigo*."}],
-  "r": ("Al hablar, *me dá*, *vi ele*. Al escribir, *eu o vi*, *comprá-la*. «De él» es *dele*, "
-   "detrás de la cosa, y «conmigo», *comigo*."),
+  "r": ("Una cosa es hablar y otra es escribir. Al hablar se dice *me dá*, dame, y *vi ele*, lo "
+    "vi. Al escribir, «lo vi» es *eu o vi* y «comprarla» es *comprá-la*."),
+  "p": [("«El auto de él» es *o carro **dele***: la palabra *dele* va detrás de la cosa. "
+     "«Conmigo» es *comigo* y «con nosotros» es *conosco*, siempre en una sola palabra.")],
   "ex": [["O carro *dele* é azul.", "El auto de él es azul."],
    ["Eu *o* vi ontem. / Eu vi *ele* ontem. (habla)", "Lo vi ayer."],
    ["Vou *comprá-la* amanhã.", "La voy a comprar mañana. (escrito)"],
    ["Isso é *para mim*?", "¿Esto es para mí?"]],
-  "warn": "*Seu* es «tu». Para «su» de ella, *a casa **dela***."},
+  "warn": "*Seu* parece «su», pero casi siempre quiere decir «tu». Para decir «la casa de ella» va *a casa **dela***."},
 
  {"h": "Farei, faria, gostaria, queria",
   "q": [{"prompt": "«Diría que sí.»",
@@ -1812,15 +1827,17 @@ LESSONS = {
    ["Não *faça* barulho!", "¡No haga ruido!"]]},
 
  {"h": "Gosto do samba, maior, tudo, de que",
-  "r": ("Cuatro cosas para revisar: *gosto **de***, siempre con su *de*; *maior*, y no «más "
-   "grande»; *tudo*, si va solo; y *o bar **de que** te falei*, con la palabra del verbo "
-   "adelante."),
+  "r": ("Son cuatro cosas para revisar. *Gostar* lleva siempre *de*: *gosto **de** samba*. «Más "
+    "grande» se dice *maior*. «Todo», cuando va solo, es *tudo*: *comi tudo*, me comí todo."),
+  "p": [("La cuarta es la palabra que pide el verbo. «Hablar de un bar» es *falar **de** um bar*. "
+     "Por eso «el bar del que te hablé» es *o bar **de que** te falei*, con ese *de* adelante.")],
   "ex": [["Gosto *do* samba e *da* bossa nova.", "Me gustan el samba y la bossa nova."],
    ["O Rio é *maior* do que Niterói.", "Río es más grande que Niterói."],
    ["O bar *de que* te falei fica na Lapa.", "El bar del que te hablé queda en Lapa."],
    ["Comi *tudo*.", "Me comí todo."]],
-  "warn": ("Los errores que más se repiten: «me gosta», «mais grande», «todo» por *tudo* y «lo que» "
-   "por *o que*.")},
+  "warn": ("Estos son los errores que más se repiten. En lugar de «me gosta» va *eu gosto de*. En "
+    "lugar de «mais grande» va *maior*. En lugar de «todo» solo va *tudo*. Y «lo que» es *o "
+    "que*.")},
 
  {"h": "Lavável, taxista, padeiro, facilmente",
   "q": [{"prompt": "«Confiable»",

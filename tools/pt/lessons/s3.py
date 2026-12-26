@@ -49,10 +49,12 @@ LESSONS = {
    ["Quando eles *abrirem* a loja, eu compro.", "Cuando abran el local, compro."]]},
 
  {"h": "Tiver, fizer, puder, quiser",
-  "r": ("Los irregulares salen del pasado. Tomá la forma de *eles* y sacale *-am*: *tiveram* da "
-   "***tiver***; *fizeram*, ***fizer***; *puderam*, ***puder***."),
-  "p": [("Los que más vas a usar son *tiver*, *puder*, *quiser*, *for* y *estiver*. Aprendelos con"
-    " *se* o *quando* adelante.")],
+  "r": ("Los irregulares salen del pasado. Tomá la forma de *eles* y sacale *-am*. De *tiveram*, "
+    "tuvieron, queda ***tiver***. De *fizeram*, hicieron, queda ***fizer***. De *puderam*, "
+    "pudieron, queda ***puder***."),
+  "p": [("Los que más vas a usar son *tiver*, *puder*, *quiser*, *for* y *estiver*. Aprendelos "
+     "con *se* o con *quando* adelante: *quando eu tiver tempo* es «cuando tenga tiempo» y "
+     "*se você quiser*, «si querés».")],
   "table": {"head": ["Infinitivo", "Perfeito (eles)", "Futuro do subj.", "Ejemplo"],
    "rows": [["ser (ser) / ir (ir)", "foram", "for", "quando eu for rico (cuando sea rico)"],
     ["ter (tener)", "tiveram", "tiver", "quando eu tiver tempo (cuando tenga)"],
@@ -587,15 +589,19 @@ LESSONS = {
     "answer": "morava",
     "options": ["morava", "morei", "tenho morado"],
     "why": "Vivir en Córdoba es el fondo, *morava*, en imperfeito; conocer a Bia es el hecho."}],
-  "r": ("Para contar bien una historia usás tres. Lo que pasa, *a luz **acabou***. El fondo, *eu "
-   "**morava** em Córdoba*. Lo que ya había pasado antes, *eu **tinha esquecido** a chave*."),
+  "r": ("Para contar bien una historia se usan tres pasados. Uno es para lo que pasa y hace "
+    "avanzar el cuento: *a luz **acabou***, se cortó la luz. Otro es para el fondo, para "
+    "cómo eran las cosas: *eu **morava** em Córdoba*, yo vivía en Córdoba."),
+  "p": [("El tercero es para lo que ya había pasado antes: *eu **tinha esquecido** a chave*, me "
+     "había olvidado la llave."),
+    "Si dudás, decilo en castellano: «se cortó», «vivía» y «me había olvidado» se reparten igual."],
   "ex": [["*Foi em* 2019, quando eu *morava* em Córdoba.", "Fue en 2019, cuando vivía en Córdoba."],
    ["Um dia, a vizinha me *disse* que eu *tinha esquecido* a chave.",
     "Un día, la vecina me dijo que me había olvidado la llave."],
    ["*De repente*, a luz *acabou*.", "De pronto, se cortó la luz."],
    ["*Foi então que* eu *entendi* tudo.", "Fue entonces cuando entendí todo."],
    ["*Hoje percebo que* aquele dia mudou a minha vida.", "Hoy me doy cuenta de que ese día me cambió la vida."]],
-  "tip": "Para cerrar, pasá al presente: *hoje sei que…*, hoy sé que.",
+  "tip": "Para cerrar el relato, pasá al presente: *hoje sei que…*, hoy sé que…",
   "more": [("Para los cambios que avanzan el relato (semana 22): *ficar* + adjetivo es «ponerse, "
     "quedarse» (*fiquei nervoso*, sin *me*; *ficou rico*); *virar* + sustantivo en la charla "
     "y *tornar-se* por escrito: *virou médico*, *tornou-se presidente*.")]},
@@ -693,8 +699,9 @@ LESSONS = {
   "warn": "Nuestro «me preguntó **que si** venía» no pasa al portugués."},
 
  {"h": "Contou, avisou, garantiu, comentou",
-  "r": ("Para no repetir *disse*, elegí uno que cuente cómo lo dijo: *contou*, contó; *avisou*, "
-   "avisó; *garantiu*, aseguró; *prometeu*, prometió."),
+  "r": ("Si decís *disse* en todas las frases, cansa. Elegí un verbo que cuente también cómo lo "
+    "dijo. *Contou* es «contó», *avisou* es «avisó», *garantiu* es «aseguró» y *prometeu*, "
+    "«prometió»."),
   "table": {"head": ["Verbo", "Significa", "Ejemplo"],
    "rows": [["afirmar", "afirmar, declarar", "afirmou que não haveria aumento"],
     ["contar", "contar (una historia, una noticia)", "contou que tinha se mudado"],
@@ -861,10 +868,11 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Me disse, disse-me, dir-me-á",
-  "r": ("Hay tres lugares. Adelante, *ela **me** disse*, que es lo que se habla. Detrás con "
-   "guion, *disse-**me***, de la escritura. En el medio del verbo, *dir-**me**-á*, solo en "
-   "textos muy formales."),
-  "p": ["Los libros las llaman *próclise*, *ênclise* y *mesóclise*, en ese orden."],
+  "r": ("La palabrita *me* puede ir en tres lugares. Adelante del verbo es como se habla: *ela "
+    "**me** disse*, ella me dijo. Detrás y con un guion es de la escritura: *disse-**me***. "
+    "En el medio del verbo aparece solo en textos muy formales: *dir-**me**-á*, me dirá."),
+  "p": [("En los libros de gramática, ponerla adelante se llama *próclise*, ponerla detrás se "
+     "llama *ênclise* y ponerla en el medio, *mesóclise*.")],
   "table": {"head": ["Nombre", "Ejemplo", "Dónde"],
    "rows": [["próclise (antes)", "não me disse", "habla; en lo escrito, tras sujeto, não, que…"],
     ["ênclise (después)", "disse-me", "escritura formal: al empezar, sin sujeto delante"],
@@ -971,16 +979,18 @@ LESSONS = {
     "answer": "Dê-me um café.",
     "options": ["Dê-me um café.", "Me dê um café.", "Dê-lhe um café."],
     "why": "Lo formal pide *dê* y no abre la frase con pronombre: *dê-me*; *lhe* sería «a él»."}],
-  "r": ("Tené las dos listas separadas. En una charla, *me dá*, *te amo*, *vi ele*. En un texto "
-   "formal, *dê-me*, *vi-o*. Lo que suena mal es mezclarlas."),
+  "r": ("Conviene tener las dos listas separadas en la cabeza. En una charla se dice *me dá*, "
+    "*te amo* y *vi ele*. En un texto formal se escribe *dê-me* y *vi-o*. Lo que suena mal "
+    "es mezclarlas."),
   "table": {"head": ["Habla", "Escritura formal", "Español"],
    "rows": [["Me dá um café?", "Dê-me um café.", "¿Me das un café?"],
     ["Vi ele ontem.", "Vi-o ontem.", "Lo vi ayer."],
     ["Te amo.", "Amo-te.", "Te amo."],
     ["Vou te contar.", "Vou contar-te.", "Te voy a contar."],
     ["Nunca me disse.", "Nunca me disse.", "Nunca me dijo (nunca atrae)."]]},
-  "tip": ("Si dudás al escribir: pronombre detrás del verbo, salvo que haya *não*, *que*, un "
-   "adverbio o el sujeto delante.")},
+  "tip": ("Si dudás al escribir, poné la palabrita detrás del verbo: *vi-o*. Va adelante cuando "
+    "antes del verbo hay un *não*, un *que*, una palabra como *nunca* o *já*, o la persona "
+    "que hace la acción: *eu o vi*.")},
 
  {"h": "Cheguei a pensar, vive reclamando, ficou de ligar",
   "r": ("*Voltar a* y *chegar a* son como en castellano: ***voltei a** fumar*, ***cheguei a** "
@@ -1035,17 +1045,17 @@ LESSONS = {
     "answer": "Ainda não chegou.",
     "options": ["Ainda não chegou.", "Todavia não chegou.", "Entretanto não chegou."],
     "why": "«Todavía» es *ainda*; *todavia* y *entretanto* son «sin embargo»."}],
-  "r": ("Al hablar, *mas*. Al escribir hay varias para «sin embargo»: *no entanto*, *porém*, "
-   "*contudo*. Significan lo mismo, y alcanza con usar una o dos: *o projeto é bom; **no "
-   "entanto**, custa muito*."),
+  "r": ("Al hablar, «pero» es *mas*. Al escribir hay varias palabras para «sin embargo»: *no "
+    "entanto*, *porém* y *contudo*. Significan lo mismo, así que alcanza con usar una o dos: "
+    "*o projeto é bom; **no entanto**, custa muito*."),
   "ex": [["O Rio é lindo, *mas* é caro.", "Río es hermoso, pero es caro."],
    ["O projeto é bom; *no entanto*, custa muito.", "El proyecto es bueno; sin embargo, cuesta mucho."],
    ["Choveu muito. *Contudo*, não houve enchente.", "Llovió mucho. Sin embargo, no hubo inundación."],
    ["A lei existe; *todavia*, ninguém a cumpre.", "La ley existe; sin embargo, nadie la cumple."],
    ["Para Sérgio Buarque, o brasileiro é cordial; *entretanto*, cordial não quer dizer educado.",
     "Para Sérgio Buarque, el brasileño es «cordial»; sin embargo, cordial no quiere decir cortés."]],
-  "warn": ("*Todavia* es «sin embargo», no «todavía», que es *ainda*. Y *entretanto* también es «sin"
-   " embargo»."),
+  "warn": ("*Todavia* no es «todavía»: es «sin embargo». Nuestro «todavía» se dice *ainda*. "
+    "*Entretanto* también engaña: parece «entre tanto» y es otro «sin embargo»."),
   "more": [("El portugués no tiene «sino»: *não… mas* o *não… e sim*: *não era o ângulo reto que o "
     "atraía, e sim a curva* (no el ángulo recto, sino la curva)."),
    ("*já* al comienzo de una frase también opone, como «en cambio»: *o texto é bom; já o "
@@ -1129,16 +1139,18 @@ LESSONS = {
     "answer": "Além disso",
     "options": ["Além disso", "Demais", "No entanto"],
     "why": "*Além disso* suma otro argumento; *no entanto* se opone, y *demais* es «demasiado»."}],
-  "r": ("Para sostener una idea, ordenala: ***em primeiro lugar***, ***além disso***. Antes de "
-   "contradecir, reconocé algo: ***é verdade que** as obras são caras; **no entanto**, as "
-   "enchentes custam mais*. Y cerrá con *portanto*."),
+  "r": ("Para defender una idea, ordená las razones. ***Em primeiro lugar*** es «en primer "
+    "lugar» y ***além disso*** es «además». Al final cerrá con *portanto*, por lo tanto."),
+  "p": [("Antes de decir lo contrario, reconocé algo: ***é verdade que** as obras são caras; **no "
+     "entanto**, as enchentes custam mais*. Es decir: «es cierto que las obras son caras; sin "
+     "embargo, las inundaciones cuestan más».")],
   "ex": [["*Em primeiro lugar*, a cidade precisa de mais árvores.", "En primer lugar, la ciudad necesita más árboles."],
    ["*Além disso*, as calçadas permeáveis absorvem a chuva.", "Además, las veredas permeables absorben la lluvia."],
    ["*É verdade que* as obras são caras; *no entanto*, as enchentes custam mais.",
     "Es cierto que las obras son caras; sin embargo, las inundaciones cuestan más."],
    ["*Há quem diga que* proibir o plástico não resolve.", "Hay quien dice que prohibir el plástico no resuelve nada."],
    ["*Portanto*, é preciso agir agora.", "Por lo tanto, hay que actuar ya."]],
-  "warn": "*Demais* no es «además», es «demasiado»."},
+  "warn": "*Demais* parece «además», pero quiere decir «demasiado». «Además» es *além disso*."},
 
  {"h": "Tão cansado que dormi",
   "q": [{"prompt": "«Estaba tan cansado que me dormí en el colectivo.»",
@@ -1356,8 +1368,14 @@ LESSONS = {
     "answer": "a",
     "options": ["a", "à", "há"],
     "why": "Delante de un verbo no hay artículo, y sin artículo no hay crase: *a chover*."}],
-  "r": ("No va cuando en castellano decimos «a» sola, sin «la»: ***a** pé*, a pie; *começou **a**"
-   " chover*, empezó a llover; *disse **a** ela*, le dijo a ella."),
+  "r": ("La tilde junta dos *a*: la de «a» y la de «la». Si no puede ir «la», no hay tilde. "
+    "Nadie dice «la llover» ni «la ella». Por eso es *começou **a** chover*, empezó a "
+    "llover, y *disse **a** ela*, le dijo a ella."),
+  "p": [("*Pé* es masculino, «el pie», y tampoco puede llevar «la»: *vou **a** pé*, voy a pie. "
+     "Con *esta* pasa igual, porque nadie dice «la esta»: *refiro-me **a** esta lei*, me "
+     "refiero a esta ley."),
+    ("Mirá también el plural. Si la *a* quedó en singular delante de varias cosas, ahí no hay "
+     "«las», y va sin tilde: *falou **a** pessoas importantes*, habló a personas importantes.")],
   "ex": [["Andei *a* pé.", "Anduve a pie (masculino)."],
    ["Começou *a* chover.", "Empezó a llover (verbo)."],
    ["Disse isso *a* ela.", "Le dije eso a ella (pronombre)."],
@@ -1420,8 +1438,11 @@ LESSONS = {
     "answer": "À medida que",
     "options": ["À medida que", "A medida que", "Ao medida que"],
     "why": "*À medida que* lleva crase, porque *medida* es femenina, y va sin *em*."}],
-  "r": ("También la llevan las que unen: ***à medida que*** a noite cai, a medida que cae la "
-   "noche; ***à procura de***, en busca de; ***à frente de***, al frente de."),
+  "r": ("Hay frases hechas que unen ideas y también llevan la tilde. ***À medida que** a noite "
+    "cai* es «a medida que cae la noche». ***À procura de*** es «en busca de» y ***à frente "
+    "de*** es «al frente de»."),
+  "p": [("Acá el castellano no te avisa, porque no decimos «la». La pista está en la palabra que "
+     "sigue: *medida*, *procura* y *frente* son femeninas en portugués.")],
   "table": {"head": ["Locución", "Significa", "Ejemplo"],
    "rows": [["à medida que", "a medida que", "À medida que a noite cai, a Lapa enche."],
     ["à procura de", "en busca de", "Estou à procura de um apartamento."],
@@ -1432,7 +1453,7 @@ LESSONS = {
    ["Estamos *à procura de* um apartamento no Flamengo.", "Estamos buscando un departamento en Flamengo."],
    ["Ela está *à frente do* projeto desde março.", "Ella está al frente del proyecto desde marzo."],
    ["Ele vive *à custa dos* pais.", "Vive a costa de sus padres."]],
-  "warn": "*À medida **em** que* mezcla dos. Es *à medida que*."},
+  "warn": "*À medida **em** que* es una mezcla de dos frases distintas. La que va es *à medida que*, sin *em*."},
 
  {"h": "Sotaque da semana: Luanda",
   "q": [{"prompt": "En Luanda, «Gosto bué desta música» quiere decir…", "answer": "Me gusta mucho esta música.", "options": ["Me gusta mucho esta música.", "Me gusta poco esta música.", "Me gustaba esta música."], "why": "*Bué* es «mucho» en el habla de Angola."}],
@@ -1618,8 +1639,9 @@ LESSONS = {
    ["Fui no bar, *aí* encontrei o Rafa.", "Fui al bar, y ahí me encontré con Rafa."]]},
 
  {"h": "Reacciones: pois é, sei lá, nossa",
-  "r": ("Para contestar sin decir nada nuevo: *pois é*, y sí; *sei lá*, qué sé yo; *nossa!*, "
-   "¡guau!; *que isso!*, ¡por favor, de nada!"),
+  "r": ("Son respuestas cortas que no dicen nada nuevo: muestran que estás escuchando. *Pois é* "
+    "es «y sí» y *sei lá* es «qué sé yo». *Nossa!* es «¡guau!». *Que isso!* contesta a un "
+    "gracias: «¡por favor, de nada!»."),
   "ex": [["— Tá caro, né? — *Pois é*.", "—Está caro, ¿no? —Y sí."],
    ["*Sei lá*, acho que ele vem.", "Qué sé yo, creo que viene."],
    ["*Nossa*, que vista!", "¡Guau, qué vista!"],
@@ -1667,8 +1689,9 @@ LESSONS = {
   "ex": [["Liga pra mim quando *cê* chegar.", "Llamame cuando llegues."]]},
 
  {"h": "Cuándo usarlo",
-  "r": ("Usalas con amigos, en chats y en redes. En un mail formal o en un examen, la palabra "
-   "entera: *estou*, *para*, *você*. Entenderlas, siempre."),
+  "r": ("Las formas cortas, como *tô* y *pra*, son para hablar con amigos, para los chats y para "
+    "las redes. En un mail formal o en un examen se escribe la palabra entera: *estou*, "
+    "*para*, *você*. Entenderlas te va a hacer falta siempre."),
   "ex": [["*Tô* chegando, *pera aí*!", "¡Estoy llegando, esperá!"],
    ["*Partiu* praia?", "¿Vamos a la playa?"],
    ["Que show *maneiro*!", "¡Qué show copado!"],

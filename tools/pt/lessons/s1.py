@@ -18,11 +18,14 @@ LESSONS = {
     "answer": "Muito prazer!",
     "options": ["Muito prazer!", "Muita prazer!", "Muitos prazer!"],
     "why": "*Muito* sirve para «muy» y para «mucho», y *prazer* es masculino singular: *muito prazer*."}],
-  "r": ("*Oi* es «hola». Casi siempre viene seguido de *tudo bem?*, ¿todo bien?, y se contesta "
-   "con las mismas palabras, *tudo bem*, o con *tudo ótimo*, todo bárbaro."),
-  "p": [("Para decir tu nombre, *eu me chamo Ana* o *meu nome é Ana*. Cuando te presentan a "
-    "alguien, *muito prazer*, mucho gusto."),
-   "Según la hora, *bom dia*, *boa tarde* o *boa noite*. Para irte, *tchau*, que se dice «chau»."],
+  "r": ("«Hola» es *oi*. Casi siempre viene seguido de *tudo bem?*, que es «¿todo bien?». Se "
+    "contesta con las mismas palabras, *tudo bem*, o con *tudo ótimo*, que es «todo bárbaro»."),
+  "p": [("Para decir tu nombre tenés dos maneras. *Eu me chamo Ana* es «me llamo Ana» y *meu nome "
+     "é Ana*, «mi nombre es Ana». Cuando te presentan a alguien se dice *muito prazer*, mucho "
+     "gusto."),
+    ("El otro saludo cambia con la hora. A la mañana se dice *bom dia*, a la tarde, *boa "
+     "tarde*, y a la noche, *boa noite*. Para irte alcanza con *tchau*, que se dice como "
+     "nuestro «chau».")],
   "ex": [["*Oi*, tudo bem? — Tudo, e você?", "Hola, ¿todo bien? — Todo bien, ¿y vos?"],
    ["*Bom dia! Boa tarde! Boa noite!*", "¡Buen día! ¡Buenas tardes! ¡Buenas noches!"],
    ["*Eu me chamo* Martín. *Muito prazer!*", "Me llamo Martín. ¡Mucho gusto!"],
@@ -176,12 +179,13 @@ LESSONS = {
     "answer": "Onde fica o hotel?",
     "options": ["Onde fica o hotel?", "Onde queda o hotel?", "Onde tem o hotel?"],
     "why": "Un lugar fijo se ubica con *ficar*: *onde fica o hotel?*; *queda* en portugués es una caída."}],
-  "r": ("*Ser* y *estar* se reparten casi igual que en castellano: *sou argentina*, soy "
-   "argentina; *estou cansada*, estoy cansada. *Ter* es «tener»: *tenho um irmão*, tengo un "
-   "hermano."),
-  "p": [("Para decir dónde queda un lugar se usa otro verbo, *ficar*: *onde fica o hotel?*, ¿dónde"
-    " queda el hotel? Para una persona, *estar*: *a Bia está em casa*."),
-   "Para decir que no, *não* antes del verbo: *não sou carioca*."],
+  "r": ("«Soy» y «estoy» se reparten casi igual que en castellano: *sou argentina* es «soy "
+    "argentina» y *estou cansada*, «estoy cansada». «Tengo» se dice *tenho*: *tenho um "
+    "irmão*, tengo un hermano. Los tres verbos son *ser*, *estar* y *ter*."),
+  "p": [("Para decir dónde queda un lugar se usa otro verbo, *ficar*: *onde fica o hotel?*, "
+     "¿dónde queda el hotel? Para decir dónde está una persona va *estar*: *a Bia está em "
+     "casa*, Bia está en casa."),
+    "Para decir que no, poné *não* antes del verbo: *não sou carioca*, no soy de Río."],
   "table": {"head": ["Persona", "ser", "estar", "ter"],
    "rows": [["eu (yo)", "sou", "estou", "tenho"],
     ["tu (vos, tú)", "és", "estás", "tens"],
@@ -194,8 +198,8 @@ LESSONS = {
    ["O apartamento *fica* em Botafogo; eu *estou* em Copacabana.", "El departamento queda en Botafogo; yo estoy en Copacabana."],
    ["*Não* sou carioca: sou argentino.",
     "No soy carioca: soy argentino (la negación, não, va antes del verbo)."]],
-  "warn": ("El hambre, la sed y el frío «se está con ellos»: *estou com fome*, tengo hambre; *estou "
-   "com frio*, tengo frío."),
+  "warn": ("Nosotros «tenemos» hambre, sed o frío. En portugués uno «está con» hambre, sed o frío: "
+    "*estou com fome*, tengo hambre; *estou com frio*, tengo frío."),
   "more": [("Con *estar com* van también *sede* (sed), *calor*, *sono* (sueño), *pressa* (apuro), "
     "*medo* (miedo) y *saudade*, que es extrañar. La edad va con *ter*, como en castellano: "
     "*tenho vinte anos*."),
@@ -297,12 +301,14 @@ LESSONS = {
    ["o irm*ão* → os irm*ãos*", "el hermano → los hermanos"]]},
 
  {"h": "Animais, flores: plurales en -l, -r, -z",
-  "r": ("Las palabras en *-l* pierden la *l* y ponen *-is*: *animal*, *animais*; *jornal*, "
-   "*jornais* (diarios). Las que terminan en *-r* o en *-z* agregan *-es*, como en "
-   "castellano: *flor*, *flores*; *mar*, *mares*; *luz*, *luzes*."),
-  "p": ["Con *-el* y *-ol* aparece una tilde: *papel*, *papéis*; *lençol*, *lençóis* (sábanas).",
-   ("Las que terminan en *-s* cambian solo si la fuerza va al final: *mês*, *meses*. Si no, "
-    "quedan igual: *o ônibus*, *os ônibus* (colectivos).")],
+  "r": ("Si la palabra termina en *-l*, sacale la *l* y poné *-is*: *animal*, *animais*; "
+    "*jornal*, *jornais* (diarios). Si termina en *-r* o en *-z*, agregale *-es*, como en "
+    "castellano: *flor*, *flores*; *mar*, *mares*; *luz*, *luzes*."),
+  "p": [("Cuando la palabra termina en *-el* o en *-ol* y la fuerza cae ahí, el plural lleva "
+     "además una tilde: *papel*, *papéis*; *lençol*, *lençóis* (sábanas)."),
+    ("Si la palabra termina en *-s*, fijate dónde cae la fuerza. Si cae al final, se agrega "
+     "*-es*: *mês*, *meses*. Si cae antes, la palabra no cambia: *o ônibus*, *os ônibus* "
+     "(colectivos).")],
   "table": {"head": ["Termina en", "Plural", "Ejemplo"],
    "rows": [["-al, -ul", "-ais, -uis", "jornal → jornais, azul → azuis"],
     ["-el, -ol, con la fuerza ahí", "-éis, -óis", "papel → papéis, lençol → lençóis (sin la fuerza: nível → níveis)"],
@@ -1100,12 +1106,16 @@ LESSONS = {
     "answer": "quinhentos",
     "options": ["quinhentos", "cinquenta", "cinco mil"],
     "why": "500 tiene su propia forma, *quinhentos*; *cinquenta* es 50."}],
-  "r": ("Entre las partes del número va siempre *e*, «y», también donde nosotros no la ponemos: "
-   "ciento veinte es *cento **e** vinte*; trescientos cuarenta y cinco, *trezentos **e** "
-   "quarenta **e** cinco*."),
-  "p": ["Cien justo es *cem*. Si sigue algo, *cento*: *cento e dez*. Igual que nuestro «cien» y «ciento».",
-   ("Las centenas que no se adivinan son tres: *duzentos* (200), *trezentos* (300) y "
-    "*quinhentos* (500).")],
+  "r": ("En portugués se dice *e*, «y», después de los cientos y después de las decenas, también "
+    "donde nosotros no la ponemos. Ciento veinte es *cento **e** vinte*, como «ciento y "
+    "veinte». Trescientos cuarenta y cinco es *trezentos **e** quarenta **e** cinco*."),
+  "p": [("Cien justo es *cem*. Si después viene algo más, es *cento*: *cento e dez*, ciento diez. "
+     "Nosotros hacemos lo mismo con «cien» y «ciento»."),
+    ("Hay tres cientos que no se adivinan y conviene aprender de memoria: *duzentos* (200), "
+     "*trezentos* (300) y *quinhentos* (500)."),
+    ("Después de *mil* va *e* cuando lo que sigue es menor que cien, *mil e vinte* (1020), o "
+     "es un número redondo de cientos, *mil e duzentos* (1200). En los demás no va: *mil "
+     "duzentos e vinte* (1220).")],
   "table": {"head": ["Decenas", "Centenas", "Centenas"],
    "rows": [["30 trinta", "100 cem / cento", "600 seiscentos"],
     ["40 quarenta", "200 duzentos", "700 setecentos"],
@@ -1140,8 +1150,11 @@ LESSONS = {
   "r": ("De lunes a viernes los días se cuentan, y la cuenta empieza el domingo. Por eso el lunes"
    " es *segunda-feira*, el segundo día; el martes, *terça-feira*; el miércoles, *quarta-"
    "feira*. El sábado y el domingo son como los nuestros."),
-  "p": ["Al hablar se deja solo la primera parte: *na segunda eu trabalho*, el lunes trabajo.",
-   "«El lunes» lleva *em* y el artículo: *na segunda*, *no sábado*."],
+  "p": [("Al hablar casi nadie dice *feira*: alcanza con la primera parte. *Na segunda eu "
+     "trabalho* es «el lunes trabajo»."),
+    ("Donde nosotros decimos «el lunes», en portugués se dice «en el lunes», con *em* pegado "
+     "al artículo. *Segunda-feira* es femenina, y por eso es *na segunda*. *Sábado* es "
+     "masculino, y por eso es *no sábado*.")],
   "table": {"head": ["Portugués", "Español"],
    "rows": [["segunda-feira", "lunes"],
     ["terça-feira", "martes"],
@@ -1154,8 +1167,8 @@ LESSONS = {
    ["Hoje é *dia 15 de março*.", "Hoy es 15 de marzo."],
    ["*primeiro* de janeiro", "1.º de enero (el 1 es ordinal)"],
    ["O carnaval é *em fevereiro*.", "El carnaval es en febrero."]],
-  "tip": ("Si dudás, contá con los dedos desde el domingo: domingo uno, lunes dos, *segunda*; "
-   "martes tres, *terça*. Jueves cae en cinco, *quinta*."),
+  "tip": ("Si dudás, contá con los dedos desde el domingo. El domingo es el uno y el lunes es el "
+    "dos, *segunda*. El martes es el tres, *terça*. El jueves es el cinco, *quinta*."),
   "more": [("Los meses van con minúscula: *janeiro, fevereiro, março, abril, maio, junho, julho, "
     "agosto, setembro, outubro, novembro, dezembro*. El día 1 se dice *primeiro* (*1º de "
     "maio*); los demás, cardinales: *dois de maio*. En la charla se abrevia: *na segunda, na "
@@ -1292,10 +1305,14 @@ LESSONS = {
   "warn": "*Quem* sirve para uno y para varios: *quem são eles?*, ¿quiénes son?"},
 
  {"h": "Por que? Porque",
-  "r": ("Para preguntar va separado, *por que você está aqui?* Para contestar, junto: *porque "
-   "moro aqui*. Es igual que en castellano, pero sin tilde."),
-  "p": [("El sombrerito aparece en dos casos. Cuando la pregunta termina ahí, *você não vem? Por "
-    "quê?*, y cuando es una cosa, «el porqué»: *o porquê*.")],
+  "r": ("Para preguntar se escribe separado: *por que você está aqui?*, ¿por qué estás acá? Para "
+    "contestar se escribe junto: *porque moro aqui*, porque vivo acá. Es igual que en "
+    "castellano, pero la pregunta va sin tilde."),
+  "warn": ("Nuestro «pero» no existe en portugués: se dice *mas*. *Moro no Rio, mas trabalho em "
+    "Niterói* es «vivo en Río, pero trabajo en Niterói»."),
+  "p": [("Hay dos casos con sombrerito, *ê*. Uno es cuando la pregunta termina ahí: *você não "
+     "vem? Por quê?*, ¿no venís? ¿Por qué? El otro es cuando hablás del motivo, «el porqué», "
+     "que se escribe junto: *o porquê*.")],
   "table": {"head": ["Forma", "Uso", "Ejemplo"],
    "rows": [["por que", "pregunta (¿por qué?)", "Por que você está aqui?"],
     ["porque", "respuesta (porque)", "Porque eu moro aqui."],
@@ -1305,8 +1322,9 @@ LESSONS = {
    ["*Porque* tenho férias.", "Porque tengo vacaciones."],
    ["Você não vem? *Por quê*?", "¿No venís? ¿Por qué?"],
    ["Não sei *o porquê* da demora.", "No sé el porqué de la demora."]],
-  "tip": ("Para unir: *e*, *ou*, *mas* («pero»: *pero* no existe), *então* y *por isso* (por eso). "
-   "*Moro no Rio, mas trabalho em Niterói. Tô cansado, então vou dormir.*")},
+  "tip": ("Para unir dos ideas tenés también *e* (y), *ou* (o), *então* (entonces) y *por isso* "
+    "(por eso). *Estou cansado, então vou dormir* es «estoy cansado, entonces me voy a "
+    "dormir».")},
 
  {"h": "Vou viajar: lo que vas a hacer",
   "q": [{"prompt": "«Voy a viajar mañana.»",
@@ -1340,10 +1358,12 @@ LESSONS = {
     "answer": "lendo",
     "options": ["lendo", "lido", "leio"],
     "why": "El gerundio cambia *-er* por *-endo*: *ler → lendo*, sin la «y» de «leyendo»."}],
-  "r": ("Cambiá *-ar* por *-ando*, *-er* por *-endo* e *-ir* por *-indo*: *falando* (hablando), "
-   "*comendo* (comiendo), *abrindo* (abriendo)."),
-  "p": [("La regla no falla casi nunca. Los que en castellano son raros acá son normales: *lendo*,"
-    " leyendo; *indo*, yendo; *dormindo*, durmiendo.")],
+  "r": ("Para decir «hablando» o «comiendo» cambiás el final del verbo. El final *-ar* pasa a "
+    "*-ando*: *falar*, *falando* (hablando). El final *-er* pasa a *-endo*: *comer*, "
+    "*comendo* (comiendo). Y el final *-ir* pasa a *-indo*: *abrir*, *abrindo* (abriendo)."),
+  "p": [("Los que en castellano son raros acá son normales: *lendo* es «leyendo», *indo* es "
+     "«yendo» y *dormindo*, «durmiendo». El único que se sale de la regla es *pôr* (poner), "
+     "que hace *pondo*.")],
   "table": {"head": ["Infinitivo", "Gerúndio", "Español"],
    "rows": [["falar", "falando", "hablando"],
     ["comer", "comendo", "comiendo"],
@@ -1499,33 +1519,35 @@ LESSONS = {
     "answer": "Vou a pé até a praia.",
     "options": ["Vou a pé até a praia.", "Vou de pé até a praia.", "Vou a pé desde a praia."],
     "why": "«Caminando» es *a pé* y «hasta» es *até*; *de pé* es parado, y *desde*, el punto de partida."}],
-  "r": ("De dónde salís va con *de*, y hasta dónde llegás, con *até*: *saio de casa*, salgo de "
-   "casa; *vou até a praia*, voy hasta la playa."),
-  "p": ["Para un horario o una semana, *de… a*: *de segunda a sexta*, de lunes a viernes."],
+  "r": ("Para decir de dónde salís va *de*: *saio de casa*, salgo de casa. Para decir hasta "
+    "dónde llegás va *até*: *vou até a praia*, voy hasta la playa."),
+  "p": ["Para decir de qué día a qué día, se usan *de* y *a*: *de segunda a sexta*, de lunes a viernes."],
   "ex": [["*Venho do* trabalho.", "Vengo del trabajo."],
    ["*Saio de* casa às sete.", "Salgo de casa a las siete."],
    ["Vou a pé *até a* praia.", "Voy caminando hasta la playa."],
    ["*Do* Leme *ao* Leblon tem muita praia.", "Del Leme al Leblon hay mucha playa."],
    ["*Até* amanhã!", "¡Hasta mañana!"]],
-  "warn": ("*Desde* se guarda para el tiempo: *desde ontem*, desde ayer. Para un lugar, «desde el "
-   "hotel», alcanza con *do hotel*.")},
+  "warn": ("*Desde* se usa sobre todo para el tiempo: *desde ontem* es «desde ayer». Para un lugar "
+    "alcanza con *de*: «desde el hotel» es *do hotel*.")},
 
  {"h": "Cómo llegar",
   "q": [{"prompt": "«Seguís derecho y doblás a la izquierda.»",
     "answer": "Você segue em frente e vira à esquerda.",
     "options": ["Você segue em frente e vira à esquerda.", "Você segue direito e vira à esquerda.", "Você segue à direita e vira à esquerda."],
     "why": "«Derecho», para adelante, es *em frente* o *reto*; *à direita* es a la derecha."}],
-  "r": ("Para preguntar, *como eu chego ao metrô?*, ¿cómo llego al subte? Te van a contestar con "
-   "dos verbos: *siga* o *segue em frente*, seguí derecho, y *vira à direita*, doblá a la "
-   "derecha."),
-  "p": ["*À direita* y *à esquerda*, a la derecha y a la izquierda, llevan la tilde de las dos *a*."],
+  "r": ("Para preguntar cómo llegar se dice *como eu chego ao metrô?*, ¿cómo llego al subte? En "
+    "la respuesta vas a oír dos cosas. *Segue em frente*, o *siga em frente*, es «seguí "
+    "derecho». *Vira à direita* es «doblá a la derecha»."),
+  "p": [("«A la derecha» es *à direita* y «a la izquierda», *à esquerda*. Llevan esa tilde porque "
+     "ahí se juntan dos *a*: la de «a» y la de «la».")],
   "ex": [["Com licença, *como eu chego* ao Arpoador?", "Disculpá, ¿cómo llego al Arpoador?"],
    ["Você *segue em frente* e *vira à esquerda*.", "Seguís derecho y doblás a la izquierda."],
    ["É a *segunda* rua *à direita*.", "Es la segunda calle a la derecha."],
    ["Fica *perto* da estação.", "Queda cerca de la estación."],
    ["É *longe*? — Não, é *pertinho*.", "¿Es lejos? — No, es acá nomás."]],
-  "warn": "«Derecho» para adelante es *em frente* o *reto*. *Direito* se parece, pero no sirve para eso.",
-  "tip": "Para parar a alguien en la calle, *com licença*. Para pedir perdón, *desculpa*."},
+  "warn": ("*Direito* se parece a «derecho», pero no sirve para decir «seguí derecho». Para eso se "
+    "dice *em frente* o *reto*."),
+  "tip": "Para parar a alguien en la calle se dice *com licença*. Para pedir perdón se dice *desculpa*."},
 
  {"h": "Obrigado pela ajuda: por y para",
   "q": [{"prompt": "«¡Gracias por la invitación!»",
@@ -1883,12 +1905,12 @@ LESSONS = {
     "answer": "Fale mais devagar, por favor.",
     "options": ["Fale mais devagar, por favor.", "Falem mais devagar, por favor.", "Falo mais devagar, por favor."],
     "why": "La orden a *você* en *-ar* cambia la *a* por *e*: *fale*; *falem* es para varios."}],
-  "r": ("En carteles, recetas y con desconocidos, las vocales se cruzan: los verbos en *-ar* "
-   "terminan en *-e*, *fale*; los demás, en *-a*, *coma*, *abra*. Es igual que nuestro "
-   "«hable», «coma», «abra»."),
-  "p": [("Si el verbo es irregular con *eu*, la orden sale de ahí: *faço*, *faça*; *digo*, *diga*;"
-    " *venho*, *venha*."),
-   "Para varios agregá la *-m*: *falem*, *comam*."],
+  "r": ("Esta orden aparece en carteles y recetas, y se usa con desconocidos. Funciona como "
+    "nuestro «hable», «coma», «abra». Los verbos en *-ar* terminan en *-e*, *fale*, y los "
+    "demás terminan en *-a*: *coma*, *abra*."),
+  "p": [("Si el verbo es raro con *eu*, la orden sale de ahí. De *faço* sale *faça* (haga), de "
+     "*digo* sale *diga* y de *venho* sale *venha* (venga)."),
+    "Si les hablás a varios, agregá una *-m*: *falem* (hablen), *comam* (coman)."],
   "table": {"head": ["Infinitivo", "eu (presente)", "você", "vocês"],
    "rows": [["falar", "falo", "fale", "falem"],
     ["comer", "como", "coma", "comam"],
@@ -1901,8 +1923,8 @@ LESSONS = {
    ["*Faça* o favor de esperar.", "Haga el favor de esperar."],
    ["*Tomem* cuidado!", "¡Tengan cuidado!"],
    ["*Seja* paciente e *vá* devagar.", "Sea paciente y vaya despacio."]],
-  "warn": ("Los que no salen de ningún lado son pocos y muy usados: *seja* (sea), *vá* (vaya), "
-   "*esteja* (esté), *dê* (dé)."),
+  "warn": ("Hay unos pocos que no salen de ningún lado, se usan mucho y se aprenden de memoria: "
+    "*seja* (sea), *vá* (vaya), *esteja* (esté) y *dê* (dé)."),
   "more": [("Los seis irregulares, en uso: *seja bem-vindo* (sea bienvenido), *esteja aqui cedo* "
     "(esté acá temprano), *vá pela praia* (vaya por la playa), *dê uma olhada* (eche un "
     "vistazo), *saiba mais* (sepa más, en anuncios), *queira sentar* (tome asiento, muy "
@@ -1917,11 +1939,12 @@ LESSONS = {
     "answer": "Olha isso.",
     "options": ["Olha isso.", "Olhas isso.", "Mira isso."],
     "why": "La orden del habla es igual a la forma de *ele*: *olha*; *mirar* en portugués es apuntar."}],
-  "r": ("Entre amigos nadie dice *fale*. Se usa la misma forma que con «él»: *fala!*, ¡hablá!; "
-   "*olha!*, ¡mirá!; *come!*, ¡comé!"),
-  "p": [("El *me* va adelante, y es lo que más extraña a un argentino: *me passa o sal*, pasame la"
-    " sal; *me liga amanhã*, llamame mañana."),
-   "Tres que vas a oír a cada rato: *vem cá* (vení), *vai* (andá), *senta aí* (sentate)."],
+  "r": ("Entre amigos casi nadie dice *fale*. Se usa la misma forma que con «él». *Ele fala* es "
+    "«él habla», y *fala!* es «¡hablá!». Pasa lo mismo con *olha!*, ¡mirá!, y con *come!*, "
+    "¡comé!"),
+  "p": [("El *me* va adelante del verbo, y es lo que más extraña a un argentino. «Pasame la sal» "
+     "es *me passa o sal* y «llamame mañana» es *me liga amanhã*."),
+    "Hay tres órdenes que vas a oír a cada rato: *vem cá* es «vení», *vai* es «andá» y *senta aí* es «sentate»."],
   "table": {"head": ["Infinitivo", "Habla", "Escrito / formal"],
    "rows": [["olhar", "olha!", "olhe!"],
     ["vir", "vem!", "venha!"],
@@ -1933,7 +1956,7 @@ LESSONS = {
    ["*Fala* sério!", "¡No te puedo creer! / ¡Hablá en serio!"],
    ["*Senta* aí.", "Sentate ahí."],
    ["*Me passa* o sal? *Me liga* amanhã.", "¿Me pasás la sal? Llamame mañana."]],
-  "tip": "Con un amigo, *fala*. Con un cliente o una persona mayor, *fale*."},
+  "tip": "Con un amigo se dice *fala*. Con un cliente o con una persona mayor se dice *fale*."},
 
  {"h": "Não fale, não faça",
   "q": [{"prompt": "«¡No hagas eso!» (formal, escrito)",
@@ -1985,11 +2008,12 @@ LESSONS = {
   "warn": "*Acordar* es despertarse. «Acordarse» es *lembrar*: *você lembra do João?*, ¿te acordás de João?"},
 
  {"h": "La rutina: tomar banho, escovar os dentes",
-  "r": ("Para tu mañana: *acordar* (despertarse), *tomar banho* (ducharse), *escovar os dentes* "
-   "(cepillarse los dientes), *se vestir*, *tomar café* (desayunar), *sair*. Para la noche, "
-   "*voltar* y *deitar* (acostarse)."),
-  "p": [("Con el cuerpo no va «me»: *escovo os dentes*, me cepillo los dientes; *lavo as mãos*, me"
-    " lavo las manos.")],
+  "r": ("Así se cuenta una mañana: *acordar* (despertarse), *tomar banho* (ducharse), *escovar "
+    "os dentes* (cepillarse los dientes), *se vestir* (vestirse), *tomar café* (desayunar) y "
+    "*sair* (salir). A la noche se usan *voltar* (volver) y *deitar* (acostarse)."),
+  "p": [("Cuando nombrás una parte del cuerpo, no se dice «me». *Escovo os dentes* es «me cepillo "
+     "los dientes» y *lavo as mãos*, «me lavo las manos». Ya se entiende que son tus dientes "
+     "y tus manos.")],
   "ex": [["*Tomo banho* de manhã.", "Me ducho a la mañana."],
    ["Ela *escova os dentes*.", "Se cepilla los dientes."],
    ["A gente *toma café* às oito.", "Desayunamos a las ocho."],
@@ -2031,10 +2055,11 @@ LESSONS = {
     "options": ["Foi mal, me atrasei!", "Com licença, me atrasei!", "De nada, me atrasei!"],
     "why": ("*Foi mal* es el «perdón» entre amigos; *com licença* pide permiso y *de nada* contesta "
      "un gracias.")}],
-  "r": ("Para pedir perdón, *desculpa* sirve casi siempre. Con amigos, *foi mal*. Para algo "
-   "serio, como una muerte, *sinto muito*."),
-  "p": [("Para reclamar sin pelear, empezá suave: *olha, acho que teve um engano*, mire, creo que "
-    "hubo un error.")],
+  "r": ("Para pedir perdón, *desculpa* sirve casi siempre. Con amigos también se dice *foi mal*, "
+    "que es como «uh, perdón». Para algo serio, como una muerte, se dice *sinto muito*, lo "
+    "siento mucho."),
+  "p": [("Si querés reclamar sin pelear, empezá suave. *Olha, acho que teve um engano* es «mire, "
+     "creo que hubo un error».")],
   "ex": [["*Desculpa* o atraso!", "¡Perdón por la demora!"],
    ["*Foi mal*, esqueci!", "¡Uh, perdón, me olvidé!"],
    ["*Sinto muito* pela sua avó.", "Lo siento mucho por tu abuela."],
@@ -2152,13 +2177,15 @@ LESSONS = {
     "answer": "Ontem à noite eles vieram aqui em casa.",
     "options": ["Ontem à noite eles vieram aqui em casa.", "Ontem à noite eles viram aqui em casa.", "Ontem à noite eles vêm aqui em casa."],
     "why": "«Vinieron», de *vir*, es *vieram*; *viram* es «vieron», de *ver*, y *vêm*, «vienen»."}],
-  "r": ("Para lo que pasó, una sola palabra: *falei*, *comi*, *abri*. Los irregulares que más vas"
-   " a usar son *fui*, *tive*, *fiz*, *disse*, *vi*, *vim* y *trouxe*."),
+  "r": ("Para contar lo que pasó alcanza con una sola palabra. *Falei* es «hablé» y también «he "
+    "hablado». Lo mismo pasa con *comi*, comí, y con *abri*, abrí."),
+  "p": [("Los irregulares que más vas a usar son *fui* (fui), *tive* (tuve), *fiz* (hice), "
+     "*disse* (dije), *vi* (vi), *vim* (vine) y *trouxe* (traje).")],
   "ex": [["*Fui* ao Rio e *vi* o Cristo.", "Fui a Río y vi el Cristo."],
    ["Ela *veio* e *trouxe* um bolo.", "Vino y trajo una torta."],
    ["Hoje eu *comi* muito.", "Hoy comí / he comido mucho."]],
-  "warn": ("Tres pares se cruzan siempre: *fui* (yo) y *foi* (él); *vi* (de ver) y *vim* (de venir);"
-   " *viu* (vio) y *veio* (vino).")},
+  "warn": ("Hay tres pares que se cruzan siempre. *Fui* es «yo fui» y *foi* es «él fue». *Vi* es de "
+    "*ver*, y *vim*, «vine», es de *vir*. *Viu* es «vio» y *veio* es «vino».")},
 
  {"h": "O carro dele, no Rio, vira à direita",
   "r": ("*Seu* es «tu», y para «de él», *dele* detrás. Dónde estás, con *em*; en qué viajás, con "

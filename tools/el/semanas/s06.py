@@ -32,7 +32,12 @@ WEEK = {
             {
                 "h": "σε + artículo: στον, στην, στο",
                 "r": "«En» y «a» se dicen con una sola palabra, *σε*, que se pega al artículo: *σε* y *τον* dan *στον*; *σε* y *την*, *στην*; *σε* y *το*, *στο*. Es lo que hacemos nosotros con «al».",
-                "p": ["Detrás va la forma que ya conocés de los pedidos: el masculino pierde la *ς*. *Ο σταθμός*, *στον σταθμό*, en la estación."],
+                "p": [("Detrás va la forma que ya conocés de los pedidos: el masculino pierde la *ς*. *Ο "
+     "σταθμός*, *στον σταθμό*, en la estación."),
+    ("Al escribir, la *-ν* de *την* a veces se cae. Queda delante de una vocal y de *κ, π, τ, "
+     "ξ, ψ*: ***την** Αθήνα*, ***την** πόλη*. Delante de las demás se va: ***τη** Μαρία*, "
+     "***στη** θάλασσα*. Con *τον* conviene dejarla siempre. Vas a ver gente que la deja "
+     "también en *την*.")],
                 "table": {"head": ["Género", "Cómo se arma", "Ejemplo", "En castellano"], "rows": [
                     ["masculino", "σε + τον → στον", "στον σταθμό", "en la estación, a la estación"],
                     ["femenino", "σε + την → στην", "στην τράπεζα", "en el banco, al banco"],
