@@ -1,0 +1,59 @@
+# 0
+E | Τη Μαρία ___ ξέρω καλά. | την / της / τον | Lo ponés adelante y lo repetís: *την*.
+E | Το βιβλίο ___ διάβασα δύο φορές. | το / τον / του | *Το βιβλίο*, repetido con *το*.
+H | Τα κλειδιά ___ έχω εγώ. | τα | *Τα κλειδιά*, repetido con *τα*.
+H | Τους φίλους μου ___ βλέπω κάθε Σάββατο. | τους | *Τους φίλους*, repetido con *τους*.
+Q | Empezá por la cosa. | Διάβασα το γράμμα. → Το γράμμα ___. | το διάβασα | Lo ponés adelante y lo repetís con *το*.
+Q | Empezá por la persona. | Είδα τον Κώστα χθες. → Τον Κώστα ___ χθες. | τον είδα | Lo ponés adelante y lo repetís con *τον*.
+X | Την ταινία {είδα=την είδα} χθες. | «La película **la** vi»: falta repetirla con *την*.
+T | A Nikos lo conozco. (empezá por él) | Τον Νίκο τον ξέρω. ~ Τον Νίκο τον ξέρω εγώ. ~ Τον Νίκο τον γνωρίζω. | *Τον Νίκο* adelante, y *τον* otra vez.
+T | Las llaves las encontré. (empezá por ellas) | Τα κλειδιά τα βρήκα. ~ Τα κλειδιά τα βρήκα εγώ. | *Τα κλειδιά* adelante, y *τα* otra vez.
+# 1
+E | Στη Μαρία ___ είπα την αλήθεια. | της / την / τη | «A María **le** dije»: *της*.
+H | Στον Νίκο ___ έδωσα τα λεφτά. | του | «A Nikos **le** di»: *του*.
+H | Στα παιδιά ___ έφερα παγωτό. | τους | «A los chicos **les** traje»: *τους*.
+Q | Empezá por la persona. | Έγραψα στην Ελένη. → Στην Ελένη ___. | της έγραψα | «A Eleni **le** escribí»: *της*.
+E | ___ είδα χθες τον Πέτρο. (lo vi a Petros) | Τον / Του / Το | Como «lo vi a Petros»: *τον*.
+X | Στον πατέρα μου {τον=του} τηλεφώνησα χθες. | «A mi padre **le** hablé»: *του*.
+T | A María le di el libro. (empezá por ella) | Στη Μαρία της έδωσα το βιβλίο. ~ Στην Μαρία της έδωσα το βιβλίο. | *Στη Μαρία* adelante, y *της*, «le».
+# 2
+E | Αυτό το δώρο είναι για ___. (para vos) | σένα / σου / εσύ | Detrás de *για* va *σένα*.
+E | Έλα μαζί με ___! (conmigo) | μένα / μου / εγώ | Detrás de *με* va *μένα*.
+E | – Ποιον θέλετε; – ___. (a usted) | Εσάς / Σας / Εσείς | Contestando solo, la forma fuerte: *εσάς*.
+H | Το δώρο είναι για ___, όχι για σένα. (para mí) | μένα ~ εμένα | Detrás de *για*, *μένα* o *εμένα*.
+H | ___ με ξέρει, εσένα όχι. (a mí) | Εμένα | Para comparar, la forma fuerte: *εμένα*.
+X | Αυτό είναι για {εγώ=μένα}. | Detrás de *για* no va *εγώ*: *μένα*.
+T | Este regalo es para vos. | Αυτό το δώρο είναι για σένα. ~ Αυτό το δώρο είναι για εσένα. ~ Το δώρο αυτό είναι για σένα. | *Για σένα*: la forma fuerte.
+T | Quiero hablar con ustedes. | Θέλω να μιλήσω με εσάς. ~ Θέλω να μιλήσω με σας. ~ Θέλω να σας μιλήσω. ~ Θέλω να μιλήσω μαζί σας. | Detrás de *με*, *εσάς* o *σας*.
+# 3
+E | Εμένα ___ αρέσει η θάλασσα. | μου / με / μένα | «A mí **me** gusta»: *εμένα μου*.
+E | Στην Άννα ___ αρέσει το βουνό. | της / την / του | «A Anna **le** gusta»: *της*.
+H | Εσένα ___ αρέσουν τα γλυκά; | σου | «¿A vos **te** gustan?»: *εσένα σου*.
+H | ___ λείπεις πολύ! (te extraño: me faltás) | Μου ~ μου | «Me faltás»: el que falta sos vos, *λείπεις*.
+P | ¿Quién extraña a quién? | Του λείπει η Άννα. | él extraña a Anna / Anna lo extraña a él / los dos se extrañan | «A él le falta Anna»: *του λείπει*.
+Q | Decilo de Petros. | Μου αρέσει ο καφές. → Στον Πέτρο ___ ο καφές. | του αρέσει | «A Petros **le** gusta»: *του αρέσει*.
+X | {Εγώ=Εμένα} μου αρέσει η μουσική. | «A mí me gusta»: *εμένα*, no *εγώ*.
+T | Te extraño. | Μου λείπεις. ~ Εμένα μου λείπεις. ~ Μου λείπεις! | «Me faltás»: *μου λείπεις*.
+T | A María le gusta la playa. | Στη Μαρία της αρέσει η παραλία. ~ Της Μαρίας της αρέσει η παραλία. ~ Στην Μαρία της αρέσει η παραλία. ~ Στη Μαρία της αρέσει η θάλασσα. | *Στη Μαρία*, y *της αρέσει*.
+# 4
+E | Η Άννα ___ ερωτεύτηκε. (se enamoró de él) | τον / του / της | «Se enamoró de él» va directo: *τον*.
+H | Σε ___ απόλυτα. (εμπιστεύομαι, confío en vos; del todo) | εμπιστεύομαι | «Confío en vos» va directo: *σε εμπιστεύομαι*.
+H | Τσακώθηκε ___ την αδελφή της. (con) | με | «Pelearse **con**»: *τσακώνομαι με*.
+X | Εμπιστεύομαι {σε σένα=εσένα}. | «Confío en vos» va directo, sin «en»: *εσένα*.
+T | Me enojé con mi hermano. | Θύμωσα με τον αδελφό μου. ~ Θύμωσα με τον αδερφό μου. ~ Εγώ θύμωσα με τον αδελφό μου. | *Θυμώνω με* + *τον αδελφό*.
+T | No confío en él. | Δεν τον εμπιστεύομαι. ~ Εγώ δεν τον εμπιστεύομαι. ~ Δεν του έχω εμπιστοσύνη. | Va directo: *τον εμπιστεύομαι*.
+# 5
+E | Πρόσεχε τον ___ σου! (cuidate) | εαυτό / εαυτός / ίδιο | «A vos mismo»: *τον εαυτό σου*.
+H | Η Άννα αγαπάει τον εαυτό ___. (a sí misma) | της | *Τον εαυτό* no cambia; *της* dice quién.
+H | Πρέπει να προσέχουμε τον εαυτό ___. (nosotros) | μας | *Τον εαυτό μας*: a nosotros mismos.
+P | ¿A quién le habla? | Μιλάει στον εαυτό του. | a sí mismo / a su amigo / a nadie: está callado | *Ο εαυτός του* es él mismo.
+T | ¡Cuidate! (con «εαυτό») | Πρόσεχε τον εαυτό σου! ~ Πρόσεχε τον εαυτό σου. ~ Να προσέχεις τον εαυτό σου! | «Cuidá a vos mismo»: *τον εαυτό σου*.
+# 6
+E | Αγαπάνε ο ένας ___ άλλο. | τον / του / στον | «Se quieren el uno **al** otro»: *τον άλλο*.
+E | Γράφουν ο ένας ___ άλλο. (se escriben: escribir a) | στον / τον / από τον | Se escribe **a** alguien: *στον άλλο*.
+H | Μιλάνε ο ένας ___ τον άλλο. (con) | με | «El uno con el otro»: *με τον άλλο*.
+Q | Uní las dos. | Ο Νίκος βοηθάει τον Πέτρο. Ο Πέτρος βοηθάει τον Νίκο. → Βοηθάνε ___. | ο ένας τον άλλο ~ ο ένας τον άλλον | «El uno al otro»: *ο ένας τον άλλο*.
+P | ¿Qué hacen? | Τσακώνονται κάθε μέρα. | se pelean entre ellos / pelean con los vecinos / se fueron a vivir juntos | *-ονται* ya dice «el uno con el otro».
+T | Se ayudan el uno al otro. | Βοηθάνε ο ένας τον άλλο. ~ Βοηθούν ο ένας τον άλλο. ~ Βοηθάνε ο ένας τον άλλον. ~ Βοηθιούνται. ~ Βοηθούν ο ένας τον άλλον. | *Ο ένας τον άλλο*: «el uno al otro».
+D | Τη Μαρία την ξέρω πολύ καλά. | *Τη Μαρία* adelante, y *την* otra vez.
+D | Μου λείπεις πολύ. | *Λείπεις*, con *ει* las dos veces.

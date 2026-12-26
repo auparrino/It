@@ -54,3 +54,23 @@ X | {Με=Μου} ζήτησε να περιμένω. | *Ζητάω* va con *μ�
 T | Me pidió que cerrara la puerta. (ella) | Μου ζήτησε να κλείσω την πόρτα. ~ Αυτή μου ζήτησε να κλείσω την πόρτα. | *Μου ζήτησε να* + *κλείσω*.
 D | Μου είπε ότι θα έρθει αύριο. | *Ότι*, y *θα έρθει* como lo dijo.
 D | Με ρώτησε αν θέλω καφέ. | *Αν*: la pregunta de sí o no.
+# 0
+X | «Είμαι έτοιμος.» → Ο Κώστας είπε ότι {είμαι=είναι} έτοιμος. | El que está listo es Kostas: *είναι*.
+H | «Έχουμε δουλειά.» → Είπαν ότι ___ δουλειά. (ellos) | έχουν ~ έχουνε | El tiempo queda, y la persona pasa a «ellos».
+P | ¿Qué dijo? | Είπε ότι θα τηλεφωνήσει. | que iba a llamar / que había llamado / que llamaba siempre | *Θα* se queda; nosotros decimos «iba a llamar».
+# 1
+X | Νίκος: «Σε είδα χθες.» → Ο Νίκος μού είπε ότι {σε=με} είδε χθες. | Al contarlo vos, *σε* pasa a *με*.
+# 2
+Q | Contalo meses después: cambiá «hoy». | «Σήμερα δεν δουλεύω.» → Είπε ότι ___ δεν δουλεύει. (aquel día) | εκείνη τη μέρα ~ εκείνη την ημέρα | «Hoy», contado otro día: *εκείνη τη μέρα*.
+# 3
+H | «Τελείωσες;» → Με ρώτησε αν ___. (yo) | τελείωσα | El tiempo queda; la persona pasa a «yo».
+T | Preguntaron si había habitación. (ellos) | Ρώτησαν αν υπάρχει δωμάτιο. ~ Ρώτησαν αν έχει δωμάτιο. ~ Ρώτησαν αν υπάρχει ένα δωμάτιο. ~ Ρώτησαν αν υπήρχε δωμάτιο. | *Αν υπάρχει*: el tiempo queda como lo preguntaron.
+# 4
+H | «Τι ώρα είναι;» → Με ρώτησε ___ ώρα είναι. | τι | *Τι* queda igual, y no se agrega nada.
+# 5
+H | Ο διευθυντής ___ ότι το κατάστημα θα κλείσει. (ανακοινώνω, anunció) | ανακοίνωσε | *Ανακοινώνω* pasa a *ανακοίνωσε*.
+# 6
+P | ¿Dato u orden? | Μου είπε να φύγω. | una orden: me mandó irme / un dato: me contó que se iba / una pregunta | *Να* marca la orden. Un dato llevaría *ότι*.
+H | «Έλα εδώ!» → Της είπα ___ έρθει. | να | Una orden se cuenta con *να*.
+# 7
+H | Με ___ να μην αργήσω. (προειδοποιώ, me advirtió) | προειδοποίησε | *Προειδοποιώ* pasa a *προειδοποίησε*.

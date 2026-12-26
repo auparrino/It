@@ -53,3 +53,21 @@ P | ¿Qué cuenta? | Αύριο έχω συνέντευξη για μια δου
 T | Estudié historia en la universidad. | Σπούδασα ιστορία στο πανεπιστήμιο. ~ Έχω σπουδάσει ιστορία στο πανεπιστήμιο. ~ Εγώ σπούδασα ιστορία στο πανεπιστήμιο. | «Estudiar una carrera» es *σπουδάζω*.
 T | Trabajé en dos países. (en total, hasta hoy) | Έχω δουλέψει σε δύο χώρες. ~ Εγώ έχω δουλέψει σε δύο χώρες. ~ Έχω δουλέψει σε δυο χώρες. ~ Έχω εργαστεί σε δύο χώρες. | La experiencia, sin fecha, va con *έχω*.
 D | Όταν έφτασα, είχαν φύγει. | *Είχαν φύγει*: se habían ido antes.
+# 0
+Q | Decilo como algo que ya hiciste, sin decir cuándo. | μιλάω με τον γιατρό → Έχω ___ με τον γιατρό. | μιλήσει | Es la forma de *θα μιλήσει*, igual para todos.
+X | Η Άννα {έχω=έχει} διαβάσει το βιβλίο. | De Anna decís *έχει*. *Έχω* es de «yo».
+T | Ya pagamos. (con «έχω») | Έχουμε ήδη πληρώσει. ~ Έχουμε πληρώσει ήδη. ~ Ήδη έχουμε πληρώσει. ~ Έχουμε πληρώσει. | *Έχουμε* cambia; *πληρώσει* queda.
+# 1
+Q | Escribí la forma que va con «έχω». | πίνω → έχω ___ | πιει | Sale de *θα πιει*, igual para todos.
+Q | Escribí la forma que va con «έχω». | βρίσκω → έχω ___ | βρει | Sale de *θα βρει*, igual para todos.
+T | Todavía no la encontré. (la billetera: το πορτοφόλι) | Δεν το έχω βρει ακόμα. ~ Ακόμα δεν το έχω βρει. ~ Δεν το βρήκα ακόμα. | *Το* va antes de *έχω*: *δεν το έχω βρει*.
+# 2
+P | ¿Ya comió? | Δεν έχω φάει ακόμα. | todavía no / ya comió / no quiere comer | *Δεν… ακόμα* es «todavía no».
+X | Δεν έχω {ήδη=ακόμα} τελειώσει. (todavía) | «Todavía no» es *δεν… ακόμα*. *Ήδη* es «ya».
+# 4
+H | Όταν ήρθε ο γιατρός, ο πόνος ___ περάσει. (έχω, había) | είχε | «Ya había pasado»: *είχε περάσει*.
+T | Nunca había visto nieve. (yo; la nieve: το χιόνι) | Δεν είχα δει ποτέ χιόνι. ~ Ποτέ δεν είχα δει χιόνι. ~ Δεν είχα ξαναδεί χιόνι. | *Δεν είχα δει ποτέ*: hasta ese momento.
+# 3
+P | ¿Por qué no va *έχω δει*? | Χθες είδα τον Νίκο. | porque dice cuándo: ayer / porque habla de una persona / porque es una pregunta | Si decís cuándo, va el pasado común.
+# 6
+H | Το 2018 ___ το πτυχίο μου. (παίρνω, yo) | πήρα | Tiene fecha: *πήρα*, y no *έχω πάρει*.
