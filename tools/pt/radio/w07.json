@@ -34,7 +34,7 @@
  "questions": [
   ["¿Qué quiere regalarle Sofía a Bia?", ["Una entrada para un show", "Una torta de cumpleaños", "Una clase de samba en la Lapa", "Un viaje de fin de semana"], "Una entrada para un show"],
   ["¿Cuánto paga Sofía por la entrada de Bia?", ["Veinte reales", "Cuarenta reales", "Ochenta reales", "Ciento veinte reales"], "Cuarenta reales"],
-  ["¿Cuándo va a ir Sofía a la boletería?", ["El sábado a la noche", "Mañana, miércoles, a las dos", "El lunes a las seis de la tarde", "Hoy a las ocho y media"], "Mañana, miércoles, a las dos"]
+  ["¿Cuándo va a ir Sofía a la boletería?", ["El sábado a la noche", "Mañana, miércoles, a la tarde", "El lunes a las seis de la tarde", "Hoy a las ocho y media"], "Mañana, miércoles, a la tarde"]
  ],
  "info": [
   ["El show es el sábado a las diez de la noche.", true],

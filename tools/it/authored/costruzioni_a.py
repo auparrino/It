@@ -328,7 +328,7 @@ tr(42, CI, "Fue difícil, pero lo logré.",
    "«Lo logré» = *ci sono riuscito/a*: *riuscire a* pide *ci* y el auxiliar *essere*. También *ce l'ho fatta*.")
 tr(42, CI, "Cuento con vos.",
    ["Conto su di te", "Io conto su di te", "Conto su di te!"],
-   "*Contare su*: con una cosa, *ci conto*; con una persona, *su di* + pronombre tónico: *conto su di te*.")
+   "*Contare su*: con una cosa, *ci conto*; con una persona, *su di*: *conto su di te*.")
 fx(42, CI, "ci_ne", "Ti sposi a giugno? Non lo posso credere!", "lo", "ci",
    "*Credere a qualcosa* → *ci credo*: *non ci posso credere*. " + CIA)
 ch(42, CI, "Al viaggio? ___ penso da settimane.", ["Ci", "Ne", "Lo"], "Ci",
@@ -389,10 +389,10 @@ ch(42, ACC, "Le pedí a Paolo que me esperara.", ["Ho chiesto a Paolo di aspetta
 
 tr(48, ACC, "A Marco no lo vi más.",
    ["Marco non l'ho più visto", "Non ho più visto Marco", "Marco non l'ho visto più", "Non ho visto più Marco"],
-   "Al adelantar el objeto (dislocación), el italiano lo retoma con *lo*, pero sin «a»: "
-   "*Marco non l'ho più visto*. «A Marco» sería indirecto.")
+   "Si lo nombrás primero, el italiano también lo repite con *lo*, pero sin «a»: "
+   "*Marco non l'ho più visto*. «A Marco» sirve para lo que le decís o le das.")
 fx(48, ACC, "a_personale", "A Giulia la conosco da anni.", "A Giulia", "Giulia",
-   "Dislocación a la izquierda: *Giulia la conosco da anni*. El *la* retoma el objeto; la «a» "
+   "*Giulia la conosco da anni*: el *la* repite a Giulia, como en castellano, pero la «a» "
    "del castellano no pasa.")
 tr(48, ACC, "A tu hermano lo vi ayer en el centro.",
    ["Tuo fratello l'ho visto ieri in centro",

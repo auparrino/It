@@ -3361,10 +3361,10 @@
       [
        "Per la distanza tra le due città",
        "Per colpa del lavoro di Luca",
-       "Perché i due non comunicavano",
+       "Per la poca comunicazione tra i due",
        "Per le pressioni delle famiglie"
       ],
-      "Perché i due non comunicavano"
+      "Per la poca comunicazione tra i due"
      ],
      [
       "Che cosa rimprovera Chiara all'amica?",
@@ -5477,12 +5477,12 @@
      [
       "Perché l'autore è dovuto tornare all'ufficio del codice fiscale?",
       [
-       "Per una differenza nel cognome tra due documenti",
+       "Perché il cognome era diverso in due documenti",
        "Perché aveva lasciato il passaporto a casa",
        "Perché l'impiegata si era rifiutata di aiutarlo",
        "Perché quel giorno la fila era troppo lunga"
       ],
-      "Per una differenza nel cognome tra due documenti"
+      "Perché il cognome era diverso in due documenti"
      ],
      [
       "Che ruolo ha avuto la signora Gilda nella pratica della residenza?",
@@ -9074,7 +9074,7 @@
     "text": [
      "Notiziario economico delle sette. Secondo i dati diffusi ieri dall'Istat, a settembre l'inflazione è scesa all'uno virgola otto per cento, contro il due virgola tre del mese precedente. Calano soprattutto i prezzi dell'energia, mentre gli alimentari restano cari: più tre per cento in un anno.",
      "Mutui: il tasso medio per l'acquisto della prima casa è sceso sotto il tre per cento per la prima volta da due anni. Secondo le associazioni dei consumatori, su un mutuo di centocinquantamila euro in venticinque anni si risparmiano circa quaranta euro al mese.",
-     "A Monteverde il nuovo studentato nell'ex caserma di via Garibaldi offrirà duecentocinquanta posti letto; i lavori, finanziati con sei milioni di euro, dovrebbero partire a gennaio.",
+     "A Monteverde il nuovo studentato nell'ex caserma di via Garibaldi offrirà duecentocinquanta posti letto; i lavori, finanziati con quattro milioni e mezzo di euro, dovrebbero partire a gennaio.",
      "In Borsa, apertura in lieve rialzo: Milano guadagna lo zero virgola quattro per cento."
     ],
     "tabella": [

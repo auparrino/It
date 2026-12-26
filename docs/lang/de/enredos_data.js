@@ -44,7 +44,7 @@
           [9, "*Es gibt* es «hay»; *es geht*, «se puede, va bien»."],
           [9, "*Ihr geht*, *ihr gebt*, *ihr seht*: con *ihr* no cambia ninguna vocal."],
           [12, "*Gegangen* (con *sein*), ido; *gegeben*, dado; *gesehen*, visto."],
-          [21, "*Ging*, fue; *gab*, dio; *sah*, vio. La consonante queda: **g**in**g** de *gehen*, ga**b** de *geben*, **s**ah de *sehen*."]
+          [21, "*Ging*, fue; *gab*, dio; *sah*, vio. *Ga**b*** guarda la **b** de *ge**b**en*, y ***s**ah*, la **s** de ***s**ehen*. El que queda, *ging*, es de *gehen*."]
         ],
         items: [
           [9, "Er ___ jeden Tag zu Fuß zur Arbeit.", "geht", "Va todos los días a pie al trabajo."],

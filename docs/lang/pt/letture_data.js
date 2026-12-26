@@ -225,7 +225,7 @@
         ["¿Hasta cuándo le van a contestar?", ["en dos semanas", "hasta el viernes", "hasta el lunes", "esa misma tarde"], "hasta el viernes"],
         ["¿Qué le llama la atención de la señora del ferry?", ["que no lo salude al sentarse", "que hable tan formal", "que sepa hablar español", "que hable como Bia"], "que hable tan formal"]
       ],
-      hunt: { label: "Tocá los pronombres átonos, sueltos o pegados al verbo (el de «eu o vi» no cuenta)", targets: ["me", "te", "se", "contatá-lo", "conhecê-la"] } },
+      hunt: { label: "Tocá *me, te, se, lhe, o, a*, sueltos o pegados al verbo (el de «eu o vi» no cuenta)", targets: ["me", "te", "se", "contatá-lo", "conhecê-la"] } },
 
     { id: "ep7", week: 18, n: 7, level: "B1", emoji: "✉️", title: "A proposta",
       grammar: "futuro do pretérito (condicional)",
@@ -1355,7 +1355,7 @@
         ["¿Por qué los brasileños prefieren «dele» y «dela»?", ["porque «seu» es ambiguo", "porque «seu» es muy formal", "porque «seu» es poco amable", "porque «seu» es de Portugal"], "porque «seu» es ambiguo"],
         ["¿De quién es el chocolate?", ["de Carol", "de Bia", "de Martín", "de Rafa"], "de Carol"]
       ],
-      hunt: { label: "Tocá los posesivos que concuerdan con el dueño, no con la cosa", targets: ["dele", "dela", "deles", "delas"] } },
+      hunt: { label: "Tocá *dele, dela, deles, delas*: cambian con el dueño, no con la cosa", targets: ["dele", "dela", "deles", "delas"] } },
 
     { id: "fl-gostar", week: 14, series: "flood", n: 5, level: "A2", emoji: "🍮",
       title: "Do que você gosta?", grammar: "gostar de",
@@ -1394,9 +1394,9 @@
         ["gosta", "gosto", "gostam", "gostamos", "gostei", "gostou"] } },
 
     { id: "fl-proclise", week: 16, series: "flood", n: 6, level: "A2", emoji: "📱",
-      title: "Me liga!", grammar: "pronome antes do verbo (próclise)",
+      title: "Me liga!", grammar: "pronome antes do verbo",
       flood: { target: "me / te / se antes del verbo", forms: ["me", "te", "se", "liga-me", "espero-te"], n: 18,
-               es: "Mirá dónde va el pronombre: en el Brasil que habla va antes del verbo, incluso al principio de la frase («Me liga!», «Te espero»), cosa imposible en español («¡Llamame!»). En Portugal va después: «Liga-me», «Espero-te»." },
+               es: "Mirá dónde va el pronombre: en el Brasil que habla va antes del verbo, incluso al principio de la frase («Me liga!», «Te espero»), también donde el castellano lo pone atrás («¡Llamame!»). En Portugal va después: «Liga-me», «Espero-te»." },
       text:
         "Quando falam, os brasileiros colocam o pronome antes do verbo, até no começo da frase. " +
         "Veja as mensagens do Martín e da Bia numa quinta-feira qualquer.\n\n" +
@@ -1424,7 +1424,7 @@
         ["¿Dónde se encuentran el sábado?", ["en la puerta de la casa de Bia", "en la casa de Martín", "en la casa de Carol", "en la puerta del subte"], "en la puerta del subte"],
         ["¿Qué dice la gramática sobre la escritura formal de Brasil?", ["que «me» va siempre primero", "que «me» no se usa nunca", "que «me» no va al principio", "que «me» suena a Portugal"], "que «me» no va al principio"]
       ],
-      hunt: { label: "Tocá todos los pronombres átonos, también los de Portugal", targets: ["me", "te", "se", "liga-me", "espero-te"] } },
+      hunt: { label: "Tocá todos los *me, te, se*, también los de Portugal", targets: ["me", "te", "se", "liga-me", "espero-te"] } },
 
     { id: "fl-tenhofeito", week: 21, series: "flood", n: 7, level: "B1", emoji: "🌧️",
       title: "Tem chovido muito", grammar: "pretérito perfeito composto",
@@ -1458,7 +1458,7 @@
         ["¿Qué viene vendiendo seu Almir?", ["más chopp que caldo verde", "caldo verde y paraguas", "lo mismo que siempre", "más caldo verde que chopp"], "más caldo verde que chopp"],
         ["¿Cómo se traduce casi siempre «he estudiado»?", ["estudei", "tenho estudado", "estudava", "tinha estudado"], "estudei"]
       ],
-      hunt: { label: "Tocá los auxiliares (tenho, tem, têm) y sus participios", targets: ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"], neutral: ["atrasado"] } },
+      hunt: { label: "Tocá *tenho, tem, têm* y la palabra que va con cada uno (feito, ido…)", targets: ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"], neutral: ["atrasado"] } },
 
     { id: "fl-futsubj", week: 27, series: "flood", n: 8, level: "B1", emoji: "🎆",
       title: "Réveillon em Copacabana", grammar: "futuro do subjuntivo",

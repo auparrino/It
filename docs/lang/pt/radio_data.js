@@ -280,11 +280,11 @@
      "¿Cuándo va a ir Sofía a la boletería?",
      [
       "El sábado a la noche",
-      "Mañana, miércoles, a las dos",
+      "Mañana, miércoles, a la tarde",
       "El lunes a las seis de la tarde",
       "Hoy a las ocho y media"
      ],
-     "Mañana, miércoles, a las dos"
+     "Mañana, miércoles, a la tarde"
     ]
    ],
    "info": [

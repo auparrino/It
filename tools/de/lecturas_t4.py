@@ -562,7 +562,7 @@ Dies ist vielleicht kein Widerspruch, sondern eine Kunst: Nähe, in der man noch
             "emoji": "🥔",
             "title": "Erdäpfelsalat bleibt Erdäpfelsalat",
             "tema": "sociología",
-            "grammar": "el léxico de Austria y de Suiza (Jänner, Paradeiser, Grüezi) y la relación entre dialecto y estándar",
+            "grammar": "repaso: contar lo que opina otro (sie gehöre, man nehme) y «como si» (als ob … wohnte); para leer: Austria y Suiza",
             "text": """
 Kann man wegen eines Salats über Europa streiten? In Österreich schon. Im Juni 1994 stimmte das Land über den Beitritt zur Europäischen Union ab, und viele hatten Angst, darin zu verschwinden. Der Wiener Bürgermeister Helmut Zilk ließ Plakate kleben, auf denen stand: «Erdäpfelsalat bleibt Erdäpfelsalat.» Das war witzig und ernst zugleich. Es ging um Kartoffeln, gemeint war die Identität.
 
@@ -596,8 +596,8 @@ Wem gehört also die deutsche Sprache? Sie hat mehrere Zentren, sagt die Linguis
                 ["Im Protokoll stehen auch Wörter aus dem Recht.", "falsch", "Wörter aus Recht und Verwaltung fehlen"],
                 ["Im Protokoll stehen mehr als hundert österreichische Wörter.", "falsch", "ein eigenes Protokoll mit 23 österreichischen Wörtern"],
             ],
-            "hunt": {"label": "Tocá las palabras propias de Austria y de Suiza (las que en Alemania se dicen de otra manera)",
-                     "targets": ["erdäpfelsalat", "erdäpfel", "jänner", "paradeiser", "marille", "topfen", "heuer", "spital", "grüezi"]},
+            "hunt": {"label": "Tocá los verbos con los que el texto cuenta lo que opinan otros, y el del «como si»",
+                     "targets": ["gehöre", "stärke", "nehme", "wohnte"]},
         },
     ],
     52: [

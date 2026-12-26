@@ -94,7 +94,7 @@ var FAM = {
     for (var i = 0; i < w.length; i++) {
       var f = forms(low(w[i])).filter(function (x) { return x.tense === "futuro"; });
       if (f.length !== 1 || forms(low(w[i])).length !== 1 || /^(ir|ter|haver)$/.test(f[0].lemma) || /-/.test(f[0].lemma) || low(w[i + 1] || "") === "que") continue;      // será que
-      if (/^(o|a|os|as|me|te|se|lhe|lhes|nos)$/.test(low(w[i - 1] || ""))) return [];      // o jornal a publicará
+      if (/^(o|a|os|as|me|te|se|lhe|lhes|nos|todo|cada|no|este|esse|neste|nesse|próximo)$/.test(low(w[i - 1] || ""))) return [];      // o jornal a publicará; todo verão
       var ir = ["vou", null, "vai", "vamos", null, "vão"][f[0].p];
       if (!ir) return [];
       var v = w[i].replace(core(w[i]), (i ? ir : up(ir)) + " " + f[0].lemma);

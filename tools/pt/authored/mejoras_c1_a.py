@@ -123,7 +123,7 @@ fx(W, 2, "Solicito à Vossa Senhoria o envio do certificado de conclusão.", "à
    "crase. Con *a senhora*, sí: *solicito à senhora*.", prompt=FXF)
 fx(W, 0, "Prezado senhor, lhe informo que sua matrícula foi aprovada.", "lhe informo", "informo-lhe",
    "colocacao",
-   "La escritura formal no abre una oración con pronombre átono: *informo-lhe que…* (o *informo ao "
+   "La escritura formal no abre una oración con *me, te, se, lhe*: *informo-lhe que…* (o *informo ao "
    "senhor que…*). Hablando, en Brasil *lhe informo* es normal; en un mail formal, no.",
    goodAlt=["informo ao senhor"], prompt=FXF)
 fx(W, 1, "Venho, por meio desta, responder o seu e-mail do dia 3 de março.", "o seu", "ao seu",
@@ -275,15 +275,15 @@ tr(W, 0, "Los usuarios del tren se quejan de los atrasos y del precio del boleto
           ["dos atrasos e do preço da passagem"]),
    "En Brasil, *trem* (no *comboio*), *usuário* (no *utente*) y *passagem* para el boleto. "
    "«Quejarse de» es *reclamar de* o *queixar-se de*.", prompt=TRB)
-tr(W, 1, "En Portugal las vocales átonas casi desaparecen; por eso cuesta entender a los lisboetas.",
-   "Em Portugal as vogais átonas quase desaparecem; por isso é difícil entender os lisboetas.",
-   _combo(["Em Portugal as vogais átonas quase desaparecem; por isso",
-           "Em Portugal as vogais átonas quase desaparecem, e por isso",
-           "Em Portugal as vogais átonas quase somem; por isso"],
+tr(W, 1, "En Portugal las vocales sin acento casi desaparecen; por eso cuesta entender a los lisboetas.",
+   "Em Portugal as vogais sem acento quase desaparecem; por isso é difícil entender os lisboetas.",
+   _combo(["Em Portugal as vogais sem acento quase desaparecem; por isso",
+           "Em Portugal as vogais sem acento quase desaparecem, e por isso",
+           "Em Portugal as vogais sem acento quase somem; por isso"],
           ["é difícil entender", "fica difícil entender", "custa entender", "é difícil compreender"],
           ["os lisboetas"]),
    "«Cuesta» → *é difícil* o *custa*; *entender* lleva objeto directo, sin «a» personal: *entender "
-   "os lisboetas*. En Brasil, en cambio, las átonas se debilitan pero se oyen.")
+   "os lisboetas*. En Brasil, en cambio, esas vocales se debilitan pero se oyen.")
 tr(W, 2, "Angola y Mozambique siguen la norma de Portugal, aunque firmaron el Acuerdo de 1990.",
    "Angola e Moçambique seguem a norma de Portugal, embora tenham assinado o Acordo de 1990.",
    _combo(["Angola e Moçambique seguem"],
@@ -300,8 +300,8 @@ ty(W, 0, "Diz-me o que achaste do filme. (Portugal) → ___ o que você achou do
    alt=["Me fala", "Me conta", "Fala pra mim", "Diz pra mim", "Fala para mim", "Diz para mim"])
 ty(W, 0, "Ligaram-te do banco? (Portugal) → ___ do banco? (Brasil, fala)",
    "Te ligaram",
-   "Brasil pone el pronombre delante también al empezar la frase: *te ligaram*. Sin pronombre "
-   "átono, *ligaram para você*.",
+   "Brasil pone el pronombre delante también al empezar la frase: *te ligaram*. O con *para*: "
+   "*ligaram para você*.",
    alt=["Ligaram para você", "Ligaram pra você"])
 ty(W, 2, "O facto é que o registo do contacto se perdeu. (grafia de Portugal) → ___ se perdeu. "
          "(grafia do Brasil)",
@@ -319,6 +319,6 @@ fx(W, 2, "É freqüente ouvir sotaques do Nordeste nas ruas do Rio.", "freqüent
    "se sigue pronunciando.")
 fx(W, 1, "Se diz que o chiado carioca veio com a corte portuguesa em 1808.", "Se diz", "Diz-se",
    "colocacao",
-   "La escritura formal no empieza con pronombre átono: *diz-se que*. Hablando, en Brasil *se "
+   "La escritura formal no empieza con *me, te, se, lhe*: *diz-se que*. Hablando, en Brasil *se "
    "diz* al principio es normal. Y ojo: es una hipótesis discutida, no un hecho.",
    goodAlt=["Dizem"], prompt=FXF)

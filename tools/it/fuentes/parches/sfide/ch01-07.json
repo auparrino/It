@@ -2341,7 +2341,7 @@
     "alt": [
      "Sì, penso a loro spesso."
     ],
-    "note": "Con personas se usa el pronombre tónico «a loro», no «ci»."
+    "note": "Con personas se dice «a loro», no «ci»."
    }
   ]
  },
@@ -2552,7 +2552,7 @@
   ]
  },
  "r07-01f": {
-  "consigna": "Completá con pronombres tónicos (los que van después de preposición).",
+  "consigna": "Completá con lo que va después de una preposición (*con, per, da, secondo*): *me, te, lui, lei, Lei, noi, voi, loro*.",
   "interactive": true,
   "items": [
    {
@@ -2585,12 +2585,12 @@
     "stem": "Secondo ___ (nosotros) è pericoloso farlo, e secondo ___ (ustedes)?",
     "answer": "noi | voi",
     "alt": [],
-    "note": "«Secondo» + pronombre tónico: secondo noi, secondo voi."
+    "note": "Después de «secondo» van noi y voi, sin cambios."
    }
   ]
  },
  "r07-02g": {
-  "consigna": "Uní las dos oraciones con «o» (a y b) o con «e anche» (c y d), usando pronombres tónicos.",
+  "consigna": "Uní las dos oraciones con «o» o con «e anche», nombrando a las personas después del verbo (*me, te, lui, lei, loro*).",
   "interactive": true,
   "items": [
    {
@@ -2599,7 +2599,7 @@
     "stem": "Mi porti al cinema? Lo porti al cinema? → Porti al cinema ___? (¿Me llevás a mí o a él al cine?)",
     "answer": "me o lui",
     "alt": [],
-    "note": "Para contrastar dos objetos se usan pronombres tónicos después del verbo."
+    "note": "Para poner a dos personas una al lado de la otra se usan *me* y *lui*, después del verbo."
    },
    {
     "label": "b",
@@ -2615,7 +2615,7 @@
     "stem": "Li chiamerò. Chiamerò Gina. → Chiamerò ___. (Los voy a llamar a ellos y también a Gina.)",
     "answer": "loro e anche Gina",
     "alt": [],
-    "note": "Con dos objetos coordinados se usa el pronombre tónico: loro."
+    "note": "Son dos nombres unidos con *e*, así que *li* no alcanza: va *loro*, después del verbo."
    },
    {
     "label": "d",
@@ -2699,7 +2699,7 @@
     ],
     "answer": "sé",
     "alt": [],
-    "note": "*da sé* = «por sí mismos, solos»: *sé* es el pronombre reflexivo tónico, con acento."
+    "note": "*da sé* = «por sí mismos, solos»: *sé* lleva tilde para no confundirse con *se* («si»)."
    },
    {
     "label": "f",
@@ -2718,104 +2718,112 @@
   ]
  },
  "r07-04f": {
-  "consigna": "Decidí si el pronombre marcado es un pronombre sujeto o un pronombre tónico (después de preposición o como objeto).",
+  "consigna": "Elegí la forma que va: *io, tu, lui* si es quien hace la acción; *me, te, se, lui, lei* después de una preposición (*a, di, da, su*) o detrás del verbo.",
   "interactive": true,
   "items": [
    {
     "label": "a",
     "type": "choice",
-    "stem": "L'attrice farà girare un film su «se stessa».",
+    "stem": "L'attrice farà girare un film su ___ stessa. (sobre sí misma)",
     "options": [
-     "sujeto",
-     "tónico"
+     "se",
+     "si",
+     "la"
     ],
-    "answer": "tónico",
+    "answer": "se",
     "alt": [],
-    "note": "Va después de «su»: sobre sí misma."
+    "note": "Después de *su* va *se*: *su se stessa*. *Si* y *la* van con un verbo."
    },
    {
     "label": "b",
     "type": "choice",
-    "stem": "È la sua vera storia raccontata da «lei stessa».",
+    "stem": "È la sua vera storia, raccontata da ___ stessa. (por ella misma)",
     "options": [
-     "sujeto",
-     "tónico"
+     "lei",
+     "la",
+     "le"
     ],
-    "answer": "tónico",
+    "answer": "lei",
     "alt": [],
-    "note": "Va después de «da»: por ella misma."
+    "note": "Después de *da* va *lei*. *La* y *le* van con un verbo."
    },
    {
     "label": "c",
     "type": "choice",
-    "stem": "«Conosci te stesso» è un motto greco.",
+    "stem": "«Conosci ___ stesso» è un motto greco. (conócete a ti mismo)",
     "options": [
-     "sujeto",
-     "tónico"
+     "te",
+     "ti",
+     "tu"
     ],
-    "answer": "tónico",
+    "answer": "te",
     "alt": [],
-    "note": "Es el objeto de «conosci»: conócete a ti mismo."
+    "note": "Va detrás del verbo y con *stesso*: *te stesso*. *Tu* sería el que conoce, y *ti* iría pegado: *conosciti*."
    },
    {
     "label": "d",
     "type": "choice",
-    "stem": "È inutile biasimare gli altri: «tu stesso» sei il problema.",
+    "stem": "È inutile biasimare gli altri: ___ stesso sei il problema. (vos mismo)",
     "options": [
-     "sujeto",
-     "tónico"
+     "tu",
+     "te",
+     "ti"
     ],
-    "answer": "sujeto",
+    "answer": "tu",
     "alt": [],
-    "note": "Es el sujeto de «sei»: vos mismo."
+    "note": "Es quien «es» el problema, así que va *tu*: *tu stesso sei*."
    },
    {
     "label": "e",
     "type": "choice",
-    "stem": "Sono disposto ad andare «io stesso» a prenderti.",
+    "stem": "Sono disposto ad andare ___ stesso a prenderti. (yo mismo)",
     "options": [
-     "sujeto",
-     "tónico"
+     "io",
+     "me",
+     "mi"
     ],
-    "answer": "sujeto",
+    "answer": "io",
     "alt": [],
-    "note": "Refuerza el sujeto: yo mismo."
+    "note": "Es quien va a ir, así que va *io*: *io stesso*."
    },
    {
     "label": "f",
     "type": "choice",
-    "stem": "Il blog s'intitola «Lettere a me stesso».",
+    "stem": "Il blog s'intitola «Lettere a ___ stesso». (a mí mismo)",
     "options": [
-     "sujeto",
-     "tónico"
+     "me",
+     "mi",
+     "io"
     ],
-    "answer": "tónico",
+    "answer": "me",
     "alt": [],
-    "note": "Va después de «a»: a mí mismo."
+    "note": "Después de *a* va *me*: *a me stesso*."
    },
    {
     "label": "g",
     "type": "choice",
-    "stem": "Il ministro parla a vanvera; lo ha detto «lui stesso».",
+    "stem": "Il ministro parla a vanvera: lo ha detto ___ stesso. (él mismo)",
     "options": [
-     "sujeto",
-     "tónico"
+     "lui",
+     "gli",
+     "lo"
     ],
-    "answer": "sujeto",
+    "answer": "lui",
     "alt": [],
-    "note": "Es el sujeto de «ha detto»: él mismo."
+    "note": "Es quien lo dijo, así que va *lui*: *lui stesso*."
    },
    {
     "label": "h",
     "type": "choice",
-    "stem": "Poveretto, dopo la morte della moglie è diventato l'ombra di «se stesso».",
+    "stem": "Poveretto, dopo la morte della moglie è diventato l'ombra di ___ stesso. (de sí mismo)",
     "options": [
-     "sujeto",
-     "tónico"
+     "se",
+     "si",
+     "lo"
     ],
-    "answer": "tónico",
+    "answer": "se",
     "alt": [],
-    "note": "Va después de «di»: la sombra de sí mismo."
+    "note": "Después de *di* va *se*: *di se stesso*."
    }
   ]
  },

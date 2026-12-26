@@ -365,5 +365,5 @@ li(45, "Se n'è andato senza dire niente.",
 li(45, "Non ce la faccio più.", ["Non la faccio più.", "Non ce l'ho fatta più."],
    "*non ce la faccio più* (no doy más) es presente: «che la fáccio». *Non la faccio più* sería «no la hago más» (una torta, por ejemplo).")
 di(45, "Me la sono cavata, ma ci ho messo un'ora.",
-   "Dos verbos pronominales en pasado: *cavarsela* con *essere* y el participio en *-a*, y *metterci* (tardar) con *avere*: "
+   "Dos verbos con palabritas fijas, en pasado: *cavarsela* con *essere* y el participio en *-a*, y *metterci* (tardar) con *avere*: "
    "*ci ho messo*.")

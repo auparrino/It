@@ -135,7 +135,7 @@
           text: "En Fragmentos de un discurso amoroso (1977), Barthes describió la espera como una obra de teatro en varios actos: primero uno calcula la demora, después se enoja, después se angustia, y al final vive el duelo de alguien que tal vez solo perdió el tranvía. Lo que define al que ama, dice, es que espera. Velia recorre esos actos en un balcón, con una diferencia: ella sabe que su miedo tiene motivos." } },
 
       { id: "pu-15", week: 10, level: "A2", emoji: "🔢", title: "Cinque, cinque, uno, due…",
-        tema: "sociología", grammar: "pronombres átonos: lo, la, li, gli",
+        tema: "sociología", grammar: "lo, la, li, gli: los que van con el verbo",
         text: "Giovedì 12 giugno la polizia cerca dei testimoni e li trova. Sono due ragazzini, Renato e Amilcare. Hanno dieci anni e giocano spesso sul Lungotevere.\n\n" +
           "I poliziotti li ascoltano. Tre uomini aggrediscono Giacomo, ma lui lotta e butta a terra un uomo. Un altro gli dà un pugno. Renato va vicino, e un uomo gli dà uno schiaffo: via di qui! Poi portano Giacomo verso l'auto e lo chiudono dentro. L'auto parte, e il clacson copre le grida.\n\n" +
           "Chi è l'uomo dello schiaffo? Renato non lo conosce, ma ricorda bene la sua faccia.\n\n" +
@@ -162,7 +162,7 @@
           text: "En 1968, los psicólogos John Darley y Bibb Latané hicieron creer a unos estudiantes que alguien se descomponía en la pieza de al lado. Quien creía ser el único que lo oía casi siempre pedía ayuda; quien pensaba que había otros escuchando, muchas menos veces. La responsabilidad, repartida, se diluye. Por eso valen tanto un abogado que anota, dos porteros con un calendario y un chico que no se calla: ninguno le dejó la tarea a otro." } },
 
       { id: "pu-16", week: 10, level: "A2", emoji: "🧵", title: "Un filo di speranza",
-        tema: "filosofía", grammar: "pronombres átonos y tónicos",
+        tema: "filosofía", grammar: "lo, la, le con el verbo; lei, lui sueltos",
         text: "A metà giugno Velia va a Palazzo Chigi. Vuole vedere Mussolini, e lui la riceve. Il colloquio è breve, in piedi.\n\n" +
           "Velia non lo prega. Gli fa poche domande, fredde e sicure. Mussolini le risponde: «Un filo di speranza c'è». Anni dopo, in una lettera, Velia ricorda ancora quelle parole e quell'uomo. Secondo lei, in quella stanza, l'uomo che ha paura è lui.\n\n" +
           "Fuori c'è una macchina del governo: può portarla a casa. Velia non la vuole e prende un taxi.\n\n" +

@@ -84,7 +84,7 @@
        (Diagnosi.PORTUNOL), manda esa. */
     interlang: {
       title: "📓 Cuaderno de portuñol",
-      blurb: "Las interferencias del español que se fosilizan. Verde: catorce días sin ese error.",
+      blurb: "Los errores que el castellano te hace cometer y que, si nadie los corrige, se quedan. Verde: catorce días sin ese error.",
       list: function () { return (root.Diagnosi && root.Diagnosi.PORTUNOL) || PORTUNOL; }
     },
 

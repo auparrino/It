@@ -935,16 +935,15 @@
     if (!repLeer) return "";
     var ep = repLeer.ep, mine = {}, k = 0;
     repLeer.targets.forEach(function (t, j) { mine[t.i] = j; });
-    glossIndex = [];
     var body = Letture.paragraphs(ep).map(function (par) {
       return "<p>" + Letture.tokens(par).map(function (t) {
         var i = k++, g = Letture.glossFor(ep, t), j = mine[i];
         if (j != null && repLeer.done[j] == null)
           return '<span class="w ' + (repLeer.targets[j].gram ? "rlg" : "mcg") + '" data-rl="' + j + '" role="button" tabindex="0">' + esc(t) + "</span>";
-        if (j != null) glossIndex[i] = repLeer.targets[j].gram ? Letture.bare(t) + " — " + plain(repLeer.targets[j].gram.x) : repLeer.targets[j].w + " — " + repLeer.targets[j].es;
-        else if (g) glossIndex[i] = Letture.visto(t) + " — " + g;
+        if (j != null) g = repLeer.targets[j].gram ? Letture.bare(t) + " — " + plain(repLeer.targets[j].gram.x) : repLeer.targets[j].w + " — " + repLeer.targets[j].es;
+        else if (g) g = Letture.visto(t) + " — " + g;
         else return '<span class="w">' + esc(t) + "</span>";
-        return '<span class="w gl' + (j != null ? repLeer.done[j] ? " rlok" : " rlno" : "") + '" data-gl="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
+        return '<span class="w gl' + (j != null ? repLeer.done[j] ? " rlok" : " rlno" : "") + '" data-gl="' + i + '" data-es="' + esc(g) + '" role="button" tabindex="0">' + esc(t) + "</span>";
       }).join(" ") + "</p>";
     }).join("");
     var tot = repLeer.targets.length, left = tot - repLeer.n, nG = repLeer.targets.filter(function (t) { return t.gram; }).length;
@@ -1755,7 +1754,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v5.2";
+  var APP_VERSION = "v5.3";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -2094,13 +2093,11 @@
     return html;
   }
 
-  var glossIndex = [];
-
   // Text of an episode as tappable words.  mode "read": glossed words open
-  // their meaning; mode "hunt": every word can be selected.
+  // their meaning; mode "hunt": every word can be selected.  The meaning goes in
+  // the word itself (data-es): there can be several texts on one screen.
   function renderText(ep, mode, enh) {
     var k = 0;
-    glossIndex = [];
     var forms = enh && ep.flood ? ep.flood.forms : null;
     var isForm = function (t) { return forms && (forms.indexOf(Letture.bare(t)) >= 0 || forms.indexOf(Letture.core(t)) >= 0); };
     // Multiple-choice glosses: these words are asked, not told, until answered.
@@ -2118,12 +2115,10 @@
           }
           var g = Letture.glossFor(ep, t);
           if (g && mc[i]) {
-            glossIndex[i] = Letture.visto(t) + " — " + g;
-            return '<span class="w mcg' + (isForm(t) ? " form" : "") + '" data-k="' + i + '" data-mc="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
+            return '<span class="w mcg' + (isForm(t) ? " form" : "") + '" data-k="' + i + '" data-mc="' + i + '" data-es="' + esc(Letture.visto(t) + " — " + g) + '" role="button" tabindex="0">' + esc(t) + "</span>";
           }
           if (g) {
-            glossIndex[i] = Letture.visto(t) + " — " + g;
-            return '<span class="w gl' + (isForm(t) ? " form" : "") + '" data-k="' + i + '" data-gl="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
+            return '<span class="w gl' + (isForm(t) ? " form" : "") + '" data-k="' + i + '" data-gl="' + i + '" data-es="' + esc(Letture.visto(t) + " — " + g) + '" role="button" tabindex="0">' + esc(t) + "</span>";
           }
           return '<span class="w' + (isForm(t) ? " form" : "") + '" data-k="' + i + '">' + esc(t) + "</span>";
         }).join(" ") + "</p>";
@@ -2252,13 +2247,21 @@
       var lema = toque ? g[0].replace(/^(?:der|die|das|ο|η|το|οι|τα)\s+/, "") : g[0];
       return nucleo(lema).some(function (w) { return pide.indexOf(w) >= 0; }) ? dice(g[1]) : lema + " — " + dice(g[1]);
     }
-    var at = 0;
-    return raw.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/).map(function (t, k) {
+    var at = 0, trozos = [];
+    // «porta-voz» is not a door: the whole word when the dictionary has it, or else its pieces
+    raw.split(/([A-Za-zÀ-ÿ]+(?:-[A-Za-zÀ-ÿ]+)+)/).forEach(function (t, k) {
+      var p = k % 2 && (D[t.toLowerCase()] || D[t]) ? ["", t, ""] : t.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/);
+      if (trozos.length) trozos[trozos.length - 1] += p.shift();
+      trozos = trozos.concat(p);
+    });
+    return trozos.map(function (t, k) {
       var desde = at; at += t.length;
       if (k % 2 === 0) return esc(t);
       var min = t.toLowerCase(), g = D[min], N = t !== min && D[t], sep = toque && separable(raw, desde, t);   // German: Suche is not suche
       if (toque && /(^|[^\p{L}])(Herrn?|Frau|Familie)\s+$/u.test(raw.slice(0, desde))) return esc(t);              // Herr Müller is not a miller
       if (sep) { g = sep; N = null; }
+      // inside a sentence a German capital is a noun: «der Preis», never what *preis* also is
+      if (g && N && toque && LG.code === "de" && /[^\s.!?:…«»„“"(–—\/→_-]\s*$/.test(raw.slice(0, desde))) g = null;
       if (!g && !N) return esc(t);
       stemGloss.push((N && g ? [g, N] : [N || g]).map(nota).join(" · "));
       return '<span class="w gl' + (Math.min(N ? N[2] : 99, g ? g[2] : 99) > week ? " new" : "") + '" data-sg="' +
@@ -2339,7 +2342,7 @@
         persist();
         span.classList.remove("mcg"); span.classList.add("gl");
         span.removeAttribute("data-mc"); span.dataset.gl = i;
-        span.onclick = function () { showGloss(glossIndex[i]); speak(Letture.bare(span.textContent), false); };
+        span.onclick = function () { showGloss(span.dataset.es); speak(Letture.bare(span.textContent), false); };
         if (ok) setTimeout(function () { box.classList.remove("on"); }, 900);
         else glosaPorque(box, o.word, o.answer, o.options[+b.dataset.mco], ep, i, o.options);
       };
@@ -7625,7 +7628,7 @@
     });
     document.querySelectorAll("[data-gl]").forEach(function (b) {
       b.onclick = function () {
-        lookUp(glossIndex[+b.dataset.gl], Letture.bare(b.textContent), +b.dataset.gl);
+        lookUp(b.dataset.es, Letture.bare(b.textContent), +b.dataset.gl);
         glossWhy(b);
         speak(Letture.bare(b.textContent), false);
       };
@@ -10114,8 +10117,7 @@
       return String(s).split(/(\s+)/).map(function (t) {
         var g = /\S/.test(t) && Letture.glossFor(ep, t);
         if (!g) return esc(t);
-        glossIndex.push(Letture.visto(t) + " — " + g);
-        return '<span class="w gl" data-gl="' + (glossIndex.length - 1) + '" role="button" tabindex="0">' + esc(t) + "</span>";
+        return '<span class="w gl" data-gl="0" data-es="' + esc(Letture.visto(t) + " — " + g) + '" role="button" tabindex="0">' + esc(t) + "</span>";
       }).join("");
     },
     // the lesson of a chain, when something was missed (apoyo.js)

@@ -763,7 +763,7 @@
     "pode|pôde": "*pôde* con circunflejo es el pasado (pudo); *pode*, el presente (puede).",
     "tem|têm": "*têm* con circunflejo es el plural (eles têm); *tem*, el singular (ele tem).",
     "vem|vêm": "*vêm* con circunflejo es el plural (eles vêm); *vem*, el singular (ele vem).",
-    "nos|nós": "*nós* con tilde es el pronombre sujeto (nosotros); *nos* es átono (nos vemos) o *em + os*.",
+    "nos|nós": "*nós* con tilde es el pronombre sujeto (nosotros); *nos* va con el verbo (nos vemos) o *em + os*.",
     "a|há": "*há* es el verbo haver (hay, hace: há dois anos); *a* es artículo o preposición.",
     "ha|há": "*há* lleva tilde: es el verbo haver (hay, hace: há dois anos).",
     "avo|avó": "*avó* (ó abierta) es la abuela; *avô* (ô cerrada), el abuelo.",
@@ -917,7 +917,7 @@
       explain: "La terminación sin acento se escribe *-am*: " + it(e) + " (falam, falaram, eram). *-ão* lleva el acento: falarão (futuro), são, estão." };
     if (/am$/.test(g) && e === g.replace(/am$/, "ão") && verbForms(e).some(function (v) { return v.tense === "futuro"; })) return { cat: "tempo", slip: false,
       hint: "¿Pasado o futuro?",
-      explain: it(e) + " (futuro, tónica en -ão); " + it(g) + " es otro tiempo (átona en -am)." };
+      explain: it(e) + " (futuro, con la fuerza en -ão); " + it(g) + " es otro tiempo (la -am va sin fuerza)." };
 
     if (g === "no" && e === "não") return { cat: "espanol", slip: false,
       hint: "¿Es la negación o *em + o*?",
@@ -2154,7 +2154,7 @@
       hint: it(w) + " es un pronombre del español.",
       explain: it(w) + " es español y acá sobra." };
     if (/^(se|me|te)$/.test(w) && /^(acord|morr|ri|sai|volt|ficou|fico|fica)/.test(next)) return { cat: "pronome", slip: false,
-      hint: "Ese verbo no es pronominal en portugués.",
+      hint: "Ese verbo va sin *me, te, se* en portugués.",
       explain: "Sobra " + it(w) + ": *acordar* (despertarse), *morrer* (morirse), *rir* (reírse), *sair* (irse), *ficar* (quedarse) van sin pronombre." };
     if (ARTICLES[w] && next && PLACE_NOART.test(next)) return { cat: "articulo", slip: false,
       hint: "Sobra el artículo: ¿es una ciudad?",
@@ -2663,7 +2663,7 @@
       ["amo você, vi ele", "te amo / o amo, o vi", "el pronombre de objeto después del verbo"],
       ["tem gente", "há gente", "tem por «hay»"],
       ["chegar no, ir na", "chegar ao, ir à", "em con verbos de movimiento"],
-      ["me dá, me chamo (al empezar)", "dá-me, chamo-me", "pronombre átono al comienzo"],
+      ["me dá, me chamo (al empezar)", "dá-me, chamo-me", "*me, te, se* al comienzo"],
       ["a gente vai", "nós vamos", "(a gente es correcto también en lo escrito corriente)"]
     ]
   };
@@ -2918,7 +2918,7 @@
     var a = e[i], b = e[i + 1];
     var swap = b != null && g[i] === b && g[i + 1] === a;
     if (!swap) {
-      return "Acá *" + a + "* va en otro lugar." + whole + " El orden básico es el del español: sujeto, verbo y complementos; lo que cambia son unos pocos casos (el pronombre átono, *não* pegado al verbo).";
+      return "Acá *" + a + "* va en otro lugar." + whole + " El orden básico es el del español: sujeto, verbo y complementos; lo que cambia son unos pocos casos (dónde van *me, te, se*, y *não* pegado al verbo).";
     }
     var why;
     if (INTENS.test(b) && e[i + 2] && !INTENS.test(a)) why = "*" + b + "* va delante de la palabra que intensifica, como «muy» en español: *" + b + " " + e[i + 2] + "*.";
@@ -3120,9 +3120,9 @@
     }
     if (formalHit) {
       res.cat = "colocacao"; res.label = LABEL.colocacao; res.verdict = "quasi"; res.slip = true; res.all = ["colocacao"];
-      res.hint = "En el habla está bien; en lo escrito formal, ¿se empieza con un pronombre átono (me, te, se, lhe)?";
+      res.hint = "En el habla está bien; en lo escrito formal, ¿se empieza con *me, te, se, lhe*?";
       var mesoc = formalHit.form.split("-").length === 3;
-      res.explain = "En la escritura formal no se empieza una oración (ni una parte después de coma) con un pronombre átono (me, te, se, lhe, o, a): " + it(formalHit.form) +
+      res.explain = "En la escritura formal no se empieza una oración (ni una parte después de coma) con *me, te, se, lhe, o, a*: " + it(formalHit.form) +
         (mesoc ? " (con futuro y condicional, el pronombre va en el medio: es la mesóclise)" : "") +
         ". En el habla de Brasil, *" + formalHit.c + " " + formalHit.v + "* es lo normal.";
       res.given.forEach(function (w) { if (w.w === formalHit.c) w.bad = true; });
@@ -3257,7 +3257,7 @@
       found.push({ d: clit
         ? { cat: "colocacao", slip: false,
             hint: "Las palabras están bien; revisá dónde va el pronombre.",
-            explain: "En Brasil el pronombre átono (me, te, se, lhe, o, a) va antes del verbo (" + it(clit) + " + verbo: *me chamo, te amo, se vende*), y siempre delante después de *não, que, quem, já* y los adverbios." }
+            explain: "En Brasil *me, te, se, lhe, o, a* van antes del verbo (" + it(clit) + " + verbo: *me chamo, te amo, se vende*), y siempre delante después de *não, que, quem, já* y los adverbios." }
         : { cat: "orden", slip: false,
             hint: "Están todas las palabras, pero no en el orden portugués.",
             explain: orderExplain(g, e, target) },
@@ -3422,7 +3422,7 @@
     ["perfeito_composto", "«he comido» = comi; tenho comido = vengo comiendo"],
     ["futuro_subj", "futuro do subjuntivo: quando eu for, se eu tiver"],
     ["inf_pessoal", "infinitivo pessoal: para eles saberem"],
-    ["genero", "heterogenéricos: o leite, a árvore, a viagem, o nariz"],
+    ["genero", "género distinto del español: o leite, a árvore, a viagem, o nariz"],
     ["crase", "crase: vou à praia, às três"],
     ["nasal", "nasales: não, mãe, bom, também"],
     ["falso_amigo", "falsos amigos: esquisito, polvo, borracha, oficina"],

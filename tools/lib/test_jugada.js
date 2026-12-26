@@ -21,12 +21,30 @@ ok(/id="elsig">Seguir/.test(EL) && /S\.stop = x\.pick === x\.bien \? null/.test(
   ok(z[1].test(fs.readFileSync(path.join(__dirname, "..", "..", "docs", "js", z[0] + ".js"), "utf8")), z[0] + ".js: la corrección no ofrece «Explicame este error»");
 });
 
+// the ear pairs never offer an invented word («grazie / grasie»), nor names of grammar in the note
+["it", "pt"].forEach(function (l) {
+  var x = pack(l); if (!x.Suoni) return;
+  for (var k = 0; k < 30; k++) x.Suoni.session({ cards: {} }, 40).forEach(function (i) { if (i.type === "coppia") ok(!/no existe|error frecuente/.test((i.es || []).join(" ")), l + ": par con una palabra inventada: " + i.options); });
+});
 // «encontrá el error»: sending the error back untouched is never right (from 4.x to 5.1 Portuguese took «Passa-me» for «Me passa»)
 ok(/var right = sinTocar \? false :/.test(APP), "encontrá el error: mandar el error sin tocar no puede estar bien");
 // and what is given as right does not keep the error, nor leaves another one (Greek el29-017: «από τους Αθηναίοι»)
 var GR = /(?<![\p{L}])(τους|στους|τον|στον)\s+[\p{L}]+(οι|ος)(?![\p{L}])/u;
 pack.data("el", "course.json").items.forEach(function (i) {
   [i.answer].concat(i.accept || []).forEach(function (s) { ok(!GR.test(String(s)), "el " + i.id + ": artículo en acusativo y nombre en nominativo: " + s); });
+});
+
+// the Spanish prompt sent back is never «Casi», however few words change (until 5.2: 53 translations in Italian and Portuguese)
+["it", "pt"].forEach(function (l) {
+  var x = pack(l), co = pack.data(l, "course.json"), N = x.Engine.normalise; x.Juez.curso = co;
+  co.items.forEach(function (i) {
+    if (i.type !== "translate") return;
+    var s = i.stem.replace(/\s*\([^)]*\)/g, "").trim();
+    if ([i.answer].concat(i.accept || []).some(function (a) { return N(a) === N(s); })) return;
+    var J = x.Juez.juzga(i, s, { semana: 20 });
+    ok(J.verdict !== x.Engine.VERDICT.RIGHT, l + " " + i.id + ": la consigna en castellano, dada por buena: " + s);
+    if (J.verdict === x.Engine.VERDICT.WRONG && J.d.hint) ok(!/Casi/.test(x.Devolucion.promptVerdict(s, J.accept, J.d)), l + " " + i.id + ": la consigna en castellano sale «Casi»: " + s);
+  });
 });
 
 pack.ALL.forEach(function (l) {

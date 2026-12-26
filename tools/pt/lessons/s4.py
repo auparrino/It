@@ -1155,8 +1155,8 @@ LESSONS = {
            "*giro* (PT) = *bonito* (BR)."]},
 
  {"h": "Sonidos: Portugal se come las vocales",
-  "q": [{"prompt": "Un portugués dice algo como «tlfón». ¿Qué palabra es?", "answer": "telefone", "options": ["telefone", "talvez", "tufão"], "why": "Portugal se come las vocales sin acento: de *telefone* quedan la *t*, la *l* y la *f*, y la *o* fuerte."}, {"prompt": "¿Dónde se pronuncian todas las vocales átonas?", "answer": "en Brasil", "options": ["en Brasil", "en Portugal", "en los dos"], "why": "Brasil las dice todas, y por eso se le entiende antes. Portugal se las come."}],
-  "r": "En Portugal las vocales átonas casi desaparecen (*telefone* ≈ "
+  "q": [{"prompt": "Un portugués dice algo como «tlfón». ¿Qué palabra es?", "answer": "telefone", "options": ["telefone", "talvez", "tufão"], "why": "Portugal se come las vocales sin acento: de *telefone* quedan la *t*, la *l* y la *f*, y la *o* fuerte."}, {"prompt": "¿Dónde se pronuncian todas las vocales sin acento?", "answer": "en Brasil", "options": ["en Brasil", "en Portugal", "en los dos"], "why": "Brasil las dice todas, y por eso se le entiende antes. Portugal se las come."}],
+  "r": "En Portugal las vocales sin acento casi desaparecen (*telefone* ≈ "
        "«tlfón»). En Brasil se pronuncian todas, y *ti / di* suenan «chi / "
        "yi».",
   "ex": [["*telefone*", "BR: te-le-FÔ-ni · PT: tlfón"],

@@ -982,7 +982,7 @@
           ],
           [
             "¿Qué dice la sentencia sobre los motivos?",
-            ["dice que fue solo por celos", "dice que fue por la locura", "nombra tres y no elige uno"],
+            ["nombra uno solo: los celos", "nombra uno solo: la locura", "nombra tres y no elige uno"],
             "nombra tres y no elige uno"
           ],
           [

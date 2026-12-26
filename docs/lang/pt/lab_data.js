@@ -68,7 +68,7 @@
       ex: [["razón", "razão"], ["corazón", "coração"]],
       words: [["razón", "razão"], ["corazón", "coração"], ["opinión", "opinião"],
               ["región", "região"], ["religión", "religião"], ["unión", "união"],
-              ["avión", "avião"], ["limón", "limão"], ["balcón", "balcão"],
+              ["avión", "avião"], ["limón", "limão"], ["melón", "melão"],
               ["ladrón", "ladrão"], ["algodón", "algodão"], ["millón", "milhão"]] },
 
     { id: "nh", week: 7, h: "ñ → nh",
@@ -96,12 +96,12 @@
               ["higo", "figo"], ["horno", "forno"], ["hervir", "ferver"], ["herida", "ferida"]] },
 
     { id: "ch", week: 10, h: "ll- / pl- / cl- / fl- → ch- / pr- / cr- / fr-",
-      body: "La **ll-** inicial del español suele ser **ch-**: *llamar → chamar*, *lleno → cheio*. Y la **l** después de consonante muchas veces se vuelve **r**: *plaza → praça*, *blanco → branco*, *flaco → fraco*, *iglesia → igreja* (pero no siempre: *claro*, *flor*, *planta*, *blusa*).",
+      body: "La **ll-** inicial del español suele ser **ch-**: *llamar → chamar*, *lleno → cheio*. Y la **l** después de consonante muchas veces se vuelve **r**: *plaza → praça*, *blanco → branco*, *obligar → obrigar*, *iglesia → igreja* (pero no siempre: *claro*, *flor*, *planta*, *blusa*).",
       ex: [["llave", "chave"], ["playa", "praia"]],
       words: [["lleno", "cheio"], ["llamar", "chamar"], ["llave", "chave"], ["llover", "chover"],
               ["llorar", "chorar"], ["llegar", "chegar"], ["plaza", "praça"], ["playa", "praia"],
               ["plato", "prato"], ["plata", "prata"], ["placer", "prazer"], ["plazo", "prazo"],
-              ["blanco", "branco"], ["flaco", "fraco"], ["iglesia", "igreja"], ["regla", "regra"]] },
+              ["blanco", "branco"], ["esclavo", "escravo"], ["iglesia", "igreja"], ["regla", "regra"]] },
 
     { id: "ele", week: 11, h: "La l entre vocales cae",
       body: "En portugués la **l** latina entre vocales desapareció: *salir → sair*, *volar → voar*, *color → cor*, *dolor → dor*, *cielo → céu*. Por eso *malo* es *mau* y *solo* (solamente) es *só*. Es una tendencia de las palabras heredadas, con muchas excepciones: *calor*, *vela*, *sala*, *mala*, *bala*.",

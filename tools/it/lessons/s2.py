@@ -1914,7 +1914,7 @@ LESSONS = {
    ["Mi *è piaciuta* la cena.", "Me gustó la cena."]],
   "warn": "Con *ho*, el final cambia solo si delante hay *lo, la, li, le* o *ne*: *le ho vist**e***.",
   "more": [("Con *essere*, el participio concuerda con el sujeto: *Anna è uscita*, *i ragazzi sono "
-    "arrivati*. También van con *essere* los pronominales (*mi sono accorto*) y los "
+    "arrivati*. También van con *essere* los verbos con *mi, ti, si* (*mi sono accorto*) y los "
     "impersonales (*è successo*).")]},
 
  {"h": "Raíces de futuro y condizionale",

@@ -21,6 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 LEVEL_WEEK = {"A1": 1, "A2": 9, "B1": 19, "B2": 31, "C1": 43}
 
 _IDX = None
+_SENSES = None
 _GLOSS = None
 
 
@@ -198,16 +199,116 @@ def is_cognate(pt, es_gloss):
     return False
 
 
+# --- varios sentidos de una misma forma --------------------------------------
+# «dados» es «datos» y también «dados» de *dar*; «fora» es «afuera» y también
+# «había sido»: con uno solo, la tarjeta de tocar una palabra decía otra cosa.
+_CLITICOS = set("me te se nos vos lhe lhes o a os as lo la los las no na nas "
+                "ei ás á emos ão ia ias íamos iam".split())
+
+
+def _gloss_words(g):
+    return {w for w in re.split(r"[^a-z]+", _strip(g.lower())) if len(w) > 2}
+
+
+def _same_family(l1, g1, l2, g2):
+    """*jogo* y *jogar*, *trabalho* y *trabalhar*: la misma idea, no un segundo
+    significado."""
+    if _strip(l1)[:4] != _strip(l2)[:4]:
+        return False
+    return bool({w[:2] for w in _gloss_words(g1)} & {w[:2] for w in _gloss_words(g2)})
+
+
+def senses_index():
+    """forma → todas sus lecturas [(lema, semana, glosa, es_verbo)]."""
+    global _SENSES
+    if _SENSES is not None:
+        return _SENSES
+    import sillabo
+    with open(os.path.join(ROOT, "docs", "lang", "pt", "data", "bank.json"), encoding="utf-8") as fh:
+        bank = json.load(fh)
+    out = {}
+
+    def put(form, lemma, level, gloss, verb):
+        form = str(form).lower().strip()
+        lst = out.setdefault(form, [])
+        if form and gloss and not any(x[0] == lemma and x[3] == verb for x in lst):
+            lst.append((lemma, LEVEL_WEEK.get(level, 19), gloss, verb))
+
+    for n in bank.get("nouns", []):
+        put(n[0], n[0], n[5], n[3], False)
+        put(n[2], n[0], n[5], n[3], False)
+    for w in bank.get("words", []):
+        put(w[0], w[0], w[3], w[1], False)
+    for a in bank.get("adjectives", []):
+        for f in a[:4]:
+            put(f, a[0], a[5], a[4], False)
+    for form, (gloss, level) in glossary().items():
+        if level not in ("N", "ES") and form not in out:
+            put(form, form, level, gloss, False)
+    verbs = {v[0]: v for v in bank.get("verbs", [])}
+    for form, infs in sillabo.lexicon().get("lemmas", {}).items():
+        for inf in infs:
+            if inf in verbs:
+                put(form, inf, verbs[inf][5], verbs[inf][1], True)
+    _SENSES = out
+    return out
+
+
+def _curated(name):
+    p = os.path.join(ROOT, "tools", "pt", "bank", "glossario.py")
+    return getattr(_load(p, "glossario_pt_" + name.lower()), name, {})
+
+
+def entry_of(tok, sensi=None):
+    """[lema, español, semana] de una forma, o None.  Primero lo revisado a mano
+    (bank/glossario.py SENSI); después el sentido que no es verbo, y el del
+    verbo como «también»."""
+    sensi = _curated("SENSI") if sensi is None else sensi
+    if tok in sensi:
+        lemma, es, wk = sensi[tok]
+        return [lemma, es, 1 if is_cognate(lemma, es) or is_cognate(tok, es) else wk]
+    if "-" in tok and tok not in index():
+        parts = tok.split("-")
+        if len(parts) > 2 and all(len(x) <= 4 for x in parts):       # a-ca-de-mi-a: cortada en sílabas
+            return entry_of("".join(parts), sensi)
+        if not all(x in _CLITICOS for x in parts[1:]):               # pós-graduação no es «polvo»
+            return None
+    lm = lemma_of(tok)
+    if not (lm and lm[2] and lm[1] > 0):
+        return None
+    if tok.endswith("mente") and tok not in index():                 # raramente no es «raro»
+        base = re.split(r" ?[/;,(]", lm[2])[0].strip()
+        base = base[:-1] + "a" if base.endswith("o") else base
+        return [tok, base + "mente", lm[1]]
+    lecturas = senses_index().get(tok, [])
+    if tok in glossary() and glossary()[tok][1] == "N" or not lecturas:
+        first, rest = (lm[0], lm[1], lm[2], False), []
+    else:
+        orden = sorted(lecturas, key=lambda x: x[3])                 # estable: lo que no es verbo, primero
+        first, rest = orden[0], orden[1:]
+    es, vistos, dichos = first[2], _gloss_words(first[2]), [first]
+    for x in rest:
+        gw = _gloss_words(x[2])
+        if len(dichos) > 2 or not gw or gw & vistos or any(_same_family(d[0], d[2], x[0], x[2]) for d in dichos):
+            continue
+        es += (" · también, del verbo: " if x[3] else " · también: ") + x[2]
+        vistos |= gw
+        dichos.append(x)
+    cognate = is_cognate(first[0], first[2]) or is_cognate(tok, first[2])
+    return [first[0], es, 1 if cognate else min(d[1] for d in dichos)]
+
+
 def gloss_table(texts):
     """forma → [lema, español, semana] de cada palabra portuguesa de los
     textos, para el glosario de tocar y ver."""
-    out = {}
+    out, sensi, no = {}, _curated("SENSI"), set()
     for text in texts:
         for tok in words_of(text):
-            if tok in out:
+            if tok in out or tok in no:
                 continue
-            lm = lemma_of(tok)
-            if lm and lm[2] and lm[1] > 0:
-                cognate = is_cognate(lm[0], lm[2]) or is_cognate(tok, lm[2])
-                out[tok] = [lm[0], lm[2], 1 if cognate else lm[1]]
+            e = entry_of(tok, sensi)
+            if e:
+                out[tok] = e
+            else:
+                no.add(tok)
     return out

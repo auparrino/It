@@ -157,7 +157,7 @@ ITEMS = [
          stem="Ce l'ha con me.",
          options=["Está enojado conmigo", "Me tiene aprecio", "Me está esperando"],
          answer="Está enojado conmigo",
-         note="Otro verbo pronominale idiomático, como «farcela» y «andarsene»."),
+         note="Es otro de los verbos con palabritas fijas, como «farcela» y «andarsene»."),
     dict(id="b2-idio-04", type="choice", topic="espressioni",
          prompt="Elegí la forma correcta (tiempo atmosférico).",
          stem="Oggi ___ freddo.", options=["Fa", "È", "Ha"], answer="Fa",

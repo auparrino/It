@@ -25,6 +25,8 @@ function contraste(l, x, e, id) {
     if (r[3] === "igual" && m) ok(g.cast && g.cast.split("|").indexOf(m[1].split(" ")[0]) >= 0, q + ": dice que es igual, y no lo es");
     if (r[3] === "otra" && m) ok(!g.cast || g.cast.split("|").indexOf(m[1]) < 0, q + ": dice que es otra, y es la misma");
     ok(r[4] >= e.week, q + ": semana " + r[4]);
+    // dos verbos para el mismo castellano (sposare / sposarsi con): cada renglón dice en qué se distingue
+    if (e.verbos.some(function (o) { return o !== r && o[1] === r[1]; })) ok((e.pareja || {})[r[0]], q + ": hay otro verbo para «" + r[1] + "» y no dice en qué se distingue");
   }); else {
     e.tabla.forEach(function (t) { ok(t.length === e.g.length + 1, id + "tabla: " + t[0]); });
     e.leer.forEach(function (y) { ok(y[0] >= (e.g[y[2]].week || 1) && y[0] >= e.week && y[3], id + "«" + y[1] + "» se lee antes de tiempo"); });

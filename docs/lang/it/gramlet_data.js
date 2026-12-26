@@ -27,7 +27,7 @@
   "i-01": [
     { t: "città", n: 1, w: 1, q: "¿Por qué *città* lleva tilde?",
       o: ["porque el acento cae en la primera sílaba", "porque el acento cae en la última sílaba", "porque está en plural"], a: 1,
-      x: "La tilde se escribe cuando el acento cae al final: *città*, *perché*, *caffè*. *telefono* es esdrújula y va sin tilde." },
+      x: "La tilde se escribe cuando el acento cae al final: *città*, *perché*, *caffè*. En *telefono* cae en el medio, y va sin tilde." },
     { t: "è", n: 6, w: 1, q: "¿Por qué *c'è un'eruzione* y no «ci sono un'eruzione»?",
       o: ["porque lo que hay son varias cosas", "porque «hay» no cambia en italiano", "porque lo que hay es una sola cosa"], a: 2,
       x: "«Hay» concuerda: *c'è* + singular, *ci sono* + plural." },
@@ -98,8 +98,8 @@
       o: ["porque *buon* es otra palabra, «bien»", "porque delante del sustantivo se acorta", "porque *principe* empieza con vocal"], a: 1,
       x: "*buono* delante copia a *un / uno*: *un buon principe*, *un buono studente*. Después del verbo va entero: *è buono*." },
     { t: "antichi", n: 1, w: 4, q: "¿Por qué *antichi* lleva h?",
-      o: ["para conservar el sonido k de *antico*", "para que suene como la c de *amici*", "porque *antico* es una palabra esdrújula"], a: 0,
-      x: "Los llanos en *-co* suelen hacer *-chi*: *antico → antichi*. Los esdrújulos, *-ci*: *simpatico → simpatici*." }
+      o: ["para conservar el sonido k de *antico*", "para que suene como la c de *amici*", "porque en *antico* el acento cae al principio"], a: 0,
+      x: "Si el acento cae justo antes de *-co*, el plural suele ser *-chi*: *antico → antichi*. Si cae más atrás, *-ci*: *simpatico → simpatici*." }
   ],
   "ep2": [
     { t: "il", n: 1, w: 3, q: "¿Qué cambia el artículo en *Il sabato mattina*?",
@@ -139,8 +139,8 @@
       o: ["porque se cayó un *di* obligatorio", "porque se cayó un *che* obligatorio", "porque *dovere* pide el infinitivo solo"], a: 2,
       x: "«Tener que» es *dovere* + infinitivo directo: *devo partire*, *deve controllare*. Ni «devo di» ni «ho che»." },
     { t: "medici", n: 1, w: 2, q: "¿Por qué *medici* y no «medichi», si *banco* hace *banchi*?",
-      o: ["porque *medico* es llana", "porque *medico* es esdrújula", "porque *medici* es femenino"], a: 1,
-      x: "Los esdrújulos en *-co* suelen hacer *-ci*: *medico → medici*. Los llanos, *-chi*: *banco → banchi* (pero *amico → amici*)." },
+      o: ["porque el acento cae en *di*, justo antes", "porque el acento cae atrás, en *me*", "porque *medici* es femenino"], a: 1,
+      x: "Si el acento cae lejos de *-co*, el plural suele ser *-ci*: *medico → medici*. Si cae justo antes, *-chi*: *banco → banchi* (pero *amico → amici*)." },
     { t: "vengo", n: 1, w: 6, q: "¿De dónde sale la g de *vengo*?",
       o: ["*venire* la agrega con *io* y *loro*", "*venire* la lleva con todas las personas", "la agregan todos los verbos en *-ire*"], a: 0,
       x: "*venire*, *rimanere*, *tenere* y *salire* meten g en *io* y *loro*: *vengo, vengono*, pero *vieni, viene, veniamo*." }
@@ -558,7 +558,7 @@
       x: "Países y regiones suelen llevar artículo: *l'Italia*, *la Sicilia*. Las ciudades, casi nunca: *Torino*. Pero *in Italia*, sin él." },
     { t: "fabbriche", n: 1, w: 2, q: "¿Para qué está la h de *fabbriche*?",
       o: ["para que suene como la c de *amici*", "para marcar que es masculino plural", "para conservar el sonido k de *fabbrica*"], a: 2,
-      x: "Los femeninos en *-ca* llevan h en plural: *fabbrica → fabbriche*. Vale también para los esdrújulos, como este." },
+      x: "Los femeninos en *-ca* llevan h en plural: *fabbrica → fabbriche*. Vale siempre, caiga donde caiga el acento." },
     { t: "agli", n: 1, w: 3, q: "¿Por qué *agli adulti* y no «ai adulti»?",
       o: ["porque *adulti* empieza con consonante", "porque *adulti* empieza con vocal", "porque *adulti* es femenino"], a: 1,
       x: "*l'adulto* hace *gli adulti*; con *a*, *agli adulti*. *ai* va delante de consonante común: *ai bambini*." }

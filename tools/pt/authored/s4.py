@@ -853,7 +853,7 @@ cl(W, 1, "Plantamos uma ___ (laranja) no quintal.", "laranjeira",
 cl(W, 1, "A ___ (garoto) lotou a praia no feriado.", "garotada",
    "garoto → a garotada: -ada forma colectivos.")
 cl(W, 2, "Só um ___ (minuto): estou terminando o e-mail.", "minutinho",
-   "minuto termina en -o átona: minutinho. Es cortesía, no tamaño.")
+   "minuto termina en -o sin la fuerza: minutinho. Es cortesía, no tamaño.")
 cl(W, 2, "Que ___ (gol) do Zico!", "golaço",
    "gol → golaço: -aço intensifica.")
 cl(W, 2, "Eles moram num ___ (casa, aumentativo) em Santa Teresa.", "casarão",
@@ -915,7 +915,7 @@ fx(W, 0, "No debate político falta tolerancia com quem pensa diferente.", "tole
 
 gd(W, 2, [["casa", "casinha"], ["gato", "gatinho"], ["festa", "festinha"]],
    "pé → ___", "pezinho", "peinho",
-   "Tras vocal tónica va -zinho: pé → pezinho, café → cafezinho.")
+   "Tras vocal con la fuerza va -zinho: pé → pezinho, café → cafezinho.")
 gd(W, 2, [["o carrinho", "os carrinhos"], ["a casinha", "as casinhas"], ["o gatinho", "os gatinhos"]],
    "o pãozinho → os ___", "pãezinhos", "pãozinhos",
    "Con -zinho, la norma pluraliza la base: pães → pãezinhos; flores → florezinhas.")
@@ -927,11 +927,11 @@ gd(W, 0, [["importante", "a importância"], ["elegante", "a elegância"], ["igno
 sc(W, 2, ["casa → casinha", "livro → livrinho", "mesa → mesinha", "café → cafezinho",
           "pão → pãozinho", "flor → florzinha"],
    "¿Cuándo va -zinho en lugar de -inho?",
-   ["Tras vocal tónica, nasal o -r / -l; -inho con -o / -a átonas y tras -s / -z.",
+   ["Tras vocal con la fuerza, nasal o -r / -l; -inho con -o / -a sin la fuerza y tras -s / -z.",
     "Con palabras masculinas (cafezinho, pãozinho); -inho con femeninas.",
     "Con palabras de una o dos sílabas; -inho con las más largas."],
-   "Tras vocal tónica, nasal o -r / -l; -inho con -o / -a átonas y tras -s / -z.",
-   "casa → casinha (a átona); café → cafezinho (é tónica); pão → pãozinho (nasal).")
+   "Tras vocal con la fuerza, nasal o -r / -l; -inho con -o / -a sin la fuerza y tras -s / -z.",
+   "casa → casinha (la a no lleva la fuerza); café → cafezinho (la é lleva la fuerza); pão → pãozinho (nasal).")
 sc(W, 1, ["pão → padeiro", "pedra → pedreiro", "carta → carteiro", "laranja → laranjeira",
           "coco → coqueiro", "cinza → cinzeiro"],
    "¿Qué nombra el sufijo -eiro / -eira?",
@@ -1113,7 +1113,7 @@ sc(W, 2, ["o leite quente", "o sangue vermelho", "o mel doce", "a dor forte", "a
     "Tienen el mismo género que en español; lo que cambia es la forma del adjetivo.",
     "Son neutros: aceptan los dos artículos, y el adjetivo va siempre en masculino."],
    "Tienen el género contrario al español, y el adjetivo concuerda con el género portugués.",
-   "Heterogenéricos: cambian artículo y adjetivo: o leite frio, a dor forte.")
+   "Cambian de género, y con ellos el artículo y el adjetivo: o leite frio, a dor forte.")
 sc(W, 2, ["polícia (po-LÍ-cia)", "academia (a-ca-de-MI-a)", "alergia (a-ler-GI-a)",
           "nível (NÍ-vel)", "oxigênio (o-xi-GÊ-nio)", "limite (li-MI-te)"],
    "¿Qué tienen en común?",
@@ -1121,7 +1121,7 @@ sc(W, 2, ["polícia (po-LÍ-cia)", "academia (a-ca-de-MI-a)", "alergia (a-ler-GI
     "Se escriben y suenan igual que en español.",
     "Son todas palabras de origen tupí."],
    "El acento cae en otra sílaba que en español.",
-   "Heterotónicos: casi iguales en la escritura, distintos en el acento.")
+   "Casi iguales al escribir, pero la fuerza cae en otra sílaba.")
 
 ty(W, 1, "Escribí la palabra portuguesa para «taza».", "Uma ___ de café, por favor.", "xícara",
    "«Taza» se dice *xícara* (de café o de té); *taça* es copa. Se pide *uma xícara de café*.")
@@ -1684,7 +1684,7 @@ ch(W, 1, "Vou pro Centro. → Vou ___ Centro.",
    "pro = para o, pra = para (a): en lo escrito, enteras.", prompt=FM)
 ch(W, 1, "Me disseram que o prazo acabou. → ___ que o prazo acabou.",
    ["Disseram-me", "Me disseram", "Disseram-lhe"], "Disseram-me",
-   "En la escritura formal no se empieza con pronombre átono: Disseram-me.", prompt=FM)
+   "En la escritura formal no se empieza con *me, te, se, lhe*: Disseram-me.", prompt=FM)
 ch(W, 1, "Vou te dizer a verdade. → (muy formal) ___ a verdade.",
    ["Dir-te-ei", "Direi-te", "Te direi"], "Dir-te-ei",
    "Futuro + pronombre al inicio = mesóclise: dir-te-ei. «Direi-te» es error.", prompt=FM)
@@ -1743,7 +1743,7 @@ tr(W, 1, "¿Dónde está el informe?", "Onde está o relatório?", [],
 tr(W, 1, "Me dijeron que el plazo terminó.", "Disseram-me que o prazo terminou.",
    ["Disseram-me que o prazo acabou", "Informaram-me que o prazo terminou",
     "Informaram-me que o prazo acabou", "Disseram-me que o prazo se encerrou"],
-   "Formal: no se empieza con pronombre átono.", prompt="Traducí al portugués formal.")
+   "Formal: no se empieza con *me, te, se, lhe*.", prompt="Traducí al portugués formal.")
 tr(W, 2, "¿Me mandás el archivo?", "Me manda o arquivo?",
    ["Você me manda o arquivo", "Manda o arquivo pra mim", "Me manda o arquivo aí",
     "Cê me manda o arquivo", "Pode me mandar o arquivo"],
@@ -1762,7 +1762,7 @@ fx(W, 0, "A gente vamos ao Maracanã domingo.", "vamos", "vai", "concordancia",
 fx(W, 0, "Houveram muitas reclamações sobre o BRT.", "Houveram", "Houve", "concordancia",
    "haver existencial es impersonal: houve.")
 fx(W, 1, "Me parece, Senhor Diretor, que o prazo é curto.", "Me parece", "Parece-me", "colocacao",
-   "En lo formal, sin pronombre átono al inicio: parece-me.")
+   "En lo formal, sin *me, te, se, lhe* al inicio: parece-me.")
 fx(W, 1, "Vou comprar-o amanhã.", "comprar-o", "comprá-lo", "pronome",
    "Tras -r: comprar + o → comprá-lo.")
 
@@ -2009,7 +2009,7 @@ ch(W, 1, "Vou ___ feira ___ oito.",
 ch(W, 2, "(Ofício) ___ o resultado assim que possível.",
    ["Informar-lhe-emos", "Lhe informaremos", "Informaremos-lhe"], "Informar-lhe-emos",
    "Al comienzo de la oración y con futuro, la norma pide mesóclise: *informar-lhe-emos*. Nunca se "
-   "empieza con el pronombre átono, y la ênclise no va con el futuro. Más simple: *Nós lhe informaremos*.",
+   "empieza con *me, te, se, lhe*, y detrás del futuro tampoco van. Más simple: *Nós lhe informaremos*.",
    prompt="Elegí la forma de la escritura formal.")
 ch(W, 1, "Todos os moradores devem obedecer ___ regulamento do condomínio.",
    ["ao", "o", "com o"], "ao",

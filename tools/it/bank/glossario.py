@@ -177,6 +177,27 @@ GLOSS = {
 # castellano, nivel, es_verbo).  Las demás formas con dos lecturas las junta
 # solo tools/it/lessico.py gloss_table.
 SENSI = {
+    # -mente: no es el adjetivo del que sale (leggermente no es «leer»)
+    "facilmente": [("facilmente", "fácilmente", "A2", False)],
+    "precisamente": [("precisamente", "precisamente", "A2", False)],
+    "onestamente": [("onestamente", "honestamente, la verdad", "A2", False)],
+    "specificamente": [("specificamente", "específicamente", "A2", False)],
+    "estremamente": [("estremamente", "extremadamente", "A2", False)],
+    "chiaramente": [("chiaramente", "claramente", "A2", False)],
+    "sensibilmente": [("sensibilmente", "notablemente (no «sensiblemente»)", "A2", False)],
+    "difficilmente": [("difficilmente", "difícilmente", "A2", False)],
+    "perfettamente": [("perfettamente", "perfectamente", "A2", False)],
+    "gelosamente": [("gelosamente", "celosamente", "A2", False)],
+    "rapidamente": [("rapidamente", "rápidamente", "A2", False)],
+    "ugualmente": [("ugualmente", "igualmente; de todos modos", "A2", False)],
+    "leggermente": [("leggermente", "ligeramente, un poco", "A2", False)],
+    "gentilmente": [("gentilmente", "amablemente", "A2", False)],
+    "particolarmente": [("particolarmente", "particularmente", "A2", False)],
+    "sinceramente": [("sinceramente", "sinceramente", "A2", False)],
+    "normalmente": [("normalmente", "normalmente", "A2", False)],
+    "completamente": [("completamente", "completamente", "A2", False)],
+    "totalmente": [("totalmente", "totalmente", "A2", False)],
+    "attualmente": [("attualmente", "actualmente, en este momento", "A2", False)],
     "entro": [("entro", "dentro de, antes de (un plazo)", "B2", False),
               ("entrare", "entrar (yo entro)", "A1", True)],
     "battuta": [("battuta", "chiste, comentario gracioso; réplica", "B2", False),

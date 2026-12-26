@@ -15,7 +15,7 @@
           [11, "*Να πιω*, tomar, conserva la **ι** de *πίνω*: es la pajita del vaso. *Πω*, decir, no la tiene.", "pio"],
           [11, "*Πεις* es de *λέω* (decir); *πιεις*, de *πίνω* (tomar); *πας*, de *πάω* (ir)."],
           [13, "*Είδα*, vi, con la **δ** de *δω*; *είπα*, dije, con la **π** de *πω*."],
-          [13, "*Ήπια*, tomé; *πήγα*, fui. La de *ήπια* es la **π** de *πίνω*, con su **ι**."]
+          [13, "*Ήπια*, tomé, conserva la **ι** de *πίνω*, la pajita del vaso. *Πήγα*, fui, tiene la **γ** de *πηγαίνω*."]
         ],
         items: [
           [11, "Θέλω να ___ μια ταινία.", "δω", "Quiero ver una película."],

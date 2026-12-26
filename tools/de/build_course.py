@@ -22,6 +22,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
 import puedo  # noqa: E402
 import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
+from claves_semana import SEMANA  # noqa: E402
 from mehr import MEHR  # noqa: E402
 
 OUT = os.path.join(ROOT, "docs", "lang", "de", "data", "course.json")
@@ -126,7 +127,7 @@ def build():
             parts[it.get("part", 0)]["items"].append(iid)
         weeks.append({
             "week": n, "season": season_of(n), "title": w["title"], "level": w["level"],
-            "focus": w["focus"], "fare": w.get("fare", ""), "tema": w.get("tema", ""), "keys": w["keys"],
+            "focus": SEMANA.get(n, (None,))[0] or w["focus"], "fare": w.get("fare", ""), "tema": w.get("tema", ""), "keys": SEMANA.get(n, (None, w["keys"]))[1],
             "lesson": {"intro": lesson["intro"], "parts": [{"h": p["h"], "blocks": p["blocks"]} for p in parts],
                        "blocks": lesson["blocks"]},
             "boss": False,

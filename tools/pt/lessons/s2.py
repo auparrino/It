@@ -381,9 +381,9 @@ LESSONS = {
    ["Vou *te* ligar amanhã.", "Te voy a llamar mañana."]],
   "warn": ("Al escribir formal no se empieza una frase con *me*: *empreste-me sua caneta*. En una "
    "charla eso suena a Portugal."),
-  "more": [("La regla escolar: con *não*, *nunca*, *que*, *quem*, *já* y similares, el pronombre va "
-    "delante en toda variedad: *não me diga*, *quem te contou?* Al comienzo absoluto de "
-    "frase, la norma pide ênclise (*Diga-me*); el habla brasileña usa próclise (*Me diz*). En"
+  "more": [("Al escribir: con *não*, *nunca*, *que*, *quem*, *já* y similares, el pronombre va "
+    "delante siempre: *não me diga*, *quem te contou?* Al comienzo absoluto de "
+    "frase, va detrás (*Diga-me*); al hablar, en Brasil, adelante (*Me diz*). En"
     " el examen escrito, respetá la norma.")]},
 
  {"h": "Comprá-lo, vendê-la: solo al escribir",
@@ -422,7 +422,7 @@ LESSONS = {
    ["— Você comprou o pão? — *Comprei*.", "—¿Compraste el pan? —Sí, lo compré."],
    ["Leva *ela* pra casa. (habla)", "Llevala a casa."]],
   "warn": "En un texto o en un examen, *eu o vi*. Entre amigos, *vi ele*. Lo raro es cruzarlas.",
-  "more": [("El objeto nulo (—*Viu o jogo?* —*Vi.*) es tan brasileño como la próclise: contestar con "
+  "more": [("Hay algo todavía más brasileño: —*Viu o jogo?* —*Vi.* Contestar con "
     "el verbo solo, sin «lo», es la respuesta más natural. «Lo vi» dicho como *o vi* en una "
     "charla entre amigos suena rígido.")]},
 

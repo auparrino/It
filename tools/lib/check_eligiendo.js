@@ -41,5 +41,15 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   console.log(code + ": " + Object.keys(D).length + " lecturas, " + n + " lugares; sin hacer: " + todo.length);
   if (falta) todo.forEach(function (e) { console.log("  " + e.id + " · semana " + e.week + " · " + e.title + " · " + e.grammar); });
 });
+// nada de diferencias regionales como ejercicio: de dónde es una forma se cuenta, no se pregunta
+["it", "pt", "de", "el"].forEach(function (l) {
+  var x = require("./pack.js")(l), PAIS = /(?<!\p{L})(?:Portugal|Brasil|Austria|Suiza|Baviera|Lisboa)(?!\p{L})/gu;
+  Object.keys(x.ELIGIENDO_DATA || {}).forEach(function (id) {
+    x.ELIGIENDO_DATA[id].forEach(function (q) {
+      ok(/artículo/.test(q[2]) || new Set(q[2].match(PAIS) || []).size < 2, l + " " + id + ": «" + q[0] + "» pregunta una diferencia entre países");
+    });
+  });
+  x.Letture.EPISODI.forEach(function (e) { if (e.hunt) ok(!/típicas de|propias de/.test(e.hunt.label), l + " " + e.id + ": «" + e.hunt.label + "» pregunta de dónde es una palabra"); });
+});
 console.log("controles: " + checks + "   errores: " + fails);
 process.exit(fails ? 1 : 0);

@@ -1311,7 +1311,7 @@
         ["Paolo non vuole più correre.", "falso", "\"L'anno prossimo ci metterò meno\", ha promesso"],
         ["Il signore anziano ha vinto la maratona.", "non si dice"]
       ],
-      hunt: { label: "Tocá las partículas de los verbos pronominales", targets: ["ce", "ci", "se", "te"], neutral: ["la", "l'ha", "l'è", "andarsene"], skip: ["se ce"] } },
+      hunt: { label: "Tocá las palabritas fijas de los verbos (*ce la faccio*, *me ne vado*)", targets: ["ce", "ci", "se", "te"], neutral: ["la", "l'ha", "l'è", "andarsene"], skip: ["se ce"] } },
 
     { id: "w-48", week: 48, level: "C1", emoji: "☕", title: "Il barista Gino",
       grammar: "ordine delle parole e dislocazioni",

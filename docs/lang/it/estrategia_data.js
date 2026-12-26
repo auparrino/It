@@ -59,7 +59,7 @@ window.ESTRATEGIA_DATA = {
     ],
     frases: [
       { id: "fr-bloque", t: "Aprendé la frase entera como un bloque, sin desarmarla: *Mi può dare una mano?* sale de una sola vez cuando hace falta." },
-      { id: "fr-sombra", t: "Escuchá y repetí casi encima del audio (*shadowing*): copiá el ritmo y la melodía, no solo las palabras." },
+      { id: "fr-sombra", t: "Escuchá y repetí casi encima del audio: copiá el ritmo y la melodía, no solo las palabras." },
       { id: "fr-situacion", t: "Imaginá la escena real (el bar, la estación) mientras repetís: la frase queda pegada al lugar donde la vas a usar." },
       { id: "fr-dias", t: "Volvé a las frases en días distintos, aunque sea dos minutos: lo que vuelve con días de por medio queda firme." }
     ],

@@ -22,7 +22,7 @@ TRF = "Traducí al italiano en registro formal."
 FX = "Trova l'errore: tocá la palabra que está mal y corregila."
 P44 = "Reescribí con gerundio o participio, sin cambiar el sentido: escribí solo lo que falta."
 P46 = "Reescribí con un alterado (diminutivo, aumentativo o despectivo): escribí solo lo que falta."
-P48 = "Reescribí con el orden marcado (dislocación o frase escindida): escribí solo lo que falta."
+P48 = "Cambiá el orden de la frase para remarcar una parte: escribí solo lo que falta."
 P49 = "Subí el registro (nominalización, conector o cohesión): escribí solo lo que falta."
 P50 = "Subí el registro con un verbo más preciso: escribí solo lo que falta."
 
@@ -233,7 +233,7 @@ ITEMS = [
         "¿Ya lo terminaste, el informe para el director?",
         ["{L'hai già finito|L'hai già terminato|Lo hai già finito|Lo hai già terminato}, il rapporto per il direttore?",
          "{L'hai già finita|L'hai già terminata|La hai già finita|La hai già terminata}, la relazione per il direttore?"],
-        "Dislocación a la derecha: el pronombre anticipa lo que se aclara al final. Es muy oral, y el "
+        "*L'* adelanta de qué hablás, y al final lo aclarás. Es muy común al hablar, y el "
         "participio concuerda: *l'hai finita, la relazione?*"),
     _tr("m3-48-05", 48, D48,
         "De este asunto no quiero hablar más con nadie.",

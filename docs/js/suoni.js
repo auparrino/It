@@ -31,7 +31,10 @@
 
   /* The pairs that can be asked: two words written the same («botte / botte»)
      make two equal buttons, and in much of Italy they sound the same too. */
-  var PAIRS = ((Data && Data.PAIRS) || []).filter(function (p) { return !p.written || p.written[0] !== p.written[1]; });
+  // Nor a pair with a word that does not exist («grazie / grasie»): a wrong option is always a real word.
+  var PAIRS = ((Data && Data.PAIRS) || []).filter(function (p) {
+    return (!p.written || p.written[0] !== p.written[1]) && !(p.es || []).some(function (x) { return /^\((?:no existe|error frecuente)/.test(x); });
+  });
 
   function shuffle(a, rnd) {
     a = a.slice();

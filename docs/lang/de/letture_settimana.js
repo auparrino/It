@@ -5280,7 +5280,7 @@
       "emoji": "🥔",
       "title": "Erdäpfelsalat bleibt Erdäpfelsalat",
       "tema": "sociología",
-      "grammar": "el léxico de Austria y de Suiza (Jänner, Paradeiser, Grüezi) y la relación entre dialecto y estándar",
+      "grammar": "repaso: contar lo que opina otro (sie gehöre, man nehme) y «como si» (als ob … wohnte); para leer: Austria y Suiza",
       "text": "Kann man wegen eines Salats über Europa streiten? In Österreich schon. Im Juni 1994 stimmte das Land über den Beitritt zur Europäischen Union ab, und viele hatten Angst, darin zu verschwinden. Der Wiener Bürgermeister Helmut Zilk ließ Plakate kleben, auf denen stand: «Erdäpfelsalat bleibt Erdäpfelsalat.» Das war witzig und ernst zugleich. Es ging um Kartoffeln, gemeint war die Identität.\n\nDer Satz bekam sogar eine juristische Form. Zum Vertrag, der im Jänner 1995 in Kraft trat, gehört ein eigenes Protokoll mit 23 österreichischen Wörtern, darunter Erdäpfel, Paradeiser, Marille und Topfen. Sie gelten in der EU genauso viel wie die Ausdrücke aus Deutschland. Kritiker merkten an, dass auf der Liste nur Essen steht; Wörter aus Recht und Verwaltung fehlen. Als ob die Identität eines Landes in der Küche wohnte.\n\nWarum so viel Lärm um ein paar Vokabeln? Nach 1945 brauchte Österreich eine Grenze. Sieben Jahre lang hatte es zu Hitlers Reich gehört, und nicht wenige hatten 1938 gejubelt. Nach dem Krieg wollte man möglichst nichts mehr mit den Deutschen zu tun haben. Dafür war ein eigenes Wort nützlich. Es schützte vor dem großen Nachbarn und manchmal auch vor der eigenen Geschichte.\n\nIn der Schweiz liegt die Sache anders. Dort schreibt man Hochdeutsch, im Alltag aber spricht man Mundart, im Spital genauso wie in der Bank. Im Mai 2011 stimmte der Kanton Zürich darüber ab, welche Sprache im Kindergarten gelten soll. Knapp 54 Prozent waren für die Mundart: Sie gehöre zur Kultur und stärke die Identität. Die Gegner fanden, man nehme den Kindern so den frühen, spielerischen Zugang zur Sprache der Schule. Für ein Kind, das zu Hause Spanisch spricht, ist das keine kleine Frage. Das «Grüezi» öffnet ihm den Spielplatz, das Hochdeutsch später das Gymnasium.\n\nWem gehört also die deutsche Sprache? Sie hat mehrere Zentren, sagt die Linguistik, und das Deutsch aus Wien ist kein Fehler. Wer aus Buenos Aires kommt, der kennt das: Um «vos» zu sagen, hat dort niemand auf eine Erlaubnis aus Madrid gewartet. Wenn Sie also heuer nach Wien fahren, bestellen Sie ruhig Erdäpfel. Mit «Kartoffeln» wird man Sie auch verstehen. Aber lächeln wird man nur beim anderen Wort.",
       "gloss": {
         "beitritt": "ingreso",
@@ -5371,17 +5371,12 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras propias de Austria y de Suiza (las que en Alemania se dicen de otra manera)",
+        "label": "Tocá los verbos con los que el texto cuenta lo que opinan otros, y el del «como si»",
         "targets": [
-          "erdäpfelsalat",
-          "erdäpfel",
-          "jänner",
-          "paradeiser",
-          "marille",
-          "topfen",
-          "heuer",
-          "spital",
-          "grüezi"
+          "gehöre",
+          "stärke",
+          "nehme",
+          "wohnte"
         ]
       }
     },

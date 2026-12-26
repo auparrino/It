@@ -551,12 +551,12 @@
       ["enquanto o *pó* se limpa da estante", "polvo", "Lo que junta un estante es *pó*. *Polvo* es el pulpo."]
     ],
     "w-46": [
-      ["com acento *agudo*, na grafia de Portugal", "circunflexo", "En Portugal, *heterónimos*, con *ó*: agudo. En Brasil, *heterônimos*, circunflejo."],
+      ["O seu Manuel emprestou *à* Sofía", "a", "Le prestó **a la** Sofía: *a* + *a* (el artículo) = *à*, con tilde al revés."],
       ["que só acredita *no que* vê", "o que", "*Acreditar* pide *em*: *em* + *o que* = *no que*."],
-      ["\"estou *a ler*\" em vez de", "lendo", "Es la edición de Lisboa: *estar a* + infinitivo. *Estou lendo* es lo de Brasil."],
-      ["e os pronomes *depois* do verbo", "antes", "En Portugal, *disse-lhe*, *conheci-o*: detrás. En Brasil suelen ir delante."],
-      ["Em Portugal *fala-se* assim", "se fala", "Habla el seu Manuel, portugués: el pronombre va detrás, *fala-se*."],
-      ["Finge *tão* completamente", "tanto", "Delante de una palabra como *completamente*, *tão*. *Tanto* va con el verbo solo."]
+      ["é famoso *por* inventar palavras", "para", "Es famoso **por** lo que hace, el motivo: *por*. *Para* sería la finalidad."],
+      ["ela *leu* em voz alta", "lia", "Una vez, esa noche, de principio a fin: *leu*. *Lia* sería lo que hacía siempre."],
+      ["Finge *tão* completamente", "tanto", "Delante de una palabra como *completamente*, *tão*. *Tanto* va con el verbo solo."],
+      ["*A* dor que deveras sente", "O", "El dolor es femenino en portugués: *a dor*, como *a cor* y *a flor*."]
     ],
     "w-47": [
       ["Poucos temas geram *tanto* debate", "tão", "Con un sustantivo, *tanto… quanto*. *Tão* va delante de un adjetivo."],
