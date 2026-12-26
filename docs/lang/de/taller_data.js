@@ -11,7 +11,7 @@
       [2, 6, "Heute {komme} ich aus Berlin.", "Hoy vengo de Berlín.", "Si algo va antes, el verbo sigue segundo y *ich* pasa atrás."],
       [2, 5, "Wo {wohnst} du?", "¿Dónde vivís?", "Primero la palabra que pregunta, y en seguida el verbo."],
       [4, 8, "Das Haus ist {nicht} groß.", "La casa no es grande.", "*Nicht* va delante de cómo es algo, no delante del verbo."],
-      [4, 8, "Ich kenne ihn {nicht}.", "No lo conozco.", "Con un verbo solo, *nicht* cierra la oración. En castellano abre."],
+      [4, 8, "Ich kenne ihn {nicht}.", "No lo conozco.", "Se niega la frase entera y detrás no queda nada: *nicht* va al final. En castellano, «no» va antes del verbo."],
       [6, 7, "Am Morgen {trinke} ich Kaffee.", "A la mañana tomo café.", "*Am Morgen* ocupa el primer lugar; el verbo, el segundo."],
       [6, 7, "Um acht Uhr {beginnt} der Kurs.", "A las ocho empieza el curso.", "Tres palabras, pero es un solo lugar: después viene el verbo."],
       [7, 0, "Ich möchte am Samstag ins Kino {gehen}.", "El sábado me gustaría ir al cine.", "Con *möchte*, el otro verbo se va al final de todo."],
@@ -63,7 +63,7 @@
       [34, 8, "Er ging, ohne ein Wort {zu} sagen.", "Se fue sin decir una palabra.", "*Ohne* abre y *zu* espera hasta el verbo."],
       [42, 0, "Ich arbeite viel, während er den ganzen Tag {schläft}.", "Yo trabajo mucho, mientras que él duerme todo el día.", "*Während* manda el verbo al final."],
       [43, 3, "Ich hätte früher {gehen} sollen.", "Tendría que haberme ido antes.", "Los dos sin cambiar cierran la oración, y *sollen*, último."],
-      [43, 5, "Ich weiß, dass ich früher {hätte} gehen sollen.", "Sé que tendría que haberme ido antes.", "La excepción: con dos verbos sin cambiar al final, *hätte* va delante de ellos."],
+      [43, 5, "Ich weiß, dass ich {} früher {hätte} gehen sollen.", "Sé que tendría que haberme ido antes.", "La excepción: con dos verbos sin cambiar al final, *hätte* va delante de ellos. *Früher* puede ir antes o después de *hätte*."],
       [47, 1, "Ich habe {es} meiner Mutter gesagt.", "Se lo dije a mi mamá.", "La palabra corta se adelanta: va pegada a *habe*."],
       [47, 3, "Ich interessiere mich {nicht} für Fußball.", "No me interesa el fútbol.", "*Nicht* va delante de lo que pide el verbo: *für Fußball*."],
       [47, 3, "Er wohnt {nicht} in Berlin.", "No vive en Berlín.", "*Nicht* va delante del lugar, no del verbo."]
@@ -79,7 +79,7 @@
       [11, 5, "stu·*die*·ren", "estudiar (una carrera)", "Los que terminan en *-ieren* llevan la fuerza en *ie*."],
       [11, 5, "te·le·fo·*nie*·ren", "hablar por teléfono", "Otra vez *-ieren*: la fuerza va en *nie*."],
       [16, 8, "Mu·*sik*", "música", "Las palabras que vienen de afuera suelen llevar la fuerza al final."],
-      [16, 8, "Stu·*dent*", "estudiante", "Viene de afuera: la fuerza va al final, como en castellano."],
+      [16, 8, "Stu·*dent*", "estudiante", "Viene de afuera: la fuerza va al final. Es el mismo lugar que en «estu**dian**te», pero sin nada detrás."],
       [16, 8, "In·for·ma·*tion*", "información", "*-tion* se lleva siempre la fuerza, como nuestro «-ción»."],
       [16, 8, "Po·li·*zei*", "policía", "*-ei* se lleva la fuerza: *Polizei*, *Bäckerei*."],
       [39, 8, "ü·ber·*set*·zen", "traducir", "Acá *über* no se separa (*ich übersetze*): la fuerza va en el verbo."],
@@ -110,10 +110,10 @@
         ["Dala vuelta: empezá con «Weil».", "Weil ich krank bin, bleibe ich zu Hause.", "Como estoy enfermo, me quedo en casa.", "Verbo, coma, verbo: *bin, bleibe*. Y después *ich*."],
         ["Decilo con «deshalb»: empezá con «Ich bin krank».", "Ich bin krank, deshalb bleibe ich zu Hause. ~ Ich bin krank. Deshalb bleibe ich zu Hause.", "Estoy enfermo, por eso me quedo en casa.", "*Deshalb* no manda nada al final: el verbo va segundo."]] },
       { id: "de-als", week: 21, b: 5, t: "Cuando era chico", de: "Ich war klein.", es: "als, y lo que pasaba", pasos: [
-        ["Empezá con «Als» y dejá la frase abierta: «Als …, spielte ich Fußball».", "Als ich klein war, spielte ich Fußball.", "Cuando era chico, jugaba al fútbol.", "*Als* manda *war* al final, y *spielte* sale pegado a la coma."],
+        ["Empezá con «Als», y agregá lo que hacías: «spielte ich Fußball».", "Als ich klein war, spielte ich Fußball.", "Cuando era chico, jugaba al fútbol.", "*Als* manda *war* al final, y *spielte* sale pegado a la coma."],
         ["Dala vuelta: empezá con «Ich spielte».", "Ich spielte Fußball, als ich klein war.", "Jugaba al fútbol cuando era chico.", "La parte de *als* va detrás, y *war* sigue cerrándola."],
         ["Cambiá: tenías que ayudar. (musste … helfen; empezá con «Als»)", "Als ich klein war, musste ich helfen.", "Cuando era chico, tenía que ayudar.", "*Musste* va pegado a la coma, y *helfen*, al final."]] },
-      { id: "de-umzu", week: 23, b: 5, t: "Para vivir, para que entiendas", de: "Ich lerne Deutsch.", es: "um … zu y damit", pasos: [
+      { id: "de-umzu", week: 23, b: 5, t: "Para vivir, para que esté contento", de: "Ich lerne Deutsch.", es: "um … zu y damit", pasos: [
         ["Agregá para qué: vivir en Berlín. (um … zu; wohnen)", "Ich lerne Deutsch, um in Berlin zu wohnen.", "Estudio alemán para vivir en Berlín.", "*Um* abre, *zu* va pegado al verbo, y lo demás queda adentro."],
         ["Cambiá: para poder vivir en Berlín. (können)", "Ich lerne Deutsch, um in Berlin wohnen zu können.", "Estudio alemán para poder vivir en Berlín.", "Dos verbos: *zu* va delante del último."],
         ["Cambiá: para que mi jefe esté contento. (damit; mein Chef; zufrieden)", "Ich lerne Deutsch, damit mein Chef zufrieden ist.", "Estudio alemán para que mi jefe esté contento.", "Es otra persona: *damit*, con el verbo al final."]] },
@@ -128,10 +128,10 @@
       { id: "de-frage", week: 26, b: 5, t: "No sé dónde está", de: "Wo ist der Bahnhof?", es: "la pregunta adentro de otra", pasos: [
         ["Empezá con «Ich weiß nicht, …».", "Ich weiß nicht, wo der Bahnhof ist.", "No sé dónde está la estación.", "Adentro de otra frase, *ist* se va al final."],
         ["Ahora preguntá si la estación está cerca. («Ich weiß nicht, …»; in der Nähe)", "Ich weiß nicht, ob der Bahnhof in der Nähe ist.", "No sé si la estación está cerca.", "De sí o no: *ob*, y el verbo al final."],
-        ["Pedilo con cortesía: «Können Sie mir sagen, …?», y otra vez dónde está.", "Können Sie mir sagen, wo der Bahnhof ist?", "¿Me puede decir dónde está la estación?", "La orden no cambia: *wo der Bahnhof ist*."]] },
+        ["Pedilo con cortesía: «Können Sie mir sagen, …?», y otra vez dónde está.", "Können Sie mir sagen, wo der Bahnhof ist?", "¿Me puede decir dónde está la estación?", "El orden no cambia: *wo der Bahnhof ist*."]] },
       { id: "de-passiv", week: 27, b: 2, t: "La casa fue construida", de: "Man baut das Haus.", es: "werden, y dónde va", pasos: [
         ["Empezá por la casa, sin «man».", "Das Haus wird gebaut.", "La casa se construye.", "*Wird* en el lugar del verbo, y *gebaut* al final."],
-        ["Pasalo a 1990. (wurde; el año al final del medio)", "Das Haus wurde 1990 gebaut. ~ Das Haus wurde im Jahr 1990 gebaut.", "La casa fue construida en 1990.", "*Wird* pasa a *wurde*, y *gebaut* no se mueve."],
+        ["Pasalo a 1990, con «wurde». (el año va solo, sin «in», antes del último verbo)", "Das Haus wurde 1990 gebaut. ~ Das Haus wurde im Jahr 1990 gebaut.", "La casa fue construida en 1990.", "*Wird* pasa a *wurde*, y *gebaut* no se mueve."],
         ["Empezá con «Ich glaube, dass…».", "Ich glaube, dass das Haus 1990 gebaut wurde. ~ Ich glaube, dass das Haus im Jahr 1990 gebaut wurde.", "Creo que la casa fue construida en 1990.", "*Dass* manda *wurde* al final, después de *gebaut*."]] },
       { id: "de-nachdem", week: 28, b: 2, t: "Antes y después", de: "Ich esse. Ich gehe schlafen.", es: "bevor y nachdem", pasos: [
         ["Uní con «bevor», empezando por «Ich esse».", "Ich esse, bevor ich schlafen gehe.", "Como antes de irme a dormir.", "*Bevor* manda *gehe* al final."],
@@ -143,16 +143,16 @@
         ["Sacá «wenn».", "Hätte ich es gewusst, wäre ich gekommen. ~ Hätte ich das gewusst, wäre ich gekommen.", "De haberlo sabido, habría ido.", "Sin *wenn*, *hätte* toma su lugar y abre la oración."]] },
       { id: "de-obwohl", week: 34, b: 2, t: "Llueve, y salimos igual", de: "Es regnet. Wir gehen spazieren.", es: "tres maneras, tres lugares", pasos: [
         ["Uní con «obwohl», al principio.", "Obwohl es regnet, gehen wir spazieren.", "Aunque llueve, salimos a caminar.", "*Obwohl* manda *regnet* al final de su parte."],
-        ["Con «trotzdem», empezando por «Es regnet».", "Es regnet, trotzdem gehen wir spazieren. ~ Es regnet. Trotzdem gehen wir spazieren.", "Llueve, y salimos a caminar igual.", "*Trotzdem* va primero y el verbo, segundo."],
-        ["Con «aber … trotzdem», empezando por «Es regnet».", "Es regnet, aber wir gehen trotzdem spazieren.", "Llueve, pero salimos a caminar igual.", "*Aber* no cuenta: *wir* va primero y el verbo, segundo."]] },
-      { id: "de-indirekt", week: 35, b: 1, t: "El ministro dijo que", de: "«Ich bin krank.»", es: "lo que dijo otro", pasos: [
+        ["Con «trotzdem» abriendo la segunda parte. Empezá por «Es regnet».", "Es regnet, trotzdem gehen wir spazieren. ~ Es regnet. Trotzdem gehen wir spazieren. ~ Es regnet, wir gehen trotzdem spazieren. ~ Es regnet. Wir gehen trotzdem spazieren.", "Llueve, y salimos a caminar igual.", "*Trotzdem* va primero y el verbo, segundo."],
+        ["Con «aber … trotzdem», empezando por «Es regnet».", "Es regnet, aber wir gehen trotzdem spazieren. ~ Es regnet, aber trotzdem gehen wir spazieren.", "Llueve, pero salimos a caminar igual.", "*Aber* no cuenta: detrás va una sola cosa, *wir* o *trotzdem*, y en seguida el verbo."]] },
+      { id: "de-indirekt", week: 35, b: 1, t: "Dice que está enfermo", de: "«Ich bin krank.»", es: "lo que dijo otro", pasos: [
         ["Contalo charlando: «Er sagt, dass…».", "Er sagt, dass er krank ist.", "Dice que está enfermo.", "*Ich* pasa a *er*, y *ist* se va al final."],
         ["Contalo como en el diario, sin «dass».", "Er sagt, er sei krank.", "Dice que está enfermo.", "*Sei* avisa que son palabras de otro, y sin *dass* va segundo."],
         ["Lo mismo, pero que estuvo enfermo. (sin «dass»)", "Er sagt, er sei krank gewesen.", "Dice que estuvo enfermo.", "*Sei … gewesen*: un solo pasado para todo."]] },
       { id: "de-nominal", week: 38, b: 4, t: "Del verbo a la cosa", de: "Bevor der Zug abfährt, kaufe ich Wasser.", es: "la subordinada que se vuelve corta", pasos: [
         ["Cambiá la primera parte por «Vor der Abfahrt…».", "Vor der Abfahrt des Zuges kaufe ich Wasser. ~ Vor der Abfahrt des Zugs kaufe ich Wasser.", "Antes de la salida del tren compro agua.", "Ya no hay coma ni segundo verbo: *kaufe* va segundo."],
         ["Lo mismo con «Nachdem der Zug angekommen ist, kaufe ich Wasser». (Nach der Ankunft…)", "Nach der Ankunft des Zuges kaufe ich Wasser. ~ Nach der Ankunft des Zugs kaufe ich Wasser.", "Después de la llegada del tren compro agua.", "*Nachdem* pasa a *nach*, y el verbo, a *die Ankunft*."],
-        ["Volvé al verbo: «Weil der Zug Verspätung hatte» → «Wegen der Verspätung…», y perdí el avión. (verpassen: verpasst; der Flug)", "Wegen der Verspätung des Zuges habe ich den Flug verpasst. ~ Wegen der Verspätung des Zugs habe ich den Flug verpasst.", "Por la demora del tren perdí el vuelo.", "*Weil* pasa a *wegen*, y *habe* va segundo."]] },
+        ["Ahora, que perdiste el vuelo por la demora del tren. (Wegen der Verspätung…; verpassen: verpasst; der Flug)", "Wegen der Verspätung des Zuges habe ich den Flug verpasst. ~ Wegen der Verspätung des Zugs habe ich den Flug verpasst. ~ Wegen der Verspätung des Zuges habe ich meinen Flug verpasst. ~ Wegen der Verspätung des Zugs habe ich meinen Flug verpasst. ~ Wegen der Verspätung habe ich den Flug verpasst. ~ Wegen der Verspätung habe ich meinen Flug verpasst. ~ Wegen der Verspätung des Zuges verpasste ich den Flug. ~ Wegen der Verspätung des Zugs verpasste ich den Flug.", "Por la demora del tren perdí el vuelo.", "Con *wegen* no hace falta otro verbo: es una sola oración, y *habe* va segundo."]] },
       { id: "de-doppel", week: 43, b: 5, t: "Tendría que haber llamado", de: "Ich habe nicht angerufen.", es: "hätte y los dos verbos del final", pasos: [
         ["Reprochátelo: «Tendría que haber llamado». (sollen)", "Ich hätte anrufen sollen.", "Tendría que haber llamado.", "*Hätte* va segundo, y al final los dos sin cambiar."],
         ["Empezá con «Ich weiß, dass…».", "Ich weiß, dass ich hätte anrufen sollen.", "Sé que tendría que haber llamado.", "La excepción: *hätte* no va último, va delante de los dos."],

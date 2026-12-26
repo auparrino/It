@@ -95,8 +95,10 @@
 
   function escaleras(week) { return C.filter(function (x) { return x.week === week; }); }
   function byId(id) { return C.filter(function (x) { return x.id === id; })[0] || null; }
-  // Greek writes these two ways, and both are right.
+  // What can be said or written two ways, and both are right.
   function gemelas(l) {
+    // «Wenn …, dann …»: the «dann» is as good with it as without
+    if (LG.code === "de") l.slice().forEach(function (s) { if (/^(Wenn|Hätte|Wäre) [^,]+, /.test(s) && !/, dann /.test(s)) l.push(s.replace(", ", ", dann ")); });
     if (LG.code !== "el") return l;
     [["δεν", "δε"], ["Δεν", "Δε"], ["χθες", "χτες"], ["Χθες", "Χτες"], ["ότι", "πως"]].forEach(function (g) {
       l.slice().forEach(function (s) { var t = s.split(" ").map(function (w, k, ws) {
