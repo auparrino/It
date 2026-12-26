@@ -62,6 +62,7 @@
     if (P.Verbos) P.Verbos.DATA.verbos.forEach(function (x) { add("leccion", x.v + " · " + x.es, "Verbo", x.week, ["verbo", x.v], "verbo conjugacion " + x.clave + " " + Object.keys(x.f).map(function (t) { return x.f[t].join(" "); }).join(" ")); });
     if (P.Enigmas) P.Enigmas.DATA.forEach(function (c) { add("leer", c.title + " · " + c.es, "Un enigma: " + P.Enigmas.NOMBRE[c.tipo], c.week, ["enigma", c.id], c.intro + " " + c.q); });
     if (P.Expediente) P.Expediente.DATA.forEach(function (c) { add("leer", c.title + " · " + c.es, "Un caso para resolver", c.week, ["expediente", c.id], c.intro + " " + c.q); });
+    if (P.Taller) P.Taller.CRECE.forEach(function (x) { add("practica", "La frase que crece: " + x.t, "La misma oración, vuelta por vuelta", x.week, ["crece", x.id], x.es + " " + x.de); });
     if (P.Finos) {
       P.Finos.CADENAS.forEach(function (x) { add("practica", "De caso en caso: " + x.t, "La misma palabra en todas sus formas", x.week, ["cadena", x.id], x.es + " " + x.f.join(" ")); });
       if (P.Finos.OIDO.length) add("practica", "El oído: ¿qué dijo?", "Un sonido cambia el sentido", P.Finos.OIDO[0].week, ["oido", ""], "oido escuchar sonido acento");

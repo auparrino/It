@@ -1,0 +1,63 @@
+# 0
+E | C'era una ventina ___ persone. (unas veinte) | di / delle / che | *Una ventina di*: siempre con *di*.
+P | ¿Cuántos eran? | C'era un centinaio di invitati. | más o menos cien / exactamente cien / más o menos mil | *Un centinaio* es un centenar, a ojo.
+P | ¿Cuántos euros? | migliaia di euro | miles / cientos / decenas | *Un migliaio*, un millar; *migliaia*, miles.
+H | Ho comprato un ___ di scarpe. (par) | paio | «Un par de» es *un paio di*.
+Q | Pasá al plural. | un paio di guanti → due ___ di guanti | paia | *Un paio*, *due paia*: termina en *-a*.
+T | unas diez personas | una decina di persone ~ Una decina di persone ~ circa dieci persone | «Unos diez» es *una decina di*.
+# 1
+E | Ho letto ___ del libro. (la mitad) | metà / mezzo / mezza | La mitad es *metà*; *mezzo* es «medio».
+H | Un ___ d'ora e arrivo. (cuarto) | quarto | *Un quarto d'ora* es un cuarto de hora.
+H | Due ___ degli studenti sono d'accordo. (tercios) | terzi | *Un terzo*, *due terzi*.
+T | Cuesta el doble. | Costa il doppio. | «El doble» es *il doppio*.
+# 2
+E | ___ 30% degli studenti lavora. (el) | Il / Lo / I | El porcentaje va siempre con *il*.
+E | Ha preso ___ 8% dei voti. (el) | l' / il / lo | *Otto* empieza con vocal: *l'8%*.
+X | {Venti=Il venti} per cento degli italiani vive qui. | El porcentaje lleva artículo: *il venti per cento*.
+# 3
+P | ¿Cuánto jamón pide? | Due etti di prosciutto, per favore. | doscientos gramos / dos kilos / dos fetas | *Un etto* son cien gramos.
+E | Le mele costano tre euro ___ chilo. (el kilo) | al / del / nel | El precio va con *a*: *al chilo*.
+H | Mezzo ___ di latte, per favore. (litro) | litro | *Mezzo litro*: *mezzo* copia a *litro*.
+P | En el negocio querés pagar. ¿Qué preguntás? | (¿cuánto es?) | Quant'è? / Che ore sono? / Quanti sono? | *Quant'è?* es «¿cuánto es?».
+T | Un kilo de pan, por favor. | Un chilo di pane, per favore. ~ Un chilo di pane, per piacere. ~ Vorrei un chilo di pane, per favore. | *Un chilo di*, como en castellano.
+# 4
+Q | Escribí la cuenta con letras. | 3 × 3 = 9 → tre ___ tre fa nove | per | «Por» es *per*.
+Q | Escribí la cuenta con letras. | 2 + 2 = 4 → due più due ___ quattro | fa ~ fanno ~ uguale ~ è uguale a | El resultado se dice con *fa*: «da».
+Q | Escribí la cuenta con letras. | 10 ÷ 2 = 5 → dieci ___ due fa cinque | diviso ~ diviso per | «Dividido» es *diviso*.
+P | ¿Cuánto es? | tre virgola cinque | 3,5 / 35 / 3.500 | *Virgola* es la coma de los decimales.
+# 5
+Q | Escribilo con letras. | 23° → il ___ | ventitreesimo | *Tre* conserva la *-e*: *ventitreesimo*.
+Q | Escribilo con letras. | 11° → l'___ | undicesimo | *Undici* pierde la *-i*.
+E | Abita al ___ piano. (tercero) | terzo / tre / terza | Copia a *piano*: *terzo*.
+# 6
+P | ¿Qué años son? | il Cinquecento | los años 1500 / los años 500 / el siglo quinto | Los italianos cuentan los cientos: 1500 y pico.
+P | ¿Qué siglo es? | il Novecento | el siglo XX / el siglo XIX / el siglo IX | Los mil novecientos: el siglo XX.
+E | L'Italia unita è nata ___ 1861. (en) | nel / in / il | Con el año, *nel*.
+Q | Decilo como un italiano. | il secolo XVIII (los mil setecientos) → il ___ | Settecento | *Settecento*: los años 1700.
+# 7
+E | Qualche ___ è venuto a trovarmi. (algún que otro) | amico / amici / amiche | *Qualche* va siempre en singular.
+E | ___ amici sono già arrivati. (algunos) | Alcuni / Qualche / Del | Con el plural *amici*, *alcuni*.
+X | Ho comprato qualche {libri=libro}. | *Qualche* va con singular, aunque sean varios.
+# 8
+P | ¿Cuánto bajó? | Il tasso è sceso al 4%. | no lo dice / bajó 4 puntos / bajó 4 veces | *Al* dice adónde llegó, no cuánto bajó.
+P | ¿De cuánto fue la suba? | I prezzi sono aumentati del 3%. | del tres por ciento / hasta el tres por ciento / tres veces más | *Del* dice cuánto subió.
+E | La disoccupazione è passata ___ 4 al 6 per cento. (del) | dal / del / nel | «De… a…» es *da… a…*: *dal 4 al 6*.
+H | Il prezzo è ___: prima era 10, ora è 20. (raddoppiare) | raddoppiato | *Raddoppiare* es duplicarse, y acá va con *essere*.
+# 9
+Q | Escribí el nombre de la acción. | pagare → il ___ | pagamento | *-are* pasa a *-amento*.
+Q | Escribí el nombre de la acción. | aumentare → l'___ | aumento | Sale del verbo, sin terminación.
+# 10
+E | Dobbiamo fare i ___ prima di partire. (cuentas) | conti / numeri / prezzi | «Hacer cuentas» es *fare i conti*.
+# 11
+E | ___ rompe paga. (el que) | Chi / Che / Quanto | «El que» es *chi*, y el verbo en singular.
+X | Chi {hanno=ha} finito può uscire. | Con *chi*, el verbo va en singular.
+T | El que duerme no pesca. (refrán; pescar: pigliare pesci) | Chi dorme non piglia pesci. | *Chi* es «el que»: es nuestro «camarón que se duerme».
+# 12
+P | ¿Cuánto entendió? | Non ho capito un bel niente. | nada de nada / casi todo / algo | *Un bel niente* es «nada de nada».
+P | ¿Cuánto esperó? | Ho aspettato una buona mezz'ora. | media hora larga / menos de media hora / media hora agradable | *Buona* agranda, como en castellano.
+# 3
+E | Vorrei due ___ di formaggio. (200 gramos) | etti / etto / chili | *Un etto* son cien gramos: *due etti*.
+# 7
+Q | Decilo con «qualche». | alcuni libri → qualche ___ | libro | *Qualche* va siempre con singular.
+# 8
+E | I prezzi sono scesi ___ 2%: prima 100, ora 98. | del / al / dal | Cuánto bajó: *del*.

@@ -1330,6 +1330,32 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 /* the end of a round: one way on, and the misses to look at again */
 .sigue { margin-top: 16px; display: grid; gap: 10px; }
 .sigue .btn.wide small { display: block; font-weight: 500; opacity: .85; font-size: .78rem; }
+/* «Taller» (taller.js): the places between the words, and the syllables */
+.tl-es { margin: 0 0 12px; color: var(--k-muted); }
+.tl-paso { margin: 0 0 4px; font-weight: 700; font-size: .85rem; }
+.tl-pieza { width: max-content; max-width: 100%; margin: 0 auto 16px; padding: 8px 18px; border-radius: 12px; font-weight: 700; font-size: 1.25rem; background: var(--k-acc); color: #fff; }
+.tl-l { display: flex; flex-wrap: wrap; align-items: center; row-gap: 14px; font-size: 1.25rem; line-height: 1.2; }
+.tl-w { padding: 0 1px; }
+.tl-s { min-width: 30px; min-height: 44px; padding: 0 3px; border: 0; background: none; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font: inherit; color: inherit; }
+.tl-s i { width: 20px; height: 32px; border: 2px dashed var(--k-in); border-radius: 8px; }
+.tl-s:hover i, .tl-s:focus-visible i { border-style: solid; background: color-mix(in srgb, var(--k-in) 14%, transparent); }
+.tl-s:disabled { cursor: default; min-width: 6px; padding: 0 1px; }
+.tl-s:disabled:not(.bien):not(.mal) i { display: none; }
+.tl-s b { padding: 4px 10px; border-radius: 8px; color: #fff; }
+.tl-s.bien b, .tl-sil.bien { background: var(--k-ok); color: #fff; border-color: var(--k-ok); }
+.tl-s.mal b { background: none; color: var(--rosso, var(--coral, #c4461f)); border: 2px solid var(--rosso, var(--coral, #c4461f)); text-decoration: line-through; }
+.tl-f { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.tl-sil { min-width: 56px; min-height: 56px; padding: 8px 12px; border: 2px solid var(--k-line); border-radius: 12px; background: var(--k-paper); color: var(--k-ink); font: inherit; font-size: 1.35rem; font-weight: 600; cursor: pointer; }
+.tl-sil:disabled { cursor: default; }
+.tl-sil.mal { border-color: var(--rosso, var(--coral, #c4461f)); color: var(--rosso, var(--coral, #c4461f)); text-decoration: line-through; }
+/* «Más ejercicios» (bloques.js) */
+.masbl { margin-top: 18px; display: grid; gap: 10px; }
+.sigue .masbl { margin-top: 8px; }
+.masbl h3 { margin: 0; }
+.masbl .btn.wide small { display: block; font-weight: 500; opacity: .85; font-size: .78rem; }
+.masbl .btn.wide { white-space: normal; line-height: 1.35; }
+.masbl-l { display: grid; gap: 8px; margin-top: 8px; }
+.masotros > summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
 .fallos { list-style: none; margin: 8px 0 4px; padding: 0; }
 .fallos li { padding: 10px 0; border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent); line-height: 1.45; }
 .fallos li > small { display: block; margin-top: 3px; color: inherit; opacity: .8; }

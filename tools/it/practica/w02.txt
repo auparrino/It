@@ -1,0 +1,47 @@
+# 0
+Q | Pasá al plural. | la porta → le ___ | porte | Femenina en *-a*: *-e*. Nada de *-s*.
+Q | Pasá al plural. | il tavolo → i ___ | tavoli | Los de *-o* pasan a *-i*: *tavoli*.
+Q | Pasá al plural. | la chiave → le ___ | chiavi | En *-e*, aunque sea femenina, hace *-i*.
+Q | Pasá al singular. | le sedie → la ___ | sedia | *Sedie* viene de *sedia*: la *-e* es del plural.
+Q | Pasá al singular. | i cani → il ___ (el perro) | cane | *Cane* termina en *-e*, así que hace *cani*.
+E | Ho due ___. (gatos) | gatti / gatte / gatto | «Dos gatos»: *gatto* pasa a *gatti*.
+E | Ci sono tre ___ rosse. (sillas) | sedie / sedi / sedia | *La sedia*, *le sedie*. *Sedi* es otra palabra: «sedes».
+X | La {notti=notte} è lunga. | Es una sola: *la notte*. *Notti* son varias.
+P | ¿Una o varias? | le finestre | varias ventanas / una ventana / no se sabe | *-e* con *le* es el plural de *finestra*.
+T | dos libros | due libri ~ Due libri | *Libro* pasa a *libri*, sin *-s*.
+T | tres casas | tre case ~ Tre case | *Casa* pasa a *case*.
+# 1
+Q | Pasá al plural. | l'amica → le ___ | amiche | La *h* cuida el sonido «k»: *amiche*.
+Q | Pasá al plural. | il parco → i ___ | parchi | Con *h*, para que siga sonando «k».
+Q | Pasá al plural. | il medico → i ___ | medici | La fuerza está más atrás, en *mé-*: *medici*, sin *h*.
+E | Ho molte ___ a Roma. (amigas) | amiche / amici / amica | *Amica* hace *amiche*; *amici* son amigos.
+P | ¿Por qué lleva h? | i laghi | para que la g suene como en «lago» / porque es plural y todos la llevan / porque viene del latín | Sin la *h*, *gi* sonaría suave.
+# 2
+Q | Pasá al plural. | la città → le ___ | città | Con la fuerza al final, la palabra no cambia.
+Q | Pasá al plural. | il film → i ___ | film | Termina en consonante: no cambia.
+P | ¿Cuántas? | le città | varias ciudades / una ciudad / no se sabe | La palabra no cambia: lo dice *le*.
+# 3
+Q | Pasá al plural. | l'uomo → gli ___ | uomini | Es irregular: *uomini*, los hombres.
+Q | Pasá al plural. | l'uovo → le ___ | uova | Cambia de género: *l'uovo* es masculina, *le uova*, femenina.
+E | Ho le ___ fredde. (manos) | mani / mano | *La mano* es femenina y hace *le mani*.
+X | {I dita=Le dita} della mano sono cinque. | *Il dito* es masculina, pero en plural es femenina: *le dita*.
+# 4
+E | ___ latte è freddo. (la leche) | Il / La / Lo | En italiano la leche es masculina: *il latte*.
+E | ___ fiore è rosso. (la flor) | Il / La / Lo | La flor es masculina: *il fiore*.
+X | {La=Il} sale è sul tavolo. (la sal) | La sal es masculina en italiano: *il sale*.
+# 5
+E | Marco è ___. (periodista) | giornalista / giornalisti / giornaliste | *-ista* es igual para un varón y para una mujer.
+Q | Pasá al plural. | il turista → i ___ | turisti | Varones o mezclados: *-isti*. Solo mujeres: *turiste*.
+# 6
+E | ___ tre sedie. (hay) | Ci sono / C'è / Sono | Son tres: *ci sono*.
+E | ___ una finestra. (hay) | C'è / Ci sono / È | Es una sola: *c'è*.
+X | {C'è=Ci sono} due penne sul tavolo. | Son dos lapiceras: *ci sono*.
+T | No hay sillas. | Non ci sono sedie. | Varias, y con «no»: *non ci sono*.
+T | Hay una llave sobre la mesa. (sobre la: sul) | C'è una chiave sul tavolo. ~ Sul tavolo c'è una chiave. | Una sola: *c'è una chiave*.
+# 7
+Q | Escribí el número con letras. | 17 | diciassette | Del 17 al 19, el diez va adelante: *dicia-sette*.
+Q | Escribí el número con letras. | 13 | tredici | Del 11 al 16 terminan en *-dici*: *tredici*.
+# 0
+Q | Pasá al plural. | la notte → le ___ | notti | En *-e*, aunque sea femenina, hace *-i*.
+# 2
+E | Le ___ italiane sono belle. (ciudades) | città / cittadine / cittadini | *Città* no cambia; *cittadini* son «ciudadanos».

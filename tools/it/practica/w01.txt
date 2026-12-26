@@ -1,0 +1,46 @@
+# 1
+P | ¿Cuál suena con la «k» de «queso»? | la c de… | chiave / ciao / cena | La *h* cuida el sonido: *chiave* se lee «kiave».
+P | ¿Cuál suena con la «ch» de «chico»? | la c de… | cinema / chiesa / casa | *Ci* suena «chi»: *cinema* se lee «chínema».
+P | ¿Cómo se lee «spaghetti»? | spaghetti | con la g de «gato» / con la g de «gelato» / con la jota de «gente» | La *h* mantiene la *g* fuerte: «spaguetti».
+P | ¿Cómo se lee «ciao»? | ciao | chao / ciao, con la c de «cielo» / kiao | En *cia* la *i* no suena: solo avisa que la *c* es «ch».
+P | ¿Para qué está la h en «che»? | che | para que la c suene «ke» / para que la c suene «che» / para que la e sea más larga | Sin la *h*, *ce* sonaría «che», como en *cena*.
+H | Ciao, come ti ___iami? (falta el sonido «k») | ch | «¿Cómo te llamás?»: *chiami*, con *ch* para que suene «ki».
+H | Un ___lato, per favore. (helado: falta el sonido de «yes») | ge | *Gelato*: la *g* delante de *e* suena suave.
+H | Il ca___è è caldo. (falta la letra doble) | ff | *Caffè* lleva dos *f*.
+# 2
+P | ¿Qué dice? | Il nonno è a casa. | el abuelo está en casa / el noveno está en casa / la abuela está en casa | *Nonno*, con dos *n*, es «abuelo».
+P | ¿Qué quiere decir «ho sete»? | Ho sete. | tengo sed / tengo siete / tengo hambre | *Sete*, con una *t*, es «sed»; *sette*, con dos, es «siete».
+P | ¿Qué cambia si escribís «pena» en vez de «penna»? | la penna | cambia la palabra / no cambia nada / cambia el género | *Penna* es lapicera; *pena*, pena.
+X | Ho fame e {sette=sete}. (hambre y sed) | «Siete» lleva dos *t*; «sed», una: *sete*.
+# 3
+P | ¿Por qué lleva tilde? | città | porque la fuerza cae al final / porque termina en vocal / porque tiene dos t | La tilde se escribe solo si la fuerza cae al final: *città*.
+X | La {citta=città} è bella. | La fuerza cae en la última letra, y ahí la tilde va: *città*.
+H | Il ___ è caldo. (el café) | caffè | La fuerza cae al final: *caffè*, con la tilde hacia la izquierda.
+D | La città è bella. | *Città* lleva dos *t* y tilde.
+# 4
+P | ¿Cómo se lee «questo»? | questo | cuesto / kesto / chesto | En italiano la *u* de *qu* suena siempre.
+P | ¿Cómo se lee «quattro»? | quattro | cuatro / katro / chatro | La *u* de *qu* suena, como en nuestro «cuatro».
+# 6
+T | Soy argentina. | Sono argentina. ~ Io sono argentina. | *Sono* es «soy», y *io* no hace falta.
+T | Estoy cansado. (stanco) | Sono stanco. ~ Io sono stanco. | «Estoy» también es *sono*: el italiano no separa «ser» y «estar».
+T | Tenemos una casa. | Abbiamo una casa. ~ Noi abbiamo una casa. | «Tenemos» es *abbiamo*, con dos *b*.
+T | ¿Tenés hambre? | Hai fame? ~ Tu hai fame? | «Tenés» es *hai*: la *h* se escribe y no suena.
+T | No tengo sed. | Non ho sete. ~ Io non ho sete. | El «no» de adelante del verbo es *non*.
+E | Marco ___ argentino. | è / e / ha | «Es» lleva tilde: *è*. Sin tilde, *e* es «y».
+E | Marco ___ Anna sono a casa. (y) | e / è / o | «Y» es *e*, sin tilde.
+E | I ragazzi ___ una casa. (tienen) | hanno / anno / sono | «Tienen» es *hanno*, con *h*; *anno* es «año».
+E | ___ un bar qui vicino? (hay) | C'è / Ci sono / È | Un solo bar: *c'è*.
+E | ___ due bar qui vicino. (hay) | Ci sono / C'è / Sono | Son dos: *ci sono*.
+X | Io {ho=sono} di Buenos Aires. | De dónde sos se dice con *essere*: *sono di*.
+X | {Sono=Ho} vent'anni. (tengo veinte años) | La edad se tiene, como en castellano: *ho vent'anni*.
+H | Tu ___ di Roma? (essere) | sei | «Vos sos» es *tu sei*.
+H | Noi ___ fame. (avere) | abbiamo | «Tenemos hambre»: *abbiamo fame*.
+# 7
+P | Entrás a un negocio a la mañana. ¿Qué decís? | (al que atiende, que no conocés) | Buongiorno! / Ciao! / Arrivederci! | Con alguien que no conocés, *buongiorno*; *ciao* es de confianza.
+P | Te vas del negocio. ¿Qué decís? | (al que atiende, que no conocés) | Arrivederci! / Ciao! / Piacere! | *Arrivederci* es el «hasta luego» con distancia.
+P | Un señor mayor te dice su nombre. ¿Qué le preguntás? | (¿cómo se llama usted?) | Come si chiama? / Come ti chiami? / Come mi chiamo? | De usted, *si chiama*; de vos, *ti chiami*.
+H | Come ___ chiami? (vos) | ti | «¿Cómo **te** llamás?»: *ti chiami*.
+H | ___ chiamo Ana. | Mi | «**Me** llamo Ana»: *mi chiamo*.
+T | Gracias. (y te contestan: «Prego») | Grazie. ~ Grazie! ~ Grazie | *Grazie* termina en *-e*, no en *-a*.
+T | ¿Cómo te llamás? | Come ti chiami? ~ Tu come ti chiami? | *Come ti chiami*, de confianza.
+D | Buongiorno, come si chiama? | *Buongiorno* se escribe todo junto.

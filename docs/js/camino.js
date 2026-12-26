@@ -25,7 +25,7 @@
   var PASOS = [
     ["leccion", ["lez", "prep"]],
     ["palabras", ["vocab", "vocab2", "scene"]],
-    ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena"]],
+    ["practica", ["play", "mas", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena", "taller", "crece"]],
     ["caso", ["expediente"]],
     ["enigma", ["enigma"]],
     ["duelo", ["duello", "sentido", "crase"]],

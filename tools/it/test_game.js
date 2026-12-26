@@ -411,7 +411,7 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
     var pinned = {};
     (w.can || []).forEach(function (c) { (c.items || []).forEach(function (id) { pinned[id] = 1; }); });
     var own = w.items.filter(function (id) { return (ids[id].src === "autore" && ids[id].w === w.week) || pinned[id]; }).length;
-    ok(w.items.length <= Math.max(90, own), "semana " + w.week + ": " + w.items.length + " ítems, más que el tope de 90");
+    ok(w.items.length <= Math.max(110, own), "semana " + w.week + ": " + w.items.length + " ítems, más que el tope de 110");
   });
   var b = course.weeks.filter(function (w) { return w.week === 26; })[0];
   ok(b.items.length <= 180 && b.extra.length > 100, "jefe 26 por cuotas: " + b.items.length + " ítems, " + b.extra.length + " de repaso");

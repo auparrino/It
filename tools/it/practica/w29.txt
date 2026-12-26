@@ -1,0 +1,29 @@
+# 0
+H | Credo che Marco ___ già mangiato. (avere) | abbia | *Ha mangiato* pasa a *abbia mangiato*.
+H | Penso che Anna ___ partita ieri. (essere) | sia | *È partita* pasa a *sia partita*.
+E | Spero che loro ___ arrivati bene. | siano / abbiano / sono | *Arrivare* va con *essere*: *siano arrivati*.
+Q | Pasalo detrás de «credo che». | Hanno perso il treno. → Credo che ___ il treno. | abbiano perso | *Hanno* pasa a *abbiano*, y *perso* queda.
+X | Penso che {è=sia} uscito mezz'ora fa. | Detrás de *penso che*, *sia uscito*.
+# 1
+E | Mi dispiace che tu non ___ venuto. | sia / sei / abbia | Lamentás algo que ya pasó: *sia venuto*.
+T | Lamento que no hayas venido. (a un varón) | Mi dispiace che tu non sia venuto. ~ Mi dispiace che non sia venuto. ~ Mi spiace che tu non sia venuto. | *Mi dispiace che* más *sia venuto*.
+T | Es raro que no haya llamado. (ella; llamar: chiamare) | È strano che non abbia chiamato. ~ È strano che lei non abbia chiamato. | *Abbia chiamato*: ya pasó.
+# 2
+E | Credo che ___ domani. (Marco) | venga / sia venuto / viene | Es mañana: una sola palabra, *venga*.
+E | Credo che ___ ieri. (Marco) | sia venuto / venga / è venuto | Ya pasó: dos palabras, *sia venuto*.
+P | ¿Cuándo? | Spero che si sia divertito. | ya pasó / va a pasar / está pasando | *Si sia divertito* habla de algo terminado.
+# 3
+H | È la città più bella che io ___ mai visto. (avere) | abbia | «La más linda que», y ya la viste: *abbia visto*.
+H | Benché ___ dormito poco, sto bene. (avere, io) | abbia | Con *benché*, *abbia dormito*.
+T | Es el mejor libro que leí. (en mi vida; con «mai») | È il miglior libro che io abbia mai letto. ~ È il miglior libro che abbia mai letto. ~ È il libro migliore che io abbia mai letto. ~ È il libro migliore che abbia mai letto. ~ È il libro più bello che abbia mai letto. ~ È il libro più bello che io abbia mai letto. | «El mejor que»: *abbia mai letto*.
+# 4
+Q | Escribí el nombre de la acción. | organizzare → l'___ | organizzazione | *-are* pasa a *-azione*.
+Q | Volvé al verbo. | la circolazione → ___ | circolare | *-azione* vuelve a *-are*.
+# 5
+E | Il sindaco ha perso: molti chiedono le sue ___. (renuncia) | dimissioni / rinunce / bilanci | «Pedir la renuncia» es *chiedere le dimissioni*.
+# 6
+E | Il rosso ti ___ bene. (te queda) | sta / rimane / resta | La ropa «queda» con *stare*.
+E | Oggi ___ a casa. (me quedo) | rimango / sto bene / mi metto | Quedarse en un lugar: *rimanere*.
+H | Ci siamo ___ d'accordo per le otto. (mettersi) | messi | *Mettersi d'accordo* es quedar con alguien.
+P | ¿Qué hicieron? | Ci siamo messi d'accordo per sabato. | quedaron en verse el sábado / se quedaron en casa el sábado / se pelearon el sábado | *Mettersi d'accordo per* más el día.
+T | Te queda bien ese color. | Ti sta bene quel colore. ~ Quel colore ti sta bene. ~ Questo colore ti sta bene. ~ Ti sta bene questo colore. | *Stare bene*, para la ropa y los colores.

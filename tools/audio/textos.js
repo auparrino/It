@@ -148,5 +148,10 @@ function add(t) {
   if (!e.c) ctx.Enredos.formas(e).forEach(function (f) { add(f.f); });
 });
 ((ctx.Sentido || {}).DATA || []).forEach(function (x) { add(strip(x.a)); add(strip(x.b)); });
+// el Taller: la oración armada, la palabra y cada vuelta de la frase que crece
+if (ctx.Taller) {
+  ctx.Taller.LUGAR.concat(ctx.Taller.FUERZA).forEach(function (x) { add(ctx.Taller.item(x).say); });
+  ctx.Taller.CRECE.forEach(function (c) { ctx.Taller.sube(c.id).forEach(function (it) { add(it.say); }); });
+}
 if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
 process.stdout.write(JSON.stringify(out));
