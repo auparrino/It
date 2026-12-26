@@ -1,6 +1,6 @@
 # 0
 P | ¿Qué hace acá «muss»? | Er muss krank sein, er hustet die ganze Zeit. | supone algo / obliga a alguien / prohíbe algo | Nadie está obligado a estar enfermo: es lo que cree el que habla.
-P | ¿Qué hace acá «muss»? | Er muss heute bis acht arbeiten. | dice una obligación / supone algo / repite un rumor | Tiene que quedarse: es la obligación de siempre.
+P | ¿Qué hace acá «muss»? | Er muss heute bis acht arbeiten. | dice una obligación / hace una suposición / repite un rumor | Tiene que quedarse: es la obligación de siempre.
 # 1
 E | Das Licht ist an. Er ___ zu Hause sein. | muss / soll / will | Hay una prueba, la luz: casi seguro, *muss*.
 E | Das ___ nicht stimmen! Ich war gestern dort. | kann / muss / soll | «No puede ser»: *kann nicht*.

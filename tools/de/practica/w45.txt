@@ -6,13 +6,13 @@ Q | Pasalo a una carta formal, con «erhalten». | Ich hab deine Mail gekriegt. 
 E | Sehr ___ Frau Weber, | geehrte / geehrter / geehrten | A una mujer, *geehrte*.
 E | Sehr ___ Herr Klein, | geehrter / geehrte / geehrten | A un hombre, *geehrter*, con la *-r*.
 E | Sehr geehrte ___ und Herren, | Damen / Frauen / Dame | Si no sabés quién lee: *Damen und Herren*, los dos en plural.
-P | ¿Cuál está bien escrito? | Sehr geehrte Frau Lang, … | ich möchte mich bewerben. / Ich möchte mich bewerben. / ich möchte Mich bewerben. | Después de la coma del saludo seguís con minúscula.
-P | ¿Con cuál cerrás una carta formal? | (la despedida) | Mit freundlichen Grüßen / Liebe Grüße / Bis bald! | Las otras dos son para gente conocida.
+P | ¿Cómo sigue la carta después de la coma del saludo? | Sehr geehrte Frau Lang, … | con minúscula / con mayúscula / con dos puntos | Después de la coma del saludo seguís con minúscula.
+P | ¿Con cuál cerrás una carta formal? | (la despedida) | Mit freundlichen Grüßen / Ganz liebe Grüße an alle / Tschüss und bis bald! | Las otras dos son para gente conocida.
 X | Mit freundlichen {Grüße=Grüßen} | *Mit* pide dativo: el plural suma *-n*.
 # 2
 E | ___ kündige ich meinen Vertrag zum 31. März. | Hiermit / Damit / Womit | «Por la presente»: *hiermit*, y el verbo enseguida.
 Q | Decilo empezando por «Hiermit». | Ich beantrage eine Bescheinigung. | Hiermit beantrage ich eine Bescheinigung. | *Hiermit* ocupa el primer lugar, y *ich* pasa detrás del verbo.
-P | ¿Dónde ponés el tema de la carta? | Kündigung meines Mietvertrags | en una línea sola, antes del saludo / después de la firma / en la primera oración | Es el *Betreff*. Va solo, sin escribir la palabra «asunto».
+P | ¿Dónde ponés el tema de la carta? | Kündigung meines Mietvertrags | antes del saludo, en una línea / al final, después de la firma / adentro de la primera oración | Es el *Betreff*. Va solo, sin escribir la palabra «asunto».
 # 3
 Q | Pedilo con «Ich bitte Sie, … zu». | (que me devuelvan el importe: mir den Betrag erstatten) | Ich bitte Sie, mir den Betrag zu erstatten. | *Bitten* + coma + *zu* e infinitivo al final.
 E | Ich wende mich ___ Sie, weil die Ware beschädigt ist. | an / zu / auf | «Me dirijo a usted»: *sich wenden an* + acusativo.
@@ -32,7 +32,7 @@ P | ¿Buena o mala noticia? | Ihr Antrag wird hiermit abgelehnt. | mala: lo rech
 E | Gegen diesen Bescheid können Sie Widerspruch ___. | einlegen / machen / stellen | Una impugnación se «pone»: *Widerspruch einlegen*.
 # 7
 P | ¿Qué quiere decir? | z. B. | por ejemplo / a la atención de / por orden de | *Zum Beispiel*.
-P | ¿Qué quiere decir? | z. Hd. Frau Schulz | a la atención de Schulz / por ejemplo Schulz / de parte de Schulz | *Zu Händen*, «a las manos de».
+P | ¿Qué quiere decir? | z. Hd. Frau Schulz | para que lo lea Schulz / lo manda Schulz / lo firma Schulz por otro | *Zu Händen*, «a las manos de».
 # 8
 Q | Uní las dos ideas con «zu … haben». | Ich freue mich. Ich habe Sie kennengelernt. | Ich freue mich, Sie kennengelernt zu haben. | «Haberlo conocido»: participio, *zu* y *haben*.
 Q | Uní las dos ideas con «zu … sein». | Er behauptet das. Er ist krank gewesen. | Er behauptet, krank gewesen zu sein. | *Sein* va con *sein*: *gewesen zu sein*.

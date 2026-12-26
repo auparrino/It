@@ -159,7 +159,7 @@ Im Herbst 2011 stand in einem Dortmunder Museum ein hoher Turm aus Holz. Darunte
 
 Für die Putzfrau war es eine schmutzige Wanne. Also machte sie ihre Arbeit, und sie machte sie gut. Danach standen erschrockene Museumsleute vor einem strahlend sauberen Kunstwerk. Der gemalte Fleck war weg.
 
-Es war nicht das erste Mal. 1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt. Leider war auch das Kunst, von Joseph Beuys.
+Es war nicht das erste Mal. 1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt. Leider war auch sie Kunst, ein Werk von Joseph Beuys.
 
 Die Zeitungen lachten, und viele Lesende lachten mit. Aber die Geschichte ist nicht nur lustig. Ein Kind kann nicht sehen, ob ein vergessener Eimer in einer Ausstellung Kunst ist oder nicht. Eine putzende Frau auch nicht, wenn es ihr niemand sagt. In Dortmund gab es übrigens eine geltende Regel: Das Putzpersonal sollte Abstand zu den Werken halten. Die Regel war offenbar nicht bei allen angekommen.
 

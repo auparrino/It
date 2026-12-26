@@ -256,7 +256,7 @@
     return false;
   }
   function tratoDe(c, tk, w) {
-    if (!/(?<!\p{L})Sehr geehrte/u.test(c.text)) return;
+    if (!/(?<!\p{L})Sehr geehrte/u.test(c.text) || /(?:^|\n)\s*(?:Lieber?|Hallo) /.test(c.text)) return;   // varias cartas: puede pasar de Sie a du
     for (var i = 0; i < tk.length; i++) if (/^(?:du|dich|dir|dein|deine|deinen|deinem|deiner)$/.test(w(i))) {
       c.marca(i, 1, "registro", { du: "Sie", dich: "Sie", dir: "Ihnen" }[w(i)] || "Ihr" + w(i).slice(4), "Una carta que empieza con *Sehr geehrte…* va de *Sie* hasta el final."); return;
     }

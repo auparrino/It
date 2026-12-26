@@ -32,7 +32,7 @@ Q | Pasalo al sustantivo. | Sie liebt die Natur. → ihre Liebe ___ Natur | zur 
 Q | Pasalo al sustantivo. | Er kritisiert den Plan. → seine Kritik ___ Plan | am ~ an dem | *Die Kritik an* + dativo: *an dem* → *am*.
 X | Seine Kritik {von=an} dem Plan ist hart. | «La crítica **a**» es *die Kritik an*, con dativo.
 # 5
-P | ¿Qué quiere decir? | Das bedarf einer Erklärung. | Eso necesita una explicación. / Eso ya se explicó. / Eso no tiene explicación. | *Bedürfen* es el *brauchen* de los textos formales, con genitivo.
+P | ¿Qué quiere decir? | Das bedarf einer Erklärung. | Eso necesita una explicación. / Eso ya tuvo su explicación. / Eso no tiene explicación. | *Bedürfen* es el *brauchen* de los textos formales, con genitivo.
 P | ¿Qué quiere decir? | Wir gedenken der Opfer. (die Opfer: las víctimas) | Recordamos a las víctimas. / Olvidamos a las víctimas. / Buscamos a las víctimas. | *Gedenken* es rendir homenaje, y lleva genitivo.
 Q | Decilo con «brauchen», como en la charla. | Der Plan bedarf einer Prüfung. | Der Plan braucht eine Prüfung. | *Brauchen* lleva acusativo: *eine Prüfung*.
 # 6

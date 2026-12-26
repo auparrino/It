@@ -37,8 +37,8 @@ H | Wir treffen uns ___ vier. (a las) | um | A una hora: *um*.
 H | Der Termin ist ___ neun bis zehn. (de… a…) | von | *Von … bis …*: «de nueve a diez».
 T | ¿Nos encontramos a las cinco? (encontrarse: sich treffen) | Treffen wir uns um fünf? ~ Treffen wir uns um fünf Uhr? | Pregunta: el verbo primero, *treffen wir uns*.
 # 6
-P | Te invitan a una fiesta y no podés ir. | ¿Qué es lo más amable? | Danke für die Einladung, aber leider kann ich nicht. / Nein, ich komme nicht. / Ich will nicht kommen. | Primero agradecés, y *leider* dice que te da lástima.
-P | Te invitan y aceptás. | ¿Qué decís? | Ja, gern! Ich komme. / Ja, leider! / Nein, danke. | *Gern* es «con gusto».
+P | Te invitan a una fiesta y no podés ir. | ¿Qué es lo más amable? | Danke für die Einladung, aber leider kann ich nicht. / Nein, ich komme am Samstag nicht, ich habe keine Lust. / Am Samstag will ich lieber zu Hause fernsehen. | Primero agradecés, y *leider* dice que te da lástima.
+P | Te invitan y aceptás. | ¿Qué decís? | Ja, gern! Ich komme. / Ja, leider! Ich komme. / Nein, danke! Ich komme nicht. | *Gern* es «con gusto».
 Q | Invitalo con «einladen». | (Te invito al cine.) | Ich lade dich ins Kino ein. | *Lade … ein*, y a vos es *dich*.
 X | Leider {ich kann=kann ich} nicht mitkommen. | *Leider* ocupa el primer lugar: sigue el verbo.
 # 7

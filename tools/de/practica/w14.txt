@@ -1,7 +1,7 @@
 # 0
 E | Die Katze springt vom Stuhl auf ___ Tisch. (springen: saltar) | den / dem / der | Salta hacia arriba de la mesa: hay destino, acusativo.
 E | Die Katze sitzt auf ___ Tisch. | dem / den / der | Ya está ahí: dativo.
-P | ¿Adónde van? | Wir laufen im Park. | a ningún lado: corren ahí adentro / al parque / salen del parque | *Im* es dativo: el parque es donde corren, no adonde van.
+P | ¿Adónde van? | Wir laufen im Park. | a ningún lado: ya están ahí / al parque, desde la casa / a la casa, desde el parque | *Im* es dativo: el parque es donde corren, no adonde van.
 Q | Contá que va hacia ahí. | Das Kind ist in der Küche. → Das Kind läuft … | Das Kind läuft in die Küche. | Ahora hay destino: *der* vuelve a *die*.
 Q | Contá que ya está ahí. | Ich gehe in den Park. → Ich bin … | Ich bin im Park. ~ Ich bin in dem Park. | Ya no te movés hacia él: *in dem*, que se pega en *im*.
 X | Der Hund schläft unter {den=dem} Bett. | Está ahí, no va: *das Bett* → *dem Bett*.

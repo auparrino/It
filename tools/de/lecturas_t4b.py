@@ -72,7 +72,7 @@ Anmerkung der Redaktion: Auch bei uns wurde diskutiert. Die Hälfte der Kollegen
     43: [_l("🌫️", "Das hätte man mir sagen sollen", "hätte … sollen / können, als ob, zu … als dass, es sei denn", """
 Als ich vor sieben Jahren nach Deutschland kam, bekam ich viele Ratschläge. Nimm eine dicke Jacke mit. Sei pünktlich. Lern den Dativ. Alles richtig, alles nützlich, und ich bin bis heute für die Jacke dankbar. Aber das Wichtigste hätte man mir auch sagen sollen.
 
-Man hätte mir zum Beispiel sagen können, dass «Wir müssen uns mal treffen» kein Termin ist. Ich habe wochenlang gewartet, als ob gleich jemand anrufen würde. Umgekehrt hätte ich wissen müssen, dass «Komm Samstag um vier» genau das bedeutet. Ich kam um fünf, mit Wein. Die Torte war aufgegessen, und man sah mich an, als wäre ich von einem Unfall gekommen.
+«Wir müssen uns mal treffen» ist zum Beispiel kein Termin, sondern ein freundliches Auf Wiedersehen. Ich habe wochenlang gewartet, als ob gleich jemand anrufen würde. Umgekehrt hätte man mir sagen können, dass «Komm Samstag um vier» genau das bedeutet. Ich kam um fünf, mit Wein. Die Torte war aufgegessen, und man sah mich an, als wäre ich von einem Unfall gekommen.
 
 Man hätte mich warnen sollen, dass Schweigen hier nicht unbedingt ein Problem ist. In meinen ersten Monaten redete ich in jede Pause hinein, als müsste ich ein Feuer löschen. Ein Kollege sagte später, er habe sich gefragt, wann ich atme.
 
@@ -92,7 +92,7 @@ Das hätte mir auch mal jemand erklären müssen.
     44: [_l("🐻", "Wörtlich übersetzt", "los modismos dentro de una historia: nur Bahnhof verstehen, die Daumen drücken, ins Fettnäpfchen treten", """
 Mein Vater spricht kein Deutsch, aber er liebt Wörterbücher. Als er mich zum ersten Mal in Köln besuchte, hatte er eins dabei, so dick wie ein Ziegelstein, und den festen Plan, alles allein zu verstehen.
 
-Am ersten Abend waren wir bei Freunden eingeladen. Ich hatte ihm vorher gesagt, dass am nächsten Tag meine Prüfung war. Lena sagte zu mir: «Ich drücke dir die Daumen!» Mein Vater blätterte. Dann sah er besorgt auf meine Hände.
+Am ersten Abend waren wir bei Freunden eingeladen. Ich hatte ihm vorher gesagt, dass am nächsten Tag meine Prüfung war. Lena sagte zu mir: «Ich drücke dir die Daumen!» Mein Vater blätterte. Dann sah er auf meine Hände, ganz besorgt.
 
 Jonas erzählte von seinem Chef. «Der geht mir auf den Keks», sagte er, «aber ehrlich gesagt ist mir das inzwischen wurst.» Mein Vater blätterte schneller. «Gibt es noch etwas zu essen?», flüsterte er auf Spanisch.
 
@@ -283,10 +283,10 @@ Er kam wieder. Mit der Zeit freute er sich darauf, für niemanden interessant se
 
 Einsamkeit, denkt er heute, ist die Angst davor, allein zu sein. Hat man sie einmal hinter sich, ist es einfach nur Abendessen.
 
-Neulich setzte sich ein junger Mann an den Nebentisch, das Handy vor sich wie einen Schild. «Kommt noch jemand?», fragte der Kellner. Der junge Mann wurde rot.
+Neulich setzte sich ein junger Mann an den Nebentisch, das Handy wie eine Mauer vor sich. «Kommt noch jemand?», fragte der Kellner. Der junge Mann wurde rot.
 
 Diego legte sein Buch zur Seite. «Beim ersten Mal nimmt man ein Buch mit», sagte er. «Möchten Sie meins?»
-""", {"einzigen": "única", "urteil": "juicio, condena", "stehen": "(im Stehen: parado)", "mikrowelle": "microondas", "beleuchtete": "iluminada", "genug": "(hatte genug: se hartó)", "lokal": "restaurante", "ecke": "esquina", "situation": "situación", "fensterplatz": "mesa junto a la ventana", "schwerer": "más difícil", "erwartet": "esperado", "beschäftigt": "ocupada", "streit": "pelea", "nebentisch": "mesa de al lado", "ebenfalls": "también", "ruhe": "calma", "aufzusehen": "levantar la vista", "wenig": "(ein wenig: un poco)", "nun": "ahora", "namen": "(mit Namen: por su nombre)", "begrüßte": "saludaba", "einsamkeit": "soledad", "abendessen": "cena", "neulich": "hace poco", "schild": "escudo", "meins": "el mío", "seite": "(zur Seite: a un lado)", "person": "persona", "kellner": "mozo", "darin": "ahí", "merkte": "se dio cuenta", "davor": "a eso", "schmeckte": "saboreaba", "minuten": "minutos", "lang": "durante", "mal": "vez", "lachte": "se rió", "zeit": "(mit der Zeit: con el tiempo)", "handys": "celulares", "fisch": "pescado", "vergisst": "se olvida", "einmal": "una vez", "einfach": "simplemente", "hinter": "detrás de", "niemanden": "nadie", "freute": "(freute sich darauf: esperaba con ganas)", "supermarkt": "supermercado"},
+""", {"einzigen": "única", "urteil": "juicio, condena", "stehen": "(im Stehen: parado)", "mikrowelle": "microondas", "beleuchtete": "iluminada", "genug": "(hatte genug: se hartó)", "lokal": "restaurante", "ecke": "esquina", "situation": "situación", "fensterplatz": "mesa junto a la ventana", "schwerer": "más difícil", "erwartet": "esperado", "beschäftigt": "ocupada", "streit": "pelea", "nebentisch": "mesa de al lado", "ebenfalls": "también", "ruhe": "calma", "aufzusehen": "levantar la vista", "wenig": "(ein wenig: un poco)", "nun": "ahora", "namen": "(mit Namen: por su nombre)", "begrüßte": "saludaba", "einsamkeit": "soledad", "abendessen": "cena", "neulich": "hace poco", "mauer": "muralla", "meins": "el mío", "seite": "(zur Seite: a un lado)", "person": "persona", "kellner": "mozo", "darin": "ahí", "merkte": "se dio cuenta", "davor": "a eso", "schmeckte": "saboreaba", "minuten": "minutos", "lang": "durante", "mal": "vez", "lachte": "se rió", "zeit": "(mit der Zeit: con el tiempo)", "handys": "celulares", "fisch": "pescado", "vergisst": "se olvida", "einmal": "una vez", "einfach": "simplemente", "hinter": "detrás de", "niemanden": "nadie", "freute": "(freute sich darauf: esperaba con ganas)", "supermarkt": "supermercado"},
       [["¿Por qué le molestaba la pregunta del mozo?", "porque sentía que lo juzgaban", "porque no entendía el idioma", "porque siempre esperaba a alguien"],
        ["¿Qué descubre la primera noche?", "que nadie se fija en él", "que todos lo están mirando", "que la comida es mala"],
        ["¿Qué hace con el chico del final?", "repite el gesto que tuvieron con él", "le pide que se siente en otra mesa", "le cuenta la historia de su vida"]],

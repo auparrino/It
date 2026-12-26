@@ -37,7 +37,7 @@ T | Tenés que combinar en la estación. | Du musst am Bahnhof umsteigen. | Con 
 E | Wie komme ich ___ Bahnhof? | zum / zur / nach | *Der Bahnhof*: *zu* + *dem* = *zum*.
 E | Wie komme ich ___ Haltestelle? | zur / zum / nach | *Die Haltestelle*: *zu* + *der* = *zur*.
 Q | Preguntá cómo llegar. | (el hotel: das Hotel) | Wie komme ich zum Hotel? ~ Entschuldigung, wie komme ich zum Hotel? | *Das Hotel* → *zum Hotel*.
-P | ¿Cuál es para un desconocido por la calle? | (preguntar por la parada) | Entschuldigung, wo ist hier die Haltestelle? / Hallo du, wo ist die Haltestelle? / Sag mal, wo ist die Haltestelle? | *Entschuldigung* abre bien la pregunta con un desconocido.
+P | ¿Cuál es para un desconocido por la calle? | (preguntar por la parada) | Entschuldigung, wo ist die Haltestelle? / Hallo du, wo ist denn hier die Haltestelle? / Sag mal, wo ist hier die Haltestelle? | *Entschuldigung* abre bien la pregunta con un desconocido.
 # 6
 E | Gehen Sie ___ Ampel rechts. | an der / an die / am | *Die Ampel*: «en el semáforo», *an der Ampel*.
 E | Gehen Sie immer ___, bis zur Kreuzung. | geradeaus / links / um | «Siempre derecho»: *geradeaus*.

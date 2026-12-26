@@ -28,8 +28,8 @@ H | Ich trinke ___ Kaffee mit Milch. (el) | den | *Der Kaffee* es lo que tomás:
 T | No tomo leche. | Ich trinke keine Milch. | *Die Milch* → *keine Milch*. No va *nicht*.
 T | Ella toma té y come pan con queso. (come: isst) | Sie trinkt Tee und isst Brot mit Käse. | Sin artículo, como acá: «toma té».
 # 5
-P | En el café querés pedir un té. ¿Cuál es más amable? | (pedir un té) | Ich hätte gern einen Tee. / Ich will einen Tee. / Einen Tee! | *Ich hätte gern* es «quisiera». *Ich will* suena a chico caprichoso.
-P | El mozo pregunta «Sonst noch etwas?» y no querés nada más. | ¿Qué contestás? | Nein, danke. Das ist alles. / Ja, bitte. / Bitte schön. | «¿Algo más?» – «No, gracias, eso es todo».
+P | En el café querés pedir un té. ¿Cuál es más amable? | (pedir un té) | Ich hätte gern einen Tee. / Ich will jetzt einen Tee. / Einen Tee, aber schnell! | *Ich hätte gern* es «quisiera». *Ich will* suena a chico caprichoso.
+P | El mozo pregunta «Sonst noch etwas?» y no querés nada más. | ¿Qué contestás? | Nein, danke. Das ist alles. / Ja, bitte. Noch einen Tee. / Bitte schön, guten Tag! | «¿Algo más?» – «No, gracias, eso es todo».
 E | Ich hätte gern ___ Kuchen. | einen / ein / eine | *Der Kuchen* es lo que pedís: *einen*.
 Q | Pedí con «Ich hätte gern». | (una manzana) | Ich hätte gern einen Apfel. ~ Ich hätte gern einen Apfel, bitte. | *Der Apfel* → *einen Apfel*.
 Q | Pedí con «Ich nehme». | (un pancito: das Brötchen) | Ich nehme ein Brötchen. ~ Ich nehme ein Brötchen, bitte. | *Das Brötchen* no cambia: *ein*.

@@ -35,7 +35,7 @@ E | (en contra) ___ spricht, dass viele keinen Computer haben. | Dagegen / Dafü
 Q | Da tu opinión con «Meiner Meinung nach». | Das ist ein Fehler. | Meiner Meinung nach ist das ein Fehler. | Ocupa el primer lugar: después va *ist*.
 Q | Contradecí con «Dem ist entgegenzuhalten, dass». | Nicht alle haben Internet. | Dem ist entgegenzuhalten, dass nicht alle Internet haben. | «A eso cabe responder que»: *haben* va al final.
 # 7
-P | En el examen oral no entendiste la pregunta. | ¿Qué decís? | Könnten Sie die Frage bitte wiederholen? / Was? / Das verstehe ich nicht, egal. | *Könnten Sie … bitte* es lo amable y te da tiempo.
-P | No estás de acuerdo con el otro. | ¿Qué decís? | Das sehe ich etwas anders. / Das ist Quatsch. / Du hast keine Ahnung. | «Lo veo un poco distinto»: firme y amable.
+P | En el examen oral no entendiste la pregunta. | ¿Qué decís? | Könnten Sie die Frage bitte wiederholen? / Was? Noch mal, ich habe nichts verstanden! / Das verstehe ich nicht, ist aber egal. | *Könnten Sie … bitte* es lo amable y te da tiempo.
+P | No estás de acuerdo con el otro. | ¿Qué decís? | Das sehe ich etwas anders. / Das ist doch totaler Quatsch. / Du hast doch keine Ahnung. | «Lo veo un poco distinto»: firme y amable.
 D | Obwohl es regnete, gingen wir spazieren. | *Regnete, gingen*: los dos verbos pegados.
 D | Das hätte man früher wissen müssen. | *Hätte … wissen müssen*: «se tendría que haber sabido antes».

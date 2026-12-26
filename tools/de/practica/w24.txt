@@ -13,7 +13,7 @@ E | Der Mann, ___ ich im Zug getroffen habe, ist Arzt. | den / der / dem | A él
 E | Der Kuchen, ___ auf dem Tisch steht, ist für dich. | der / den / dem | La torta es la que está: sujeto, *der*.
 H | Zeig mir den Pullover, ___ du dir gekauft hast. | den | El pulóver es lo que compraste: *den*.
 H | Zeig mir den Pullover, ___ im Schrank liegt. | der | El pulóver es el que está en el placard: *der*, aunque antes diga *den*.
-X | Das ist der Schlüssel, {der=den} ich gesucht habe. | La llave no busca: la buscan. *Den*.
+X | Das ist der Schlüssel, {der ich=den ich} gesucht habe. | La llave no busca: la buscan. *Den*.
 T | El libro que estoy leyendo es interesante. | Das Buch, das ich lese, ist interessant. ~ Das Buch, das ich gerade lese, ist interessant. | *Das Buch* → *das*. Y después de la segunda coma, el verbo *ist*.
 # 2
 O | (la casa que queremos comprar) | das Haus, das wir kaufen wollen / das Haus, das wir wollen kaufen / das Haus, das wollen wir kaufen | *Wollen* cambia con la persona: cierra la relativa.
@@ -26,7 +26,7 @@ Q | Uní las dos oraciones con un relativo. | Der Junge ist sechs. Das Fahrrad g
 E | Die Gäste, ___ wir geschrieben haben, kommen am Sonntag. | denen / die / den | Les escribimos **a ellos**: plural y dativo, *denen*. *Den* es el artículo, no el relativo.
 E | Das Kind, ___ ich das Buch geschenkt habe, kann schon lesen. | dem / das / den | Se lo regalé **a él**: *das Kind* en dativo, *dem*.
 H | Der Freund, ___ ich danken möchte, heißt Paul. | dem | *Danken* lleva dativo: a él, *dem*.
-X | Das ist die Frau, {die=der} ich geantwortet habe. | A ella le contesté: *antworten* pide dativo, *der*.
+X | Das ist die Frau, {die ich=der ich} geantwortet habe. | A ella le contesté: *antworten* pide dativo, *der*.
 # 4
 Q | Uní las dos oraciones con un relativo. | Das ist der Stuhl. Ich sitze gern auf ihm. | Das ist der Stuhl, auf dem ich gern sitze. | La preposición pasa adelante con el relativo: *auf dem*.
 Q | Uní las dos oraciones con un relativo. | Das ist die Freundin. Ich reise mit ihr. | Das ist die Freundin, mit der ich reise. | *Mit ihr* → *mit der*. La preposición nunca queda sola al final.

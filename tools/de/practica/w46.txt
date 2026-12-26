@@ -1,5 +1,5 @@
 # 0
-P | ¿Qué agrega «denn»? | Was ist denn los? | interés o preocupación / una causa / una orden | En una pregunta, *denn* no es «porque»: muestra que te importa.
+P | ¿Qué agrega «denn»? | Was ist denn los? | interés o preocupación / la causa de algo / una orden seca | En una pregunta, *denn* no es «porque»: muestra que te importa.
 P | ¿Qué agrega «halt»? | Das ist halt so. | resignación / sorpresa / enojo | «Y bueno, es así.»
 P | ¿Qué agrega «doch mal»? | Komm doch mal her! | hace amable el pedido / lo hace más duro / dice que es la última vez | Sin *doch mal*, *komm her!* suena a orden.
 # 1
@@ -33,11 +33,11 @@ X | Was ist {ja=denn} los? | *Ja* no va en preguntas: ahí es *denn*.
 E | Komm ___ nicht zu spät! (ni se te ocurra) | bloß / ruhig / wohl | Una advertencia: *bloß*.
 E | Frag ___, wenn du etwas nicht verstehst! (sin problema) | ruhig / bloß / etwa | Das permiso: *ruhig*, «nomás».
 E | Bist du ___ krank? (¿no me digas que…?) | etwa / ruhig / halt | Temés que te digan que sí: *etwa*.
-P | ¿Qué quiere decir? | Du kannst ruhig rauchen. | Podés fumar, no hay problema. / Tenés que fumar en silencio. / Fumá más despacio. | *Ruhig* acá no es «tranquilo»: es «nomás».
-P | ¿Qué quiere decir? | Hast du etwa alles gegessen? | ¿No me digas que te comiste todo? / ¿Comiste más o menos todo? / ¿Comiste algo? | *Etwa* en una pregunta muestra que lo temés.
+P | ¿Qué quiere decir? | Du kannst ruhig rauchen. | Podés fumar, no hay problema. / Tenés que fumar en silencio. / Tenés que fumar más despacio. | *Ruhig* acá no es «tranquilo»: es «nomás».
+P | ¿Qué quiere decir? | Hast du etwa alles gegessen? | ¿No me digas que comiste todo? / ¿Comiste todo, más o menos? / ¿Comiste algo antes de venir? | *Etwa* en una pregunta muestra que lo temés.
 # 7
 E | Komm ___ vorbei! (una invitación) | doch mal / mal doch / denn mal | Para invitar, *doch mal*, en ese orden.
-P | ¿Qué quiere decir? | Was willst du denn eigentlich? | ¿Pero qué querés, en realidad? / ¿Querés algo más? / ¿Por qué no querés? | *Denn* pide respuesta y *eigentlich* va al fondo.
+P | ¿Qué quiere decir? | Was willst du denn eigentlich? | ¿Pero qué querés, en realidad? / ¿Querés alguna otra cosa? / ¿Y por qué no querés ahora? | *Denn* pide respuesta y *eigentlich* va al fondo.
 Q | Uní las dos ideas con «ob», y dejá afuera «denn». | Hast du denn Hunger? → Ich frage, … | Ich frage, ob du Hunger hast. | Al contar la pregunta, *denn* se cae: solo vive en la pregunta directa.
 D | Das habe ich dir doch gesagt! | *Doch*, corto y en el medio: «¡pero si te lo dije!».
 D | Was ist denn hier los? | *Denn* casi no se oye, pero hace amable la pregunta.
@@ -50,7 +50,7 @@ P | ¿Qué quiere decir? | Du kommst doch mit, oder? | Venís, ¿no? / No venís
 # 2
 Q | Sumale «mal» para que suene más liviano. | Zeig her! | Zeig mal her! | *Mal* va entre el verbo y *her*: «a ver, mostrame».
 T | ¿Podés venir un toque? (con «mal kurz») | Kannst du mal kurz kommen? ~ Kannst du mal kurz herkommen? | *Mal kurz* achica el pedido.
-P | ¿Cuál suena más amable? | (que abra la ventana) | Mach doch mal das Fenster auf! / Mach das Fenster auf! / Fenster auf! | *Doch mal* lo vuelve una sugerencia.
+P | ¿Cuál suena más amable? | (que abra la ventana) | Mach doch mal das Fenster auf! / Mach sofort das Fenster auf! / Mach endlich das Fenster auf! | *Doch mal* lo vuelve una sugerencia.
 # 3
 P | ¿Qué quiere decir? | Er ist eben so. | Y bueno, él es así. / Él también es así. / Recién era así. | *Eben*, como *halt*: no hay nada que discutir.
 # 4

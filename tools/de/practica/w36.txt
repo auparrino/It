@@ -30,7 +30,7 @@ X | der gestern {ankommende=angekommene} Zug | Ayer ya llegó: *angekommen*. *An
 # 6
 E | ___ Angaben der Polizei gab es keine Verletzten. | Laut / Wegen / Trotz | «Según los datos de»: *laut Angaben*.
 E | Im Vergleich ___ Vorjahr ist die Zahl gesunken. | zum / zur / als | *Im Vergleich zu* + dativo: *zu dem* → *zum*.
-P | ¿Qué dice la frase? | Die Zahl der im Verkehr verletzten Personen ist gesunken. | Hay menos heridos en el tránsito. / Hay más heridos en el tránsito. / Hay menos tránsito. | *Die Zahl … ist gesunken*: el número bajó. Lo del medio dice de qué personas.
+P | ¿Qué dice la frase? | Die Zahl der im Verkehr verletzten Personen ist gesunken. | Hay menos heridos en el tránsito. / Hay más heridos en el tránsito. / Hay menos autos en el tránsito. | *Die Zahl … ist gesunken*: el número bajó. Lo del medio dice de qué personas.
 H | Mehr als die Hälfte der ___ ist zufrieden. (encuestados) | Befragten | *Befragt* usado solo: mayúscula y *-en*.
 # 7
 E | Er hat die Stadt gestern ___. | verlassen / gelassen / aufgehört | Irse de un lugar: *verlassen*.

@@ -42,7 +42,7 @@ X | Ich habe ihn {für=um} Hilfe gebeten. | *Jemanden **um** etwas bitten*: la p
 T | Le pidió ayuda a su hermana. | Er hat seine Schwester um Hilfe gebeten. ~ Sie hat ihre Schwester um Hilfe gebeten. ~ Er bat seine Schwester um Hilfe. ~ Sie bat ihre Schwester um Hilfe. | Al revés que en castellano: la persona va directa, y la ayuda con *um*.
 H | Der Lehrer hat mich ___, lauter zu sprechen. (pidió) | gebeten | *Bitten, bat, gebeten*. *Geboten* es de *bieten*, «ofrecer».
 # 0
-X | Entweder kommst du mit, {weder=oder} du bleibst hier. | La pareja de *entweder* es *oder*.
+X | Entweder kommst du mit, {weder du=oder du} bleibst hier. | La pareja de *entweder* es *oder*.
 # 1
 Q | Uní con «weder … noch». | Sie trinkt keinen Kaffee. Sie trinkt keinen Tee. | Sie trinkt weder Kaffee noch Tee. | *Keinen* desaparece las dos veces: ya niega *weder*.
 # 2

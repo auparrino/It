@@ -7,8 +7,8 @@ H | ___ Tasche ist hier. (la cartera) | Die | *Tasche* termina en *-e*: *die*.
 H | Wo ist ___ Tür? (la puerta) | die | *Die Tür*: coincide con el castellano, y no es lo común.
 X | {Die=Der} Stuhl ist hier. | «La silla» es *der Stuhl*, masculino.
 # 1
-P | ¿Qué te dice la terminación? | Freiheit, Wohnung, Information | que son femeninas: die / que son neutras: das / que son masculinas: der | *-heit*, *-ung* y *-ion* son siempre *die*.
-P | ¿Qué te dice la terminación? | Mädchen, Brötchen | que son neutras: das / que son femeninas: die / que son masculinas: der | *-chen* es «-ito», y siempre es *das*.
+P | ¿Qué te dice la terminación? | Freiheit, Wohnung, Information | que van con «die» / que van con «das» / que van con «der» | *-heit*, *-ung* y *-ion* son siempre *die*.
+P | ¿Qué te dice la terminación? | Mädchen, Brötchen | que van con «das» / que van con «der» / que van con «die» | *-chen* es «-ito», y siempre es *das*.
 E | ___ Zeitung ist hier. (el diario) | Die / Der / Das | No la viste nunca, pero termina en *-ung*: *die*.
 # 2
 E | Wo ist das Handy? – ___ ist hier. | Es / Er / Sie | *Das Handy* → *es*.

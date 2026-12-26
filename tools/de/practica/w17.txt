@@ -14,7 +14,7 @@ T | Tengo fiebre y tos. | Ich habe Fieber und Husten. | Sin artículo, como acá
 E | Ich fühle ___ nicht gut. | mich / mir / sich | *Sich fühlen*, con *ich*: *mich*.
 H | Wie fühlst du ___? | dich | *Du … dich*: «¿cómo **te** sentís?».
 H | Wir müssen ___ ausruhen. | uns | *Wir … uns*: «descansar» lleva el pronombre en alemán.
-X | Fühlen Sie {Sie=sich} besser? | Con *Sie*, el reflexivo es *sich*, con minúscula.
+X | Er fühlt {ihn=sich} heute besser. | Se siente él mismo: *sich*. *Ihn* sería a otra persona.
 Q | Decíselo a un amigo. | (sich ausruhen) | Ruh dich aus! ~ Ruh dich bitte aus! ~ Ruhe dich aus! | *Ruh … aus*, y en el medio *dich*.
 # 3
 E | Er ist sofort ___. (se durmió) | eingeschlafen / sich eingeschlafen / sich geschlafen | «Dormirse» no lleva *sich*: *einschlafen*.
@@ -40,6 +40,6 @@ P | Le deseás a un enfermo que se mejore. | ¿Qué decís? | Gute Besserung! / 
 # 8
 E | ___ ist kalt. (tengo frío) | Mir / Ich / Mich | Lo que sentís va con *mir*.
 X | {Ich bin=Mir ist} kalt. | *Ich bin kalt* habla de tu carácter o de tu cuerpo helado. Tener frío es *mir ist kalt*.
-T | Me da igual. | Das ist mir egal. ~ Es ist mir egal. ~ Mir ist das egal. ~ Mir ist es egal. | *Das ist mir egal*: a mí, *mir*.
+T | Me da igual. | Das ist mir egal. ~ Es ist mir egal. ~ Mir ist das egal. ~ Mir ist es egal. ~ Ist mir egal. ~ Das ist mir gleich. | *Das ist mir egal*: a mí, *mir*.
 D | Mir ist schlecht. | «Estoy descompuesto»: *mir ist*, no *ich bin*.
 D | Der Arzt sagt, ich soll mich ausruhen. | *Soll* segundo en su frase y *ausruhen* al final.

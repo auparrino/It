@@ -300,7 +300,7 @@ WEEK = {
         cz(1, "Escribí la palabra que falta.", "Der Lärm ist kaum ___ ertragen.", "zu", note="*kaum zu ertragen* = casi insoportable."),
         cz(1, "Escribí la forma de *gelten*.", "Es ___, die Rechte der Verbraucher zu schützen.", "gilt", note="*es gilt, … zu* = se trata de, hay que."),
         cz(1, "Escribí el infinitivo con *zu* de *abwarten*.", "Ob das neue Gesetz etwas ändert, bleibt ___.", "abzuwarten", note="*es bleibt abzuwarten* = queda por ver."),
-        ty(1, "Reescribí con *sein + zu*.", "Der Antrag muss bis Ende Mai eingereicht werden.", "Der Antrag ist bis Ende Mai einzureichen.", note="*einreichen → einzureichen*; *muss … werden* → *ist … zu*."),
+        ty(1, "Reescribí con *sein + zu*. (presentar: einreichen)", "Der Antrag muss bis Ende Mai eingereicht werden.", "Der Antrag ist bis Ende Mai einzureichen.", note="*einreichen → einzureichen*; *muss … werden* → *ist … zu*."),
         ty(1, "Reescribí con *sein + zu*.", "Das Problem kann leicht gelöst werden.", "Das Problem ist leicht zu lösen.", note="Posibilidad con *leicht*: *ist leicht zu lösen*."),
         ty(1, "Reescribí con *sein + zu*.", "Man muss den Kassenbon aufbewahren.", "Der Kassenbon ist aufzubewahren.", note="El objeto pasa a sujeto; *aufbewahren → aufzubewahren*."),
         tr(1, "Eso no se puede creer.", "Das ist nicht zu glauben.", ["Das ist nicht zu glauben.", "Das kann man nicht glauben.", "Das ist kaum zu glauben.", "Das kann man kaum glauben."], "*nicht zu* + infinitivo = no se puede."),

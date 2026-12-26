@@ -6,13 +6,13 @@ P | ¿Cuál se dice con una i larga? | (mirá el orden de las letras) | sie / se
 P | Los dos puntitos cambian la palabra. ¿Cuál es «lindo»? | (schon es «ya») | schön / schon / Schein | *schön* con *ö* es «lindo». Sin los puntitos, *schon*, es «ya».
 # 1
 P | ¿Cómo suena la «z» de *Zeit*? | Zeit (tiempo) | «ts», como en «pizza» / como la s de «sol» / como la z de España | La *z* alemana suena siempre «ts»: *Zeit*, «tsáit».
-P | ¿Cómo suena la «w» de *Wein*? | Wein (vino) | como una v con los dientes / como la u de «hueso» / como la b de «vino» | Los dientes tocan el labio, como en el *very* inglés: *Wein*.
+P | ¿Cómo suena la «w» de *Wein*? | Wein (vino) | con los dientes, como una v / juntando los labios, como la b / redondeando los labios, como la u | Los dientes tocan el labio, como en el *very* inglés: *Wein*.
 P | ¿Cómo suena la «v» de *Vater*? | Vater (padre) | como una f / como una b / como una u | En las palabras alemanas la *v* suena «f»: *Vater*, «fáter».
 P | ¿Cómo empieza *Straße*? | Straße (calle) | «sht», como «sh» y «t» / «st», como en «estar» / «es», con una e adelante | Al principio, *st* suena «sht». Y sin la «e» que nos sale a nosotros.
-P | ¿Cómo suena la «j» de *ja*? | ja (sí) | como la i de «ya» en España / como la j de «jamón» / como la y de «yo» acá | La *j* es una i cortita: «iá».
+P | ¿Cómo suena la «j» de *ja*? | ja (sí) | como una i cortita / como la j de «jamón» / como la y de «yo» acá | La *j* es una i cortita: «iá».
 # 2
-P | ¿Cuál está bien escrita? | (la información) | die Information / die information / Die information | Todos los sustantivos van con mayúscula, también en el medio de la frase.
-P | ¿Cuál está bien escrita? | (Buen día, señor Weber.) | Guten Morgen, Herr Weber! / guten morgen, Herr Weber! / Guten morgen, herr Weber! | *Morgen* y *Herr* son sustantivos: con mayúscula.
+P | ¿Qué palabras van con mayúscula? | Hier ist die Information. | todos los sustantivos / solo los nombres propios / solo la primera de la frase | *Information* no es un nombre propio y lleva mayúscula igual: va en todos los sustantivos.
+P | ¿Por qué *Morgen* va con mayúscula en *Guten Morgen*? | Guten Morgen! | porque es un sustantivo / porque es un saludo / porque termina la frase | *Der Morgen* es «la mañana»: un sustantivo, y todos llevan mayúscula.
 P | ¿Qué es *der Computer*? | der Computer | la computadora / el comedor / el comprador | Muchas palabras viajan: *Computer, Hotel, Musik, Taxi*. Cambia la mayúscula y, a veces, el sonido.
 # 3
 P | Son las ocho de la mañana y entrás a la oficina. | ¿Qué decís? | Guten Morgen! / Guten Abend! / Gute Nacht! | A la mañana, *Guten Morgen*, más o menos hasta las diez.
@@ -57,6 +57,6 @@ Q | Escribí en alemán. | «Sí, por favor.» | Ja, bitte. ~ Ja, bitte! | *Bitt
 Q | Preguntale cómo está a un amigo. | (¿Cómo andás?) | Wie geht es dir? ~ Wie geht's? ~ Wie geht's dir? | Se pregunta «¿cómo te va?»: *dir*.
 Q | Preguntale cómo está a la señora Klein. | (¿Cómo está usted?) | Wie geht es Ihnen? ~ Wie geht es Ihnen, Frau Klein? | De usted, *Ihnen*, con mayúscula.
 # 1
-P | ¿Cómo suena la «s» de *Sonne*? | Sonne (sol) | como un zumbido de abeja / como la s de «sol» / como «sh» | Delante de una vocal, la *s* alemana zumba.
+P | ¿Cómo suena la «s» de *Sonne*? | Sonne (sol) | como una abeja que zumba / como la s de «sol» en castellano / como «sh» para pedir silencio | Delante de una vocal, la *s* alemana zumba.
 P | ¿Cómo empieza *Spanien*? | Spanien (España) | «shp» / «sp» / «esp» | Al principio, *sp* suena «shp», igual que *st* suena «sht».
 D | Auf Wiedersehen, Herr Weber! | La *w* suena como una v con los dientes: *Wiedersehen*, *Weber*.
