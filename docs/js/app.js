@@ -3496,6 +3496,13 @@
           : "Una sola sesión de " + Drills.DOMINA_SIZE + " preguntas de toda la semana, sin vidas: con 85 % la ganás" +
             (w.week >= DOMINA_GATE ? " · abre la semana siguiente" : "") +
             (st.domBest ? " · tu mejor intento: " + st.domBest + " % · Te falta: 85 %" : "") });
+    // The packages whose stage ends on a week that teaches (German, Greek:
+    // week.tappa): the exam of the stage is one more step, after «Dominala»;
+    // in Italian and Portuguese it is a week of its own (w.boss, above).
+    if (w.tappa) m({ kind: "tappa", done: !!st.bossPassed, ico: "🏁", opt: w.week < (state.unlocked || 1) || undefined, title: UI.Boss,
+        sub: st.bossPassed ? "Aprobado" + (st.star4 ? " ⭐" : "") : "Las trece semanas juntas: una lectura, una escucha, escribir y elegir. 85 % en total y 55 % en cada una. " +
+          "Pregunta más de lo que más te costó" });
+    if (w.week === 52 && window.EsameData) m({ kind: "esame", done: !!st.bossPassed, ico: "🎓", title: UI.examC1, sub: EX.missionSub });
     /* What a week asks, and nothing else: its lessons, its words, the three
        rounds of the practice, its duel, its reading and Dominala.  The rest
        is all there, optional: a week of twenty compulsory missions was a debt
@@ -3522,7 +3529,7 @@
     }
     return out;
   }
-  var CORE = { lez: 1, vocab: 1, vocab2: 1, play: 1, play2: 1, duello: 1 };
+  var CORE = { lez: 1, vocab: 1, vocab2: 1, play: 1, play2: 1, duello: 1, tappa: 1, esame: 1 };
   // From this week on, Dominala opens the next one (before, the lesson and
   // the twenty right answers, so as not to scare anyone off).
   var DOMINA_GATE = 5;
@@ -3541,7 +3548,7 @@
     if (w.boss) return weekStat(w.week).bossPassed ? [] : ["Vencé al " + UI.boss];
     // «Dominala» asks the whole week: with the lessons read and 85 % there, the
     // next one opens, and what is left (a batch of words, the duel) stays offered.
-    if (w.week >= DOMINA_GATE && weekStat(w.week).dominated && lessonRead(w.week)) return [];
+    if (w.week >= DOMINA_GATE && weekStat(w.week).dominated && lessonRead(w.week)) return w.tappa && !weekStat(w.week).bossPassed ? [UI.Boss] : [];
     return weekPlan(w).filter(function (x) { return !x.done && (x.kind !== "play2" || w.week >= DOMINA_GATE) && !x.opt; })
       .map(function (x) { return x.title + (x.half ? " (a medias)" : ""); });
   }
@@ -3568,6 +3575,8 @@
       else startRound("practica", Rondas.plan(state, w.week).next.id);
     }
     else if (kind === "play2") startRound("domina");
+    else if (kind === "tappa") startRound("boss");
+    else if (kind === "esame") { view.screen = "esame"; render(); window.scrollTo(0, 0); }
     else if (kind === "debil") startRound("debil");
     else if (kind === "scrivi") { view.screen = "scrivi"; render(); window.scrollTo(0, 0); }
     else if (kind === "scene" || kind === "ponte" || kind === "falsi" || kind === "capire" ||
@@ -5852,7 +5861,8 @@
         ws.bossPassed = true;
         if (round.wrong === 0) ws.perfect = true;
         gain(Engine.XP.boss);
-        if (view.week >= state.unlocked) state.unlocked = Math.min(NW(), view.week + 1);
+        // a stage that ends on a week that teaches asks its other missions too (missionCheck)
+        if (w.boss && view.week >= state.unlocked) state.unlocked = Math.min(NW(), view.week + 1);
       }
     }
     // (the next week opens from missionCheck, once every mission is done)
@@ -6064,10 +6074,15 @@
       '<div class="row centerrow"><button class="btn ghost" id="cutstop">Listo por hoy</button>' + (extra || "") + "</div></div>";
   }
 
+  function bossTitle(r) {
+    if (course.weeks[view.week - 1].tappa) return r.passed ? "🏁 " + UI.Boss + ": aprobado" : UI.Boss + ": todavía no";
+    return r.passed ? "⚔️ " + UI.Boss + " vencido" : UI.Boss + " no vencido";
+  }
+
   function renderRisultato() {
     var r = view.result;
     var title = round.kind === "boss"
-      ? (r.passed ? "⚔️ " + UI.Boss + " vencido" : UI.Boss + " no vencido")
+      ? bossTitle(r)
       : r.pct >= 90 ? UI.great : r.pct >= 70 ? UI.good : "💪 Sesión terminada";
     var goal = Engine.goalFor(state), tx = Engine.todayXp(state);
     var so = sob();
@@ -6138,8 +6153,7 @@
     }
     if (round.kind === "boss") {
       html += r.passed
-        ? '<p style="margin-top:14px">Semana ' + Math.min(52, view.week + 1) +
-          " desbloqueada. +" + Engine.XP.boss + " xp</p>"
+        ? '<p style="margin-top:14px">' + (course.weeks[view.week - 1].boss ? "Semana " + Math.min(52, view.week + 1) + " desbloqueada. " : "") + "+" + Engine.XP.boss + " xp</p>"
         : '<p style="margin-top:14px">Hace falta <b>85%</b> de aciertos y 55 % en cada destreza. ' +
           "Repasá el briefing y volvé a intentarlo: si es hoy, con otras preguntas y otros textos.</p>";
     }
@@ -6247,7 +6261,7 @@
   function sobHead(r) {
     var total = round.log.filter(function (x) { return !x.retry; }).length, s = sobSummary(), lines = [], lang = esc(LG.tts || "");
     var name = KIND_NAME[round.kind] || "Ronda";
-    var title = round.kind === "boss" ? (r.passed ? "⚔️ " + UI.Boss + " vencido" : UI.Boss + " no vencido")
+    var title = round.kind === "boss" ? bossTitle(r)
       : round.kind === "practica" ? "✓ Ronda " + (Rondas.LISTA.indexOf(Rondas.byId(round.arg)) + 1) + " de " + Rondas.LISTA.length + ": " + Rondas.byId(round.arg).name.toLowerCase()
       : "✓ " + name + (round.week && COUNT_KINDS[round.kind] ? " · semana " + round.week : "");
     if (s.words.length) lines.push("<b>📚 " + (s.words.length === 1 ? "Una palabra nueva" : s.words.length + " palabras nuevas") + " en tu repaso</b>" +

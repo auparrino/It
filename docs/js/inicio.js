@@ -414,7 +414,7 @@
     return '<div class="card cierre"><h2>🎓 Tu año de ' + esc(UI().langEs) + "</h2>" +
       '<table class="res"><tr><td>Horas de estudio</td><td>' + y.hours + "</td></tr>" +
       "<tr><td>Palabras en tu repaso</td><td>" + y.words + "</td></tr>" +
-      "<tr><td>Jefes vencidos</td><td>" + y.bosses + " / 4</td></tr>" +
+      "<tr><td>" + (UI().bosses || "Jefes vencidos") + "</td><td>" + y.bosses + " / 4</td></tr>" +
       (y.exam ? "<tr><td>Examen C1</td><td>" + y.exam + "</td></tr>" : "") + "</table>" +
       '<div class="row"><button class="btn" id="yearshare">📤 Compartir tu año</button><button class="tab" id="yearhide">Guardar para después</button></div></div>';
   }
@@ -441,7 +441,7 @@
     g.fillStyle = K.text; g.font = K.rank.font;
     g.fillText("C1 · " + U.langEs.toUpperCase(), W / 2, K.rank.y);
     g.font = "26px system-ui, sans-serif";
-    g.fillText(y.hours + " · " + y.bosses + " jefes de 4", W / 2, K.lines[0]);
+    g.fillText(y.hours + " · " + y.bosses + " " + (UI().bossesN || "jefes de 4"), W / 2, K.lines[0]);
     g.fillText(y.words + " palabras", W / 2, K.lines[1]);
     g.font = "20px system-ui, sans-serif"; g.fillStyle = K.muted;
     g.fillText(y.exam ? "Examen C1: " + y.exam : "52 semanas, de cero a C1", W / 2, K.lines[2]);

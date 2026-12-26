@@ -86,22 +86,27 @@
           ["estudio", "🎓 Estudiar allá"], ["familia", "👨‍👩‍👧 Familia y raíces"], ["cultura", "🎻 Música, cine, libros"],
           ["goethe", "📜 El Goethe-Zertifikat"]],
 
-    /* The exam, after the Goethe-Zertifikat (there is no German C1 exam
-       yet: esame_data.js is missing, the core does not offer it). */
+    /* The C1 exam, after the Goethe-Zertifikat (esame_data.js). */
     exam: {
       prove: [["ascolto", "Hören", "🎧"], ["lettura", "Lesen", "📖"], ["strutture", "Strukturen", "🧩"],
               ["lessico", "Wortschatz", "📚"], ["scrittura", "Schreiben", "✍️"]],
       abilities: { ascolto: "Hören", lettura: "Lesen", strutture: "Strukturen", produzione: "Schreiben" },
-      rubric: [["aufgabe", "Erfüllung der Aufgabe"], ["kohaerenz", "Kohärenz"], ["wortschatz", "Wortschatz"], ["strukturen", "Strukturen"]],
+      rubric: [["contenido", "Erfüllung der Aufgabe"], ["coherencia", "Kohärenz"], ["lexico", "Wortschatz"], ["gramatica", "Strukturen"]],   // los criterios de corrector.js (esame)
       kinds: { argomentativo: "Meinungstext", formale: "Formelle E-Mail", email: "E-Mail an einen Freund", other: "Brief" },
-      genres: {},
+      genres: { argomentativo: "eroerterung", formale: "formeller_brief" },   // la tarea del tramo que lo corrige sin clave
       optional: ["strutture", "lessico"],
       ricName: "Rekonstruktion",
       provaToast: function (id, name) { return "Prüfung: " + name; },
       byAbility: "Por habilidad",
-      missionSub: "Al estilo del Goethe-Zertifikat.",
-      lead: "Pruebas al estilo del Goethe-Zertifikat.",
-      sub: { ascolto: "", lettura: "", strutture: "", lessico: "", scrittura: "" },
+      missionSub: "Al estilo del Goethe-Zertifikat, en tres versiones: escuchar, leer y escribir. La gramática y el léxico, opcionales. Mínimo 55 % en cada una.",
+      lead: "Tres pruebas al estilo del Goethe-Zertifikat: cada una necesita el <b>55 %</b> y el promedio, el 60 %. La de gramática y la de léxico son opcionales y no cuentan para aprobar. Podés hacerlas en el orden que quieras y repetir una. Hay tres versiones: si no aprobás, el intento siguiente usa otra.",
+      sub: {
+        ascolto: "una entrevista a dos voces · 8 preguntas y 4 huecos",
+        lettura: "un texto largo (títulos por párrafo y verdadero o falso) y seis párrafos para ordenar",
+        strutture: "20 huecos y transformaciones",
+        lessico: "12 de formar palabras y elegir la que va",
+        scrittura: "un aporte a un foro de unas 230 palabras y un mail formal de unas 140"
+      },
       final: "Abschlussprüfung", levelC1: "Niveau C1", passed: "Prüfung bestanden.",
       deliver: "Abgeben", transcript: "Die Transkription",
       vfHelp: "verdadera o falsa", vf: "Richtig oder falsch", yes: "richtig", no: "falsch",
@@ -177,7 +182,7 @@
       words: "Wörter", wordsFreq: "Häufige Wörter",
       wordOrNot: "Wort oder nicht?", wordYes: "✓ Wort", wordNo: "✗ Kein Wort",
       lampo: "Blitz", lampoEl: "El Blitz",
-      boss: "Endgegner", Boss: "Endgegner",
+      boss: "examen de la etapa", Boss: "Examen de la etapa", bosses: "Exámenes de etapa aprobados", bossesN: "exámenes de etapa de 4",
       pathLead: "Alemán desde cero hasta C1, en 52 semanas. Cada semana tiene <b>3 estrellas</b>: " +
         "jugar la lección, superar la semana y dominarla.",
       fraseDay: "Wort des Tages",

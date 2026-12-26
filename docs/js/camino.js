@@ -36,7 +36,7 @@
     ["escribir", ["scrivi", "tr-scr", "trabajo", "parla", "tre"]],
     ["dilema", ["debate"]],
     ["repaso", ["estacion"]],
-    ["jefe", ["play2", "boss"]]
+    ["jefe", ["play2", "boss", "tappa", "esame"]]
   ];
   var DE = {};
   PASOS.forEach(function (p) { p[1].forEach(function (k) { DE[k] = p[0]; }); });
