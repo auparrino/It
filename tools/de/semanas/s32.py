@@ -407,7 +407,7 @@ WEEK = {
         ["die Verfügung", "la disposición", "Der Raum steht Ihnen den ganzen Tag zur Verfügung."],
         ["der Kompromiss", "el acuerdo intermedio, la solución de compromiso", "Nach langer Diskussion haben wir einen Kompromiss geschlossen."],
         ["das Anliegen", "el asunto, el pedido (que alguien plantea)", "Ich habe ein Anliegen: Können wir über mein Gehalt sprechen?"],
-        ["der Anspruch", "el derecho, la pretensión", "Die Renovierung nimmt viel Zeit in Anspruch."],
+        ["der Anspruch", "el derecho, la pretensión", "Sie haben Anspruch auf eine Entschädigung."],
         ["die Kenntnis", "el conocimiento (de un hecho)", "Ich habe Ihre Nachricht zur Kenntnis genommen."],
     ],
     "items": [

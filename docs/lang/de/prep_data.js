@@ -24,7 +24,7 @@
     /* ------------------------------------------------- las de dos casos */
     { p: "in", vin: "p-en", week: 2, es: "en, adentro de, a",
       idea: "Adentro: de un lugar, de un período o de un plazo.",
-      caso: "Dos casos: dativo si estás adentro (wo?: *im Park*), acusativo si vas hacia adentro (wohin?: *in den Park*). Con tiempo, siempre dativo.",
+      caso: "Dos casos: dativo si estás adentro (wo?: *im Park*), acusativo si vas hacia adentro (wohin?: *in den Park*). Con tiempo, casi siempre dativo.",
       junta: [["dem", "im", 14], ["das", "ins", 14]],
       usos: [
         { t: "Estar en una ciudad o un país", con: "ciudades y países sin artículo", cuando: "Cuando vivís o estás ahí. Va sin artículo.", week: 2,
@@ -79,7 +79,7 @@
         ["gewöhnt an (+ Akk.)", "acostumbrado a", "Ich bin *an* den Lärm gewöhnt."]
       ],
       fijas: [["am Anfang", "al principio"], ["am Ende", "al final"], ["am Telefon", "por teléfono, al teléfono"], ["an deiner Stelle", "en tu lugar"], ["am besten", "lo mejor es…"]],
-      ojo: "La noche cerrada es la excepción: *in der Nacht*, no *am*. Los meses y las estaciones van con *im*. En la pared es *an der Wand*, nunca *auf*. Y no se junta cuando señala o es un relativo: *der Tag, an dem wir uns kennengelernt haben*.",
+      ojo: "La noche cerrada es la excepción: *in der Nacht*, no *am*. Los meses y las estaciones van con *im*. Un cuadro en la pared está *an der Wand*, no *auf*. Y no se junta cuando señala o es un relativo: *der Tag, an dem wir uns kennengelernt haben*.",
       q: [
         { s: "___ Samstag gehen wir tanzen.", a: "Am", o: ["Am", "Im", "Um"], u: 0, why: "Con los días va *am*. *im* es para meses y estaciones; *um*, para la hora." },
         { s: "Das Foto von Oma hängt ___ Wand.", a: "an der", o: ["an der", "an die", "auf der"], u: 1, why: "Ya está colgada ahí (wo?): dativo. Y en la pared es siempre *an*." },
@@ -116,11 +116,11 @@
         ["sauer auf (+ Akk.)", "enojado con", "Bist du sauer *auf* mich?"]
       ],
       fijas: [["auf jeden Fall", "seguro, en todo caso"], ["auf keinen Fall", "de ninguna manera"], ["auf einmal", "de golpe"], ["auf dem Weg", "en camino"], ["Auf Wiedersehen!", "¡Hasta luego!"]],
-      ojo: "*auf* es para lo horizontal; en lo vertical va *an*: *an der Wand*. «Esperar» lleva siempre *auf*, aunque en castellano no haya nada: *Ich warte auf den Bus*. Y *sich freuen auf* mira a lo que viene; lo que ya tenés va con *über*. *aufs* es sobre todo de la charla.",
+      ojo: "*auf* es para lo horizontal; en lo vertical va *an*: *an der Wand*. *warten* lleva *auf*, aunque en castellano no haya nada: *Ich warte auf den Bus*. Y *sich freuen auf* mira a lo que viene; lo que ya tenés va con *über*. *aufs* es sobre todo de la charla.",
       q: [
         { s: "Dein Handy liegt dort ___ Tisch.", a: "auf dem", o: ["auf dem", "auf den", "an dem"], u: 0, why: "Está apoyado encima (wo?): *auf* + dativo." },
         { s: "Leg die Zeitung bitte ___ Tisch!", a: "auf den", o: ["auf den", "auf dem", "in den"], u: 1, why: "La ponés ahí (wohin?): acusativo, *der Tisch* → *den*." },
-        { s: "Seit einer Stunde warten wir ___ den Zug.", a: "auf", o: ["auf", "für", "an"], u: 2, why: "*warten auf* + acusativo: «esperar» la pide siempre." },
+        { s: "Seit einer Stunde warten wir ___ den Zug.", a: "auf", o: ["auf", "für", "an"], u: 2, why: "*warten auf* + acusativo: *warten* siempre pide *auf*." },
         { s: "Mein Vater ist sehr stolz ___ mich.", a: "auf", o: ["auf", "von", "an"], u: 2, why: "*stolz auf*: el «de» de «orgulloso de» no es *von*." },
         { s: "Kommst du am Freitag mit ___ Party?", a: "auf die", o: ["auf die", "auf der", "an die"], u: 3, why: "Vas a un evento: *auf* + acusativo, *die Party*." },
         { s: "Meine Tante wohnt gern ___ Land, nicht in der Stadt.", a: "auf dem", o: ["auf dem", "aufs", "ins"], u: 3, why: "«En el campo» es *auf dem Land*: vive ahí, dativo." },
@@ -220,10 +220,10 @@
       fijas: [["aus Versehen", "sin querer"], ["von mir aus", "por mí, está bien"], ["aus diesem Grund", "por este motivo"]],
       ojo: "Nuestro «de» del dueño nunca es *aus*: el auto de mi papá es *das Auto von meinem Vater*. Si venís de lo de una persona, del trabajo o de la playa, es *von*: *vom Arzt, von der Arbeit, vom Strand*.",
       q: [
-        { s: "Meine Freundin kommt ___ Italien.", a: "aus", o: ["aus", "von", "nach"], u: 0, why: "Es su origen, el país de donde es: *aus*." },
+        { s: "Meine Freundin ist Italienerin. Sie kommt ___ Italien.", a: "aus", o: ["aus", "von", "nach"], u: 0, why: "Es su origen, el país de donde es: *aus*." },
         { s: "Frau Kaya kommt ___ Türkei.", a: "aus der", o: ["aus der", "von der", "aus die"], u: 0, why: "Origen → *aus*, siempre con dativo: *die Türkei* → *aus der*." },
         { s: "Hol bitte die Milch ___ Kühlschrank!", a: "aus dem", o: ["aus dem", "vom", "aus den"], u: 1, why: "Está adentro y la sacás: *aus* + dativo." },
-        { s: "Die Katze trinkt ___ meinem Glas!", a: "aus", o: ["aus", "von", "in"], u: 1, why: "El agua sale de adentro del vaso: *aus*." },
+        { s: "Die Katze trinkt ___ meinem Glas!", a: "aus", o: ["aus", "nach", "in"], u: 1, why: "El agua sale de adentro del vaso: *aus*." },
         { s: "Diese Tasche ist ___ Papier und geht schnell kaputt.", a: "aus", o: ["aus", "von", "mit"], u: 2, why: "El material: *aus Papier*." },
         { s: "Sie hat ___ Liebe zu ihm Deutsch gelernt.", a: "aus", o: ["aus", "von", "seit"], u: 3, why: "El sentimiento que la llevó a hacerlo: *aus Liebe*." }
       ] },
@@ -259,7 +259,7 @@
       q: [
         { s: "Der Kurs ist ___ neun bis elf Uhr.", a: "von", o: ["von", "aus", "seit"], u: 3, why: "Desde una hora hasta otra: *von … bis*." },
         { s: "Das Geschenk hier ist ___ meiner Schwester.", a: "von", o: ["von", "aus", "seit"], u: 0, why: "De parte de quién: *von*. *aus* es para lugares y materiales." },
-        { s: "Ich bin müde, ich komme gerade ___ der Arbeit.", a: "von", o: ["von", "aus", "nach"], u: 1, why: "El trabajo es el punto de partida: *von der Arbeit*." },
+        { s: "Ich bin müde, ich komme gerade ___ der Arbeit.", a: "von", o: ["von", "bei", "nach"], u: 1, why: "El trabajo es el punto de partida: *von der Arbeit*." },
         { s: "Wie lange fährt man ___ Köln nach Berlin?", a: "von", o: ["von", "aus", "bei"], u: 1, why: "Un trayecto: *von … nach*." },
         { s: "Ist das der Hund ___ deinem Nachbarn?", a: "von", o: ["von", "aus", "an"], u: 2, why: "De quién es, en la charla: *von* + dativo." },
         { s: "Der Brief wurde ___ der Chefin geschrieben.", a: "von", o: ["von", "aus", "zu"], u: 5, why: "En la pasiva, quien hace la acción va con *von*." },
@@ -661,7 +661,7 @@
         ["verstoßen gegen", "violar, infringir", "Das verstößt *gegen* die Regeln."]
       ],
       fijas: [["gegen Ende", "hacia el final"], ["gegen meinen Willen", "contra mi voluntad"]],
-      ojo: "Un remedio «para» la fiebre no es *für*, es *gegen*: combate la fiebre. *gegen acht* es aproximado; en punto es *um acht*. Y algo colgado o apoyado en la pared está *an der Wand*: *gegen* es dar contra ella.",
+      ojo: "Un remedio «para» la fiebre no es *für*, es *gegen*: combate la fiebre. *gegen acht* es aproximado; en punto es *um acht*. Y algo colgado en la pared está *an der Wand*, no *gegen die Wand*.",
       q: [
         { s: "Bist du für den Plan oder ___ ihn?", a: "gegen", o: ["gegen", "ohne", "um"], u: 0, why: "Lo contrario de *für*: *gegen* + acusativo, *ihn*." },
         { s: "Am Sonntag spielt Deutschland ___ Italien.", a: "gegen", o: ["gegen", "für", "um"], u: 0, why: "Un equipo contra el otro: *gegen*." },
@@ -697,7 +697,7 @@
 
     { p: "bis", vin: "p-hasta", week: 1, es: "hasta",
       idea: "El límite: hasta ahí llega algo, en el tiempo o en el camino.",
-      caso: "Acusativo, pero casi siempre va sin artículo y no se nota. Si hace falta el artículo, se suma *zu* y manda el dativo: *bis zum, bis zur*.",
+      caso: "Acusativo, pero casi siempre va sin artículo y no se nota. Si hace falta el artículo, se suma otra preposición, casi siempre *zu*, con dativo: *bis zum, bis zur*.",
       junta: [],
       usos: [
         { t: "Hasta un momento, y para despedirte", con: "horas, días, meses, años; morgen, bald, jetzt", cuando: "Cuando decís cuándo termina algo o cuándo se vuelven a ver. Sin artículo.", week: 1,
@@ -750,7 +750,7 @@
 
     { p: "gegenüber", vin: "p-frente", week: 20, es: "enfrente de; hacia, con (el trato); en comparación con",
       idea: "Cara a cara: dos lugares, dos personas o dos cosas que comparás.",
-      caso: "Siempre dativo. Con un sustantivo va adelante o atrás; con un pronombre, siempre atrás: *mir gegenüber*.",
+      caso: "Siempre dativo. Con un sustantivo, *gegenüber* puede ir antes o después. Con un pronombre va siempre después: *mir gegenüber*.",
       junta: [],
       usos: [
         { t: "Enfrente de un lugar", con: "la estación, el correo, el banco, la iglesia", cuando: "Cuando dos lugares se miran, con la calle o algo en el medio.", week: 20,
@@ -764,7 +764,7 @@
       ],
       verbos: [],
       fijas: [["das Haus gegenüber", "la casa de enfrente"], ["schräg gegenüber", "en diagonal, casi enfrente"]],
-      ojo: "Con pronombre no va adelante: «gegenüber mir» está mal, es *mir gegenüber*. «Delante de» es *vor*: el auto *vor dem Haus* está de este lado de la calle; el café *gegenüber dem Haus*, del otro.",
+      ojo: "Con un pronombre, *gegenüber* no va antes: «gegenüber mir» está mal, es *mir gegenüber*. «Delante de» es *vor*: el auto *vor dem Haus* está de este lado de la calle; el café *gegenüber dem Haus*, del otro.",
       q: [
         { s: "Die Bank ist direkt gegenüber ___ Bahnhof.", a: "dem", o: ["dem", "den", "der"], u: 0, why: "*gegenüber* pide dativo; *der Bahnhof* → *dem*." },
         { s: "Geh nur über die Straße: Das Hotel ist ___ der Post.", a: "gegenüber", o: ["gegenüber", "zwischen", "aus"], u: 0, why: "Del otro lado de la calle: enfrente, *gegenüber*. *zwischen* necesita dos." },

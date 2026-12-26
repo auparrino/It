@@ -220,7 +220,7 @@ WEEK = {
     "vocab": [
         ["die Verspätung", "el retraso, la demora", "Der Zug hat zwanzig Minuten Verspätung."],
         ["ausfallen", "cancelarse, suspenderse", "Wegen des Streiks fällt der Flug aus."],
-        ["der Anschluss", "la conexión, el combinado (tren, vuelo)", "Ich habe meinen Anschluss in Frankfurt verpasst."],
+        ["der Anschluss", "la conexión, la combinación (tren, vuelo)", "Ich habe meinen Anschluss in Frankfurt verpasst."],
         ["der Bahnsteig", "el andén", "Bitte warten Sie auf dem Bahnsteig, bis der Zug hält."],
         ["der Streik", "la huelga, el paro", "Der Streik dauert bis Mittwoch."],
         ["die Durchsage", "el anuncio por altoparlante", "Haben Sie die Durchsage verstanden?"],

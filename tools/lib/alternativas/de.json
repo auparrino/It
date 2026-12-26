@@ -1570,6 +1570,82 @@
   ],
   "de35-064": [
    "Sie fragte mich, wann ich morgen Zeit habe."
+  ],
+  "de34-064": [
+   "Er hat es geschafft, ohne dass ihm jemand geholfen hätte."
+  ],
+  "de36-071": [
+   "Es hat zu regnen aufgehört",
+   "Es hörte auf zu regnen"
+  ],
+  "de36-078": [
+   "Ich habe ehrlich gesagt keine Lust"
+  ],
+  "de36-111": [
+   "Ich habe zu rauchen aufgehört."
+  ],
+  "de37-087": [
+   "Du wirkst müde"
+  ],
+  "de41-062": [
+   "Er unterschrieb den Vertrag, ohne dass der Anwalt ihn gelesen hätte."
+  ],
+  "de43-006": [
+   "sei"
+  ],
+  "de43-007": [
+   "sei"
+  ],
+  "de43-009": [
+   "habe"
+  ],
+  "de43-041": [
+   "sei"
+  ],
+  "de44-071": [
+   "Ich war gestern Abend sehr müde."
+  ],
+  "de47-067": [
+   "keinesfalls"
+  ],
+  "de48-048": [
+   "Meiner Verantwortung bin ich mir bewusst.",
+   "Mir ist meine Verantwortung bewusst."
+  ],
+  "de48-050": [
+   "welche"
+  ],
+  "de48-059": [
+   "welche"
+  ],
+  "de49-041": [
+   "liefern"
+  ],
+  "de49-047": [
+   "Der Vorschlag steht zur Debatte."
+  ],
+  "de51-084": [
+   "Kundgebung"
+  ],
+  "de51-086": [
+   "sonderbar"
+  ],
+  "de51-146": [
+   "Meine Schwester ist Malerin."
+  ],
+  "de52-014": [
+   "der"
+  ],
+  "de-ex-020": [
+   "müsste"
+  ],
+  "de48-097": [
+   "Mir ist das Problem bewusst.",
+   "Des Problems bin ich mir bewusst."
+  ],
+  "de50-031": [
+   "Das Problem wird zunächst beschrieben.",
+   "Das Problem wird zuerst beschrieben."
   ]
  },
  "quitar": {
@@ -2081,6 +2157,90 @@
   },
   "de35-010": {
    "note": "La raíz del infinitivo, con su diéresis, más *-e*: *er müsse*."
+  },
+  "de34-064": {
+   "note": "Otro sujeto (*jemand*) → *ohne dass*, con el verbo al final. Aunque el castellano diga «ayudara», alcanza la forma común (*geholfen hat*). También vale *geholfen hätte*. *helfen* + dativo: *ihm*."
+  },
+  "de36-069": {
+   "note": "*Sich verlassen auf*: contar con alguien. Ojo: sin *sich*, *verlassen* es casi lo contrario, dejar a alguien."
+  },
+  "de36-116": {
+   "note": "Todo lo que está entre *die* y *Kinder* (*im Park spielenden*) dice de qué chicos se habla."
+  },
+  "de37-098": {
+   "note": "«No puede ser» es *kann nicht*. *Muss nicht* sería «no necesariamente» o «no hace falta»."
+  },
+  "de37-110": {
+   "note": "*Soll … sein*: el «dicen que» ya va adentro de *soll*."
+  },
+  "de38-073": {
+   "note": "Los sustantivos que se forman con *-ung* a partir de un verbo son femeninos: *messen → die Messung*."
+  },
+  "de39-042": {
+   "note": "*-isch* aparece mucho en palabras que vienen de otro idioma: *praktisch*, *typisch*."
+  },
+  "de39-087": {
+   "note": "Los sustantivos que se forman con *-ung* hacen el plural con *-en*."
+  },
+  "de41-013": {
+   "note": "Es de los masculinos que suman *-n* (semana 13): *des Kunden*, sin *-s*."
+  },
+  "de41-062": {
+   "note": "Otro sujeto (el abogado) → *ohne dass*, con el verbo al final. No hace falta un subjuntivo como en «leyera»: alcanza *las*. También vale *gelesen hätte*."
+  },
+  "de41-073": {
+   "note": "*für* + acusativo, *die Firma* femenino → *für die*. La preposición va delante del relativo, como en «la empresa para la que trabaja»."
+  },
+  "de42-008": {
+   "prompt": "Escribí un conector de contraste que manda el verbo al final."
+  },
+  "de42-014": {
+   "prompt": "Escribí el conector que solo sirve para contrastar («mientras que») y manda el verbo al final."
+  },
+  "de42-015": {
+   "note": "*wo-hin-gegen*: «mientras que», con el verbo al final."
+  },
+  "de42-050": {
+   "note": "*dennoch* ocupa la posición 1 y el verbo va enseguida: *Dennoch bin ich dagegen*. Lo mismo con *trotzdem, allerdings, zudem*. En cambio *und, aber, oder, sondern* y *denn* dejan el orden como está."
+  },
+  "de42-054": {
+   "note": "*halten für* + acusativo: *einen berechtigten Einwand*, con *-en* en las dos palabras. En el habla rápida esas terminaciones casi no se oyen, pero se escriben completas."
+  },
+  "de43-055": {
+   "note": "Después de *als ob* va el Konjunktiv, y lo más común es *wüsste*. Es nuestro «como si supiera». El indicativo (*weiß*) se oye en la charla, pero en un texto cuidado es un error."
+  },
+  "de45-016": {
+   "note": "*an* + acusativo y *der Herr* es masculino con *-n*: *an Herrn Weber*. En el saludo, en cambio, va *Herr*: *Sehr geehrter Herr Weber*. No te cuenta como error, pero en alemán los sustantivos van siempre con mayúscula."
+  },
+  "de46-047": {
+   "note": "La partícula no va pegada a la palabra con la que preguntás: va más adentro, después del verbo y del pronombre: *Wo wohnst du denn jetzt?*"
+  },
+  "de46-049": {
+   "note": "*einen guten Plan*: acusativo masculino, *-en* en las dos palabras. *schon* (tranquilizar) y *ja* (ya lo sabemos) se dicen sin fuerza, por eso cuesta oírlos."
+  },
+  "de47-011": {
+   "note": "*sich* es cortito y se dice sin fuerza: se adelanta al sujeto cuando el sujeto es un sustantivo (*der Minister*)."
+  },
+  "de48-045": {
+   "stem": "«requerir» (verbo formal; lo que se requiere va en genitivo)"
+  },
+  "de48-057": {
+   "note": "*gedenken* pide genitivo: *der Opfer* (plural) y *des Krieges* (masculino, con *-es*). *der Opfer* suena como un nominativo, pero es genitivo."
+  },
+  "de50-042": {
+   "stem": "___ gesagt: Das Projekt war zu teuer. (en pocas palabras)"
+  },
+  "de50-052": {
+   "note": "Si la relativa retoma toda la oración anterior, el pronombre es *was* (lo cual): *…, was mich sehr freut*. Con el verbo al final, *das* solo retoma un sustantivo neutro: *das Buch, das mich freut*."
+  },
+  "de50-054": {
+   "note": "*Zusammenfassend* ocupa la posición 1: el verbo va enseguida y el sujeto, detrás: *Zusammenfassend kann man sagen, …*. Igual con *Erstens* y *Abschließend*."
+  },
+  "de51-139": {
+   "note": "*Stark werden will*: el verbo que cambia según la persona (*will*) va último."
+  },
+  "de52-081": {
+   "note": "En singular, *der Kollege* suma *-n* en todos los casos menos cuando es el sujeto o va después de *sein*: *mit einem neuen Kollegen*."
   }
  },
  "sacar": {
