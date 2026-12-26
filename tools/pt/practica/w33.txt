@@ -1,0 +1,51 @@
+# 0
+P | Qual é o jeito de falar no Brasil? | (me dijo la verdad) | Ela me disse a verdade. / Ela disse-me a verdade. / Dir-me-á a verdade. | Al hablar, la palabrita va adelante.
+P | Onde você leria «Disse-me a verdade»? | Disse-me a verdade. | num romance / num chat / num bilhete na geladeira | Detrás y con guion: de la escritura cuidada.
+# 1
+Q | Escreva como num texto formal. | Me chamo Ana. | Chamo-me Ana. | En un texto formal no se empieza con la palabrita.
+Q | Escreva como num texto formal. | Nos enviaram uma carta. | Enviaram-nos uma carta. | Va detrás, con guion.
+E | ___ o prêmio na terça-feira. (texto formal) | Entregou-lhe / Lhe entregou / Entregar-lhe | Al empezar, detrás y con guion.
+X | {Me parece=Parece-me} que o autor tem razão. (texto formal) | Un texto formal no arranca con *me*.
+T | Me llamo Pedro. (en una carta formal) | Chamo-me Pedro. ~ Meu nome é Pedro. ~ O meu nome é Pedro. | *Chamo-me*, detrás y con guion.
+# 2
+Q | Coloque «não». | Disse-me a verdade. | Não me disse a verdade. | *Não* la llama adelante, también al escribir.
+Q | Coloque «nunca». | Viram-nos na rua. | Nunca nos viram na rua. | *Nunca* la llama adelante.
+Q | Junte com «que». | Deram-me um livro. É ótimo. → O livro ___ é ótimo. | que me deram | *Que* la llama adelante: *que me deram*.
+E | Quem ___ isso? (texto escrito) | lhe disse / disse-lhe / dizer-lhe | *Quem* la llama adelante.
+E | Tudo ___ no fim. (texto escrito) | se resolveu / resolveu-se / resolver-se | *Tudo* la llama adelante.
+X | Não {disse-me=me disse} nada. | Con *não*, adelante y sin guion.
+X | Acho que {enganou-se=se enganou}. | *Que* la llama adelante.
+T | Nunca me dijeron eso. | Nunca me disseram isso. | *Nunca me*, en la charla y en el libro.
+# 3
+Q | Junte num texto formal. | vender + o → ___ | vendê-lo | La *-r* se cae y *o* pasa a *lo*.
+Q | Junte num texto formal. | abrir + a → ___ | abri-la | La *-r* se cae: *abri-la*, sin tilde.
+Q | Junte num texto formal. | fazem + as → ___ | fazem-nas | Termina en *-m*: *as* pasa a *nas*.
+Q | Junte num texto formal. | fazemos + o → ___ | fazemo-lo | La *-s* se cae y *o* pasa a *lo*.
+E | Preciso ___ amanhã. (o carro) | vendê-lo / vendê-la / vendem-no | *Vender* + *o* = *vendê-lo*.
+E | As cartas? O correio e o porteiro ___ cedo. | trazem-nas / trazem-nos / trazê-las | Detrás de *-m*, *as* pasa a *nas*.
+X | Quero {comprar-lo=comprá-lo}. | La *-r* se cae y la *a* lleva tilde: *comprá-lo*.
+P | Que quer dizer «fi-lo»? | Fi-lo sem pensar. | lo hice / el filo / lo fui | *Fiz + o* = *fi-lo*: «lo hice». De textos muy formales.
+# 4
+P | Que verbo está em «dir-lhe-ei»? | Dir-lhe-ei a verdade. | direi / darei / disse | *Lhe* metido adentro de *direi*: «le diré».
+Q | Desmonte: escreva sem meter no meio. | Dir-lhe-ei tudo. → Eu ___ tudo. | lhe direi | *Eu lhe direi*: lo mismo, para poder decirlo.
+Q | Desmonte: escreva com «isso» e «se» antes do verbo. | Far-se-ia a obra. → A obra ___. | se faria ~ seria feita | *Far-se-ia* es *se faria*.
+# 5
+E | Vou ___ amanhã. (a você, na fala) | te ligar / lhe liga / ligá-lo | Entre los dos verbos, y sin guion.
+E | Estou ___ na praia. (a você, na fala) | te esperando / te esperar / me esperando | Entre los dos: *estou te esperando*.
+X | Vou {ligar te=te ligar} à noite. | En Brasil va en el medio: *vou te ligar*.
+T | Te estoy esperando. | Estou te esperando. ~ Eu estou te esperando. ~ Tô te esperando. | *Te* entre *estou* y *esperando*.
+# 6
+Q | Passe para a fala do Brasil. | Dê-me um café, por favor. | Me dá um café, por favor. ~ Me dá um café, por favor? | *Dê-me* pasa a *me dá*.
+Q | Passe para a fala do Brasil. | Vi-o ontem. | Vi ele ontem. ~ Eu vi ele ontem. | *O* pasa a *ele*, detrás del verbo.
+Q | Passe para um texto formal. | Eu vi ela na festa. | Eu a vi na festa. ~ Vi-a na festa. | *Ela* pasa a *a*: *eu a vi* o *vi-a*.
+P | Qual mistura os dois registros? | (textos para el mismo mail) | Prezado senhor, me dá um retorno? / Prezado senhor, aguardo um retorno. / Oi, me dá um retorno? | *Prezado senhor* y *me dá* no van juntos.
+# 7
+E | Ela vive ___. | reclamando / reclamar / a reclamar | «Se la pasa quejándose»: *vive* + *-ndo*.
+E | Ele ficou ___ ligar hoje. | de / a / em | «Quedó en llamar»: *ficou de ligar*.
+E | Voltei ___ estudar. | a / de / em | «Volví **a** estudiar»: igual que en castellano.
+P | Que quer dizer? | Cheguei a pensar que você não vinha. | que hasta llegó a creerlo / que llegó tarde pensando / que pensó en venir | *Chegar a* + verbo: «llegar al punto de».
+T | Quedamos en vernos el viernes. (con «a gente») | A gente ficou de se ver na sexta. ~ A gente combinou de se ver na sexta. ~ A gente ficou de se ver na sexta-feira. | *Ficar de*, y *se* delante de *ver*.
+# 8
+P | «O livro deixa a desejar no ritmo.» O que acha o autor da resenha? | O livro deixa a desejar no ritmo. | que el ritmo no convence / que el ritmo atrapa / que quiere leer más | *Deixar a desejar*: dejar que desear.
+D | Ela me disse que não vinha. | *Me* adelante: así se habla.
+D | Não me disseram nada. | *Não* llama a *me* adelante.

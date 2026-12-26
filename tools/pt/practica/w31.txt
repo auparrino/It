@@ -1,0 +1,48 @@
+# 0
+Q | Conte o que ela disse: comece com «Ela disse que». | «Moro no centro.» | Ela disse que morava no centro. | *Moro* pasa a *morava*: un paso atrás.
+Q | Conte o que ele disse: comece com «Ele disse que». | «Estou cansado.» | Ele disse que estava cansado. | *Estou* pasa a *estava*.
+Q | Conte o que eles disseram: comece com «Eles disseram que». | «Temos pressa.» | Eles disseram que tinham pressa. | *Temos* pasa a *tinham*, y cambia la persona.
+E | Ela me contou que ___ de samba. | gostava / gostasse / gostará | *Gosto* contado después: *gostava*.
+X | Ela disse que {tenga=tinha} fome. | «Tengo hambre» contado: *tinha fome*.
+# 1
+Q | Conte o que ela disse: comece com «Ela disse que». | «Vi o jogo.» | Ela disse que tinha visto o jogo. ~ Ela disse que viu o jogo. | *Vi* pasa a *tinha visto*.
+Q | Conte o que ele prometeu: comece com «Ele prometeu que». | «Vou ligar.» | Ele prometeu que ia ligar. ~ Ele prometeu que ligaria. | *Vou ligar* pasa a *ia ligar* o *ligaria*.
+Q | Conte o que ela disse: comece com «Ela disse que». | «Comprei um carro.» | Ela disse que tinha comprado um carro. ~ Ela disse que comprou um carro. | *Comprei* pasa a *tinha comprado*.
+E | Ele garantiu que ___ tudo no dia seguinte. | faria / fará / faça | *Farei* contado después: *faria*.
+T | Dijo que había trabajado mucho. (ella) | Ela disse que tinha trabalhado muito. ~ Disse que tinha trabalhado muito. ~ Ela falou que tinha trabalhado muito. | *Tinha trabalhado*: «había trabajado».
+# 2
+Q | Conte a ordem como na escrita: «Ela pediu que eu…». | «Fecha a porta!» | Ela pediu que eu fechasse a porta. | *Pediu* está en pasado: *fechasse*.
+Q | Conte a ordem como na fala: «Ela pediu para eu…». | «Fecha a porta!» | Ela pediu para eu fechar a porta. ~ Ela pediu pra eu fechar a porta. | *Pediu para eu fechar*: más fácil, sin subjuntivo.
+Q | Conte a ordem como na escrita: «O médico recomendou que ela…». | «Descanse!» | O médico recomendou que ela descansasse. | *Descanse* pasa a *descansasse*.
+E | Ele pediu que nós ___ cedo. | chegássemos / chegamos / cheguemos | *Pediu*, pasado, pide *chegássemos*, con tilde.
+E | Ela me pediu para ___ não esquecer. | eu / mim / me | Vos hacés la acción: *para eu não esquecer*.
+X | Ele mandou que eu {saia=saísse}. | *Mandou* está en pasado: *saísse*.
+T | Me pidió que la ayudara. (ella; como se habla) | Ela me pediu para ajudar. ~ Ela pediu para eu ajudar. ~ Ela pediu pra eu ajudar. ~ Ela pediu para eu ajudar ela. ~ Ela me pediu para ajudar ela. ~ Ela me pediu para ajudá-la. ~ Ela pediu para eu ajudá-la. ~ Ela pediu que eu a ajudasse. ~ Ela me pediu que a ajudasse. ~ Ela me pediu ajuda. | *Pediu para eu ajudar*: así se cuenta en la calle.
+# 3
+E | «Volto amanhã.» → Disse que voltava ___. | no dia seguinte / amanhã / no dia anterior | «Mañana», contado después, es *no dia seguinte*.
+E | «Cheguei ontem.» → Disse que tinha chegado ___. | no dia anterior / no dia seguinte / ontem | «Ayer», contado después, es *no dia anterior* o *na véspera*.
+Q | Conte mais tarde: comece com «Ele disse que». | «Estou aqui.» | Ele disse que estava lá. | *Estou* → *estava*, y *aqui* → *lá*.
+Q | Conte mais tarde: comece com «Ela disse que». | «Hoje não posso.» | Ela disse que naquele dia não podia. ~ Ela disse que não podia naquele dia. | *Hoje* → *naquele dia*, y *posso* → *podia*.
+# 4
+Q | Conte a pergunta: comece com «Ela perguntou». | «Você gosta de samba?» (para mim) | Ela perguntou se eu gostava de samba. ~ Ela me perguntou se eu gostava de samba. | De sí o no: *se*. *Você* pasa a *eu*, y *gosta* a *gostava*.
+Q | Conte a pergunta: comece com «Ele quis saber». | «Quanto custa?» | Ele quis saber quanto custava. | *Quanto* queda, y *custa* pasa a *custava*.
+Q | Conte a pergunta: comece com «Ela perguntou». | «Onde você mora?» (para mim) | Ela perguntou onde eu morava. ~ Ela me perguntou onde eu morava. | *Onde* queda, y *mora* pasa a *morava*.
+E | Ele perguntou ___ eu tinha irmãos. | se / que / quando | Pregunta de sí o no: *se*.
+T | Me preguntó si quería café. (ella) | Ela me perguntou se eu queria café. ~ Ela perguntou se eu queria café. | *Se* + *queria*.
+# 5
+E | O ministro ___ que não haveria aumento. (jornal) | afirmou / pediu / perguntou | Un diario: *afirmou*, dijo con firmeza.
+E | Ela ___ que chegaria a tempo. (com certeza) | garantiu / comentou / perguntou | «Aseguró»: *garantiu*.
+P | Qual verbo mostra que foi só de passagem? | Ela ___ que o síndico tinha saído. | comentou / declarou / garantiu | *Comentar* es mencionar al pasar.
+# 6
+E | ___ a repórter, a cidade ficou sem jornal. | Segundo / Seguindo / Segunda | «Según»: *segundo*, sin preposición.
+E | O texto trata ___ falta de jornais. | da / na / à | *Tratar de* + *a falta* = *da falta*.
+T | Según el estudio, la mitad no lee. (la mitad: a metade) | Segundo o estudo, a metade não lê. ~ Segundo o estudo, metade não lê. ~ De acordo com o estudo, a metade não lê. ~ De acordo com o estudo, metade não lê. | *Segundo* o *de acordo com*.
+# 7
+E | A gente ___ às oito na porta do cinema. (quedar) | combinou / ficou / sobrou | Quedar con alguien: *combinar*.
+E | Não ___ nenhum pedaço de bolo. (quedar) | sobrou / combinou / parou | Lo que resta: *sobrar*.
+E | Onde ___ a farmácia? | fica / sobra / combina | Quedar en un lugar: *ficar*.
+T | Quedamos en cenar el viernes. (con «a gente») | A gente combinou de jantar na sexta. ~ A gente ficou de jantar na sexta. ~ A gente combinou de jantar na sexta-feira. | *Combinar de* + infinitivo.
+D | Ele disse que ia chegar tarde. | *Ia*: el *vou* dado un paso atrás.
+D | Ela pediu para eu não sair. | *Para eu não sair*: la orden, contada como se habla.
+# 1
+X | Ele disse que {he viajado=tinha viajado}. | *Viajei* contado después: *tinha viajado*.

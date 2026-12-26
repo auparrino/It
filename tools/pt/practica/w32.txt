@@ -1,0 +1,60 @@
+# 0
+E | ___ casas neste bairro. (num cartaz) | Vendem-se / Vende-se / Vender | Son varias, y el *se* va detrás con guion.
+Q | Passe para o plural. | Aluga-se quarto. | Alugam-se quartos. | El verbo acompaña a la cosa: *quartos*, *alugam-se*.
+Q | Escreva o cartaz com «se». | (consertar relógios) | Consertam-se relógios. ~ Consertam-se relógios | *Relógios* es plural: *consertam-se*.
+Q | Escreva o cartaz com «se». | (vender bicicleta) | Vende-se bicicleta. ~ Vende-se bicicleta ~ Vende-se uma bicicleta. | Una sola: *vende-se*.
+X | {Aluga-se=Alugam-se} apartamentos. | *Apartamentos* es plural, y en un texto cuidado el verbo también.
+T | Se alquila departamento. (cartel) | Aluga-se apartamento. ~ Aluga-se apartamento ~ Aluga-se um apartamento. | *Aluga-se*, con el *se* atrás y guion.
+# 1
+E | ___ de garçons com experiência. (num cartaz) | Precisa-se / Precisam-se / Precisar | Con *de*, el verbo queda en singular.
+E | ___ de um caso raro. («se trata de») | Trata-se / Tratam-se / Tratar | «Se trata de»: *trata-se de*.
+X | {Precisam-se=Precisa-se} de vendedores. | *Vendedores* va con *de*: no manda sobre el verbo.
+T | Se necesita cocinero. (cartel; con «precisar») | Precisa-se de cozinheiro. ~ Precisa-se de cozinheiro ~ Precisa-se de um cozinheiro. | *Precisa-se **de***: el *de* no se pierde.
+# 2
+E | Não ___ cartões. | se aceitam / aceitam-se / se aceitar | *Não* llama al *se* adelante.
+Q | Coloque «não». | Aceitam-se cheques. | Não se aceitam cheques. | Con *não*, el *se* salta adelante y pierde el guion.
+Q | Comece com «Aqui». | Fala-se espanhol. | Aqui se fala espanhol. | *Aqui* también lo llama adelante.
+X | Não {vende-se=se vende} bebida a menores. | Después de *não*, el *se* va delante del verbo.
+P | O que diz o cartaz? | Não se aceitam devoluções. | que no podés devolver / que no te devuelven el saludo / que hay que devolverlo | *Não se aceitam*: «no se aceptan».
+# 3
+Q | Reformule sem dizer quem foi. | Alguém ligou para você. | Ligaram para você. ~ Ligaram pra você. | *Ligaram*, en plural y sin *eles*.
+Q | Reformule sem dizer quem foi. | Alguém abriu um bar na esquina. | Abriram um bar na esquina. | *Abriram*: «abrieron un bar».
+X | {Eles roubaram=Roubaram} a minha bicicleta, e ninguém sabe quem foi. | Con *eles* señalarías a alguien. Sin saber quién, *roubaram* solo.
+T | Me robaron la billetera. | Roubaram a minha carteira. ~ Roubaram minha carteira. ~ Me roubaram a carteira. | *Roubaram*, y la billetera es *a carteira*.
+T | Dicen que va a llover. | Dizem que vai chover. ~ Estão dizendo que vai chover. ~ Tão dizendo que vai chover. ~ Falam que vai chover. | *Dizem que*, sin *eles*.
+# 4
+E | Aqui você ___ na entrada. (em geral) | paga / pagas / pagam | *Você* es cualquiera, como nuestro «acá pagás».
+P | «No Rio, você pega o metrô e chega rápido.» Quem é «você»? | No Rio, você pega o metrô e chega rápido. | cualquiera / solo el que escucha / el que habla | *Você* en general: como «tomás el subte y llegás».
+E | O pessoal ___ que é perigoso. | fala / falam / falamos | *O pessoal* es la gente, y va en singular.
+Q | Reformule com «você», em geral. | Paga-se na saída. | Você paga na saída. | De cartel a charla: *paga-se* pasa a *você paga*.
+T | En este bar se come bien. (con «você» o «se») | Neste bar você come bem. ~ Neste bar se come bem. ~ Neste bar, você come bem. ~ Neste bar a gente come bem. ~ Come-se bem neste bar. ~ Nesse bar você come bem. ~ Nesse bar se come bem. | *Você come bem* para hablar; *come-se bem* para escribir.
+# 5
+P | Qual é a mais formal? | (dicen que el barrio va a cambiar) | Diz-se que o bairro vai mudar. / Dizem que o bairro vai mudar. / O pessoal tá falando que o bairro vai mudar. | *Diz-se que* es de texto; *o pessoal tá falando*, de la calle.
+P | Qual você ouviria na rua? | (necesitan mozo) | Tão precisando de garçom. / Precisa-se de garçom. / Necessita-se de garçom. | Los otros dos son de cartel.
+Q | Passe do cartaz para a conversa, com «eles» escondido. | Aceitam-se cartões. | Aceitam cartão. ~ Aceitam cartões. ~ Eles aceitam cartão. | *Aceitam cartão*: «aceptan tarjeta».
+# 0
+P | O que está à venda? | Vendem-se lotes. | terrenos / lotería / lámparas | *Lote* es un terreno. *Vendem-se*, en plural.
+E | No século XVIII, ___ toneladas de ouro. | extraíram-se / extraiu-se / extraíam | *Toneladas* es plural: *extraíram-se*.
+T | Se arreglan bicicletas. (cartel; arreglar: consertar) | Consertam-se bicicletas. ~ Consertam-se bicicletas | *Bicicletas*, plural: *consertam-se*.
+# 1
+E | Aqui ___ bem. (vivir) | se vive / vivem-se / se vivem | *Aqui* llama al *se* adelante, y el verbo va en singular.
+E | ___ -se de casos muito diferentes. | Trata / Tratam / Tratamos | Con *de*, siempre singular: *trata-se de*.
+# 2
+E | É o prédio que ___ da praia. | se vê / vê-se / se veem | *Que* llama al *se* adelante.
+Q | Coloque «nunca» no começo. | Sabe-se a verdade. | Nunca se sabe a verdade. | *Nunca*, como *não*, lo llama adelante.
+X | Aqui {aluga-se=se aluga} quarto. | *Aqui* al principio lo llama adelante.
+D | Alugam-se apartamentos. | *Alugam-se*: el *se* suena pegado, «alúgãussi».
+D | Dizem que o metrô vai fechar. | *Dizem*, sin decir quién.
+# 3
+E | ___ que o dono se mudou. (no se sabe quién) | Contam / Contamos / Contei | «Cuentan que»: *contam que*, sin nadie.
+# 4
+X | O pessoal {falam=fala} que é caro. | *O pessoal* va en singular, como «la gente dice».
+T | La gente dice que es peligroso. (con «o pessoal») | O pessoal fala que é perigoso. ~ O pessoal diz que é perigoso. ~ O pessoal tá falando que é perigoso. | *O pessoal* es «la gente», en singular.
+# 3
+Q | Reformule sem dizer quem foi. | Alguém deixou um pacote para você. | Deixaram um pacote para você. ~ Deixaram um pacote pra você. | *Deixaram*, sin *eles*: «dejaron un paquete».
+# 0
+X | {Se vende=Vende-se} casa. (cartel) | En un cartel, el *se* va detrás y con guion.
+# 4
+E | Nessa praia, a gente não ___ no mar. (em geral) | entra / entramos / entram | *A gente*, también para hablar en general, va en singular.
+# 5
+E | ___ que o bairro vai mudar. (fala) | Dizem / Diz-se / Dizer | En la charla, *dizem que*. *Diz-se* es de texto.
