@@ -56,3 +56,5 @@ E | Ich bestätige, die Unterlagen erhalten zu ___. | haben / sein / werden | *E
 T | Hay que presentar la solicitud hasta el viernes. (con «ist … einzureichen»; la solicitud: der Antrag) | Der Antrag ist bis Freitag einzureichen. | *Ist … einzureichen*: una obligación, dicha como las oficinas.
 # 1
 X | Sehr {geehrte=geehrter} Herr Weber, | A un hombre, *geehrter*: la *-r* de *der Herr*.
+# 6
+E | Ihr Antrag wurde leider ___. (rechazado) | abgelehnt / bewilligt / beantragt | *Ablehnen* es rechazar; *bewilligen*, aprobar.

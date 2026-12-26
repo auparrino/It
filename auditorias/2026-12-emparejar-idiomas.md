@@ -49,3 +49,29 @@ portugués; las cadenas de casos, propias del alemán y del griego.
 `el51-031` (griego, semana 51): elegir una opción equivocada rompía la
 corrección, porque las opciones son signos («·», «;»). Corregido;
 `tools/lib/test_tropiezos.js` prueba ahora todas las opciones malas de los cuatro.
+
+## Hecho después de medir
+
+- **Pruebas de etapa y examen C1** en alemán y griego (tres versiones cada uno).
+- **Alemán, ejercicios:** las 52 semanas tienen 110 o más (el promedio era 74).
+  Son unos 2.400 nuevos, en `tools/de/practica/wNN.txt`, uno por renglón, cada
+  uno con el porqué de esa oración. Lo propio del alemán va primero: las
+  subordinadas (*dass, weil, wenn, als, ob, damit, obwohl, nachdem*, los
+  relativos), el verbo que se parte, los casos y las terminaciones.
+- **Alemán, lecturas:** una segunda por semana, de la 2 a la 52 (51 textos de la
+  vida diaria, con preguntas, citas, «antes de leer» y «leer eligiendo»).
+- **Cómo se controló:** el build (vocabulario y gramática de la semana),
+  LanguageTool en cada respuesta aceptada, un analizador que mira que el verbo
+  cierre la subordinada, un control de que las opciones malas existan, y dos
+  lecturas completas hechas por un revisor aparte, que no era el que escribió.
+  El revisor de los ejercicios marcó unos 130 renglones y el de las lecturas
+  unos 50 lugares; está todo corregido.
+- De paso: «das ist mir wurst» va con minúscula (Duden); el curso lo tenía con
+  mayúscula.
+
+## Sigue
+
+Portugués y griego a 110 por semana (faltan unos 1.770 y 2.950), cada uno con lo
+suyo: en portugués, el futuro del subjuntivo, el infinitivo con persona, las
+contracciones, los falsos amigos y los géneros que cambian; en griego, el
+aspecto con *θα* y *να*, los acentos, los casos y las palabritas *μου, σου, το*.
