@@ -4831,10 +4831,18 @@
     var f = Hoja.elige(t, mal, bien, rot), p = f.a > f.de ? trozo(el, f.de, f.a) : null;
     return p && { el: p, cut: f.mas, nivel: f.nivel };
   }
+  // «Tra l'altro, lo conosco.» for «Tra l'altro, lo ___.»: what goes in the gap is «conosco», not the sentence.
+  function soloElHueco(it, sol) {
+    var st = String(it.stem || "").split(/_{2,}/), pl = function (x) { return String(x).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim(); };
+    if (!sol || st.length !== 2) return sol;
+    var a = pl(st[0]), b = pl(st[1].replace(/\s*\([^)]*\)\s*$/, "")), t = pl(sol), o = String(it.answer);
+    if (pl(o) === t || t.length <= pl(o).length || !(a || b)) return sol;
+    return (!a || t.indexOf(a + " ") === 0) && (!b || t.slice(-b.length - 1) === " " + b) ? o : sol;
+  }
   /* Answered: the sentence of the question is read whole, with what went in the
      gap in its place (one for each gap: «sia | andato»). */
   function llenaHueco(it, sol, q) {
-    var l = document.querySelectorAll("#app .card .stem .gap"), p = String(l.length > 1 ? it.answer : sol || it.answer).split(/\s*\|\s*/);
+    var l = document.querySelectorAll("#app .card .stem .gap"), p = String(l.length > 1 ? it.answer : soloElHueco(it, sol) || it.answer).split(/\s*\|\s*/);
     if (!l.length || p.length !== l.length || it.dir === "it-es" || p.some(function (x) { return !x || x.length > 40; })) return;
     [].forEach.call(l, function (g, i) { g.className = "gap lleno" + (q === 2 ? " ok" : ""); g.textContent = p[i].replace(/[.!?]+$/, ""); });
   }
