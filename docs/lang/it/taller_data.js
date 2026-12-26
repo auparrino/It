@@ -303,13 +303,13 @@
         ["Ha le braccia ___.", "lunghe", "Tiene los brazos largos.", "Los dos son *le braccia*: *lunghe*."],
         ["Ha la barba ___.", "lunga", "Tiene la barba larga.", "*La barba*: *lunga*."]] },
       { id: "it-mica", week: 18, b: 4, t: "Mica, magari, figurati, boh, dai", q: "¿Qué dirías ahí?", es: "las que se oyen todo el día", ops: ["mica", "magari", "figurati", "boh", "dai"],
-        dice: { "mica": "*Mica* niega con más fuerza, siempre al lado de un *non*.", "magari": "*Magari* es «¡ojalá!».", "figurati": "*Figurati* es «no es nada», cuando te agradecen.", "boh": "*Boh* es «ni idea».", "dai": "*Dai* es «¡dale!»." }, pasos: [
+        dice: { "mica": "*Mica* niega con más fuerza, casi siempre con un *non* adelante.", "magari": "*Magari* es «¡ojalá!».", "figurati": "*Figurati* es «no es nada», cuando te agradecen.", "boh": "*Boh* es «ni idea».", "dai": "*Dai* es «¡dale!»." }, pasos: [
         ["Non è ___ facile!", "mica", "¡No es nada fácil!", "Ya hay un *non*, y *mica* le da fuerza."],
         ["Vieni a Roma con noi? — Eh, ___!", "magari", "¿Venís a Roma con nosotros? — ¡Ojalá!", "Lo querés, pero no es seguro: *magari*."],
-        ["Grazie mille! — Ma ___!", "figurati", "¡Mil gracias! — ¡No es nada!", "Te agradecen: *figurati*."],
+        ["Grazie mille! — Di nulla, ___!", "figurati", "¡Mil gracias! — ¡De nada, faltaba más!", "Te agradecen y le quitás importancia: *figurati*."],
         ["Dov'è Luca? — Eh, ___!", "boh", "¿Dónde está Luca? — ¡Ni idea!", "No lo sabés: *boh*."],
         ["E ___, vieni con noi!", "dai", "¡Dale, vení con nosotros!", "Le insistís: *dai*."],
-        ["Non hai ___ una penna?", "mica", "¿No tendrás una lapicera?", "En una pregunta, *mica* suaviza el pedido."]] },
+        ["Non sono ___ arrabbiato!", "mica", "¡No estoy nada enojado!", "Hay un *non*, y *mica* le da fuerza."]] },
       { id: "it-sara", week: 19, b: 3, t: "Es o debe ser", q: "¿Lo sabés o lo suponés?", es: "è, sarà, sono, saranno", ops: ["è", "sarà", "sono", "saranno"],
         dice: { "è": "*È* lo afirma: lo sabés, y es uno solo.", "sarà": "*Sarà* lo supone: «debe estar», «será».", "sono": "*Sono* lo afirma de varias cosas, o de la hora.", "saranno": "*Saranno* lo supone de varias cosas, o de la hora." }, pasos: [
         ["Dov'è Luca? — Non lo so, ___ a casa.", "sarà", "¿Dónde está Luca? — No sé, estará en casa.", "No lo sabés, lo suponés: *sarà*."],
@@ -338,7 +338,7 @@
         dice: { "essendo": "*Essendo* dice por qué: «como estaba».", "pur essendo": "*Pur essendo* es «aunque estaba».", "avendo": "*Avendo* con *finito* es «como ya había terminado».", "uscendo": "*Uscendo* dice cuándo: «al salir»." }, pasos: [
         ["Luca, ___ stanco, è rimasto a casa.", "essendo", "Luca, como estaba cansado, se quedó en casa.", "Es la causa: *essendo*."],
         ["Luca, ___ stanco, è venuto lo stesso.", "pur essendo", "Luca, aunque estaba cansado, vino igual.", "*Lo stesso* es «igual»: fue a pesar de eso, *pur essendo*."],
-        ["Luca, ___ finito il lavoro, è andato a casa.", "avendo", "Luca, como había terminado el trabajo, se fue a casa.", "Con *finito* va *avere*, igual que en *ha finito*: *avendo*."],
+        ["Luca, ___ finito i compiti, è uscito.", "avendo", "Luca, como había terminado los deberes, salió.", "Con *finito* va *avere*, igual que en *ha finito*: *avendo*."],
         ["Luca, ___ di casa, ha visto Anna.", "uscendo", "Luca, al salir de su casa, vio a Anna.", "Es cuándo la vio: *uscendo*."],
         ["Anna, ___ malata, non è andata al lavoro.", "essendo", "Anna, como estaba enferma, no fue a trabajar.", "Es la causa: *essendo*."],
         ["Anna, ___ malata, è andata al lavoro.", "pur essendo", "Anna, aunque estaba enferma, fue a trabajar.", "Lo esperable era que no fuera: *pur essendo*."]] },
@@ -370,11 +370,11 @@
       { id: "it-falsi", week: 50, b: 1, t: "Atender no es attendere", q: "¿Cuál dice eso de verdad?", es: "attendere, servire, assistere, frequentare", ops: ["attendere", "servire", "assistere", "frequentare", "pretendere", "aspirare"],
         dice: { "attendere": "*Attendere* es esperar.", "servire": "*Servire* es atender a un cliente.", "assistere": "*Assistere a* es presenciar.", "frequentare": "*Frequentare* es ir a clase, hacer un curso.", "pretendere": "*Pretendere* es exigir.", "aspirare": "*Aspirare a* es pretender, querer llegar a algo." }, pasos: [
         ["Può ___ un momento, per favore?", "attendere", "¿Puede esperar un momento, por favor?", "Esperar, dicho con formalidad: *attendere*."],
-        ["Il cameriere deve ___ tutti i clienti.", "servire", "El mozo tiene que atender a todos los clientes.", "Atender a alguien es *servire*."],
+        ["Il cameriere deve ___ il tavolo sei.", "servire", "El mozo tiene que atender la mesa seis.", "Atender una mesa o a un cliente es *servire*."],
         ["Voglio ___ un corso di cucina.", "frequentare", "Quiero hacer un curso de cocina.", "Asistir a clases es *frequentare*."],
         ["Non vorrei ___ a un'altra lite.", "assistere", "No quisiera presenciar otra pelea.", "Estar ahí y ver: *assistere a*."],
         ["Non puoi ___ una risposta oggi.", "pretendere", "No podés exigir una respuesta hoy.", "Exigir es *pretendere*."],
-        ["Può ___ a un posto migliore.", "aspirare", "Puede aspirar a un puesto mejor.", "«Pretender un puesto» es *aspirare a*."]] },
+        ["Può ___ a un posto migliore.", "aspirare", "Puede pretender un puesto mejor.", "«Pretender un puesto» es *aspirare a*. *Pretendere* es exigir."]] },
       { id: "it-sia", week: 51, b: 0, t: "Sé que es, creo que sea, creía que fuera", q: "¿Es un hecho, una opinión de ahora, o de antes?", es: "è, sia, fosse", ops: ["è", "sia", "fosse"],
         dice: { "è": "*È* va con un hecho: lo sabés.", "sia": "*Sia* va con lo que creés o dudás ahora.", "fosse": "*Fosse* va con lo que creías antes, y detrás de *se* cuando imaginás." }, pasos: [
         ["So che ___ vero.", "è", "Sé que es verdad.", "Lo sabés: *è*."],

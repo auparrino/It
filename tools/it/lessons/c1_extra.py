@@ -90,7 +90,7 @@ EXTRA_BLOCKS = {
     ],
     30: [
         _fam("Formación: -ità, la cualidad",
-             "De cómo es algo sale el nombre de la cualidad con *-ità*, que es nuestro «-idad»: de *sincero*, *sincerità*, sinceridad. Siempre es femenino y lleva tilde al final. Si la palabra termina en *-io*, queda *-ietà*: *serio*, *serietà*.",
+             "De cómo es algo sale el nombre de la cualidad con *-ità*, que es nuestro «-idad»: de *sincero*, *sincerità*, sinceridad. Siempre es femenino y lleva tilde al final. Si la palabra termina en *-io*, casi siempre queda *-ietà*: *serio*, *serietà*.",
              _B, [["sincero", "sincerità", "sinceridad"], ["credibile", "credibilità", "credibilidad"],
                   ["curioso", "curiosità", "curiosidad"], ["serio", "serietà", "seriedad"],
                   ["falso", "falsità", "falsedad"], ["vero", "verità", "verdad"],
@@ -127,7 +127,7 @@ EXTRA_BLOCKS = {
     ],
     32: [
         _fam("Formación: -anza / -enza",
-             "Con *-anza* y *-enza* también se arman nombres a partir de un verbo. Si termina en *-are*, *-anza*: *somigliare*, parecerse, da *somiglianza*, parecido. Con los demás, *-enza*: *conoscere* da *conoscenza*.",
+             "Con *-anza* y *-enza* también se arman nombres. Si salen de un verbo en *-are*, va *-anza*: *somigliare*, parecerse, da *somiglianza*, parecido. Con los demás verbos, *-enza*: *conoscere* da *conoscenza*. Otros salen de una palabra que no es verbo: *presente* da *presenza*, y *cittadino*, *cittadinanza*.",
              _B, [["somigliare", "somiglianza", "parecido"], ["cittadino", "cittadinanza", "ciudadanía"],
                   ["tendere", "tendenza", "tendencia"], ["esistere", "esistenza", "existencia"],
                   ["appartenere", "appartenenza", "pertenencia"], ["conoscere", "conoscenza", "conocimiento"],
@@ -144,7 +144,7 @@ EXTRA_BLOCKS = {
     ],
     33: [
         _fam("Formación: -abile / -ibile, «que se puede»",
-             "Para decir «que se puede hacer», el verbo termina en *-abile* si era en *-are*, y en *-ibile* si no: *accettare* da *accettabile*, aceptable; *leggere* da *leggibile*, que se puede leer.",
+             "Para decir «que se puede hacer», le cambiás el final al verbo. Si era en *-are*, va *-abile*: *accettare* da *accettabile*, aceptable. Si no, va *-ibile*: *leggere* da *leggibile*, que se puede leer.",
              _B, [["accettare", "accettabile", "aceptable"], ["prevedere", "prevedibile", "previsible"],
                   ["sostenere", "sostenibile", "sostenible; soportable"], ["comprendere", "comprensibile", "comprensible"],
                   ["raggiungere", "raggiungibile", "alcanzable, accesible"], ["affidare", "affidabile", "confiable"],
@@ -269,7 +269,7 @@ EXTRA_BLOCKS = {
     ],
     41: [
         _fam("Formación: nombres de acción sin sufijo",
-             "Muchos nombres salen del verbo sin agregarle nada: de *soccorrere*, socorrer, *il soccorso*; de *respirare*, *il respiro*. Otros sí llevan un final: *l'accertamento*, la comprobación; *il salvataggio*, el rescate.",
+             "Muchos nombres son el verbo sin el final: de *respirare*, *il respiro*; de *ricoverare*, internar, *il ricovero*. Otros son iguales a la forma del pasado: *ho soccorso*, socorrí, y *il soccorso*, el auxilio. Otros llevan un final propio: *l'accertamento*, la comprobación; *il salvataggio*, el rescate.",
              _B, [["soccorrere", "soccorso", "auxilio"], ["intervenire", "intervento", "intervención"],
                   ["respirare", "respiro", "respiración"], ["ricoverare", "ricovero", "internación"],
                   ["salvare", "salvataggio", "rescate"], ["evacuare", "evacuazione", "evacuación"],
@@ -341,7 +341,7 @@ EXTRA_BLOCKS = {
     ],
     45: [
         _fam("Formación: -evole",
-             "Con *-evole* se dice cómo es algo por lo que produce: *piacere* da *piacevole*, agradable; *amico* da *amichevole*, amistoso.",
+             "Con *-evole* se dice cómo es algo o alguien. Sale de un verbo o de un nombre: *piacere* da *piacevole*, agradable; *amico* da *amichevole*, amistoso. Muchas veces es nuestro «-able».",
              _B, [["piacere", "piacevole", "agradable"], ["spiacere", "spiacevole", "desagradable"],
                   ["amico", "amichevole", "amistoso"], ["ragione", "ragionevole", "razonable"],
                   ["colpa", "colpevole", "culpable"], ["favore", "favorevole", "favorable, a favor"],

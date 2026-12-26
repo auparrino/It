@@ -39,8 +39,11 @@ function conj(lemma, tense, p) { try { return String(ctx.Conj.conjugate(lemma, t
 function end(s) { var m = /[.!?…]+$/.exec(s.trim()); return m ? m[0] : ""; }
 function body(s) { return s.trim().replace(/[.!?…]+$/, ""); }
 var CLOSED = /^(eu|você|vocês|tu|nós|ele|ela|eles|elas|a|o|as|os|um|uma|não|me|te|se|nos|meu|minha|meus|minhas|nosso|nossa|vou|vamos|já|sempre|só|este|esta|esse|essa|isso|isto|ninguém|todos|tudo)$/i;
-// the first word in small letters, unless it is a name
-function down(s) { var w = core(words(s)[0] || ""); return CLOSED.test(w) || forms(w.toLowerCase()).length ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
+// the first word in small letters, unless it is a name: one that some sentence
+// of the course has with a capital in the middle (NOMBRES, filled by the main)
+var NOMBRES = {};
+function nombres(l) { l.forEach(function (s) { words(s).slice(1).forEach(function (t, k, a) { var w = core(t); if (/^[A-ZÀ-Ý]/.test(w) && !/[.!?…:—]$/.test(words(s)[k])) NOMBRES[w] = 1; }); }); }
+function down(s) { var w = core(words(s)[0] || ""); return CLOSED.test(w) || forms(w.toLowerCase()).length || Object.keys(NOMBRES).length && !NOMBRES[w] ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
 
 var T1 = /^(hoje|ontem|amanhã|anteontem|ultimamente)$/i;
 var T2 = /^(de manhã|à noite|à tarde|todo dia|todo (domingo|sábado|ano|mês)|no sábado|no domingo|amanhã cedo|esta semana|este ano|no verão|no inverno)$/i;
@@ -208,8 +211,8 @@ var FAM = {
 function same(a, b) { return E.normalise(a) === E.normalise(b); }
 function ampliar(it) {
   var pide = (it.prompt || "") + " " + (it.stem || "");
-  var o = { stem: it.stem || "", formal: /formal|norma|escrit|cult|informe|acta/i.test(pide),
-            yo: /\b(yo|me|le|les|te|mi|mis|conmigo|nos|quisiera|hablás de vos|[a-z]+[aei]me)(?![a-záéíóú])/i.test(it.stem || ""),
+  var o = { stem: it.stem || "", formal: /formal|norma|escrit|cult|informe|acta|diario|jornal|cartel|cartaz|qué hora será/i.test(pide),
+            yo: /por favor/i.test(it.stem || "") || /\b(yo|me|le|les|te|mi|mis|conmigo|nos|quisiera|hablás de vos|[a-z]+[aei]me)(?![a-záéíóú])/i.test(it.stem || ""),
             esque: /é que/i.test(pide), nos: /a gente|\bnós\b|formal|norma|escrit|cult|\bse (acepta|vive|puede|vende|dice|habla|alquila|come)/i.test(pide), sujeto: /sin (el )?pronombre|con (el )?pronombre|sem pronome/i.test(pide) };
   var base = (it.accept || []).filter(Boolean), sg = end(base[0] || ""), extra = [];
   // «O que você está fazendo» entre las variantes de una pregunta: es una pregunta
@@ -232,6 +235,7 @@ function ampliar(it) {
 
 if (require.main === module) {
   var inp = JSON.parse(require("fs").readFileSync(0, "utf8")), out = {};
+  nombres([].concat.apply([], inp.map(function (it) { return (it.accept || []).concat(it.stem || ""); })));
   inp.forEach(function (it) { var x = ampliar(it); if (x.length) out[it.id] = x; });
   process.stdout.write(JSON.stringify(out));
 }

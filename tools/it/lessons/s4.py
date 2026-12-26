@@ -637,8 +637,8 @@ LESSONS = {
   "r": ("Son frases que se oyen charlando y se aprenden enteras. *Sta a te decidere* es «te toca "
     "a vos decidir». *Me ne infischio* es «me importa un pepino». *Se la prende comoda* es "
     "«se lo toma con calma»."),
-  "p": [("La cuarta es *finire con* y el verbo, «terminar haciendo algo»: *ha finito con "
-     "l'accettare*, terminó aceptando. Quiere decir lo mismo que *finire per*."),
+  "p": [("Otra es *finire con*, «terminar haciendo algo». Delante del verbo va el artículo: *ha "
+     "finito con **l'**accettare*, terminó aceptando. Quiere decir lo mismo que *finire per*."),
     ("Cuidado con dos que se parecen. *Prendersela comoda* es tomárselo con calma. "
      "*Prendersela con qualcuno* es agarrársela con alguien.")],
   "table": {"head": ["Construcción", "Sentido", "Ejemplo"],
