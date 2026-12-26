@@ -58,6 +58,43 @@
       [34, 1, "προ·*βλή*·μα·τος", "del problema", "*Πρόβλημα*, pero *του προβλήματος*: se corre."],
       [34, 1, "*πρό*·βλη·μα", "problema", "*Πρόβλημα*: en griego va al principio, no como en castellano."]
     ],
+    pieza: [
+      { id: "el-i", week: 8, b: 4, t: "Las cinco «i»", q: "Suenan igual. ¿Cuál se escribe acá?", oir: 1, es: "η, ι, οι, ει, υ: la elige la palabra, no el oído", ops: ["η", "ι", "οι", "ει", "υ"],
+        dice: { "η": "*-η* es de las femeninas: *η φίλη*, *η πόλη*.", "ι": "*-ι* es de las que llevan *το*: *το σπίτι*, *το παιδί*.", "οι": "*-οι* es de varios masculinos: *οι φίλοι*.", "ει": "*-ει* es de un verbo con «él» o «ella»: *μένει*.", "υ": "*-υ* al final hay pocas, y se aprenden: *βράδυ*, *πολύ*." }, pasos: [
+        ["Η φίλ___ μου είναι εδώ.", "η", "Mi amiga está acá.", "*Η* adelante y una sola: es femenina, con *-η*."],
+        ["Οι φίλ___ μου είναι εδώ.", "οι", "Mis amigos están acá.", "*Οι* adelante: son varios, y la palabra termina igual que el artículo."],
+        ["Το σπίτ___ είναι μικρό.", "ι", "La casa es chica.", "Con *το*, casi siempre *-ι*."],
+        ["Ο Νίκος μέν___ στην Αθήνα.", "ει", "Nikos vive en Atenas.", "Es lo que hace él: un verbo, con *-ει*."],
+        ["Η πόλ___ είναι μεγάλη.", "η", "La ciudad es grande.", "Es femenina, *η πόλη*: con *-η*."],
+        ["Έρχομαι το βράδ___.", "υ", "Vengo a la noche.", "*Το βράδυ* es de las pocas con *-υ*: hay que recordarla."],
+        ["Οι δρόμ___ είναι μικροί.", "οι", "Las calles son chicas.", "*Ο δρόμος*, *οι δρόμοι*: varios masculinos."],
+        ["Η Άννα έχ___ έναν αδελφό.", "ει", "Anna tiene un hermano.", "Lo que hace ella: un verbo, con *-ει*."]] },
+      { id: "el-oe", week: 10, b: 0, t: "La «o» y la «e», de dos maneras", q: "Suenan igual. ¿Cuál se escribe acá?", oir: 1, es: "ω u ο, αι o ε", ops: ["ω", "ο", "αι", "ε"],
+        dice: { "ω": "*-ω* es de un verbo con «yo»: *πίνω*.", "ο": "*-ο* es de las que llevan *το*: *το βιβλίο*.", "αι": "*-αι* cierra los verbos en *-μαι, -σαι, -ται*.", "ε": "*-ε* cierra los verbos con «nosotros» y «ustedes»: *μένουμε, μένετε*." }, pasos: [
+        ["Πίν___ καφέ.", "ω", "Tomo café.", "Un verbo con «yo»: *-ω*."],
+        ["Το βιβλί___ είναι εδώ.", "ο", "El libro está acá.", "Una cosa con *το*: *-ο*."],
+        ["Σηκώνομ___ στις εφτά.", "αι", "Me levanto a las siete.", "«Me levanto» termina en *-μαι*: con *αι*."],
+        ["Μένουμ___ στην Αθήνα.", "ε", "Vivimos en Atenas.", "Con «nosotros», *-ουμε*: con *ε*."],
+        ["Εσείς τι θέλετ___;", "ε", "¿Ustedes qué quieren?", "Con «ustedes», *-ετε*: con *ε* al final."],
+        ["Ο Νίκος σηκώνετ___ αργά.", "αι", "Nikos se levanta tarde.", "«Se levanta»: *-εται*, con *αι*. Con *ε* sería de «ustedes»."],
+        ["Εγώ μέν___ εδώ.", "ω", "Yo vivo acá.", "Un verbo con «yo»: *-ω*."]] },
+      { id: "el-poly", week: 23, b: 5, t: "Πολύ, πολλή, πολλοί", q: "Suenan igual. ¿Cuál se escribe acá?", oir: 1, es: "muy, mucha, muchos: los tres suenan «polí»", ops: ["πολύ", "πολλή", "πολλοί"],
+        dice: { "πολύ": "*Πολύ* es «muy», o «mucho» con un verbo o con una cosa de *το*.", "πολλή": "*Πολλή* es «mucha»: con una femenina.", "πολλοί": "*Πολλοί* es «muchos»: varios masculinos, cuando ellos hacen algo." }, pasos: [
+        ["Το σπίτι είναι ___ ωραίο.", "πολύ", "La casa es muy linda.", "«Muy» no cambia nunca: *πολύ*, con una sola *λ*."],
+        ["Σήμερα έχει ___ ζέστη.", "πολλή", "Hoy hace mucho calor.", "*Η ζέστη* es femenina: *πολλή*."],
+        ["Εδώ μένουν ___ φοιτητές.", "πολλοί", "Acá viven muchos estudiantes.", "Son varios, y ellos viven acá: *πολλοί*."],
+        ["Δουλεύω ___.", "πολύ", "Trabajo mucho.", "Con un verbo, *πολύ*."],
+        ["Έχω ___ δουλειά.", "πολλή", "Tengo mucho trabajo.", "*Η δουλειά* es femenina, aunque «trabajo» no lo sea: *πολλή*."],
+        ["Ήρθαν ___ τουρίστες.", "πολλοί", "Vinieron muchos turistas.", "Varios, y son los que vinieron: *πολλοί*."],
+        ["Αυτό το βιβλίο μου αρέσει ___.", "πολύ", "Este libro me gusta mucho.", "Con un verbo, *πολύ*."]] },
+      { id: "el-grafetai", week: 28, b: 0, t: "Γράφετε o γράφεται", q: "Las dos primeras suenan igual. ¿Cuál va?", oir: 1, es: "ustedes escriben, o se escribe", ops: ["γράφετε", "γράφεται", "γράφονται"],
+        dice: { "γράφετε": "*Γράφετε* es «ustedes escriben».", "γράφεται": "*Γράφεται* es «se escribe», una sola cosa.", "γράφονται": "*Γράφονται* es «se escriben», varias." }, pasos: [
+        ["Πώς ___ αυτή η λέξη;", "γράφεται", "¿Cómo se escribe esta palabra?", "La palabra se escribe: *-ται*, con *αι*."],
+        ["Εσείς ___ πολύ ωραία.", "γράφετε", "Ustedes escriben muy lindo.", "Lo hacen ustedes: *-τε*, con *ε*."],
+        ["Πώς ___ αυτές οι λέξεις;", "γράφονται", "¿Cómo se escriben estas palabras?", "Son varias palabras: *γράφονται*."],
+        ["Η λέξη «φίλοι» ___ με «οι».", "γράφεται", "La palabra «φίλοι» se escribe con «οι».", "Una sola palabra, y se escribe: *γράφεται*."],
+        ["Παιδιά, τι ___;", "γράφετε", "Chicos, ¿qué escriben?", "Les hablás a ellos: *γράφετε*."]] }
+    ],
     crece: [
       { id: "el-na", week: 11, b: 0, t: "Quiero comprar, tengo que comprar", de: "Αγοράζω ψωμί.", es: "να, y la otra forma del verbo", pasos: [
         ["Empezá con «Θέλω να»: una vez.", "Θέλω να αγοράσω ψωμί. ~ Θέλω ν' αγοράσω ψωμί.", "Quiero comprar pan.", "Detrás de *να*, una sola vez: *αγοράσω*."],

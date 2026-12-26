@@ -29,7 +29,7 @@
  * De «fuerza»: [semana, bloque, "te·*le*·fo·no", castellano, por qué].
  * De «crece»: { id, week, b, t, de, es, pasos: [[qué hacer, respuesta ~ otra, castellano, por qué]] }.
  * De «pieza»: { id, week, b, t, es, ops: [las formas, y "(nada)" si puede no ir],
- * dice: { forma: qué habrías dicho con ella }, pasos: [[frase con ___, la que va, castellano, por qué]] }.
+ * dice: { forma: qué habrías dicho con ella }, oir: 1 si las formas suenan igual, pasos: [[frase con ___, la que va, castellano, por qué]] }.
  */
 (function (root) {
   "use strict";
@@ -86,7 +86,7 @@
   function piezaItem(x, k) {
     var p = x.pasos[k], dicho = p[0].replace(/_{3,}/, /^\(/.test(p[1]) ? "" : p[1]).replace(/' /g, "'").replace(/\s+/g, " ").replace(/ ([.,;:!?])/g, "$1").trim();
     return { id: "pieza:" + x.id + ":" + k, src: "taller", type: "choice", topic: "taller", week: x.week, bl: x.week + "." + x.b, pieza: { t: x.t, k: k, n: x.pasos.length },
-             prompt: x.q || "¿Qué va acá? Puede ser que no vaya nada.", stem: p[0], es: p[2], options: x.ops.slice(), mixed: 1, answer: p[1], accept: [p[1]], note: p[3], dice: x.dice || null, say: dicho };
+             prompt: x.q || "¿Qué va acá? Puede ser que no vaya nada.", stem: p[0], es: p[2], options: x.ops.slice(), mixed: 1, answer: p[1], accept: [p[1]], note: p[3], dice: x.dice || null, oir: !!x.oir, say: dicho };
   }
   function item(x) { return x.t === "lugar" ? lugarItem(x) : x.t === "pieza" ? piezaItem(x.x, x.k) : fuerzaItem(x); }
 

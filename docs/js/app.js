@@ -9449,7 +9449,7 @@
       });
     }
 
-    on("#say", function () { speak(it.stem.replace(/___/g, "…"), true); });
+    on("#say", function () { speak(it.oir ? it.say : it.stem.replace(/___/g, "…"), true); });   // oir: the options sound the same, so hearing it whole gives nothing away
 
     if (it.type === "card") on("#next", nextItem);
     if (it.type === "word") {
