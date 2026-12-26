@@ -92,6 +92,18 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
 - **Seguir con el mismo bloque:** al terminar una ronda, diez más del bloque que
   tocó, con cuántos quedan sin hacer (`docs/js/bloques.js`), en los cuatro.
 
+- **Taller, lo propio de cada idioma con su tipo de ejercicio**
+  (`docs/js/taller.js`): tocar el lugar de una palabra en la oración, tocar la
+  sílaba más fuerte, y la frase que crece vuelta por vuelta. Dos entran en la
+  ronda de elegir y uno en la de mezclar; el resto está en el camino.
+
+  | | Lugar | Fuerza | Frases que crecen | Qué se eligió |
+  |---|---|---|---|---|
+  | Alemán | 59 | 18 | 17 | el verbo en la subordinada, el prefijo que se separa, *nicht* |
+  | Italiano | 40 | 18 | 14 | *lo, ne, ci*, *cui*, *il mio*; tres sílabas atrás; *credo che*, *se avessi* |
+  | Portugués | 30 | 16 | 12 | *me, te*; palabras iguales con otra fuerza; *quando eu for*, *para eles lerem* |
+  | Griego | 26 | 21 | 12 | *μου, το* con *δεν, θα, να*; el acento que se corre; una vez o seguido |
+
 ## Cómo quedaron (26/12, después de lo anterior)
 
 | | Italiano | Portugués | Alemán | Griego |

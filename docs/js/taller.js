@@ -99,7 +99,11 @@
   function gemelas(l) {
     if (LG.code !== "el") return l;
     [["δεν", "δε"], ["Δεν", "Δε"], ["χθες", "χτες"], ["Χθες", "Χτες"], ["ότι", "πως"]].forEach(function (g) {
-      l.slice().forEach(function (s) { var t = s.split(" ").map(function (w) { return w.replace(/[;,.]/g, "") === g[0] ? w.replace(g[0], g[1]) : w; }).join(" "); if (l.indexOf(t) < 0) l.push(t); });
+      l.slice().forEach(function (s) { var t = s.split(" ").map(function (w, k, ws) {
+        // «δεν» keeps its ν before a vowel and before κ, π, τ, ξ, ψ and b, d, g
+        if (/^[Δδ]εν$/.test(g[0]) && /^(?:[αεηιοωυάέήίόύώκπτξψ]|μπ|ντ|γκ)/i.test(ws[k + 1] || "")) return w;
+        return w.replace(/[;,.]/g, "") === g[0] ? w.replace(g[0], g[1]) : w;
+      }).join(" "); if (l.indexOf(t) < 0) l.push(t); });
     });
     return l;
   }

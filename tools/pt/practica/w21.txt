@@ -16,7 +16,7 @@ X | Ele tem {abrido=aberto} a loja mais cedo. | *Abrir* → *aberto*.
 P | *Tenho dormido mal*. ¿Qué te dice? | Tenho dormido mal. | que viene durmiendo mal / que anoche durmió mal / que siempre durmió mal | Se viene repitiendo hasta hoy. Anoche sería *dormi mal*.
 P | *Tem chovido muito*. ¿Cuándo llueve? | Tem chovido muito. | en estos días, seguido / ayer, todo el día / ahora, en este momento | «Viene lloviendo mucho».
 T | Vengo comiendo mal. | Tenho comido mal. ~ Eu tenho comido mal. ~ Venho comendo mal. ~ Eu venho comendo mal. ~ Ando comendo mal. | *Tenho comido*: algo que se repite hasta hoy.
-T | Últimamente vengo trabajando mucho. | Ultimamente tenho trabalhado muito. ~ Ultimamente eu tenho trabalhado muito. ~ Tenho trabalhado muito ultimamente. ~ Ultimamente venho trabalhando muito. | *Ultimamente* y *tenho trabalhado* van juntos.
+T | Últimamente vengo trabajando mucho. | Ultimamente tenho trabalhado muito. ~ Ultimamente eu tenho trabalhado muito. ~ Tenho trabalhado muito ultimamente. ~ Ultimamente venho trabalhando muito. ~ Ultimamente, eu tenho trabalhado muito. ~ Ultimamente, tenho trabalhado muito. | *Ultimamente* y *tenho trabalhado* van juntos.
 Q | Decí que se viene repitiendo. | Ultimamente a gente (ir) à praia. → Ultimamente a gente ___ à praia. | tem ido ~ vem indo | *Tem ido*: varias veces, hasta hoy.
 # 3
 E | Hoje eu ___ às seis. | acordei / tenho acordado / tinha acordado | Pasó una vez, hoy: *acordei*.

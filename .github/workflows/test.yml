@@ -110,6 +110,8 @@ jobs:
         run: node tools/lib/smoke_teclado.js
       - name: Seguir con el mismo bloque al terminar una ronda (tools/lib/smoke_bloques.js)
         run: node tools/lib/smoke_bloques.js
+      - name: El Taller en cada idioma (tools/lib/smoke_taller.js)
+        run: node tools/lib/smoke_taller.js
       - name: El alemán en Chromium (tools/lib/smoke_aleman.js)
         run: node tools/lib/smoke_aleman.js
       - name: El griego en Chromium (tools/lib/smoke_griego.js)

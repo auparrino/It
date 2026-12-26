@@ -100,6 +100,12 @@ function dichos(code) {
     [c.s].concat(c.otras).forEach(function (o) { mal("calco", c.id, c.week, o, a, c.why, c.es); });
     dice("calco", c.id, c.week, c.why);
   });
+  /* el Taller: cada oración armada y cada vuelta de una frase que crece */
+  if (x.Taller) {
+    x.Taller.LUGAR.forEach(function (y) { bien("taller", y.id, y.week, x.Taller.item(y).answer, y.es); dice("taller", y.id, y.week, y.why); });
+    x.Taller.FUERZA.forEach(function (y) { dice("taller", y.id, y.week, y.why); });
+    x.Taller.CRECE.forEach(function (c) { x.Taller.sube(c.id).forEach(function (it) { it.accept.forEach(function (a) { bien("taller", it.id, c.week, a, it.es); }); dice("taller", it.id, c.week, it.note); }); });
+  }
   (x.OIDO_DATA || []).forEach(function (o) { bien("oido", o.id, o.week, o.a, o.ea); bien("oido", o.id, o.week, o.b, o.eb); dice("oido", o.id, o.week, o.why); });
   (x.CADENA_DATA || []).forEach(function (c) {
     var n = 0;
