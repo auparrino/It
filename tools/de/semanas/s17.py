@@ -141,8 +141,8 @@ WEEK = {
                 "q": [
                     q("«Me quedo en la cama.»", "Ich bleibe im Bett.", ["Ich bleibe im Bett.", "Ich bleibe mich im Bett.", "Ich bleibe mir im Bett."],
                       why="*bleiben* no lleva reflexivo, aunque digamos «me quedo»: *Ich bleibe im Bett*."),
-                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"],
-                      why="*sich ausruhen* va con el pronombre en acusativo, *dich*. Sin él queda trunco, y *dir* pediría otro objeto."),
+                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruht dich aus!", "Ruh dir aus!"],
+                      why="Le hablás a una sola persona: *ruh*, y el «te» es *dich*. *Ruht* es para varios, y *dir* pediría otro objeto."),
                 ],
             },
             {
@@ -222,7 +222,7 @@ WEEK = {
                     q("«¿Querés que te traiga agua?»", "Soll ich dir Wasser bringen?", ["Soll ich dir Wasser bringen?", "Muss ich dir Wasser bringen?", "Soll ich dich Wasser bringen?"],
                       why="El que ofrece pregunta *Soll ich…?* Y el agua es para vos: dativo, *dir*."),
                     q("«¡Sentate!» (a un amigo)", "Setz dich!", ["Setz dich!", "Setz dir!", "Setz!"],
-                      why="*sich setzen* lleva acusativo: *dich*. *Setz!* solo pregunta «¿a quién?»: es sentar a alguien."),
+                      why="*sich setzen* lleva acusativo: *dich*. *Setz!* solo te deja pensando a quién sentás, porque *setzen* sin *sich* es sentar a otro."),
                 ],
             },
             {
@@ -236,10 +236,10 @@ WEEK = {
                     ["*Gute Besserung!*", "¡Que se mejore! / ¡Que te mejores!"],
                 ],
                 "warn": "En *die Apotheke* venden remedios. El champú y el jabón están en *die Drogerie*.",
-                "more": [
-                    "*krankgeschrieben sein* = estar con licencia médica. Al trabajo le mandás *die Krankmeldung* (el certificado).",
-                    "Un turno urgente: *Ist es dringend?* – *Ja, sehr.*",
-                ],
+                "more": [("*krankgeschrieben sein* = estar con licencia médica. Al trabajo le mandás *die "
+     "Krankmeldung*, el aviso de que estás enfermo. El certificado del médico es *das "
+     "Attest*. "),
+    " Un turno urgente: *Ist es dringend?* – *Ja, sehr.*"],
                 "q": [
                     q("La receta del médico se lleva a…", "die Apotheke", ["die Apotheke", "die Drogerie", "die Praxis"],
                       why="Con receta, a la farmacia: *die Apotheke*. *die Drogerie* vende jabón y champú, y *die Praxis* es el consultorio."),
@@ -332,7 +332,7 @@ WEEK = {
         ch(1, "Elegí el reflexivo.", "Ich wasche ___.", "mich", ["mich", "mir", "sich"], "Sin otro objeto: *mich*."),
         ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Ich ___ mich erkältet.", "habe", ["habe", "bin", "werde"], "Los reflexivos van con *haben* en el Perfekt."),
         ch(1, "¿Cuál es correcta?", "(Me quedo en casa.)", "Ich bleibe zu Hause.", ["Ich bleibe zu Hause.", "Ich bleibe mich zu Hause.", "Ich bleibe mir zu Hause."], "*bleiben* no es reflexivo en alemán."),
-        ch(1, "¿Cuál es correcta?", "(Descansá.)", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"], "*sich ausruhen* sí es reflexivo: *Ruh dich aus!*"),
+        ch(1, "¿Cuál es correcta?", "(Descansá.)", "Ruh dich aus!", ["Ruh dich aus!", "Ruht dich aus!", "Ruh dir aus!"], "*sich ausruhen* sí es reflexivo: *Ruh dich aus!*"),
         cz(1, "Escribí el reflexivo.", "Wir fühlen ___ heute gut.", "uns", note="*wir* → *uns*."),
         cz(1, "Escribí el reflexivo.", "Du putzt ___ die Zähne.", "dir", note="Otro objeto (*die Zähne*): *dir*."),
         cz(1, "Escribí el reflexivo.", "Setzen Sie ___, bitte!", "sich", note="*Sie* (usted) → *sich*, en minúscula."),

@@ -86,7 +86,7 @@ WEEK = {
                 "warn": ("*Die* sirve para una sola cosa y para muchas, y ahí está la trampa. Una campera es *die "
     "neu**e** Jacke*. Varios zapatos son *die neu**en** Schuhe*."),
                 "tip": "Si no te acordás, poné *-en*: es la que más veces acierta.",
-                "more": ["*teuer* y *dunkel* pierden la *e* al declinarse: *die teuren Schuhe, der dunkle Mantel*."],
+                "more": ["*teuer* y *dunkel* pierden la *e* cuando llevan un final: *die teuren Schuhe, der dunkle Mantel*."],
                 "q": [
                     q("Completá: *mit dem schwarz___ Mantel*", "-en", ["-en", "-e", "-em"],
                       why="*dem* es dativo, y en dativo el adjetivo siempre termina en *-en*. La *-m* ya la lleva el artículo."),
@@ -111,7 +111,11 @@ WEEK = {
                 ],
                 "warn": "*dieses* (neutro) termina en *-es*, como *das*: *dieses Kleid*. «dieser Kleid» está mal.",
                 "tip": "Mirá la última letra del artículo: *der → dieser, die → diese, das → dieses, den → diesen, dem → diesem*.",
-                "more": ["*welcher* pregunta **cuál** dentro de un grupo concreto (*Welcher Pullover, der blaue oder der graue?*). *Was für ein…?* pregunta **qué tipo, qué clase**: *Was für eine Jacke suchst du? – Eine Regenjacke.* Ahí *ein* se declina según el verbo (*Was für einen Mantel suchen Sie?*): *für* no decide nada. En plural va sin *ein*: *Was für Schuhe?*"],
+                "more": [("*welcher* pregunta **cuál** dentro de un grupo concreto (*Welcher Pullover, der blaue "
+     "oder der graue?*). *Was für ein…?* pregunta **qué tipo, qué clase**: *Was für eine "
+     "Jacke suchst du? – Eine Regenjacke.* Ahí *ein* cambia según lo que la cosa hace en la "
+     "frase (*Was für einen Mantel suchen Sie?*): *für* no decide nada. En plural va sin "
+     "*ein*: *Was für Schuhe?*")],
                 "q": [
                     q("Completá: *___ Jacke nimmst du?*", "Welche", ["Welche", "Welcher", "Welches"],
                       why="*Jacke* es femenina: *welche*, como *die*. *welcher* es como *der*, y *welches*, como *das*."),
@@ -152,10 +156,9 @@ WEEK = {
                     ["die Schuhe", "los zapatos"],
                 ]},
                 "warn": "*die Hose* es singular: un pantalón = *eine Hose*. Y *der Rock* es la pollera; la música es *die Rockmusik*.",
-                "more": [
-                    "Colores: *schwarz, weiß, rot, blau, grün, gelb, grau, braun*. Con *dunkel-* y *hell-*: *dunkelblau* (azul oscuro), *hellgrün* (verde claro).",
-                    "*lila* y *rosa*, en el alemán estándar, no se declinan: *das rosa Kleid*.",
-                ],
+                "more": [("Colores: *schwarz, weiß, rot, blau, grün, gelb, grau, braun*. Con *dunkel-* y *hell-*: "
+     "*dunkelblau* (azul oscuro), *hellgrün* (verde claro). "),
+    " *lila* y *rosa*, en el alemán estándar, no cambian nunca: *das rosa Kleid*."],
                 "q": [
                     q("¿Cómo se dice «la pollera»?", "der Rock", ["der Rock", "die Rock", "das Rock"],
                       why="La pollera es masculina en alemán: *der Rock*. El género castellano acá engaña."),

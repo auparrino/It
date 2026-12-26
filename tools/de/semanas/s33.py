@@ -127,7 +127,9 @@ WEEK = {
             },
             {
                 "h": "Partizip II con verbos de sein: activo y terminado",
-                "r": "Con los verbos que hacen el pasado con *sein*, dice lo que la cosa ya hizo: *der **angekommene** Zug*, el tren que llegó; *die **gefallenen** Blätter*, las hojas que cayeron.",
+                "r": ("Con los verbos que hacen el pasado con *sein* y cuentan una llegada o un cambio, dice "
+    "lo que la cosa ya hizo: *der **angekommene** Zug*, el tren que llegó; *die "
+    "**gefallenen** Blätter*, las hojas que cayeron."),
                 "table": {"head": ["Infinitiv", "Perfekt", "Como adjetivo"], "rows": [
                     ["ankommen", "ist angekommen", "der angekommene Zug"],
                     ["einschlafen", "ist eingeschlafen", "das eingeschlafene Baby"],
@@ -159,7 +161,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["Vorsicht, *kochendes* Wasser!", "¡Cuidado, agua hirviendo!"],
-                    ["Zum Frühstück esse ich ein *gekochtes* Ei.", "En el desayuno como un huevo duro (cocido)."],
+                    ["Zum Frühstück esse ich ein *gekochtes* Ei.", "En el desayuno como un huevo hervido."],
                 ],
                 "warn": "Mirá también quién lo hace. El libro no lee, así que no es *das lesende Buch*: es *das **gelesene** Buch*.",
                 "q": [

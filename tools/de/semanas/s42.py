@@ -165,7 +165,8 @@ WEEK = {
                     ["Was halten Sie von …? (+ Dat.)", "pregunta", "Was halten Sie von diesem Vorschlag?"],
                 ]},
                 "warn": ("«Lo considero **como** un error» tienta a poner *als*. Cuando *halten* es «considerar», "
-    "va siempre con *für*, nunca con *als* ni con *dass*."),
+    "va con *für*: *ich halte das **für** einen Fehler*. No se dice *ich halte das als "
+    "Fehler*."),
                 "q": [
                     q("Completá: *Ich halte das ___ einen Fehler.*", "für", ["für", "von", "als"],
                       why="*halten* + acusativo + *für*: considerar. «Como» tienta a poner *als*, que va con otros verbos."),

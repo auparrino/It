@@ -77,7 +77,8 @@ WEEK = {
             {
                 "h": "Verbos regulares: -te",
                 "r": "Los verbos regulares también suman *-te*: *ich spiel**te***, *er lern**te***, *wir wohn**ten***.",
-                "p": ["Si el verbo ya termina en *t* o *d*, se mete una *e* para poder decirlo: *arbeit**e**te*. Con *öffnen* también: *öffn**e**te*."],
+                "p": [("Si al verbo le sacás el *-en* del final y queda una *t* o una *d*, se mete una *e* para "
+     "poder decirlo: *arbeit**e**te*. Con *öffnen* también: *öffn**e**te*.")],
                 "table": {"head": ["Persona", "spielen", "wohnen", "arbeiten"], "rows": [
                     ["ich", "spielte", "wohnte", "arbeitete"],
                     ["du", "spieltest", "wohntest", "arbeitetest"],

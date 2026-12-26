@@ -133,7 +133,7 @@
   function bien() { return S.r.filter(function (x, k) { return x === D[S.week].piezas[k][0]; }).length; }
   function fin(t) {
     var q = cuenta(), b = bien();
-    return cabeza(t) + '<div class="card"><div class="scorebig"><b>' + (q.pts + b) + " de " + total(S.week) + "</b><span>" + q.ok + " cambios encontrados · " + b + " formas bien oídas</span></div>" +
+    return cabeza(t) + '<div class="card"><div class="scorebig"><b>' + (q.pts + b) + " de " + total(S.week) + "</b><span>" + q.ok + " de " + q.n + " cambios" + (q.demas ? ", menos " + q.demas + " de más" : "") + " · " + b + " de " + D[S.week].piezas.length + " formas</span></div>" +
       "<h3>El texto</h3><p class=\"model\"" + lg() + ">" + esc(t.text) + '</p><button class="tab" id="esplay">🔊 Escucharlo otra vez, con el texto</button>' + glosas(t) + H.sigue(S.week) + "</div>";
   }
 

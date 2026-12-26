@@ -106,8 +106,9 @@ WEEK = {
                 "h": "weil y deshalb: la causa y la consecuencia",
                 "r": "Detrás de *weil* va la causa, con el verbo al final. Detrás de *deshalb*, lo que sale de ella, con el verbo enseguida: *er bleibt zu Hause, **weil** er krank **ist***; *er ist krank, **deshalb bleibt** er zu Hause*.",
                 "p": [("*Deswegen*, *darum* y *daher* son iguales que *deshalb*. *Da* es un *weil* más formal, "
-     "y va al principio, como nuestro «como»: ***da** er krank **ist**, bleibt er zu Hause*."),
-    ("*Zumal* agrega una razón de peso, «sobre todo porque», y manda el verbo al final: *ich "
+     "y suele ir al principio, como nuestro «como»: ***da** er krank **ist**, bleibt er zu "
+     "Hause*. "),
+    (" *Zumal* agrega una razón de peso, «sobre todo porque», y manda el verbo al final: *ich "
      "bleibe hier, **zumal** es **regnet***. Es más de leer que de decir.")],
                 "table": {"head": ["Causa (verbo al final)", "Consecuencia (verbo en 2.º lugar)"], "rows": [
                     ["Er bleibt zu Hause, weil er krank ist.", "Er ist krank, deshalb bleibt er zu Hause."],

@@ -187,7 +187,7 @@ WEEK = {
             {
              "h": "Quedar: bleiben, übrig bleiben, sich verabreden",
              "r": "«Quedar» son varios verbos. Seguir en un lugar, *bleiben*: *ich **bleibe** zu Hause*. Sobrar, *übrig bleiben*. Arreglar un encuentro, *sich verabreden*.",
-             "p": ["Si la ropa te queda linda, *sie **steht** dir*. Y si un lugar queda lejos, *es **liegt** weit*."],
+             "p": ["Si la ropa te queda linda, *sie **steht** dir*. Y si un lugar queda lejos, *es **liegt** weit weg*."],
              "table": {
               "head": [
                "Castellano",

@@ -40,7 +40,10 @@ WEEK = {
             {
                 "h": "entweder … oder: o … o",
                 "r": "«O… o…» es ***entweder** … **oder***: *ich studiere **entweder** Physik **oder** Chemie*. Es una de dos, no las dos.",
-                "p": ["*Oder* no mueve nada: detrás va el que lo hace y después el verbo, *…, **oder ich gehe** nach Berlin*. *Entweder*, si va primero, trae el verbo enseguida: ***entweder bleibe** ich hier*."],
+                "p": [("*Oder* no mueve nada: detrás va el que lo hace y después el verbo, *…, **oder ich "
+     "gehe** nach Berlin*. Detrás de *entweder*, si va primero, podés poner enseguida el "
+     "verbo, ***entweder bleibe** ich hier*, o primero el que lo hace, *entweder **ich "
+     "bleibe** hier*.")],
                 "table": {"head": ["Dónde va *entweder*", "Ejemplo"], "rows": [
                     ["casillero 1 (verbo después)", "Entweder studiere ich Medizin, oder ich mache eine Ausbildung."],
                     ["afuera (casillero 0)", "Entweder ich studiere Medizin, oder ich mache eine Ausbildung."],
@@ -165,10 +168,12 @@ WEEK = {
             },
             {
                 "h": "Estudiar en Alemania: elegir el camino",
-                "r": "Después de la primaria, *die Grundschule*, los chicos van a distintos secundarios. Con el del *Gymnasium* sacás el *Abitur*, que te abre la universidad. Otros hacen una *Ausbildung*: aprenden un oficio entre la escuela y una empresa.",
+                "r": ("Después de la primaria, *die Grundschule*, los chicos van a distintos secundarios. Si "
+    "terminás el *Gymnasium* sacás el *Abitur*, que te abre la universidad. Otros hacen una "
+    "*Ausbildung*: aprenden un oficio entre la escuela y una empresa."),
                 "table": {"head": ["Etapa", "Alemán", "Más o menos…"], "rows": [
                     ["6 a 10 años", "die Grundschule", "la primaria"],
-                    ["10 a 18 años", "das Gymnasium, die Realschule…", "la secundaria"],
+                    ["desde los 10 años", "das Gymnasium, die Realschule…", "la secundaria"],
                     ["al final del Gymnasium", "das Abitur", "el título secundario que habilita a la universidad"],
                     ["después", "das Studium / die Ausbildung", "la carrera / la formación profesional"],
                 ]},
@@ -259,9 +264,9 @@ WEEK = {
                "options": [
                 "Wir haben zwei Kaffee bestellt.",
                 "Wir haben zwei Kaffee gebeten.",
-                "Wir haben zwei Kaffee verlangt."
+                "Wir haben zwei Kaffee gefragt."
                ],
-               "why": "Al mozo: *bestellen*. *Verlangt* sería golpeando la mesa."
+               "why": "Al mozo: *bestellen*. *Gebeten* es para un favor, y *fragen*, para querer saber algo."
               }
              ]
             },

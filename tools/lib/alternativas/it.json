@@ -3095,7 +3095,8 @@
    "answer": "A quanto pare, il rapinatore avrebbe sparato due volte."
   },
   "t4it40-42-x04": {
-   "prompt": "Traducí al italiano, con la expresión latina que se usa para eso."
+   "prompt": "Traducí al italiano, con la expresión latina que se usa para eso.",
+   "note": "«Especial, hecho para eso» es *ad hoc*, que no cambia: *una commissione ad hoc*, *commissioni ad hoc*."
   },
   "m3-46-03": {
    "prompt": "Traducí al italiano. «Cena enorme» es una sola palabra."
@@ -3622,7 +3623,8 @@
     "si sarebbe dimesso",
     "si è dimesso",
     "si dimetterà"
-   ]
+   ],
+   "note": "*dimettersi* lleva *si*, así que va con *essere*. El «habría» de los diarios es el condizionale passato."
   },
   "mj-31-07": {
    "options": [
@@ -3839,7 +3841,8 @@
     "ha fatto",
     "si è fatto",
     "ha dato"
-   ]
+   ],
+   "note": "«Hacerse el que» o fingir es *fare finta di* + infinitivo, sin *si*. Existe *fingere*, pero su participio es *finto*, no ✗ *fingito*."
   },
   "mj-49-08": {
    "options": [
@@ -4169,6 +4172,996 @@
   },
   "s:r21-03c:c": {
    "stem": "L'ufficio ci ha appena avvisato che avrebbe inviato il codice fiscale al più presto: lo aspettiamo domani."
+  },
+  "d05-029": {
+   "note": "Los colores van después. *Blu* no cambia nunca."
+  },
+  "d08-011": {
+   "note": "*L’albero* es lo que se reemplaza, sin preposición, y es masculino: *lo*. Delante de vocal se acorta: *l’ho visto*."
+  },
+  "d08-013": {
+   "note": "Son varias y femeninas: *le*, como «las»."
+  },
+  "d08-018": {
+   "note": "*Il museo* es masculino y es uno solo: *lo*, como «lo». Va delante del verbo conjugado."
+  },
+  "d08-020": {
+   "note": "*La mamma* es femenino y es una sola: *la*, como en castellano."
+  },
+  "d09-001": {
+   "note": "Lleva *si* delante del verbo, igual que «se» en «se enoja»: *si arrabbia*."
+  },
+  "d09-003": {
+   "note": "*divertirsi* lleva pronombre, como «divertirse»: *ci divertiamo*. *Ci* es «nos»."
+  },
+  "d09-011": {
+   "note": "Es nuestro «se» de «no se sirve carne». El verbo va en singular porque *carne* es singular: *non si serve carne*."
+  },
+  "d09-016": {
+   "note": "Va el pronombre y después el verbo, como en «se divierten»: *si divertono*."
+  },
+  "d09-018": {
+   "note": "*fermarsi* es «pararse, detenerse»: *si ferma*. El italiano le pone *si*, igual que el castellano le pone «se»."
+  },
+  "d13-016": {
+   "note": "*qualsiasi* («cualquier») no cambia nunca y va con singular: *qualsiasi ragazza*."
+  },
+  "d13-044": {
+   "note": "*loro* no cambia nunca y lleva siempre artículo: *le loro*."
+  },
+  "d14-027": {
+   "note": "El chico es quien estudia: *che*, como «que». No cambia nunca."
+  },
+  "d14-029": {
+   "note": "La casa es lo que compré y no hay preposición delante: *che*, como «que»."
+  },
+  "d15-030": {
+   "note": "*-issimo* sirve para decir «muchísimo, poquísimo»: *pochissimo*. *piacere* en passato prossimo va con *essere*."
+  },
+  "d16-030": {
+   "note": "«A ustedes» los ves, los saludás: *vi*. «Vi vedo» es «los veo»."
+  },
+  "d17-001": {
+   "note": "Los verbos con *si* van siempre con *essere*. El participio cambia con *la famiglia*: *si è trasferita*."
+  },
+  "d17-002": {
+   "note": "*mettersi* lleva *si*, así que va con *essere*. *mettere → messo*: *si è messo*."
+  },
+  "d17-004": {
+   "note": "*prepararsi* lleva *si*, así que va con *essere*: *mi sono preparato* (o *preparata*)."
+  },
+  "d17-008": {
+   "note": "Primero *vi*, después *essere*, y el participio en plural: *vi siete alzati*."
+  },
+  "d17-010": {
+   "note": "*lamentarsi* lleva *si*, así que va con *essere*: *ti sei lamentato* (o *lamentata*). El castellano usa «haber» («te quejaste»)."
+  },
+  "d18-030": {
+   "note": "*informarsi* lleva *si*, así que va con *essere*: *ti sarai informato*."
+  },
+  "d18-060": {
+   "note": "*informarsi* lleva *si*, así que va con *essere*: *ti saresti informato*."
+  },
+  "d19-028": {
+   "note": "*alzarsi* lleva *si*, así que va con *essere*. El participio cambia con Fausta: *si fosse alzata*."
+  },
+  "d21-021": {
+   "note": "*restare* va con *essere*: *sarebbe restato* («se habría quedado»). En italiano *restare* no lleva *si*, aunque «quedarse» lleve «se»."
+  },
+  "d22-026": {
+   "note": "*perdersi* lleva *si*, así que va con *essere*. El participio cambia con *la nonna*: *si sia persa*."
+  },
+  "c1-cong-12": {
+   "note": "Después de *bisogna che* va congiuntivo. Si no decís quién tiene que hacerlo, va sin *che* y con infinitivo: *bisogna venire* («hay que venir»)."
+  },
+  "c1-conc-04": {
+   "note": "Regla de oro: si el primer verbo está en pasado (*speravo*), el que va después de *che* va en imperfetto o trapassato."
+  },
+  "c1-co-35-08": {
+   "note": "Se dice *invitare qualcuno a fare qualcosa*. Con *offrire* y *proporre* la persona lleva *a*, así que acá no entran."
+  },
+  "c1-co-40-07": {
+   "note": "Cuando le encargás un trabajo a otro, es *far tradurre*. *Lasciar tradurre* sería dejar que alguien traduzca."
+  },
+  "c1-co-51-07": {
+   "note": "Es una frase hecha de la lectura de la semana, para aprenderla entera: *accompagnare alla porta* es acompañar a la salida, echar con buenos modales."
+  },
+  "c1-ne-01": {
+   "note": "*Ne* quiere decir «de eso»: acá, de hermanos. Cuando decís una cantidad es obligatorio, aunque en castellano digamos solo «tengo dos»."
+  },
+  "c1-ne-03": {
+   "note": "Con *ne* y una cantidad, el participio SÍ cambia según lo contado: «ne ho comprate tre»."
+  },
+  "c1-part-02": {
+   "note": "Con *avere*, el participio cambia solo si delante va *lo, la, li, le* (o *ne*) diciendo qué cosa o a quién."
+  },
+  "c1-part-03": {
+   "note": "Con *avere*, si lo que viste va después del verbo, el participio no cambia: termina en *-o*."
+  },
+  "c1-part-04": {
+   "note": "Con *si* y una cosa detrás (*le mani*), lo más común es que cambie según quién lo hace (*lavata*). *Lavate*, según *le mani*, también está bien. Si las manos van delante como *le*: «se le è lavate»."
+  },
+  "c1-pass-05": {
+   "note": "Es el «uno» del castellano: *si* con el verbo en singular. El adjetivo, en cambio, va en plural: «si è stanchi»."
+  },
+  "c1-caus-02": {
+   "note": "Cuando hacés que alguien haga algo y decís también qué cosa, la persona pasa a «a él»: *gliel’ho fatto leggere*."
+  },
+  "c1-caus-04": {
+   "note": "Si el trabajo lo hizo otro para vos, va *farsi* + infinitivo. *Mi sono tagliato i capelli* también se dice al volver de la peluquería, pero puede entenderse que te lo cortaste vos."
+  },
+  "c1-nonfin-02": {
+   "note": "*Pur* + gerundio quiere decir «aunque»: *pur essendo stanco*. Es una forma culta de decir *benché* con congiuntivo."
+  },
+  "c1-tf-35-08": {
+   "note": "«Arrestaron», sin decir quién, pasa a la voz pasiva sin nombrar a nadie: *è stato arrestato*."
+  },
+  "c1-tf-36-03": {
+   "note": "Es nuestro «se» de «se trabaja bien». Detrás de *lavorare* no va ninguna cosa, así que el verbo va en singular: *si lavora*."
+  },
+  "c1-tf-36-05": {
+   "note": "Con el *si* de «uno», el verbo va en singular y el adjetivo en plural: *quando si è stanchi*."
+  },
+  "c1-tf-36-08": {
+   "note": "*alzarsi* ya lleva *si*. Cuando se suma el *si* de «uno», queda *ci si alza*. Nunca «si si alza»."
+  },
+  "c1-tf-40-01": {
+   "note": "Para «lo hice arreglar» va *fare* + infinitivo, sin nada en el medio. Quien hace el trabajo va con *da*."
+  },
+  "c1-tf-51-05": {
+   "note": "«Hicimos instalar», en passato prossimo, es *abbiamo fatto installare*."
+  },
+  "cx-a-16-01": {
+   "note": "Para «ayer fui» o «esta mañana comí», el italiano hablado usa el *passato prossimo* (*sono andato*, *ho mangiato*), aunque en rioplatense digamos «fui». El *passato remoto* (*andai*) queda para relatos y hechos lejanos. *svegliarsi* lleva *si*, así que va con *essere*: *mi sono svegliato/a*."
+  },
+  "cx-a-30-02": {
+   "note": "Después de «el más…», «el mejor» o «el único», el italiano cuidado pone congiuntivo: *la pizza più buona che abbia mai mangiato*. El «en mi vida» suele decirse *mai*."
+  },
+  "cx-a-40-02": {
+   "note": "*L’unico che* («el único que») pide congiuntivo cuando se habla con cuidado, igual que «el más…»: *che sia aperto*."
+  },
+  "cx-a-48-01": {
+   "note": "Después de «el más…», «el mejor» o «el único», el italiano cuidado pone congiuntivo: *il libro più difficile che abbia letto*. *Abbia letto* es congiuntivo passato: algo pasado mirado desde hoy."
+  },
+  "cx-a-48-02": {
+   "note": "Después de «el más…», «el mejor» o «el único», el italiano cuidado pone congiuntivo. Como la frase está en pasado (*era*), va congiuntivo imperfetto: *potesse*."
+  },
+  "cx-a-21-10": {
+   "note": "Se dice *pensare a qualcosa*, y ese «a eso» es *ci*: *ci penso*. Con *lo* no va, porque entre *pensare* y la cosa hay una *a*."
+  },
+  "cx-a-21-11": {
+   "note": "Se dice *trovare qualcosa interessante*, sin preposición entre el verbo y la cosa: *lo*. En cambio, *pensare a* da *ci penso*."
+  },
+  "cx-a-18-03": {
+   "note": "A quien invitás o ves va sin *a*: *ho visto Marco*. En la pregunta, igual: *chi hai invitato?*, no «a chi»."
+  },
+  "cx-a-18-04": {
+   "note": "A quien ves va sin *a*: *ho visto Marco*. Y hacen falta las dos negaciones: *non ho visto nessuno*."
+  },
+  "cx-a-18-05": {
+   "note": "A quien esperás va sin *a*: *aspetto mia sorella*."
+  },
+  "cx-a-27-01": {
+   "note": "A quien saludás va sin *a*: *ho salutato i suoi genitori*."
+  },
+  "cx-a-27-02": {
+   "note": "A quien conocés va sin *a*: *conosci Marco?*"
+  },
+  "cx-a-34-01": {
+   "note": "La chica es a quien conocí, así que va *che*, no «a cui»: a quien conocés va sin *a*. *Medico* se usa también para mujeres."
+  },
+  "cx-a-42-10": {
+   "note": "A quien le agradecés va sin *a* en italiano: *ho ringraziato tutti*, como *ho salutato tutti*."
+  },
+  "cx-a-48-05": {
+   "note": "*Tuo fratello* va adelante, sin *a*, y se repite con *lo*: *tuo fratello l’ho visto*. Un pariente solo va sin artículo: *tuo fratello*."
+  },
+  "cx-b-21-05": {
+   "note": "Se dice *vedere qualcosa*, sin preposición: se reemplaza con *lo / la* (*l’ho visto*), como en castellano. No va *ne* porque no hay cantidad ni «de», ni *ci* porque no hay lugar ni «a»."
+  },
+  "cx-b-40-03": {
+   "note": "*ricordarsi di* algo da *me ne*: *mi* más *ne* («de eso»). Como lleva *si*, va con *essere* y el participio cambia según quién: *me ne sono ricordato* (*ricordata* si sos mujer)."
+  },
+  "cx-b-38-03": {
+   "note": "*prendersela* (ofenderse) lleva *si*, así que va con *essere* (*se l’è presa*) y el participio termina en *-a*. Y *l’ho invitata* termina en *-a* porque es a ella."
+  },
+  "cx-b-45-01": {
+   "note": "*cavarsela* (arreglárselas) lleva *si*, así que va con *essere*. El participio termina en *-a* por el *la* fijo: *me la sono cavata*. ✗ «Me l’ho cavata» mete *avere* donde va *essere*."
+  },
+  "cx-b-45-03": {
+   "note": "«Animarse a» es *sentirsela di*. Va con *essere* y el participio termina en *-a* (*me la sono sentita*). «Decírselo» a él o a ella es *dirglielo*, todo pegado."
+  },
+  "cx-b-45-04": {
+   "note": "*prendersela* lleva *si*, así que va con *essere*: *se l’è presa*. ✗ «se l’ha presa» mete *avere* donde va *essere*."
+  },
+  "cx-c-12-03": {
+   "note": "«Sentate» (para *tu*) es *siediti*, con el *ti* pegado al final. *Pure* detrás lo vuelve invitación: «sentate nomás, no hay problema»."
+  },
+  "cx-c-16-02": {
+   "note": "Con *alzarsi*, si *mi* va delante, el auxiliar es *essere*: *mi sono dovuto alzare*. Si *mi* va pegado al final, es *avere*: *ho dovuto alzarmi*."
+  },
+  "cx-c-26-02": {
+   "note": "El olvido fue antes de darte cuenta: trapassato, *avevo dimenticato*. *dimenticare* qualcosa va con *avere*. *accorgersi* lleva *si* y va con *essere*."
+  },
+  "cx-c-22-02": {
+   "note": "*volerci* cambia según lo que hace falta: *due uova* son dos, así que *ci vogliono*. Ojo: el plural de *uovo* es *le uova*, femenino."
+  },
+  "ex-cl-14": {
+   "note": "El primer verbo está en pasado (*si aspettava*), así que el que va después de *che* va en congiuntivo imperfetto: *restasse*."
+  },
+  "ex-cl-26": {
+   "note": "*Ne* reemplaza *dei costi* («de eso»). Delante de *ne*, el *si* cambia a *se*: *se ne parla*."
+  },
+  "ex-cl-38": {
+   "note": "«Aunque» con congiuntivo (*tremassero*) se dice *benché*, *sebbene*, *nonostante*, *malgrado* o *quantunque*."
+  },
+  "ex-cl-44": {
+   "note": "El passato remoto de *dirigere* es irregular: *diressi, dirigesti, diresse*. Como es *dirigersi*, lleva *si*: *si diresse*."
+  },
+  "ex-cl-48": {
+   "note": "Después de «la más…», lo que sigue va en congiuntivo: *la più coraggiosa che io abbia conosciuto*."
+  },
+  "ex-cl-73": {
+   "note": "Es nuestro «se» de «no se vuelve atrás»: *non si torna indietro*."
+  },
+  "ex-fp-17": {
+   "note": "Con *-ità* sale *velocità*. En plural no cambia: *le velocità*."
+  },
+  "ex-tr-05": {
+   "note": "Cuando el que habla es «la gente», en general, se puede decir con *si* y el verbo en singular: *si dice*."
+  },
+  "ex-tr-06": {
+   "note": "Para «hago arreglar» va *fare* + infinitivo. Quien hace el trabajo va con *da*: *dal meccanico*."
+  },
+  "ex-tr-07": {
+   "note": "«Cuando llegó» se puede decir con un sustantivo: *all’arrivo di Luca*. También vale *dopo l’arrivo di Luca*."
+  },
+  "ex-tr-19": {
+   "note": "«Me hago cortar» es *mi faccio tagliare*. Quien hace el trabajo va con *da*."
+  },
+  "ex-tr-28": {
+   "note": "«La película más linda» se arma así: artículo, sustantivo, *più* y adjetivo (*il film più bello*)."
+  },
+  "gr0-13-06": {
+   "note": "El libro es lo que empezás, así que va *avere* y el participio no cambia. Con *cominciare* y *finire*: si hay una cosa que empezás o terminás, *avere*. Si algo empieza o termina solo, *essere*. Con *correre*: la actividad de correr va con *avere*, correr hasta un lugar va con *essere*."
+  },
+  "gr0-39-02": {
+   "note": "Para suponer algo que ya pasó va el futuro anteriore. *addormentarsi* lleva *si*, así que va con *essere*."
+  },
+  "gr0-20-02": {
+   "note": "A quien le agradecés va sin *a*: *La ringrazio* (de usted), sea hombre o mujer. *Le* es para «a usted», como en *Le telefono*. *Ti* es de *tu*. Con *Lei* el verbo va en tercera persona. En *Lei è stanco* o *stanca*, el adjetivo va según quién es."
+  },
+  "gr0-48-02": {
+   "note": "Se dice *ringraziare qualcuno*, sin *a*: *La ringrazio*. *Le* es para los verbos que piden «a» (*Le scrivo*, *Le telefono*)."
+  },
+  "gr1-33-01": {
+   "note": "Después de «el más…», *l’unico*, *il primo* o *l’ultimo* con *che*, el italiano cuidado pone congiuntivo. El castellano no («el único que me ayudó»). Hablando se oye sin congiuntivo, pero escrito va. Acá es algo pasado visto desde hoy: *che io abbia provato*."
+  },
+  "gr1-42-01": {
+   "note": "Después de «el más…», *l’unico*, *il primo* o *l’ultimo* con *che*, el italiano cuidado pone congiuntivo. El castellano no («el único que me ayudó»). Como la frase está en pasado, va el trapassato: *che avessimo mai fatto*."
+  },
+  "gr1-16-01": {
+   "note": "Es nuestro «se» de «se venden casas»: con *si*, el verbo va en plural si la cosa es plural (*si vendono biciclette*). «Si vende biciclette» aparece en carteles, pero está mal."
+  },
+  "gr1-16-02": {
+   "note": "No se nombra ninguna cosa, así que el verbo va en singular: *si mangia*. Es nuestro «se» de «se come bien»."
+  },
+  "gr1-16-03": {
+   "note": "Es nuestro «se» de «se dice». *Come si dice?* es la pregunta más útil del curso."
+  },
+  "gr1-17-01": {
+   "note": "Las bicicletas son varias: *si vendono*, como «se venden». En los carteles el *si* se pega atrás: *vendesi* para una cosa, *vendonsi* para varias."
+  },
+  "gr1-18-01": {
+   "note": "*Biglietti* es plural, así que el verbo también: *si vendono biglietti*, como «se venden entradas»."
+  },
+  "gr1-18-02": {
+   "note": "*Il bagno* es uno solo, así que el verbo va en singular: *si fa*. Es nuestro «se» de «se venden casas»."
+  },
+  "gr1-18-03": {
+   "note": "*Le montagne* es plural: *si vedono*, como «se ven». Con *si* no va nunca *vediamo*."
+  },
+  "gr1-41-01": {
+   "note": "Los mozos son varios: *si cercano*, como «se buscan». En un cartel el *si* se pega atrás: *cercasi* para uno, *cercansi* para varios."
+  },
+  "gr1-43-01": {
+   "note": "Con el *si* de «uno», el adjetivo va en plural aunque el verbo esté en singular: *si è stanchi*. El castellano dice «uno está cansado», en singular."
+  },
+  "gr1-45-01": {
+   "note": "*abituarsi* ya lleva *si*, y dos *si* no se juntan. Queda *ci si abitua* (uno se acostumbra)."
+  },
+  "gr1-47-03": {
+   "note": "Los libros son varios: *si sono venduti*. En passato prossimo va *essere* y el participio en plural, por *libri*."
+  },
+  "gr2-9-pa-05": {
+   "note": "«Unos» es *dei* (o *alcuni*): *i ragazzi* → *dei ragazzi*. ✗ «uni ragazzi» no existe, porque *un* no tiene plural."
+  },
+  "gr2-9-pa-06": {
+   "note": "Lo más natural es *vuoi dell’acqua?* o *un po’ d’acqua?*, que quieren decir «¿un poco de agua?». *Vuoi l’acqua?* sería «¿querés EL agua?», una que ya se nombró."
+  },
+  "gr2-12-pa-02": {
+   "note": "Cuando la frase dice «no», el *del / della / dei* se cae: *ho del pane*, pero *non ho pane*. Con plurales, igual: *non ho amici*."
+  },
+  "gr2-14-pa-03": {
+   "note": "Después de *di* no va además *del*: *ho bisogno di latte*, nunca «di del». *Ho bisogno del latte* también está bien si es ESA leche, la que ya está en la heladera."
+  },
+  "gr2-17-re-02": {
+   "note": "El libro es lo que leo y no hay preposición delante: *che*. Detrás de una preposición va *cui*, que no cambia y va sin artículo (*in cui*, *con cui*, *di cui*)."
+  },
+  "gr2-17-re-05": {
+   "note": "«Con la que» es *con cui*, sin artículo. ✗ «con la che», ✗ «con che». Sin preposición va *che*, y detrás de una preposición va *cui*."
+  },
+  "gr2-17-re-07": {
+   "note": "Detrás de *con* nunca va *che*: *con cui*. Sin preposición va *che*, y detrás de una preposición va *cui*."
+  },
+  "gr2-20-re-01": {
+   "note": "«En la que» es *in cui* (o *dove*), sin artículo. ✗ «nella che». Sin preposición va *che*, y detrás de una preposición va *cui*."
+  },
+  "gr3-21-01": {
+   "note": "El café ya se nombró y es lo que se toma: se repite con *lo*. Es como el rioplatense «el café lo tomo amargo»."
+  },
+  "gr3-22-01": {
+   "note": "A quien conocés va sin *a*, también cuando va adelante: *Marco lo conosco*. No copies la *a* de «a Marco lo conozco»."
+  },
+  "gr3-48-01": {
+   "note": "Es el «lo que quiero es…» del castellano: *quello che* (o *ciò che*) + verbo + *è* + lo que querés destacar. Lo destacado (*riposare*) queda al final."
+  },
+  "gr3-48-02": {
+   "note": "Es el «lo que… es» del castellano: *quello che* + verbo + *è* + lo que querés destacar. *Mi* queda dentro de la primera parte: *quello che mi preoccupa è…*"
+  },
+  "gr3-51-02": {
+   "note": "Es el «lo que… es» del castellano. Con *avere bisogno di*, el *di* pasa adelante: *quello di cui ho bisogno*. Más simple: *quello che mi serve*."
+  },
+  "gr4-22-re-01": {
+   "note": "En «decidí irme» el castellano no pone nada, pero el italiano pone *di*. Van con *a*: *cominciare, continuare, riuscire, provare, imparare, aiutare*. Van con *di*: *finire, smettere, cercare, decidere, ricordarsi, dimenticarsi, sperare*. Van sin nada: «querer, poder, deber», *preferire* y *piacere*."
+  },
+  "gr4-22-re-05": {
+   "note": "*preferire* va sin preposición, como *voglio, posso* y *devo*. Con *a* van, por ejemplo, *cominciare* y *riuscire*. Con *di*, *finire* y *decidere*."
+  },
+  "gr4-22-re-09": {
+   "note": "*riuscire* (lograr) pide *a*: *non sono riuscito a finire*. Igual que *cominciare, continuare, provare, imparare* y *aiutare*."
+  },
+  "gr4-24-re-01": {
+   "note": "*provare* (intentar) pide *a*. *cercare*, que también es intentar, pide *di*: *ho cercato di chiamarti*."
+  },
+  "gr4-24-re-04": {
+   "note": "Son dos verbos con dos reglas: *volere* va sin nada, y *imparare* pide *a*."
+  },
+  "gr4-25-re-03": {
+   "note": "*promettere* (prometer) pide *di*: *ti prometto di tornare*."
+  },
+  "gr4-26-re-02": {
+   "note": "*riuscire* (lograr) pide *a*: *non riesco a capire*."
+  },
+  "g2-gd-25": {
+   "note": "Los tres de arriba van con *essere*, pero este va con *avere*, porque comés algo: *ho mangiato*. Con *essere* van ir y venir, cambiar de estado, los verbos con *si* y unos pocos más. El resto va con *avere*."
+  },
+  "g2-gd-27": {
+   "note": "Con *avere* el participio NO cambia según quién lo hace: *Maria ha mangiato*, *le ragazze hanno mangiato*. Cambia con *essere*, o si delante va *la, lo, li, le*: *l’ha mangiata*."
+  },
+  "g2-gd-40": {
+   "note": "A quien conocés va sin *a*: *conosco Anna*. «Conosco a Anna» es un error muy típico nuestro. Si en castellano decís «a» + persona y no es «a alguien le…», en italiano sacala."
+  },
+  "g2-gd-47": {
+   "note": "«Hay» no cambia en castellano, pero en italiano sí: *c’è un libro*, *ci sono tre libri*. Es *essere* con *ci* delante."
+  },
+  "g2-sc-02": {
+   "note": "Si hay una cosa que recibe la acción (*ho mangiato una pizza*), va *avere*. Con ir y venir, cambiar de estado y los verbos con *si*, va *essere* (*sono andato*, *è nata*). Ojo: *camminare* y *viaggiare* van con *avere*, y *restare* y *piacere* con *essere*. Con *essere* el participio cambia según quién lo hace."
+  },
+  "g2-sc-02-a": {
+   "note": "Hay una cosa que se ve (*un film*): va *avere*."
+  },
+  "g2-sc-09": {
+   "note": "Los verbos con *si* van todos con *essere* y el participio cambia según quién: *mi sono svegliato*, *Maria si è alzata*, *le ragazze si sono lavate*. El mismo verbo sin *si* va con *avere*: *ho lavato la macchina*."
+  },
+  "g2-sc-09-a": {
+   "note": "Lleva *si*, así que va con *essere*: *si è svegliata*."
+  },
+  "g2-sc-19-b": {
+   "note": "Los amigos son a quienes invité y no hay preposición delante: *che*."
+  },
+  "g2-sc-23": {
+   "note": "*Fare* + infinitivo es hacer que otro haga algo: *ho fatto riparare la macchina* es «la hice arreglar». Los pronombres van delante de *fare* (*mi hai fatto ridere*, *ci ha fatto aspettare*). Si decís la cosa y la persona, la persona va con *a*: *fa mangiare la verdura ai bambini*."
+  },
+  "g2-sc-23-a": {
+   "note": "*Mi ha fatto piangere* es «me hizo llorar»."
+  },
+  "g2-sc-24": {
+   "note": "El gerundio solo dice en corto cómo, por qué, cuándo o «aunque». *Sbagliando* es «equivocándose», *essendo stanco* «como estaba cansado», *camminando* «mientras caminaba», *pur avendo studiato* «aunque estudió». Quien hace la acción tiene que ser el mismo del otro verbo."
+  },
+  "g2-sc-25-b": {
+   "note": "Hablás de una cantidad de amigos («de esos»): *ne*."
+  },
+  "g2-ct-49": {
+   "note": "Con el *si* de «uno», el adjetivo va en plural: *si vive tranquilli*, no «tranquilo». Es la trampa clásica."
+  },
+  "g2-cb-10": {
+   "note": "Después de *benché* va congiuntivo: *benché piova*. Es la forma culta de «aunque». *Anche se piove* es la de todos los días."
+  },
+  "g2-cb-38": {
+   "note": "Con verbos que van con *essere*, el participio de esta frase corta cambia con lo que viene al lado: *partito il treno*, *partita la nave*."
+  },
+  "g2-va-20": {
+   "note": "«Muy» es *molto*, que delante de un adjetivo no cambia: *molto buona*. *Muy* no existe en italiano."
+  },
+  "g2-va-29": {
+   "note": "Se dice *vedere qualcuno*, sin *a*: *lo* (*l’*). *Gli* es «a él», como en *gli ho scritto*."
+  },
+  "g2-va-31": {
+   "note": "«Irse» es *andarsene*: *me ne vado, te ne vai, se ne va*. Sin el *me* no funciona."
+  },
+  "g2-va-41": {
+   "note": "«La más grande de Italia» va con *di*: *la più grande d’Italia*, *il migliore della classe*."
+  },
+  "g2-va-62": {
+   "note": "Con el *si* de «uno», el adjetivo va en plural: *si vive tranquilli*, *si è contenti*."
+  },
+  "g2-va-65": {
+   "note": "Los verbos con *si* van siempre con *essere*: *mi sono svegliato*."
+  },
+  "l2-c-19": {
+   "note": "Tomar el colectivo es *prendere l’autobus*. *Autobus* es masculino y en plural no cambia: *gli autobus*."
+  },
+  "l2-c-32": {
+   "note": "Ducharse es *fare la doccia*, y bañarse, *fare il bagno*. *Docciarsi* casi no se usa, y *bagnarsi* es mojarse."
+  },
+  "l2-c-48": {
+   "note": "Hacerse el gracioso es *fare lo spiritoso*, sin *si*. Igual: *fare il furbo* (hacerse el vivo), *fare lo stupido*, *fare il finto tonto*."
+  },
+  "l2-c-88": {
+   "note": "Ponerse de acuerdo es *mettersi d’accordo*, con *si*. No es lo mismo que *andare d’accordo* (llevarse bien) ni que *essere d’accordo* (estar de acuerdo)."
+  },
+  "l2-c-97": {
+   "note": "Para lo que tarda una persona va *metterci*: *ci metto venti minuti*. *Volerci* es «hacen falta» y no dice quién: *ci vogliono venti minuti*."
+  },
+  "mj-12-02": {
+   "note": "El *mi* ya dice de quién son las manos: va el artículo, *le mani*, sin «mis»."
+  },
+  "mj-12-04": {
+   "note": "Con partes del cuerpo va *si* y artículo: *le mani*, *la faccia* (o *il viso*)."
+  },
+  "mj-12-08": {
+   "note": "«Tomá» es *prendi*. «Descansá» es *riposati*, con el *ti* pegado al final."
+  },
+  "mj-31-13": {
+   "note": "Los verbos con *si* van con *essere*: *ti saresti informato/a*."
+  },
+  "mj-36-03": {
+   "note": "Es *se n’è* y el participio: *se n’è parlato*. El participio no cambia."
+  },
+  "mj-36-06": {
+   "note": "Después de *ci si è*, el participio va en plural: *divertiti*."
+  },
+  "mj-36-07": {
+   "note": "No se nombra ninguna cosa: es el «se» de «se comió bien». Va *essere* y el participio en *-o*: *si è mangiato*."
+  },
+  "mj-36-10": {
+   "note": "*annoiarsi* ya lleva *si*. Para decir «uno se aburre» queda *ci si annoia*."
+  },
+  "mj-40-05": {
+   "note": "Detrás de *lavorare* no va ninguna cosa, así que quien trabaja va sin *a*. La *a* aparece solo si además hay una cosa (*far leggere il libro a Marco*)."
+  },
+  "mj-42-05": {
+   "note": "Es *abituarsi a* + infinitivo. Delante de *a* se escribe *ad*. Como lleva *si*, va con *essere*."
+  },
+  "mj-42-07": {
+   "note": "Con *pregare* la persona va sin *a*: *La prego di*. Con *chiedere* va como «a usted»: *Le chiedo di*."
+  },
+  "mj-47-03": {
+   "note": "*Uovo* en plural es femenino: *le uova*. Por eso es *delle uova*."
+  },
+  "mj-51-01": {
+   "note": "En «la hice pintar», *la* va delante de *avere* y el participio termina en *-a*: *l’ho fatta ridipingere*."
+  },
+  "mj-51-12": {
+   "note": "«Los hice firmar» es *li ho fatti firmare*, con el participio en plural. También vale *glieli ho fatti firmare*."
+  },
+  "m3-29-04": {
+   "note": "*dimenticarsi di* lleva *si* y va con *essere*: *si sia dimenticato della riunione*. Sin *si*, va con *avere*: *abbia dimenticato la riunione*."
+  },
+  "m3-29-05": {
+   "note": "Después de «el más…» el italiano cuidado usa congiuntivo: *il più bello che io abbia visto*. Hablando también se oye *che ho visto*."
+  },
+  "m3-29-08": {
+   "note": "También en el congiuntivo passato, los verbos con *si* van con *essere*: *vi siete divertiti → vi siate divertiti*. *Vi* queda delante."
+  },
+  "m3-37-05": {
+   "note": "El passato remoto de *sapere* es irregular: *seppi, seppe, seppero*. A quien llamás con *chiamare* va sin *a* (*chiamò sua madre*). Con *telefonare* va con *a*."
+  },
+  "m3-48-02": {
+   "note": "Para destacar quién fue: *è stata* + la persona + *a* + infinitivo (o *che ha proposto*). *Essere* cambia según la persona: *è stata la direttrice*."
+  },
+  "m3-48-09": {
+   "note": "A quien conocés va sin *a*, aunque vaya adelante: *Giulia la conosco*. No copies «a Giulia la conozco». La *a* va con *le*: *a Giulia le ho scritto*."
+  },
+  "m3-48-10": {
+   "note": "En *è per questo motivo che…* va *che* solo, sin repetir *per*. *Per cui* copia el «por lo que» del castellano."
+  },
+  "m3-49-01": {
+   "note": "Es una fórmula formal y sin persona: *va rilevato che* (cabe señalar que). También *occorre notare che* o *va sottolineato che*."
+  },
+  "m3-49-04": {
+   "note": "*Qualora* (en caso de que) pide congiuntivo. «Le rogamos que» es *La preghiamo di* + infinitivo: la persona va sin *a*."
+  },
+  "m3-50-10": {
+   "note": "*Licenziare* es despedir. «Me recibí» es *mi sono laureato*, con *essere* porque lleva *si*."
+  },
+  "mj-25-04": {
+   "note": "Con *anche se* va el indicativo, el verbo de siempre. *Benché*, *sebbene*, *nonostante* y *malgrado* con un verbo piden congiuntivo."
+  },
+  "mj-25-13": {
+   "note": "Después de «el más…», lo que sigue a *che* va en congiuntivo."
+  },
+  "mj-45-07": {
+   "note": "*Volerci* es «hacer falta» y no dice quién. Para «yo tardo» va *metterci*: *ci metto*."
+  },
+  "mj-45-08": {
+   "note": "Delante de *ne*, *si* cambia a *se*: *se ne infischia*, como *me ne vado*."
+  },
+  "lx-12-01": {
+   "note": "*Riposarsi* («descansar») en italiano lleva *mi, ti, si*."
+  },
+  "rf-4-14": {
+   "note": "*Blu, rosa, viola* y *beige* no cambian en plural."
+  },
+  "rf-4-15": {
+   "note": "*Rosa* como color no cambia: *le rose rosa*. *Rosse* es «rojas»."
+  },
+  "rf-16-11": {
+   "note": "«Muy bien» en una palabra: *bene → benissimo*, y *male → malissimo*."
+  },
+  "rf-16-16": {
+   "note": "Acá *vicino* dice dónde vive («cerca»), así que no cambia aunque hable de una mujer."
+  },
+  "rf-22-03": {
+   "note": "«El más largo» es *il più* + adjetivo, y «de» es *di*."
+  },
+  "rf-22-06": {
+   "note": "«El mejor», de *buono*, es *il migliore*. *Meglio* va con verbos («mejor» de «canta mejor»)."
+  },
+  "rf-22-07": {
+   "note": "«Malísimo» y «buenísimo» tienen forma propia: *cattivo → pessimo*, *buono → ottimo*."
+  },
+  "rf-22-17": {
+   "note": "En «la más romántica del mundo», el «del» es *di* con artículo: *del*."
+  },
+  "rf-22-18": {
+   "note": "«La más alta de» es artículo + *più* + adjetivo + *di*: *la montagna più alta d’Europa*."
+  },
+  "rf-22-19": {
+   "note": "*Massimo* y *minimo* son «el mayor» y «el menor» en medidas, como la temperatura."
+  },
+  "rf-22-20": {
+   "note": "*Non ne ho la minima idea* es una frase hecha, como «ni la más mínima idea»."
+  },
+  "rf-22-25": {
+   "note": "«Riquísimo» es *buonissimo* u *ottimo*. «Estar rico» se dice *essere buono*."
+  },
+  "rf-35-04": {
+   "note": "No se nombra ninguna cosa: con *si* el verbo va siempre en singular."
+  },
+  "rf-35-05": {
+   "note": "Con el *si* de «uno» y *essere*, el adjetivo va en plural: *si è felici*."
+  },
+  "rf-35-12": {
+   "note": "Con un verbo que ya lleva *si*: *ci si è* y el participio en plural."
+  },
+  "rf-35-13": {
+   "note": "Cuando «uno» se junta con un verbo que ya lleva *si*, no se dice «si si», sino *ci si alza*."
+  },
+  "rf-35-15": {
+   "note": "*Lavorare* va con *avere*, pero con el *si* de «uno» va *essere*: *si è lavorato*."
+  },
+  "rf-35-25": {
+   "note": "«Uno» es *si*. Como *innamorarsi* ya lleva *si*, queda *ci si*. El adjetivo va en plural (*giovani*)."
+  },
+  "rf-38-01": {
+   "note": "La novela es lo que estoy leyendo y no hay preposición delante: *che*. *Il quale* en ese lugar casi no se usa."
+  },
+  "rf-48-22": {
+   "note": "El vino va adelante y se repite con *lo*, que delante de *ha* es *l’*: *il vino l’ha portato Luca*."
+  },
+  "rf2-16-01": {
+   "note": "Los verbos con *si* van siempre con *essere*, y el participio cambia según quién lo hace."
+  },
+  "rf2-16-04": {
+   "note": "Va con *essere* aunque detrás haya una cosa (*le mani*). Lo normal es que el participio cambie según quién lo hace."
+  },
+  "rf2-16-09": {
+   "note": "*fermarsi* es «detenerse». Lleva *si*, así que va con *essere*."
+  },
+  "rf2-47-05": {
+   "note": "Se dice *un chilo e mezzo*. Después de *e*, *mezzo* puede cambiar (*due ore e mezza*, lo más común) o quedar igual (*due ore e mezzo*). Delante de la palabra cambia siempre: *mezza bottiglia*."
+  },
+  "t4it1-11-d01": {
+   "note": "*Ho* va con h. *Mangiato* va con *avere* y no cambia, porque lo que se come viene después."
+  },
+  "t4it1-10-d01": {
+   "note": "Dos cosas que el castellano empuja a hacer mal: Laura va sin *a*, y «la veo» es *la vedo*."
+  },
+  "t4it1-13-t09": {
+   "note": "Hay una cosa que se come (*una pizza*), así que va *avere*: *ha mangiato*."
+  },
+  "t4it1-13-t15": {
+   "note": "A quien esperás va sin *a*: *aspetto Giulia*."
+  },
+  "t4it1-13-t23": {
+   "note": "«Me levanto» es *mi alzo*, de *alzarsi*. Sin *mi*, *alzo* es «levanto (algo)»."
+  },
+  "t4it14-16-tp03": {
+   "note": "*addormentarsi* lleva *si*, así que también en el trapassato va con *essere*. El participio cambia con Anna: *si era addormentata*."
+  },
+  "t4it14-16-tp10": {
+   "note": "*lavarsi* lleva *si*, así que también en el trapassato va con *essere*. El participio cambia con *i bambini*: *si erano lavati*."
+  },
+  "t4it14-16-d01": {
+   "note": "Lleva *ci*, así que va con *essere* y el participio en plural: *divertiti* (*divertite* si son todas mujeres)."
+  },
+  "t4it14-16-si01": {
+   "note": "Es nuestro «se» de «se cena»: *si* y el verbo en tercera persona, *si cena*. *Ci* es otra cosa («allá», «nos»)."
+  },
+  "t4it14-16-si02": {
+   "note": "Es nuestro «se» de «se come bien»: *si mangia*. Sin *si*, el que come sería el restaurante."
+  },
+  "t4it14-16-si04": {
+   "note": "*Come si dice…?* es la frase que ya usás, y ese *si* es nuestro «se» de «se dice»."
+  },
+  "t4it14-16-rb01": {
+   "note": "*Sentire* la alarma va con *avere*. *Svegliarsi* y *accorgersi* llevan *si* y van con *essere*: *si è svegliato*, *si è accorto*. La lluvia ya estaba de fondo: *pioveva*."
+  },
+  "t4it14-16-rb02": {
+   "note": "Los tres verbos llevan *si*: van con *essere* y el participio cambia según quién. *I colleghi* → *messi*. *Giorgio* → *arrabbiato*, *divertito*."
+  },
+  "t4it14-23-l03": {
+   "note": "*Migliore* es «el mejor» y *peggiore*, «el peor». El «de la clase» va con *di*: *della classe*."
+  },
+  "t4it27-29-rb01": {
+   "note": "Opinan hoy sobre algo de ayer: congiuntivo passato. *dimenticarsene* lleva *si*, así que va con *essere*: *se ne sia dimenticato*."
+  },
+  "t4it27-34-r04": {
+   "note": "Después de «el más…», lo que sigue va en congiuntivo: *il più bello che io abbia mai letto*."
+  },
+  "t4it27-34-d01": {
+   "note": "Después de «el más…» va congiuntivo passato: *che abbia mai visto*."
+  },
+  "t4it27-37-n09": {
+   "note": "Lo que pasó pasa al passato remoto (*sentì*, *si alzò*), y el *si* queda delante. *Leggeva* es lo que estaba pasando de fondo."
+  },
+  "t4it27-39-x02": {
+   "note": "No se nombra ninguna cosa, así que el verbo va en singular: *si mangia*, *si spende*."
+  },
+  "t4it40-41-p01": {
+   "note": "Si es a vos a quien llaman, va *mi sono sentito chiamare*. También vale *ho sentito che mi chiamavano*."
+  },
+  "t4it40-42-x01": {
+   "note": "*Una tantum* es «por única vez» y no cambia: *un contributo una tantum*, *due contributi una tantum*."
+  },
+  "t4it40-45-rb01": {
+   "note": "*Metterci* va con *avere* (*ci ha messo*). *Farcela* también, y termina en *-a* por el *la* (*ce l’ha fatta*). *Cavarsela* lleva *si* y va con *essere*: *te la sei cavata*."
+  },
+  "t4it40-50-f01": {
+   "note": "De *difficile* sale *difficoltà*, no «difficilità». En plural no cambia: *molte difficoltà*."
+  },
+  "t4it40-51-p02": {
+   "note": "*A pensarci bene* es «si lo pienso bien». También vale *se ci si pensa*, «si uno lo piensa»."
+  },
+  "s:r02-01:c": {
+   "note": "Con partes del cuerpo, el *si* ya dice de quién es: va el artículo, no «su»."
+  },
+  "s:r02-01b:a": {
+   "note": "*Dei, degli, delle* cambian según la palabra que sigue: delante de *meravigliosi* va *dei*."
+  },
+  "s:r02-01b:b": {
+   "note": "Son varios, masculinos, y la palabra que sigue empieza con vocal (*incredibili*): *degli*."
+  },
+  "s:r02-02b:g": {
+   "note": "Después de *di* no va además *del, della*: queda *di un’aspirina* o *d’aspirina*."
+  },
+  "s:r02-02b:h": {
+   "note": "Cuando la frase dice «no», el *dei* normalmente se cae: *non ho fratelli*."
+  },
+  "s:r02-02b:j": {
+   "note": "Cuando se contrapone una cosa con otra («esto, no aquello»), *dei / delle* se queda también detrás del «no»."
+  },
+  "s:r02-01c:a": {
+   "note": "Con cosas que no se cuentan de a una, como el azúcar, *dello* se puede cambiar por *un po’ di*."
+  },
+  "s:r02-01c:b": {
+   "note": "*Un po’ di* (*un po’ d’* delante de vocal) sirve en lugar de *del / dell’*."
+  },
+  "s:r02-01c:c": {
+   "note": "*Qualche* quiere decir lo mismo que *dei / delle*, pero la palabra va siempre en singular."
+  },
+  "s:r02-01c:e": {
+   "note": "*Nessun* + singular es «ningún», en lugar de decirlo en plural."
+  },
+  "s:r02-02c:a": {
+   "note": "*Alcuni / alcune* con plural quiere decir lo mismo que *dei / delle*."
+  },
+  "s:r07-01:d": {
+   "note": "*Non* va delante de *si*: *non si ricorda*."
+  },
+  "s:r07-02b:b": {
+   "note": "Cada verbo lleva su propio *si*: *si lavano e si pettinano*."
+  },
+  "s:r07-03b:b": {
+   "note": "Con partes del cuerpo va *si* y artículo, sin «su»."
+  },
+  "s:r07-05:e": {
+   "note": "Cada chico «se llama» él, no entre ellos: *come si chiamano?* es «¿cómo se llaman?»."
+  },
+  "s:r07-01b:a": {
+   "note": "*Delle rose* y *le* dicen qué regaló, y van sin *a*. *A sua moglie* dice a quién."
+  },
+  "s:r07-01b:b": {
+   "note": "*Delle rose* es qué compró. *Le* es a quién: a ella."
+  },
+  "s:r07-01b:c": {
+   "note": "Se dice *chiedere a qualcuno di fare qualcosa*: la persona es «a quién»."
+  },
+  "s:r07-01b:d": {
+   "note": "Con *chiedere* se pide algo **a** alguien. Por eso va *le* y no *la*."
+  },
+  "s:r07-03c:a": {
+   "note": "A quien ayudás va sin *a*. Para *tu* es *ti*."
+  },
+  "s:r07-03c:b": {
+   "note": "A quien volvés a llamar va sin *a*. De usted es *La*, incluso para un hombre: *arrivederLa*."
+  },
+  "s:r07-03c:c": {
+   "note": "A quien le agradecés va sin *a* en italiano. Para *voi* es *vi*."
+  },
+  "s:r07-03c:d": {
+   "note": "A quien acompañás va sin *a*. De usted es *La*."
+  },
+  "s:r07-05b:d": {
+   "note": "Como *le* va antes del verbo, el participio cambia con él: *pagate*. *Euro* no cambia en plural."
+  },
+  "s:r07-07:a": {
+   "note": "Con *piacere* va «a quién le gusta». De usted es *Le*."
+  },
+  "s:r07-07:b": {
+   "note": "Se dice *dare a qualcuno*. «A usted» es *Le*."
+  },
+  "s:r07-09:a": {
+   "note": "Donde el castellano dice «mi reloj», acá se puede decir *mi ha rotto l’orologio*, «me rompió el reloj»."
+  },
+  "s:r07-10:c": {
+   "note": "Se dice *rispondere a qualcuno*, así que va «a ellas»: *gli* (o *loro*)."
+  },
+  "s:r07-12:a": {
+   "note": "Se dice *portare qualcuno*, sin *a*: *la*."
+  },
+  "s:r07-12:b": {
+   "note": "*A mia nonna* es a quién le llevás: *le*."
+  },
+  "s:r07-12:c": {
+   "note": "*Il pacco* es qué mandás, sin preposición: *lo*."
+  },
+  "s:r07-12:d": {
+   "note": "*A Silvio* es a quién se lo mandás: *gli*."
+  },
+  "s:r07-12:f": {
+   "note": "Para «a ellas» va *gli*, o *loro* detrás del verbo. *Le* es para una sola (*a lei*)."
+  },
+  "s:r07-13:b": {
+   "note": "Se dice *mandare a qualcuno*. «A usted» es *Le*."
+  },
+  "s:r07-13:d": {
+   "note": "Con *dispiacere* va «a quién le molesta». De usted es *Le*."
+  },
+  "s:r07-14:a": {
+   "note": "Se dice *consigliare a qualcuno*. «A ella» es *le*."
+  },
+  "s:r07-14:b": {
+   "note": "Se dice *convincere qualcuno*, sin *a*: *la*."
+  },
+  "s:r07-14:c": {
+   "note": "Se dice *costringere qualcuno*, sin *a*: *lo*."
+  },
+  "s:r07-14:d": {
+   "note": "Se dice *permettere a qualcuno*. «A él» es *gli*."
+  },
+  "s:r07-03d:c": {
+   "note": "*Ne vuole?* es «¿quiere un poco?», porque *ne* es «de eso». *Lo vuole?* sería todo el vino."
+  },
+  "s:r07-03e:b": {
+   "note": "*Volerci* cambia según el tiempo que hace falta: es una sola hora, *ci vuole un’ora*."
+  },
+  "s:r07-01e:b": {
+   "note": "El infinitivo lleva pegado el pronombre de quien habla: *divertirmi*."
+  },
+  "s:r07-02g:b": {
+   "note": "Para marcar «a ella o a él» va *a lei o a lui*."
+  },
+  "s:r07-02g:d": {
+   "note": "Para sumar «a vos y también a…», va *a te e anche a…*"
+  },
+  "s:r07-03g:a": {
+   "note": "*Sé* es «sí mismo»: habla de él, que es quien hace la acción."
+  },
+  "s:r07-03g:d": {
+   "note": "Ida piensa en ella misma: *sé*."
+  },
+  "s:r07-02h:e": {
+   "note": "*Ti* más *ne* da *te ne*. *Ne* reemplaza *della rucola* («de eso»)."
+  },
+  "s:r07-08b:b": {
+   "note": "*Si* más *lo* da *se lo*: *se lo toglie* («se lo saca»). Con *Lei* el verbo va en tercera persona."
+  },
+  "s:r07-01h:a": {
+   "note": "Es nuestro «se» de «se lo toma». El *lo* va delante del *si*: *lo si beve*."
+  },
+  "s:r07-03i:a": {
+   "note": "*Ci* (sobre el colchón) va delante del «se» de «se duerme»: *ci si dorme benissimo*."
+  },
+  "s:r07-03i:c": {
+   "note": "*Ci* (en esta tarea) va delante del «se» de «se entiende»: *non ci si capisce niente*."
+  },
+  "s:r07-04h:a": {
+   "note": "*alzarsi* ya lleva *si*. Para decir «uno se levanta» queda *ci si*, no «si si»."
+  },
+  "s:r07-04h:b": {
+   "note": "*vestirsi* ya lleva *si*, así que «uno se viste» es *ci si veste*."
+  },
+  "s:r07-04h:c": {
+   "note": "*divertirsi* ya lleva *si*, así que «uno se divierte» es *ci si diverte*."
+  },
+  "s:r07-04h:d": {
+   "note": "*abituarsi* ya lleva *si*, así que «uno se acostumbra» es *ci si abitua*."
+  },
+  "s:r08-02:c": {
+   "note": "Los dueños son dos: *loro*, que no cambia y lleva artículo."
+  },
+  "s:r08-03b:a": {
+   "note": "Cuando no se habla de nadie en particular (*è importante trovare*), va *proprio*."
+  },
+  "s:r08-01c:c": {
+   "note": "Con ropa y *mettersi* basta el artículo: el *ti* ya dice de quién es."
+  },
+  "s:r08-01c:e": {
+   "note": "Con *togliersi* va el artículo. Aunque sean varios, se suele decir *il cappello*, en singular, porque cada uno tiene uno."
+  },
+  "s:r10-01b:c": {
+   "note": "*arrabbiarsi* lleva pronombre, como «enojarse»: *ti arrabbi*."
+  },
+  "s:r12-01:f": {
+   "note": "*Qualcosa* («algo») es una sola palabra y va sin artículo: *posso fare qualcosa?*"
+  },
+  "s:r12-01b:a": {
+   "note": "*Ogni* es «cada»: no cambia y va siempre con singular, *ogni volta*."
+  },
+  "s:r12-01c:a": {
+   "note": "Solo, sin otra palabra detrás, *tutto* es «todo» y queda así."
+  },
+  "s:r12-03c:c": {
+   "note": "*Qualsiasi* no cambia y va con singular: *in qualsiasi momento*. «Si se tiene» es *se si ha*."
+  },
+  "s:r12-04:a": {
+   "note": "*Qualsiasi* y *qualunque* no cambian y van con una palabra en singular: *a qualsiasi ora del giorno*."
+  },
+  "s:r13-01:e": {
+   "note": "*Che* sirve también para lo que se ve o se hace: acá, la película que no vi."
+  },
+  "s:r13-03:a": {
+   "note": "El bolso es lo que compré: va solo *che*."
+  },
+  "s:r18-01b:a": {
+   "note": "«Me levanto» es *mi alzo*, de *alzarsi*. «Salir de casa» es *uscire di casa*."
+  },
+  "s:r20-03:a": {
+   "note": "Los verbos con *si* van con *essere*, y el participio cambia según quién lo hace."
+  },
+  "s:r20-03:b": {
+   "note": "Lleva *mi*, así que va con *essere*: *mi sono sentito/a*."
+  },
+  "s:r20-06:d": {
+   "note": "Con *ti sei*, el participio cambia según Angelo: *messo*. Con *la* delante, cambia según la campera: *me la sono messa*."
+  },
+  "s:r20-01d:b": {
+   "note": "Se recibió antes de otro momento del pasado (*l’anno prima*): trapassato. *laurearsi* lleva *si* y va con *essere*: *si era laureato*."
+  },
+  "s:r21-01b:d": {
+   "note": "Los verbos con *si* van siempre con *essere*: *mi sarei arrabbiato*."
+  },
+  "s:r21-01b:e": {
+   "note": "*seccarsi* lleva *si*, así que va con *essere*: *si sarebbe seccato*."
+  },
+  "s:r21-01b:f": {
+   "note": "*divertirsi* lleva *si*, así que va con *essere*: *ci saremmo divertiti*."
+  },
+  "s:r21-02b:b": {
+   "note": "*arrabbiarsi* lleva *si* y va con *essere*: *mi sarei arrabbiato/a*."
+  },
+  "s:r21-02b:c": {
+   "note": "*lamentarsi* lleva *si* y va con *essere*: *mi sarei lamentato/a*."
+  },
+  "s:r22-02:f": {
+   "note": "Cuando le pedís algo a *tu*, el *ti* se pega al final del verbo: *sbrìgati*."
+  },
+  "s:r23-01b:d": {
+   "note": "Es *essere*, con el pronombre pegado (*essermi*), y después el participio."
+  },
+  "s:r24-03c:a": {
+   "note": "Después de «el más…», lo que sigue va en congiuntivo."
+  },
+  "s:r24-03c:b": {
+   "note": "Después de «el más…» va *che* y congiuntivo passato."
+  },
+  "s:r25-01:a": {
+   "note": "Se lo hizo a sí mismo: va *si* y *essere*."
+  },
+  "s:r25-01:b": {
+   "note": "Lavó otra cosa, no a sí mismo: sin *si*, con *avere*."
+  },
+  "s:r25-01:c": {
+   "note": "Vestiste a otra persona: sin *mi*, con *avere*, y tu hija va sin *a*."
+  },
+  "s:r25-01:d": {
+   "note": "Te vestiste a vos: *mi* y *essere*."
+  },
+  "s:r25-01:f": {
+   "note": "Otros nos besaron, no entre nosotros: va con *avere*. *Ci* es «a nosotros»."
+  },
+  "s:r25-01:g": {
+   "note": "«Sentirse» es *sentirsi*, con *mi* y *essere*."
+  },
+  "s:r25-01:h": {
+   "note": "Sentiste otra cosa (un dolor): *sentire* sin *mi*."
+  },
+  "s:r25-01b:e": {
+   "note": "Acá no se dice quién: *basta* + infinitivo. También sirve *ti basta*."
+  },
+  "s:r25-01b:f": {
+   "note": "*Bisognare* no cambia según la persona: *bisogna* + infinitivo, como «hay que»."
+  },
+  "s:r26-02b:a": {
+   "note": "Detrás de *andare* no va ninguna cosa: es *si impersonale*, el «se» de «se va»."
+  },
+  "s:r26-02b:d": {
+   "note": "En *si fa a* + infinitivo no hay ninguna cosa de la que se hable: es *impersonale*."
+  },
+  "s:r26-02b:g": {
+   "note": "Se dice *pensare a*, con *a* en el medio: es *impersonale*."
+  },
+  "s:r27-03:b": {
+   "note": "Si se dice qué se riega (*il giardino*), quien riega va con *a* (o con *da*)."
+  },
+  "s:r27-03:f": {
+   "note": "Si se dice qué se elige (*i colori*), quien elige va con *a* (o con *da*)."
+  },
+  "s:r27-07b:c": {
+   "note": "*Far salire* es «dejar subir», con *fare*: *non mi hanno fatto salire sull’aereo*."
+  },
+  "s:r27-09:a": {
+   "note": "«Hacer pasar» es *far entrare*. La persona va sin *a*: *ho fatto entrare Giuliano*."
+  },
+  "s:r28-01c:i": {
+   "note": "*Decidersi* (con *si*) pide *a*."
+  },
+  "s:r28-01c:j": {
+   "note": "*Decidere* (sin *si*) pide *di*."
+  },
+  "s:r28-01d:a": {
+   "note": "*Aspettare* va sin preposición: *aspetto il treno*."
+  },
+  "s:r28-01d:b": {
+   "note": "*Cercare* va sin preposición: *cerco il mio iPad*, como «busco mi iPad»."
+  },
+  "s:r28-01d:c": {
+   "note": "*Ascoltare* va sin preposición: *ascolto la radio*."
+  },
+  "s:r28-01d:d": {
+   "note": "*Guardare* va sin preposición: *guardo le foto*."
+  },
+  "s:r28-02b:b": {
+   "note": "Si no decís cuánto se paga, la persona va sin *a*: *pagare l’elettricista*."
+  },
+  "s:r28-02b:e": {
+   "note": "Lo pagado (*il viaggio*) va sin preposición, y la persona para quien se paga, con *a*."
+  },
+  "s:r28-02d:a": {
+   "note": "*Credere* algo va sin preposición."
   }
  },
  "porque": {}

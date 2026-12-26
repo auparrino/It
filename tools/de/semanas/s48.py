@@ -165,8 +165,8 @@ WEEK = {
                 "q": [
                     q("*kritisieren* → *die Kritik ___*", "an", ["an", "über", "gegen"],
                       why="El verbo lleva acusativo directo, pero el sustantivo pide *an* + dativo: *Kritik an der Regierung*."),
-                    q("*lieben* → *die Liebe ___*", "zu", ["zu", "für", "an"],
-                      why="*die Liebe zu* + dativo: *zur Musik*. *für* es nuestro «por»."),
+                    q("*lieben* → *die Liebe ___*", "zu", ["zu", "auf", "an"],
+                      why="*die Liebe zu* + dativo: *zur Musik*. "),
                 ],
             },
             {

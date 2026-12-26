@@ -2005,6 +2005,23 @@
   ],
   "pc1-47-08": [
    "No meu ponto de vista, o projeto ignora os moradores da Maré."
+  ],
+  "pr49-020": [
+   "Ontem encontrei ele."
+  ],
+  "cx-a-50-02": [
+   "Aconteça o que acontecer, não desiste"
+  ],
+  "gr1-51-03": [
+   "Terminado",
+   "Depois de terminar"
+  ],
+  "ex-cl-12": [
+   "sobre"
+  ],
+  "ex-tr-09": [
+   "nós lermos",
+   "a gente ler"
   ]
  },
  "quitar": {
@@ -2048,10 +2065,12 @@
    "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
   },
   "ex-cl-22": {
-   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses.",
+   "note": "Después de *embora, ainda que, mesmo que* o *se bem que* va el subjuntivo: *haja*. En castellano se puede decir «aunque hay», pero en portugués *embora* lo exige."
   },
   "ex-cl-27": {
-   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses.",
+   "note": "Para un lugar va *onde*, *em que* o *na qual*. *Havia anos* es «hacía años»: *haver* acá no cambia a plural."
   },
   "ex-cl-29": {
    "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
@@ -2066,7 +2085,8 @@
    "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
   },
   "ex-cl-59": {
-   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses.",
+   "note": "Después de *embora, ainda que* o *mesmo que* va el subjuntivo: *esteja*. En castellano se puede decir «aunque está», pero en portugués *embora* lo exige."
   },
   "ex-cl-62": {
    "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
@@ -2176,11 +2196,11 @@
    "note": "Delante de una palabra que nombra cosas o personas va *todo / toda / todos / todas*, y cambia con ella: *todos os meus amigos*. *Tudo* no se usa así."
   },
   "s2-20-23": {
-   "answer": "*tudo* es «todo» en general, sin nombrar nada; *todo, toda, todos* van con algo o alguien ya nombrado.",
+   "answer": "tudo es «todo» en general, sin nombrar nada; todo, toda, todos van con algo o alguien ya nombrado.",
    "options": [
-    "*tudo* es «todo» en general, sin nombrar nada; *todo, toda, todos* van con algo o alguien ya nombrado.",
-    "*tudo* es para cosas (*comi tudo*); *todo, toda y todos*, solo para personas.",
-    "*tudo* es plural y *todo* es singular."
+    "tudo es «todo» en general, sin nombrar nada; todo, toda, todos van con algo o alguien ya nombrado.",
+    "tudo es para cosas (comi tudo); todo, toda y todos, solo para personas.",
+    "tudo es plural y todo es singular."
    ],
    "note": "*Tudo* es «todo» en general y no cambia. *Todo / toda / todos / todas* van con la palabra que nombra (*todo dia*), o la dan por sabida (*todos vieram*)."
   },
@@ -2245,7 +2265,7 @@
    "note": "*-eza*, como en castellano. Ojo: *beleza* va con una sola *l* (en castellano, «belleza»)."
   },
   "s2-22-23": {
-   "stem": "Hay verbos con dos participios (*pagado / pago*, *entregado / entregue*). Según la regla, ¿cuál va con cada auxiliar?"
+   "stem": "Hay verbos con dos participios (pagado / pago, entregado / entregue). Según la regla, ¿cuál va con cada auxiliar?"
   },
   "pr22-004": {
    "note": "«La torta» es acá *o bolo*, que es masculino. «Por mi» es *pela minha*."
@@ -2316,7 +2336,7 @@
    "note": "«Adonde vayas» es *aonde você for*: *ir* en futuro do subjuntivo (*foram → for*). En el habla también se oye *onde você for*."
   },
   "s3-27-41": {
-   "stem": "Después de *se* y *quando*, ¿cuándo va futuro do subjuntivo y cuándo indicativo?"
+   "stem": "Después de se y quando, ¿cuándo va futuro do subjuntivo y cuándo indicativo?"
   },
   "pr27-023": {
    "options": [
@@ -2794,6 +2814,349 @@
   },
   "lx-47-05": {
    "note": "*Haja o que houver* es «pase lo que pase». En la segunda parte va la forma que mira hacia adelante: *houver*."
+  },
+  "pr49-025": {
+   "note": "*Cadê*: solo para hablar. Al escribir formal, *onde está todo mundo?*."
+  },
+  "s4-50-03": {
+   "options": [
+    "levou",
+    "pegou",
+    "fez"
+   ]
+  },
+  "pr50-003": {
+   "options": [
+    "leva",
+    "pega",
+    "dá"
+   ]
+  },
+  "pr50-006": {
+   "stem": "Preciso levar isso em sério.",
+   "note": "*Levar a sério*: «tomarse en serio». Va con *a*, no con *em*.",
+   "bad": "em",
+   "good": "a"
+  },
+  "pr50-025": {
+   "options": [
+    "os olhos",
+    "os dentes",
+    "as orelhas"
+   ],
+   "note": "La expresión más común es *custar os olhos da cara*."
+  },
+  "pr50-029": {
+   "stem": "Isso custa os olhos na cara.",
+   "note": "La frase es *custar os olhos da cara*: «da», como «de la cara».",
+   "bad": "na",
+   "good": "da"
+  },
+  "ex-cl-09": {
+   "note": "*Servir para* + verbo es «servir para», igual que en castellano."
+  },
+  "ex-cl-12": {
+   "note": "Lo más común es *chamar a atenção para* algo. También se oye *sobre*."
+  },
+  "ex-cl-44": {
+   "note": "Al contar lo que otro dijo en pasado, el futuro (*vou pensar*) pasa a *pensaria*. Para «pensar en algo» se dice *pensar em*."
+  },
+  "ex-co-11": {
+   "note": "*Fazer de conta (que)* es «hacer de cuenta, fingir», con el mismo verbo que en el Río de la Plata: *faziam de conta que eram piratas*."
+  },
+  "ex-fp-08": {
+   "note": "Se usa el final *-ice*: *velhice* (vejez), como en *meninice*, *chatice*, *burrice*."
+  },
+  "ex-fa-14": {
+   "prompt": "Escolha o que completa a frase (cuidado com o gênero)."
+  },
+  "ex-fa-15": {
+   "prompt": "Escolha o que completa a frase (cuidado com o gênero)."
+  },
+  "ex-fa-16": {
+   "prompt": "Escolha o que completa a frase (cuidado com o gênero)."
+  },
+  "cx-b-35-01": {
+   "note": "En vez de *é melhor que* con subjuntivo, se puede decir *é melhor* y el infinitivo con la persona: *é melhor conversarmos* (o *a gente conversar*). Y «hablar algo» es *conversar sobre isso*, con *sobre*."
+  },
+  "cx-c-12-01": {
+   "note": "*A gente* es «nosotros» pero va como «él»: *a gente se viu*. «A gente nos» mezcla dos personas y copia nuestro «nos». Más formal: *nós nos vimos*."
+  },
+  "cx-c-12-02": {
+   "note": "*A gente* va como «él», así que se corrigen las dos palabras: *a gente se vê amanhã*. «A gente nos» copia nuestro «nos». Con *nós* sí es *nós nos vemos*."
+  },
+  "cx-c-12-03": {
+   "note": "*A gente* va como «él»: *a gente se encontra*, no «a gente nos». *Encontrar-se* (verse con alguien) lleva *se*. El «¿dale?» al final de un plan es *combinado?* o *tá?*."
+  },
+  "cx-c-32-01": {
+   "note": "*A gente* va como «él»: *aqui a gente se levanta cedo*, no «a gente nos». Al hablar, el «nosotros» de todos los días es *a gente*. *Acordar* (despertarse) va sin *se* en Brasil."
+  },
+  "cx-c-38-05": {
+   "note": "*A gente* va como «él»: *a gente se vê depois do trabalho?*, no «a gente nos». «Laburo» se dice *trabalho* o *serviço* (*trampo*, en São Paulo)."
+  },
+  "cx-c-38-06": {
+   "note": "*A gente* va como «él»: *a gente se fala*, no «a gente nos». *A gente se fala* (hablamos después) es una despedida de todos los días."
+  },
+  "ex-cl-05": {
+   "note": "Palabras como *logo, já, sempre, nunca, não* tiran el *se* para adelante del verbo: *logo se tornou*, no ✗ *logo tornou-se*."
+  },
+  "ex-cl-19": {
+   "note": "Se dice *acusar alguém*, sin *a*, y es un hombre (Freyre): *o*, nunca ✗ *lo*. En el portugués cuidado de Brasil va antes del verbo cuando se nombra quién: *alguns críticos o acusam*."
+  },
+  "ex-cl-48": {
+   "note": "*Servir para* lleva la misma preposición que en castellano: *não servir para nada* (también *não servir de nada*). *Dissera* es «había dicho» y es propio de lo escrito. Al hablar se dice *tinha dito*."
+  },
+  "ex-cl-57": {
+   "note": "Se dice *declarar uma coisa* y la palabra es femenina (*a espécie*): *a*, nunca ✗ *la*. En el portugués cuidado de Brasil va antes del verbo cuando se nombra quién: *uma lei a declarou*. Es la Lei 6.607, de 1978."
+  },
+  "ex-cl-61": {
+   "note": "Para el tiempo que pasó, *há* (de *haver*, con h y tilde) es «hace», y no cambia a plural. Al hablar también se dice *faz*. No lo confundas con *a*: *daqui a três anos* es «dentro de tres años»."
+  },
+  "ex-tr-01": {
+   "note": "*Embora* con subjuntivo se puede decir con *apesar de* y el infinitivo: *apesar de estar*."
+  },
+  "ex-tr-17": {
+   "note": "Con *você*, en lo cuidado «a vos, a usted» es *lhe*, no *te*. Con *vou* y otro verbo, en Brasil valen *contar-lhe* y *lhe contar*."
+  },
+  "ex-rg-02": {
+   "note": "Al hablar, «hay» se dice con *tem*. En lo escrito formal va *há*, de *haver*, que no cambia aunque sean muchas: *há muitas pessoas*."
+  },
+  "ex-rg-20": {
+   "note": "*Gente boa* no cambia (*ele é muito gente boa*), como nuestro «buena onda». En un tono neutro o formal: *simpático*, *amável*."
+  },
+  "ex-co-14": {
+   "note": "*Tomar banho* es bañarse o ducharse, sin «se». *Dar banho* es bañar a otro: *dar banho no cachorro*."
+  },
+  "gr0-6-02": {
+   "note": "*seguir*: *eu sigo*, *você segue*. La *e* pasa a *i* solo con *eu*. Con los demás queda *e*: no digas «sigue», que es castellano."
+  },
+  "gr0-6-07": {
+   "note": "*conseguir* con *eu* es *consigo*, con *i*, no «consego». Ese cambio es solo de *eu*. Y *porta* no parte la vocal como «puerta»."
+  },
+  "gr0-12-02": {
+   "note": "*dormir*: *eu durmo* (con *u*), *ele dorme* (con *o*). No se parte la vocal como en «duermo»."
+  },
+  "gr1-25-01": {
+   "note": "Después de *que pena que* va el subjuntivo: *possa*. No se parte la vocal como en «pueda»."
+  },
+  "gr2-40-01": {
+   "note": "*Paupérrimo* es la forma culta de «pobrísimo», sacada del latín *pauper*. En la charla: *pobríssimo* o *muito pobre*."
+  },
+  "gr2-40-02": {
+   "note": "*Célebre → celebérrimo* (famosísimo). Termina en *-érrimo*, como *paupérrimo* y *libérrimo*, y es de la prensa y los textos cultos."
+  },
+  "gr2-51-04": {
+   "note": "«El más caro de» es *o mais caro da*: *de* más *a*. *Que* es para comparar dos cosas (*mais caro que Botafogo*)."
+  },
+  "gr2-20-06": {
+   "note": "Sin una palabra al lado, «todo» es *tudo*, que no cambia: *tudo bem*, *tudo ótimo*. *Todo* va junto a una palabra."
+  },
+  "gr2-26-05": {
+   "note": "Sin una palabra al lado, es *tudo*. Igual que *nada*, no cambia."
+  },
+  "gr3-20-04": {
+   "note": "Delante de *opções*, en lo escrito *bastante* va en plural: *bastantes opções*. En la charla se oye sin la *s*. Junto a un verbo no cambia: *elas falam bastante*. Nunca «bastante de»."
+  },
+  "gr3-51-04": {
+   "note": "Sin *a* delante de *paciência*, queda *é necessário*: *é necessário paciência*. Con *a*, cambia: *é necessária a paciência*."
+  },
+  "gr4-35-07": {
+   "note": "Se dice *ajudar alguém*, sin la *a* de «ayudar a Lucas». La *a* queda para el verbo que sigue: *a fazer*."
+  },
+  "pc1-46-03": {
+   "note": "«Cuesta» es *é difícil* o *custa*. A quien entendés va sin *a*: *entender os lisboetas*. En Brasil, en cambio, esas vocales se debilitan pero se oyen."
+  },
+  "pc1-47-03": {
+   "note": "«Haya crecido» es *embora tenha crescido*. Con *apesar de* va el infinitivo: *apesar de a economia ter crescido*. Ahí no se junta *de a*, porque *a economia* es quien creció."
+  },
+  "s1-06-06": {
+   "note": "*poder* no parte la vocal: *pode*, nunca «puede». *Podes* es de *tu*."
+  },
+  "s1-06-07": {
+   "note": "*querer → ela quer*: la vocal no se parte y no lleva *-e* al final. *Quis* es el pasado («quiso»)."
+  },
+  "s1-06-13": {
+   "note": "*dormir* no parte la vocal: *ela dorme*. Solo cambia con *eu*: *durmo*."
+  },
+  "s1-06-28": {
+   "note": "*preferir → ela prefere*, sin partir la vocal como en «prefiere»."
+  },
+  "s1-06-32": {
+   "note": "*querer → você quer*, sin partir la vocal como en «quiere»."
+  },
+  "s1-06-37": {
+   "note": "*poder* no parte la vocal: *você pode*."
+  },
+  "s1-06-38": {
+   "note": "*dormir* no parte la vocal: *ela dorme*."
+  },
+  "s1-06-44": {
+   "note": "El portugués no parte la vocal: *ela dorme*, *ele prefere*. En *dormir, preferir* y *sentir* la vocal cambia solo con *eu*. Ojo: *subir* va al revés (*eu subo, ele sobe*), igual que *fugir* (*fujo, foge*)."
+  },
+  "s1-12-10": {
+   "note": "Con *você* va *se*: *você se chama*."
+  },
+  "s1-12-13": {
+   "note": "«Ducharse» o «bañarse» es *tomar banho*, sin *me*. *Banheiro* es el cuarto de baño. El verbo es *tomar*, no *fazer*."
+  },
+  "s1-12-27": {
+   "note": "«Cepillarse los dientes» es *escovar os dentes*, sin *se*: *ela escova os dentes*. Es cosa de este verbo, porque *se vestir* y *se levantar* sí lo llevan."
+  },
+  "s1-12-38": {
+   "note": "Con *você* va *se*: *você se chama*."
+  },
+  "s1-12-39": {
+   "note": "*Acordar* es «despertarse» y no lleva *me*: *eu acordo às sete*. *Me acordo* copia nuestro «me despierto»."
+  },
+  "s1-13-08": {
+   "note": "Delante de *lindas*, *muito* quiere decir «muy» y no cambia: *muito lindas*."
+  },
+  "s2-16-06": {
+   "note": "A João lo viste, y va sin *a*: *o*. *Eu o vi* es «lo vi»."
+  },
+  "s2-17-35": {
+   "note": "Para el calor y el frío va *faz*, siempre en singular. Con *ser* no va (no: *é muito calor*). Al hablar también se oye *tá (um) calor*, y con *quente*, *está quente*."
+  },
+  "s2-17-43": {
+   "note": "*Faz calor* va siempre en singular. «Mucho» es *muito*, nunca «muy» ni «mucho»."
+  },
+  "s2-17-45": {
+   "note": "*Fazer* para el clima no dice quién y va en singular: *faz calor*."
+  },
+  "s2-19-26": {
+   "note": "«La más linda de» es *a mais bonita de*, y *de* más *o* da *do*: *do Brasil*."
+  },
+  "s2-19-30": {
+   "note": "De *bom*, «el mejor» es *o melhor*."
+  },
+  "s2-19-31": {
+   "note": "*Ótimo* es «buenísimo», así que no lleva *muito*. Y no se dice «mais bom» ni «mais boa»: es *melhor* u *ótimo*."
+  },
+  "s2-19-36": {
+   "note": "*Péssimo* es «malísimo», de *ruim* o *mau*."
+  },
+  "s2-19-37": {
+   "note": "«El más famoso de» lleva *de*, y *de* más *a* da *da*: *o mais famoso da cidade*."
+  },
+  "s2-20-01": {
+   "note": "Sin una palabra detrás, «todo» es *tudo*, que no cambia: *comi tudo*. *Todo* o *toda* van junto a una palabra (*todo o bolo*)."
+  },
+  "s2-20-02": {
+   "note": "*Tudo bem?* es «¿todo bien?». *Tudo* no cambia. *Todo* solo va junto a una palabra."
+  },
+  "s2-21-04": {
+   "note": "Con *ter*, el participio no cambia y termina en *-o*: *tem saído*."
+  },
+  "s2-21-19": {
+   "note": "Algo que se repite hasta hoy (*ultimamente*) va con *ter* y el participio, que no cambia: *tem chovido*."
+  },
+  "s2-21-41": {
+   "note": "Con *ter*, el participio no cambia: *comido*."
+  },
+  "s2-21-43": {
+   "note": "«Irse» es *ir embora*. «Se habían ido» es *tinham ido embora*, con el imperfeito de *ter* y el participio. *Haver* queda para lo escrito."
+  },
+  "s2-22-04": {
+   "note": "Con *ter* va la forma larga, que no cambia: *acendido*. *Aceso* o *acesa* van con *ser* o *estar*."
+  },
+  "s2-22-07": {
+   "note": "Con *ter*, el participio no cambia. En Brasil también se dice *tinha gasto*."
+  },
+  "s2-23-08": {
+   "note": "*posso → possa*, «pueda», sin partir la vocal."
+  },
+  "s2-23-11": {
+   "note": "*durmo → durma*, «duerma», sin partir la vocal."
+  },
+  "s3-28-08": {
+   "note": "Para imaginar algo que no es real hoy: *se vivesse*. *Vivera* no es «viviera»: es «había vivido», de lo literario (semana 41)."
+  },
+  "s3-28-35": {
+   "note": "«Si tuviera» se dice *se eu tivesse*. *Tivera* no es «tuviera»: es «había tenido», de lo literario."
+  },
+  "s3-29-03": {
+   "note": "*sair → saírem*, con tilde en la *í* para que no se pronuncie pegada a la *a* (como *saíram*, *saísse*)."
+  },
+  "s3-32-23": {
+   "note": "Para decir «uno va» o «vamos», al hablar va *a gente* con el verbo en singular."
+  },
+  "s3-32-32": {
+   "note": "«Se vive» es *vive-se*. Al hablar, *a gente vive* o *você vive*."
+  },
+  "s3-33-05": {
+   "note": "El verbo abre la frase y no hay palabra que tire el pronombre adelante: va detrás. El premio es lo que se entrega, y a quién se lo dan es *lhe*, no *o* (que daría *entregaram-no*)."
+  },
+  "s3-33-06": {
+   "note": "Palabras como *já, sempre, aqui* tiran el pronombre para adelante: *já lhe contei*. La historia es lo que contaste, y a quién es *lhe*, no *o*. Canudos es la guerra que narró Euclides da Cunha en «Os Sertões»."
+  },
+  "s3-35-07": {
+   "note": "Se dice *ajudar alguém*, sin *a* de «a alguien»: *ajudei o vizinho*."
+  },
+  "s3-35-12": {
+   "note": "Es *simpatizar com*, sin *me*: *simpatizei com ele*."
+  },
+  "s3-35-18": {
+   "note": "Se dice *esperar o ônibus*, sin preposición. También existe *esperar por*: *espero pelo ônibus*."
+  },
+  "s3-35-38": {
+   "note": "A quien ayudás va sin *a*: *ajudar o Rafa*. Con lugares la *a* se queda."
+  },
+  "s3-38-36": {
+   "note": "Al hablar se dice *vi ele*, pero en una carta formal va *o*: *vi-o* (o *eu o vi*)."
+  },
+  "s4-40-25": {
+   "note": "De *aumentar* sale *o aumento*, y *de* más *os* da *dos*. Se dice *preocupar o governo*, sin «a»."
+  },
+  "s4-40-41": {
+   "note": "Cuando *haver* quiere decir «hay», queda siempre en singular: *há, havia, houve, haverá*. Con ayuda de otro verbo también: *pode haver*, *deve haver*."
+  },
+  "s4-40-43": {
+   "note": "«Hubo» es *houve*, de *haver*, y no cambia a plural: *houve um apagão*. Al hablar, *teve*."
+  },
+  "s4-41-18": {
+   "note": "Al hablar, «habían vuelto» es *tinha* y el participio (*tinham voltado*). La Lei da Anistia es de 1979, y el régimen militar terminó en 1985."
+  },
+  "s4-41-34": {
+   "note": "En castellano escrito «ya saliera» puede ser «ya había salido», pero en portugués *saísse* es solo subjuntivo. Lo que pasó antes de otro pasado es *tinha saído* (al escribir, también *havia saído* o *saíra*)."
+  },
+  "s4-41-40": {
+   "note": "Los dos quieren decir «había salido»: *saíra* se lee y *tinha saído* se dice."
+  },
+  "s4-43-17": {
+   "note": "En *segue em anexo*, *anexo* queda igual después de *em*."
+  },
+  "s4-48-10": {
+   "note": "En *o texto trata de*, el texto es quien trata. *Trata-se de* es «se trata de» y no dice quién."
+  },
+  "s4-49-21": {
+   "note": "*Far-se-ia* es *faria* con el *se* metido en el medio: «se haría». Se reconoce en lo escrito. En la charla, «se iba a hacer una reunión» es *ia ter uma reunião*."
+  },
+  "s4-49-34": {
+   "note": "*Haver* con el sentido de «hubo» no va en plural: *houve muitas reclamações*."
+  },
+  "s4-49-41": {
+   "note": "*Ter* con el sentido de «hay» es del habla, y *haver*, de lo escrito. Ninguno de los dos dice quién."
+  },
+  "s4-50-13": {
+   "note": "*Tomar banho* es «bañarse, ducharse», sin *me*: *vou tomar banho*."
+  },
+  "t4pt14-15-02": {
+   "note": "*Comeu* termina en *e* y *u* dichas juntas, con la fuerza ahí: es perfeito. El imperfeito sería *comia*."
+  },
+  "t4pt14-23-02": {
+   "note": "*Vá* (subjuntivo) es una sola vocal abierta, y *vai* termina en *a* e *i* juntas. Con *quero que* y otra persona va subjuntivo."
+  },
+  "t4pt40-45-15": {
+   "note": "En *gratuito* y *gratuita*, *ui* se dice de un golpe y la fuerza cae en la *u*: gra-TUI-to. «Gra-tu-Í-to» es un error frecuente."
+  },
+  "t4pt40-48-03": {
+   "note": "*Fazer* para el tiempo que pasó no va en plural: *faz dois anos* («hace dos años»), como *houve*."
+  },
+  "t4pt40-50-04": {
+   "note": "La vocal se abre en el plural: *o poço* [ô] → *os poços* [ó]."
+  },
+  "t4pt40-51-03": {
+   "note": "La vocal se abre en el plural: *o osso* [ô] → *os ossos* [ó]."
   }
  },
  "sacar": {

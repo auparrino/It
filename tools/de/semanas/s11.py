@@ -207,7 +207,7 @@ WEEK = {
                 "table": {"head": ["Pos. 1", "Pos. 2", "Resto"], "rows": [
                     ["Zuerst", "habe", "ich gefrühstückt."],
                     ["Dann", "habe", "ich die Wohnung aufgeräumt."],
-                    ["Danach", "sind", "wir ins Kino gegangen."],
+                    ["Danach", "habe", "ich ferngesehen."],
                     ["Später", "haben", "wir gegrillt."],
                 ]},
                 "ex": [

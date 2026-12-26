@@ -100,7 +100,8 @@ WEEK = {
                     ["Die Ergebnisse *sind* noch nicht *veröffentlicht worden*.", "Los resultados todavía no fueron publicados."],
                     ["Diese Frage *lässt sich* nicht eindeutig *beantworten*.", "Esta pregunta no se puede responder de forma unívoca."],
                 ],
-                "warn": "En pasado, si ya hay un verbo en *ge-*, es *worden*: *ist gebaut **worden***.",
+                "warn": ("En pasado, si ya hay un participio (*gebaut*, *repariert*), va *worden*: *ist gebaut "
+    "**worden***, *ist repariert **worden***."),
                 "q": [
                     q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"],
                       why="Ya hay un participio, *gebaut*: en la pasiva va *worden*, sin *ge-*. *geworden* es volverse algo."),
@@ -110,7 +111,9 @@ WEEK = {
             },
             {
                 "h": "Conectores y posición del verbo",
-                "r": "Tres grupos, los de la semana 34. *Denn* y *aber* no mueven el verbo. *Obwohl* y *weil* lo mandan al final. *Trotzdem* y *deshalb* lo traen enseguida.",
+                "r": ("Tres grupos, los de la semana 34, y aparte las parejas como *je … desto*. *Denn* y "
+    "*aber* no mueven el verbo. *Obwohl* y *weil* lo mandan al final. *Trotzdem* y *deshalb* "
+    "lo traen enseguida."),
                 "table": {"head": ["Verbo…", "Conectores", "Ejemplo"], "rows": [
                     ["no cambia (posición 0)", "und, aber, oder, denn, sondern", "…, aber das Wetter war schlecht."],
                     ["segundo (el conector es la posición 1)", "deshalb, trotzdem, dennoch, folglich, außerdem, allerdings", "…; trotzdem gingen wir spazieren."],

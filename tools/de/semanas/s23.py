@@ -27,7 +27,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "werden: ponerse, llegar a ser",
-                "r": "*Werden* solo quiere decir ponerse, volverse, llegar a ser: *es **wird** dunkel*, se pone oscuro; *sie **wird** Ärztin*, va a ser médica.",
+                "r": ("*Werden*, cuando es el único verbo, quiere decir ponerse, volverse, llegar a ser: *es "
+    "**wird** dunkel*, se pone oscuro; *sie **wird** Ärztin*, va a ser médica."),
                 "table": {"head": ["Persona", "werden"], "rows": [
                     ["ich", "werde"],
                     ["du", "wirst"],
@@ -93,7 +94,8 @@ WEEK = {
             },
             {
                 "h": "Infinitivo con zu",
-                "r": "Cuando un verbo sigue a otro, el segundo va al final con *zu* delante: *ich versuche, mehr **zu lesen***, trato de leer más. En castellano ahí va «de», o nada.",
+                "r": ("Cuando un verbo sigue a otro, el segundo va al final con *zu* delante: *ich versuche, "
+    "mehr **zu lesen***, trato de leer más. En castellano ahí va «de», «a» o nada."),
                 "p": ["No llevan *zu* los verbos como *müssen*, *können* y *wollen*, ni *werden*: *ich muss **lernen***. Tampoco *gehen*, *bleiben*, *sehen*, *hören* ni *lassen*: *ich gehe **schwimmen***, voy a nadar.",
                  "Si el que hace la segunda cosa es otro, va *dass*: *ich hoffe, **dass du** kommst*, espero que vengas."],
                 "table": {"head": ["Verbo o expresión", "Ejemplo"], "rows": [

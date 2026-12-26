@@ -53,7 +53,9 @@ WEEK = {
             },
             {
                 "h": "hätte y wäre",
-                "r": "*Haben* y *sein* no usan *würde*. Tienen su propia forma, el pasado con los puntitos: *hatte*, *ich **hätte***, tendría o tuviera; *war*, *ich **wäre***, sería o fuera.",
+                "r": ("*Haben* y *sein* casi nunca necesitan *würde*. Tienen su propia forma, el pasado con "
+    "los puntitos: *hatte*, *ich **hätte***, tendría o tuviera; *war*, *ich **wäre***, sería "
+    "o fuera."),
                 "table": {"head": ["Persona", "haben", "sein"], "rows": [
                     ["ich", "hätte", "wäre"],
                     ["du", "hättest", "wärst"],
@@ -106,7 +108,9 @@ WEEK = {
             },
             {
                 "h": "Wenn ich reich wäre…: lo irreal",
-                "r": "«Si **fuera** rico, **viajaría**» son en castellano dos formas distintas. En alemán es la misma en las dos partes: *wenn ich reich **wäre**, **würde** ich reisen*.",
+                "r": ("«Si **fuera** rico, **viajaría**» usa en castellano dos clases de forma distintas, una "
+    "para el «si» y otra para lo que harías. En alemán las dos partes van en la forma de lo "
+    "imaginado: *wenn ich reich **wäre**, **würde** ich reisen*."),
                 "p": ["El orden ya lo sabés. La primera parte termina en su verbo, y después de la coma viene el otro.",
                  "Si es algo que puede pasar, va el presente común: *wenn ich Zeit **habe**, komme ich*, si tengo tiempo, voy."],
                 "ex": [
@@ -150,7 +154,7 @@ WEEK = {
                 ]},
                 "tip": "En un mail formal vas a leer *falls Sie Fragen haben **sollten***. Es lo mismo, más cortés.",
                 "q": [
-                    q("«Por si tenés preguntas, escribime.»", "Falls du Fragen hast, schreib mir.", ["Falls du Fragen hast, schreib mir.", "Falls du Fragen hättest, schreib mir.", "Falls hast du Fragen, schreib mir."],
+                    q("«Por si tenés preguntas, escribime.»", "Falls du Fragen hast, schreib mir.", ["Falls du Fragen hast, schreib mir.", "Falls du Fragen haben, schreib mir.", "Falls hast du Fragen, schreib mir."],
                       why="*falls* es «si llega a pasar», algo posible: presente común, y el verbo al final."),
                     q("¿Cuál NO se dice con *falls*?", "Cuando llegue a casa, te llamo.", ["Cuando llegue a casa, te llamo.", "Por si no llego, empezá sin mí.", "En caso de que llueva, nos quedamos."],
                       why="Llegar a casa vas a llegar: es *wenn*. *falls* es para lo que quizá no pase."),

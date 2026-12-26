@@ -105,9 +105,10 @@ WEEK = {
             },
             {
                 "h": "Acusativo y dativo",
-                "r": ("El resto ya lo sabés: si el artículo muestra el caso, el adjetivo lleva *-en*. «Busco "
-    "un trabajo nuevo» es *ich suche ein**en** neu**en** Job*. «Con mi jefe nuevo» es *mit "
-    "mein**em** neu**en** Chef*, y «en una empresa chica», *bei ein**er** klein**en** Firma*."),
+                "r": ("Cuando la palabrita de adelante cambia por el lugar que ocupa (*einen*, *einem*, "
+    "*einer*), el adjetivo lleva *-en*. «Busco un trabajo nuevo» es *ich suche ein**en** "
+    "neu**en** Job*. «Con mi jefe nuevo» es *mit mein**em** neu**en** Chef*, y «en una "
+    "empresa chica», *bei ein**er** klein**en** Firma*."),
                 "p": ["En acusativo cambia solo el masculino. En dativo, el adjetivo lleva siempre *-en*."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativo", "ein guter Job", "eine gute Stelle", "ein gutes Gehalt", "meine guten Kollegen"],
@@ -210,8 +211,11 @@ WEEK = {
             {
                 "h": "Er ist Deutscher; etwas Neues",
                 "r": "Un alemán es *ein **Deutscher***, y una alemana, *eine **Deutsche***. Es un adjetivo que se usa solo: se escribe con mayúscula y cambia igual que los de esta semana.",
-                "p": ["Pensalo con una palabra invisible detrás: *ein deutscher (Mann)*. Así van también *Bekannte*, conocido; *Verwandte*, pariente; *Erwachsene*, adulto.",
-                 "«Algo nuevo» es *etwas Neu**es***, y «nada especial», *nichts Besonder**es***. Detrás de *etwas* y *nichts*, mayúscula y *-es*."],
+                "p": [("Pensalo con una palabra invisible detrás: *ein deutscher (Mann)*. Así van también "
+     "*Bekannte*, conocido; *Verwandte*, pariente; *Erwachsene*, adulto. "),
+    (" «Algo nuevo» es *etwas Neu**es***, y «nada especial», *nichts Besonder**es***. Detrás "
+     "de *etwas* y *nichts* va mayúscula y *-es*. La excepción que vas a ver seguido es "
+     "*etwas anderes*, «otra cosa», en minúscula.")],
                 "table": {"head": ["", "Masculino", "Femenino", "Plural"], "rows": [
                     ["con der / die", "der Deutsche", "die Deutsche", "die Deutschen"],
                     ["con ein / sin artículo", "ein Deutscher", "eine Deutsche", "Deutsche"],
@@ -225,7 +229,7 @@ WEEK = {
                     ["Ich wünsche dir *alles Gute*!", "¡Te deseo lo mejor!"],
                 ],
                 "warn": "*Er ist **Deutsch*** no es una persona. *Deutsch*, pelado, es el idioma.",
-                "more": ["Con *alles* va *-e*: *alles Gute* (lo mejor), *alles Neue*.", "Casi todos los demás gentilicios son sustantivos comunes con *-er / -in*: *der Argentinier, die Argentinierin; der Spanier*. *Deutsche* es la gran excepción.", "Los participios hacen lo mismo (*der Angestellte, ein Angestellter*): lo ves en la semana 33."],
+                "more": ["Con *alles* va *-e*: *alles Gute* (lo mejor), *alles Neue*.", "Los demás gentilicios son sustantivos comunes. Unos terminan en *-er* (*der Argentinier, die Argentinierin*) y otros en *-e* (*der Franzose, die Französin*). *Deutsche* es el que se comporta como adjetivo.", "Los participios hacen lo mismo (*der Angestellte, ein Angestellter*): lo ves en la semana 33."],
                 "q": [
                     q("Completá: *Paul ist ___.* (alemán)", "Deutscher", ["Deutscher", "Deutsche", "Deutsch"],
                       why="«Alemán», de persona, es un adjetivo con mayúscula: *ein deutscher Mann*, *Deutscher*. *Deutsch* es el idioma."),

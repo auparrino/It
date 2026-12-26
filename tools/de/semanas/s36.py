@@ -151,8 +151,10 @@ WEEK = {
             {
                 "h": "El camino inverso: de relativa a participio",
                 "r": "Para escribirlo vos, sacá la palabra que abre y el verbo chico, y meté lo demás adelante: *die Frau, die am Fenster sitzt* pasa a *die **am Fenster sitzende** Frau*.",
-                "p": ["Si lo hace ella, *-nd*. Si se lo hicieron, el de *ge-*.",
-                 "Funciona solo si la cosa manda en esa parte. *Der Mann, **dem** ich geholfen habe* no se puede pasar."],
+                "p": [("Si lo está haciendo, *-nd*. Si se lo hicieron, el de *ge-*. Con los verbos de *sein* "
+     "que cuentan una llegada o un cambio, lo que ya pasó también va con el de *ge-*: *die "
+     "angekommenen Gäste*. "),
+    " Funciona solo si la cosa manda en esa parte. *Der Mann, **dem** ich geholfen habe* no se puede pasar."],
                 "table": {"head": ["Relativa", "Atributo"], "rows": [
                     ["die Frau, die am Fenster sitzt", "die am Fenster sitzende Frau"],
                     ["das Auto, das letzte Woche repariert wurde", "das letzte Woche reparierte Auto"],

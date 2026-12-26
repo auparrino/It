@@ -640,7 +640,8 @@
    "Ich warte seit einer Woche auf eine Antwort von dir."
   ],
   "de23-013": [
-   "Es wird Regen geben."
+   "Es wird Regen geben.",
+   "Es regnet gleich."
   ],
   "de23-046": [
    "Ich schreibe mir das auf, um es nicht zu vergessen.",
@@ -1098,7 +1099,8 @@
   ],
   "de19-091": [
    "Was ist Ihr Beruf?",
-   "Was arbeiten Sie?"
+   "Was arbeiten Sie?",
+   "Als was arbeiten Sie?"
   ],
   "de20-124": [
    "Ich arbeite hier seit drei Monaten."
@@ -1478,6 +1480,96 @@
    "seit",
    "seitdem",
    "wenn"
+  ],
+  "de03-108": [
+   "Wo ist das Handy? Es ist da."
+  ],
+  "de04-017": [
+   "Ich studiere Deutsch."
+  ],
+  "de07-043": [
+   "Soll ich mitkommen?"
+  ],
+  "de12-095": [
+   "Wir sind müde gewesen."
+  ],
+  "de14-012": [
+   "zum"
+  ],
+  "de14-015": [
+   "Ich fahre in den Park.",
+   "Ich gehe zum Park."
+  ],
+  "de14-051": [
+   "einige"
+  ],
+  "de14-084": [
+   "Der Kater läuft in die Küche."
+  ],
+  "de16-071": [
+   "Ich komme auch aus Argentinien."
+  ],
+  "de16-089": [
+   "Welche Stadt ist die schönste?"
+  ],
+  "de16-104": [
+   "Morgen wird es kalt und es schneit."
+  ],
+  "de17-037": [
+   "Wie geht es dir?",
+   "Wie geht's dir?"
+  ],
+  "de17-092": [
+   "Hast du Zahnschmerzen?",
+   "Tut der Zahn dir weh?"
+  ],
+  "de19-086": [
+   "Kann ich die Zeitung mitnehmen?"
+  ],
+  "de20-100": [
+   "Das Paket ist für meinen Papa."
+  ],
+  "de21-072": [
+   "Dennoch"
+  ],
+  "de23-101": [
+   "Es wird morgen regnen."
+  ],
+  "de24-073": [
+   "ist"
+  ],
+  "de26-037": [
+   "Aufgrund"
+  ],
+  "de26-041": [
+   "aufgrund"
+  ],
+  "de27-057": [
+   "Ich habe die Jacke im Auto liegen gelassen.",
+   "Ich habe meine Jacke im Auto liegen gelassen."
+  ],
+  "de28-087": [
+   "Lass uns das Thema wechseln.",
+   "Lasst uns das Thema wechseln.",
+   "Lassen Sie uns das Thema wechseln."
+  ],
+  "de29-067": [
+   "Wir bestellen zwei Kaffee.",
+   "Wir bestellten zwei Kaffee.",
+   "Wir haben zwei Kaffees bestellt."
+  ],
+  "de29-097": [
+   "Mit einer guten Note habe ich die Prüfung bestanden.",
+   "Ich bestand die Prüfung mit einer guten Note."
+  ],
+  "de30-071": [
+   "Dieser Wagen verbraucht viel Benzin."
+  ],
+  "de32-072": [
+   "kocht"
+  ],
+  "de35-064": [
+   "Sie fragte mich, wann ich morgen Zeit habe."
   ]
  },
  "quitar": {
@@ -1883,12 +1975,115 @@
   },
   "de45-018": {
    "prompt": "Elegí cómo queda la palabra (saludo informal a un hombre)."
+  },
+  "de02-062": {
+   "note": "En la pregunta con W el verbo va en la posición 2, pegado a la palabra W, y el sujeto detrás: *Wo wohnst du?*"
+  },
+  "de03-074": {
+   "note": "*Die Tür*: acá el género coincide con el castellano, pero no siempre pasa."
+  },
+  "de03-108": {
+   "note": "*Das Handy* → *es*. En alemán «está» no puede quedar solo: hay que decir quién está, acá *es*."
+  },
+  "de04-087": {
+   "note": "*Zeit* va sin artículo, así que se niega con *kein*: *Ich habe keine Zeit*. «No tengo tiempo» invita a poner *nicht*, pero acá no va."
+  },
+  "de09-019": {
+   "note": "*du vergisst → Vergiss!* Se saca la *-t* y queda *vergiss*, con ss."
+  },
+  "de09-055": {
+   "note": "Imperativo de *du*: la forma de *du* sin *du* y sin *-st*: *du gehst → Geh!* (*Gehe!* también existe y se ve más por escrito)."
+  },
+  "de12-049": {
+   "note": "Tiempo antes que lugar: *morgen nach Berlin*. En castellano podés decir «a Berlín mañana»; en alemán, primero el cuándo."
+  },
+  "de12-056": {
+   "note": "*der Koffer, –*: casi todos los masculinos en *-er* no suman terminación en plural (algunos llevan diéresis: *Bruder → Brüder*). El plural «Koffers» no existe. No te cuenta como error, pero en alemán los sustantivos van siempre con mayúscula."
+  },
+  "de12-061": {
+   "note": "Acusativo femenino = igual que el nominativo: *nächste Woche*. Así, sin preposición, ya dice «la semana que viene»."
+  },
+  "de12-065": {
+   "note": "«Algún día» es *eines Tages* o *irgendwann*. El presente alcanza para el futuro."
+  },
+  "de12-095": {
+   "note": "*Sind* → *waren*. Con *sein* lo más común es *waren*, aunque *sind … gewesen* también está bien."
+  },
+  "de13-122": {
+   "note": "*Student* es de los masculinos que suman *-en*. Queda sin nada cuando hace la acción (*der Student*) o va después de *sein* (*er ist Student*). Acá recibe la ayuda: *dem Studenten*."
+  },
+  "de16-089": {
+   "note": "*Schönsten* con *-n* no va. Sin nada detrás decís *am schönsten*. *die schönste* también sirve, porque se sobreentiende «ciudad»."
+  },
+  "de17-061": {
+   "note": "*die Drogerie* es más bien una perfumería: tiene algún remedio suave, pero los de receta se compran en la *Apotheke*. No te cuenta como error, pero en alemán los sustantivos van siempre con mayúscula."
+  },
+  "de17-104": {
+   "prompt": "Sofía se cayó y se quebró la pierna. Encontrá el error: tocá la palabra que está mal y corregila."
+  },
+  "de17-117": {
+   "note": "Con *egal*, la persona a la que le da igual va en dativo: a ella, *ihr*."
+  },
+  "de18-084": {
+   "note": "*Lernt* va segundo, como siempre. *Arbeitet* va al final por *weil*."
+  },
+  "de18-122": {
+   "note": "El castellano dice «es una lástima» sin sujeto. En alemán, al escribir, hay que poner *es*. Hablando también se dice solo *Schade, dass…*."
+  },
+  "de19-049": {
+   "note": "Acá no hay artículo, solo el número, y el número no cambia el adjetivo. Va con *-e*: *drei ältere Brüder*."
+  },
+  "de19-071": {
+   "note": "Con *einen* va *-en*: *einen neuen Chef*. La *-er* de *ein neuer Chef* es para cuando el jefe hace algo o va después de *ist*."
+  },
+  "de19-084": {
+   "note": "Traer algo es llegar con eso: *mitbringen* → *mitgebracht*."
+  },
+  "de20-055": {
+   "note": "Para ir hasta un lugar con artículo, como acá, *bis* no va solo: se arma *bis zum* o *bis zur*. El caso lo pone *zu* (dativo)."
+  },
+  "de22-102": {
+   "note": "«Esperar el tren» es *auf den Zug warten*. *Warten für* no sirve para eso: es copiar el «wait for» del inglés."
+  },
+  "de24-093": {
+   "note": "*Der* suena dos veces: el primero es «el» y el segundo es «que»."
+  },
+  "de25-101": {
+   "stem": "Ich würde gern nach Spanien fahre.",
+   "answer": "Ich würde gern nach Spanien fahren."
+  },
+  "de27-057": {
+   "note": "Sin otro verbo, el participio es *gelassen*. También se dice *im Auto liegen lassen* o *liegen gelassen*: las dos formas valen."
+  },
+  "de28-063": {
+   "note": "Una vez en el pasado → *als* (o *nachdem* + Plusquamperfekt). Para algo que pasó una sola vez en el pasado no va *wenn*."
+  },
+  "de29-025": {
+   "note": "La pareja de *nicht nur* es *sondern auch*. *aber* solo no sirve en su lugar."
+  },
+  "de30-056": {
+   "note": "*kommen* hace el Perfekt con *sein* (*ich bin gekommen*), así que el irreal también: *ich wäre gekommen*. El castellano dice «habría» para todo; el alemán usa *hätte* o *wäre* según el verbo vaya con *haben* o con *sein*."
+  },
+  "de31-060": {
+   "note": "Repaso de la semana 16: igualdad (*so*, *genauso* + adjetivo) → *wie*. Con el comparativo va *als*: *lauter als*."
+  },
+  "de28-011": {
+   "note": "*wir hatten gekauft*: la compra fue antes de que cancelaran. *wir haben gekauft* no dice que haya sido antes."
+  },
+  "de32-051": {
+   "note": "Una decisión en alemán no se «hace» ni se «toma» con *machen* o *nehmen*: se dice *eine Entscheidung treffen*. El verbo de estas combinaciones se aprende pegado al sustantivo."
+  },
+  "de33-073": {
+   "note": "Es un asiento: *Platz*. *Ort* es un lugar del mapa o el sitio donde pasa algo."
+  },
+  "de34-088": {
+   "note": "Repaso de la semana 25: lo que harías → *würde* + infinitivo. *wurde* es pasado (o pasiva) y *worden* es solo de la pasiva (*ist* o *war … worden*)."
+  },
+  "de35-010": {
+   "note": "La raíz del infinitivo, con su diéresis, más *-e*: *er müsse*."
   }
  },
  "sacar": {
-  "de04-017": [
-   "Ich studiere Deutsch."
-  ],
   "de06-080": [
    "Ich möchte einen Tee und ein Brot.",
    "Ich hätte gern einen Tee und ein Brot.",
@@ -2029,6 +2224,9 @@
   "de45-048": [
    "Der Antrag muss bis Freitag eingereicht werden.",
    "Der Antrag muss bis Freitag abgegeben werden."
+  ],
+  "de25-101": [
+   "Ich würde gern fahren nach Spanien."
   ]
  },
  "porque": {

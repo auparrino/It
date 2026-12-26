@@ -37,7 +37,9 @@ WEEK = {
             {
                 "h": "Qué son las partículas modales",
                 "r": "Son palabritas como *ja*, *doch*, *mal*, *halt*. No agregan información: dicen cómo te lo tomás. Hacen lo mismo que nuestros «che», «pero si…», «dale» o «y bueno».",
-                "p": ["Van en el medio, después del verbo y de *mir*, *dir* o *es*, y se dicen sin fuerza. Nunca abren ni cierran la frase."],
+                "p": [("Van en el medio, después del verbo y de *mir*, *dir* o *es*, y se dicen sin fuerza. "
+     "Nunca abren la frase. Al final quedan solo si no hay nada más para poner detrás: *Guck "
+     "mal!*")],
                 "table": {"head": ["Sin partícula", "Con partícula", "Matiz"], "rows": [
                     ["Komm her.", "Komm doch mal her.", "más amable, invitación"],
                     ["Was ist los?", "Was ist denn los?", "interés, preocupación"],
@@ -51,7 +53,7 @@ WEEK = {
                 "warn": "Casi todas tienen además otro significado. *Ja* es «sí» y *schon* es «ya», pero acá no se traducen así.",
                 "q": [
                     q("¿Dónde va una partícula modal?", "en el campo medio, después del verbo conjugado", ["en el campo medio, después del verbo conjugado", "siempre en la posición 1", "al final, después de todo"],
-                      why="Nunca abre ni cierra la oración: vive en el medio, casi siempre después de los pronombres."),
+                      why="Nunca abre la oración: vive en el medio, casi siempre después de los pronombres."),
                     q("*Was ist denn los?* suena…", "interesado o preocupado", ["interesado o preocupado", "más formal", "más distante y frío"],
                       why="*denn* en una pregunta muestra interés: «¿qué pasa?». No la hace ni formal ni fría."),
                 ],

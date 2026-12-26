@@ -135,7 +135,7 @@ WEEK = {
                 ],
                 "warn": "*Er **soll** reich sein*, lo dicen los demás. *Er **will** reich sein*, lo dice él.",
                 "q": [
-                    q("*Er will den ganzen Abend zu Hause gewesen sein.* ¿Quién lo afirma?", "él mismo", ["él mismo", "otras personas", "el que habla"],
+                    q("*Er will den ganzen Abend zu Hause gewesen sein.* ¿Quién lo afirma?", "él mismo", ["él mismo", "otras personas", "el que escribe la frase"],
                       why="*will* + infinitivo perfecto es su propia versión, y uno la escucha con dudas. Lo que dicen otros va con *soll*."),
                     q("«Ella asegura haber pagado la cuenta»: *Sie ___ die Rechnung bezahlt haben.*", "will", ["will", "soll", "dürfte"],
                       why="«Asegura» de sí misma: *will … bezahlt haben*. Con *soll* lo contarían otros."),

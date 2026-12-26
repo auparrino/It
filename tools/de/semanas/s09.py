@@ -47,7 +47,9 @@ WEEK = {
             },
             {
                 "h": "Imperativo con du",
-                "r": "A un amigo, sacale *du* y el *-st* a la forma de siempre: *du gehst* da *geh!*, ¡andá!; *du nimmst* da *nimm!*, ¡tomá!",
+                "r": ("A un amigo, sacale *du* y el *-st* a la forma de siempre: *du gehst* da *geh!*, ¡andá!; "
+    "*du nimmst* da *nimm!*, ¡tomá! Si antes del final ya había una *s*, sacá solo la *t*: "
+    "*du liest* da *lies!*, ¡leé!"),
                 "p": ["Los que cambian *a* por *ä* acá vuelven atrás: *du fährst*, pero *fahr!* Los que cambian la *e* la mantienen cambiada: *nimm!*, *lies!*"],
                 "table": {"head": ["Infinitivo", "Presente (du)", "Imperativo (du)"], "rows": [
                     ["gehen", "du gehst", "Geh!"],
@@ -66,7 +68,10 @@ WEEK = {
                     ["*Sei* bitte leise!", "¡Hacé silencio, por favor!"],
                 ],
                 "warn": "No se dice a quién le hablás: *komm!*, y no *komm du!*",
-                "more": ["En registro cuidado a veces se agrega *-e*: *Gehe!*, *Komme!* Es correcto pero suena anticuado. Con los verbos que cambian *e → i* nunca: *Nimm!*, no «Nimme!».", "Si la raíz termina en *-t* o *-d*, esa *-e* va siempre: *Arbeite!*, *Warte!* (esperá)."],
+                "more": [("En registro cuidado a veces se agrega *-e*: *Gehe!*, *Komme!* Es correcto pero suena "
+     "anticuado. Con los verbos que cambian *e → i* nunca: *Nimm!*, no «Nimme!». "),
+    (" Si la raíz termina en *-t* o *-d*, esa *-e* casi siempre va: *Arbeite!*, *Warte!* "
+     "(esperá). Hay excepciones, como *Halt!* (¡pará!).")],
                 "q": [
                     q("Imperativo con *du* de *nehmen*:", "Nimm!", ["Nimm!", "Nehmt!", "Nimmst!"],
                       why="Se saca la *-st* de *du nimmst* y queda *Nimm!*, con la *i*. *Nehmt!* es para varios."),

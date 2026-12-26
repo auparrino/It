@@ -63,7 +63,9 @@ WEEK = {
             },
             {
                 "h": "Saludo y despedida",
-                "r": "Se abre con *Sehr geehrt**er** Herr Müller,* o *Sehr geehrt**e** Frau Weber,* y una coma. Lo que sigue empieza con minúscula. Se cierra con *Mit freundlichen Grüßen*, sin coma.",
+                "r": ("Se abre con *Sehr geehrt**er** Herr Müller,* o *Sehr geehrt**e** Frau Weber,* y una "
+    "coma. Lo que sigue empieza con minúscula, salvo que sea una palabra que siempre lleva "
+    "mayúscula, como *Sie* o *Ihr*. Se cierra con *Mit freundlichen Grüßen*, sin coma."),
                 "table": {"head": ["Registro", "Saludo", "Despedida"], "rows": [
                     ["formal, destinatario desconocido", "Sehr geehrte Damen und Herren,", "Mit freundlichen Grüßen"],
                     ["formal, con nombre", "Sehr geehrte Frau Dr. Schmidt, / Sehr geehrter Herr Weber,", "Mit freundlichen Grüßen"],
@@ -100,7 +102,8 @@ WEEK = {
                     ["*Hiermit* kündige ich meinen Vertrag fristgerecht zum 31. März.", "Por la presente rescindo mi contrato, en término, al 31 de marzo."],
                     ["*Bezug nehmend auf* Ihr Schreiben vom 3. Mai teile ich Ihnen mit, dass …", "En referencia a su carta del 3 de mayo, le comunico que …"],
                 ],
-                "warn": "*Sie*, *Ihnen* e *Ihr*, de «usted», van siempre con mayúscula. Con minúscula son «ella» o «ellos».",
+                "warn": ("*Sie*, *Ihnen* e *Ihr*, de «usted», van siempre con mayúscula. Con minúscula, *sie* e "
+    "*ihnen* son «ella» o «ellos»."),
                 "more": ["*Bezug nehmend auf* también se escribe junto: *bezugnehmend auf*. Las dos grafías están admitidas."],
                 "q": [
                     q("En *Ich danke Ihnen*, *Ihnen* es…", "usted (formal)", ["usted (formal)", "ellos", "ella"],

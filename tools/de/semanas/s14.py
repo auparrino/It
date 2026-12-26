@@ -43,7 +43,10 @@ WEEK = {
                     ["Wir gehen *in den* Park.", "Vamos al parque."],
                 ],
                 "warn": "Nuestro «en» tapa la diferencia: «lo pongo **en** la mesa» y «está **en** la mesa». En alemán, *auf **den** Tisch* y *auf **dem** Tisch*.",
-                "more": ["Ojo: la regla *wo/wohin* es solo para **lugares**. Cuando estas preposiciones hablan de **tiempo**, van **con dativo** (salvo *über*: *übers Wochenende*, con acusativo): *am Montag, im Mai, vor einer Woche, in einem Monat, zwischen 8 und 9 Uhr*. «In einen Monat» está mal aunque «vaya hacia el futuro»."],
+                "more": [("Ojo: la regla *wo/wohin* es solo para **lugares**. Cuando estas preposiciones hablan de "
+     "**tiempo**, casi siempre van **con dativo**: *am Montag, im Mai, vor einer Woche, in "
+     "einem Monat, zwischen 8 und 9 Uhr*. Con *über* va acusativo: *übers Wochenende*. «In "
+     "einen Monat» está mal aunque «vaya hacia el futuro».")],
                 "q": [
                     q("Completá: *Das Buch liegt auf ___ Tisch.*", "dem", ["dem", "den", "der"],
                       why="El libro ya está ahí: dónde, dativo, *auf dem Tisch*. *den* sería para cuando lo ponés."),
@@ -87,7 +90,7 @@ WEEK = {
                     ["in das", "ins", "acusativo (Wohin?)"],
                     ["an dem", "am", "dativo (Wo?)"],
                     ["an das", "ans", "acusativo (Wohin?)"],
-                    ["auf das", "aufs", "acusativo (coloquial)"],
+                    ["auf das", "aufs", "acusativo (muy común)"],
                 ]},
                 "ex": [
                     ["Ich bin *im* Wohnzimmer.", "Estoy en el living."],

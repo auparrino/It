@@ -105,9 +105,9 @@ WEEK = {
             },
             {
                 "h": "Ordenar, sumar, contrastar, concluir",
-                "r": ("Las palabras que ordenan un texto van primero, y enseguida va el verbo, sin coma: "
-    "***darüber hinaus ist** die Methode billig*, además, el método es barato. Igual van "
-    "***demnach***, por lo tanto, y ***zunächst***, en primer lugar."),
+                "r": ("Las palabras que ordenan un texto suelen ir primero, y entonces el verbo va enseguida, "
+    "sin coma: ***darüber hinaus ist** die Methode billig*, además, el método es barato. "
+    "Igual van ***demnach***, por lo tanto, y ***zunächst***, en primer lugar."),
                 "table": {"head": ["Función", "Conectores"], "rows": [
                     ["ordenar", "zunächst, erstens / zweitens, anschließend, schließlich, zuletzt"],
                     ["sumar", "darüber hinaus, des Weiteren, ferner, außerdem, zudem"],

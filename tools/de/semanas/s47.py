@@ -110,14 +110,14 @@ WEEK = {
                     ["después del tiempo", "Er kommt heute nicht."],
                     ["antes del participio o el infinitivo", "Ich habe das Buch nicht gelesen."],
                     ["antes de la dirección o el lugar", "Wir fahren nicht nach Berlin."],
-                    ["antes del predicativo", "Das Essen ist nicht schlecht."],
+                    ["antes de cómo es algo", "Das Essen ist nicht schlecht."],
                     ["antes del objeto con preposición", "Ich warte nicht auf ihn."],
                     ["antes del modo", "Sie fährt nicht schnell."],
                 ]},
                 "warn": "Nuestro «no» va delante del verbo. *Ich **nicht** kenne ihn* no existe.",
                 "q": [
                     q("Elegí la oración correcta.", "Ich habe ihn gestern nicht gesehen.", ["Ich habe ihn gestern nicht gesehen.", "Ich nicht habe ihn gestern gesehen.", "Ich habe ihn gestern gesehen nicht."],
-                      why="*nicht* va casi al final, justo antes del participio. Nunca delante del verbo conjugado."),
+                      why="*nicht* va casi al final, justo antes del participio. Acá no puede ir delante de *habe*."),
                     q("Elegí la oración correcta.", "Er interessiert sich nicht für Politik.", ["Er interessiert sich nicht für Politik.", "Er nicht interessiert sich für Politik.", "Er interessiert nicht sich für Politik."],
                       why="*nicht* va antes del objeto con preposición, *für Politik*, y después de *sich*."),
                 ],
@@ -179,8 +179,8 @@ WEEK = {
             },
             {
                 "h": "El Nachfeld: lo que va después del verbo final",
-                "r": ("Casi nada va detrás del último verbo, salvo dos cosas. Una comparación, *ich habe ihn "
-    "öfter angerufen **als dich***. Y una parte larga con «que», *ich habe einen Mann "
+                "r": ("Casi nada va detrás del último verbo, sobre todo dos cosas. Una comparación, *ich habe "
+    "ihn öfter angerufen **als dich***. Y una parte larga con «que», *ich habe einen Mann "
     "getroffen, **der dich kennt***. Al hablar, a veces también se agrega ahí un detalle "
     "largo: *wir haben lange diskutiert **über die Zukunft des Projekts***. Ese último lugar "
     "se llama *Nachfeld*."),
@@ -193,7 +193,7 @@ WEEK = {
                 "q": [
                     q("¿Qué suena más natural?", "Ich habe ihn öfter angerufen als dich.", ["Ich habe ihn öfter angerufen als dich.", "Ich habe als dich ihn öfter angerufen.", "Ich habe ihn öfter als angerufen dich."],
                       why="La comparación con *als* sale afuera, detrás del participio. En el medio traba la oración."),
-                    q("¿Qué va normalmente en el Nachfeld?", "una relativa larga", ["una relativa larga", "un pronombre átono", "el sujeto"],
+                    q("¿Qué va normalmente en el Nachfeld?", "una relativa larga", ["una relativa larga", "un pronombre corto", "el sujeto"],
                       why="Una relativa larga pesa: se deja para después del verbo final. Un pronombre va siempre temprano."),
                 ],
             },

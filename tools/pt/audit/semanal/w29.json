@@ -170,7 +170,7 @@
    "id": "vocab a rescisão",
    "lang": "regla",
    "severidad": "duda",
-   "actual": "De *rescindir*: fin del contrato y la liquidación. Ahí se cobra el *FGTS*, el fondo del trabajador.",
+   "actual": "De *rescindir*: fin del contrato y la liquidación. Si lo despiden sin causa, ahí puede sacar el *FGTS*, un fondo del trabajador.",
    "propuesta": "«...Según el tipo de despido se puede retirar el FGTS, el fondo de garantía del trabajador.»",
    "motivo": "El saque del FGTS depende del tipo de rescisión (no en renuncia, por ejemplo)."
   },

@@ -227,7 +227,9 @@ WEEK = {
             {
                 "h": "Wer …, (der) …: el que…",
                 "r": "«El que ríe último» es ***wer** zuletzt **lacht***, con el verbo al final. Después sigue el otro verbo: ***wer** zuletzt lacht, **lacht** am besten*.",
-                "p": ["Si a esa persona le pasa algo con dativo, empieza con *wem*, y después se la retoma con *der*: ***wem** das nicht passt, **der** kann gehen*, al que no le guste, que se vaya."],
+                "p": [("Si a esa persona le pasa algo con dativo, empieza con *wem*. Después se la retoma según "
+     "lo que haga en la segunda parte: ***wem** das nicht passt, **der** kann gehen*, al que "
+     "no le guste, que se vaya.")],
                 "table": {"head": ["Parte con wer", "Principal", "Castellano"], "rows": [
                     ["Wer zuletzt lacht,", "lacht am besten.", "El que ríe último ríe mejor."],
                     ["Wer rastet,", "*der* rostet.", "El que se detiene se oxida."],
@@ -294,7 +296,7 @@ WEEK = {
                [
                 "groß",
                 "riesengroß",
-                "un gigante"
+                "gigantesco"
                ]
               ]
              },

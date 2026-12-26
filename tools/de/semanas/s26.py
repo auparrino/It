@@ -73,7 +73,9 @@ WEEK = {
             },
             {
                 "h": "El adjetivo en genitivo: siempre -en",
-                "r": "El adjetivo lleva siempre *-en*: *wegen des schlecht**en** Wetters*, *die Farbe der neu**en** Tasche*. No hay nada que elegir.",
+                "r": ("Cuando delante hay un artículo o *mein*, *dein* y los demás, el adjetivo lleva *-en*: "
+    "*wegen des schlecht**en** Wetters*, *die Farbe der neu**en** Tasche*. No hay nada que "
+    "elegir."),
                 "ex": [
                     ["wegen *des schlechten* Wetter*s*", "por el mal tiempo"],
                     ["die Abfahrt *des letzten* Zug*es*", "la salida del último tren"],
@@ -101,7 +103,8 @@ WEEK = {
                     ["*Trotz des* Regen*s* sind wir spazieren gegangen.", "A pesar de la lluvia salimos a caminar."],
                     ["*Trotz der* langen Wartezeit war der Service gut.", "A pesar de la larga espera, la atención fue buena."],
                 ],
-                "warn": "Van con una cosa. Si lo que sigue tiene un verbo, es *weil*: ***weil** es regnet*.",
+                "warn": ("*Wegen* y *trotz* van con una cosa, no con un verbo. Si la causa tiene verbo, es "
+    "*weil*: ***weil** es regnet*."),
                 "more": [
                     "En el habla vas a oír *wegen dem Wetter* (con dativo). Es muy común, pero en lo escrito va genitivo: *wegen des Wetters*.",
                     "Con pronombres hay formas especiales: *meinetwegen* (por mí; también «por mí, está bien»), *deinetwegen* (por vos, por tu culpa).",

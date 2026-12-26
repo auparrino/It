@@ -44,7 +44,7 @@ WEEK = {
                 ],
                 "tip": "Para acordarte de las cinco, armá una palabra con las iniciales: **DOGFU**.",
                 "more": [
-                    "*bis* (hasta) también va con acusativo, pero casi siempre **sin artículo**: *bis Freitag, bis 2030, bis Berlin, bis morgen*. Si hace falta artículo, se le suma *zu* y manda el dativo: *bis **zum** Bahnhof, bis **zur** Ampel, bis **zum** 1. Mai*.",
+                    "*bis* (hasta) también va con acusativo, pero casi siempre **sin artículo**: *bis Freitag, bis 2030, bis Berlin, bis morgen*. Si hace falta artículo, se le suma otra preposición, que casi siempre es *zu*, con dativo: *bis **zum** Bahnhof, bis **zur** Ampel, bis **zum** 1. Mai*.",
                 ],
                 "q": [
                     q("Completá: *Das Geschenk ist für ___ Bruder.*", "meinen", ["meinen", "meinem", "mein"],
@@ -163,7 +163,7 @@ WEEK = {
                 "table": {"head": ["Castellano", "Alemán"], "rows": [
                     ["desde hace un año", "seit einem Jahr"],
                     ["desde hace una semana", "seit einer Woche"],
-                    ["hace tres meses", "seit drei Monaten"],
+                    ["desde hace tres meses", "seit drei Monaten"],
                     ["desde el lunes", "seit Montag"],
                     ["desde 2020", "seit 2020"],
                     ["¿desde cuándo?", "Seit wann?"],

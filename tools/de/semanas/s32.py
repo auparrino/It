@@ -97,8 +97,9 @@ WEEK = {
                 "r": ("Muchas de estas expresiones se arman con uno de tres verbos. «Tomar una decisión» es "
     "*eine Entscheidung **treffen***. «Presentar una solicitud» es *einen Antrag "
     "**stellen***. «Tener consideración con alguien» es *Rücksicht **nehmen** auf*."),
-  "p": [("No traduzcas el verbo, porque solo quiere decir otra cosa: *treffen* es «encontrarse», "
-     "y acá no hay ningún encuentro. Aprendé las dos palabras juntas, como si fueran una.")],
+  "p": [("No traduzcas el verbo, porque suelto quiere decir otra cosa: *treffen* es "
+     "«encontrarse», y acá no hay ningún encuentro. Aprendé las dos palabras juntas, como si "
+     "fueran una.")],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["eine Entscheidung treffen", "tomar una decisión"],
                     ["eine Vereinbarung treffen", "llegar a un acuerdo"],
@@ -157,7 +158,8 @@ WEEK = {
                     ["Kannst du *der Chefin Bescheid sagen*?", "¿Le podés avisar a la jefa?"],
                     ["*Weißt* du über das neue Projekt *Bescheid*?", "¿Estás al tanto del proyecto nuevo?"],
                 ],
-                "warn": "Al que le avisás va con *mir*, y *Bescheid* va sin artículo. *Der Bescheid*, con artículo, es la carta que te manda una oficina pública.",
+                "warn": ("Cuando te avisan a vos, se dice *mir*, no *mich*: *sag mir Bescheid*. *Bescheid* va sin "
+    "artículo. *Der Bescheid*, con artículo, es la carta que te manda una oficina pública."),
                 "more": ["Más formal que *Bescheid sagen*: *jemanden in Kenntnis setzen* (poner a alguien en conocimiento). En un mail: *Bitte setzen Sie mich in Kenntnis, sobald…*"],
                 "q": [
                     q("Completá: *Sag ___ bitte Bescheid!*", "mir", ["mir", "mich", "zu mir"],
@@ -168,7 +170,8 @@ WEEK = {
             },
             {
                 "h": "¿Para qué usarlas? Registro y matiz",
-                "r": "Suenan a oficina y a diario. *Wir **treffen** morgen eine **Entscheidung*** va en un mail de trabajo. A un amigo le decís *wir **entscheiden** morgen*.",
+                "r": ("Suenan a oficina y a noticiero. *Wir **treffen** morgen eine **Entscheidung*** va en un "
+    "mail de trabajo. A un amigo le decís *wir **entscheiden** morgen*."),
                 "p": ["Algunas no tienen reemplazo, y las usás siempre: *eine Rolle **spielen***, tener importancia; *in Kraft **treten***, entrar en vigor."],
                 "table": {"head": ["Más coloquial", "Más formal (Nomen-Verb-Verbindung)"], "rows": [
                     ["Wir entscheiden morgen.", "Wir treffen morgen eine Entscheidung."],

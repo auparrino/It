@@ -39,7 +39,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "modal + participio + werden",
-                "r": "«Hay que arreglar la calefacción» es *die Heizung **muss repariert werden***. *Muss* va en su lugar, y al final el verbo en *ge-* con *werden*.",
+                "r": ("«Hay que arreglar la calefacción» es *die Heizung **muss repariert werden***. *Muss* va "
+    "en su lugar, y al final van la forma del verbo que usás en *ich habe repariert* y "
+    "después *werden*."),
                 "p": ["*Muss* sigue a lo que se arregla. Uno, *der Drucker **muss** repariert werden*. Varios, *die Fenster **müssen** geputzt werden*. *Werden* no cambia."],
                 "table": {"head": ["Activa con man", "Pasiva con modal"], "rows": [
                     ["Man muss den Drucker reparieren.", "Der Drucker muss repariert werden."],
@@ -124,7 +126,9 @@ WEEK = {
             },
             {
                 "h": "¿worden o geworden?",
-                "r": "Si hay otro verbo en *ge-* antes, *worden*: *die Straße ist **gesperrt worden***, cortaron la calle. Si *werden* está solo y quiere decir «ponerse», *geworden*: *es ist kalt **geworden***.",
+                "r": ("Si antes hay otro verbo, como en *die Straße ist **gesperrt worden*** (cortaron la "
+    "calle), va *worden*. Si *werden* está solo y quiere decir «ponerse», *geworden*: *es "
+    "ist kalt **geworden***."),
                 "table": {"head": ["Uso", "Ejemplo", "Castellano"], "rows": [
                     ["werden solo → geworden", "Er ist Arzt geworden.", "Se recibió de médico."],
                     ["werden solo → geworden", "Es ist kalt geworden.", "Se puso frío."],

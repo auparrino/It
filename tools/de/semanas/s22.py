@@ -184,7 +184,7 @@ WEEK = {
             },
             {
                 "h": "darauf, dass…: anunciar una oración",
-                "r": "A veces lo que esperás es una frase entera: «tengo ganas de **que vengas**». En alemán, *ich freue mich **darauf, dass** du kommst*. *Darauf* avisa que ahora viene qué.",
+                "r": "A veces lo que esperás es una frase entera: «tengo ganas de **que vengas**». En alemán, *ich freue mich **darauf, dass** du kommst*. *Darauf* avisa que ahora viene la explicación de qué es.",
                 "p": ["Se arma en dos pasos. Primero el verbo con su *da-*, como si la frase terminara ahí. Después una coma y *dass*, con el verbo al final."],
                 "ex": [
                     ["Ich freue mich *darauf*, *dass* wir uns bald sehen.", "Tengo ganas de que nos veamos pronto."],
@@ -193,7 +193,7 @@ WEEK = {
                     ["Es geht *darum*, *dass* alle mitmachen.", "Se trata de que todos participen."],
                 ],
                 "more": ["Con *es geht um* (se trata de) el *darum* es obligatorio: *Es geht darum, dass…*. Con *sich freuen* o *sich ärgern* muchas veces se omite en el habla: *Ich freue mich, dass du da bist.*",
-                         "Sin preposición, el cartel es ***es***: *Es freut mich, dass du kommst* (me alegra que vengas), *Ich finde **es** wichtig, dass…*, *Es ist schade, dass…*. Si la oración con *dass* pasa **adelante**, el *es* desaparece: *Dass du kommst, freut mich* (nunca «Dass du kommst, freut es mich»). En castellano no hay nada parecido: «me alegra que…» no lleva ningún «lo»."],
+                         "Sin preposición, lo que anuncia la oración que viene es ***es***: *Es freut mich, dass du kommst* (me alegra que vengas), *Ich finde **es** wichtig, dass…*, *Es ist schade, dass…*. Si la oración con *dass* pasa **adelante**, el *es* desaparece: *Dass du kommst, freut mich* (nunca «Dass du kommst, freut es mich»). En castellano no hay nada parecido: «me alegra que…» no lleva ningún «lo»."],
                 "q": [
                     q("Completá: *Er ärgert sich ___, dass der Bus zu spät kommt.*", "darüber", ["darüber", "worüber", "über"],
                       why="*sich ärgern über*, y lo que da bronca viene después, con *dass*: *darüber* lo anuncia. *worüber* pregunta."),
@@ -203,7 +203,9 @@ WEEK = {
             },
             {
                 "h": "Medios e internet",
-                "r": "Cuando «sobre» o «de» dice el tema, es *über*: *sprechen **über***, *schreiben **über***, *diskutieren **über***. Va con acusativo.",
+                "r": ("Con *sprechen*, *schreiben* y *diskutieren*, de qué se habla va con *über*: *sprechen "
+    "**über***, *schreiben **über***, *diskutieren **über***. Va con acusativo. Con otros "
+    "verbos, el tema puede ir con *von*, como en *träumen **von***."),
                 "table": {"head": ["Verbo", "Castellano", "Ejemplo"], "rows": [
                     ["berichten über + Akk.", "informar sobre", "Die Zeitung berichtet über die Wahl."],
                     ["sich informieren über + Akk.", "informarse sobre", "Ich informiere mich im Internet über das Wetter."],

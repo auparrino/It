@@ -114,7 +114,10 @@ WEEK = {
                     ["Die Studierenden erklärten, sie *würden* morgen *protestieren*.", "Los estudiantes declararon que mañana van a protestar."],
                 ],
                 "warn": "Acá *hätten* no quiere decir «tendrían». Es solo «dicen que tienen».",
-                "more": ["*kämen* sale del Präteritum *kamen* + diéresis. Así se forma el Konjunktiv II de todos los verbos irregulares (*ging → ginge*, *blieb → bliebe*): lo ves en el bloque «Leer el Konjunktiv II de los irregulares», al final de esta parte."],
+                "more": [("*kämen* sale del Präteritum *kamen* + los dos puntitos. Así se arma el Konjunktiv II de "
+     "los verbos irregulares: al pasado se le agrega *-e* si no la tiene, y los puntitos solo "
+     "si la vocal es *a*, *o* o *u* (*ging → ginge*, *blieb → bliebe*). Lo ves en el bloque "
+     "«Leer el Konjunktiv II de los irregulares», al final de esta parte.")],
                 "q": [
                     q("Completá como en un diario (con el reemplazo): *Die Nachbarn sagen, sie ___ nichts gehört.*", "hätten", ["hätten", "haben", "habe"],
                       why="*sie haben* es igual en los dos modos: no se nota la cita, y se pasa al II, *hätten*. *habe* es de *er*."),
@@ -219,7 +222,7 @@ WEEK = {
                 "ex": [
                     ["Der Sprecher *betonte*, die Firma *habe* keine Fehler gemacht. Man *werde* die Vorwürfe prüfen.", "El vocero subrayó que la empresa no había cometido errores. Que se iban a examinar las acusaciones."],
                     ["Die Ministerin *dementierte*, dass sie zurücktreten *wolle*.", "La ministra desmintió que quisiera renunciar."],
-                    ["Die Polizei teilte mit, es *sei* niemand verletzt worden. (traducción: «La policía informó que nadie resultó herido.»)", "Según la policía, nadie resultó herido."],
+                    ["Die Polizei teilte mit, es *sei* niemand verletzt worden.", "La policía informó que nadie resultó herido."],
                 ],
                 "q": [
                     q("*Er dementierte den Bericht* significa…", "Desmintió el informe.", ["Desmintió el informe.", "Confirmó el informe.", "Escribió el informe."],
@@ -230,7 +233,9 @@ WEEK = {
             },
             {
                 "h": "Leer el Konjunktiv II de los irregulares",
-                "r": "En los libros vas a leer *er **käme*** en lugar de *er würde kommen*. Sale del pasado, con los puntitos y una *-e*: *kam*, *k**ä**m**e***, viniera; *ging*, *ging**e***, fuera.",
+                "r": ("En los libros vas a leer *er **käme*** en lugar de *er würde kommen*. Sale del pasado, "
+    "con una *-e* y, si la vocal es *a*, *o* o *u*, casi siempre con los puntitos: *kam*, "
+    "*k**ä**m**e***, viniera; *ging*, *ging**e***, fuera."),
                 "p": ["Al hablar no hace falta, alcanza con *würde*. Lo importante es no confundirlo al leer: *als sie **kam*** es «cuando vino», y *wenn sie **käme***, «si viniera»."],
                 "table": {"head": ["Infinitivo", "Präteritum", "Konjunktiv II"], "rows": [
                     ["kommen", "kam", "käme"],

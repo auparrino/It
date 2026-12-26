@@ -52,7 +52,7 @@ WEEK = {
                 ],
             },
             {
-                "h": "Separables con cambio vocálico",
+                "h": "Separables que además cambian la vocal",
                 "r": "Si el verbo de adentro cambia la vocal, la sigue cambiando cuando se separa. *Sehen* da *er sieht*, así que *fernsehen* (mirar tele) da *er **sieht fern***.",
                 "p": ["Igual con los que cambian la *a*: *anfangen* (empezar), *der Film **fängt** um acht **an***; *einladen* (invitar), *sie **lädt** uns **ein***."],
                 "table": {"head": ["Persona", "fernsehen", "anfangen", "einladen"], "rows": [
@@ -87,7 +87,7 @@ WEEK = {
                     ["Ich *besuche* Paul. (no se separa)", "Visito a Paul."],
                     ["Ich *verstehe* das nicht. (no se separa)", "No entiendo eso."],
                 ],
-                "tip": "Si el pedacito existe solo, como *auf*, *an* o *mit*, se separa. *Be* y *ver* solos no quieren decir nada, y se quedan.",
+                "tip": "*auf*, *an*, *mit*, *ein* y *aus* se separan. *be-*, *ver-* y *ge-* no se separan nunca.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich will heute einkaufen.", ["Ich will heute einkaufen.", "Ich will heute kaufen ein.", "Ich will einkaufen heute."],
                       why="Con un modal, el separable no se separa: va entero y al final de todo. *kaufen ein* nunca aparece así."),
@@ -98,8 +98,10 @@ WEEK = {
             {
                 "h": "Viertel: el cuarto",
                 "r": "*Viertel* es el cuarto de hora. «Y cuarto» es *Viertel **nach***, y «menos cuarto», *Viertel **vor***: *Viertel nach drei*, las tres y cuarto; *Viertel vor sieben*, las siete menos cuarto.",
-                "p": ["*Nach* es «después de» y *vor*, «antes de». Pensalo así y no hay que memorizar nada: *Viertel vor zehn*, un cuarto antes de las diez, 9:45.",
-                 "Con *halb* no hay *nach* ni *vor*, y nombra la hora que viene: *halb acht* son las siete y media."],
+                "p": [("*Nach* es «después de» y *vor*, «antes de». Pensalo así y no hay que memorizar nada: "
+     "*Viertel vor zehn*, un cuarto antes de las diez, 9:45. "),
+    (" Para decir «y media» no se usa *nach* ni *vor*: se dice *halb*, que nombra la hora que "
+     "viene. *Halb acht* son las siete y media.")],
                 "table": {"head": ["Hora", "En la calle", "Oficial"], "rows": [
                     ["8:15", "Viertel nach acht", "acht Uhr fünfzehn"],
                     ["8:30", "halb neun", "acht Uhr dreißig"],

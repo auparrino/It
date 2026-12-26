@@ -38,7 +38,7 @@ pack.data("el", "course.json").items.forEach(function (i) {
 ["it", "pt"].forEach(function (l) {
   var x = pack(l), co = pack.data(l, "course.json"), N = x.Engine.normalise; x.Juez.curso = co;
   co.items.forEach(function (i) {
-    if (i.type !== "translate") return;
+    if (i.type !== "translate" || /^Estas indicaciones/.test(i.prompt)) return;      // (from the plural to «tu»: the prompt is in the language)
     var s = i.stem.replace(/\s*\([^)]*\)/g, "").trim();
     if ([i.answer].concat(i.accept || []).some(function (a) { return N(a) === N(s); })) return;
     var J = x.Juez.juzga(i, s, { semana: 20 });

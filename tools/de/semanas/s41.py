@@ -74,7 +74,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Repaso: las formas del genitivo",
-                "r": "Todas las palabras de esta semana piden el «del» de la semana 26: *aufgrund **des** Streik**s***, *aufgrund **der** Krise*. El adjetivo, con *-en*.",
+                "r": ("Casi todas las palabras de esta semana piden el «del» de la semana 26: *aufgrund "
+    "**des** Streik**s***, *aufgrund **der** Krise*. El adjetivo, con *-en*."),
                 "p": ["Si la palabra va sola, sin artículo ni nada, no hay dónde mostrarlo, y se pone *von*: *aufgrund **von** Problemen*. Si hay un adjetivo, lo muestra él, con *-er*: *aufgrund technisch**er** Probleme*."],
                 "table": {"head": ["Género", "Con artículo", "Sin artículo"], "rows": [
                     ["masculino", "des starken Wettbewerbs / eines Fehlers", "starken Wettbewerbs"],

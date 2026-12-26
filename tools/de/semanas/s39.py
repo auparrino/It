@@ -233,7 +233,7 @@ WEEK = {
     "en el medio: *das Ziel **erreichen***, llegar a la meta, o *den Zug **erreichen***, "
     "alcanzar el tren."),
                 "q": [
-                    q("«Descubrir» →", "entdecken", ["entdecken", "erdecken", "verdecken"],
+                    q("«Descubrir» →", "entdecken", ["entdecken", "bedecken", "verdecken"],
                       why="*ent-* saca: quitar lo que tapaba, *entdecken*. *verdecken* hace lo contrario, tapar."),
                     q("Completá: *Wir haben das Ziel ___.* (logramos)", "erreicht", ["erreicht", "überreicht", "gereicht"],
                       why="*erreichen* es llegar a algo, lograrlo. *überreicht* es «entregado», y *gereicht*, «alcanzado con la mano»."),

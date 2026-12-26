@@ -234,7 +234,8 @@ WEEK = {
                     ["Was *hast* du *gemacht*? – Ich *bin* viel *gewandert*.", "¿Qué hiciste? – Hice mucho senderismo."],
                     ["*Hattet* ihr gutes Wetter? – Nein, es hat viel geregnet.", "¿Tuvieron buen tiempo? – No, llovió mucho."],
                 ],
-                "warn": "«Las vacaciones» son una sola cosa en alemán, *der Urlaub*. Por eso es *wie **war** der Urlaub?*, y no *waren*.",
+                "warn": ("*Der Urlaub*, las vacaciones, es una sola cosa en alemán. Por eso es *wie **war** der "
+    "Urlaub?*, y no *waren*."),
                 "q": [
                     q("Completá: *Wie ___ die Reise?*", "war", ["war", "hatte", "warst"],
                       why="El viaje es el sujeto y *war* es de *er/sie/es*: *Wie war die Reise?* *warst* es de *du*."),
@@ -270,10 +271,10 @@ WEEK = {
     "adelante. El masculino lleva *-en*: *jeden Tag*, todos los días, y *den ganzen Tag*, "
     "todo el día. Los demás quedan como siempre: *jede Woche*, todas las semanas, y *jedes "
     "Jahr*, todos los años."),
-                "p": [("Lo que se repite todas las semanas tiene una forma corta, con *-s* y en minúscula. "
-     "*Montags* es «los lunes» y *abends*, «a la noche». En cambio, *am Montag* es un lunes "
-     "en particular."),
-    "«Algún día» se dice *eines Tages*. Aprendelo entero, como una sola pieza."],
+                "p": [("Lo que se repite, como todos los lunes o todas las noches, tiene una forma corta, con "
+     "*-s* y en minúscula. *Montags* es «los lunes» y *abends*, «a la noche». En cambio, *am "
+     "Montag* es un lunes en particular. "),
+    " «Algún día» se dice *eines Tages*. Aprendelo entero, como una sola pieza."],
                 "table": {"head": ["Género", "jed- (todos/as)", "letzt- / nächst- / dies-"], "rows": [
                     ["der Tag, der Montag", "jeden Tag, jeden Montag", "letzten Montag, nächsten Sommer"],
                     ["die Woche", "jede Woche", "letzte Woche, diese Woche"],
@@ -287,7 +288,7 @@ WEEK = {
                     ["*Eines Tages* fahre ich nach Patagonien.", "Algún día voy a ir a la Patagonia."],
                 ],
                 "warn": ("«El año pasado» es *letztes Jahr*, sin nada adelante. También se dice *im letzten "
-    "Jahr*, pero siempre con *im*. Lo que no existe es *in letztem Jahr*."),
+    "Jahr*, con *im*. *In letztem Jahr* se oye, pero es mejor evitarlo."),
                 "more": ["*eines Tages* (un día, algún día) es una frase hecha, para contar o para soñar: aprendela entera. Igual *eines Abends* (una noche)."],
                 "q": [
                     q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"],

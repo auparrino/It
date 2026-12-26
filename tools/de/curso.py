@@ -62,8 +62,10 @@ WEEKS.append({
             {
                 "h": "Vocales, diéresis y diptongos",
                 "r": "Las vocales suenan como las tuyas, pero pueden durar más o menos, y eso cambia la palabra: *Beet*, con *e* larga, es un cantero; *Bett*, con *e* corta, una cama.",
-                "p": ["Mirá lo que viene después. Si hay dos consonantes, la vocal es corta: *Bett*, *Kind*. Si hay una *h* o la vocal está escrita dos veces, es larga: *Uhr*, *Tee*.",
-                 "Hay tres pares que no se leen letra por letra: *ei* suena «ai», *ie* es una «i» larga y *eu* suena «oi»."],
+                "p": [("Mirá lo que viene después. Si hay dos consonantes, la vocal suele ser corta: *Bett*, "
+     "*Kind*. Hay excepciones, como *Mond*, la luna, que tiene una *o* larga. Si hay una *h* "
+     "o la vocal está escrita dos veces, es larga: *Uhr*, *Tee*. "),
+    " Hay tres pares que no se leen letra por letra: *ei* suena «ai», *ie* es una «i» larga y *eu* suena «oi»."],
                 "table": {"head": ["Se escribe", "Suena", "Ejemplo"], "rows": [
                     ["a, e, i, o, u", "como en castellano, largas o cortas", "Name, Bett"],
                     ["vocal + h", "vocal larga; la h no suena", "Sohn, Uhr, fahren"],
@@ -395,7 +397,8 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "Los pronombres personales",
-                "r": "En alemán siempre hay que decir quién hace la acción. «Soy Ana» es *ich bin Ana*: si sacás *ich*, la frase queda rota.",
+                "r": ("En alemán, cuando contás o preguntás algo, tenés que decir quién hace la acción. «Soy "
+    "Ana» es *ich bin Ana*: si sacás *ich*, la frase queda rota."),
                 "p": ["Para nuestro «ustedes» hay dos palabras. Con amigos es *ihr*; con gente que tratás de usted, *Sie*.",
                  "La palabra *sie* vale por tres: «ella», «ellos» y, con mayúscula, «usted». Mirá el verbo que sigue. *Sie **ist*** es ella, una sola. *Sie **sind*** son ellos, y *Sie sind*, usted."],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
@@ -564,7 +567,8 @@ WEEKS.append({
             },
             {
                 "h": "El verbo, en segundo lugar",
-                "r": "En alemán el verbo va **siempre segundo**. Si empezás por el lugar, la persona pasa atrás: *ich wohne in Berlin*, pero *in Berlin **wohne ich***.",
+                "r": ("Cuando contás algo, el verbo va **segundo**. Si empezás por el lugar, la persona pasa "
+    "atrás: *ich wohne in Berlin*, pero *in Berlin **wohne ich***."),
                 "p": ["Segundo no quiere decir «la segunda palabra», sino la segunda cosa que decís. *In Berlin* son dos palabras, pero contestan una sola pregunta, dónde, y cuentan como una.",
                  "Para armar cualquier frase, poné primero una cosa, la que quieras. Después el verbo. Después, todo lo demás."],
                 "ex": [
@@ -721,8 +725,10 @@ WEEKS.append({
             {
                 "h": "Masculino, femenino y neutro",
                 "r": "Nosotros tenemos «el» y «la». El alemán tiene tres: *der* (masculino), *die* (femenino) y *das* (neutro, ni uno ni otro). *Der Mond*, *die Sonne*, *das Buch*.",
-                "p": ["No hay manera de adivinarlo por lo que la cosa es. Por eso la palabra se aprende junto con su artículo, de un tirón: *der Tisch*, *die Lampe*.",
-                 "Hasta la chica es neutra, *das Mädchen*. Lo decide el final *-chen*, el de los diminutivos: todo lo que termina así lleva *das*."],
+                "p": [("No hay manera de adivinarlo por lo que la cosa es. Por eso la palabra se aprende junto "
+     "con su artículo, de un tirón: *der Tisch*, *die Lampe*. "),
+    (" Hasta la chica es neutra, *das Mädchen*. Lo decide el final *-chen*, el de los "
+     "diminutivos: todos los diminutivos en *-chen* llevan *das*.")],
                 "table": {"head": ["Palabra", "Artículo", "Castellano"], "rows": [
                     ["Tisch", "der", "la mesa"],
                     ["Schlüssel", "der", "la llave"],
@@ -750,9 +756,13 @@ WEEKS.append({
             },
             {
                 "h": "Pistas para adivinar el género",
-                "r": "Muchas veces el final de la palabra te dice el artículo. Lo que termina en *-ung* lleva *die*: *die Wohnung*, el departamento; *die Zeitung*, el diario.",
-                "p": ["Las más seguras son *-ung*, *-heit* y *-ion*, siempre con *die*, y *-chen*, siempre con *das*. Las personas que hacen algo y terminan en *-er* llevan *der*: *der Lehrer*.",
-                 "La *-e* final es una pista más floja. Casi siempre es *die*, *die Lampe*, pero *der Name* y *der Junge* (el chico) no."],
+                "r": ("Muchas veces el final de la palabra te dice el artículo. Lo que termina en *-ung* casi "
+    "siempre lleva *die*: *die Wohnung*, el departamento; *die Zeitung*, el diario."),
+                "p": [("Las más seguras son *-ung*, *-heit* y *-ion*, casi siempre con *die*, y el diminutivo "
+     "*-chen*, siempre con *das*. Las personas que hacen algo y terminan en *-er* llevan "
+     "*der*: *der Lehrer*. "),
+    (" La *-e* final es una pista más floja. Casi siempre es *die*, *die Lampe*, pero *der "
+     "Name* y *der Junge* (el chico) no.")],
                 "table": {"head": ["Pista", "Género", "Ejemplos"], "rows": [
                     ["-chen, -lein", "das", "das Mädchen, das Brötchen"],
                     ["-ung, -heit, -keit", "die", "die Wohnung, die Freiheit"],
@@ -766,7 +776,7 @@ WEEKS.append({
                 "tip": "Anotá los *der* en azul, los *die* en rojo y los *das* en verde. Cuando dudes, te vas a acordar del color.",
                 "q": [
                     q("¿Qué artículo lleva *Zeitung* (diario)?", "die", ["die", "der", "das"],
-                      why="Las palabras en *-ung* son siempre femeninas: *die Zeitung*, *die Wohnung*."),
+                      why="Las palabras en *-ung* son casi siempre femeninas: *die Zeitung*, *die Wohnung*."),
                     q("¿Qué artículo lleva *Brötchen* (pancito)?", "das", ["das", "der", "die"],
                       why="Todo diminutivo en *-chen* es neutro: *das Brötchen, das Mädchen*. Ahí no importa de qué palabra viene."),
                 ],
@@ -825,7 +835,7 @@ WEEKS.append({
                 ],
             },
             {
-                "h": "El plural siempre es die",
+                "h": "El plural lleva die",
                 "r": "Cuando son varios hay un solo artículo para todos, *die*: *der Tisch, **die** Tische*; *das Kind, **die** Kinder*. Es la parte fácil.",
                 "p": ["«Unos» no existe: *das sind Bücher*, son libros, o son unos libros. Para negar sí hay una forma, *keine*: *das sind keine Stühle*, no son sillas.",
                  "El verbo también pasa a plural: *das **ist** ein Buch*, *das **sind** Bücher*."],
@@ -838,7 +848,7 @@ WEEKS.append({
                 "warn": "Ese *die* no vuelve femenina la palabra. *Kinder* lleva *die* porque son varios, y uno solo sigue siendo *das Kind*.",
                 "q": [
                     q("¿Qué artículo lleva el plural *Häuser* (casas)?", "die", ["die", "das", "der"],
-                      why="En plural el artículo es siempre *die*: *das Haus*, pero *die Häuser*."),
+                      why="En plural el artículo es *die*, sea cual sea el género: *das Haus*, pero *die Häuser*."),
                     q("Completá: *Das ___ Kinder.*", "sind", ["sind", "ist", "seid"],
                       why="*Kinder* es plural, y el verbo acompaña: *Das sind Kinder*. *Das* no cambia; *ist* sería para uno solo."),
                 ],
@@ -846,8 +856,11 @@ WEEKS.append({
             {
                 "h": "Cómo se forma el plural",
                 "r": "El plural alemán casi nunca es con *-s*. Hay varios finales, *der Tisch, die Tisch**e***; *das Kind, die Kind**er***, y algunas palabras cambian también la vocal: *der Stuhl, die St**ü**hle*.",
-                "p": ["No hace falta aprender la tabla de memoria. Aprendé cada palabra con su plural, igual que con su artículo: *das Buch, die Bücher*.",
-                 "Hay dos ayudas buenas. Las que terminan en *-e* o en *-ung* suman *-n* o *-en*: *die Lampen*, *die Wohnungen*. Y las mujeres en *-in* duplican la *n*: *die Lehrerinnen*."],
+                "p": [("No hace falta aprender la tabla de memoria. Aprendé cada palabra con su plural, igual "
+     "que con su artículo: *das Buch, die Bücher*. "),
+    (" Hay dos ayudas buenas. Casi todas las que terminan en *-e* o en *-ung* suman *-n* o "
+     "*-en*: *die Lampen*, *die Wohnungen*. Y las mujeres en *-in* duplican la *n*: *die "
+     "Lehrerinnen*.")],
                 "table": {"head": ["Modelo", "Singular", "Plural"], "rows": [
                     ["-e", "der Tisch", "die Tische"],
                     ["diéresis + -e", "der Stuhl", "die Stühle"],
@@ -1767,7 +1780,8 @@ WEEKS.append({
             {
                 "h": "a → ä",
                 "r": "Otros verbos le ponen los dos puntitos a la *a*, también solo con *du* y con *er*, *sie*, *es*: *ich fahre*, pero *er **fährt***; *ich schlafe*, pero *du **schläfst***.",
-                "p": ["*Schlafen* es dormir. *Fahren* es ir en algo con ruedas, auto, tren o bici, y también manejar: *ich fahre Auto*."],
+                "p": [("*Schlafen* es dormir. *Fahren* es ir en un vehículo, como un auto, un tren, una bici o "
+     "un barco, y también manejar: *ich fahre Auto*.")],
                 "table": {"head": ["Persona", "fahren", "schlafen"], "rows": [
                     ["ich", "fahre", "schlafe"],
                     ["du", "fährst", "schläfst"],

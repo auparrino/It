@@ -182,8 +182,8 @@ WEEK = {
                     ["Die Studie *leistet einen* wichtigen *Beitrag zur* Forschung.", "El estudio hace un aporte importante a la investigación."],
                     ["Ich nehme *Bezug auf* Ihr Schreiben vom 3. Mai.", "Me refiero a su escrito del 3 de mayo."],
                 ],
-                "warn": ("Nuestros verbos no sirven acá. «Tomar posición» no se arma con *Position*, sino con "
-    "*Stellung*. Y «hacer una crítica» no se dice con *machen*."),
+                "warn": ("Nuestros verbos no sirven acá. «Tomar posición» no es *Position nehmen*: se dice "
+    "*Stellung nehmen* o *Position beziehen*. Y «hacer una crítica» no se dice con *machen*."),
                 "q": [
                     q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"],
                       why="*in Kraft treten*, entrar en vigor. *in Gang* se *kommt*."),
