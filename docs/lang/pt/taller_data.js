@@ -127,7 +127,7 @@
         ["O Pedro mora com a mãe ___.", "dele", "Pedro vive con su mamá.", "La mamá de él: *dele*."]] },
       { id: "pt-for", week: 27, b: 3, t: "Cuando vaya, cuando venga, si ve", q: "¿De qué verbo es esta forma?", es: "for, vier, vir, tiver", ops: ["for", "vier", "vir", "tiver"],
         dice: { "for": "*For* es de *ir* y de *ser*.", "vier": "*Vier* es de *vir*, venir.", "vir": "*Vir* acá es de *ver*. Se cruza con el verbo «venir».", "tiver": "*Tiver* es de *ter*, tener." }, pasos: [
-        ["Quando eu ___ ao Rio, te ligo.", "for", "Cuando vaya a Río, te llamo.", "Ir: *for*."],
+        ["Quando eu ___ ao Rio, te ligo.", "for", "Cuando vaya a Río, te llamo.", "El verbo es «ir»: *for*."],
         ["Quando você ___ aqui, me avisa.", "vier", "Cuando vengas acá, avisame.", "Venir: *vier*."],
         ["Se você ___ o Rafa, fala com ele.", "vir", "Si ves a Rafa, hablá con él.", "Ver: *vir*. Es la que se cruza."],
         ["Se eu ___ tempo, passo aí.", "tiver", "Si tengo tiempo, paso por ahí.", "Tener: *tiver*, no *tenho*."],
