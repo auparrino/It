@@ -29,6 +29,7 @@ function chromiumPath() {
 // How many full plays a mission may need, by its own criterion (and why).
 const PLAYS = {
   vocab: 8,        // up to 7 new words a round: 20 words, three rounds; up to 50 in Greek, seven
+  vocab3: 4,       // the words only to be recognised, eight a round
   play: 3,         // the three rounds of the practice (rondas.js)
   lez: 1,          // a lesson read to the end
   play2: 1,        // Dominala: one session, 85 %
