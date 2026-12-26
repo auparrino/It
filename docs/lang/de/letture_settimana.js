@@ -1849,6 +1849,7 @@
         "gelacht": "reído",
         "kennengelernt": "conocido",
         "nie": "nunca",
+        "gewohnt": "vivido",
         "gebraucht": "necesitado, usado",
         "nur": "solo",
         "nachbar": "vecino",
@@ -6614,6 +6615,7 @@
         "düsseldorfer": "de Düsseldorf",
         "mal": "vez",
         "danach": "después",
+        "werken": "obras",
         "werk": "obra",
         "kunst": "arte",
         "museum": "museo",
@@ -8228,9 +8230,137 @@
       }
     },
     {
+      "id": "w-40b",
+      "week": 40,
+      "n": 78,
+      "level": "B2",
+      "emoji": "🔧",
+      "title": "Es lässt sich fast alles reparieren",
+      "tema": "vida",
+      "grammar": "lo que se puede hacer: lässt sich, -bar, ist zu + infinitivo, man",
+      "text": "Jeden ersten Samstag im Monat riecht es im Gemeindesaal nach Kaffee und verbranntem Kabel. Dann öffnet das Reparaturcafé. Zehn Freiwillige warten mit Schraubenziehern, Nähmaschinen und viel Geduld. Man bringt etwas Kaputtes mit, setzt sich an einen Tisch und repariert es: nicht allein, sondern mit jemandem, der es kann.\n\nDie Regeln hängen an der Tür. «1. Die Hilfe ist kostenlos. 2. Ein Erfolg ist nicht garantierbar. 3. Schrauben sind in die Schachtel zu legen, nicht in die Hosentasche.»\n\nFelix kommt mit seinem Toaster. «Der ist nicht mehr zu retten», sagt er. Der Hersteller hatte ihm geschrieben, das Modell sei nicht reparierbar; ein neues koste nur dreißig Euro.\n\nFrau Hartmann, früher Elektrikerin, setzt die Brille auf. «Nicht reparierbar heißt meistens: nicht aufschraubbar.» Sie zeigt auf den Boden des Geräts. Die Schrauben haben eine Form, die sich mit keinem normalen Werkzeug öffnen lässt. In ihrem Koffer liegt eins, das sich doch eignet.\n\nInnen findet sich eine Menge Krümel und ein Draht, der sich gelöst hat. Das lässt sich in fünf Minuten beheben. Nach sechs Minuten springt eine warme Scheibe Brot in die Luft, und der ganze Saal klatscht. Felix isst sie sofort auf, ohne Butter, vor lauter Freude.\n\nNicht jede Geschichte geht so aus. Am Nebentisch ist ein Radio nicht mehr zu retten, weil das Ersatzteil nicht mehr erhältlich ist. Trotzdem geht der Besitzer zufrieden nach Hause. «Jetzt weiß ich wenigstens, woran es gestorben ist», sagt er.\n\nAn einer Wand wird gezählt. Von hundert Geräten waren im letzten Jahr siebenundsechzig zu retten. Bei zwölf war nur der Stecker nicht in der Steckdose gewesen.\n\nBeim Abschied fragt Felix, was er zu bezahlen habe. «Nichts», sagt Frau Hartmann. «Aber nächsten Monat sitzen Sie auf dieser Seite des Tisches. Toaster können Sie ja jetzt.»",
+      "gloss": {
+        "freiwillige": "voluntarios",
+        "schraubenziehern": "destornilladores",
+        "nähmaschinen": "máquinas de coser",
+        "geduld": "paciencia",
+        "kabel": "cable",
+        "regeln": "reglas",
+        "riecht": "huele",
+        "gemeindesaal": "salón comunitario",
+        "verbranntem": "quemado",
+        "reparaturcafé": "café de reparaciones",
+        "kaputtes": "roto",
+        "garantierbar": "que se puede garantizar",
+        "schrauben": "tornillos",
+        "schachtel": "cajita",
+        "hosentasche": "bolsillo del pantalón",
+        "toaster": "tostadora",
+        "retten": "salvar",
+        "modell": "modelo",
+        "elektrikerin": "electricista",
+        "aufschraubbar": "que se puede destornillar",
+        "butter": "manteca",
+        "lauter": "pura (vor lauter Freude: de pura alegría)",
+        "freude": "alegría",
+        "sofort": "enseguida",
+        "boden": "base",
+        "form": "forma",
+        "werkzeug": "herramienta",
+        "eignet": "(sich eignet: sirve)",
+        "innen": "adentro",
+        "menge": "montón",
+        "krümel": "migas",
+        "draht": "cable, alambre",
+        "gelöst": "soltado",
+        "scheibe": "rebanada",
+        "klatscht": "aplaude",
+        "nebentisch": "mesa de al lado",
+        "besitzer": "dueño",
+        "wenigstens": "al menos",
+        "woran": "de qué",
+        "gestorben": "muerto",
+        "gezählt": "contado",
+        "stecker": "enchufe (del aparato)",
+        "abschied": "despedida",
+        "meistens": "casi siempre",
+        "beheben": "arreglar",
+        "saal": "salón",
+        "erfolg": "éxito",
+        "hersteller": "fabricante",
+        "siebenundsechzig": "sesenta y siete",
+        "nächsten": "que viene",
+        "ganze": "todo",
+        "luft": "aire",
+        "wand": "pared"
+      },
+      "questions": [
+        [
+          "¿Por qué el fabricante dice que no se arregla?",
+          [
+            "porque es un modelo muy viejo",
+            "porque le falta un repuesto",
+            "porque está hecho para que no se abra"
+          ],
+          "porque está hecho para que no se abra"
+        ],
+        [
+          "¿Por qué se va conforme el dueño de la radio?",
+          [
+            "porque ahora sabe qué se rompió",
+            "porque le regalaron otra",
+            "porque volvió a funcionar"
+          ],
+          "porque ahora sabe qué se rompió"
+        ],
+        [
+          "¿Qué le «cobran» a Felix?",
+          [
+            "que deje la tostadora",
+            "que la próxima vez ayude él",
+            "que traiga café para todos"
+          ],
+          "que la próxima vez ayude él"
+        ]
+      ],
+      "vf": [
+        [
+          "Die Hilfe im Reparaturcafé ist kostenlos.",
+          "richtig"
+        ],
+        [
+          "Frau Hartmann war früher Lehrerin.",
+          "falsch",
+          "Frau Hartmann, früher Elektrikerin, setzt die Brille auf."
+        ],
+        [
+          "Zwölf Geräte waren gar nicht kaputt.",
+          "richtig"
+        ],
+        [
+          "Der Toaster war ein Geschenk.",
+          "steht nicht im Text"
+        ],
+        [
+          "Das Radio funktioniert wieder.",
+          "falsch",
+          "Am Nebentisch ist ein Radio nicht mehr zu retten"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras en -bar (lo que se puede) y las formas de lassen",
+        "targets": [
+          "garantierbar",
+          "reparierbar",
+          "aufschraubbar",
+          "lässt"
+        ]
+      }
+    },
+    {
       "id": "w-41",
       "week": 41,
-      "n": 78,
+      "n": 79,
       "level": "B2",
       "emoji": "🦴",
       "title": "Der Bruch unter der Haut",
@@ -8351,9 +8481,143 @@
       }
     },
     {
+      "id": "w-41b",
+      "week": 41,
+      "n": 80,
+      "level": "B2",
+      "emoji": "🥖",
+      "title": "Der letzte Laden im Dorf",
+      "tema": "vida",
+      "grammar": "aufgrund, infolge, trotz, statt, innerhalb, laut + genitivo; ohne … zu y ohne dass",
+      "text": "Aufgrund sinkender Einnahmen schloss 2019 in Altendorf der letzte Laden. Der Besitzer war 74 und fand niemanden, der ihn übernehmen wollte. Infolge der Schließung gab es innerhalb eines Jahres auch keinen Bäcker, keinen Geldautomaten und keinen Grund mehr, sich auf dem Platz zu treffen.\n\nAngesichts dieser Lage taten die 612 Einwohner etwas Ungewöhnliches: Statt eines Beschwerdebriefs gründeten sie eine Firma. Jeder konnte einen Anteil kaufen, für zweihundert Euro. Laut einer alten Lehrerin war das «der teuerste Liter Milch meines Lebens, aber der beste».\n\nMittels dieser Anteile kamen innerhalb von vier Monaten 58 000 Euro zusammen. Handwerker aus dem Dorf arbeiteten am Wochenende, ohne eine Rechnung zu schreiben. Die Regale stammten aus einem Schulkeller, die Kasse aus einem Museum. Sie funktioniert, trotz ihres Alters. Statt eines Namens bekam der Laden eine Frage, über die Tür gemalt: «Brauchst du noch was?» Sie gefiel allen, außer dem Lehrer, wegen des kleinen «was».\n\nAm ersten Morgen standen hundert Leute vor der Tür. Am zweiten waren es neun.\n\n«Ein Laden stirbt nicht, weil er schlecht ist», sagt Marie, die Geschäftsführerin. «Er stirbt, ohne dass es jemand merkt, weil alle am Samstag in die Stadt fahren.» Also änderten sie das Konzept. Außerhalb der Öffnungszeiten kommt man jetzt mit einer Karte hinein. Hinter der Kasse stehen zwei Tische, an denen man Kaffee trinken kann, statt sofort wieder zu gehen. Und einmal pro Woche schneidet dort jemand Haare.\n\nEinem Bericht der Zeitung zufolge macht der Laden inzwischen einen kleinen Gewinn: 1 214 Euro im letzten Jahr. Hinsichtlich der Zukunft ist man trotzdem vorsichtig.\n\nWas sich wirklich verändert hat, steht in keiner Bilanz. Seit es den Laden wieder gibt, weiß man im Dorf, wer krank ist. Wer zwei Tage lang kein Brot holt, bekommt es gebracht.",
+      "gloss": {
+        "namens": "nombre",
+        "gemalt": "pintada",
+        "gefiel": "gustó",
+        "außer": "salvo",
+        "laden": "negocio",
+        "sinkender": "en baja",
+        "schloss": "cerró",
+        "besitzer": "dueño",
+        "schließung": "cierre",
+        "geldautomaten": "cajero automático",
+        "lage": "situación",
+        "taten": "hicieron",
+        "einwohner": "habitantes",
+        "ungewöhnliches": "fuera de lo común",
+        "beschwerdebriefs": "carta de queja",
+        "gründeten": "fundaron",
+        "anteil": "parte, acción",
+        "anteile": "partes",
+        "liter": "litro",
+        "stammten": "venían",
+        "schulkeller": "sótano de la escuela",
+        "alters": "edad",
+        "stirbt": "se muere",
+        "geschäftsführerin": "gerenta",
+        "konzept": "idea, modelo",
+        "öffnungszeiten": "horario de atención",
+        "hinein": "(hineinkommen: entrar)",
+        "schneidet": "corta",
+        "bilanz": "balance",
+        "wirklich": "de verdad",
+        "verändert": "cambiado",
+        "zukunft": "futuro",
+        "merkt": "se da cuenta",
+        "änderten": "cambiaron",
+        "inzwischen": "ya, a esta altura",
+        "zusammen": "(kamen zusammen: se juntaron)",
+        "sofort": "enseguida",
+        "platz": "plaza",
+        "holt": "viene a buscar",
+        "lang": "durante",
+        "grund": "motivo",
+        "einmal": "una vez",
+        "niemanden": "a nadie",
+        "schlecht": "malo",
+        "zweihundert": "doscientos",
+        "laut": "según",
+        "monaten": "meses",
+        "dorf": "pueblo",
+        "haare": "pelo",
+        "kasse": "caja",
+        "teuerste": "más caro",
+        "gebracht": "traído"
+      },
+      "questions": [
+        [
+          "¿Qué hicieron los vecinos en vez de quejarse?",
+          [
+            "compraron acciones de un negocio propio",
+            "pidieron un crédito al banco",
+            "convencieron al dueño de volver"
+          ],
+          "compraron acciones de un negocio propio"
+        ],
+        [
+          "¿Por qué cambiaron la idea del negocio?",
+          [
+            "porque la caja vieja se rompió",
+            "porque al segundo día no iba casi nadie",
+            "porque el diario los criticó"
+          ],
+          "porque al segundo día no iba casi nadie"
+        ],
+        [
+          "¿Cuál es la ganancia que no figura en el balance?",
+          [
+            "que el pan sale más barato",
+            "que volvió el cajero automático",
+            "que se cuidan entre ellos"
+          ],
+          "que se cuidan entre ellos"
+        ]
+      ],
+      "vf": [
+        [
+          "Jeder Anteil kostete zweihundert Euro.",
+          "richtig"
+        ],
+        [
+          "Am zweiten Tag kamen hundert Leute.",
+          "falsch",
+          "Am zweiten waren es neun."
+        ],
+        [
+          "Der Laden verkauft auch Zeitungen.",
+          "steht nicht im Text"
+        ],
+        [
+          "Der Laden macht heute einen kleinen Gewinn.",
+          "richtig"
+        ],
+        [
+          "Die Handwerker haben eine hohe Rechnung geschickt.",
+          "falsch",
+          "Handwerker aus dem Dorf arbeiteten am Wochenende, ohne eine Rechnung zu schreiben."
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras formales que dicen causa, tiempo, medio o fuente",
+        "targets": [
+          "aufgrund",
+          "infolge",
+          "innerhalb",
+          "angesichts",
+          "statt",
+          "laut",
+          "mittels",
+          "trotz",
+          "außerhalb",
+          "zufolge",
+          "hinsichtlich"
+        ]
+      }
+    },
+    {
       "id": "w-42",
       "week": 42,
-      "n": 79,
+      "n": 81,
       "level": "B2",
       "emoji": "🪧",
       "title": "Eine Straße wechselt den Namen",
@@ -8472,9 +8736,139 @@
       }
     },
     {
+      "id": "w-42b",
+      "week": 42,
+      "n": 82,
+      "level": "B2",
+      "emoji": "✉️",
+      "title": "Leserbriefe: Vier Tage sind genug?",
+      "tema": "vida",
+      "grammar": "contrastar y opinar: während, hingegen, einerseits … andererseits, allerdings, meines Erachtens",
+      "text": "Am Dienstag haben wir über eine Firma in Bremen berichtet, die nur noch von Montag bis Donnerstag arbeitet, bei gleichem Lohn. Selten haben wir so viele Briefe bekommen. Drei davon drucken wir hier ab.\n\nEndlich! Meines Erachtens ist diese Idee längst fällig. In meiner Abteilung wird freitags ab elf nur noch über das Wochenende geredet. Befürworter der Fünf-Tage-Woche tun gern so, als entstünde Leistung durch Sitzen. Das Gegenteil ist der Fall: Wer ausgeruht ist, macht weniger Fehler. Darüber hinaus hätte ich dann einen Tag für meine Mutter, die Hilfe braucht. Zudem würde an diesem Tag kein Auto von mir auf der Straße stehen, was allen nützt. (Carla M., Bremen)\n\nUnd wer pflegt Sie? Einerseits gönne ich jedem seinen freien Freitag. Andererseits arbeite ich in einem Krankenhaus. Während eine Werbeagentur ihre Kunden bis Montag warten lassen kann, können wir unsere Patienten nicht am Donnerstagabend nach Hause schicken. In manchen Berufen lässt sich die Arbeit verdichten, in anderen hingegen nicht: Eine Stunde am Bett bleibt eine Stunde. Ich bin deshalb nicht gegen die Idee. Ich frage mich allerdings, wer sie bezahlt. (Elsa H., Dresden)\n\nRechnen hilft. Frau H. hat recht, zieht jedoch den falschen Schluss. Gerade weil in der Pflege so viele kündigen, sollte man dort beginnen. Zwar braucht man zunächst mehr Personal, aber jede Kündigung, die man vermeidet, spart Geld. Mein Betrieb mit vierzig Leuten hat es versucht. Im ersten Halbjahr gab es zwar weniger Krankmeldungen, dafür aber mehr Streit um den Montagmorgen. Wir machen dennoch weiter, denn krank zur Arbeit kommt bei uns niemand mehr. (Paul B., Leipzig)\n\nAnmerkung der Redaktion: Auch bei uns wurde diskutiert. Die Hälfte der Kollegen war dafür, die andere Hälfte war am Freitag nicht zu erreichen.",
+      "gloss": {
+        "zunächst": "primero",
+        "nützt": "conviene",
+        "berichtet": "informado",
+        "gleichem": "igual",
+        "lohn": "sueldo",
+        "selten": "pocas veces",
+        "drucken": "(drucken ab: publicamos)",
+        "längst": "hace rato",
+        "fällig": "(ist fällig: ya tendría que haberse hecho)",
+        "abteilung": "sector",
+        "freitags": "los viernes",
+        "geredet": "hablado",
+        "entstünde": "surgiera",
+        "gegenteil": "contrario",
+        "ausgeruht": "descansado",
+        "pflegt": "cuida",
+        "gönne": "(jemandem etwas gönnen: alegrarse de que lo tenga)",
+        "krankenhaus": "hospital",
+        "werbeagentur": "agencia de publicidad",
+        "patienten": "pacientes",
+        "verdichten": "comprimir",
+        "pflege": "cuidado de enfermos",
+        "schluss": "conclusión",
+        "personal": "personal",
+        "halbjahr": "semestre",
+        "krankmeldungen": "licencias por enfermedad",
+        "streit": "peleas",
+        "anmerkung": "nota",
+        "redaktion": "redacción",
+        "erreichen": "(zu erreichen: ubicable)",
+        "kündigung": "renuncia",
+        "kündigen": "renuncian",
+        "versucht": "probado",
+        "gerade": "justamente",
+        "dafür": "a favor; a cambio",
+        "endlich": "por fin",
+        "m": "M.",
+        "b": "B.",
+        "h": "H.",
+        "rechnen": "hacer cuentas",
+        "freien": "libre",
+        "ab": "a partir de (drucken ab: publicamos)",
+        "donnerstagabend": "jueves a la noche",
+        "montagmorgen": "lunes a la mañana",
+        "leistung": "rendimiento",
+        "bett": "cama",
+        "davon": "de esas",
+        "vierzig": "cuarenta",
+        "zieht": "(einen Schluss ziehen: sacar una conclusión)",
+        "hälfte": "mitad",
+        "betrieb": "empresa"
+      },
+      "questions": [
+        [
+          "¿Qué objeta la carta de Dresden?",
+          [
+            "que la gente descansaría demasiado",
+            "que hay trabajos que no se pueden acortar",
+            "que los clientes se quejarían"
+          ],
+          "que hay trabajos que no se pueden acortar"
+        ],
+        [
+          "¿En qué corrige Paul B. a la señora del hospital?",
+          [
+            "en que ahí no falta personal",
+            "en que ahí nadie renuncia",
+            "en que ahí convendría empezar"
+          ],
+          "en que ahí convendría empezar"
+        ],
+        [
+          "¿Cuál es el chiste de la nota final?",
+          [
+            "que media redacción ya no trabaja los viernes",
+            "que media redacción no leyó las cartas",
+            "que media redacción renunció"
+          ],
+          "que media redacción ya no trabaja los viernes"
+        ]
+      ],
+      "vf": [
+        [
+          "Carla M. ist für die Vier-Tage-Woche.",
+          "richtig"
+        ],
+        [
+          "Elsa H. arbeitet in einer Werbeagentur.",
+          "falsch",
+          "Andererseits arbeite ich in einem Krankenhaus."
+        ],
+        [
+          "Paul B. hat vierzig Mitarbeiter.",
+          "richtig"
+        ],
+        [
+          "Die Firma in Bremen verkauft Möbel.",
+          "steht nicht im Text"
+        ],
+        [
+          "Im Betrieb von Paul B. gab es mehr Krankmeldungen.",
+          "falsch",
+          "gab es zwar weniger Krankmeldungen"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que contrastan, conceden o suman",
+        "targets": [
+          "einerseits",
+          "andererseits",
+          "während",
+          "hingegen",
+          "allerdings",
+          "jedoch",
+          "zwar",
+          "dennoch"
+        ]
+      }
+    },
+    {
       "id": "w-43",
       "week": 43,
-      "n": 80,
+      "n": 83,
       "level": "C1",
       "emoji": "✂️",
       "title": "Als hätte er es selbst geschrieben",
@@ -8592,9 +8986,132 @@
       }
     },
     {
+      "id": "w-43b",
+      "week": 43,
+      "n": 84,
+      "level": "C1",
+      "emoji": "🌫️",
+      "title": "Das hätte man mir sagen sollen",
+      "tema": "vida",
+      "grammar": "hätte … sollen / können, als ob, zu … als dass, es sei denn",
+      "text": "Als ich vor sieben Jahren nach Deutschland kam, bekam ich viele Ratschläge. Nimm eine dicke Jacke mit. Sei pünktlich. Lern den Dativ. Alles richtig, alles nützlich, und ich bin bis heute für die Jacke dankbar. Aber das Wichtigste hätte man mir auch sagen sollen.\n\nMan hätte mir zum Beispiel sagen können, dass «Wir müssen uns mal treffen» kein Termin ist. Ich habe wochenlang gewartet, als ob gleich jemand anrufen würde. Umgekehrt hätte ich wissen müssen, dass «Komm Samstag um vier» genau das bedeutet. Ich kam um fünf, mit Wein. Die Torte war aufgegessen, und man sah mich an, als wäre ich von einem Unfall gekommen.\n\nMan hätte mich warnen sollen, dass Schweigen hier nicht unbedingt ein Problem ist. In meinen ersten Monaten redete ich in jede Pause hinein, als müsste ich ein Feuer löschen. Ein Kollege sagte später, er habe sich gefragt, wann ich atme.\n\nUnd das Glas! Beim Anstoßen sieht man sich in die Augen. Ich hatte auf die Gläser geschaut, damit nichts passiert. Mein ganzer Tisch war beleidigt, zu höflich allerdings, als dass es jemand gesagt hätte. Ich erfuhr es drei Jahre danach, auf einer Hochzeit.\n\nAber auch ich hätte manches anders machen können. Ich hätte fragen sollen, statt zu raten. Ich hätte nicht so tun dürfen, als verstünde ich alles. Man sagt nie zu früh «Wie bitte?», es sei denn, man ist gerade beim Zahnarzt.\n\nInzwischen stehe ich selbst auf der anderen Seite. Letzte Woche ist in unserem Haus eine junge Frau aus Rosario eingezogen. Ich habe ihr eine Liste geschrieben, elf Punkte lang. Sie hat sie höflich gelesen. Dann hat sie gefragt, warum in jeder Dusche ein Abzieher hängt.\n\nDas hätte mir auch mal jemand erklären müssen.",
+      "gloss": {
+        "ratschläge": "consejos",
+        "dicke": "gruesa",
+        "wichtigste": "más importante",
+        "wochenlang": "semanas enteras",
+        "umgekehrt": "al revés",
+        "bedeutet": "significa",
+        "warnen": "avisar, advertir",
+        "schweigen": "silencio",
+        "unbedingt": "necesariamente",
+        "redete": "hablaba",
+        "hinein": "(in jede Pause hinein: en cada pausa)",
+        "löschen": "apagar",
+        "atme": "respiro",
+        "anstoßen": "brindis",
+        "gläser": "copas",
+        "geschaut": "mirado",
+        "beleidigt": "ofendido",
+        "höflich": "amable, educado",
+        "erfuhr": "me enteré",
+        "manches": "algunas cosas",
+        "raten": "adivinar",
+        "eingezogen": "mudado",
+        "punkte": "puntos",
+        "augen": "ojos",
+        "unfall": "accidente",
+        "feuer": "fuego",
+        "gleich": "en cualquier momento",
+        "genau": "exactamente",
+        "pause": "pausa",
+        "hochzeit": "casamiento",
+        "nie": "nunca",
+        "gerade": "justo",
+        "liste": "lista",
+        "zahnarzt": "dentista",
+        "später": "después",
+        "danach": "después",
+        "richtig": "cierto",
+        "beispiel": "ejemplo",
+        "mal": "alguna vez",
+        "aufgegessen": "terminada",
+        "inzwischen": "a esta altura",
+        "nützlich": "útil",
+        "dusche": "ducha",
+        "abzieher": "secador de goma para los vidrios",
+        "monaten": "meses",
+        "ganzer": "toda",
+        "nimm": "llevá",
+        "passiert": "pase"
+      },
+      "questions": [
+        [
+          "¿Qué quería decir en realidad «Wir müssen uns mal treffen»?",
+          [
+            "nada concreto: no era una invitación",
+            "que lo iban a llamar esa semana",
+            "que se habían enojado con él"
+          ],
+          "nada concreto: no era una invitación"
+        ],
+        [
+          "¿Por qué se ofendieron en el brindis?",
+          [
+            "porque rompió una copa",
+            "porque no los miró a los ojos",
+            "porque brindó con agua"
+          ],
+          "porque no los miró a los ojos"
+        ],
+        [
+          "¿Qué muestra la pregunta de la chica?",
+          [
+            "que no leyó la lista",
+            "que él nunca limpia el baño",
+            "que siempre queda algo sin explicar"
+          ],
+          "que siempre queda algo sin explicar"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Erzähler kam mit Wein zur Einladung.",
+          "richtig"
+        ],
+        [
+          "Die Torte schmeckte sehr gut.",
+          "steht nicht im Text"
+        ],
+        [
+          "Der Erzähler hat früher in jede Pause geredet.",
+          "richtig"
+        ],
+        [
+          "Er erfuhr sofort, warum der Tisch beleidigt war.",
+          "falsch",
+          "Ich erfuhr es drei Jahre danach, auf einer Hochzeit."
+        ],
+        [
+          "Die junge Frau arbeitet in einem Büro.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que imaginan lo que no fue",
+        "targets": [
+          "hätte",
+          "würde",
+          "wäre",
+          "müsste",
+          "verstünde"
+        ]
+      }
+    },
+    {
       "id": "w-44",
       "week": 44,
-      "n": 81,
+      "n": 85,
       "level": "C1",
       "emoji": "🪲",
       "title": "Tomaten, Käfer und andere Wörter",
@@ -8701,9 +9218,141 @@
       }
     },
     {
+      "id": "w-44b",
+      "week": 44,
+      "n": 86,
+      "level": "C1",
+      "emoji": "🐻",
+      "title": "Wörtlich übersetzt",
+      "tema": "vida",
+      "grammar": "los modismos dentro de una historia: nur Bahnhof verstehen, die Daumen drücken, ins Fettnäpfchen treten",
+      "text": "Mein Vater spricht kein Deutsch, aber er liebt Wörterbücher. Als er mich zum ersten Mal in Köln besuchte, hatte er eins dabei, so dick wie ein Ziegelstein, und den festen Plan, alles allein zu verstehen.\n\nAm ersten Abend waren wir bei Freunden eingeladen. Ich hatte ihm vorher gesagt, dass am nächsten Tag meine Prüfung war. Lena sagte zu mir: «Ich drücke dir die Daumen!» Mein Vater blätterte. Dann sah er besorgt auf meine Hände.\n\nJonas erzählte von seinem Chef. «Der geht mir auf den Keks», sagte er, «aber ehrlich gesagt ist mir das inzwischen wurst.» Mein Vater blätterte schneller. «Gibt es noch etwas zu essen?», flüsterte er auf Spanisch.\n\nSpäter ging es um die Wohnung, die Jonas fast gekauft hätte, ohne sie zu sehen. «Man kauft doch nicht die Katze im Sack!», rief Lena. Da legte mein Vater das Wörterbuch weg. Er schaute mich an, als wäre ich unter Verrückte geraten.\n\nIch erklärte ihm alles auf dem Heimweg. Er lachte, bis er stehen bleiben musste. Dann wurde er ernst. «Und wie übersetze ich euch ‹tener la sartén por el mango›?», fragte er. «Die Pfanne am Griff haben?»\n\n«Das würde niemand verstehen.»\n\n«Siehst du», sagte er zufrieden. «Dann stehen sie auch mal auf dem Schlauch.»\n\nAm letzten Abend wollte er sich bei allen bedanken. Er hatte einen Satz vorbereitet, allein, mit dem Ziegelstein. Er stand auf, hob das Glas und sagte langsam und fast ohne Akzent: «Ihr habt alle nicht alle Tassen im Schrank.»\n\nEs wurde sehr still. Dann lachte der ganze Tisch, bis die Gläser wackelten. Er war voll ins Fettnäpfchen getreten, und er war glücklich.\n\nBis heute glaubt er, es heiße, dass man bei ihnen immer willkommen ist. Ich habe es nie über mich gebracht, den Fehler zu korrigieren. Irgendwie stimmt es ja auch.",
+      "gloss": {
+        "wörterbücher": "diccionarios",
+        "wörterbuch": "diccionario",
+        "dabei": "(hatte dabei: traía)",
+        "dick": "gordo",
+        "ziegelstein": "ladrillo",
+        "festen": "firme",
+        "blätterte": "pasaba las hojas",
+        "besorgt": "preocupado",
+        "flüsterte": "susurró",
+        "spanisch": "castellano",
+        "rief": "exclamó",
+        "weg": "(legte weg: guardó)",
+        "geraten": "ido a parar",
+        "verrückte": "locos",
+        "heimweg": "camino a casa",
+        "ernst": "serio",
+        "pfanne": "sartén",
+        "griff": "mango",
+        "vorbereitet": "preparado",
+        "satz": "frase",
+        "hob": "levantó",
+        "akzent": "acento",
+        "tassen": "(nicht alle Tassen im Schrank haben: estar loco)",
+        "schrank": "(nicht alle Tassen im Schrank haben: estar loco)",
+        "still": "silencio",
+        "wackelten": "temblaban",
+        "glücklich": "feliz",
+        "willkommen": "bienvenido",
+        "gebracht": "(nicht über sich bringen: no animarse a)",
+        "korrigieren": "corregir",
+        "stimmt": "es cierto",
+        "tener": "tener",
+        "la": "la",
+        "sartén": "sartén",
+        "por": "por",
+        "el": "el",
+        "mango": "mango",
+        "eins": "uno",
+        "vorher": "antes",
+        "bedanken": "dar las gracias",
+        "fast": "casi",
+        "inzwischen": "a esta altura",
+        "sack": "bolsa",
+        "prüfung": "examen",
+        "schaute": "miró",
+        "gläser": "copas",
+        "voll": "de lleno",
+        "erklärte": "expliqué",
+        "lachte": "se rió",
+        "irgendwie": "de alguna manera",
+        "nie": "nunca",
+        "ganze": "toda",
+        "wurst": "(das ist mir wurst: me da igual)",
+        "ehrlich": "(ehrlich gesagt: la verdad)"
+      },
+      "questions": [
+        [
+          "¿Por qué el padre le mira las manos a su hijo?",
+          [
+            "porque entiende lo de los pulgares al pie de la letra",
+            "porque vio que estaba lastimado",
+            "porque quería ver si temblaba"
+          ],
+          "porque entiende lo de los pulgares al pie de la letra"
+        ],
+        [
+          "¿Qué les dijo en realidad en el brindis?",
+          [
+            "que siempre eran bienvenidos",
+            "que estaban todos locos",
+            "que les faltaban tazas"
+          ],
+          "que estaban todos locos"
+        ],
+        [
+          "¿Por qué el hijo no lo corrige?",
+          [
+            "porque tampoco conoce la frase",
+            "porque el padre se ofendería",
+            "porque en el fondo le parece verdad"
+          ],
+          "porque en el fondo le parece verdad"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Vater benutzt ein dickes Wörterbuch.",
+          "richtig"
+        ],
+        [
+          "Jonas hat eine Wohnung gekauft, ohne sie zu sehen.",
+          "falsch",
+          "die Jonas fast gekauft hätte, ohne sie zu sehen"
+        ],
+        [
+          "Der Vater weiß heute, was sein Satz bedeutet.",
+          "falsch",
+          "Bis heute glaubt er, es heiße, dass man bei ihnen immer willkommen ist."
+        ],
+        [
+          "Der Vater war drei Wochen in Köln.",
+          "steht nicht im Text"
+        ],
+        [
+          "Der ganze Tisch lachte.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá la palabra con imagen de cada modismo",
+        "targets": [
+          "daumen",
+          "keks",
+          "wurst",
+          "katze",
+          "schlauch",
+          "tassen",
+          "fettnäpfchen"
+        ]
+      }
+    },
+    {
       "id": "w-45",
       "week": 45,
-      "n": 82,
+      "n": 87,
       "level": "C1",
       "emoji": "🗂️",
       "title": "Betreff: Einsicht in meine Akte",
@@ -8816,9 +9465,133 @@
       }
     },
     {
+      "id": "w-45b",
+      "week": 45,
+      "n": 88,
+      "level": "C1",
+      "emoji": "🐓",
+      "title": "Betreff: Ihr Hahn",
+      "tema": "vida",
+      "grammar": "la carta formal: Sehr geehrte…, hiermit, bezugnehmend, ich bitte Sie … zu, sollten Sie …",
+      "text": "Betreff: Ihr Hahn\n\nSehr geehrter Herr Krause,\n\nhiermit wende ich mich an Sie, weil Ihr Hahn seit dem 2. April täglich um 4:40 Uhr kräht. Ich bitte Sie, geeignete Maßnahmen zu ergreifen und mir bis zum 30. April mitzuteilen, wie Sie das Problem zu lösen gedenken.\n\nMit freundlichen Grüßen Dr. Weber, Gartenstraße 8\n\nBetreff: Ihr Schreiben vom 21. April\n\nSehr geehrter Herr Dr. Weber,\n\nIhr Schreiben habe ich erhalten. Der Hahn heißt Oskar. Er wohnt länger in der Gartenstraße als Sie. Bezüglich der Uhrzeit muss ich Ihnen leider mitteilen, dass er keine Uhr besitzt.\n\nHochachtungsvoll H. Krause\n\nBetreff: Zweite Aufforderung\n\nSehr geehrter Herr Krause,\n\nich bedauere, noch keine Lösung erhalten zu haben. Sollte sich bis zum 15. Mai nichts ändern, sehe ich mich gezwungen, die zuständige Behörde zu informieren. Als Anlage füge ich eine Liste der Uhrzeiten bei.\n\nMit freundlichen Grüßen Dr. Weber\n\nBetreff: Ihre Liste\n\nSehr geehrter Herr Dr. Weber,\n\nvielen Dank für die Liste. Meine Frau und ich haben sie mit Interesse gelesen. Am 3. Mai hat Oskar demnach gar nicht gekräht. Wir haben daraufhin nachgesehen: Er war krank. Ohne Ihr Schreiben hätten wir es nicht bemerkt. Als Dank erlaube ich mir, zehn Eier beizufügen.\n\nMit freundlichen Grüßen Horst Krause\n\nBetreff: Eier\n\nLieber Herr Krause,\n\ndie Eier waren ausgezeichnet. Wie geht es Oskar? Heute Morgen war es so still, dass ich verschlafen habe. Ich wäre Ihnen dankbar, wenn Sie mich kurz informieren könnten.\n\nViele Grüße Martin Weber\n\nBetreff: AW: Eier\n\nLieber Martin,\n\nOskar kräht wieder, wie du sicher gehört hast. Kommt doch am Sonntag zum Frühstück, deine Frau und du! Um neun. Oder um 4:40 Uhr, falls ihr sowieso wach seid.\n\nHorst\n\nPS: Den Brief an die Behörde kannst du wegwerfen. Mein Sohn arbeitet dort. Er hat ihn uns vorgelesen.",
+      "gloss": {
+        "hahn": "gallo",
+        "kräht": "canta (el gallo)",
+        "gekräht": "cantado (el gallo)",
+        "geeignete": "adecuadas",
+        "ergreifen": "(Maßnahmen ergreifen: tomar medidas)",
+        "gedenken": "(zu lösen gedenken: piensa resolver)",
+        "uhrzeit": "hora",
+        "uhrzeiten": "horarios",
+        "besitzt": "posee",
+        "hochachtungsvoll": "con la mayor consideración (muy formal)",
+        "aufforderung": "intimación",
+        "gezwungen": "obligado",
+        "bei": "(füge bei: adjunto)",
+        "füge": "(füge bei: adjunto)",
+        "beizufügen": "adjuntar",
+        "oskar": "Oskar",
+        "horst": "Horst",
+        "martin": "Martin",
+        "dr": "Dr.",
+        "gartenstraße": "calle Gartenstraße",
+        "h": "H.",
+        "ps": "posdata",
+        "aw": "(AW: respuesta, «Re:»)",
+        "daraufhin": "a raíz de eso",
+        "nachgesehen": "ido a ver",
+        "bemerkt": "notado",
+        "still": "silencioso",
+        "verschlafen": "quedado dormido",
+        "wach": "despiertos",
+        "wegwerfen": "tirar",
+        "vorgelesen": "leído en voz alta",
+        "ausgezeichnet": "excelentes",
+        "zweite": "segunda",
+        "falls": "si",
+        "demnach": "según eso",
+        "gar": "(gar nicht: para nada)",
+        "erlaube": "(erlaube ich mir: me permito)",
+        "sowieso": "de todos modos",
+        "ändern": "cambiar",
+        "liste": "lista",
+        "interesse": "interés",
+        "april": "abril",
+        "sicher": "seguramente",
+        "vielen": "(vielen Dank: muchas gracias)",
+        "eier": "huevos",
+        "problem": "problema",
+        "gehört": "oído"
+      },
+      "questions": [
+        [
+          "¿Qué le contesta Krause sobre el horario?",
+          [
+            "que el gallo ya no canta",
+            "que él también se despierta a esa hora",
+            "que el gallo no tiene reloj"
+          ],
+          "que el gallo no tiene reloj"
+        ],
+        [
+          "¿Para qué terminó sirviendo la lista?",
+          [
+            "para descubrir que el gallo estaba enfermo",
+            "para hacer la denuncia en la oficina",
+            "para echar al vecino de la calle"
+          ],
+          "para descubrir que el gallo estaba enfermo"
+        ],
+        [
+          "¿Qué revela la posdata?",
+          [
+            "que el hijo de Krause crió al gallo",
+            "que la carta a la oficina ya se había mandado",
+            "que Weber nunca pensó en quejarse"
+          ],
+          "que la carta a la oficina ya se había mandado"
+        ]
+      ],
+      "vf": [
+        [
+          "Oskar wohnt schon länger in der Straße als Herr Weber.",
+          "richtig"
+        ],
+        [
+          "Am 3. Mai hat Oskar zweimal gekräht.",
+          "falsch",
+          "Am 3. Mai hat Oskar demnach gar nicht gekräht."
+        ],
+        [
+          "Herr Krause schickt Herrn Weber Eier.",
+          "richtig"
+        ],
+        [
+          "Herr Weber hat eine Katze.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Behörde hat den Hahn verboten.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que solo van en una carta formal",
+        "targets": [
+          "hiermit",
+          "mitzuteilen",
+          "bezüglich",
+          "hochachtungsvoll",
+          "bedauere",
+          "zuständige",
+          "anlage"
+        ]
+      }
+    },
+    {
       "id": "w-46",
       "week": 46,
-      "n": 83,
+      "n": 89,
       "level": "C1",
       "emoji": "☕",
       "title": "Wer hört hier eigentlich zu?",
@@ -8932,9 +9705,134 @@
       }
     },
     {
+      "id": "w-46b",
+      "week": 46,
+      "n": 90,
+      "level": "C1",
+      "emoji": "☎️",
+      "title": "Ich ruf ja nur kurz an",
+      "tema": "vida",
+      "grammar": "las partículas (ja, doch, mal, halt, eben, wohl, denn, eigentlich) en una charla de verdad",
+      "text": "«Hallo, Mama. Ich bin's.»\n\n«Clara! Ist denn was passiert?»\n\n«Nein, wieso denn? Ich ruf ja nur kurz an.»\n\n«Du rufst doch sonst immer sonntags an. Heute ist Dienstag.»\n\n«Man kann ja wohl auch mal am Dienstag anrufen.»\n\n«Natürlich, Kind. Ich freu mich doch. Was machst du denn gerade?»\n\n«Nichts. Ich sitze halt so da. Regnet es bei euch eigentlich auch?»\n\n«Schon den ganzen Tag. Dein Vater ist trotzdem im Garten. Er spricht mit den Tomaten, glaube ich. Du kennst ihn ja.»\n\n«Mhm.»\n\n«Clara?»\n\n«Ja?»\n\n«Du bist aber still heute.»\n\n«Ich bin eben müde. Im Büro ist es zurzeit halt ein bisschen viel. Ist ja auch egal.»\n\n«Egal ist das nicht. Hast du denn heute überhaupt schon was gegessen?»\n\n«Mama! Ich bin vierunddreißig!»\n\n«Das ist doch keine Antwort.»\n\n«… Brot.»\n\n«Brot ist ja wohl kein Abendessen. Mach dir doch mal eine Suppe. Im Schrank steht bestimmt noch die mit den Linsen, die ich dir mitgegeben habe.»\n\n«Die hab ich wohl vergessen.»\n\n«Siehst du. Und jetzt sag schon: Wie heißt er?»\n\n«Wer denn? Es gibt keinen Er! Es ist bloß … Ach, ich weiß auch nicht. Manchmal ist die Wohnung halt so leise.»\n\n«Das kenne ich. Als du ausgezogen bist, hat Papa eine Woche lang für drei gedeckt. Aus Versehen, hat er gesagt.»\n\n«Das hast du mir ja nie erzählt!»\n\n«Du hast eben nie gefragt. Weißt du was? Wir kommen am Samstag einfach mal vorbei.»\n\n«Ihr müsst doch nicht extra …»\n\n«Müssen nicht. Dein Vater muss sowieso ein Regal anschauen, irgendwo bei euch in der Nähe.»\n\n«Was denn für ein Regal?»\n\n«Das sucht er noch. Iss jetzt deine Suppe, Kind.»\n\n«Mach ich. Du, Mama?»\n\n«Ja?»\n\n«Schön, dass du drangegangen bist.»\n\n«Ich geh doch immer dran.»",
+      "gloss": {
+        "irgendwo": "en algún lado",
+        "tomaten": "tomates",
+        "wieso": "por qué",
+        "sonst": "normalmente",
+        "sonntags": "los domingos",
+        "natürlich": "claro",
+        "gerade": "ahora",
+        "mhm": "ajá",
+        "zurzeit": "por estos días",
+        "überhaupt": "(überhaupt schon: siquiera)",
+        "linsen": "lentejas",
+        "mitgegeben": "dado para que te llevaras",
+        "bestimmt": "seguro",
+        "ausgezogen": "ido de casa",
+        "gedeckt": "puesto la mesa",
+        "versehen": "(aus Versehen: sin querer)",
+        "einfach": "simplemente",
+        "extra": "a propósito",
+        "anschauen": "mirar",
+        "nähe": "(in der Nähe: cerca)",
+        "drangegangen": "atendido",
+        "dran": "(drangehen: atender)",
+        "vierunddreißig": "treinta y cuatro",
+        "abendessen": "cena",
+        "ach": "ay",
+        "still": "callada",
+        "egal": "(ist egal: no importa)",
+        "leise": "silenciosa",
+        "manchmal": "a veces",
+        "ganzen": "todo",
+        "nie": "nunca",
+        "mama": "mamá",
+        "papa": "papá",
+        "vorbei": "(kommen vorbei: pasamos)",
+        "s": "(ich bin's: soy yo)",
+        "bin's": "(ich bin's: soy yo)",
+        "passiert": "pasado",
+        "ruf": "(ruf an: llamo)",
+        "freu": "(freu mich: me alegro)",
+        "lang": "durante",
+        "bisschen": "(ein bisschen: un poco)",
+        "iss": "comé",
+        "geh": "(geh dran: atiendo)",
+        "suppe": "sopa",
+        "schrank": "alacena",
+        "müde": "cansada",
+        "garten": "jardín"
+      },
+      "questions": [
+        [
+          "¿Qué le pasa a Clara, aunque no lo diga?",
+          [
+            "está enferma",
+            "se siente sola",
+            "se peleó con el novio"
+          ],
+          "se siente sola"
+        ],
+        [
+          "¿Qué cuenta la madre sobre el padre?",
+          [
+            "que se olvidó de su cumpleaños",
+            "que no quiere ir a visitarla",
+            "que también extrañó cuando ella se fue"
+          ],
+          "que también extrañó cuando ella se fue"
+        ],
+        [
+          "¿Qué pasa con el estante?",
+          [
+            "es una excusa para ir a verla",
+            "se lo van a regalar a Clara",
+            "ya lo compraron y no entra"
+          ],
+          "es una excusa para ir a verla"
+        ]
+      ],
+      "vf": [
+        [
+          "Clara ruft normalerweise am Sonntag an.",
+          "richtig"
+        ],
+        [
+          "Clara hat heute eine Suppe gekocht.",
+          "falsch",
+          "Die hab ich wohl vergessen."
+        ],
+        [
+          "Clara hat zwei Schwestern.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Eltern wollen am Samstag kommen.",
+          "richtig"
+        ],
+        [
+          "Der Vater ist krank.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá estas partículas: denn, doch, wohl, mal, halt, eben, bloß, eigentlich",
+        "targets": [
+          "denn",
+          "doch",
+          "wohl",
+          "mal",
+          "halt",
+          "eigentlich",
+          "eben",
+          "bloß"
+        ]
+      }
+    },
+    {
       "id": "w-47",
       "week": 47,
-      "n": 84,
+      "n": 91,
       "level": "C1",
       "emoji": "✍️",
       "title": "Ein Satz am linken Rand",
@@ -9050,9 +9948,147 @@
       }
     },
     {
+      "id": "w-47b",
+      "week": 47,
+      "n": 92,
+      "level": "C1",
+      "emoji": "📰",
+      "title": "Mann beißt Hund",
+      "tema": "vida",
+      "grammar": "el orden de las palabras: qué va primero, qué va al final y dónde se pone nicht",
+      "text": "In der Redaktion unserer Lokalzeitung hängt ein Satz an der Wand: «Hund beißt Mann ist keine Nachricht. Mann beißt Hund ist eine.» Der Satz ist alt. Neu ist, was unsere Praktikantin letzte Woche darunter geschrieben hat: «Den Mann beißt der Hund. Und jetzt?»\n\nDamit hat sie recht. Im Deutschen entscheidet nicht der Platz, wer wen beißt, sondern der Artikel. «Den Mann» kann ganz vorne stehen und wird trotzdem gebissen. Das ist praktisch, denn nach vorne gehört, worüber man gerade spricht. Nach hinten gehört die Überraschung.\n\nWie wichtig das ist, lernt man an Überschriften. Am Montag stand bei uns: «Bürgermeister eröffnet nicht den neuen Spielplatz». Fünf Anrufe vor neun Uhr, einer davon aus dem Rathaus. Wer hat ihn dann eröffnet? Und warum nicht er? Gemeint war etwas viel Harmloseres: Er eröffnet ihn noch nicht, weil die Rutsche fehlt. Steht das «nicht» vor dem Spielplatz, so klingt es, als habe er stattdessen etwas anderes eröffnet.\n\nAm Mittwoch dann das Gegenteil: «Nicht die Katze hat die Feuerwehr gerettet». Die Katze hatte niemanden gerettet. Und auch sie selbst war nicht gerettet worden; sie war ganz allein vom Baum gestiegen, während elf Männer zusahen.\n\nSeitdem haben wir eine Regel. Jede Überschrift wird laut vorgelesen, und zwar dreimal, jedes Mal mit einer anderen Betonung. Bedeutet sie dreimal dasselbe, darf sie gedruckt werden. Wenn nicht, beginnt jemand von vorn, meistens der, der sie geschrieben hat.\n\nDie Praktikantin hat inzwischen einen festen Platz bei uns. Zum Abschied vom Praktikum hat sie uns eine Karte geschrieben: «Gelernt habe ich viel. Bezahlt wurde ich nicht. Bleiben möchte ich trotzdem.»\n\nDrei Sätze, und jeder beginnt mit dem, was zählt. Den mittleren Satz haben wir sofort geändert. Den Rest haben wir an die Wand gehängt.",
+      "gloss": {
+        "beißt": "muerde",
+        "gebissen": "mordido",
+        "rathaus": "municipalidad",
+        "davon": "de ellas",
+        "redaktion": "redacción",
+        "lokalzeitung": "diario local",
+        "praktikantin": "pasante",
+        "darunter": "debajo",
+        "vorne": "adelante",
+        "hinten": "atrás",
+        "überraschung": "sorpresa",
+        "überschriften": "titulares",
+        "überschrift": "titular",
+        "bürgermeister": "intendente",
+        "eröffnet": "inaugura, inaugurado",
+        "spielplatz": "plaza de juegos",
+        "anrufe": "llamadas",
+        "gemeint": "(gemeint war: lo que se quería decir era)",
+        "harmloseres": "más inofensivo",
+        "rutsche": "tobogán",
+        "gegenteil": "contrario",
+        "feuerwehr": "bomberos",
+        "gerettet": "rescatado",
+        "gestiegen": "bajado",
+        "zusahen": "miraban",
+        "seitdem": "desde entonces",
+        "vorgelesen": "leído en voz alta",
+        "dreimal": "tres veces",
+        "gedruckt": "impreso",
+        "festen": "fijo",
+        "abschied": "despedida",
+        "praktikum": "pasantía",
+        "zählt": "cuenta, importa",
+        "mittleren": "del medio",
+        "geändert": "cambiado",
+        "rest": "resto",
+        "gehängt": "colgado",
+        "stattdessen": "en su lugar",
+        "baum": "árbol",
+        "allein": "sola",
+        "klingt": "suena",
+        "platz": "lugar",
+        "artikel": "artículo",
+        "bedeutet": "significa",
+        "dasselbe": "lo mismo",
+        "vorn": "(von vorn: de cero)",
+        "meistens": "casi siempre",
+        "regel": "regla",
+        "laut": "en voz alta",
+        "satz": "frase",
+        "sätze": "frases",
+        "wen": "a quién",
+        "deutschen": "alemán",
+        "praktisch": "práctico",
+        "nachricht": "noticia",
+        "mal": "vez",
+        "fehlt": "falta",
+        "inzwischen": "a esta altura",
+        "niemanden": "a nadie",
+        "bezahlt": "pagada",
+        "ganz": "(ganz vorne: bien adelante)",
+        "wichtig": "importante",
+        "anderen": "otro",
+        "sofort": "enseguida"
+      },
+      "questions": [
+        [
+          "¿Qué decide quién muerde a quién en alemán?",
+          [
+            "el artículo",
+            "el orden",
+            "el verbo"
+          ],
+          "el artículo"
+        ],
+        [
+          "¿Por qué llamaron los lectores el lunes?",
+          [
+            "porque faltaba el tobogán en la plaza",
+            "porque el título daba a entender otra cosa",
+            "porque el intendente había renunciado"
+          ],
+          "porque el título daba a entender otra cosa"
+        ],
+        [
+          "¿Qué quiere decir que cambiaron «la frase del medio»?",
+          [
+            "que corrigieron un error de gramática",
+            "que sacaron esa frase de la tarjeta",
+            "que empezaron a pagarle"
+          ],
+          "que empezaron a pagarle"
+        ]
+      ],
+      "vf": [
+        [
+          "In «Den Mann beißt der Hund» wird der Mann gebissen.",
+          "richtig"
+        ],
+        [
+          "Die Feuerwehr hat die Katze gerettet.",
+          "falsch",
+          "sie war ganz allein vom Baum gestiegen"
+        ],
+        [
+          "Überschriften werden jetzt laut vorgelesen.",
+          "richtig"
+        ],
+        [
+          "Der Bürgermeister war sehr wütend.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Praktikantin studiert in Leipzig.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá lo que está en el primer lugar de la oración para darle fuerza (participios y verbos)",
+        "targets": [
+          "gemeint",
+          "gelernt",
+          "bezahlt",
+          "bleiben"
+        ]
+      }
+    },
+    {
       "id": "w-48",
       "week": 48,
-      "n": 85,
+      "n": 93,
       "level": "C1",
       "emoji": "🕯️",
       "title": "Kann ein Land trauern?",
@@ -9174,9 +10210,135 @@
       }
     },
     {
+      "id": "w-48b",
+      "week": 48,
+      "n": 94,
+      "level": "C1",
+      "emoji": "🍽️",
+      "title": "Ein Tisch für eine Person",
+      "tema": "vida",
+      "grammar": "adjetivos y sustantivos con preposición: Angst vor, stolz auf, zufrieden mit, gewöhnt an, darauf, dass",
+      "text": "Früher hatte Diego Angst vor einer einzigen Frage: «Kommt noch jemand?» Der Kellner meinte sie freundlich. Diego hörte darin ein Urteil.\n\nEr war neu in Hamburg, zufrieden mit seiner Arbeit, aber nicht gewöhnt an die Abende. Die Sehnsucht nach den langen Tischen in Córdoba kam immer gegen acht. Also kaufte er etwas im Supermarkt und aß im Stehen, abhängig von der Mikrowelle und eifersüchtig auf jedes beleuchtete Fenster.\n\nIm Februar hatte die Mikrowelle genug von ihm. Es regnete. Diego ging in das kleine Lokal an der Ecke und sagte, bevor der Kellner fragen konnte: «Eine Person. Ich bin mir der Situation bewusst.»\n\nDer Kellner lachte nicht. «Fensterplatz?», fragte er.\n\nEs war schwerer als erwartet. Zehn Minuten lang war Diego überzeugt davon, dass ihn alle ansahen. Dann merkte er, dass niemand Interesse an ihm hatte. Die Leute waren mit sich selbst beschäftigt, mit ihren Handys, mit ihrem Streit. Am Nebentisch saß eine ältere Frau, ebenfalls allein, und aß ihren Fisch mit einer Ruhe, auf die er neidisch war.\n\n«Beim ersten Mal nimmt man ein Buch mit», sagte sie, ohne aufzusehen. «Beim zweiten Mal vergisst man es zu lesen.»\n\nEr kam wieder. Mit der Zeit freute er sich darauf, für niemanden interessant sein zu müssen. Er hörte zu, er schmeckte, was er aß. Und er war ein wenig stolz darauf, dass der Kellner ihn nun mit Namen begrüßte.\n\nEinsamkeit, denkt er heute, ist die Angst davor, allein zu sein. Hat man sie einmal hinter sich, ist es einfach nur Abendessen.\n\nNeulich setzte sich ein junger Mann an den Nebentisch, das Handy vor sich wie einen Schild. «Kommt noch jemand?», fragte der Kellner. Der junge Mann wurde rot.\n\nDiego legte sein Buch zur Seite. «Beim ersten Mal nimmt man ein Buch mit», sagte er. «Möchten Sie meins?»",
+      "gloss": {
+        "einzigen": "única",
+        "urteil": "juicio, condena",
+        "stehen": "(im Stehen: parado)",
+        "mikrowelle": "microondas",
+        "beleuchtete": "iluminada",
+        "genug": "(hatte genug: se hartó)",
+        "lokal": "restaurante",
+        "ecke": "esquina",
+        "situation": "situación",
+        "fensterplatz": "mesa junto a la ventana",
+        "schwerer": "más difícil",
+        "erwartet": "esperado",
+        "beschäftigt": "ocupada",
+        "streit": "pelea",
+        "nebentisch": "mesa de al lado",
+        "ebenfalls": "también",
+        "ruhe": "calma",
+        "aufzusehen": "levantar la vista",
+        "wenig": "(ein wenig: un poco)",
+        "nun": "ahora",
+        "namen": "(mit Namen: por su nombre)",
+        "begrüßte": "saludaba",
+        "einsamkeit": "soledad",
+        "abendessen": "cena",
+        "neulich": "hace poco",
+        "schild": "escudo",
+        "meins": "el mío",
+        "seite": "(zur Seite: a un lado)",
+        "person": "persona",
+        "kellner": "mozo",
+        "darin": "ahí",
+        "merkte": "se dio cuenta",
+        "davor": "a eso",
+        "schmeckte": "saboreaba",
+        "minuten": "minutos",
+        "lang": "durante",
+        "mal": "vez",
+        "lachte": "se rió",
+        "zeit": "(mit der Zeit: con el tiempo)",
+        "handys": "celulares",
+        "fisch": "pescado",
+        "vergisst": "se olvida",
+        "einmal": "una vez",
+        "einfach": "simplemente",
+        "hinter": "detrás de",
+        "niemanden": "nadie",
+        "freute": "(freute sich darauf: esperaba con ganas)",
+        "supermarkt": "supermercado"
+      },
+      "questions": [
+        [
+          "¿Por qué le molestaba la pregunta del mozo?",
+          [
+            "porque no entendía el idioma",
+            "porque sentía que lo juzgaban",
+            "porque siempre esperaba a alguien"
+          ],
+          "porque sentía que lo juzgaban"
+        ],
+        [
+          "¿Qué descubre la primera noche?",
+          [
+            "que todos lo están mirando",
+            "que la comida es mala",
+            "que nadie se fija en él"
+          ],
+          "que nadie se fija en él"
+        ],
+        [
+          "¿Qué hace con el chico del final?",
+          [
+            "repite el gesto que tuvieron con él",
+            "le pide que se siente en otra mesa",
+            "le cuenta la historia de su vida"
+          ],
+          "repite el gesto que tuvieron con él"
+        ]
+      ],
+      "vf": [
+        [
+          "Diego war mit seiner Arbeit unzufrieden.",
+          "falsch",
+          "zufrieden mit seiner Arbeit"
+        ],
+        [
+          "Die ältere Frau aß allein.",
+          "richtig"
+        ],
+        [
+          "Der Kellner kennt Diegos Namen.",
+          "richtig"
+        ],
+        [
+          "Die ältere Frau war früher Kellnerin.",
+          "steht nicht im Text"
+        ],
+        [
+          "Diego las bei seinem ersten Besuch das ganze Buch.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos que piden una preposición",
+        "targets": [
+          "zufrieden",
+          "gewöhnt",
+          "abhängig",
+          "eifersüchtig",
+          "überzeugt",
+          "neidisch",
+          "stolz",
+          "beschäftigt"
+        ]
+      }
+    },
+    {
       "id": "w-49",
       "week": 49,
-      "n": 86,
+      "n": 95,
       "level": "C1",
       "emoji": "🖼️",
       "title": "Was fehlt der besten Kopie?",
@@ -9292,9 +10454,164 @@
       }
     },
     {
+      "id": "w-49b",
+      "week": 49,
+      "n": 96,
+      "level": "C1",
+      "emoji": "🛒",
+      "title": "Warum die andere Schlange immer schneller ist",
+      "tema": "vida",
+      "grammar": "el texto académico: es wird angenommen, es handelt sich um, es ist davon auszugehen, in Betracht ziehen",
+      "text": "Es wird häufig behauptet, man stehe im Supermarkt grundsätzlich in der falschen Schlange. Im Folgenden soll gezeigt werden, dass diese Beobachtung zutrifft, der Schluss daraus jedoch nicht.\n\nZunächst ist die einfache Rechnung zu nennen. Angenommen, es gibt drei Kassen, und bei keiner ist vorher zu erkennen, wie schnell es geht. Dann beträgt die Wahrscheinlichkeit, die schnellste gewählt zu haben, ein Drittel. Mit anderen Worten: In zwei von drei Fällen ist eine der Nachbarschlangen schneller. Es handelt sich also nicht um Pech, sondern um Statistik.\n\nDarüber hinaus ist die Wahrnehmung in Betracht zu ziehen. Wer überholt, sieht die anderen nur kurz. Wer überholt wird, sieht sie lange. Es ist davon auszugehen, dass man sich an die lange Zeit besser erinnert. Hinzu kommt, dass eine schnelle Schlange kein Ereignis ist. Niemand erzählt zu Hause, er habe heute zügig bezahlt. Gespeichert werden vor allem die Niederlagen, und zwar mit Uhrzeit und Namen des Supermarkts.\n\nAus diesen Überlegungen ergibt sich ein praktischer Vorschlag, der in vielen Postfilialen und Flughäfen bereits Anwendung findet: eine einzige Schlange für alle Schalter. Die durchschnittliche Wartezeit wird dadurch nicht zwingend kürzer. Es zeigt sich jedoch, dass die Wartenden zufriedener sind, weil niemand mehr überholt werden kann. Offenbar ist nicht das Warten das Problem, sondern der Vergleich.\n\nEinschränkend sei darauf hingewiesen, dass ein wesentlicher Faktor bisher unberücksichtigt blieb: die Person vor einem, die ihr Kleingeld zählt. Hierzu liegen keine zuverlässigen Daten vor. Auch der Einfluss von Kindern, die an der Kasse etwas Süßes entdecken, wäre in einer eigenen Studie zu untersuchen.\n\nAbschließend bleibt festzuhalten: Die Wahl der Kasse ist nahezu bedeutungslos. Der Verfasser dieses Textes hat dies am vergangenen Samstag überprüft. Er stand in der linken Schlange. Die rechte war schneller.",
+      "gloss": {
+        "schlange": "cola, fila",
+        "zunächst": "en primer lugar",
+        "dadurch": "por eso",
+        "gespeichert": "guardadas",
+        "niederlagen": "derrotas",
+        "uhrzeit": "hora",
+        "namen": "nombre",
+        "supermarkts": "supermercado",
+        "süßes": "dulce",
+        "entdecken": "descubren",
+        "eigenen": "propio",
+        "grundsätzlich": "por principio, siempre",
+        "zutrifft": "es cierta",
+        "nennen": "mencionar",
+        "angenommen": "supongamos",
+        "kassen": "cajas",
+        "kasse": "caja",
+        "erkennen": "darse cuenta",
+        "beträgt": "es de",
+        "wahrscheinlichkeit": "probabilidad",
+        "drittel": "tercio",
+        "nachbarschlangen": "filas de al lado",
+        "pech": "mala suerte",
+        "statistik": "estadística",
+        "wahrnehmung": "percepción",
+        "überholt": "pasa, pasado (de adelantarse)",
+        "hinzu": "(hinzu kommt: a eso se suma)",
+        "ereignis": "acontecimiento",
+        "zügig": "con rapidez",
+        "überlegungen": "reflexiones",
+        "postfilialen": "sucursales de correo",
+        "flughäfen": "aeropuertos",
+        "einzige": "única",
+        "wartezeit": "tiempo de espera",
+        "zwingend": "necesariamente",
+        "wartenden": "los que esperan",
+        "vergleich": "comparación",
+        "einschränkend": "como salvedad",
+        "faktor": "factor",
+        "unberücksichtigt": "sin considerar",
+        "kleingeld": "monedas",
+        "hierzu": "sobre esto",
+        "zuverlässigen": "confiables",
+        "vor": "delante de (liegen vor: hay disponibles)",
+        "festzuhalten": "dejar asentado",
+        "nahezu": "casi",
+        "bedeutungslos": "sin importancia",
+        "vergangenen": "pasado",
+        "überprüft": "comprobado",
+        "wahl": "elección",
+        "daten": "datos",
+        "abschließend": "para cerrar",
+        "folgenden": "(im Folgenden: a continuación)",
+        "häufig": "seguido",
+        "rechnung": "cuenta",
+        "worten": "palabras",
+        "zählt": "cuenta",
+        "durchschnittliche": "promedio",
+        "wesentlicher": "esencial",
+        "offenbar": "por lo visto",
+        "bereits": "ya",
+        "schalter": "ventanillas",
+        "verfasser": "autor",
+        "praktischer": "práctica",
+        "problem": "problema",
+        "vorher": "de antemano",
+        "schnellste": "más rápida",
+        "gewählt": "elegido",
+        "einfache": "sencilla",
+        "bisher": "hasta ahora",
+        "person": "persona",
+        "linken": "izquierda",
+        "rechte": "derecha",
+        "supermarkt": "supermercado",
+        "fällen": "casos"
+      },
+      "questions": [
+        [
+          "¿Por qué casi siempre hay una fila más rápida que la tuya?",
+          [
+            "porque con tres cajas es lo más probable",
+            "porque uno elige mal cuando está apurado",
+            "porque los cajeros trabajan a ritmos distintos"
+          ],
+          "porque con tres cajas es lo más probable"
+        ],
+        [
+          "¿Por qué funciona mejor una fila única?",
+          [
+            "porque se espera la mitad de tiempo",
+            "porque nadie ve que otro se le adelanta",
+            "porque hace falta menos personal"
+          ],
+          "porque nadie ve que otro se le adelanta"
+        ],
+        [
+          "¿Qué tiene de cómico el final?",
+          [
+            "el autor compró en otro supermercado",
+            "el autor no quiso esperar",
+            "el autor también cayó en la fila lenta"
+          ],
+          "el autor también cayó en la fila lenta"
+        ]
+      ],
+      "vf": [
+        [
+          "Eine einzige Schlange macht das Warten immer kürzer.",
+          "falsch",
+          "Die durchschnittliche Wartezeit wird dadurch nicht zwingend kürzer."
+        ],
+        [
+          "In zwei von drei Fällen ist eine andere Schlange schneller.",
+          "richtig"
+        ],
+        [
+          "Der Verfasser stand in der linken Schlange.",
+          "richtig"
+        ],
+        [
+          "Der Supermarkt des Verfassers hat fünf Kassen.",
+          "steht nicht im Text"
+        ],
+        [
+          "Über das Kleingeld gibt es viele Daten.",
+          "falsch",
+          "Hierzu liegen keine zuverlässigen Daten vor."
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos y participios de las fórmulas de un trabajo escrito",
+        "targets": [
+          "behauptet",
+          "gezeigt",
+          "angenommen",
+          "handelt",
+          "auszugehen",
+          "ergibt",
+          "findet",
+          "hingewiesen",
+          "festzuhalten"
+        ]
+      }
+    },
+    {
       "id": "w-50",
       "week": 50,
-      "n": 87,
+      "n": 97,
       "level": "C1",
       "emoji": "🏘️",
       "title": "Dorf oder Großstadt?",
@@ -9404,9 +10721,171 @@
       }
     },
     {
+      "id": "w-50b",
+      "week": 50,
+      "n": 98,
+      "level": "C1",
+      "emoji": "✂️",
+      "title": "Der Roman in drei Sätzen",
+      "tema": "vida",
+      "grammar": "retomar y conectar: dies, letzterer, was, womit, nämlich, und zwar, kurz gesagt",
+      "text": "Unser Deutschlehrer, Herr Schulz, hatte eine Leidenschaft: Zusammenfassungen. Sein Prinzip lautete: Was sich nicht kürzen lässt, hat man nicht verstanden. Dies galt für Gedichte, Kochrezepte und Liebesbriefe.\n\nIm letzten Schuljahr stellte er uns eine Aufgabe, womit niemand gerechnet hatte. Wir sollten einen Roman von sechshundert Seiten zusammenfassen, und zwar in drei Sätzen. Es gab zwei Reaktionen. Die einen schimpften, die anderen kürzten. Letztere merkten bald, dass Schimpfen leichter gewesen wäre.\n\nZunächst schrieb jeder eine Seite. Anschließend strichen wir die Namen, denn die Hauptfigur hieß in jeder Fassung anders, was peinlich war. Danach fielen die Landschaften weg, was niemandem leidtat, und zuletzt die Nebenfiguren. Es blieb etwas Merkwürdiges übrig, nämlich genau das, worüber wir uns stritten. War es nun ein Buch über den Krieg oder eines über einen Vater, der nicht reden kann? Ersteres stand hinten auf dem Umschlag. Letzteres stand nirgends, war aber kaum zu bestreiten.\n\nEine Mitschülerin, Ana, gab ein einziges Blatt ab. Darauf stand: «Ein Sohn wartet auf ein Wort. Der Vater hat es. Er stirbt damit.» Herr Schulz las es laut vor und sagte lange nichts, was bei ihm selten vorkam.\n\nIm Gegensatz dazu bekam mein Text mehrere rote Striche. «Zu lang», stand am Rand, obwohl es genau drei Sätze waren. Einer davon hatte allerdings elf Kommas, wodurch der Trick auffiel.\n\nVor Kurzem habe ich Herrn Schulz wiedergetroffen, auf dem Markt, zwischen Kartoffeln und Kohl. Er ist inzwischen über achtzig und erkannte mich sofort, und zwar an den Kommas. Ich fragte ihn, wie es ihm in all den Jahren ergangen sei. Er überlegte kurz.\n\n«Viel gelesen», sagte er. «Gut gegessen. Die richtige Frau.»\n\nDann sah er auf seinen Einkaufszettel und strich etwas durch. Kurz gesagt: Er hatte seine Hausaufgaben gemacht.",
+      "gloss": {
+        "erkannte": "reconoció",
+        "sofort": "enseguida",
+        "niemandem": "a nadie",
+        "leidtat": "dio pena",
+        "zuletzt": "por último",
+        "nebenfiguren": "personajes secundarios",
+        "leidenschaft": "pasión",
+        "prinzip": "principio",
+        "lautete": "decía",
+        "gedichte": "poemas",
+        "kochrezepte": "recetas de cocina",
+        "liebesbriefe": "cartas de amor",
+        "schuljahr": "año escolar",
+        "sechshundert": "seiscientas",
+        "reaktionen": "reacciones",
+        "schimpften": "protestaron",
+        "schimpfen": "protestar",
+        "merkten": "se dieron cuenta",
+        "strichen": "tachamos",
+        "strich": "(strich durch: tachó)",
+        "durch": "(strich durch: tachó)",
+        "hauptfigur": "protagonista",
+        "hieß": "se llamaba",
+        "fassung": "versión",
+        "peinlich": "vergonzoso",
+        "landschaften": "paisajes",
+        "weg": "(fielen weg: se cayeron)",
+        "fielen": "(fielen weg: se cayeron)",
+        "merkwürdiges": "raro",
+        "übrig": "(blieb übrig: quedó)",
+        "stritten": "peleábamos",
+        "krieg": "guerra",
+        "hinten": "atrás",
+        "umschlag": "tapa",
+        "nirgends": "en ningún lado",
+        "bestreiten": "negar",
+        "mitschülerin": "compañera de clase",
+        "gab": "(gab ab: entregó)",
+        "ab": "(gab ab: entregó)",
+        "blatt": "hoja",
+        "stirbt": "se muere",
+        "laut": "en voz alta",
+        "vorkam": "pasaba",
+        "striche": "marcas",
+        "rand": "margen",
+        "kommas": "comas",
+        "trick": "truco",
+        "auffiel": "se notó",
+        "wiedergetroffen": "vuelto a encontrar",
+        "kohl": "repollo",
+        "ergangen": "(wie es ihm ergangen sei: cómo le había ido)",
+        "einkaufszettel": "lista de las compras",
+        "hausaufgaben": "tarea",
+        "einziges": "única",
+        "selten": "pocas veces",
+        "roman": "novela",
+        "sätzen": "frases",
+        "sätze": "frases",
+        "achtzig": "ochenta",
+        "kürzten": "acortaron",
+        "genau": "exactamente",
+        "namen": "nombres",
+        "aufgabe": "tarea",
+        "wort": "palabra",
+        "ersteres": "lo primero",
+        "letzteres": "lo segundo",
+        "letztere": "estos últimos",
+        "seite": "página",
+        "seiten": "páginas",
+        "reden": "hablar",
+        "galt": "valía",
+        "gerechnet": "(rechnen mit: esperarse)",
+        "zusammenfassen": "resumir",
+        "nun": "entonces",
+        "mehrere": "varias",
+        "richtige": "correcta",
+        "überlegte": "pensó",
+        "kartoffeln": "papas",
+        "markt": "mercado",
+        "danach": "después",
+        "zwischen": "entre",
+        "kurzem": "(vor Kurzem: hace poco)",
+        "inzwischen": "ya",
+        "kürzen": "acortar"
+      },
+      "questions": [
+        [
+          "¿Qué pensaba Herr Schulz sobre resumir?",
+          [
+            "que solo se puede si entendiste",
+            "que arruina los buenos libros",
+            "que sirve para no leer"
+          ],
+          "que solo se puede si entendiste"
+        ],
+        [
+          "¿Por qué quedó mal parado el texto del narrador?",
+          [
+            "porque escribió más de tres frases",
+            "porque hizo trampa con las comas",
+            "porque copió el de Ana"
+          ],
+          "porque hizo trampa con las comas"
+        ],
+        [
+          "¿Qué hace Herr Schulz en el mercado?",
+          [
+            "corrige la lista de un vecino",
+            "se olvida del nombre de su alumno",
+            "resume su propia vida en tres frases"
+          ],
+          "resume su propia vida en tres frases"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Roman hatte sechshundert Seiten.",
+          "richtig"
+        ],
+        [
+          "Ana hat zwei Seiten geschrieben.",
+          "falsch",
+          "Eine Mitschülerin, Ana, gab ein einziges Blatt ab."
+        ],
+        [
+          "Herr Schulz hat den Roman selbst geschrieben.",
+          "steht nicht im Text"
+        ],
+        [
+          "Herr Schulz ist heute über achtzig.",
+          "richtig"
+        ],
+        [
+          "Ana ist heute Schriftstellerin.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que retoman algo ya dicho o lo explican",
+        "targets": [
+          "dies",
+          "womit",
+          "letztere",
+          "nämlich",
+          "ersteres",
+          "letzteres",
+          "wodurch",
+          "worüber"
+        ]
+      }
+    },
+    {
       "id": "w-51",
       "week": 51,
-      "n": 88,
+      "n": 99,
       "level": "C1",
       "emoji": "🥔",
       "title": "Erdäpfelsalat bleibt Erdäpfelsalat",
@@ -9512,9 +10991,146 @@
       }
     },
     {
+      "id": "w-51b",
+      "week": 51,
+      "n": 100,
+      "level": "C1",
+      "emoji": "🎁",
+      "title": "Ein Regal zum Geburtstag",
+      "tema": "vida",
+      "grammar": "los falsos amigos (Regal, Gymnasium, Rente, Firma, Notiz, Artist, brav) en una historia",
+      "text": "Meine Freundin Sofía lernte Deutsch in Rosario, und zwar schnell. Ihr Geheimnis: Sie vertraute den Wörtern, die sie schon kannte. In Leipzig wurde das zu einem Abenteuer.\n\nEs begann mit Jonas' Geburtstag. Sofía schrieb in die Gruppe: «Ich bringe ein großes Regal mit!» Alle waren beeindruckt. Jonas räumte eine ganze Wand frei. Am Samstag stand sie mit einem kleinen Päckchen vor der Tür und verstand nicht, warum im Zimmer ein so großes Loch war.\n\nAuf der Arbeit sollte sie einen Vertrag unterschreiben. «Hier fehlt noch meine Firma», sagte sie. Der Chef erklärte ihr geduldig, die Firma sei schon da, sie sitze gerade darin.\n\nBeim Mittagessen erzählte sie, ihr Neffe gehe dreimal pro Woche ins Gymnasium. «Nur dreimal?», fragte eine Kollegin streng. «Und die anderen Tage?» – «Da ruht er sich aus.» Danach hielt man die argentinischen Schulen für sehr modern.\n\nEinmal schrieb ihr die Nachbarin: «Unser Hund ist brav.» Sofía ging eine Woche lang nur noch über den Hinterhof. Umgekehrt stellte sie Frau Yilmaz ihren Cousin als «Artist» vor. Er malt Landschaften. Frau Yilmaz wollte wissen, ob er auch auf dem Seil laufe und ob das nicht gefährlich sei.\n\nAm schönsten war die Sache mit der Rente. Sofía suchte ein Zimmer und fragte einen älteren Herrn am Telefon, wie hoch seine Rente sei. Es wurde still in der Leitung. «Das ist eine sehr persönliche Frage», sagte er schließlich. Dann nannte er ihr die Summe, und zwar auf den Cent genau. Sie sprachen eine Stunde. Das Zimmer war längst vergeben, aber sie bekam eine Einladung zum Kaffee.\n\nHeute führt Sofía ein kleines Heft. Auf der ersten Seite steht: «Notiz: keine Nachricht. Nur für mich.»\n\nJonas hat die Wand übrigens nie wieder zugestellt. Dort hängt jetzt, in einem Rahmen, das Geschenkpapier.",
+      "gloss": {
+        "geheimnis": "secreto",
+        "vertraute": "confiaba en",
+        "abenteuer": "aventura",
+        "beeindruckt": "impresionados",
+        "räumte": "(räumte frei: despejó)",
+        "frei": "(räumte frei: despejó)",
+        "päckchen": "paquetito",
+        "loch": "hueco",
+        "geduldig": "con paciencia",
+        "mittagessen": "almuerzo",
+        "neffe": "sobrino",
+        "streng": "severa",
+        "ruht": "(ruht sich aus: descansa)",
+        "hielt": "(hielt für: creyó que eran)",
+        "argentinischen": "argentinas",
+        "modern": "modernas",
+        "hinterhof": "patio de atrás",
+        "umgekehrt": "al revés",
+        "cousin": "primo",
+        "vor": "(stellte vor: presentó)",
+        "malt": "pinta",
+        "landschaften": "paisajes",
+        "seil": "cuerda floja",
+        "gefährlich": "peligroso",
+        "leitung": "línea",
+        "persönliche": "personal",
+        "nannte": "dijo",
+        "summe": "suma",
+        "vergeben": "(war vergeben: ya estaba dado)",
+        "längst": "hacía rato",
+        "führt": "lleva",
+        "heft": "cuaderno",
+        "zugestellt": "tapado con muebles",
+        "rahmen": "marco",
+        "geschenkpapier": "papel de regalo",
+        "gruppe": "grupo",
+        "wörtern": "palabras",
+        "übrigens": "por cierto",
+        "genau": "(auf den Cent genau: con centavos)",
+        "cent": "centavo",
+        "still": "silencio",
+        "sache": "asunto",
+        "dreimal": "tres veces",
+        "schließlich": "al final",
+        "einladung": "invitación",
+        "seite": "página",
+        "nie": "nunca",
+        "gerade": "justo",
+        "danach": "después",
+        "darin": "adentro",
+        "erklärte": "explicó",
+        "ganze": "entera",
+        "wand": "pared",
+        "lang": "durante",
+        "jonas": "Jonas",
+        "fehlt": "falta",
+        "telefon": "teléfono",
+        "herrn": "señor",
+        "kannte": "conocía"
+      },
+      "questions": [
+        [
+          "¿Por qué Jonas despejó la pared?",
+          [
+            "porque esperaba una estantería",
+            "porque se estaba por mudar",
+            "porque quería pintar"
+          ],
+          "porque esperaba una estantería"
+        ],
+        [
+          "¿Por qué Sofía evitaba al perro?",
+          [
+            "porque lo escuchó ladrar",
+            "porque entendió que era furioso",
+            "porque la había mordido"
+          ],
+          "porque entendió que era furioso"
+        ],
+        [
+          "¿Qué le preguntó sin querer al señor del teléfono?",
+          [
+            "cuánto salía el alquiler",
+            "cuántos años tenía",
+            "cuánto cobraba de jubilación"
+          ],
+          "cuánto cobraba de jubilación"
+        ]
+      ],
+      "vf": [
+        [
+          "Sofía hat Jonas ein Regal geschenkt.",
+          "falsch",
+          "Am Samstag stand sie mit einem kleinen Päckchen vor der Tür"
+        ],
+        [
+          "Der Cousin von Sofía malt Landschaften.",
+          "richtig"
+        ],
+        [
+          "Sofía hat das Zimmer bekommen.",
+          "falsch",
+          "Das Zimmer war längst vergeben"
+        ],
+        [
+          "Der ältere Herr lädt Sofía zum Kaffee ein.",
+          "richtig"
+        ],
+        [
+          "Der Hund der Nachbarin ist drei Jahre alt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los falsos amigos",
+        "targets": [
+          "regal",
+          "firma",
+          "gymnasium",
+          "brav",
+          "artist",
+          "rente",
+          "notiz"
+        ]
+      }
+    },
+    {
       "id": "w-52",
       "week": 52,
-      "n": 89,
+      "n": 101,
       "level": "C1",
       "emoji": "🎙️",
       "title": "Zumutbar",
@@ -9624,6 +11240,149 @@
           "könne",
           "komme",
           "sage",
+          "habe"
+        ]
+      }
+    },
+    {
+      "id": "w-52b",
+      "week": 52,
+      "n": 102,
+      "level": "C1",
+      "emoji": "🎓",
+      "title": "Fünfzehn Minuten",
+      "tema": "vida",
+      "grammar": "todo junto: estilo indirecto, irreales, conectores, pasiva y partículas",
+      "text": "Um 13:20 Uhr sitzt Martín auf einem Flur, der nach Putzmittel riecht, und wiederholt im Kopf einen Satz: «Meines Erachtens überwiegen die Vorteile.» Neben ihm sitzt eine Frau aus Vietnam und isst einen Apfel, ohne ein Geräusch zu machen. Um 13:35 Uhr ist er dran. Mündliche Prüfung, C1.\n\nVor neun Jahren hatte er in Buenos Aires seinen ersten deutschen Satz gesagt: «Ich bin Martín.» Danach war lange nichts gekommen. Hätte man ihm damals erzählt, dass er eines Tages freiwillig über Vor- und Nachteile von Selbstbedienungskassen sprechen würde, hätte er das Fenster geöffnet und wäre gegangen.\n\nDrinnen sitzen zwei Prüferinnen. Die eine lächelt, die andere schreibt, noch bevor er etwas gesagt hat. Das Thema wird gezogen: «Sollte man Dinge, die man nicht versteht, trotzdem unterschreiben?»\n\nEinerseits, beginnt Martín. Und dann passiert es: Das Wort ist weg. Nicht irgendeins, sondern das, worauf der ganze Satz gebaut war. Früher wäre er rot geworden. Früher hätte er «Entschuldigung» gesagt, vielleicht dreimal.\n\n«Mir fehlt gerade ein Wort», sagt er. «Es ist das Gegenteil von Vertrauen, aber freundlicher.»\n\n«Vorsicht?», fragt die Prüferin, die schreibt. Sie hat aufgehört zu schreiben.\n\n«Vorsicht! Genau.» Und plötzlich ist es keine Prüfung mehr. Er erzählt von einem Mietvertrag, den er unterschrieben hatte, ohne das Kleingedruckte zu lesen, und davon, wie er deshalb zwei Jahre lang jeden zweiten Samstag die Treppe putzen musste. Die Prüferin lacht. Das ist im Protokoll nicht vorgesehen.\n\nNach fünfzehn Minuten ist es vorbei. Man teile ihm das Ergebnis schriftlich mit, heißt es, es könne sechs Wochen dauern.\n\nAuf dem Flur steht die Frau aus Vietnam auf. «Wie war's denn?», fragt sie.\n\nMartín überlegt. Er könnte sagen, es sei gut gelaufen. Er könnte sagen, er habe ein Wort vergessen.\n\n«Ach», sagt er, «wir haben uns eigentlich nur unterhalten.»\n\nErst auf der Straße merkt er, was er da gesagt hat. Und dass er es nicht vorher geübt hatte.",
+      "gloss": {
+        "flur": "pasillo",
+        "putzmittel": "producto de limpieza",
+        "riecht": "huele",
+        "kopf": "cabeza",
+        "überwiegen": "pesan más",
+        "geräusch": "ruido",
+        "dran": "(ist dran: le toca)",
+        "mündliche": "oral",
+        "vietnam": "Vietnam",
+        "damals": "en ese entonces",
+        "freiwillig": "por su voluntad",
+        "nachteile": "desventajas",
+        "vorteile": "ventajas",
+        "vor": "delante de, hace (Vor- und Nachteile: ventajas y desventajas)",
+        "selbstbedienungskassen": "cajas de autoservicio",
+        "drinnen": "adentro",
+        "prüferinnen": "examinadoras",
+        "prüferin": "examinadora",
+        "lächelt": "sonríe",
+        "gezogen": "sorteado",
+        "dinge": "cosas",
+        "irgendeins": "una cualquiera",
+        "gebaut": "construida",
+        "dreimal": "tres veces",
+        "gegenteil": "contrario",
+        "vertrauen": "confianza",
+        "vorsicht": "cuidado, cautela",
+        "aufgehört": "dejado",
+        "treppe": "escalera",
+        "putzen": "limpiar",
+        "vorgesehen": "previsto",
+        "vorbei": "terminado",
+        "schriftlich": "por escrito",
+        "gelaufen": "(es sei gut gelaufen: que había salido bien)",
+        "unterhalten": "charlado",
+        "geübt": "practicado",
+        "wiederholt": "repite",
+        "satz": "frase",
+        "eines": "(eines Tages: un día)",
+        "plötzlich": "de repente",
+        "fehlt": "falta",
+        "wort": "palabra",
+        "worauf": "sobre la que",
+        "kleingedruckte": "letra chica",
+        "merkt": "se da cuenta",
+        "erst": "recién",
+        "vorher": "antes",
+        "war's": "(wie war's: cómo fue)",
+        "s": "(wie war's: cómo fue)",
+        "ach": "ah",
+        "passiert": "pasa",
+        "ganze": "toda",
+        "genau": "exacto",
+        "minuten": "minutos",
+        "mietvertrag": "contrato de alquiler",
+        "davon": "de eso",
+        "lang": "durante",
+        "gerade": "justo ahora",
+        "weg": "(ist weg: no está)",
+        "thema": "tema",
+        "prüfung": "examen",
+        "deutschen": "alemana",
+        "deshalb": "por eso",
+        "gegangen": "ido"
+      },
+      "questions": [
+        [
+          "¿Qué hace Martín cuando se le va la palabra?",
+          [
+            "pide perdón tres veces",
+            "la explica con otras",
+            "cambia de tema"
+          ],
+          "la explica con otras"
+        ],
+        [
+          "¿Qué señal hay de que dejó de ser un examen?",
+          [
+            "le permiten usar el diccionario",
+            "termina antes de los quince minutos",
+            "la examinadora deja de escribir y se ríe"
+          ],
+          "la examinadora deja de escribir y se ríe"
+        ],
+        [
+          "¿De qué se da cuenta en la calle?",
+          [
+            "de que habló sin haberlo preparado",
+            "de que la palabra era otra",
+            "de que se dejó algo en el pasillo"
+          ],
+          "de que habló sin haberlo preparado"
+        ]
+      ],
+      "vf": [
+        [
+          "Martín hat vor neun Jahren angefangen, Deutsch zu lernen.",
+          "richtig"
+        ],
+        [
+          "Eine Prüferin hilft Martín mit dem Wort.",
+          "richtig"
+        ],
+        [
+          "Das Ergebnis bekommt Martín sofort.",
+          "falsch",
+          "es könne sechs Wochen dauern"
+        ],
+        [
+          "Die Frau aus Vietnam wohnt in Berlin.",
+          "steht nicht im Text"
+        ],
+        [
+          "Martín hatte den Mietvertrag genau gelesen.",
+          "falsch",
+          "ohne das Kleingedruckte zu lesen"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que imaginan o que cuentan lo que dijo otro",
+        "targets": [
+          "hätte",
+          "würde",
+          "wäre",
+          "teile",
+          "könne",
+          "könnte",
+          "sei",
           "habe"
         ]
       }
