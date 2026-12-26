@@ -208,7 +208,7 @@
         ["O livro está ___ carro.", "no", "El libro está en el auto.", "*O carro*: «en el», *no*. No está negando nada."],
         ["Eu ___ moro aqui.", "não", "No vivo acá.", "Estás negando: *não*."]] },
       { id: "pt-horas", week: 7, b: 4, t: "A las diez, al mediodía, el lunes", q: "¿Hora o día?", es: "às, à, ao, na, no", ops: ["às", "à", "ao", "na", "no"],
-        dice: { "às": "*Às* es «a las»: de las dos en adelante.", "à": "*À* es «a la»: solo para la una.", "ao": "*Ao* es «al»: *ao meio-dia*.", "na": "*Na* va con los días de lunes a viernes.", "no": "*No* va con *sábado* y *domingo*." }, pasos: [
+        dice: { "às": "*Às* es «a las»: de las dos en adelante.", "à": "*À* es «a la»: *à uma*, a la una, y *à meia-noite*, a la medianoche.", "ao": "*Ao* es «al»: *ao meio-dia*.", "na": "*Na* va con los días de lunes a viernes.", "no": "*No* va con *sábado* y *domingo*." }, pasos: [
         ["A festa começa ___ dez.", "às", "La fiesta empieza a las diez.", "«A las»: *às*."],
         ["O museu abre ___ meio-dia.", "ao", "El museo abre al mediodía.", "«Al»: *ao*, porque es *o meio-dia*."],
         ["Eu almoço ___ uma.", "à", "Almuerzo a la una.", "La una es una sola: *à*."],
@@ -216,7 +216,7 @@
         ["Tem feira ___ sábado.", "no", "El sábado hay feria.", "*O sábado* es masculino: *no sábado*."],
         ["O ônibus sai ___ oito.", "às", "El colectivo sale a las ocho.", "«A las»: *às*."]] },
       { id: "pt-gostaria", week: 18, b: 2, t: "Quisiera, podrías, deberías, sería", q: "¿Pedís, aconsejás o preguntás si se puede?", es: "gostaria, poderia, deveria, seria", ops: ["gostaria", "poderia", "deveria", "seria"],
-        dice: { "gostaria": "*Gostaria* es «quisiera», y siempre le sigue *de*.", "poderia": "*Poderia* es «podría».", "deveria": "*Deveria* es «debería»: un consejo.", "seria": "*Seria* es «sería»: *seria possível*." }, pasos: [
+        dice: { "gostaria": "*Gostaria* es «quisiera», y para pedir algo lleva *de*: *gostaria de um café*.", "poderia": "*Poderia* es «podría».", "deveria": "*Deveria* es «debería»: un consejo.", "seria": "*Seria* es «sería»: *seria possível*." }, pasos: [
         ["Eu ___ de um café.", "gostaria", "Quisiera un café.", "Hay un *de* detrás: *gostaria de*."],
         ["Você ___ me trazer a conta?", "poderia", "¿Me podría traer la cuenta?", "Le pedís un favor: *poderia*."],
         ["Boa noite, ___ possível trocar de quarto?", "seria", "Buenas noches, ¿sería posible cambiar de habitación?", "«Sería posible»: *seria possível*."],
@@ -226,7 +226,7 @@
       { id: "pt-maior", week: 19, b: 2, t: "Más grande es maior", q: "¿Una sola palabra, o «mais»?", es: "maior, menor, melhor, pior, mais", ops: ["maior", "menor", "melhor", "pior", "mais"],
         dice: { "maior": "*Maior* es «más grande».", "menor": "*Menor* es «más chico».", "melhor": "*Melhor* es «mejor».", "pior": "*Pior* es «peor».", "mais": "*Mais* va delante de los demás: *mais caro*." }, pasos: [
         ["O Maracanã é ___ que o Engenhão.", "maior", "El Maracaná es más grande que el Engenhão.", "Más grande: *maior*, nunca *mais grande*."],
-        ["O meu quarto é ___ que o seu.", "menor", "Mi habitación es más chica que la tuya.", "Más chica: *menor*. No cambia aunque sea femenina en castellano."],
+        ["O meu quarto é ___ que o seu.", "menor", "Mi habitación es más chica que la tuya.", "Más chico y más chica son la misma palabra: *menor*."],
         ["Este hotel é ___ caro que o outro.", "mais", "Este hotel es más caro que el otro.", "Hay un *caro* detrás: *mais caro*."],
         ["Este açaí é ___ que o de ontem: adorei!", "melhor", "Este açaí es mejor que el de ayer: ¡me encantó!", "Te gustó más: *melhor*."],
         ["O trânsito hoje está ___: não anda.", "pior", "Hoy el tránsito está peor: no avanza.", "Está más malo: *pior*."],
@@ -241,7 +241,7 @@
         ["Vocês ___ à praia no domingo?", "vão", "¿Ustedes van a la playa el domingo?", "*Vocês* va como *eles*: *vão*."]] },
       { id: "pt-antesque", week: 24, b: 1, t: "Antes que, hasta que, sin que, para que", q: "¿Qué une las dos partes?", es: "antes que, até que, sem que, para que, embora", ops: ["antes que", "até que", "sem que", "para que", "embora"],
         dice: { "antes que": "*Antes que* es «antes de que», sin el «de».", "até que": "*Até que* es «hasta que».", "sem que": "*Sem que* es «sin que».", "para que": "*Para que* es «para que».", "embora": "*Embora* es «aunque»." }, pasos: [
-        ["Vamos embora ___ chova.", "antes que", "Vámonos antes de que llueva.", "La lluvia todavía no llegó: *antes que*."],
+        ["Vamos sair ___ chova.", "antes que", "Salgamos antes de que llueva.", "La lluvia todavía no llegó: *antes que*."],
         ["Espera aqui ___ eu volte.", "até que", "Esperá acá hasta que yo vuelva.", "La espera termina ahí: *até que*."],
         ["Ele sai ___ ninguém perceba.", "sem que", "Sale sin que nadie se dé cuenta.", "Nadie lo ve: *sem que*."],
         ["Vou explicar de novo ___ você entenda.", "para que", "Voy a explicar de nuevo para que entiendas.", "Es la intención: *para que*."],
@@ -263,11 +263,11 @@
         ["Vamos cozinhar, ___ você está aqui.", "já que", "Cocinemos, ya que estás acá.", "Es la razón: *já que*."],
         ["Ela estudou muito; ___, não passou.", "no entanto", "Estudió mucho; sin embargo, no aprobó.", "Uno esperaba lo contrario: *no entanto*."],
         ["Não há ônibus hoje; ___, é preciso ir de carro.", "portanto", "Hoy no hay colectivos; por lo tanto, hay que ir en auto.", "Es lo que resulta: *portanto*."]] },
-      { id: "pt-assistir", week: 35, b: 0, t: "Assistir ao jogo, ver o jogo", q: "¿El verbo lleva «a», o va directo?", es: "ao, o", ops: ["ao", "o"],
+      { id: "pt-assistir", week: 35, b: 0, t: "Assistir ao jogo, ver o jogo", q: "Al escribir: ¿el verbo lleva «a», o va directo?", es: "ao, o", ops: ["ao", "o"],
         dice: { "ao": "*Ao* es para los que llevan *a*: *assistir, responder, chegar*.", "o": "*O* es para los que van directo: *ver, conhecer, ajudar, esquecer*." }, pasos: [
-        ["Ontem assistimos ___ jogo.", "ao", "Ayer vimos el partido.", "*Assistir* lleva *a*: *assistir ao*."],
+        ["Ontem assistimos ___ jogo.", "ao", "Ayer vimos el partido.", "*Assistir* lleva *a* al escribir: *assistir ao*. Al hablar vas a oír *assistir o*."],
         ["Ontem vimos ___ jogo.", "o", "Ayer vimos el partido.", "*Ver* va directo, como el nuestro: *o jogo*."],
-        ["Você já respondeu ___ e-mail?", "ao", "¿Ya contestaste el mail?", "*Responder* lleva *a*, aunque nosotros digamos «contestar el»."],
+        ["Você já respondeu ___ e-mail?", "ao", "¿Ya contestaste el mail?", "*Responder* lleva *a* al escribir, aunque nosotros digamos «contestar el». Al hablar vas a oír *responder o*."],
         ["Eu ajudei ___ vizinho.", "o", "Ayudé al vecino.", "Al revés que en castellano: *ajudar* va directo, sin *a*."],
         ["Eu conheço ___ Rio.", "o", "Conozco Río.", "*Conhecer* va directo, y *o Rio* lleva artículo."],
         ["Chegamos ___ Rio às oito.", "ao", "Llegamos a Río a las ocho.", "*Chegar* lleva *a*: *chegar ao*."]] },
@@ -296,14 +296,14 @@
         ["Antes daquele dia, ela nunca ___ um bolo.", "fizera", "Antes de ese día, ella nunca había hecho una torta.", "Es anterior a algo que ya pasó: *fizera*."],
         ["No sábado passado ela ___ um bolo.", "fez", "El sábado pasado ella hizo una torta.", "Pasó y punto: *fez*."]] },
       { id: "pt-prezado", week: 43, b: 0, t: "¿Cómo empieza la carta?", q: "¿A quién le escribís?", es: "Prezado, Prezada, Prezados, Olá", ops: ["Prezado", "Prezada", "Prezados", "Olá"],
-        dice: { "Prezado": "*Prezado* es para un hombre que no conocés.", "Prezada": "*Prezada* es para una mujer que no conocés.", "Prezados": "*Prezados* es para varios, o si no sabés quién lo va a leer.", "Olá": "*Olá* es para alguien con quien tenés confianza." }, pasos: [
-        ["___ Sr. Oliveira,", "Prezado", "Estimado Sr. Oliveira:", "Es un hombre y no lo conocés: *Prezado*."],
+        dice: { "Prezado": "*Prezado* es para un hombre, en una carta formal.", "Prezada": "*Prezada* es para una mujer, en una carta formal.", "Prezados": "*Prezados* es para varios, o si no sabés quién lo va a leer.", "Olá": "*Olá* es para alguien con quien tenés confianza." }, pasos: [
+        ["___ Sr. Oliveira,", "Prezado", "Estimado Sr. Oliveira:", "Es un hombre, y la carta es formal: *Prezado*."],
         ["___ professora Lúcia,", "Prezada", "Estimada profesora Lúcia:", "Es una mujer: *Prezada*."],
         ["___ senhores,", "Prezados", "Estimados señores:", "Son varios: *Prezados*."],
         ["___, Bia! Tudo bem?", "Olá", "¡Hola, Bia! ¿Todo bien?", "Es una amiga: *Olá*."],
         ["___ diretora,", "Prezada", "Estimada directora:", "Es una mujer, y es formal: *Prezada*."]] },
       { id: "pt-beleza", week: 44, b: 0, t: "Felicidad, belleza, vejez, locura", q: "¿Cómo termina?", es: "-dade, -eza, -ice, -ura", ops: ["dade", "eza", "ice", "ura"],
-        dice: { "dade": "*-dade* es nuestro «-dad».", "eza": "*-eza* es nuestro «-eza».", "ice": "*-ice* es muy brasileño, y casi siempre para lo que molesta.", "ura": "*-ura* es nuestro «-ura»." }, pasos: [
+        dice: { "dade": "*-dade* es nuestro «-dad».", "eza": "*-eza* es nuestro «-eza».", "ice": "*-ice* aparece mucho en lo que molesta, como *chatice*, y también en *velhice*, la vejez.", "ura": "*-ura* es nuestro «-ura»." }, pasos: [
         ["A felici___ não se compra.", "dade", "La felicidad no se compra.", "«Felicidad»: *felicidade*."],
         ["Que trist___!", "eza", "¡Qué tristeza!", "«Tristeza»: igual, *tristeza*."],
         ["Isso é uma louc___!", "ura", "¡Eso es una locura!", "«Locura»: *loucura*."],
@@ -350,17 +350,17 @@
         ["(Pra mim, é um erro.) ___ mim, é um erro.", "Para", "Para mí, es un error.", "*Pra* es *para* apurada."],
         ["(Tô cansado.) ___ cansado.", "Estou", "Estoy cansado.", "*Tô* es *estou* sin el principio."]] },
       { id: "pt-dar", week: 50, b: 0, t: "Dar certo, fazer uma pergunta, tomar banho", q: "¿Con qué verbo va?", es: "dar, fazer, levar, tomar, tirar", ops: ["dar", "fazer", "levar", "tomar", "tirar"],
-        dice: { "dar": "*Dar* va con *certo* y con *uma olhada*.", "fazer": "*Fazer* va con *uma pergunta* y con *anos*.", "levar": "*Levar* va con *a sério*.", "tomar": "*Tomar* va con *banho* y con *café*.", "tirar": "*Tirar* va con *uma foto*." }, pasos: [
+        dice: { "dar": "*Dar* va con *certo* y con *uma olhada*.", "fazer": "*Fazer* va con *uma pergunta* y con *anos*.", "levar": "*Levar* va con *a sério*.", "tomar": "*Tomar* va con *banho* y con *café*.", "tirar": "*Tirar* va con *uma nota* y con *uma foto*." }, pasos: [
         ["Calma, vai ___ certo!", "dar", "Tranquilo, ¡va a salir bien!", "Salir bien es *dar certo*."],
         ["Posso ___ uma pergunta?", "fazer", "¿Puedo hacer una pregunta?", "Igual que en castellano: *fazer uma pergunta*."],
-        ["Posso ___ uma foto?", "tirar", "¿Puedo sacar una foto?", "Sacar una foto es *tirar uma foto*."],
+        ["Quero ___ uma nota boa na prova.", "tirar", "Quiero sacarme una buena nota en la prueba.", "Sacarse una nota es *tirar uma nota*, igual que sacar una foto es *tirar uma foto*."],
         ["Vou ___ banho.", "tomar", "Voy a bañarme.", "Bañarse es *tomar banho*."],
-        ["É preciso ___ isso a sério.", "levar", "Hay que tomarse eso en serio.", "Tomarse en serio es *levar a sério*, no «tomar»."],
+        ["É preciso ___ isso a sério.", "levar", "Hay que tomarse eso en serio.", "Tomarse en serio es *levar a sério*. Con *tomar* en Brasil casi no se oye."],
         ["A Bia vai ___ anos amanhã.", "fazer", "Bia cumple años mañana.", "Cumplir años es *fazer anos*."],
         ["Você pode ___ uma olhada no texto?", "dar", "¿Podés echarle un vistazo al texto?", "Echar un vistazo es *dar uma olhada*."]] },
       { id: "pt-chegar", week: 51, b: 0, t: "Cuando llegues, que llegues, llegó", q: "¿Todavía no pasó, lo querés, pasó, o pasa siempre?", es: "chegar, chegue, chegou, chega", ops: ["chegar", "chegue", "chegou", "chega"],
         dice: { "chegar": "*Chegar* va detrás de *quando* y *se* para lo que todavía no pasó.", "chegue": "*Chegue* va detrás de *que*, con lo que querés.", "chegou": "*Chegou* ya pasó.", "chega": "*Chega* pasa siempre, o ahora." }, pasos: [
-        ["Quando você ___ ao Rio, me liga.", "chegar", "Cuando llegues a Río, llamame.", "Todavía no pasó: *quando* pide *chegar*. *Chegue* es castellano."],
+        ["Quando você ___ ao Rio, me liga.", "chegar", "Cuando llegues a Río, llamame.", "Todavía no pasó: *quando* pide *chegar*. *Chegue* es para *quero que*, no para *quando*."],
         ["Quero que você ___ cedo.", "chegue", "Quiero que llegues temprano.", "Es lo que querés, con *que*: *chegue*."],
         ["Ela ___ ontem à noite.", "chegou", "Llegó anoche.", "Ya pasó: *chegou*."],
         ["Se ele ___ tarde amanhã, começamos sem ele.", "chegar", "Si mañana llega tarde, empezamos sin él.", "Puede pasar: *se* pide *chegar*."],

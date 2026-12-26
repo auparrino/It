@@ -663,7 +663,8 @@ LESSONS = {
     "why": "De *chato* sale *a chatice*, la pesadez; *chateado* es el que está molesto."}],
   "r": ("De cómo es algo sale el nombre: *feliz*, *felici**dade***; *belo*, *bel**eza***; "
    "*louco*, *louc**ura***. Son los nuestros, «-dad», «-eza», «-ura»."),
-  "p": ["*-ice* es muy brasileño, para lo que molesta: *chato*, *chat**ice***, qué pesadez."],
+  "p": [("*-ice* se usa mucho para lo que molesta: de *chato* sale *chat**ice***, qué pesadez. "
+     "También está en *velhice*, la vejez.")],
   "table": {"head": ["Sufijo", "Ejemplos", "Español"],
    "rows": [["-dade", "felicidade, bondade, maldade", "-dad: felicidad, bondad, maldad"],
     ["-eza", "beleza, tristeza, certeza", "-eza: belleza, tristeza, certeza"],

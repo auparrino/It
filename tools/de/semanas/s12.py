@@ -55,9 +55,15 @@ WEEK = {
             },
             {
                 "h": "Los participios del viaje",
-                "r": "Los verbos de viajar van casi todos con *sein*, y casi todos cambian la vocal: *fliegen* (volar), *ich bin **geflogen***; *gehen* (ir caminando), *ich bin **gegangen***.",
-                "p": ["Con los que se separan, el *ge-* va en el medio: *der Zug ist **angekommen***, el tren llegó; *ich bin **aufgestanden***, me levanté.",
-                 "Dos son de los fáciles, con *-t*: *reisen* (viajar), *gereist*, y *wandern* (caminar por la montaña), *gewandert*."],
+                "r": ("Los verbos de viajar van casi todos con *sein*, y la mayoría termina en *-en*. Algunos "
+    "además cambian la vocal: *fliegen*, volar, hace *ich bin **geflogen***, y *gehen*, ir "
+    "caminando, hace *ich bin **gegangen***. Otros la dejan igual, como *fahren*: *ich bin "
+    "**gefahren***."),
+                "p": [("En los que se separan, el *ge-* va en el medio. De *ankommen*, llegar, sale *der Zug "
+     "ist **angekommen***, el tren llegó. De *aufstehen*, levantarse, sale *ich bin "
+     "**aufgestanden***, me levanté."),
+    ("Dos son de los fáciles y terminan en *-t*. *Reisen*, viajar, hace *gereist*, y "
+     "*wandern*, caminar por la montaña, hace *gewandert*.")],
                 "table": {"head": ["Infinitivo", "Perfekt", "Castellano"], "rows": [
                     ["fahren", "ist gefahren", "ir (en vehículo)"],
                     ["fliegen", "ist geflogen", "volar"],
@@ -78,7 +84,8 @@ WEEK = {
                     ["Wir *sind* im Meer *geschwommen*.", "Nadamos en el mar."],
                     ["Sie *ist* nach Lissabon *gereist*.", "Ella viajó a Lisboa."],
                 ],
-                "warn": "Nadar o caminar una hora puede terminar donde empezaste, pero el cuerpo se movió, y va *sein* igual: *ich **bin** geschwommen*.",
+                "warn": ("Si nadás una hora, capaz que terminás donde empezaste. Igual va *sein*, porque el "
+    "cuerpo se movió: *ich **bin** geschwommen*."),
                 "more": [
                     "*fahren* con objeto directo (llevar algo o a alguien a un lugar) va con *haben*: *Ich habe das Auto in die Garage gefahren*. Sin objeto, *sein*: *Ich bin nach Köln gefahren*.",
                     "En el sur de Alemania, en Austria y en Suiza también se dice *ich bin gestanden, ich bin gesessen*. En el norte: *ich habe gestanden*.",
@@ -259,8 +266,13 @@ WEEK = {
             },
             {
                 "h": "jeden Tag, montags, eines Tages",
-                "r": "Cuándo y cuánto tiempo se dicen sin nada adelante, y el masculino lleva *-en*: *jeden Tag*, todos los días; *den ganzen Tag*, todo el día. Los demás, como siempre: *jede Woche*, *jedes Jahr*.",
-                "p": ["Lo que se repite todas las semanas tiene una forma corta, con *-s* y minúscula: *montags*, los lunes; *abends*, a la noche. *Am Montag* es un lunes en particular."],
+                "r": ("«Todos los días», «el año pasado», «todo el día»: en alemán van sin ninguna palabrita "
+    "adelante. El masculino lleva *-en*: *jeden Tag*, todos los días, y *den ganzen Tag*, "
+    "todo el día. Los demás quedan como siempre: *jede Woche*, todas las semanas, y *jedes "
+    "Jahr*, todos los años."),
+                "p": [("Lo que se repite todas las semanas tiene una forma corta, con *-s* y en minúscula. "
+     "*Montags* es «los lunes» y *abends*, «a la noche». En cambio, *am Montag* es un lunes "
+     "en particular.")],
                 "table": {"head": ["Género", "jed- (todos/as)", "letzt- / nächst- / dies-"], "rows": [
                     ["der Tag, der Montag", "jeden Tag, jeden Montag", "letzten Montag, nächsten Sommer"],
                     ["die Woche", "jede Woche", "letzte Woche, diese Woche"],
@@ -273,7 +285,7 @@ WEEK = {
                     ["*Am Montag* bin ich nach Rom geflogen.", "El lunes volé a Roma."],
                     ["*Eines Tages* fahre ich nach Patagonien.", "Algún día voy a ir a la Patagonia."],
                 ],
-                "warn": "*In letztem Jahr* sale por «en el último año». Es *letztes Jahr*, sin nada.",
+                "warn": "«En el último año» tienta a decir *in letztem Jahr*. Se dice *letztes Jahr*, sin nada adelante.",
                 "more": ["*eines Tages* (un día, algún día) es una frase hecha, para contar o para soñar: aprendela entera. Igual *eines Abends* (una noche)."],
                 "q": [
                     q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"],

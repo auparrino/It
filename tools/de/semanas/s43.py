@@ -119,7 +119,9 @@ WEEK = {
             },
             {
                 "h": "Reprochar y reprocharse",
-                "r": "Para suavizar o reforzar un reproche, una palabrita: *du hättest **wenigstens** anrufen können!*, ¡por lo menos podrías haber llamado!; *du hättest **lieber** gefragt*, mejor hubieras preguntado.",
+                "r": ("Una palabrita suaviza o refuerza el reproche. *Wenigstens* es «por lo menos»: *du "
+    "hättest **wenigstens** anrufen können!*, ¡por lo menos podrías haber llamado! *Lieber* "
+    "es «mejor»: *du hättest **lieber** gefragt*, mejor hubieras preguntado."),
                 "ex": [
                     ["Du *hättest* wenigstens anrufen *können*!", "¡Por lo menos podrías haber llamado!"],
                     ["Ich *hätte* lieber zu Hause bleiben *sollen*.", "Mejor me hubiera quedado en casa."],
@@ -127,7 +129,8 @@ WEEK = {
                     ["Man *hätte* die Bürger früher informieren *müssen*.", "Habría que haber informado antes a los ciudadanos."],
                     ["Sie *wirft* ihm *vor*, dass er nie zuhört.", "Le reprocha que nunca escucha."],
                 ],
-                "warn": "Reprocharle algo a alguien es *jemandem etwas vorwerfen*, con dativo: *sie wirft **ihm** das vor*.",
+                "warn": ("«Reprocharle algo a alguien» es *jemandem etwas vorwerfen*, y la persona va en dativo: "
+    "*sie wirft **ihm** das vor*, ella le reprocha eso."),
                 "q": [
                     q("¿Cómo decís «¡Por lo menos podrías haber llamado!»?", "Du hättest wenigstens anrufen können!", ["Du hättest wenigstens anrufen können!", "Du hättest wenigstens angerufen können!", "Du hättest wenigstens anrufen gekonnt!"],
                       why="Con el modal al final van dos infinitivos: *anrufen können*, no *angerufen* ni *gekonnt*."),
@@ -194,8 +197,11 @@ WEEK = {
             },
             {
                 "h": "¿Reproche, obligación o suposición?",
-                "r": "Tres frases parecidas. *Er **hätte kommen müssen***, tendría que haber venido, y no vino. *Er **musste kommen***, tuvo que venir, y vino. *Er **muss gekommen sein***, debe de haber venido, no lo sé.",
-                "p": ["Mirá el primer verbo. *Hätte* es un reproche. *Musste* o *hat* cuenta lo que pasó. *Muss* es lo que vos suponés."],
+                "r": ("Estas tres frases se parecen mucho. *Er **hätte kommen müssen*** es «tendría que haber "
+    "venido», y no vino. *Er **musste kommen*** es «tuvo que venir», y vino. *Er **muss "
+    "gekommen sein*** es «debe de haber venido», y no lo sabés."),
+                "p": [("Mirá el primer verbo. Si es *hätte*, es un reproche. Si es *musste* o *hat*, cuenta lo "
+     "que pasó. Si es *muss*, es algo que suponés vos.")],
                 "table": {"head": ["Alemán", "Castellano", "Qué dice"], "rows": [
                     ["Er hätte kommen müssen.", "Tendría que haber venido.", "no vino: reproche"],
                     ["Er hat kommen müssen.", "Tuvo que venir.", "vino, obligado"],

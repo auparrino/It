@@ -82,14 +82,18 @@ WEEK = {
             },
             {
                 "h": "Una idea, tres construcciones",
-                "r": "Lo mismo se dice de tres maneras. Con un verbo, ***obwohl** es regnet*. Con una cosa, ***trotz** des Regens*. En una frase aparte, *es regnet. **Trotzdem** gehen wir*.",
+                "r": ("La misma idea se puede decir de tres maneras. Con un verbo va *obwohl*: ***obwohl** es "
+    "regnet*, aunque llueve. Con una cosa va *trotz*: ***trotz** des Regens*, a pesar de la "
+    "lluvia. En una frase aparte va *trotzdem*: *es regnet. **Trotzdem** gehen wir*, llueve, "
+    "igual vamos."),
                 "table": {"head": ["Conector", "Qué es", "Ejemplo"], "rows": [
                     ["obwohl", "subordinante: verbo al final", "Obwohl es regnet, gehen wir spazieren."],
                     ["trotzdem", "adverbio: verbo en 2.º lugar", "Es regnet. Trotzdem gehen wir spazieren."],
                     ["trotz", "preposición + genitivo", "Trotz des Regens gehen wir spazieren."],
                     ["zwar … aber", "conector doble (semana 29)", "Es regnet zwar, aber wir gehen spazieren."],
                 ]},
-                "warn": "Mirá qué viene después. Si es una cosa sola, *trotz*. Si hay un verbo al final, *obwohl*.",
+                "warn": ("Mirá qué viene después. Si es una cosa sola, va *trotz*. Si hay un verbo al final, va "
+    "*obwohl*. Si el verbo viene enseguida, va *trotzdem*."),
                 "more": ["En el habla vas a oír *trotz dem Regen* (con dativo). Por escrito, usá el genitivo: *trotz des Regens*."],
                 "q": [
                     q("Completá: *___ der Kritik hält die Regierung an dem Plan fest.*", "Trotz", ["Trotz", "Trotzdem", "Obwohl"],
@@ -167,7 +171,8 @@ WEEK = {
                     ["Sie will in Wien studieren, *deshalb lernt* sie Deutsch.", "Quiere estudiar en Viena; por eso estudia alemán."],
                     ["Sie will in Wien studieren, sie lernt *deshalb* Deutsch.", "Quiere estudiar en Viena, así que estudia alemán."],
                 ],
-                "tip": "Las del último grupo se pueden correr al medio de la frase: *er bleibt **deshalb** zu Hause*. Las otras dos, no.",
+                "tip": ("Las del último grupo también pueden ir en el medio de la frase: *er bleibt **deshalb** "
+    "zu Hause*. *Weil*, *obwohl* y *dass* no pueden: siempre abren su parte."),
                 "q": [
                     q("¿Cuál es correcta?", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."],
                       why="*denn* no ocupa lugar: sigue una oración común, *er ist krank*. Con *weil*, sí, *ist* al final."),
@@ -221,7 +226,9 @@ WEEK = {
             },
             {
              "h": "«Depende»: es kommt darauf an, abhängen von, je nachdem",
-             "r": "«Depende», solo, es ***es kommt darauf an***. Si decís de qué, *das **hängt vom** Wetter **ab***. Y «según cómo», ***je nachdem, wie** das Wetter ist*, con el verbo al final.",
+             "r": ("Si contestás solo «depende», se dice ***es kommt darauf an***. Si decís de qué depende, "
+    "va *abhängen von*: *das **hängt vom** Wetter **ab***, depende del tiempo. «Según cómo» "
+    "es ***je nachdem, wie***, con el verbo al final: *je nachdem, wie das Wetter ist*."),
              "table": {
               "head": [
                "Castellano",
@@ -269,7 +276,8 @@ WEEK = {
                "Eso depende solo de vos."
               ]
              ],
-             "warn": "Cada una con su palabra. «Depende de vos»: *das hängt **von** dir ab*, o *es kommt **auf** dich an*.",
+             "warn": ("Cada una lleva su palabra. «Depende de vos» puede ser *das hängt **von** dir ab* o *es "
+    "kommt **auf** dich an*."),
              "q": [
               {
                "prompt": "Te invitan y todavía no sabés. «Depende.»",

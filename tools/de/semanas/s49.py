@@ -62,8 +62,12 @@ WEEK = {
             },
             {
                 "h": "Es handelt sich um …, es zeigt sich …",
-                "r": "Tres con *es* fijo: ***es handelt sich um*** einen Essay, se trata de un ensayo; ***es zeigt sich, dass***, se ve que; ***es kommt auf … an***, depende de.",
-                "p": ["*Es handelt sich um* dice qué es el texto. Para decir de qué trata, *der Roman **handelt von** einer Familie*, o *in dem Text **geht es um**…*"],
+                "r": ("Tres frases llevan un *es* que no se cambia. «Se trata de un ensayo» es ***es handelt "
+    "sich um** einen Essay*. «Se ve que» es ***es zeigt sich, dass***. «Depende de» es ***es "
+    "kommt auf** … **an***."),
+                "p": [("*Es handelt sich um* dice qué es el texto. Para contar de qué trata, se dice *der Roman "
+     "**handelt von** einer Familie*, la novela trata de una familia. También *in dem Text "
+     "**geht es um**…*, el texto trata de…")],
                 "ex": [
                     ["*Bei* den Befragten *handelt es sich um* Studierende im ersten Semester.", "Los encuestados son estudiantes de primer año."],
                     ["*Es zeigt sich*, dass die Methode in kleinen Gruppen besser funktioniert.", "Se observa que el método funciona mejor en grupos chicos."],
@@ -138,7 +142,10 @@ WEEK = {
             },
             {
                 "h": "FVG con stellen, ziehen y bringen",
-                "r": "Más parejas como las de la semana 32, de textos formales: *in Betracht **ziehen***, tener en cuenta; *zum Ausdruck **bringen***, expresar; *unter Beweis **stellen***, demostrar. A veces las vas a ver llamadas *Funktionsverbgefüge*, o *FVG*.",
+                "r": ("Son más parejas como las de la semana 32, para textos formales. «Tener en cuenta» es "
+    "*in Betracht **ziehen***. «Expresar» es *zum Ausdruck **bringen***, y «demostrar», "
+    "*unter Beweis **stellen***."),
+  "p": ["En algunos libros las vas a ver con el nombre *Funktionsverbgefüge*, o *FVG*."],
                 "table": {"head": ["FVG", "≈ verbo simple", "Castellano"], "rows": [
                     ["zur Diskussion stellen", "diskutieren lassen", "poner en discusión"],
                     ["in Frage stellen (infrage stellen)", "bezweifeln", "poner en duda"],
@@ -155,7 +162,8 @@ WEEK = {
                     ["Man sollte auch andere Ursachen *in Betracht ziehen*.", "Habría que tomar en cuenta también otras causas."],
                     ["Er *brachte* seine Enttäuschung deutlich *zum Ausdruck*.", "Expresó claramente su decepción."],
                 ],
-                "warn": "Son bloques: ni el artículo ni el verbo se eligen.",
+                "warn": ("Van en bloque: no podés elegir ni el artículo ni el verbo. Nuestro «tomar en cuenta» "
+    "tienta a poner *nehmen*, y va *ziehen*."),
                 "q": [
                     q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"],
                       why="*in Betracht ziehen*, tomar en cuenta. *nehmen* tienta por nuestro «tomar»."),
@@ -165,14 +173,17 @@ WEEK = {
             },
             {
                 "h": "FVG con nehmen, treten, üben y leisten",
-                "r": "*Stellung **nehmen** zu*, pronunciarse sobre; *in Kraft **treten***, entrar en vigor; *Kritik **üben** an*, criticar; *einen Beitrag **leisten** zu*, contribuir a.",
+                "r": ("«Pronunciarse sobre algo» es *Stellung **nehmen** zu* y «criticar algo» es *Kritik "
+    "**üben** an*. «Contribuir a algo» es *einen Beitrag **leisten** zu*. Cuando una ley "
+    "empieza a valer, se dice *in Kraft **treten***, entrar en vigor."),
                 "ex": [
                     ["Die Ministerin hat zu den Vorwürfen *Stellung genommen*.", "La ministra se pronunció sobre las acusaciones."],
                     ["Das Gesetz *tritt* am 1. Januar *in Kraft*.", "La ley entra en vigor el 1.º de enero."],
                     ["Die Studie *leistet einen* wichtigen *Beitrag zur* Forschung.", "El estudio hace un aporte importante a la investigación."],
                     ["Ich nehme *Bezug auf* Ihr Schreiben vom 3. Mai.", "Me refiero a su escrito del 3 de mayo."],
                 ],
-                "warn": "No se «toma posición» con *Position* ni se «hace» una crítica con *machen*.",
+                "warn": ("Nuestros verbos no sirven acá. «Tomar posición» no se arma con *Position*, sino con "
+    "*Stellung*. Y «hacer una crítica» no se dice con *machen*."),
                 "q": [
                     q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"],
                       why="*in Kraft treten*, entrar en vigor. *in Gang* se *kommt*."),

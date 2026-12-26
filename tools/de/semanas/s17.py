@@ -117,8 +117,12 @@ WEEK = {
             },
             {
                 "h": "¿Reflexivo en castellano, reflexivo en alemán?",
-                "r": "Muchos coinciden: *sich setzen*, sentarse; *sich waschen*, lavarse. Otros no, y hay que aprenderlos uno por uno.",
-                "p": ["Nosotros decimos «me quedo» y «se duerme»; el alemán, *ich bleibe* y *er schläft ein*, sin nada. Al revés, «descansar» es *sich ausruhen*, con *sich*."],
+                "r": ("Muchos coinciden: «sentarse» es *sich setzen* y «lavarse» es *sich waschen*. Otros no, "
+    "y hay que aprenderlos uno por uno."),
+                "p": [("A veces el «se» es solo nuestro. «Me quedo» es *ich bleibe* y «se duerme» es *er "
+     "schläft ein*, sin nada más."),
+    ("A veces pasa al revés. «Descansar» no lleva «se», y en alemán es *sich ausruhen*: *ich "
+     "ruhe **mich** aus*, descanso.")],
                 "table": {"head": ["Castellano", "Alemán", "¿Reflexivo en alemán?"], "rows": [
                     ["quedarse", "bleiben", "no"],
                     ["irse", "gehen, weggehen", "no"],
@@ -143,8 +147,11 @@ WEEK = {
             },
             {
                 "h": "Reflexivos en dativo: Ich wasche mir die Hände",
-                "r": "Si además del «me» decís qué te lavás, el «me» pasa a *mir*: *ich wasche **mich***, me lavo; *ich wasche **mir** die Hände*, me lavo las manos.",
-                "p": ["Contá las cosas. Si solo estás vos, *mich*. Si hay otra, las manos, los dientes, la pierna, *mir*. Con *du* pasa lo mismo: *dich*, *dir*. Los demás no cambian."],
+                "r": ("Si solo decís que te lavás, el «me» es *mich*: *ich wasche **mich***. Si además decís "
+    "qué te lavás, el «me» pasa a *mir*: *ich wasche **mir** die Hände*, me lavo las manos."),
+                "p": [("Contá las cosas. Si solo estás vos, va *mich*. Si hay algo más, como las manos, los "
+     "dientes o la pierna, va *mir*. Con *du* pasa lo mismo: *dich* si estás solo, *dir* si "
+     "hay algo más. Las demás personas no cambian.")],
                 "table": {"head": ["Persona", "Acusativo", "Dativo"], "rows": [
                     ["ich", "Ich wasche mich.", "Ich wasche mir die Hände."],
                     ["du", "Du wäschst dich.", "Du wäschst dir die Hände."],
@@ -240,8 +247,10 @@ WEEK = {
             },
             {
                 "h": "Mir ist kalt, das ist mir egal: el dativo de quien lo siente",
-                "r": "Lo que sentís va con *mir*, no con *ich*: ***mir** ist kalt*, tengo frío; *das ist **mir** egal*, me da igual; *das ist **mir** peinlich*, me da vergüenza.",
-                "p": ["Si en castellano aparece un «me», casi seguro va *mir*. Falla en «tengo frío» y «estoy aburrido», que no tienen «me» y en alemán igual llevan *mir*."],
+                "r": ("Lo que sentís va con *mir*, no con *ich*. «Tengo frío» es ***mir** ist kalt*. «Me da "
+    "igual» es *das ist **mir** egal*, y «me da vergüenza», *das ist **mir** peinlich*."),
+                "p": [("En estas frases con *ist*, el «me» del castellano te avisa que va *mir*. Falla en "
+     "«tengo frío» y en «estoy aburrido», que no tienen «me» y en alemán igual llevan *mir*.")],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Mir ist kalt / warm.", "Tengo frío / calor."],
                     ["Mir ist schlecht / schwindlig.", "Estoy descompuesto/a / mareado/a."],

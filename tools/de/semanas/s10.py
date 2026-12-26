@@ -146,9 +146,13 @@ WEEK = {
             },
             {
                 "h": "Ambientes y muebles",
-                "r": "Varios ambientes se arman con *das Zimmer*, la habitación, y por eso llevan *das*: *das Schlafzimmer*, el dormitorio, de *schlafen* (dormir); *das Wohnzimmer*, el living, de *wohnen* (vivir).",
-                "p": ["Los que no terminan en *Zimmer* se aprenden con su artículo: *die Küche*, la cocina; *das Bad*, el baño; *der Flur*, el pasillo.",
-                 "Con los muebles pasa lo mismo. *Der Schrank* es el ropero, y si le ponés *kühl* (fresco) adelante, *der Kühlschrank*, la heladera."],
+                "r": ("Varios ambientes se arman con *das Zimmer*, la habitación, y por eso llevan *das*. De "
+    "*schlafen*, dormir, sale *das Schlafzimmer*, el dormitorio. De *wohnen*, vivir, sale "
+    "*das Wohnzimmer*, el living."),
+                "p": [("Los que no terminan en *Zimmer* se aprenden con su artículo. La cocina es *die Küche*, "
+     "el baño es *das Bad* y el pasillo, *der Flur*."),
+    ("Con los muebles también manda la última palabra. *Der Schrank* es el ropero. Si le "
+     "ponés adelante *kühl*, «fresco», tenés *der Kühlschrank*, la heladera.")],
                 "table": {"head": ["Ambiente", "Mueble típico"], "rows": [
                     ["die Küche (la cocina)", "der Kühlschrank (la heladera)"],
                     ["das Bad (el baño)", "die Dusche (la ducha)"],
@@ -172,9 +176,14 @@ WEEK = {
             },
             {
                 "h": "El aviso y las preguntas al dueño",
-                "r": "En los avisos cuentan los ambientes como nosotros, sin cocina ni baño: *eine **Zweizimmerwohnung*** es un dos ambientes.",
-                "p": ["Hay dos precios, y la diferencia es grande. *Kalt* es el alquiler solo; *warm*, el alquiler con la calefacción y los gastos, que se llaman *Nebenkosten*. Preguntá siempre cuál te están diciendo.",
-                 "Tres preguntas para llamar: *ist die Wohnung noch frei?*, ¿sigue disponible?; *wie hoch ist die Miete?*, ¿cuánto es el alquiler?; *wann kann ich die Wohnung sehen?*, ¿cuándo la puedo ver?"],
+                "r": ("Los avisos cuentan los ambientes como nosotros, sin la cocina ni el baño. *Eine "
+    "**Zweizimmerwohnung*** es un dos ambientes."),
+                "p": [("Hay dos precios, y la diferencia es grande. *Kalt* es el alquiler solo. *Warm* es el "
+     "alquiler con la calefacción y los gastos, que se llaman *Nebenkosten*. Preguntá siempre "
+     "cuál te están diciendo."),
+    ("Para llamar te alcanzan tres preguntas. *Ist die Wohnung noch frei?* es «¿sigue "
+     "disponible?». *Wie hoch ist die Miete?* es «¿cuánto es el alquiler?». *Wann kann ich "
+     "die Wohnung sehen?* es «¿cuándo la puedo ver?».")],
                 "ex": [
                     ["*3-Zimmer-Wohnung, 70 m², Balkon, 950 Euro warm.*", "Tres ambientes, 70 m², balcón, 950 euros con gastos."],
                     ["Ist die Wohnung noch frei?", "¿El departamento sigue disponible?"],

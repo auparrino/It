@@ -166,7 +166,8 @@ WEEK = {
             },
             {
                 "h": "¿Qué tiempo hace?",
-                "r": "Para el tiempo se empieza con *es*: *es regnet*, llueve; *es schneit*, nieva; *es ist kalt*, hace frío. Nuestro «hace» no se traduce.",
+                "r": ("Para hablar del tiempo se empieza con *es*. *Es regnet* es «llueve», *es schneit* es "
+    "«nieva» y *es ist kalt*, «hace frío». Nuestro «hace» no se traduce."),
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Wie ist das Wetter?", "¿Cómo está el tiempo?"],
                     ["Die Sonne scheint.", "Hay sol."],
@@ -178,7 +179,8 @@ WEEK = {
                     ["Es sind 30 Grad.", "Hace 30 grados."],
                 ]},
                 "warn": "«Tengo frío» es *mir ist kalt*, a mí me es frío. *Ich bin kalt* quiere decir que sos una persona fría.",
-                "tip": "Bajo cero: *minus fünf Grad*. Y *das Wetter* es el tiempo de hoy; *das Klima*, el de todo el año.",
+                "tip": ("«Cinco grados bajo cero» se dice *minus fünf Grad*. Y hay dos palabras para el tiempo: "
+    "*das Wetter* es el que hace hoy, y *das Klima*, el de todo el año."),
                 "q": [
                     q("¿Cómo decís «Llueve»?", "Es regnet.", ["Es regnet.", "Es macht Regen.", "Es ist regnet."],
                       why="El tiempo usa un verbo propio: *Es regnet*. No hay «hacer», y *ist* no se le suma."),

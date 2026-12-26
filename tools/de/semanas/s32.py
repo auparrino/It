@@ -94,7 +94,11 @@ WEEK = {
             },
             {
                 "h": "Con treffen, stellen y nehmen",
-                "r": "Tres verbos hacen casi todas: *eine Entscheidung **treffen***, decidir; *einen Antrag **stellen***, presentar una solicitud; *Rücksicht **nehmen** auf*, tener consideración con.",
+                "r": ("Muchas de estas expresiones se arman con uno de tres verbos. «Tomar una decisión» es "
+    "*eine Entscheidung **treffen***. «Presentar una solicitud» es *einen Antrag "
+    "**stellen***. «Tener consideración con alguien» es *Rücksicht **nehmen** auf*."),
+  "p": [("No traduzcas el verbo, porque solo quiere decir otra cosa: *treffen* es «encontrarse», "
+     "y acá no hay ningún encuentro. Aprendé las dos palabras juntas, como si fueran una.")],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["eine Entscheidung treffen", "tomar una decisión"],
                     ["eine Vereinbarung treffen", "llegar a un acuerdo"],
@@ -297,8 +301,11 @@ WEEK = {
             },
             {
              "h": "Hacer: machen, tun, lassen, es ist",
-             "r": "Una cosa concreta se hace con *machen*: *ich **mache** Kaffee*. Si lo hace otro por vos, *lassen*: *ich **lasse** mir die Haare schneiden*. El clima no hace nada: ***es ist** kalt*.",
-             "p": ["*Tun* queda en frases que ya conocés: *es **tut** weh*, me duele; *es **tut** mir leid*, lo siento; *ich habe viel zu **tun***, tengo mucho que hacer."],
+             "r": ("Una cosa concreta se hace con *machen*: *ich **mache** Kaffee*. Si lo hace otro por "
+    "vos, va *lassen*: *ich **lasse** mir die Haare schneiden*, me hago cortar el pelo. Y el "
+    "clima no hace nada: «hace frío» es ***es ist** kalt*."),
+             "p": [("*Tun* queda en frases que ya conocés. *Es **tut** weh* es «me duele», *es **tut** mir "
+     "leid* es «lo siento» e *ich habe viel zu **tun***, «tengo mucho que hacer».")],
              "table": {
               "head": [
                "Castellano",
@@ -356,7 +363,8 @@ WEEK = {
                "Hoy tengo mucho que hacer."
               ]
              ],
-             "warn": "«**Hace** dos años» tampoco: ***vor** zwei Jahren* si pasó y ***seit** zwei Jahren* si sigue.",
+             "warn": ("«**Hace** dos años» tampoco va con *machen*. Si ya pasó, es ***vor** zwei Jahren*. Si "
+    "todavía sigue, es ***seit** zwei Jahren*."),
              "q": [
               {
                "prompt": "«Hace frío.»",

@@ -231,7 +231,11 @@ WEEK = {
             },
             {
                 "h": "¿Cuándo? ¿Desde cuándo? ¿Por cuánto tiempo?",
-                "r": "Pensalas en una línea. *Vor* es hace, para atrás. *Seit*, desde entonces hasta hoy. *Ab*, a partir de. *In*, dentro de. *Bis*, hasta. Y cuánto pensás quedarte, *für*.",
+                "r": ("Pensalas en una línea de tiempo. *Vor* mira para atrás: «hace». *Seit* empieza atrás y "
+    "llega hasta hoy: «desde hace». *In* mira para adelante: «dentro de». *Ab* dice cuándo "
+    "empieza, «a partir de», y *bis* dice cuándo termina, «hasta»."),
+  "p": [("*Für* dice cuánto pensás quedarte: *ich fahre **für** zwei Wochen nach Chile*, me voy a "
+     "Chile por dos semanas.")],
                 "table": {"head": ["Pregunta", "Alemán", "Ejemplo", "Castellano"], "rows": [
                     ["¿cuándo? (día, parte del día)", "am", "am Montag, am Abend", "el lunes, a la noche"],
                     ["¿a qué hora?", "um", "um acht Uhr", "a las ocho"],
@@ -250,7 +254,8 @@ WEEK = {
                     ["*Ab* Montag arbeite ich hier.", "A partir del lunes trabajo acá."],
                     ["Das Büro ist *bis* Freitag geschlossen.", "La oficina está cerrada hasta el viernes."],
                 ],
-                "warn": "«Dentro de tres días» es ***in** drei Tagen*. *Nach drei Tagen* es «a los tres días», contando algo que ya pasó.",
+                "warn": ("«Dentro de tres días» es ***in** drei Tagen*. *Nach drei Tagen* es «a los tres días», y "
+    "se usa para contar algo que ya pasó."),
                 "q": [
                     q("«Vuelvo dentro de una semana.»", "Ich komme in einer Woche zurück.", ["Ich komme in einer Woche zurück.", "Ich komme nach einer Woche zurück.", "Ich komme vor einer Woche zurück."],
                       why="«Dentro de», hacia adelante, es *in*. *vor einer Woche* es hace una semana."),

@@ -197,7 +197,10 @@ WEEK = {
             },
             {
              "h": "Cambiar: ändern, wechseln, tauschen",
-             "r": "Si la cosa es la misma pero queda distinta, *ändern*: *den Plan **ändern***. Si sacás una y ponés otra, *wechseln*: *den Arzt **wechseln***. Si te doy y me das, *tauschen*: *die Plätze **tauschen***.",
+             "r": ("«Cambiar» son tres verbos. Si la cosa es la misma pero queda distinta, es *ändern*: "
+    "*den Plan **ändern***. Si sacás una y ponés otra, es *wechseln*: *den Arzt "
+    "**wechseln***. Si vos me das y yo te doy, es *tauschen*: *die Plätze **tauschen***, "
+    "cambiar los asientos."),
              "table": {
               "head": [
                "Verbo",
@@ -255,8 +258,9 @@ WEEK = {
                "Quisiera cambiar este pantalón."
               ]
              ],
-             "warn": "Cambiarse de ropa es ***sich** umziehen*. Sin *sich*, *umziehen* es mudarse.",
-             "tip": "El «de» del castellano te avisa: cambiar **el** plan, *den Plan ändern*; cambiar **de** médico, *den Arzt wechseln*.",
+             "warn": "«Cambiarse de ropa» es ***sich** umziehen*. Sin *sich*, *umziehen* es «mudarse».",
+             "tip": ("El «de» del castellano te avisa. «Cambiar **el** plan» es *den Plan ändern*. «Cambiar "
+    "**de** médico» es *den Arzt wechseln*."),
              "q": [
               {
                "prompt": "Dejaste a tu médico y ahora vas a otro.",

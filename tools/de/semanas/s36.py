@@ -74,7 +74,9 @@ WEEK = {
             {
                 "h": "Cómo leerlo: el corchete",
                 "r": "Si después del artículo viene algo que no pega, como *die im…* o *der um…*, frená. Buscá más adelante la cosa que le corresponde a ese artículo, y empezá a leer por ahí.",
-                "p": ["Por ejemplo, *die im letzten Jahr veröffentlichte Studie*. *Die* espera a *Studie*. Entonces: el estudio, publicado, el año pasado."],
+                "p": [("Por ejemplo, *die im letzten Jahr veröffentlichte Studie*. *Die* y *im* no pegan, así "
+     "que *die* está esperando otra palabra, y es *Studie*. Entonces empezás por ahí: el "
+     "estudio publicado el año pasado.")],
                 "ex": [
                     ["*Die* im letzten Jahr veröffentlicht*e* *Studie* zeigt …", "El estudio publicado el año pasado muestra…"],
                     ["Mit *dem* von der Stadt geplant*en* *Projekt* sind nicht alle einverstanden.", "No todos están de acuerdo con el proyecto planificado por la ciudad."],
@@ -167,15 +169,19 @@ WEEK = {
             },
             {
                 "h": "En los informes y en la prensa",
-                "r": "Los informes juntan esto con frases fijas: ***laut** Angaben*, según los datos; ***im Vergleich zum** Vorjahr*, comparado con el año anterior; ***die Befragten***, los encuestados.",
-                "p": ["Si algo sube, *einen Anstieg verzeichnen*. Si baja, *einen Rückgang verzeichnen*."],
+                "r": ("Los informes juntan esto con frases fijas. ***Laut** Angaben* es «según los datos». "
+    "***Im Vergleich zum** Vorjahr* es «comparado con el año anterior». ***Die Befragten*** "
+    "son los encuestados."),
+                "p": [("Si algo sube, se dice *einen Anstieg verzeichnen*, registrar un aumento. Si baja, "
+     "*einen Rückgang verzeichnen*, registrar una baja.")],
                 "ex": [
                     ["Die *vom Ministerium veröffentlichte* Studie zeigt einen deutlichen Anstieg der Mieten.", "El estudio publicado por el ministerio muestra un aumento marcado de los alquileres."],
                     ["Laut Angaben der Polizei ist die Zahl der *im Straßenverkehr verletzten* Personen gesunken.", "Según datos de la policía, bajó la cantidad de personas heridas en el tránsito."],
                     ["Mehr als die Hälfte der *Befragten* ist mit der *vor zwei Jahren eingeführten* Reform unzufrieden.", "Más de la mitad de los encuestados está disconforme con la reforma introducida hace dos años."],
                     ["Die *im letzten Jahr erhobenen* Daten zeigen einen Rückgang der Arbeitslosigkeit.", "Los datos relevados el año pasado muestran una baja del desempleo."],
                 ],
-                "warn": "*Laut* delante de una cosa es «según». No tiene que ver con *laut*, ruidoso.",
+                "warn": ("*Laut* delante de una cosa es «según». No confundas con el otro *laut*, que es "
+    "«ruidoso»: *die Straße ist laut*."),
                 "more": ["En textos formales vas a ver también *zu* + Partizip I: *das zu lösende Problem* = el problema que hay que resolver (*das Problem, das gelöst werden muss*). Lo retomás en la semana 40."],
                 "q": [
                     q("*die Befragten* son…", "los encuestados", ["los encuestados", "las preguntas", "los que preguntan"],

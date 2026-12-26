@@ -305,7 +305,8 @@ LESSONS = {
     "*jornal*, *jornais* (diarios). Si termina en *-r* o en *-z*, agregale *-es*, como en "
     "castellano: *flor*, *flores*; *mar*, *mares*; *luz*, *luzes*."),
   "p": [("Cuando la palabra termina en *-el* o en *-ol* y la fuerza cae ahí, el plural lleva "
-     "además una tilde: *papel*, *papéis*; *lençol*, *lençóis* (sábanas)."),
+     "además una tilde: *papel*, *papéis*; *lençol*, *lençóis* (sábanas). Si termina en *-il* "
+     "y la fuerza cae ahí, alcanza con cambiar la *l* por una *s*: *barril*, *barris*."),
     ("Si la palabra termina en *-s*, fijate dónde cae la fuerza. Si cae al final, se agrega "
      "*-es*: *mês*, *meses*. Si cae antes, la palabra no cambia: *o ônibus*, *os ônibus* "
      "(colectivos).")],

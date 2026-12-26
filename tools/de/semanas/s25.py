@@ -158,7 +158,9 @@ WEEK = {
             },
             {
                 "h": "Dar consejos",
-                "r": "Para aconsejar sin mandar, *du **solltest***, deberías: *du **solltest** mehr schlafen*. O *an deiner Stelle würde ich*, yo que vos: ***an deiner Stelle würde ich** ihn anrufen*.",
+                "r": ("Para aconsejar sin mandar se dice *du **solltest***, deberías: *du **solltest** mehr "
+    "schlafen*, deberías dormir más. También podés empezar con *an deiner Stelle würde ich*, "
+    "yo que vos: ***an deiner Stelle würde ich** ihn anrufen*, yo que vos, lo llamaría."),
                 "ex": [
                     ["Du *solltest* mehr Wasser trinken.", "Deberías tomar más agua."],
                     ["*An deiner Stelle würde ich* mit ihm sprechen.", "Yo que vos, hablaría con él."],
@@ -166,7 +168,7 @@ WEEK = {
                     ["*Wie wäre es mit* einem Spaziergang?", "¿Qué tal una caminata?"],
                     ["*Es wäre besser*, heute zu Hause zu bleiben.", "Sería mejor quedarse hoy en casa."],
                 ],
-                "warn": "Una letra cambia el tono. *Du soll**st*** es una orden que te pasan. *Du soll**test***, un consejo.",
+                "warn": "Dos letras cambian el tono. *Du sollst* es una orden que alguien te pasa. *Du soll**te**st* es un consejo.",
                 "q": [
                     q("Consejo: *Du ___ mehr schlafen.*", "solltest", ["solltest", "sollst", "solltet"],
                       why="Un consejo es *solltest*, «deberías». *sollst* transmite una orden, y *solltet* es de *ihr*."),

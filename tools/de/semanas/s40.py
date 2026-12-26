@@ -119,14 +119,16 @@ WEEK = {
             },
             {
                 "h": "es gilt zu, es bleibt zu, haben + zu",
-                "r": "Tres más de textos escritos. *Es gilt, … zu* es «hay que»; *es bleibt **abzuwarten***, «queda por ver»; y *Sie **haben** die Gebühr **zu** zahlen*, «tiene que pagarla».",
+                "r": ("Hay tres frases más que vas a ver en textos escritos. *Es gilt, … zu* es «hay que». *Es "
+    "bleibt **abzuwarten*** es «queda por ver». Y *Sie **haben** die Gebühr **zu** zahlen* "
+    "es «usted tiene que pagar la tasa»."),
                 "ex": [
                     ["*Es gilt*, die Rechte der Verbraucher *zu schützen*.", "Se trata de proteger los derechos de los consumidores."],
                     ["Jetzt *gilt es*, schnell eine Lösung *zu finden*.", "Ahora hay que encontrar rápido una solución."],
                     ["Ob das neue Gesetz hilft, *bleibt abzuwarten*.", "Queda por ver si la nueva ley ayuda."],
                     ["Mieter *haben* die Hausordnung *zu beachten*.", "Los inquilinos deben respetar el reglamento del edificio."],
                 ],
-                "warn": "La última suena a orden seca. En un mail amable, *müssen* o *bitte*.",
+                "warn": "La última suena a orden seca. En un mail amable conviene *müssen*, o pedirlo con *bitte*.",
                 "more": ["*sein + zu* y *haben + zu* vuelven en la semana 49, en la lengua académica: *Es ist davon auszugehen, dass …*"],
                 "q": [
                     q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."],

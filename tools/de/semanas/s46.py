@@ -174,7 +174,10 @@ WEEK = {
             },
             {
                 "h": "Combinar partículas",
-                "r": "Se juntan de a dos, y el orden es fijo: ***doch mal*** para invitar, *komm **doch mal** vorbei!*; ***ja wohl*** para enojarte; ***denn eigentlich*** para preguntar.",
+                "r": ("Muchas veces van de a dos, y el orden es fijo. ***Doch mal*** invita: *komm **doch "
+    "mal** vorbei!*, ¡pasá a visitarme! ***Ja wohl*** muestra enojo: *das ist **ja wohl** "
+    "nicht dein Ernst!* ***Denn eigentlich*** pregunta: *was willst du **denn "
+    "eigentlich**?*, ¿pero qué querés?"),
                 "table": {"head": ["Combinación", "Ejemplo", "Matiz"], "rows": [
                     ["ja doch", "Das ist ja doch nicht so schwer!", "sorpresa: al final no era tan difícil"],
                     ["doch mal", "Komm doch mal vorbei!", "invitación amistosa"],
@@ -187,7 +190,7 @@ WEEK = {
                     ["Das ist *ja doch* nicht so schwer.", "Al final no es tan difícil, ¿eh?"],
                     ["Du hast es mir *ja* gar nicht erzählt!", "¡Pero si no me lo contaste!"],
                 ],
-                "warn": "Son para hablar. En una carta o en un informe, ninguna.",
+                "warn": "Son para hablar. En una carta o en un informe no va ninguna.",
                 "q": [
                     q("¿Qué orden es correcto?", "Komm doch mal vorbei!", ["Komm doch mal vorbei!", "Komm mal doch vorbei!", "Komm vorbei doch mal!"],
                       why="*doch* antes que *mal*, y el prefijo *vorbei* al final de todo."),

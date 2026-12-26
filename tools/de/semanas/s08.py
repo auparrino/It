@@ -122,9 +122,12 @@ WEEK = {
             },
             {
                 "h": "Minutos y «kurz vor»",
-                "r": "*Nach* es «y» y *vor* es «menos»: *fünf nach acht*, las ocho y cinco; *zehn vor neun*, las nueve menos diez.",
-                "p": ["Cerca de la media, el alemán cuenta desde la media: *fünf vor halb neun* es cinco antes de las ocho y media, 8:25. Alcanza con que lo entiendas; vos podés decir *acht Uhr fünfundzwanzig*.",
-                 "*Kurz vor* y *kurz nach* son «un poquito antes» y «un poquito después»."],
+                "r": ("*Nach* hace de «y», y *vor*, de «menos». Los minutos van primero: *fünf nach acht* son "
+    "las ocho y cinco, y *zehn vor neun*, las nueve menos diez."),
+                "p": [("Cerca de la media, el alemán cuenta desde la media. *Fünf vor halb neun* es cinco "
+     "minutos antes de las ocho y media, o sea, 8:25. Alcanza con que lo entiendas, porque "
+     "vos podés decir *acht Uhr fünfundzwanzig*."),
+    "Si no querés ser exacto, tenés *kurz vor*, «un poquito antes de», y *kurz nach*, «un poquito después de»."],
                 "table": {"head": ["Hora", "Alemán"], "rows": [
                     ["8:05", "fünf nach acht"],
                     ["8:10", "zehn nach acht"],
@@ -139,7 +142,8 @@ WEEK = {
                     ["Der Zug kommt um *zehn vor* vier.", "El tren llega a las cuatro menos diez."],
                     ["Es ist *fünf vor halb* drei.", "Son las dos y veinticinco."],
                 ],
-                "tip": "Para preguntar la hora: *Wie spät ist es?* Para preguntar a qué hora: *Um wie viel Uhr…?* o *Wann…?*",
+                "tip": ("Para preguntar la hora se dice *Wie spät ist es?* Para preguntar a qué hora pasa algo, "
+    "se dice *Um wie viel Uhr…?* o *Wann…?*"),
                 "q": [
                     q("*zehn vor sieben* es…", "6:50", ["6:50", "7:10", "7:50"],
                       why="*vor* es «antes de»: diez minutos antes de las siete, 6:50. Con *nach* serían las 7:10."),
@@ -191,9 +195,13 @@ WEEK = {
             },
             {
                 "h": "Más verbos que cambian la vocal",
-                "r": "Hay más verbos que cambian la vocal con *du* y con *er*, igual que *essen* y *fahren*. La *e* pasa a *i* o a *ie*: *er gibt* (da), *er hilft* (ayuda), *er sieht* (ve). La *a* pasa a *ä*: *er trägt* (lleva).",
+                "r": ("Hay más verbos que cambian la vocal con *du* y con *er*, igual que *essen* y *fahren*. "
+    "La *e* pasa a *i* o a *ie*: *geben*, dar, hace *er gibt*, y *sehen*, ver, hace *er "
+    "sieht*. La *a* pasa a *ä*: *tragen*, llevar, hace *er trägt*."),
                 "p": ["Con las demás personas no pasa nada: *ich gebe*, *wir geben*, *ihr gebt*.",
-                 "Los que más vas a usar son *geben* (dar), *helfen* (ayudar), *treffen* (encontrarse con), *vergessen* (olvidar), *sehen* (ver), *laufen* (correr), *tragen* (llevar) y *waschen* (lavar)."],
+    ("Además de esos tres, vas a usar mucho *helfen*, ayudar, que hace *er hilft*. También "
+     "*treffen* (encontrarse con), *vergessen* (olvidar), *laufen* (correr) y *waschen* "
+     "(lavar). La tabla tiene las formas de todos.")],
                 "table": {"head": ["Infinitivo", "du", "er, sie, es", "pero: ihr"], "rows": [
                     ["geben", "gibst", "gibt", "gebt"],
                     ["helfen", "hilfst", "hilft", "helft"],

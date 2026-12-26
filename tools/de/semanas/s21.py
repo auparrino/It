@@ -164,8 +164,11 @@ WEEK = {
             },
             {
                 "h": "¿Perfekt o Präteritum?",
-                "r": "Los dos cuentan lo mismo. Al hablar, el de *haben* y *sein*, el Perfekt: *ich **bin gegangen***. Al escribir un cuento o una noticia, el Präteritum: *ich **ging***.",
-                "p": ["Hay excepciones que van en Präteritum también al hablar: *ich war*, *ich hatte*, *ich konnte*, *es gab*."],
+                "r": ("Los dos cuentan lo mismo, y lo que cambia es si hablás o escribís. Al hablar va el "
+    "Perfekt, el que se arma con *haben* o *sein*: *ich **bin gegangen***, fui. En un cuento "
+    "o en una noticia va el Präteritum: *ich **ging***, fui."),
+                "p": [("Algunos verbos van en Präteritum también al hablar: *ich war*, yo era o estaba, *ich "
+     "hatte*, yo tenía, *ich konnte*, yo podía, y *es gab*, había.")],
                 "table": {"head": ["Hablando (un mail, una charla)", "Escribiendo (un cuento, una biografía)"], "rows": [
                     ["Ich bin nach Hause gegangen.", "Ich ging nach Hause."],
                     ["Wir haben Fußball gespielt.", "Wir spielten Fußball."],
@@ -176,7 +179,9 @@ WEEK = {
                     ["Es *war* einmal ein König, der *hatte* drei Töchter.", "Había una vez un rey que tenía tres hijas."],
                     ["Gestern *bin* ich ins Kino *gegangen*, aber der Film *war* langweilig.", "Ayer fui al cine, pero la película era aburrida."],
                 ],
-                "warn": "Nosotros elegimos entre «jugaba» y «jugué». El alemán no: *ich spielte* es las dos cosas. Si era costumbre, lo aclara otra palabra, *immer* o *jeden Tag*.",
+                "warn": ("Nosotros elegimos entre «jugaba» y «jugué». El alemán no, porque *ich spielte* es las "
+    "dos cosas. Si era una costumbre, lo aclara otra palabra, como *immer*, siempre, o "
+    "*jeden Tag*, todos los días."),
                 "more": ["En el sur de Alemania, Austria y Suiza el Präteritum casi no se usa al hablar; en el norte se oye un poco más."],
                 "q": [
                     q("Escribís un cuento. ¿Qué forma usás?", "Er öffnete die Tür.", ["Er öffnete die Tür.", "Er hat die Tür geöffnet.", "Er hatte die Tür geöffnet."],
@@ -231,14 +236,18 @@ WEEK = {
             },
             {
                 "h": "Erinnerungen erzählen: contar la infancia",
-                "r": "Cuatro palabras para empezar: *früher*, antes; *damals*, en ese entonces; *als Kind*, de chico; *mit zehn Jahren*, a los diez. Van primero, y enseguida el verbo: ***damals gab** es kein Internet*.",
+                "r": ("Hay cuatro maneras de empezar un recuerdo. *Früher* es «antes» y *damals*, «en ese "
+    "entonces». *Als Kind* es «de chico» y *mit zehn Jahren*, «a los diez años». Van "
+    "primero, y enseguida va el verbo: ***damals gab** es kein Internet*, en ese entonces no "
+    "había internet."),
                 "ex": [
                     ["*Früher* war alles anders: Wir hatten kein Handy und spielten den ganzen Tag draußen.", "Antes todo era distinto: no teníamos celular y jugábamos todo el día afuera."],
                     ["*Damals* wohnten wir noch auf dem Land, weit weg von der nächsten Stadt.", "En aquel momento todavía vivíamos en el campo, lejos de la ciudad más cercana."],
                     ["*Mit zehn Jahren* durfte ich zum ersten Mal allein mit dem Bus fahren.", "A los diez años me dejaron viajar solo en colectivo por primera vez."],
                     ["Ich bin in Córdoba *aufgewachsen*, aber meine Eltern kamen aus Italien.", "Me crié en Córdoba, pero mis padres venían de Italia."],
                 ],
-                "warn": "*Früher* es «antes, no como ahora». «Antes de comer» es ***vor** dem Essen*.",
+                "warn": ("*Früher* es «antes» cuando querés decir «no como ahora». «Antes de comer» se dice con "
+    "*vor*: ***vor** dem Essen*."),
                 "more": ["*aufwachsen* (criarse) es separable e irregular: *ich wuchs auf, ich bin aufgewachsen*."],
                 "q": [
                     q("«Me crié en Salta.»", "Ich bin in Salta aufgewachsen.", ["Ich bin in Salta aufgewachsen.", "Ich habe in Salta aufgewachsen.", "Ich bin in Salta aufgewachst."],

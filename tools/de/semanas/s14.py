@@ -211,9 +211,12 @@ WEEK = {
             {
                 "h": "hin y her: desde dónde mirás",
                 "r": "El alemán dice si el movimiento viene hacia vos o se aleja. ***Her*** es para acá: *komm **her**!* ***Hin*** es para allá: *geh **hin**!*",
-                "tip": "Enteras son *herein* y *hinein*, *heraus* y *hinaus*, *herunter* y *hinunter*. Las vas a ver escritas, por ejemplo en *hinausgehen*, salir.",
-                "p": ["Al hablar, con *kommen* y *gehen* se usan cuatro cortas: *rein*, para adentro; *raus*, para afuera; *runter*, para abajo; *rauf*, para arriba.",
-                 "Nuestro «¡entrá!» cambia según dónde estás. Si estás adentro, *komm rein!* Si estás afuera con el otro, *geh rein!*"],
+                "tip": ("Las cortas tienen formas enteras, que vas a ver escritas: *herein* y *hinein*, *heraus* "
+    "y *hinaus*, *herunter* y *hinunter*. Por ejemplo, *hinausgehen* es «salir»."),
+                "p": [("Al hablar, con *kommen* y *gehen* se usan cuatro formas cortas. *Rein* es «para "
+     "adentro» y *raus*, «para afuera». *Runter* es «para abajo» y *rauf*, «para arriba»."),
+    ("Nuestro «¡entrá!» cambia según dónde estás. Si ya estás adentro, decís *komm rein!* Si "
+     "estás afuera con el otro, decís *geh rein!*")],
                 "table": {"head": ["Wo? (dónde estás)", "Wohin? (adónde vas)", "Woher? (de dónde)"], "rows": [
                     ["hier (acá)", "hierher, her (para acá)", "von hier (de acá)"],
                     ["dort, da (allá)", "dorthin, hin (para allá)", "von dort (de allá)"],
@@ -229,7 +232,9 @@ WEEK = {
                     ["*Komm runter*, ich warte *unten*.", "Bajá, te espero abajo."],
                     ["*Wo* gehst du *hin*? = *Wohin* gehst du? · *Wo* kommst du *her*? = *Woher* kommst du?", "¿Adónde vas? · ¿De dónde venís?"],
                 ],
-                "warn": "Estar afuera y salir son palabras distintas. *Ich bin **draußen***, estoy afuera. *Ich gehe **raus***, salgo. Lo mismo *unten*, abajo, y *runter*, para abajo.",
+                "warn": ("Estar afuera y salir son palabras distintas. *Ich bin **draußen*** es «estoy afuera», e "
+    "*ich gehe **raus*** es «salgo». Con «abajo» pasa lo mismo: *unten* es estar abajo y "
+    "*runter*, ir para abajo."),
                 "q": [
                     q("Estás en el jardín y llamás a tu hijo, que está en la casa: *Komm ___!*", "raus", ["raus", "rein", "draußen"],
                       why="Tiene que salir de la casa hacia vos: *raus*. *rein* es hacia adentro."),

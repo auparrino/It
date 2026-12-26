@@ -197,8 +197,9 @@ WEEK = {
             },
             {
                 "h": "El participio que dice cómo",
-                "r": "Suelto y sin terminación, dice cómo se hace algo: *sie kam **lachend** herein*, entró riéndose.",
-                "p": ["Muchos ya son adjetivos comunes: *spannend*, atrapante; *überraschend*, sorprendente; *überzeugend*, convincente."],
+                "r": "Si va solo y sin terminación, dice cómo se hace algo: *sie kam **lachend** herein*, entró riéndose.",
+                "p": [("Muchos ya son adjetivos comunes. *Spannend* es «atrapante», *überraschend* es "
+     "«sorprendente» y *überzeugend*, «convincente».")],
                 "ex": [
                     ["Das Kind lief *weinend* zu seiner Mutter.", "El chico corrió llorando hacia su mamá."],
                     ["*Lachend* sagte er: „Natürlich!“", "Riéndose, dijo: «¡Claro!»."],
@@ -206,7 +207,8 @@ WEEK = {
                     ["Der Film war *spannend*.", "La película fue atrapante."],
                     ["Ich bin *gespannt*, wie der Film endet.", "Tengo intriga por saber cómo termina la película."],
                 ],
-                "warn": "*Der Film ist **spannend***, la película atrapa. *Ich bin **gespannt***, estoy intrigado. El que lo causa y el que lo siente.",
+                "warn": ("*Spannend* es lo que causa la intriga, y *gespannt*, el que la siente. *Der Film ist "
+    "**spannend*** es «la película atrapa». *Ich bin **gespannt*** es «estoy intrigado»."),
                 "q": [
                     q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"],
                       why="El que siente la intriga está *gespannt*. *spannend* es lo que la causa: una película, un partido."),

@@ -66,8 +66,11 @@ WEEK = {
             },
             {
                 "h": "Dativo y plural: siempre -en",
-                "r": "En dativo y en plural no hay nada que pensar: siempre *-en*. *Mit der rot**en** Jacke*, *dem klein**en** Mädchen*, *die neu**en** Schuhe*.",
-                "p": ["Entonces alcanza con recordar dónde va la *-e*, que son los tres de la pantalla anterior, *der*, *die* y *das* cuando el artículo no cambió. En todo el resto, *-en*."],
+                "r": ("En dativo y en plural no hay nada que pensar, porque el adjetivo termina siempre en "
+    "*-en*. «Con la campera roja» es *mit der rot**en** Jacke*. «A la nena» es *dem "
+    "klein**en** Mädchen*. «Los zapatos nuevos» son *die neu**en** Schuhe*."),
+                "p": [("Entonces alcanza con recordar dónde va la *-e*. Son los tres casos de la pantalla "
+     "anterior: *der*, *die* y *das* cuando el artículo no cambió. En todo lo demás va *-en*.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativ", "der neue Rock", "die neue Bluse", "das neue Kleid", "die neuen Schuhe"],
                     ["Akkusativ", "den neuen Rock", "die neue Bluse", "das neue Kleid", "die neuen Schuhe"],
@@ -79,7 +82,8 @@ WEEK = {
                     ["Er hilft *der alten* Frau.", "Ayuda a la señora mayor."],
                     ["Das Kleid gehört *dem kleinen* Mädchen.", "El vestido es de la nena."],
                 ],
-                "warn": "Cuidado con *die*, que sirve para una y para muchas. Una campera, *die neu**e** Jacke*. Varios zapatos, *die neu**en** Schuhe*.",
+                "warn": ("*Die* sirve para una sola cosa y para muchas, y ahí está la trampa. Una campera es *die "
+    "neu**e** Jacke*. Varios zapatos son *die neu**en** Schuhe*."),
                 "tip": "Si no te acordás, poné *-en*: es la que más veces acierta.",
                 "more": ["*teuer* y *dunkel* pierden la *e* al declinarse: *die teuren Schuhe, der dunkle Mantel*."],
                 "q": [
@@ -181,9 +185,13 @@ WEEK = {
             },
             {
                 "h": "Den finde ich gut: der, die, das sin sustantivo",
-                "r": "Al hablar, *der*, *die* y *das* van solos, como nuestro «ese» y «esa»: *der Film? **Den** finde ich langweilig*, ¿la peli? Me parece aburrida.",
-                "p": ["Van adelante, y el verbo sigue segundo. Cambian igual que el artículo: *den* si es lo que mirás o comprás, *dem* después de *mit*.",
-                 "Hay una sola forma nueva. Con varios, después de *mit*, es *denen*: *die Nachbarn? Mit **denen** rede ich nicht*."],
+                "r": ("Al hablar, *der*, *die* y *das* pueden ir solos, como nuestro «ese» y «esa». Te "
+    "preguntan por una peli, *der Film*, y contestás ***den** finde ich langweilig*, esa me "
+    "parece aburrida."),
+                "p": [("Van adelante, y el verbo sigue segundo. Cambian igual que el artículo. Si es lo que "
+     "mirás o comprás, va *den*, y después de *mit*, va *dem*."),
+    ("Hay una sola forma nueva, *denen*. Es para varios y va después de *mit*: *die Nachbarn? "
+     "Mit **denen** rede ich nicht*, ¿los vecinos? Con esos no hablo.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativ", "der", "die", "das", "die"],
                     ["Akkusativ", "den", "die", "das", "die"],
@@ -196,7 +204,7 @@ WEEK = {
                     ["Mit *dem* rede ich nicht mehr.", "Con ese no hablo más."],
                     ["Die Nachbarn? Mit *denen* habe ich keinen Kontakt.", "¿Los vecinos? Con ellos no tengo contacto."],
                 ],
-                "warn": "De una persona suena un poco despectivo, como «ese». Con respeto, *er* o *sie*.",
+                "warn": "Si hablás de una persona suena un poco despectivo, como nuestro «ese». Con respeto se dice *er* o *sie*.",
                 "more": ["Estas mismas formas, con *denen* incluido, vuelven en la semana 24 como pronombres relativos: *der Film, den ich gesehen habe*."],
                 "q": [
                     q("*Wie findest du den Rock? – ___ finde ich zu kurz.*", "Den", ["Den", "Der", "Das"],

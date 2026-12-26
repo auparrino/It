@@ -125,8 +125,12 @@ WEEK = {
             },
             {
                 "h": "Ich helfe dir: verbos que van con el que recibe",
-                "r": "Algunos verbos llevan siempre a la persona en dativo: *helfen* (ayudar), *danken* (agradecer), *gratulieren* (felicitar), *gehören* (ser de alguien), *antworten* (contestar). *Ich helfe **dir***, te ayudo.",
-                "p": ["En la mayoría el castellano ayuda, porque también decimos «**le** agradezco», «**le** contesto». Con «ayudar» y «felicitar» no, porque decimos «lo ayudo». Esos dos hay que aprenderlos."],
+                "r": ("Algunos verbos llevan siempre a la persona en dativo. El que más vas a usar es "
+    "*helfen*, ayudar: *ich helfe **dir***, te ayudo. Igual van *danken* (agradecer), "
+    "*gratulieren* (felicitar), *gehören* (ser de alguien) y *antworten* (contestar)."),
+                "p": [("En la mayoría el castellano ayuda, porque también decimos «**le** agradezco» y «**le** "
+     "contesto». Con «ayudar» y «felicitar» nos engaña, porque decimos «**lo** ayudo» y "
+     "«**lo** felicito». Esos dos hay que aprenderlos.")],
                 "table": {"head": ["Verbo", "Ejemplo", "Castellano"], "rows": [
                     ["helfen", "Ich helfe dir.", "Te ayudo."],
                     ["danken", "Wir danken Ihnen.", "Le agradecemos."],
@@ -134,7 +138,7 @@ WEEK = {
                     ["gehören", "Der Koffer gehört mir.", "La valija es mía."],
                     ["antworten", "Er antwortet der Lehrerin.", "Le responde a la profesora."],
                 ]},
-                "tip": "*Wem gehört das?* = ¿de quién es esto? – *Das gehört mir.* = es mío.",
+                "tip": "«¿De quién es esto?» se dice *Wem gehört das?* Y «es mío», *Das gehört mir.*",
                 "more": ["Y al revés: *fragen* y *anrufen* van con **acusativo**, aunque digamos «le pregunto» o «le hablo por teléfono»: *Ich frage den Mann*, *Ich rufe ihn an*. Pero *Ich antworte dem Mann*."],
                 "q": [
                     q("Completá: *Ich helfe ___ Bruder.*", "meinem", ["meinem", "meinen", "mein"],

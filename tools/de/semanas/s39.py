@@ -39,7 +39,10 @@ WEEK = {
         "blocks": [
             {
                 "h": "un-: lo contrario",
-                "r": "*Un-* da vuelta la palabra, como nuestro «in-» o «des-»: *möglich*, ***un**möglich*; *bekannt*, ***un**bekannt*; *die Ordnung*, *die **Un**ordnung*, el desorden.",
+                "r": ("*Un-* da vuelta la palabra, como nuestro «in-» o «des-». De *möglich*, posible, sale "
+    "***un**möglich*, imposible. De *bekannt*, conocido, sale ***un**bekannt*, desconocido. "
+    "También va con algunas cosas: *die Ordnung* es el orden y *die **Un**ordnung*, el "
+    "desorden."),
                 "table": {"head": ["Base", "Con un-", "Castellano"], "rows": [
                     ["ehrlich", "unehrlich", "deshonesto"],
                     ["zufrieden", "unzufrieden", "insatisfecho, disconforme"],
@@ -52,7 +55,8 @@ WEEK = {
                     ["Die Vorlesung war *unglaublich* langweilig.", "La clase teórica fue increíblemente aburrida."],
                     ["Viele Studierende sind mit den Prüfungen *unzufrieden*.", "Muchos estudiantes están disconformes con los exámenes."],
                 ],
-                "warn": "No sirve con todas. Lo contrario de *gut* es *schlecht*, y de *alt*, *jung* o *neu*.",
+                "warn": ("No sirve con todas. Lo contrario de *gut* es *schlecht*. Lo contrario de *alt* es "
+    "*jung* si hablás de alguien, y *neu* si hablás de una cosa."),
                 "q": [
                     q("Lo contrario de *möglich*:", "unmöglich", ["unmöglich", "womöglich", "möglichst"],
                       why="*un-* da vuelta el adjetivo: *unmöglich*. *womöglich* es «quizás», y *möglichst*, «lo más posible»."),
@@ -131,12 +135,14 @@ WEEK = {
             },
             {
                 "h": "-heit, -keit, -schaft",
-                "r": "*-heit* y *-keit* son nuestro «-dad»: *frei*, *die Frei**heit***, la libertad; *möglich*, *die Möglich**keit***, la posibilidad. *-schaft* junta personas o las une: *Freund*, *die Freund**schaft***, la amistad.",
-                "p": [("*-keit* va detrás de *-ig*, *-lich* y *-bar*. En casi todas las demás, *-heit*. Las "
-     "tres son siempre femeninas."),
+                "r": ("*-heit* y *-keit* son nuestro «-dad». De *frei*, libre, sale *die Frei**heit***, la "
+    "libertad. De *möglich*, posible, sale *die Möglich**keit***, la posibilidad. *-schaft* "
+    "junta personas o las une: de *Freund* sale *die Freund**schaft***, la amistad."),
+                "p": [("*-keit* va detrás de *-ig*, *-lich*, *-bar* y *-sam*. Detrás de casi todas las demás va "
+     "*-heit*. Las palabras con estos tres finales son siempre femeninas."),
     ("Dos finales sirven para decir que algo falta. *-los* es «sin»: *arbeitslos*, sin "
-     "trabajo; *kostenlos*, gratis. *-frei* es «libre de», y suena a ventaja: *zuckerfrei*, "
-     "sin azúcar; *autofrei*, sin autos.")],
+     "trabajo, y *kostenlos*, gratis. *-frei* es «libre de», y suena a ventaja: *zuckerfrei*, "
+     "sin azúcar, y *autofrei*, sin autos.")],
                 "table": {"head": ["Sufijo", "Ejemplos"], "rows": [
                     ["-heit", "frei → Freiheit, krank → Krankheit, gesund → Gesundheit, sicher → Sicherheit"],
                     ["-keit", "möglich → Möglichkeit, schwierig → Schwierigkeit, dankbar → Dankbarkeit, einsam → Einsamkeit"],
@@ -203,8 +209,11 @@ WEEK = {
             },
             {
                 "h": "er- y ent-",
-                "r": "*Ent-* es muchas veces nuestro «des-»: ***ent**decken*, descubrir; ***ent**laden*, descargar. *Er-* dice que lo lograste: ***er**reichen*, alcanzar.",
-                "p": ["Con algunos verbos, *er-* es morir de eso: ***er**frieren*, morir congelado; ***er**trinken*, ahogarse. Ninguno de los dos se separa ni lleva *ge-*."],
+                "r": ("*Ent-* es muchas veces nuestro «des-»: «descubrir» es ***ent**decken* y «descargar», "
+    "***ent**laden*. *Er-* dice muchas veces que lo lograste: «alcanzar» es ***er**reichen*."),
+                "p": [("Con algunos verbos, *er-* dice que alguien se muere de eso. ***Er**frieren* es morir "
+     "congelado y ***er**trinken*, ahogarse. Los verbos con *er-* y con *ent-* no se separan "
+     "ni llevan *ge-*.")],
                 "table": {"head": ["Base", "Con prefijo", "Castellano"], "rows": [
                     ["reichen (alcanzar, bastar)", "erreichen", "alcanzar, llegar a, lograr"],
                     ["frieren (tener frío)", "erfrieren", "morir congelado"],
@@ -219,7 +228,9 @@ WEEK = {
                     ["Die Firma *entwickelt* eine neue App.", "La empresa desarrolla una aplicación nueva."],
                     ["Am Wochenende will ich mich nur *entspannen*.", "El fin de semana solo quiero relajarme."],
                 ],
-                "warn": "Alcanzar algo va directo, sin palabra en el medio: *den Zug **erreichen***.",
+                "warn": ("Nosotros decimos «llegar **a** la meta». *Erreichen* va directo, sin ninguna palabrita "
+    "en el medio: *das Ziel **erreichen***, llegar a la meta, o *den Zug **erreichen***, "
+    "alcanzar el tren."),
                 "q": [
                     q("«Descubrir» →", "entdecken", ["entdecken", "erdecken", "verdecken"],
                       why="*ent-* saca: quitar lo que tapaba, *entdecken*. *verdecken* hace lo contrario, tapar."),

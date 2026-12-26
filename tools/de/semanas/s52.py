@@ -154,7 +154,9 @@ WEEK = {
             },
             {
                 "h": "Cómo es el examen",
-                "r": "Tiene cuatro partes: *Lesen*, leer; *Hören*, escuchar; *Schreiben*, escribir un texto con tu opinión y otro formal; y *Sprechen*, hablar. Los formatos cambian, así que mirá la página del examen antes de ir.",
+                "r": ("El examen tiene cuatro partes. En *Lesen* leés y en *Hören* escuchás. En *Schreiben* "
+    "escribís un texto con tu opinión y otro formal. En *Sprechen* hablás. Los formatos "
+    "cambian, así que mirá la página del examen antes de ir."),
                 "table": {"head": ["Módulo", "Qué te piden", "Qué repasar"], "rows": [
                     ["Lesen", "entender tesis, matices y detalles", "conectores, remisiones (semana 50), estilo nominal"],
                     ["Hören", "seguir argumentos y opiniones", "partículas, discurso indirecto, variedades (semana 51)"],
@@ -165,7 +167,8 @@ WEEK = {
                     ["Lesen Sie zuerst die *Aufgabenstellung* genau.", "Leé primero la consigna con atención."],
                     ["Achten Sie auf die *Bearbeitungszeit*.", "Prestá atención al tiempo disponible."],
                 ],
-                "tip": "En *Schreiben* te dan varios puntos. Tachalos a medida que los escribís: olvidarte de uno resta más que un error.",
+                "tip": ("En *Schreiben* te dan varios puntos para tratar. Tachalos a medida que los escribís, "
+    "porque olvidarte de uno resta más que un error."),
                 "q": [
                     q("¿Cuántos módulos tiene un examen C1 como el Goethe?", "cuatro", ["cuatro", "dos", "seis"],
                       why="Leer, escuchar, escribir y hablar: *Lesen, Hören, Schreiben, Sprechen*."),

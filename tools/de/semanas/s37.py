@@ -61,7 +61,11 @@ WEEK = {
             },
             {
                 "h": "muss, dürfte, kann, könnte",
-                "r": "De más a menos seguro. *Muss*, casi seguro: *er **muss** krank sein*. *Dürfte*, probablemente. *Kann* o *könnte*, puede ser. Y *kann nicht*, no puede ser.",
+                "r": ("Van de más a menos seguro. Con *muss* estás casi seguro: *er **muss** krank sein*, debe "
+    "de estar enfermo. Con *dürfte* es probable: *er **dürfte** krank sein*, probablemente "
+    "esté enfermo. Con *kann* o *könnte* puede ser: *er **könnte** krank sein*, puede ser "
+    "que esté enfermo."),
+  "p": ["Si algo te parece imposible, va *kann nicht*: *das **kann nicht** stimmen*, eso no puede ser cierto."],
                 "ex": [
                     ["Sein Auto steht vor der Tür. Er *muss* zu Hause sein.", "Su auto está en la puerta. Seguro que está en casa."],
                     ["Die Reparatur *dürfte* etwa 500 Euro kosten.", "La reparación probablemente cueste unos 500 euros."],
@@ -69,7 +73,8 @@ WEEK = {
                     ["Das *kann* sein.", "Puede ser."],
                     ["Das *kann nicht* stimmen!", "¡Eso no puede ser cierto!"],
                 ],
-                "warn": "*Er **muss nicht** krank sein* no lo descarta: es «no necesariamente está enfermo». Para descartarlo, *er **kann nicht** krank sein*.",
+                "warn": ("*Er **muss nicht** krank sein* no lo descarta: es «no necesariamente está enfermo». "
+    "Para descartarlo se dice *er **kann nicht** krank sein*, no puede estar enfermo."),
                 "more": [
                     "*dürfte* nunca aparece como *darf* con este sentido: *Er darf krank sein* sería «tiene permiso para estar enfermo».",
                     "La pregunta típica para especular: *Wer könnte das sein?* (¿Quién podrá ser?)",

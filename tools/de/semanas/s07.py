@@ -201,7 +201,8 @@ WEEK = {
                 "h": "Saber y conocer: wissen, können, kennen",
                 "r": "Nuestro «saber» se divide en dos. Un dato va con *wissen*: *ich weiß seine Nummer*, sé su número. Algo que aprendiste a hacer va con *können*: *ich kann schwimmen*, sé nadar.",
                 "p": ["«Conocer» a una persona o un lugar es *kennen*: *ich kenne Berlin*.",
-                 "Para elegir, mirá lo que viene después. Un verbo, *können*. Una persona o un lugar, *kennen*. Un dato o una pregunta, *wissen*."],
+    ("Para elegir, mirá lo que viene después. Si es un verbo, va *können*. Si es una persona "
+     "o un lugar, va *kennen*. Si es un dato o una pregunta, va *wissen*.")],
                 "table": {"head": ["Persona", "wissen", "kennen"], "rows": [
                     ["ich", "weiß", "kenne"],
                     ["du", "weißt", "kennst"],

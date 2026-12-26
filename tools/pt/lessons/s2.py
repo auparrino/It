@@ -115,9 +115,10 @@ LESSONS = {
   "r": ("Cada verbo pide su palabra, y casi siempre es la misma que en castellano. *Penso **em** "
     "você* es «pienso en vos», *sonhei **com** o Rio* es «soñé con Río» y *depende **de** "
     "você* es «depende de vos»."),
-  "p": [("Hay tres que no coinciden. «Votar a alguien» es *votar **em** alguém*. «Extrañar» es "
-     "*sentir falta **de***. Y *namorar*, que es ser novio de alguien, va sin nada: *ela "
-     "namora o Rafa*, es novia de Rafa.")],
+  "p": [("Hay cuatro que no coinciden. «Votar a alguien» es *votar **em** alguém*. «Extrañar» es "
+     "*sentir falta **de***. «Enamorarse de alguien» es *se apaixonar **por** alguém*. Y "
+     "*namorar*, que es ser novio de alguien, va sin nada: *ela namora o Rafa*, es novia de "
+     "Rafa.")],
   "table": {"head": ["Verbo", "Español", "Ejemplo"],
    "rows": [["pensar em", "pensar en", "Penso no verão."],
     ["acreditar em", "creer en", "Acredito em você."],

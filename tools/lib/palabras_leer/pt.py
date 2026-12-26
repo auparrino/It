@@ -88,7 +88,7 @@ PALABRAS = {
         ["o cirurgião", "cirujano", "Meu filho será cirurgião.", "Femenino *a cirurgiã*."],
         ["a poeira", "polvo", "O vento vai trazer muita poeira.", "*O polvo* es el pulpo."],
         ["murchar", "marchitarse", "Sem água, a planta vai murchar.", "Sin *se*. También es desinflarse."],
-        ["o ramo", "rubro; rama", "Ela trabalhará no ramo da moda.", "Un ramo de flores es *um buquê*."],
+        ["o ramo", "rubro; rama", "Ela trabalhará no ramo da moda.", "Un ramo de flores es *um buquê* o *um ramo de flores*."],
     ],
     18: [
         ["o sono", "sueño (ganas de dormir)", "Eu ficaria mais, mas estou com sono.", "Lo que soñás es *o sonho*."],
@@ -423,7 +423,7 @@ PALABRAS = {
     34: [
         ["a nascente", "manantial, naciente (de un río)", "A nascente do rio fica no alto da serra.", ""],
         ["a foz", "desembocadura", "O rio chega largo à foz.", "Por eso *Foz do Iguaçu*: ahí termina el Iguazú."],
-        ["a correnteza", "corriente (de un río, del mar)", "A correnteza levou o barco.", "La de la luz es *a corrente*."],
+        ["a correnteza", "corriente (de un río, del mar)", "A correnteza levou o barco.", "También se dice *a corrente*, que además es la de la luz."],
         ["o açude", "represa chica, estanque", "O açude guarda água para os meses de seca.", ""],
         ["o brejo", "pantano, bañado", "Muitos sapos vivem no brejo.", "*Ir pro brejo* es irse al tacho: *o plano foi pro brejo*."],
         ["a muda", "plantín", "Plantaram cem mudas perto do rio.", "También es la que no habla y la ropa para cambiarse."],
@@ -739,7 +739,7 @@ PALABRAS = {
         ["aprazível", "agradable (un lugar)", "Passamos a tarde num sítio aprazível.", ""],
         ["o requinte", "refinamiento", "O jantar foi servido com requinte.", "Refinado es *requintado*."],
         ["singelo", "sencillo", "Foi uma homenagem singela e bonita.", "Suele ser un elogio."],
-        ["esdrúxulo", "raro, estrafalario", "Que ideia esdrúxula!", "No habla de acentos: quiere decir raro."],
+        ["esdrúxulo", "raro, estrafalario", "Que ideia esdrúxula!", "Casi nunca habla de acentos: quiere decir raro."],
         ["corriqueiro", "común, de todos los días", "É um erro corriqueiro, não se preocupe.", ""],
         ["desvencilhar-se", "zafarse", "Conseguiu desvencilhar-se dos repórteres.", "Con *de*."],
         ["angariar", "juntar, conseguir", "O show angariou fundos para o hospital.", "Sirve para fondos, votos o simpatías."],
