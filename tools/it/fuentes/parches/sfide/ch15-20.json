@@ -1265,20 +1265,16 @@
     "type": "cloze",
     "stem": "Oltre ___ te non conosco nessuno.",
     "answer": "a",
-    "alt": [
-     "di"
-    ],
-    "note": "Oltre, en el sentido de ‘además de’, lleva a (o di) delante de un pronombre."
+    "alt": [],
+    "note": "«Además de» es *oltre a*: *oltre a te*. El «de» del castellano acá no pasa."
    },
    {
     "label": "f",
     "type": "cloze",
     "stem": "Oltre ___ libri, ci hanno dato delle videocassette.",
     "answer": "ai",
-    "alt": [
-     "i"
-    ],
-    "note": "‘Además de’ se dice oltre a: oltre ai libri."
+    "alt": [],
+    "note": "«Además de» es *oltre a*: *oltre ai libri*. Sin la *a*, *oltre* es «más allá de»: *oltre il ponte*."
    }
   ]
  },
@@ -1965,8 +1961,7 @@
     "answer": "comunque",
     "alt": [
      "lo stesso",
-     "ugualmente",
-     "alla fine"
+     "ugualmente"
     ],
     "note": "*comunque* = «de todos modos» como adverbio; con congiuntivo significa «como sea que»."
    }

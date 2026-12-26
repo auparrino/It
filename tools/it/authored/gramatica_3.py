@@ -179,10 +179,9 @@ tr(28, T_INF, "Parece fácil; de hecho, es muy difícil.",
           ["è molto difficile", "è difficilissimo"]),
    INF + " Este «de hecho» corrige la apariencia: *in realtà*, no *infatti*.")
 tr(31, T_INF, "No vino a la fiesta: de hecho, estaba enfermo.",
-   _combo("Non è ", ["venuto", "venuta"], " alla festa: infatti era ", ["malato", "malata"]) +
-   _combo("Non è ", ["venuto", "venuta"], " alla festa; infatti era ", ["malato", "malata"]) +
-   _combo("Non è ", ["venuto", "venuta"], " alla festa: infatti stava male") +
-   _combo("Non è ", ["venuto", "venuta"], " alla festa: in effetti era ", ["malato", "malata"]),
+   ["Non è venut%s alla festa%s era malat%s" % (g, n, g)
+    for n in (": infatti", "; infatti", ": in effetti") for g in "oa"] +
+   _combo("Non è ", ["venuto", "venuta"], " alla festa: infatti stava male"),
    INF + " Acá explica por qué no vino: *infatti*.")
 fx(31, T_INF, "lessico", "Sembra caro; infatti costa pochissimo.", "infatti", "in realtà",
    INF + " «Parece caro, pero cuesta poquísimo» corrige: *in realtà* (o *invece*).",

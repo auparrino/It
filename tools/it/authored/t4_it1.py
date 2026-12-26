@@ -251,7 +251,7 @@ li(7, "f", DIA, "Partiamo il primo agosto.", ["1/8", "1/6", "1/10"],
    "El día 1 es ordinal: *il primo agosto*. *agosto* = agosto; *giugno* = junio; *ottobre* = octubre.", answer="1/8")
 di(7, "d", "Sono le otto e mezza.",
    "*le otto*, en plural y con doble t; *e mezza* (o *e mezzo*) = y media.",
-   alt=["Sono le otto e mezzo.", "Sono le 8 e mezza.", "Sono le 8 e mezzo."])
+   alt=["Sono le 8 e mezza."])
 di(7, "d", "Il mio compleanno è il ventuno aprile.",
    "*ventuno*: *venti* pierde la i delante de *uno*. La fecha, con *il* y sin «de».",
    alt=["Il mio compleanno è il 21 aprile."])
@@ -420,7 +420,7 @@ tr(10, "i", T_PR, "Mañana lo llamo por teléfono (a Marco).",
    ["Domani gli telefono.", "Gli telefono domani.", "Domani lo chiamo.", "Lo chiamo domani."],
    "*telefonare a* → indirecto: *gli telefono*. Con *chiamare* (directo), *lo chiamo*. El castellano dice «lo» en los dos.")
 tr(10, "i", T_PR, "Le digo la verdad (a ella).",
-   ["Le dico la verità.", "Le dico la verità a lei."],
+   ["Le dico la verità."],
    "*dire a* alguien → *le dico*. La cosa que se dice (*la verità*) es el directo; la persona, el indirecto.")
 ty(10, "i", T_PR, "Rispondi a Giulia? (sì, subito)",
    ["Sì, le rispondo subito.", "Le rispondo subito.", "Sì, subito le rispondo."],

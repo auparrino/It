@@ -47,16 +47,30 @@ textos reales, examen, mediación, debate, laboratorio, estrategia, verbos,
 frases (21 escenas), trabajo (13 escenas, con sus respuestas aceptadas), guías
 de escritura, mapas, grilla, fórmulas y las 672 de «encontrá el error».
 
-**Sin leer todavía:** oraciones del banco (864), listas de palabras del banco,
-«del castellano al italiano» (1.137), falsos amigos del banco, el glosario, y
-las respuestas alternativas de los ejercicios de práctica. (Portugués, alemán y
-griego, más abajo.)
+**Leído después (26/12, sale con lo que siga a la 5.3):** las listas del banco
+(1.827 sustantivos, 636 verbos, 423 adjetivos, 354 palabras, 97 falsos amigos,
+48 notas de ortografía), «del castellano al italiano» (1.137), las 864
+oraciones con sus respuestas aceptadas, las 4.242 tarjetas del glosario y las
+respuestas alternativas de los ejercicios: 5.443, en 1.868 ejercicios.
+
+**Sin leer:** otras 1.655 alternativas que son la misma respuesta con las
+palabras en otro orden o con y sin pronombre sujeto; las apartó un programa.
 
 **Lo que salió:** los significados de casos y enigmas (cartel vacío o de otra
 palabra; lo encontró el alumno, no la lectura); «Lo que se juega» del italiano
 en apunte de gramática (reescrito; el del portugués sigue igual); opciones
 inventadas en el oído; un ejercicio que pedía clasificar pronombres en vez de
 usarlos; dos números que no cerraban en radio y tramo.
+
+**Lo que salió del banco, el glosario y las alternativas:** unas 90 tarjetas que
+daban el significado de otra palabra (*chiamata* decía «llamar»; *casino*,
+*burrone*, *rubino*): arreglado en `tools/it/lessico.py` y a mano en
+`tools/it/bank/glossario.py`; tarjetas con abreviaturas y símbolos de sonido.
+En las alternativas, el idioma estaba bien salvo en unos 15 ejercicios que daban
+por buena una respuesta mala: masculino y femenino mezclados (*non è venuto…
+era malata*), *vendesi biciclette*, *oltre di te*, *mi ha detto che bevessi*
+(el calco del castellano, con una nota que lo llamaba «más formal») y cinco
+dictados que aceptaban algo que no se oye (*riuscita* por *riuscito*).
 
 ## Portugués: lo que no es práctica (26/12)
 

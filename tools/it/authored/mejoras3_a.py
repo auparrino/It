@@ -510,10 +510,9 @@ ITEMS = [
     dict(id="m3-38-08", type="typed", topic="discorso indiretto", level="B2", w=38, prompt=P38,
          stem="Il medico: «Bevi molta acqua!» → Il medico mi ha detto…",
          answer="Il medico mi ha detto di bere molta acqua",
-         alt=["Il medico mi ha detto che bevessi molta acqua",
-              "Il medico mi ha detto di bere tanta acqua"],
-         note="El imperativo pasa a *di* + infinitivo: *bevi → di bere*. La versión con *che* + congiuntivo "
-              "imperfetto (*che bevessi*) es más formal."),
+         alt=["Il medico mi ha detto di bere tanta acqua"],
+         note="El imperativo pasa a *di* + infinitivo: *bevi → di bere*. El castellano dice «me dijo que "
+              "tomara»; en italiano, después de *dire*, una orden va con *di*."),
     dict(id="m3-38-09", type="typed", topic="discorso indiretto", level="B2", w=38, prompt=P38,
          stem="Anna: «Questa casa è nostra». → Anna ha detto che…",
          answer="Anna ha detto che quella casa era loro",

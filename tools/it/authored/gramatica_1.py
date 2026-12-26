@@ -353,8 +353,8 @@ tr(16, T_SI, "¿Cómo se dice esto en italiano?",
    + ["Come si dice in italiano?", "Questo come si dice in italiano?"],
    SI + " *Come si dice?* es la pregunta más útil del curso.")
 tr(17, T_SI, "Se venden bicicletas usadas.",
-   ["Si vendono biciclette usate", "Vendesi biciclette usate"],
-   SI + " Plural: *si vendono*. En los carteles también ves *vendesi*, *affittasi*.")
+   ["Si vendono biciclette usate", "Vendonsi biciclette usate"],
+   SI + " Plural: *si vendono*. En los carteles el *si* se pega atrás: *vendesi* para una cosa, *vendonsi* para varias.")
 fx(18, T_SI, "concordanza", "Qui si vende biglietti per il concerto.", "vende", "vendono",
    SI + " *Biglietti* es plural: *si vendono biglietti*.")
 cz(18, T_SI, CZ, "In estate si ___ (fare) il bagno nel lago.", "fa",
@@ -363,8 +363,8 @@ ch(18, T_SI, "Da qui si ___ le montagne.",
    ["vedono", "vede", "vediamo"], "vedono",
    SI + " *Le montagne* es plural: *si vedono*. Con *si* no va nunca *vediamo*.")
 tr(41, T_SI, "Se buscan mozos con experiencia.",
-   ["Si cercano camerieri con esperienza", "Cercasi camerieri con esperienza"],
-   SI + " Avisos de trabajo: *si cercano* o, en el cartel, *cercasi*.")
+   ["Si cercano camerieri con esperienza", "Cercansi camerieri con esperienza"],
+   SI + " En un cartel el *si* se pega atrás: *cercasi* para uno, *cercansi* para varios.")
 fx(43, T_SI, "concordanza", "Quando si è stanco, si lavora male.", "stanco", "stanchi",
    "Con el *si* impersonale el adjetivo va en masculino plural, aunque el verbo esté en "
    "singular: *si è stanchi*. El castellano dice «uno está cansado», en singular.")
