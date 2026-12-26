@@ -97,7 +97,7 @@ EXTRA_BLOCKS = {
    "rows": [["un bel niente", "nada de nada", "Non ho capito un bel niente."],
     ["un bel po' (di)", "un montón, bastante", "È un bel po' che non lo vedo."],
     ["una buona mezz'ora, un buon chilo", "media hora larga, un kilo largo", "Ho aspettato una buona mezz'ora."],
-    ["bell'e + participio", "ya del todo", "La cena è bell'e pronta."]]},
+    ["bell'e + pronto, fatto", "ya del todo", "La cena è bell'e pronta."]]},
   "ex": [["Non ho capito *un bel niente*.", "No entendí nada de nada."],
    ["Ho aspettato *una buona mezz'ora*.", "Esperé media hora larga."],
    ["La cena è *bell'e pronta*.", "La cena ya está lista."]]},

@@ -370,7 +370,7 @@ EXTRA_BLOCKS = {
                   [["Ho perso il *portachiavi*.", "Perdí el llavero."],
                    ["Hai visto l'*apribottiglie*?", "¿Viste el destapador?"],
                    ["A Milano ci sono nuovi *grattacieli*.", "En Milán hay rascacielos nuevos."]],
-                  "En plural, mirá cómo termina. Si termina en *-o*, pasa a *-i*: *il grattacielo*, *i grattacieli*. Los demás no cambian: *i portachiavi*, *i portacenere* (los ceniceros)."),
+                  "En plural, mirá cómo termina. Casi siempre, si termina en *-o*, pasa a *-i*: *il grattacielo*, *i grattacieli*. Los demás no cambian: *i portachiavi*, *i portacenere* (los ceniceros)."),
              tip="*La lavastoviglie* es femenino porque se sobreentiende *la macchina*. El castellano arma igual: abrebotellas, sacacorchos, rascacielos."),
         _co([["mettere in difficoltà", "poner en aprietos"], ["attenuare una richiesta", "suavizar un pedido"],
              ["rubare tempo", "robar tiempo"], ["esprimere disprezzo", "expresar desprecio"],

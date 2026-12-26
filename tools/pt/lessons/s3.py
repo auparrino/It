@@ -117,10 +117,10 @@ LESSONS = {
    ["*Quem* *chegar* primeiro pega a mesa do boteco.", "El que llegue primero agarra la mesa del bar."],
    ["*O que* você *decidir*, eu apoio.", "Lo que decidas, te apoyo."],
    ["*Onde* você *estiver*, eu vou.", "Donde estés, voy."]],
-  "more": [("Ojo con el calco: el castellano dice «quien quiera», «lo que digas», «adonde vayas» con "
-    "presente de subjuntivo; el portugués, con futuro do subjuntivo: *quem quiser*, *o que "
-    "você disser*, *aonde você for*. Nunca «quem queira». En el mail formal son fórmulas: "
-    "*para o que for necessário*, *como preferir*.")]},
+  "more": [("Ojo con el calco. El castellano dice «quien quiera», «lo que digas», «adonde vayas». "
+     "Cuando es algo que todavía no pasó, el portugués usa el futuro do subjuntivo: *quem "
+     "quiser*, *o que você disser*, *aonde você for*. En el mail formal son fórmulas: *para o "
+     "que for necessário*, *como preferir*.")]},
 
  {"h": "Se chover, fico em casa",
   "r": ("La otra mitad de la frase es libre: *se chover, **fico** em casa*, ***vou ficar** em "
@@ -425,10 +425,10 @@ LESSONS = {
     " eso aclara quién hace la acción.")]},
 
  {"h": "Pra gente ir, para vocês saberem",
-  "q": [{"prompt": "«Para que vayamos…» (habla) → Pra a gente ___…",
+  "q": [{"prompt": "«Para que vayamos…» (habla) → Pra gente ___…",
     "answer": "ir",
     "options": ["ir", "irmos", "vamos"],
-    "why": ("*A gente* lleva el infinitivo como el singular, sin nada: *pra a gente ir*. *Irmos* va "
+    "why": ("*A gente* lleva el infinitivo como el singular, sin nada: *pra gente ir*. *Irmos* va "
      "con *nós*: *para irmos*.")}],
   "r": ("Al hablar, casi nadie dice *para que vocês saibam*. Dicen *para vocês **saberem***. Con "
    "*a gente* no se agrega nada: *fala mais alto **pra gente ouvir***."),
@@ -534,8 +534,9 @@ LESSONS = {
    ["Se vocês *tivessem chegado* cedo, *teriam visto* o Cristo sem nuvens.",
     "Si hubieran llegado temprano, habrían visto el Cristo sin nubes."],
    ["Se ela não *tivesse perdido* o voo, *teria vindo*.", "Si no hubiera perdido el vuelo, habría venido."]],
-  "warn": ("Nosotros decimos también «si hubiera sabido, **hubiera** ido». En portugués la segunda "
-   "mitad es siempre *teria*."),
+  "warn": ("Nosotros decimos también «si hubiera sabido, **hubiera** ido». El portugués de todos "
+    "los días no arma así la segunda mitad: al escribir va *teria* y al hablar también se "
+    "oye *tinha*."),
   "more": [("Con *poder*: *ele podia ter ligado* (podría haber llamado, y no llamó: un reproche) y "
     "*ele pode ter ligado* (puede que haya llamado: no se sabe).")]},
 
@@ -929,8 +930,8 @@ LESSONS = {
     "options": ["fazem-na", "fazem-la", "fazem-a"],
     "why": "Tras un final nasal, como *-em*, nada cae y *a* pasa a *na*: *fazem-na*."}],
   "r": ("Detrás de un verbo que termina en *-r*, *-s* o *-z*, esa letra se cae y *o* se vuelve "
-   "*lo*: *vender* y *o* dan ***vendê-lo***. Detrás de *-m* se vuelve *no*: "
-   "*trazem-**nas***."),
+    "*lo*: *vender* y *o* dan ***vendê-lo***. Si el verbo termina por la nariz, como en *-m* "
+    "o en *-ão*, se vuelve *no*: *trazem-**nas***, *dão-**no***."),
   "table": {"head": ["Unión", "Resultado", "Español"],
    "rows": [["comprar + o", "comprá-lo", "comprarlo"],
     ["vender + a", "vendê-la", "venderla"],
@@ -1011,8 +1012,8 @@ LESSONS = {
  {"h": "Contar un libro: o ponto alto é, vale a pena",
   "q": [{"prompt": "¿Cuál es la fórmula correcta para recomendar?",
     "answer": "Vale a pena ler.",
-    "options": ["Vale a pena ler.", "Vale o pena ler.", "Vale la pena ler."],
-    "why": "Es *a pena*, femenino y con artículo portugués: *vale a pena*. *La* no es artículo en portugués."}],
+    "options": ["Vale a pena ler.", "Vale o pena ler.", "Valha a pena ler."],
+    "why": "Es *a pena*, femenino y con artículo portugués: *vale a pena*. *Valha* se usa para desear o dudar, no para recomendar."}],
   "r": ("Decí qué es y de qué trata, contá qué funciona y qué no, y terminá recomendándolo o no: "
    "***o ponto alto é** a linguagem*; ***deixa a desejar** no ritmo*; ***vale a pena** ler*."),
   "ex": [["*Publicado em* 2024, o conto *narra* a volta de uma filha à casa do pai.",
@@ -1056,10 +1057,12 @@ LESSONS = {
     "Para Sérgio Buarque, el brasileño es «cordial»; sin embargo, cordial no quiere decir cortés."]],
   "warn": ("*Todavia* no es «todavía»: es «sin embargo». Nuestro «todavía» se dice *ainda*. "
     "*Entretanto* también engaña: parece «entre tanto» y es otro «sin embargo»."),
-  "more": [("El portugués no tiene «sino»: *não… mas* o *não… e sim*: *não era o ângulo reto que o "
-    "atraía, e sim a curva* (no el ángulo recto, sino la curva)."),
-   ("*já* al comienzo de una frase también opone, como «en cambio»: *o texto é bom; já o "
-    "título exagera* (el texto es bueno; el título, en cambio, exagera).")]},
+  "more": [("Para «no esto, sino aquello» lo más común es *não… mas sim* o *não… e sim*: *não era o "
+     "ângulo reto que o atraía, e sim a curva* (no el ángulo recto, sino la curva). En lo "
+     "escrito vas a ver también *senão*: *não faz outra coisa senão reclamar* (no hace sino "
+     "quejarse)."),
+    ("*já* al comienzo de una frase también opone, como «en cambio»: *o texto é bom; já o "
+     "título exagera* (el texto es bueno; el título, en cambio, exagera).")]},
 
  {"h": "O plano, porém, falhou",
   "r": ("*Mas* va siempre al principio de su frase. Las otras pueden ir en el medio, entre comas:"
@@ -1188,8 +1191,8 @@ LESSONS = {
     "answer": "ao",
     "options": ["ao", "o", "no"],
     "why": "*Assistir*, «ver», pide *a*, y *a + o jogo* se funde: *ao jogo*."}],
-  "r": ("Para ver un partido, una película o un show no se dice *ver* sino *assistir a*: "
-   "*assistimos **ao** jogo*."),
+  "r": ("Para un partido, una película o un show, al escribir con cuidado se usa *assistir a*: "
+    "*assistimos **ao** jogo*. También se dice *ver o jogo*, y está bien."),
   "ex": [["*Assistimos ao* desfile na Sapucaí.", "Vimos el desfile en el Sambódromo."],
    ["O enfermeiro *assiste os* doentes.", "El enfermero atiende a los enfermos."],
    ["*Assisti a* uma palestra ótima.", "Fui a una charla buenísima."]],
@@ -1357,7 +1360,8 @@ LESSONS = {
    ["Chegou *à* uma da manhã.", "Llegó a la una de la mañana."],
    ["Estou aqui *desde as* sete.", "Estoy acá desde las siete."],
    ["O jantar ficou *para as* oito.", "La cena quedó para las ocho."]],
-  "warn": "Si adelante hay otra palabra, no va: *desde **as** sete*, *para **as** oito*."},
+  "warn": ("Si adelante hay una palabrita como *desde* o *para*, no va: *desde **as** sete*, *para "
+    "**as** oito*. Con *até* valen las dos: *até as oito* y *até às oito*.")},
 
  {"h": "A pé, a chover, a ela: nunca",
   "q": [{"prompt": "Falei ___ ela ontem.",

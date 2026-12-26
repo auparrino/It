@@ -143,7 +143,8 @@
    "De que é que tu precisas?"
   ],
   "cx-c-15-01": [
-   "Quando criança, eu morava em Rosário"
+   "Quando criança, eu morava em Rosário",
+   "Quando eu era criança, vivia em Rosário."
   ],
   "cx-c-16-01": [
    "A Bia telefonou pra gente ontem",
@@ -175,7 +176,9 @@
   ],
   "gr0-3-02": [
    "A festa é lá na casa da Bia",
-   "A festa vai ser lá na casa da Bia"
+   "A festa vai ser lá na casa da Bia",
+   "A festa é na casa de Bia",
+   "A festa vai ser na casa de Bia"
   ],
   "gr0-9-01": [
    "O museu fica distante do centro; o show é na praia",
@@ -357,7 +360,8 @@
    "Pode ser que amanhã a gente vá à praia"
   ],
   "gr4-14-01": [
-   "Minha senhora, a senhora mora aqui?"
+   "Minha senhora, a senhora mora aqui?",
+   "A senhora vive aqui?"
   ],
   "gr4-28-02": [
    "Será que você não poderia me ajudar com a mudança?",
@@ -386,7 +390,8 @@
   "gr4-23-01": [
    "Oxalá dê certo",
    "Oxalá dê tudo certo",
-   "Tomara que isso dê certo"
+   "Tomara que isso dê certo",
+   "Tomara que saia tudo bem"
   ],
   "s1-01-29": [
    "Oi, tudo certo?",
@@ -532,7 +537,8 @@
   ],
   "s1-10-33": [
    "Moro neste edifício",
-   "Eu moro neste edifício"
+   "Eu moro neste edifício",
+   "Vivo neste prédio."
   ],
   "s1-10-35": [
    "Meu vô é de Minas",
@@ -582,7 +588,8 @@
   ],
   "s2-15-12": [
    "Quando criança, eu morava no Rio",
-   "Quando criança, eu morava no Rio de Janeiro"
+   "Quando criança, eu morava no Rio de Janeiro",
+   "Quando eu era criança, vivia no Rio."
   ],
   "s2-15-14": [
    "Todos os dias meu avô ia à praia",
@@ -1604,7 +1611,8 @@
    "Ficou incrível!"
   ],
   "pr18-006": [
-   "Eu queria morar no Rio."
+   "Eu queria morar no Rio.",
+   "Eu gostaria de viver no Rio."
   ],
   "pr18-013": [
    "Eu não falaria isso."
@@ -1709,7 +1717,8 @@
   "lx-31-06": [
    "Marcamos às oito",
    "A gente marcou às oito",
-   "Combinamos para as oito"
+   "Combinamos para as oito",
+   "Marcamos para as oito"
   ],
   "pr31-006": [
    "Ela disse que havia visto o jogo."
@@ -1876,6 +1885,126 @@
   ],
   "gr1-41-03": [
    "Oxalá você estivesse aqui!"
+  ],
+  "pr12-012": [
+   "Eu me esqueci da chave."
+  ],
+  "pr14-025": [
+   "Eu necessito trabalhar."
+  ],
+  "pr15-007": [
+   "Eu jogava na rua."
+  ],
+  "pr10-008": [
+   "Os meus pais vivem em Córdoba."
+  ],
+  "pr10-038": [
+   "Vivo nesta rua."
+  ],
+  "pr15-009": [
+   "Os meus avós viviam em Córdoba."
+  ],
+  "pr18-007": [
+   "Você viveria no Brasil?"
+  ],
+  "pr11-012": [
+   "Dormiste bem?"
+  ],
+  "pr15-005": [
+   "Antes trabalhava num banco."
+  ],
+  "pr15-006": [
+   "Antes comíamos na casa da avó."
+  ],
+  "pr15-008": [
+   "Antes fumava."
+  ],
+  "gr2-20-12": [
+   "Todo o mundo veio",
+   "Veio todo o mundo"
+  ],
+  "s2-20-13": [
+   "demasiado"
+  ],
+  "s2-20-41": [
+   "Eu tampouco vou."
+  ],
+  "pr20-015": [
+   "— Não vou. — Eu tampouco."
+  ],
+  "cx-b-22-02": [
+   "Meu irmão se fez médico",
+   "Meu irmão fez-se médico",
+   "O meu irmão se fez médico"
+  ],
+  "pr22-021": [
+   "Ele ficou corado.",
+   "Ficou corado."
+  ],
+  "s2-25-14": [
+   "o filme do qual falei"
+  ],
+  "s2-25-31": [
+   "o filme do qual gosto"
+  ],
+  "cx-c-27-01": [
+   "Vou",
+   "Vou, sim.",
+   "Vou sim"
+  ],
+  "pr03-045": [
+   "É minha casa."
+  ],
+  "gr2-6-01": [
+   "menor"
+  ],
+  "pr09-017": [
+   "Vou a casa."
+  ],
+  "s3-34-32": [
+   "Mesmo que chova muito, falta água",
+   "Mesmo chovendo muito, falta água"
+  ],
+  "pr34-027": [
+   "estivesse"
+  ],
+  "pr29-031": [
+   "Deixa-me pagar."
+  ],
+  "s4-46-30": [
+   "O chiado carioca se parece ao de Lisboa.",
+   "O chiado carioca parece-se ao de Lisboa"
+  ],
+  "s4-47-31": [
+   "Além disso, o orçamento se duplicou."
+  ],
+  "cx-a-48-02": [
+   "Sempre que seja possível, citem a fonte original"
+  ],
+  "mz-46-20": [
+   "No começo",
+   "No início",
+   "No princípio",
+   "De início"
+  ],
+  "mz-46-21": [
+   "Assim que",
+   "Logo que"
+  ],
+  "pr45-011": [
+   "A rua é longa e larga.",
+   "A rua é larga e comprida.",
+   "A rua é larga e longa."
+  ],
+  "pr44-032": [
+   "Vivo pertinho da praia.",
+   "Eu vivo pertinho da praia."
+  ],
+  "gr3-47-03": [
+   "Os dados foram divulgados ontem. Esses dados mostram queda do desemprego."
+  ],
+  "pc1-47-08": [
+   "No meu ponto de vista, o projeto ignora os moradores da Maré."
   ]
  },
  "quitar": {
@@ -1953,6 +2082,718 @@
   },
   "lx-38-06": {
    "stem": "¿Se puede ir caminando? (con «dar»)"
+  },
+  "s1-10-30": {
+   "note": "«De él» es *dele*, detrás del sustantivo: *o carro dele*. Y el color «negro» de las cosas se dice sobre todo *preto*: *o carro preto*. *Negro* se usa para las personas y en algunas expresiones, como *buraco negro*."
+  },
+  "gr0-12-04": {
+   "note": "En el habla, la orden negativa también va con la forma de *ele*: *não faz isso!* *Não faça* es lo escrito. «Não faças», con -s, casi no se oye en Brasil."
+  },
+  "s1-12-12": {
+   "options": [
+    "lembra",
+    "acorda",
+    "lembro"
+   ]
+  },
+  "gr2-12-02": {
+   "note": "*minuto* termina en *-o* sin la fuerza: se cambia por *-inho*, *minutinho*. En Brasil el diminutivo de todos los días es *-inho*, no *-ito*."
+  },
+  "gr2-12-03": {
+   "note": "El diminutivo de todos los días en portugués es *-inho*: *rapidinho* (enseguida). «Rapidito» es castellano."
+  },
+  "s1-13-02": {
+   "note": "Casi todas las palabras en -agem son femeninas: a viagem, a passagem, a mensagem. (*Personagem* vale de las dos formas: o personagem y a personagem.)"
+  },
+  "gr4-13-07": {
+   "note": "*alergia* se escribe sin tilde: la fuerza cae en la anteúltima sílaba (a-ler-GI-a) y la palabra termina en *-a*. Esas no la llevan, como *academia* o *anemia*."
+  },
+  "t4pt1-13-02": {
+   "note": "fui (yo fui) termina en «úi»; foi (él, ella o usted fue), en «ôi», con la o cerrada. Sin sujeto, el verbo es la única pista."
+  },
+  "pr14-030": {
+   "note": "*Acordar* es sobre todo despertarse. *Acordar-se* por «acordarse» figura en el diccionario, pero casi no se usa: lo normal es *lembrar*, *não me lembro*."
+  },
+  "s2-15-20": {
+   "note": "En *nós* la fuerza cae en la tercera sílaba contando desde el final, y eso siempre lleva tilde: *falávamos*, *comíamos*. En las otras cae en la anteúltima y no la lleva: *falava*, *comia*. Los verbos en *-air* tienen otra tilde, la que separa la *i*: *saía*, *caía*."
+  },
+  "s2-15-21": {
+   "note": "*ser*: era, era, éramos, eram. En *nós* la fuerza cae en la tercera sílaba contando desde el final (É-ra-mos): lleva tilde."
+  },
+  "s2-16-36": {
+   "note": "*Com* + *nós* se fusiona en *conosco* (en Brasil, con una sola *n* antes de la *o*), como *comigo* y *contigo*; en español «con nosotros» no se fusiona. ✗*com nós* solo se usa con un refuerzo: *com nós dois*. *Consigo* es «consigo mismo»."
+  },
+  "s2-16-37": {
+   "note": "Con *eu*, *tu* y *nós* la palabra se funde con *com*: *comigo*, *contigo*, *conosco*. Con él no: *com ele*."
+  },
+  "s2-16-45": {
+   "note": "*Com* se fusiona con algunos pronombres: *comigo*, *contigo*, *conosco*. Con él y con *você* va separado: *com ele*, *com você*."
+  },
+  "gr2-17-01": {
+   "note": "Con *vou* + infinitivo, en Brasil el pronombre va entre los dos: *vou te mandar*. «Te vou mandar» suena raro en Brasil. *Vou mandar-te* es de Portugal."
+  },
+  "pr12-015": {
+   "options": [
+    "tomo",
+    "faço",
+    "toma"
+   ]
+  },
+  "pr18-047": {
+   "options": [
+    "ia",
+    "vou",
+    "foi"
+   ]
+  },
+  "prag-12-4": {
+   "stem": "En el subte, le pisaste el pie a alguien: ___"
+  },
+  "t4pt14-16-01": {
+   "answer": "Yo lo vi a él en el subte.",
+   "options": [
+    "Yo lo vi a él en el subte.",
+    "Él me vio a mí en el subte."
+   ]
+  },
+  "t4pt14-16-02": {
+   "answer": "Él me vio a mí en el subte.",
+   "options": [
+    "Él me vio a mí en el subte.",
+    "Yo lo vi a él en el subte."
+   ]
+  },
+  "gr2-20-12": {
+   "note": "En Brasil se dice mucho *todo mundo* (también *todo o mundo*), y el verbo va en singular porque se habla de *mundo*. Con *todos*, el verbo va en plural."
+  },
+  "s2-20-05": {
+   "note": "*Ideia* es femenino: *nenhuma ideia*. *Alguma* delante no sirve para decir «ninguna»."
+  },
+  "pr20-004": {
+   "note": "«Todos los días» es *todo dia*. *Tudo* no va con palabras como *dia*."
+  },
+  "gr2-20-09": {
+   "note": "Delante de una palabra que nombra cosas o personas va *todo / toda / todos / todas*, y cambia con ella: *todos os meus amigos*. *Tudo* no se usa así."
+  },
+  "s2-20-23": {
+   "answer": "*tudo* es «todo» en general, sin nombrar nada; *todo, toda, todos* van con algo o alguien ya nombrado.",
+   "options": [
+    "*tudo* es «todo» en general, sin nombrar nada; *todo, toda, todos* van con algo o alguien ya nombrado.",
+    "*tudo* es para cosas (*comi tudo*); *todo, toda y todos*, solo para personas.",
+    "*tudo* es plural y *todo* es singular."
+   ],
+   "note": "*Tudo* es «todo» en general y no cambia. *Todo / toda / todos / todas* van con la palabra que nombra (*todo dia*), o la dan por sabida (*todos vieram*)."
+  },
+  "pr20-021": {
+   "note": "*Outro* suele ir sin *um*: *outro café*. También se dice *mais um café*."
+  },
+  "s2-20-41": {
+   "note": "*Tampoco* es castellano. En el habla de Brasil se dice *eu também não vou*. *Eu tampouco vou* también existe."
+  },
+  "cx-b-21-01": {
+   "note": "Igual que en castellano: *faz / há* + tiempo + *que* + presente, porque seguís viviendo ahí. No hace falta el tiempo compuesto: *moro no Rio há três anos*. «Vivir» en un lugar es *morar*."
+  },
+  "s2-21-34": {
+   "note": "*Hoje* + un hecho: *acordei*. *Tenho acordado* sería una costumbre de estos días."
+  },
+  "s2-21-02": {
+   "note": "*Fazer* → *feito*, que es irregular. Este tiempo se arma con *ter* + *feito*, no con *fazendo*."
+  },
+  "s2-21-36": {
+   "stem": "¿Cómo se dice «he comido» cuando es algo que pasó una vez (hoy he comido)?",
+   "note": "Para algo que pasó una vez, *comi* es «comí» y «he comido». *Tenho comido* es otra cosa: vengo comiendo."
+  },
+  "t4pt14-21-02": {
+   "note": "*Tinha estudado* (TCHI-nha): «había estudiado». *Tem estudado* sería «viene estudiando»."
+  },
+  "t4pt14-21-04": {
+   "note": "*Sogra* tiene la *o* abierta (ó). *Sogro* y el plural *sogros* la tienen cerrada (ô)."
+  },
+  "lx-21-07": {
+   "prompt": "Tocá la palabra que en el habla de Brasil se cambia por otra, y corregila.",
+   "note": "Para algo perdido, en Brasil lo normal es *procurar*. *Buscar* suele ser ir a traer algo."
+  },
+  "pr21-030": {
+   "stem": "A gente acabou ___ chegar. (recién llegamos)"
+  },
+  "cx-b-22-01": {
+   "note": "«Ponerse» nervioso, rojo o triste es, en general, *ficar*: *fiquei nervoso*. *Pôr-se nervoso* existe, pero suena a libro o a Portugal."
+  },
+  "cx-b-22-05": {
+   "prompt": "Tocá la palabra que en el habla de Brasil se cambia por otra, y corregila.",
+   "note": "En Brasil, «se puso triste» se dice *ficou triste*. *Pôs-se triste* existe, pero suena a libro."
+  },
+  "cx-b-22-02": {
+   "note": "«Hacerse» + una profesión es *virar* en la charla, o *tornar-se*: *virou médico*. «Se recibió de médico» sería *se formou em Medicina*."
+  },
+  "gr0-22-01": {
+   "options": [
+    "ficou",
+    "pôs",
+    "fez"
+   ],
+   "note": "«Hacerse famoso» es, en general, *ficar famoso*: *ficou famosa*. En la charla también se oye *virou famosa*."
+  },
+  "gr0-26-04": {
+   "prompt": "Tocá la palabra que en el habla de Brasil se cambia por otra, y corregila.",
+   "note": "En Brasil, «se puso colorado» se dice *ficou vermelho*. *Pôs-se vermelho* existe, pero suena a libro."
+  },
+  "gr3-22-01": {
+   "note": "Acá *meia* es «media hora»: va en femenino por *hora*, aunque no se diga. Por eso *meio-dia e meia* y *meia-noite e meia*."
+  },
+  "lg-22-04": {
+   "note": "*-eza*, como en castellano. Ojo: *beleza* va con una sola *l* (en castellano, «belleza»)."
+  },
+  "s2-22-23": {
+   "stem": "Hay verbos con dos participios (*pagado / pago*, *entregado / entregue*). Según la regla, ¿cuál va con cada auxiliar?"
+  },
+  "pr22-004": {
+   "note": "«La torta» es acá *o bolo*, que es masculino. «Por mi» es *pela minha*."
+  },
+  "pr22-008": {
+   "stem": "O correio tinha ___ a carta. (la forma larga)"
+  },
+  "pr22-010": {
+   "stem": "Eu já tinha ___ o convite. (la forma larga)"
+  },
+  "col-25-1": {
+   "options": [
+    "leva",
+    "traz",
+    "pega"
+   ]
+  },
+  "col-25-2": {
+   "options": [
+    "levam",
+    "trazem",
+    "pegam"
+   ]
+  },
+  "gr4-24-03": {
+   "note": "Lo más usado en Brasil es *levar a sério*, con *a* y sin artículo. *Tomar a sério* también existe."
+  },
+  "col-27-2": {
+   "options": [
+    "der",
+    "puser",
+    "fizer"
+   ]
+  },
+  "col-28-1": {
+   "options": [
+    "na",
+    "da",
+    "em"
+   ],
+   "note": "«Ganar la lotería» se dice mucho *ganhar na loteria* (*em + a*)."
+  },
+  "s2-24-14": {
+   "note": "Como en castellano: *vim para ver* / *vim para que você veja*. En portugués, además, al hablar se oye *para você ver*."
+  },
+  "s2-25-22": {
+   "note": "Para destacar algo, «lo que» se dice *o que*. En el habla se oye *o que eu mais gosto*. Por escrito es *do que eu mais gosto*, porque se dice *gostar de*. El portugués no tiene el *lo* de «lo que»."
+  },
+  "s2-25-29": {
+   "note": "El «lo» de «lo que» o «lo bueno» es *o* en portugués: *o que*, *o bom*."
+  },
+  "pr25-012": {
+   "note": "El «lo» de «lo que» es *o* en portugués: *o que*."
+  },
+  "lx-25-05": {
+   "note": "*Tentar* va sin *de* delante del otro verbo: *tentei dormir*."
+  },
+  "pr25-036": {
+   "note": "*Tentar* va sin *de*: *tentei ligar*, *tentei te ligar*."
+  },
+  "t4pt14-25-05": {
+   "note": "Una casa de dos plantas es *sobrado*. *Em* + *um* = *num*."
+  },
+  "s2-26-02": {
+   "note": "*de* + *ele* = *dele*. En el habla de Brasil, *seu* se entiende casi siempre como «tuyo»."
+  },
+  "cx-a-27-03": {
+   "note": "«Adonde vayas» es *aonde você for*: *ir* en futuro do subjuntivo (*foram → for*). En el habla también se oye *onde você for*."
+  },
+  "s3-27-41": {
+   "stem": "Después de *se* y *quando*, ¿cuándo va futuro do subjuntivo y cuándo indicativo?"
+  },
+  "pr27-023": {
+   "options": [
+    "quiser",
+    "queria",
+    "quisesse"
+   ]
+  },
+  "pr27-024": {
+   "options": [
+    "quiser",
+    "querer",
+    "quisesse"
+   ]
+  },
+  "s3-28-20": {
+   "note": "Hipótesis irreal: *se* + imperfeito do subjuntivo. Machado también escribió crónicas sobre el Río del siglo XIX."
+  },
+  "s3-28-36": {
+   "note": "En la forma de *nós*, la fuerza cae en la tercera sílaba contando desde el final, y esas palabras siempre llevan tilde: *fôssemos, tivéssemos, falássemos*."
+  },
+  "s1-01-02": {
+   "note": "A *tudo bem?* se contesta con *tudo bem* (o *tudo ótimo*). *Todo* es otra palabra: va delante de otra, como en *todo dia* («todos los días»). Cuando «todo» va solo, es *tudo*."
+  },
+  "s1-01-06": {
+   "options": [
+    "jota",
+    "gê",
+    "agá"
+   ]
+  },
+  "s1-01-07": {
+   "options": [
+    "é",
+    "i",
+    "agá"
+   ]
+  },
+  "s1-01-36": {
+   "note": "Lo más común es *estar com*: *estou com sede* («tengo sed»), *estou com fome* («tengo hambre»). *Ter sede* y *ter fome* también se oyen. Ojo: *a sede* es además «la sede»."
+  },
+  "s1-02-14": {
+   "options": [
+    "Há",
+    "Hão",
+    "Têm"
+   ]
+  },
+  "s1-02-35": {
+   "note": "«Hay» se dice *tem* al hablar y *há* al escribir formal, y los dos van en singular. *Farmácia* lleva tilde en la primera *a*. En castellano «farmacia» se escribe sin tilde."
+  },
+  "gr4-2-03": {
+   "options": [
+    "polícia",
+    "polícias",
+    "policiais"
+   ]
+  },
+  "pr01-019": {
+   "prompt": "Te deletrean «jota, o, a com til, o». ¿Qué nombre es?"
+  },
+  "pr01-021": {
+   "options": [
+    "avó",
+    "avô",
+    "avós"
+   ]
+  },
+  "pr02-012": {
+   "options": [
+    "canções",
+    "canhões",
+    "cações"
+   ]
+  },
+  "pr02-042": {
+   "note": "Casi todas las palabras en *-agem* son femeninas: *a viagem*, el viaje."
+  },
+  "pr02-048": {
+   "note": "*Tem* con el sentido de «hay» no lleva sombrerito, aunque sean muchas. *Têm* quiere decir «tienen»."
+  },
+  "s1-03-08": {
+   "options": [
+    "à",
+    "a",
+    "ao"
+   ]
+  },
+  "t4pt1-03-01": {
+   "note": "La palabra *no* suena «nu», corta y sin fuerza. Con nombres que llevan artículo (*o Rio*) hay que usarla: *estou no Rio*."
+  },
+  "s1-04-14": {
+   "note": "*Chato* es «pesado, aburrido»: una persona que cansa. *Chato* también quiere decir «chato, plano», pero dicho de una persona se entiende «pesado». *Esquisito* sería «raro»."
+  },
+  "pr04-027": {
+   "stem": "A água está muy fria.",
+   "note": "«Muy» no existe en portugués: se dice *muito*, entero.",
+   "bad": "muy"
+  },
+  "pr04-022": {
+   "options": [
+    "muito",
+    "muita",
+    "muitas"
+   ]
+  },
+  "s1-05-11": {
+   "options": [
+    "acordo",
+    "acordar",
+    "acorda"
+   ],
+   "note": "*Acordar* es despertarse, y lo más común es decirlo sin *me*: *eu acordo cedo*."
+  },
+  "s1-05-34": {
+   "note": "«Despertarse» es *acordar*, y lo más común es decirlo sin *me*: *eu acordo cedo*. «Temprano» es *cedo*. Ojo: «acordar» algo con alguien es *combinar*."
+  },
+  "pr05-038": {
+   "note": "*Acordar* es despertarse, y lo más común es decirlo sin *me*. «Acordar» algo con alguien es *combinar*."
+  },
+  "gr2-6-01": {
+   "note": "Para la edad, lo más claro es *mais novo / mais nova* (menor) y *mais velho / mais velha* (mayor). *Menor* también se usa para la edad, como en *meu irmão menor*, pero puede entenderse como tamaño."
+  },
+  "gr0-6-05": {
+   "note": "*repetir* cambia solo en *eu* (*repito*). Con *ela* es *repete*, con *e*. «Repite» es castellano. *Repita* sirve para pedir: *repita, por favor*."
+  },
+  "pr06-036": {
+   "note": "El que siente el gusto es el que habla, *eu*. La cosa que le gusta va con *de*."
+  },
+  "pr06-039": {
+   "note": "No es como «me gusta»: en portugués la frase empieza por quien siente el gusto, *eu gosto*. La cosa va con *de*."
+  },
+  "pr06-044": {
+   "note": "La frase empieza por ellos, que son los que sienten el gusto: *eles gostam de*. Después va el verbo sin cambiar, *dançar*."
+  },
+  "asc-pt-7-04": {
+   "note": "*treze* (13) termina en «zi», con zumbido. *três* (3) termina en s."
+  },
+  "gr2-7-07": {
+   "note": "«La mitad» se dice *a metade*, con *-de* como en *cidade*. Nunca «mitade». *Meio* también puede querer decir «medio» o «mitad», pero para «la mitad de la pizza» se dice *metade*."
+  },
+  "pr07-027": {
+   "note": "Lo más común es preguntar en plural: *que horas são?* También existe *que hora é?*"
+  },
+  "gr3-8-03": {
+   "options": [
+    "Você é argentino, né?",
+    "Você é argentino, viu?",
+    "Você é argentino, tá?"
+   ],
+   "note": "Para pedir que te confirmen: *né?* (o *não é?*). El «¿viste?» porteño no es *viu?*: en Brasil *viu?* remata un aviso o un pedido (*se cuida, viu?*). *tá?* pide que el otro acepte algo, como «¿dale?»."
+  },
+  "s1-04-10": {
+   "note": "Gris es *cinza*, que también quiere decir «ceniza». Como color casi nunca cambia: *o céu está cinza*, *camisas cinza*."
+  },
+  "s1-04-11": {
+   "note": "Delante de una palabra que describe (*bonita*), *muito* quiere decir «muy» y no cambia nunca. «Muy» no existe."
+  },
+  "s1-04-34": {
+   "note": "«Muy» se dice *muito*. Delante de una palabra que describe no cambia: *muito linda*, *muito lindos*. El portugués no tiene una forma aparte para «muy»."
+  },
+  "s1-04-44": {
+   "note": "*Muito* cambia cuando va con una cosa o persona (*muitos amigos*, *muitas praias*: «muchos», «muchas»). No cambia delante de una palabra que describe (*muito bonita*: «muy linda»)."
+  },
+  "s1-08-04": {
+   "note": "«¿Quién?» es *quem*, y sirve para uno o para varios (no hay un «quiénes»). La *m* final solo hace que la *e* suene por la nariz."
+  },
+  "s1-08-39": {
+   "note": "«¿Cuántos?» se escribe *quantos*, con *qu* (suena «cu») y sin tilde. Cambia según lo que contás: *quantas pessoas?*"
+  },
+  "s1-08-46": {
+   "note": "«¿Quién?» es *quem*, y sirve para una o varias personas (no hay un «quiénes»). La *m* final solo hace que la *e* suene por la nariz."
+  },
+  "gr4-9-06": {
+   "note": "«Por lo menos» es *pelo menos*. Donde el castellano dice «lo», acá va *o*, y *por* + *o* se juntan en *pelo*."
+  },
+  "s1-09-05": {
+   "options": [
+    "à",
+    "a",
+    "ao"
+   ]
+  },
+  "s1-09-12": {
+   "options": [
+    "até",
+    "em",
+    "a"
+   ]
+  },
+  "s1-10-01": {
+   "options": [
+    "Minha",
+    "Meu",
+    "Minhas"
+   ]
+  },
+  "s1-10-03": {
+   "options": [
+    "minha",
+    "meu",
+    "minhas"
+   ]
+  },
+  "pr09-049": {
+   "options": [
+    "para",
+    "de",
+    "em"
+   ]
+  },
+  "t4pt27-29-05": {
+   "note": "Fijate en toda la palabra: *quarenta* = 40, *catorze* (o *quatorze*) = 14, *quatrocentas* = 400. *Quarenta*, *quatorze* y *quatrocentas* empiezan igual, así que no alcanza con oír el principio."
+  },
+  "gr1-30-01": {
+   "note": "*Caso chova* (chovo → chova) / *se chover* (igual al infinitivo). *Caso* va con presente do subjuntivo; *se* con algo futuro, con futuro do subjuntivo. Dicen lo mismo, así que usás uno de los dos, no los dos juntos. Y tras el *se* de condición no va el presente do subjuntivo."
+  },
+  "t4pt27-30-05": {
+   "note": "*Mil oitocentos e oitenta e oito* = 1888 (*oitenta* = 80, *vinte e dois* = 22, *oito* = 8). La *e* va antes de las decenas y de las unidades, pero acá no va entre *mil* y *oitocentos*."
+  },
+  "t4pt27-30-09": {
+   "note": "«Ponerse» + adjetivo es *ficar*: *ficou pálida*, *fiquei nervoso*. Va sin *se*. *Pôs-se pálida* existe, pero suena a libro."
+  },
+  "s3-31-08": {
+   "prompt": "«Este é o meu bairro.» → Você conta isso outro dia, longe dali: Ele disse que ___ era o bairro dele."
+  },
+  "s3-32-10": {
+   "options": [
+    "Dizem",
+    "Dizem-se",
+    "Digam"
+   ],
+   "note": "Cuando no importa quién lo dice: *dizem que*, sin *eles* (formal: *diz-se que*). En la charla también se oye *diz que*."
+  },
+  "gr0-33-02": {
+   "note": "«Dejó de» = *deixou de* (o *parou de*) + infinitivo. Sin *de*, *deixou dirigir* es «dejó (permitió) manejar». Con *a* no se dice «dejar de»."
+  },
+  "gr1-33-01": {
+   "note": "*Caso precise* / *se precisar*. *Caso* va con presente do subjuntivo; *se* con algo futuro, con futuro do subjuntivo. Dicen lo mismo, así que usás uno de los dos, no los dos juntos. Y tras el *se* de condición no va el presente do subjuntivo."
+  },
+  "s3-33-15": {
+   "note": "Palabras como *quando*, *se* y *embora* traen el pronombre delante del verbo: *quando o vi*."
+  },
+  "s3-33-23": {
+   "note": "En Brasil, cuando hay dos verbos juntos (*estou esperando*), el pronombre va en el medio, sin guion: *estou te esperando*."
+  },
+  "pr33-035": {
+   "options": [
+    "reclamando",
+    "reclamar",
+    "reclamado"
+   ]
+  },
+  "cx-a-34-03": {
+   "prompt": "Os dados que vocês ___ (trazer, «traigan») para o debate precisam ter fonte."
+  },
+  "gr3-34-01": {
+   "note": "Acá acompaña a un verbo (*choveu*): va *tanto*, que no cambia. *Tão* va con palabras como *cansado* o *rápido* (*tão cansado*). *Tanto* va con verbos (*choveu tanto*). Y con cosas que se cuentan cambia: *tanta gente*, *tantos carros*."
+  },
+  "col-29-1": {
+   "options": [
+    "prestarem",
+    "entregarem",
+    "fazerem"
+   ]
+  },
+  "s3-34-31": {
+   "note": "«O sea» se dice *ou seja* o *isto é*, para aclarar lo que dijiste. Y si hablás de la playa en general podés decir *ama praia* o *ama a praia*."
+  },
+  "s3-34-32": {
+   "note": "«Aunque» con un hecho: *embora* (o *ainda que*) con el verbo cambiado (*chova*), o *apesar de* con el verbo sin cambiar (*apesar de chover*)."
+  },
+  "col-36-1": {
+   "stem": "Ela deu ___ luz gêmeos.",
+   "note": "«Dar a luz» es *dar à luz*, con crase (a + a luz). Lo que nace va directo, sin «a»: *dar à luz gêmeos*."
+  },
+  "cx-a-36-02": {
+   "stem": "Quando eu ___ (ir) à reunião amanhã, levo os documentos."
+  },
+  "gr1-42-01": {
+   "stem": "Quando ele ___ (chegar) amanhã, eu ligo. / Ele disse que, quando ___ (chegar), ligaria."
+  },
+  "pr35-024": {
+   "note": "El lugar donde vivís va con *em*: *morar na rua*."
+  },
+  "gr1-36-01": {
+   "note": "Con *ser* se ve clarísimo: después de *caso* va *seja*, y después de *se*, hablando del futuro, va *for*. Dicen lo mismo, pero no se mezclan: ni «caso for» ni «se seja»."
+  },
+  "gr2-36-02": {
+   "note": "Después de la coma, si nadie nombra antes quién lo dijo, lo escrito pone *me* detrás del verbo: *Ontem, disseram-me*. Si se nombra quién, también va delante: *Ontem, o diretor me disse*."
+  },
+  "s3-36-44": {
+   "note": "Los dos lugares dependen del mismo verbo, y cada femenino lleva su crase: *à praia e à feira*."
+  },
+  "s3-38-01": {
+   "note": "*para o* se dice *pro* y *para a*, *pra*. Delante de *o*, lo más común es *pro*."
+  },
+  "s3-38-37": {
+   "note": "*para o* se funde en *pro* (y *para a*, en *pra*)."
+  },
+  "s3-38-03": {
+   "note": "En la norma y en casi todo Brasil, después de *para* o *com* va *você*: *é pra você*. *Cê* va sobre todo antes del verbo."
+  },
+  "s3-38-35": {
+   "note": "*Cê* va sobre todo antes del verbo (*cê vem?*). Después de *para*, la forma que vale en todos lados es *você*: *pra você*."
+  },
+  "s3-38-08": {
+   "options": [
+    "Tinha muita gente no bloco.",
+    "Tinham muita gente no bloco.",
+    "Haviam muita gente no bloco."
+   ]
+  },
+  "s3-38-09": {
+   "options": [
+    "Tem muitas pessoas aqui.",
+    "Têm muitas pessoas aqui.",
+    "Hão muitas pessoas aqui."
+   ]
+  },
+  "s3-38-12": {
+   "note": "En el habla carioca, «copado» se dice *maneiro* (*que show maneiro!*). *Mané* es «gil, tonto», y *maneira* es el femenino (*uma festa maneira*): *show* es masculino. *Copado*, en portugués, no quiere decir eso: se usa, por ejemplo, para un árbol de copa grande."
+  },
+  "s3-38-28": {
+   "note": "*Cadê?* es «¿dónde está?» o «¿dónde están?» en el habla de Brasil. No cambia y va sin verbo: *cadê as chaves?* Por escrito: *onde estão*."
+  },
+  "s3-38-46": {
+   "note": "*Porque* da la causa. En el habla se dice *tava* y *ir no*: *não fui no bloco porque tava cansado*."
+  },
+  "gr2-39-02": {
+   "note": "Con una cosa que se nombra, *tanto* cambia como ella: *tanta paciência*, *tantos amigos*. Con una cualidad va *tão*, que no cambia: *tão paciente quanto você*."
+  },
+  "gr3-38-08": {
+   "note": "Se destaca qué querés: *o que eu quero é dormir* (lo que quiero es dormir). «Lo que» es *o que*, sin «lo». Para destacar algo también sirven *foi a Bia que…* y *eu é que…*."
+  },
+  "gr3-38-11": {
+   "note": "Cuando destacás a alguien con *foi… que*, el verbo cambia según quién sea: *foram eles que…*, *fui eu que…*, como «fueron ellos los que». «Foi eles que» se oye mucho al hablar."
+  },
+  "gr3-40-07": {
+   "note": "El verbo concuerda con quien se destaca: *fui eu que fiz* (o *fui eu quem fez*). «Foi eu que fiz» se oye, pero por escrito es error."
+  },
+  "gr3-40-08": {
+   "note": "Con artículo (*a entrada*), la palabra cambia como *entrada*: *é proibida a entrada*. Sin artículo, no cambia: *é proibido entrada*."
+  },
+  "t4pt40-40-04": {
+   "note": "«Tomar medidas» se dice *tomar medidas* o *tomar providências*. La deforestación es *o desmatamento* (de *mato*, monte)."
+  },
+  "t4pt40-40-05": {
+   "note": "«Plantear una cuestión» es *levantar uma questão* (o *colocar*). *Plantar uma questão* no se dice, porque *plantar* no quiere decir «plantear». *Questão* (cuestión, asunto) no es *pergunta* (pregunta)."
+  },
+  "t4pt40-41-09": {
+   "options": [
+    "tinham saído",
+    "têm saído",
+    "teriam saído"
+   ]
+  },
+  "pr41-018": {
+   "prompt": "Qual é a forma da conversa?"
+  },
+  "pr41-039": {
+   "note": "*Quem me dera* se dice de corrido, como un suspiro."
+  },
+  "t4pt40-42-05": {
+   "note": "*Feitas as contas*: el participio concuerda con *as contas* (femenino plural). Se oye la -s final, que se liga con *as* y suena como z: «fêi-ta-zas»."
+  },
+  "t4pt40-42-08": {
+   "note": "*O olho* se dice con o cerrada [ô] y *os olhos* con o abierta [ó]. Lo mismo pasa en *ovo / ovos* y *corpo / corpos*."
+  },
+  "t4pt40-43-07": {
+   "note": "«Extender el plazo» es *prorrogar o prazo* o *estender o prazo*: las dos valen. Y tras *solicitar que* va *prorrogue* o *estenda*, como en castellano «que extienda»."
+  },
+  "pc1-47-10": {
+   "note": "«Por lo tanto» es castellano. En portugués es *portanto*, en una sola palabra. También sirven *por isso*, *logo* o *assim*."
+  },
+  "s4-46-30": {
+   "note": "«Parecerse a» es *parecer-se com*, que es lo más común en Brasil. También vale *parecer-se a*."
+  },
+  "s4-46-34": {
+   "note": "Desde el Acuerdo Ortográfico (en Brasil, vigente desde 2009 y obligatorio desde 2016), *ideia* va sin tilde. La perdieron las palabras como *ideia*, *europeia* o *heroico*, que tienen la fuerza en *ei* u *oi*, en la penúltima sílaba."
+  },
+  "s4-45-20": {
+   "note": "Falso amigo: *presunto* es, en el uso diario, «jamón». Para «supuesto» lo común es *suposto* o *suspeito*."
+  },
+  "s4-48-34": {
+   "note": "«O sea» es *ou seja*: nuestro «o» en portugués se escribe *ou*. *O*, sin *u*, es «el» o «lo»."
+  },
+  "pr48-008": {
+   "note": "Acá usás el verbo *concordar*, que quiere decir «estar de acuerdo». También se dice *estar de acordo*."
+  },
+  "s4-47-31": {
+   "note": "«Además» es *além disso* y «presupuesto» es *orçamento*. «Duplicarse» se dice *dobrar* o *duplicar*, y no hace falta el «se»."
+  },
+  "pc1-47-04": {
+   "note": "Primero concedés (*não se pode negar que*) y después contestás con *no entanto*, *contudo* o *porém*. «Sin embargo» no se copia: *sem embargo* casi no se usa en Brasil."
+  },
+  "s4-49-40": {
+   "note": "Al empezar la oración el pronombre va detrás (*Enviei-lhe*) o, con el futuro, en el medio (*dir-lhe-ei*). Después de *não*, *quem*, *já* o *que* va delante (*não me disseram*)."
+  },
+  "pc1-49-09": {
+   "note": "«Se lo envié» no se copia: en portugués no existe ese «se» que reemplaza a «le». Queda *eu já o enviei* o, si nombrás a quién, *eu já lhe enviei* o *já o enviei ao senhor*."
+  },
+  "t4pt40-45-08": {
+   "note": "En Brasil, *presumir* se usa sobre todo como «suponer» (*presumo que ele saiba*). Para alardear lo común es *se gabar (de)*, *se exibir* u *ostentar*."
+  },
+  "t4pt40-45-10": {
+   "note": "La firma de un documento es *a assinatura* (de *assinar*). *Firma* en Brasil suele ser una empresa (*uma firma de engenharia*), aunque en trámites de escribanía también es la firma: *reconhecer firma*."
+  },
+  "pr45-041": {
+   "options": [
+    "assinatura",
+    "assinante",
+    "competência"
+   ],
+   "note": "«Firma» de un contrato es *assinatura*. *Assinante* es la persona que firma o que está suscripta."
+  },
+  "pr45-039": {
+   "note": "La «propina» que se le deja al mozo es *gorjeta*. En portugués, *propina* es una coima."
+  },
+  "cx-a-48-01": {
+   "note": "*Quem quiser*: cuando se habla de cualquiera que quiera hacer algo más adelante, lo usual es esta forma. Es una frase típica del final de una nota de divulgación."
+  },
+  "cx-a-48-02": {
+   "note": "«Siempre que sea posible» → *sempre que for possível* (lo más común) o, más corto, *sempre que possível*."
+  },
+  "gr4-44-04": {
+   "note": "Vocales distintas (*a* + *e*): todo junto, *infraestrutura*. Antes del Acuerdo de 1990 llevaba guion. En portugués no va la *c* de «estructura»."
+  },
+  "s4-49-10": {
+   "options": [
+    "recursos",
+    "trocados",
+    "bufunfa"
+   ]
+  },
+  "s4-49-06": {
+   "options": [
+    "Onde está",
+    "Aonde está"
+   ]
+  },
+  "mz-46-11": {
+   "options": [
+    "senão",
+    "se não"
+   ]
+  },
+  "mz-46-12": {
+   "options": [
+    "Se não",
+    "Senão"
+   ]
+  },
+  "pr44-025": {
+   "options": [
+    "ex-namorado",
+    "namorado",
+    "noivo"
+   ]
+  },
+  "t4pt40-44-02": {
+   "note": "En las palabras en *-oso*, la *o* cambia de sonido: es cerrada solo en el masculino singular (*famoso*) y abierta en *famosa*, *famosos*, *famosas* [ó]."
+  },
+  "t4pt40-44-03": {
+   "note": "La *o* cambia de sonido al pasar al plural: *o povo* [ô] → *os povos* [ó]. Lo mismo en *porto / portos* y *corpo / corpos*."
+  },
+  "t4pt40-49-09": {
+   "note": "La *o* cambia de sonido al pasar al plural: *o fogo* [ô] → *os fogos* [ó]. Lo mismo en *jogo / jogos*."
+  },
+  "gr3-47-04": {
+   "note": "Para destacar algo se lo deja al final, detrás de *é*: *o que o país precisa é de investimento*. El *de* de *precisar de* se mantiene."
+  },
+  "gr3-49-02": {
+   "note": "*Eles é que…* suena a charla. En un texto formal se usa *ser* delante y en el mismo número: *foram eles que decidiram*."
+  },
+  "lx-47-05": {
+   "note": "*Haja o que houver* es «pase lo que pase». En la segunda parte va la forma que mira hacia adelante: *houver*."
   }
  },
  "sacar": {

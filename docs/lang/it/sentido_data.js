@@ -19,7 +19,7 @@
         ["Te preguntan si vas a estar solo en Roma. Está Paolo; aparte de él, nadie.", "a"],
         ["Te preguntan si vas a estar solo en Roma. No: hay tres o cuatro personas que te esperan.", "b"]
       ],
-      why: "*qualche* va con singular, pero siempre quiere decir «algunos»." },
+      why: "*qualche* va con singular, aunque acá habla de varios: *qualche amico* = algunos amigos." },
     { id: "se-02", week: 4, tema: "el adjetivo delante o detrás",
       a: "È un vecchio amico", b: "È un amico vecchio",
       ea: "es un amigo de hace mucho tiempo", eb: "es un amigo que tiene muchos años",
@@ -209,7 +209,7 @@
         ["El reglamento dice qué hacer con los papeles después de diez años.", "a"],
         ["En 1943 cayó una bomba sobre la biblioteca. El historiador todavía lo lamenta.", "b"]
       ],
-      why: "*andare* + participio en presente es obligación; en pasado, con *distrutto* o *perso*, es una pérdida." },
+      why: "*Vanno distrutti* quiere decir que hay que destruirlos. En pasado, *sono andati distrutti* ya no es una orden: se perdieron." },
     { id: "se-21", week: 36, tema: "él o todo el mundo",
       a: "In montagna si lava con l'acqua fredda", b: "In montagna ci si lava con l'acqua fredda",
       ea: "en la montaña (él o ella) se lava con agua fría", eb: "en la montaña uno se lava con agua fría: todos",
@@ -279,7 +279,7 @@
         ["Explicás por qué no pediste pruebas: es el hombre más honesto del barrio.", "a"],
         ["Te reprochás la ingenuidad: ya te había engañado tres veces.", "b"]
       ],
-      why: "El gerundio solo puede dar la causa; con *pur* delante, es «aunque»." },
+      why: "El gerundio sin nada delante puede dar la causa. Con *pur* delante, quiere decir «aunque»." },
     { id: "se-28", week: 45, tema: "lo tiene o está enojado",
       a: "Ce l'ha Marco", b: "Ce l'ha con Marco",
       ea: "lo tiene Marco", eb: "está enojado o enojada con Marco",
@@ -309,7 +309,7 @@
         ["La charla fue larga, y la cuenta le llegó a Luca: la idea fue suya.", "a"],
         ["Preguntan cómo se enteró Luca de la noticia: Marco le avisó por teléfono.", "b"]
       ],
-      why: "El italiano no pone *a* delante de la persona: el pronombre *l'* avisa que Luca es el objeto, no el que llama." },
+      why: "El italiano no pone *a* delante de la persona: el pronombre *l'* avisa que Luca es a quien llaman, no el que llama." },
     { id: "se-31", week: 50, tema: "dos medidas que se confunden",
       a: "Il tavolo è troppo largo", b: "Il tavolo è troppo lungo",
       ea: "la mesa es demasiado ancha", eb: "la mesa es demasiado larga",

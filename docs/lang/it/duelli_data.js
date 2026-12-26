@@ -113,7 +113,7 @@
       { s: "Da qui a Milano ___ un'ora di treno.", a: "ci vuole", b: "ci vogliono", cue: "un'ora", why: "Una hora, singular, y nadie que tarde: ci vuole." },
       { s: "Con i bambini piccoli ___ tanta pazienza.", a: "ci vuole", b: "ci vogliono", cue: "tanta pazienza", why: "volerci es «hace falta» cualquier cosa: pazienza, singular, ci vuole." },
       { s: "Quanti anni ___ per diventare medico?", a: "ci vogliono", b: "ci vuole", cue: "Quanti anni", why: "Lo que hace falta es plural (anni): ci vogliono." },
-      { s: "Io in bici ___ venti minuti fino al centro.", a: "ci metto", b: "ci vuole", cue: "Io", no: ["venti", "minuti"], why: "Hay alguien que tarda (io): metterci, ci metto. Nunca «tardo»." },
+      { s: "Io in bici ___ venti minuti fino al centro.", a: "ci metto", b: "ci vuole", cue: "Io", no: ["venti", "minuti"], why: "Hay alguien que tarda (io): metterci, ci metto. «Tardare» no sirve para esto: es llegar tarde o demorarse en llegar." },
       { s: "Il treno ___ tre ore per arrivare a Napoli.", a: "ci mette", b: "ci vogliono", cue: "Il treno", no: ["tre", "ore"], why: "El que tarda es el tren: metterci concuerda con él, ci mette." },
       { s: "Quanto tempo ___ tu per arrivare in ufficio?", a: "ci metti", b: "ci vuole", cue: "tu", why: "Hay una persona que tarda (tu): ci metti." },
       { s: "Mia sorella ___ sempre un'ora a prepararsi.", a: "ci mette", b: "ci vuole", cue: "Mia sorella", no: ["un'ora"], why: "La que tarda es tu hermana: metterci, ci mette." },
@@ -188,7 +188,7 @@
       { s: "Un attimo, ___ anch'io con voi al mercato!", a: "vengo", b: "vado", cue: "con voi", no: ["anch'io"], why: "Te sumás a los que te hablan: venire con voi.", k: 1 },
       { s: "Sono stanco, ___ a dormire.", a: "vado", b: "vengo", cue: "a dormire", why: "Te vas a otro lugar (la cama): andare.", k: 0 },
       { s: "Marco, ___ qui un attimo!", a: "vieni", b: "vai", cue: "qui", why: "Hacia donde está el que habla (qui): venire.", k: 1 },
-      { s: "Perché non ___ al mare con loro?", a: "vai", b: "vieni", cue: "con loro", no: ["mare"], why: "Con otros, a un lugar donde no está el que habla: andare.", k: 0 },
+      { s: "Io resto a casa. Perché non ___ al mare con loro?", a: "vai", b: "vieni", cue: "con loro", no: ["mare"], why: "Con otros, a un lugar donde no está el que habla: andare.", k: 0 },
       { s: "Se ___ a Milano a maggio, passa a trovarmi!", a: "vieni", b: "vai", cue: "trovarmi", no: ["passa"], why: "Milán es donde vive el que habla: venire.", k: 1 },
       { s: "Stasera ___ al cinema con Luca. Tu che fai?", a: "vado", b: "vengo", cue: "con Luca", no: ["cinema", "fai"], why: "Un tercer lugar, sin el que escucha: andare.", k: 0 }
     ] },
@@ -231,7 +231,7 @@
       { s: "Domani vado ___ Spagna per lavoro.", a: "in", b: "a", cue: "Spagna", why: "Un país, para ir o para estar: in.", k: 1 },
       { s: "Mia sorella abita ___ Toscana, vicino a Siena.", a: "in", b: "a", cue: "Toscana", why: "Una región: in.", k: 1 },
       { s: "La mamma è ___ banca, torna subito.", a: "in", b: "a", cue: "banca", why: "«in banca», sin artículo, como «in farmacia», «in ufficio».", k: 1 },
-      { s: "Stasera mangiamo ___ pizzeria con gli amici.", a: "in", b: "a", cue: "pizzeria", why: "Los lugares en -ia van con in: in pizzeria, in farmacia.", k: 1 },
+      { s: "Stasera mangiamo ___ pizzeria con gli amici.", a: "in", b: "a", cue: "pizzeria", why: "Los negocios que terminan en -ia van con in: in pizzeria, in farmacia.", k: 1 },
       { s: "Luca studia ___ biblioteca tutto il pomeriggio.", a: "in", b: "a", cue: "biblioteca", why: "«in biblioteca», sin artículo.", k: 1 },
       { s: "Ci vediamo ___ ufficio alle nove.", a: "in", b: "a", cue: "ufficio", why: "«in ufficio», sin artículo.", k: 1 },
       { s: "Lavoro ___ Germania, a Berlino.", a: "in", b: "a", cue: "Germania", why: "El país con in; la ciudad (Berlino) con a.", k: 1 },
@@ -397,7 +397,7 @@
       { s: "Non è detto che i miei genitori ___ domenica.", a: "vengano", b: "vengono", cue: "Non è detto che", why: "«Non è detto che» (no es seguro que): congiuntivo, vengano.", k: 1 }
     ] },
     { id: "connettori", week: 29, title: "indicativo o congiuntivo después del conector", sub: "anche se, dopo che, siccome… o benché, prima che, purché…", items: [
-      { s: "Anche se ___ tardi, esco lo stesso.", a: "è", b: "sia", cue: "Anche se", why: "«Anche se» va con indicativo. El que pide congiuntivo es benché.", k: 0 },
+      { s: "Anche se ___ tardi, esco lo stesso.", a: "è", b: "sia", cue: "Anche se", why: "Acá «anche se» cuenta un dato: indicativo. El que pide siempre congiuntivo es benché.", k: 0 },
       { s: "Dopo che Marco ___ partito, abbiamo cenato.", a: "è", b: "sia", cue: "Dopo che", why: "«Dopo che»: un hecho, indicativo (al revés que prima che).", k: 0 },
       { s: "Siccome ___ stanco, resto a casa.", a: "sono", b: "sia", cue: "Siccome", why: "La causa es un hecho: indicativo.", k: 0 },
       { s: "Mentre Luca ___ la TV, io cucino.", a: "guarda", b: "guardi", cue: "Mentre", why: "«Mentre»: indicativo.", k: 0 },
@@ -554,7 +554,7 @@
     ] },
     { id: "stareaging", week: 41, title: "stare a + infinitivo o stare + gerundio", sub: "quedarse haciendo algo o estar haciéndolo ahora", items: [
       { s: "Non stare lì ___: aiutami!", a: "a guardarmi", b: "guardandomi", cue: "lì", no: ["stare"], why: "Quedarse ahí haciendo algo: stare (lì) a + infinitivo.", k: 0 },
-      { s: "È stata alla finestra tutta la mattina ___ la gente.", a: "a guardare", b: "guardando", cue: "tutta la mattina", no: ["stata"], why: "Quedarse un rato en un lugar haciendo algo: stare a + infinitivo. Stare + gerundio no va en compuesto ni con duración.", k: 0 },
+      { s: "È stata alla finestra tutta la mattina ___ la gente.", a: "a guardare", b: "guardando", cue: "tutta la mattina", no: ["stata"], why: "Quedarse un rato en un lugar haciendo algo: stare a + infinitivo. «Stare» + gerundio no va con tiempos de dos palabras, como «è stata».", k: 0 },
       { s: "Sono stato tutto il pomeriggio ___ sul divano.", a: "a leggere", b: "leggendo", cue: "Sono stato", no: ["tutto", "pomeriggio"], why: "Stare en compuesto y con duración: stare a + infinitivo. «Sono stato leggendo» es el calco de «estuve leyendo».", k: 0 },
       { s: "Siamo stati in piazza con Marta ___ fino a mezzanotte.", a: "a chiacchierare", b: "chiacchierando", cue: "fino a mezzanotte", no: ["Siamo", "stati"], why: "Estar un rato en un lugar haciendo algo: stare a + infinitivo.", k: 0 },
       { s: "Sono stati al bar ___ a carte fino a sera.", a: "a giocare", b: "giocando", cue: "fino a sera", no: ["Sono", "stati"], why: "Estar un rato haciendo algo: stare a + infinitivo.", k: 0 },
@@ -687,7 +687,7 @@
     { id: "adi", week: 42, title: "a o di", sub: "el verbo decide cuál va delante del infinitivo", items: [
       { s: "A sessant'anni mia nonna ha cominciato ___ studiare il greco.", a: "a", b: "di", cue: "ha cominciato", why: "Empezar: *cominciare a*.", k: 0 },
       { s: "Non riesco ___ capire perché tanta gente non vota più.", a: "a", b: "di", cue: "riesco", why: "Lograr, poder: *riuscire a*.", k: 0 },
-      { s: "Il sindacato ha convinto gli operai ___ scioperare.", a: "a", b: "di", cue: "ha convinto", why: "Convencer **de** es *convincere a*.", k: 0 },
+      { s: "Il sindacato ha convinto gli operai ___ scioperare.", a: "a", b: "di", cue: "ha convinto", why: "Convencer a alguien **de** hacer algo es *convincere a*.", k: 0 },
       { s: "Galileo fu costretto ___ rinnegare le sue idee.", a: "a", b: "di", cue: "fu costretto", why: "Obligar a: *costringere a*.", k: 0 },
       { s: "Mio figlio ha imparato ___ nuotare a cinque anni.", a: "a", b: "di", cue: "ha imparato", why: "Aprender a: *imparare a*.", k: 0 },
       { s: "Il giornale continua ___ pubblicare le lettere dei lettori.", a: "a", b: "di", cue: "continua", why: "«Sigue publicando»: *continuare a* + infinitivo.", k: 0 },
@@ -1062,7 +1062,7 @@
       { s: "Se ___ guidato più piano, non avresti preso la multa.", a: "avessi", b: "fossi", cue: "guidato", why: "*Hai guidato* → *avessi guidato*.", k: 1 },
       { s: "Temevano che la nonna ___ caduta per le scale.", a: "fosse", b: "avesse", cue: "caduta", why: "*È caduta* → *fosse caduta*.", k: 0 },
       { s: "Temevano che la nonna ___ perso le chiavi per strada.", a: "avesse", b: "fosse", cue: "perso", why: "*Ha perso* → *avesse perso*.", k: 1 },
-      { s: "Mi pareva che voi vi ___ già conosciuti.", a: "foste", b: "aveste", cue: "conosciuti", why: "Con *vi* adelante, siempre *essere*: *vi siete conosciuti* → *foste conosciuti*.", k: 0 },
+      { s: "Mi pareva che voi vi ___ già conosciuti.", a: "foste", b: "aveste", cue: "conosciuti", why: "Acá *vi* quiere decir «entre ustedes», y eso pide *essere*: *vi siete conosciuti* → *foste conosciuti*.", k: 0 },
       { s: "Mi pareva che voi ___ già conosciuto mia sorella.", a: "aveste", b: "foste", cue: "mia sorella", why: "Conocieron **a mi hermana**: *avete conosciuto* → *aveste conosciuto*.", k: 1 },
       { s: "Speravo che il pacco ___ rimasto in ufficio.", a: "fosse", b: "avesse", cue: "rimasto", why: "*È rimasto* → *fosse rimasto*.", k: 0 },
       { s: "Speravo che qualcuno ___ portato il pacco in ufficio.", a: "avesse", b: "fosse", cue: "portato", why: "*Ha portato* → *avesse portato*.", k: 1 }

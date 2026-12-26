@@ -394,3 +394,5 @@
 φι = το φι | la letra φ
 πάτησα = πατάω | pisar
 φορτώνεις = φορτώνω | cargar
+χέγκελ = Χέγκελ | Hegel, el filósofo alemán
+γερμανός = Γερμανός | alemán, de Alemania

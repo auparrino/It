@@ -22,7 +22,7 @@ ITEMS = [
          note="La doble *n* cambia la palabra: *nonno* es «abuelo» y *nono*, «noveno». "
               "Sostenela un poco, o decís otra cosa."),
     dict(id="a2-ort-04", type="choice", topic="ortografia", level="A1",
-         prompt="¿Dónde lleva acento gráfico?",
+         prompt="¿Cuál está bien escrita? (significa «ciudad»)",
          stem="___", options=["città", "cittá", "cìtta"], answer="città",
          note="El acento se escribe cuando la fuerza cae en la última vocal, y casi siempre va para el otro "
               "lado que el nuestro: *città*, *caffè*, *più*. En *perché* y *ventitré* va como en castellano."),

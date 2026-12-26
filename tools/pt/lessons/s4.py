@@ -74,8 +74,8 @@ LESSONS = {
    ["Decidiram ampliar o BRT. → *A decisão de ampliar o BRT*.", "Decidieron ampliar el BRT. → La decisión de ampliar el BRT."],
    ["A Constituição foi promulgada em 1988. → *A promulgação da Constituição*, em 1988...",
     "La Constitución se promulgó en 1988. → La promulgación de la Constitución, en 1988..."]],
-  "more": [("Con *de* va el que lo hace; el que lo recibe, con *a*: *a crítica do jornal* (el diario "
-    "critica a alguien), *a crítica ao jornal* (alguien critica al diario).")]},
+  "more": [("Con palabras como *crítica*, mirá la palabrita que sigue. *A crítica **do** jornal* es "
+     "la que hace el diario. *A crítica **ao** jornal* es la que recibe el diario.")]},
 
  {"h": "Há, havia, houve: hay, al escribir",
   "q": [{"prompt": "Elegí la forma de la norma culta.",
@@ -326,8 +326,9 @@ LESSONS = {
     "answer": "Chegando",
     "options": ["Chegando", "Chegado", "Chega"],
     "why": "El gerundio reemplaza a «cuando llegué»: *chegando*; el participio, *chegado*, acá no va solo."}],
-  "r": ("El verbo en *-ndo* solo puede decir cuándo, ***chegando** em casa, liguei*, cuando "
-   "llegué, o por qué, ***estando** cansada, foi embora*, como estaba cansada."),
+  "r": ("Con el verbo en *-ndo*, sin otra palabra delante, podés decir cuándo pasó algo: "
+    "***chegando** em casa, liguei*, cuando llegué. También podés decir por qué: "
+    "***estando** cansada, foi embora*, como estaba cansada."),
   "ex": [["*Chegando* ao Leblon, pegue a primeira à direita.", "Al llegar a Leblon, tomá la primera a la derecha."],
    ["*Estando* cansada, ela foi embora cedo.", "Como estaba cansada, se fue temprano."],
    ["*Lendo* Os Sertões, a gente entende Canudos.", "Si uno lee Os Sertões, entiende Canudos."],
@@ -348,8 +349,9 @@ LESSONS = {
    ["*Depois de almoçar*, fomos ao Pão de Açúcar.", "Después de almorzar, fuimos al Pan de Azúcar."],
    ["*Antes de sair*, feche a janela.", "Antes de salir, cerrá la ventana."],
    ["*Após votar*, o eleitor recebe o comprovante.", "Después de votar, el votante recibe el comprobante."]],
-  "more": [("Con *ao*, el sujeto es el de la principal: *vi a Bia ao sair do banco*, salía yo. El "
-    "gerundio se pega a lo que tiene al lado: *vi a Bia saindo do banco*, salía ella.")]},
+  "more": [("Con *ao* sin terminación, se suele entender que es la misma persona de la otra parte de "
+     "la frase: *vi a Bia ao sair do banco*, salía yo. El gerundio se pega a lo que tiene al "
+     "lado: *vi a Bia saindo do banco*, salía ella.")]},
 
  {"h": "Ao chegarmos, por serem baratas",
   "r": ("Si son varios, el verbo lleva la persona: ***ao chegarmos** à Lapa*, al llegar nosotros;"
@@ -601,7 +603,8 @@ LESSONS = {
     "Usted recibirá la boleta."],
    ["Amanhã às dez *vou estar viajando*.",
     "Mañana a las diez voy a estar viajando (en curso: está bien)."]],
-  "warn": "Está bien solo si vas a estar en eso a una hora: *amanhã às dez vou estar viajando*."},
+  "warn": ("Está bien si de verdad vas a estar haciéndolo en un momento o durante un rato: *amanhã "
+    "às dez vou estar viajando*.")},
 
  {"h": "E-mail de reclamação: firme y cortés",
   "q": [{"prompt": "Para abrir una reclamação formal:",
@@ -840,12 +843,13 @@ LESSONS = {
     "options": ["autoescola", "auto-escola", "auto escola"],
     "why": "*Auto* termina en *o* y *escola* empieza con *e*: vocales distintas, todo junto."}],
   "r": ("Mirá dónde se juntan las dos partes. Si es la misma vocal, guion: *micr**o-o**ndas*. Si "
-   "son distintas, todo junto: *aut**oe**scola*. Si sigue una *s* o una *r*, se escribe "
-   "doble: *anti**ss**ocial*."),
+    "son distintas, todo junto: *aut**oe**scola*. Si la primera parte termina en vocal y "
+    "sigue una *s* o una *r*, se escribe doble: *anti**ss**ocial*. Con *pré-*, *pós-* y "
+    "*ex-* va siempre guion."),
   "table": {"head": ["Si la palabra empieza con…", "Resultado", "Ejemplos"],
    "rows": [["la misma vocal del prefijo", "guion", "micro-ondas, anti-inflamatório, contra-ataque"],
     ["otra vocal", "junto", "autoescola, infraestrutura, extraoficial"],
-    ["r o s", "junto y se duplica", "antissocial, ultrassom, contrarregra, minissaia"],
+    ["vocal + r o s", "junto y se duplica", "antissocial, ultrassom, contrarregra, minissaia"],
     ["h", "guion", "super-homem, anti-higiênico, pré-história"],
     ["consonante (no r, s, h)", "junto", "antivírus, autopeça, semifinal"]]},
   "ex": [["Esquenta no *micro-ondas*.", "Calentalo en el microondas."],
@@ -983,7 +987,7 @@ LESSONS = {
     ["o sal (la sal)", "a viagem (el viaje)"],
     ["o nariz (la nariz)", "a origem (el origen)"],
     ["o costume (la costumbre)", "a cor (el color)"],
-    ["o legume (la legumbre)", "a análise (el análisis)"]]},
+    ["o legume (la verdura, como la zanahoria)", "a análise (el análisis)"]]},
   "ex": [["*O leite* está *quente*.", "La leche está caliente."],
    ["Estou com *uma dor* de cabeça *forte*.", "Tengo un dolor de cabeza fuerte."],
    ["*A ponte* Rio-Niterói é *comprida*.", "El puente Río-Niterói es largo."],
@@ -1123,7 +1127,7 @@ LESSONS = {
  {"h": "Ideia, voo, linguiça: lo que ya no se marca",
   "q": [{"prompt": "¿Cuál es la grafía brasileña actual?",
     "answer": "ideia",
-    "options": ["ideia", "idéia", "idea"],
+    "options": ["ideia", "idéia"],
     "why": "Desde el Acuerdo, *ideia* se escribe sin tilde, y la *i* de *-eia* no se cae."}],
   "r": ("Desde el último acuerdo, varias palabras se escriben más simples. *Ideia* y *voo* perdieron la tilde. *Linguiça* perdió los dos puntitos: antes era *lingüiça*. Si ves *idéia*, es un texto viejo."),
   "table": {"head": ["Brasil", "Portugal", "Español"],
@@ -1301,8 +1305,8 @@ LESSONS = {
   "q": [{"prompt": "Elegí el conector para sumar un argumento.",
     "stem": "O projeto é caro. ___, não resolve o problema.",
     "answer": "Além disso",
-    "options": ["Além disso", "Demais", "Aliás de"],
-    "why": "*Além disso* suma otro argumento; *demais* es «demasiado», y *aliás* va sin *de*."}],
+    "options": ["Além disso", "Demais", "No entanto"],
+    "why": "*Além disso* suma otro argumento; *demais* es «demasiado», y *no entanto* se opone."}],
   "r": ("Marcá el camino: ***em primeiro lugar***, ***além disso***, ***por outro lado***. Para "
    "sumar dos cosas, ***não só** os moradores **como também** os turistas*."),
   "table": {"head": ["Función", "Marcadores", "Español"],
@@ -1458,8 +1462,8 @@ LESSONS = {
   "q": [{"prompt": "«O sea, nadie vino.»",
     "stem": "___, ninguém veio.",
     "answer": "Ou seja",
-    "options": ["Ou seja", "O seja", "Ou é"],
-    "why": "«O sea» es *ou seja*: *ou*, «o», y *seja*, «sea»."}],
+    "options": ["Ou seja", "Ou melhor", "Aliás"],
+    "why": "«O sea» es *ou seja*. *Ou melhor* es «mejor dicho», para corregirte, y *aliás* es «por cierto»."}],
   "r": ("Para decirlo de nuevo más claro, ***ou seja***, o sea, o ***em outras palavras***. Para "
    "corregirte, ***ou melhor***, mejor dicho."),
   "ex": [["A taxa caiu 2%, *ou seja*, quase nada.", "La tasa cayó un 2%, o sea, casi nada."],
@@ -1645,7 +1649,7 @@ LESSONS = {
    ["*Curti* a palestra. → *Gostei* da palestra.", "Me gustó la charla."]]},
 
  {"h": "Haverá reunião, vai ter reunião: la vuelta",
-  "q": [{"prompt": "Versión coloquial carioca.",
+  "q": [{"prompt": "Versión coloquial.",
     "stem": "Haverá muitas pessoas no bloco. → ___ muita gente no bloco.",
     "answer": "Vai ter",
     "options": ["Vai ter", "Vão ter", "Haverão"],
@@ -1711,7 +1715,7 @@ LESSONS = {
    ["*Tira uma foto* nossa no Pão de Açúcar?", "¿Nos sacás una foto en el Pan de Azúcar?"],
    ["*É preciso* reservar antes.", "Hace falta reservar antes."],
    ["O Rio me *faz falta*.", "Extraño Río."]],
-  "warn": "*Me **faz falta*** es «extraño»: *o Rio me faz falta*.",
+  "warn": "«Me *faz falta*» en portugués sirve para decir que extrañás algo: *o Rio me faz falta*, extraño Río.",
   "more": [("Con *dar*: *dar carona* (llevar en auto), *dar um susto*, *dar uma volta*, *dar o que "
     "falar*. Con *fazer*: *fazer as malas*, *fazer compras*, *fazer fila*, y *tanto faz* (da "
     "lo mismo).")]},
@@ -1873,8 +1877,9 @@ LESSONS = {
     "answer": "à / às",
     "options": ["à / às", "a / as", "à / as"],
     "why": "*Rocinha* y *duas* llevan artículo femenino, y la *a* de *chegar* y la de la hora se le juntan."}],
-  "r": ("Con el artículo se juntan siempre, *na*, *do*, *pelo*. Y donde en castellano decís «a "
-   "la» o «a las», *à* y *às*: *vou **à** feira **às** oito*."),
+  "r": ("Cuando en castellano decís «en», «de» o «por» y después viene «el» o «la», en portugués "
+    "las dos palabras se pegan: *na*, *do*, *pelo*. Y donde decís «a la» o «a las», escribís "
+    "*à* y *às*: *vou **à** feira **às** oito*."),
   "ex": [["Moro *na* Tijuca, perto *do* Maracanã.", "Vivo en Tijuca, cerca del Maracanã."],
    ["Passei *pela* orla.", "Pasé por la costanera."],
    ["Vou *à* feira *às* oito.", "Voy a la feria a las ocho."],

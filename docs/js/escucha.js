@@ -76,6 +76,7 @@
   function cabeza(t) {
     return '<button class="btn ghost" id="esback">← ' + esc(H.back()) + "</button><h1>🎧 <span" + lg() + ">" + esc(t.title) + "</span></h1>";
   }
+  // After the first part: they name words that are being looked for.
   function glosas(t) {
     var g = t.gloss || {}, k = Object.keys(g);
     return k.length ? '<details class="trgloss"><summary>Expresiones del audio que conviene saber</summary><ul>' + k.map(function (w) { return "<li><b" + lg() + ">" + esc(w) + "</b> — " + esc(g[w]) + "</li>"; }).join("") + "</ul></details>" : "";
@@ -102,7 +103,7 @@
     html = '<div class="es-t"' + lg() + ">" + html + "</p></div>";
     var head = cabeza(t) + '<p class="lead">Parte 1 de 2 · El texto cambió</p>';
     if (!S.listo) return head + '<div class="card"><p>' + esc(t.es) + "</p><p>Escuchá y seguí el texto: <b>" + C.length + " palabras no son las que se oyen</b>. Tocalas.</p>" +
-      '<div class="center"><button class="bigplay" id="esplay" aria-label="Escuchar todo">🔊</button><p class="muted small">Entero, las veces que quieras. O de a una oración, con el 🔊 chico.</p></div>' + glosas(t) + html +
+      '<div class="center"><button class="bigplay" id="esplay" aria-label="Escuchar todo">🔊</button><p class="muted small">Entero, las veces que quieras. O de a una oración, con el 🔊 chico.</p></div>' + html +
       '<div class="es-pie"><p class="es-n" aria-live="polite">Marcaste ' + n + " de " + C.length + '</p><button class="btn wide" id="esver"' + (n ? "" : " disabled") + ">Ver cuáles eran</button></div></div>";
     // what each one said, and why it matters
     return head + '<div class="card"><div class="scorebig"><b>' + q.ok + " de " + q.n + "</b><span>encontradas" + (q.demas ? " · " + q.demas + (q.demas === 1 ? " tocada de más" : " tocadas de más") : "") + "</span></div>" + html +
@@ -111,7 +112,7 @@
         var c = C[x.c];
         return "<li>" + (S.m[i] ? "✓ " : "") + "<s" + lg() + ">" + esc(c[1]) + "</s> → <b" + lg() + ">" + esc(c[0]) + "</b> <small>" + H.mk(c[2]) + "</small>" +
           (S.m[i] ? "" : ia("es:" + S.week + ":" + x.c, "Escuchar: qué palabra se oye en lugar de la escrita", oraciones(t.text)[x.s], [c[0], c[1]], c[0], c[1] + " (no notó que se oía otra palabra)", c[2])) + "</li>";
-      }).join("") + '</ul><button class="btn wide" id="essig">Seguir: ¿cómo lo dijo? →</button></div>';
+      }).join("") + "</ul>" + glosas(t) + '<button class="btn wide" id="essig">Seguir: ¿cómo lo dijo? →</button></div>';
   }
 
   function dos(t) {

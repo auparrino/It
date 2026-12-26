@@ -106,10 +106,10 @@ LESSONS = {
     "why": "La *rr* vibra como en «perro». *Caro* y *cara* llevan una *r* de un solo golpe."}],
   "r": ("En *qu* la *u* siempre suena: *questo* se lee «cuésto», no «késto». Es la diferencia más"
    " importante de estas tres."),
-  "p": [("La *s* entre dos vocales zumba, como el ruido de una abeja o la «z» del inglés *zero*: "
-    "*rosa*, *casa*. Si la decís como en castellano te entienden igual."),
-   ("La *r* es como la nuestra. Una sola es un golpe, como en «caro»; dos, *rr*, vibran como "
-    "en «carro».")],
+  "p": [("La *s* entre dos vocales muchas veces zumba, como el ruido de una abeja o la «z» del "
+     "inglés *zero*: *rosa*, *musica*. En otras, como *casa*, cambia según la región: en unas "
+     "zumba y en otras no. Si la decís como en castellano te entienden igual. "),
+    " La *r* es como la nuestra. Una sola es un golpe, como en «caro»; dos, *rr*, vibran como en «carro»."],
   "ex": [["*qu*esto", "«cuésto», nunca «késto»"],
    ["ro*s*a", "rosa: s sonora, como una z inglesa"],
    ["ca*r*o / ca*rr*o", "querido (r simple) / carro (rr vibrante)"]]},
@@ -252,13 +252,14 @@ LESSONS = {
   "r": ("Al hacer el plural, *c* y *g* quedan delante de *e* o *i* y cambiarían de sonido. Para "
    "que suenen igual que en singular, se agrega una *h*: *amica*, *amiche*; *lago*, *laghi*."),
   "p": [("Con las femeninas en *-ca* y *-ga* pasa siempre. Con las masculinas en *-co* y *-go*, "
-    "mirá dónde cae la fuerza: si es en la anteúltima, como en *BAN-co*, lleva *h*: *banchi*."
-    " Si es más atrás, como en *ME-di-co*, casi siempre va sin *h*: *medici*."),
-   "Las que terminan en *-io* no repiten la *i*: *figlio* (hijo) hace *figli*."],
+     "mirá dónde cae la fuerza: si es en la anteúltima, como en *BAN-co*, lleva *h*: "
+     "*banchi*. Si es más atrás, como en *ME-di-co*, casi siempre va sin *h*: *medici*. "),
+    (" Las que terminan en *-io* casi siempre no repiten la *i*: *figlio* (hijo) hace "
+     "*figli*. Cuando la fuerza cae en esa *i*, sí: *zio* (tío) hace *zii*.")],
   "table": {"head": ["Terminación", "Plural", "Ejemplos"],
    "rows": [["-ca, -ga (femeninos)", "-che, -ghe (siempre)", "amica → amiche (amigas); riga → righe (renglones)"],
     ["-co, -go, con la fuerza en la anteúltima", "-chi, -ghi", "banco → banchi (bancos); lago → laghi (lagos)"],
-    ["-co, con la fuerza más atrás", "-ci (salvo carichi, incarichi)", "medico → medici (médicos)"],
+    ["-co, con la fuerza más atrás", "-ci (hay excepciones, como carico → carichi)", "medico → medici (médicos)"],
     ["-go, con la fuerza más atrás",
      "personas: -gi; cosas: casi siempre -ghi (pero asparago → asparagi)",
      "biologo → biologi (biólogos); catalogo → cataloghi (catálogos)"],
@@ -579,8 +580,8 @@ LESSONS = {
   "r": ("«Los» es *i* o *gli*, y «las» es siempre *le*. El que en singular lleva *il* pasa a *i*:"
    " *il libro*, *i libri*. El que lleva *lo* o *l'* pasa a *gli*: *lo zio*, *gli zii*; "
    "*l'amico*, *gli amici*."),
-  "p": ["Se lee casi «lli», con la lengua contra el paladar.",
-   "Con las femeninas no hay nada que elegir: *la casa*, *le case*; *l'amica*, *le amiche*."],
+  "p": ["*Gli* se lee casi «lli», con la lengua contra el paladar. ",
+    " Con las femeninas no hay nada que elegir: *la casa*, *le case*; *l'amica*, *le amiche*."],
   "ex": [["*i* ragazzi", "los chicos"],
    ["*gli* studenti", "los estudiantes"],
    ["*gli* amici", "los amigos"],
@@ -785,15 +786,17 @@ LESSONS = {
     "why": "*Cuba* es de los países sin artículo: sin artículo no hay fusión, *di Cuba*."}],
   "r": ("Si la palabra no lleva artículo, no hay nada que pegar y la preposición queda sola: *a "
    "Roma*, *di Marco*, *la capitale di Cuba*."),
-  "p": [("Los países llevan artículo, pero lo pierden detrás de *in*: *l'Italia*, y sin embargo "
-    "*vivo in Italia*. Detrás de *di* lo conservan: *la capitale dell'Italia*.")],
+  "p": [("Los países llevan artículo, pero casi siempre lo pierden detrás de *in*: *l'Italia*, y "
+     "sin embargo *vivo in Italia*. Detrás de *di* puede quedar o no: *i vini dell'Italia*, "
+     "pero *Roma è la capitale d'Italia*.")],
   "ex": [["Abito *in* Italia.", "Vivo en Italia."],
    ["*nell'*Italia del sud", "en el sur de Italia"],
-   ["la capitale *dell'*Italia", "la capital de Italia"],
+   ["la capitale *d'*Italia", "la capital de Italia"],
    ["la capitale *di* Malta", "la capital de Malta"],
    ["*negli* Stati Uniti", "en Estados Unidos"]],
-  "warn": ("Los países en plural lo conservan siempre: *vivo negli Stati Uniti*. Y si después del "
-   "país viene algo más, el artículo vuelve: *nell'Italia del sud*."),
+  "warn": ("Los países en plural lo conservan siempre: *vivo negli Stati Uniti*. También *il Regno "
+    "Unito*: *vivo nel Regno Unito*. Y si después del país viene algo más, el artículo "
+    "vuelve: *nell'Italia del sud*."),
   "more": [("Delante de vocal, *di* puede perder la *i*: *d'*. Lo vas a ver en frases hechas como *un"
     " bicchiere d'acqua*, un vaso de agua, o *d'inverno*, en invierno.")]},
 
@@ -863,7 +866,7 @@ LESSONS = {
    "*libro nuovo*. Esta semana ves dos cosas distintas: algunos se acortan delante de la "
    "palabra, y otros cambian de significado según el lugar."),
 "blocks": [
- {"h": "Dos clases y nada más",
+ {"h": "Las dos clases principales",
   "q": [{"prompt": "«Las casas son grandes.»",
     "stem": "Le case sono ___.",
     "answer": "grandi",
@@ -875,8 +878,8 @@ LESSONS = {
     "options": ["nuove", "nuovi", "nuova"],
     "why": ("*Nuovo* es de los que terminan en *-o*, y para varias femeninas hace *-e*: *nuove*. "
      "*Nuovi* es para masculinos.")}],
-  "r": ("Hay dos tipos de adjetivos. Los que terminan en *-o* cambian como en castellano, según "
-   "sea masculino, femenino, uno o varios: *nuovo, nuova, nuovi, nuove*."),
+  "r": ("Casi todos los adjetivos son de dos tipos. Los que terminan en *-o* cambian como en "
+    "castellano, según sea masculino, femenino, uno o varios: *nuovo, nuova, nuovi, nuove*."),
   "p": [("Los que terminan en *-e* tienen solo dos formas, una para uno y otra para varios: "
     "*grande* y *grandi*. No importa si es masculino o femenino: *il treno è grande*, *la "
     "casa è grande*."),
@@ -960,7 +963,7 @@ LESSONS = {
    ["*Questi* ragazzi sono di Roma.", "Estos chicos son de Roma."],
    ["*Queste* scarpe sono nuove.", "Estos zapatos son nuevos."],
    ["*quest'*anno", "este año"]],
-  "warn": "No hay una palabra aparte para «esto». También es *questo*: *cos'è questo?*, ¿qué es esto?"},
+  "warn": "Para «esto» no necesitás una palabra aparte. También sirve *questo*: *cos'è questo?*, ¿qué es esto?"},
 
  {"h": "buono, grande, santo se acortan",
   "q": [{"prompt": "¿Cuál está bien? «un buen estudiante»",
@@ -1029,8 +1032,8 @@ LESSONS = {
    ["Ho *molte* amiche a Roma.", "Tengo muchas amigas en Roma."],
    ["Ho *molta* fame e *molto* sonno.", "Tengo mucha hambre y mucho sueño."],
    ["*Ho* trent'anni.", "Tengo treinta años."]],
-  "warn": ("La edad y lo que sentís van con *avere*, tener: *ho trent'anni*, *ho freddo*. *Sono "
-   "freddo* quiere decir que sos una persona fría.")},
+  "warn": ("La edad, el frío, el calor, el hambre, la sed y el sueño van con *avere*, tener: *ho "
+    "trent'anni*, *ho freddo*. *Sono freddo* quiere decir que sos una persona fría.")},
 
 
  {"h": "Nacionalidades y profesiones",
@@ -1043,8 +1046,8 @@ LESSONS = {
    {"prompt": "«Lucía es maestra.»",
     "stem": "Lucia ___.",
     "answer": "è insegnante",
-    "options": ["è insegnante", "è un'insegnante", "ha insegnante"],
-    "why": "El oficio va solo, con *è*. Con *un'* sonaría a que falta algo más: *è un'insegnante brava*."}],
+    "options": ["è insegnante", "sta insegnante", "ha insegnante"],
+    "why": "El oficio va solo, con *è*. *Sta* es «está», y acá va «es». También vas a oír *è un'insegnante*."}],
   "r": ("Para decir de dónde sos o qué hacés, va *essere* sin artículo, como en castellano: *sono"
    " argentina*, *Luca è dentista*. Las nacionalidades se escriben con minúscula."),
   "p": [("Las que terminan en *-ese* son iguales para un varón y una mujer: *Marco è francese*, "
@@ -1298,8 +1301,9 @@ LESSONS = {
    ["*Dormo* poco.", "Duermo poco."],
    ["*Penso* di sì.", "Pienso que sí."],
    ["Quanto *costa*?", "¿Cuánto cuesta?"]],
-  "warn": ("Unos pocos verbos sí la cambian, pero en otras personas: *puoi*, *può*, *vuoi*, *vuole*,"
-   " *vieni*, *viene*. Con *io* quedan enteros: *posso*, *voglio*, *vengo*.")},
+  "warn": ("Unos pocos verbos sí la cambian: *puoi*, *può*, *vuoi*, *vuole*, *vieni*, *viene*. En "
+    "*posso*, *voglio* y *vengo* queda entera. Hay muy pocos que la cambian también con "
+    "*io*, como *muoio* (me muero).")},
 
  {"h": "Sono stanco, sto bene: ser o estar",
   "q": [{"prompt": "Completá: «Estoy cansado.»",
@@ -1452,17 +1456,18 @@ LESSONS = {
   "q": [{"prompt": "Completá: «Hoy es 5 de mayo.»",
     "stem": "Oggi è ___.",
     "answer": "il 5 maggio",
-    "options": ["il 5 maggio", "il 5 di maggio", "5 di maggio"],
-    "why": "La fecha lleva *il* y no lleva *di*."},
+    "options": ["il 5 maggio", "il 5 del maggio", "5 di maggio"],
+    "why": "La fecha lleva *il* y no necesita *di* ni *del*."},
    {"prompt": "Completá: «En 2003.»",
     "stem": "___ 2003.",
     "answer": "Nel",
     "options": ["Nel", "In", "Nello"],
     "why": "El año lleva artículo: *in* + *il* = *nel 2003*."}],
   "r": "«El 5 de mayo» es *il 5 maggio*: el artículo, el número y el mes, sin «de».",
-  "p": [("El artículo se pone siempre, también donde nosotros no lo decimos: «hoy es 5 de mayo» es"
-    " *oggi è il 5 maggio*. El primer día del mes es *il primo*: *il primo gennaio*."),
-   "El año lleva artículo: «en 2003» es *nel 2003*."],
+  "p": [("El artículo se pone también donde nosotros no lo decimos: «hoy es 5 de mayo» es *oggi è "
+     "il 5 maggio*. Si delante va el día de la semana, podés decir *lunedì 5 maggio*, sin "
+     "artículo. El primer día del mes es *il primo*: *il primo gennaio*. "),
+    " El año lleva artículo: «en 2003» es *nel 2003*."],
   "table": {"head": ["Días (lunes → domingo)", "Meses (enero → diciembre)"],
    "rows": [["lunedì, martedì, mercoledì", "gennaio, febbraio, marzo, aprile"],
     ["giovedì, venerdì", "maggio, giugno, luglio, agosto"],
@@ -1727,7 +1732,8 @@ LESSONS = {
    ["Vado *in* Francia in macchina.", "Voy a Francia en auto."],
    ["Sono *in* ufficio fino alle sei.", "Estoy en la oficina hasta las seis."],
    ["Stasera vado *al* cinema.", "Esta noche voy al cine."]],
-  "warn": "Las islas que son un país van con *a*, como las ciudades: *a Cuba*, *a Malta*.",
+  "warn": ("Algunas islas van con *a*, como las ciudades, también cuando son un país: *a Cuba*, *a "
+    "Malta*. Otras van con *in*: *in Irlanda*, *in Islanda*."),
   "more": [("Más con *in*: *in biblioteca, in piscina, in trattoria, in campagna, in periferia*, y el"
     " transporte: *in treno, in aereo, in macchina* (pero *con la macchina*, con artículo). "
     "Más con *a*: *allo zoo, al supermercato, alla fermata, all'angolo, a destra, all'ultimo "
@@ -1840,7 +1846,7 @@ LESSONS = {
   "q": [{"prompt": "Completá: «Trabajo en el banco de via Roma.»",
     "stem": "Lavoro ___ banca di via Roma.",
     "answer": "nella",
-    "options": ["nella", "in", "alla"],
+    "options": ["nella", "in", "sulla"],
     "why": "Es un banco en concreto: vuelve el artículo, *in* + *la* = *nella*. A secas, *in banca*."},
    {"prompt": "Completá: «El tren sale de la estación.»",
     "stem": "Il treno parte ___ stazione.",
@@ -2010,9 +2016,9 @@ LESSONS = {
    ["Rispondo *ai* miei amici. → *Gli* rispondo.", "Les contesto a mis amigos. → Les contesto."]],
   "warn": ("No te guíes por nuestra «a». Decimos «veo **a** Ana» y «le escribo **a** Ana», las dos "
    "con «a». En italiano, *vedo Anna* no la lleva y *scrivo ad Anna* sí."),
-  "tip": ("Casi todos los verbos van como en castellano. Cuatro no: *ringraziare* y *pagare* a "
-   "alguien van sin *a* (*la ringrazio*, le agradezco); *telefonare* y *voler bene* van con "
-   "*a* (*le voglio bene*, la quiero)."),
+  "tip": ("Casi todos los verbos van como en castellano. Cuatro muy usados no: *ringraziare* y "
+    "*pagare* a alguien van sin *a* (*la ringrazio*, le agradezco). *Telefonare* y *voler "
+    "bene* van con *a* (*le voglio bene*, la quiero)."),
   "more": [("Para «les» también vas a ver *loro*, detrás del verbo: *rispondo loro*. Es de textos "
     "formales. Al hablar se usa *gli* para todos."),
    ("*Lo* también reemplaza una idea entera: *lo so*, lo sé. Y con el verbo *avere* aparece "
@@ -2153,9 +2159,9 @@ LESSONS = {
   "ex": [["*Ho letto* il libro.", "Leí el libro."],
    ["*Sono andato* a Roma.", "Fui a Roma."],
    ["Ti *è piaciuto* il film?", "¿Te gustó la película?"]],
-  "warn": ("Tres verbos de moverse van con *avere*, porque cuentan la actividad y no el lugar de "
-   "llegada: *ho camminato*, *ho viaggiato*, *ho nuotato*. Y *essere* va consigo mismo: "
-   "*sono stato*, estuve."),
+  "warn": ("Algunos verbos de moverse van con *avere*, porque cuentan la actividad y no el lugar de "
+    "llegada: *ho camminato*, *ho viaggiato*, *ho nuotato*. Y *essere* va consigo mismo: "
+    "*sono stato*, estuve."),
   "more": ["El clima admite los dos: *è piovuto* o *ha piovuto* (llovió), *è nevicato* o *ha nevicato*."]},
 
  {"h": "Marco è andato, Anna è andata",
@@ -2231,10 +2237,9 @@ LESSONS = {
     "why": "*Aprire* hace *aperto*, irregular como «abierto». *Offerto* es ofrecido y *coperto*, cubierto."}],
   "r": ("Muchos verbos de todos los días no siguen la regla: *fare* da *fatto* (hecho), *dire* da"
    " *detto* (dicho), *vedere* da *visto* (visto)."),
-  "p": [("Casi todos son irregulares también en castellano, y eso ayuda: «abierto» es *aperto*, "
-    "«escrito» es *scritto*, «puesto» es *messo*."),
-   ("Aprendelos con *ho* o *sono* adelante, como una sola pieza: *ho preso*, *ho letto*, "
-    "*sono rimasto*.")],
+  "p": [("Varios son irregulares también en castellano, y eso ayuda: «abierto» es *aperto*, "
+     "«escrito» es *scritto*, «puesto» es *messo*. "),
+    " Aprendelos con *ho* o *sono* adelante, como una sola pieza: *ho preso*, *ho letto*, *sono rimasto*."],
   "table": {"head": ["Verbo", "Participio", "Verbo", "Participio"],
    "rows": [["essere (ser, estar)", "stato", "fare (hacer)", "fatto"],
     ["prendere (tomar)", "preso", "dire (decir)", "detto"],
@@ -2438,10 +2443,9 @@ LESSONS = {
     "why": "*Venga* sale de *vengo*. *Vieni* es para *tu*, y *viene* solo cuenta que ella viene."}],
   "r": ("Con *Lei*, las vocales se cruzan. Los verbos en *-are* terminan en *-i*: *parli!*, "
    "¡hable! Los demás terminan en *-a*: *prenda!*, ¡tome!; *senta!*, ¡oiga!"),
-  "p": [("En castellano pasa lo mismo: «hablar» hace «hable», y «tomar» y «comer» se cruzan, "
-    "«tome», «coma»."),
-   ("Los irregulares salen de la forma de *io*: *vengo* da *venga!*, *dico* da *dica!*, "
-    "*faccio* da *faccia!*")],
+  "p": ["En castellano pasa lo mismo: «hablar» hace «hable», y «tomar» y «comer» se cruzan, «tome», «coma». ",
+    (" Muchos irregulares salen de la forma de *io*: *vengo* da *venga!*, *dico* da *dica!*, "
+     "*faccio* da *faccia!* Otros no, como *dia!* (dé) y *stia!* (esté).")],
   "table": {"head": ["Verbo", "io (presente)", "Lei (usted)", "Ejemplo"],
    "rows": [["parlare (hablar)", "parlo", "parli", "Parli piano! (¡Hable despacio!)"],
     ["prendere (tomar)", "prendo", "prenda", "Prenda pure! (¡Tome nomás!)"],
@@ -2474,7 +2478,7 @@ LESSONS = {
     "answer": "Dagli",
     "options": ["Dagli", "Dalle", "Dallo"],
     "why": "*Gli* es el único que no duplica: *da'* + *gli* = *dagli*. *Dalle* sería a ella."}],
-  "r": ("Cinco verbos se acortan al dar una orden: *di'* (decí), *da'* (da), *fa'* (hacé), *va'* "
+  "r": ("Cinco verbos se acortan al dar una orden: *di'* (decí), *da'* (dá), *fa'* (hacé), *va'* "
    "(andá) y *sta'* (quedate). Al pegarles algo, la consonante se dobla: *di'* y *mi* dan "
    "*dimmi*, decime."),
   "p": [("Son de las palabras que más se oyen: *dimmi*, *dammi*, dame, *fammi vedere*, dejame ver."
@@ -2622,7 +2626,7 @@ LESSONS = {
     "options": ["fai", "fa", "fate"],
     "why": "*Tu* termina siempre en *-i*. *Fa* es de él, de ella o de usted."}],
   "r": ("Son los que más aparecen. Acordate de que la vocal no se parte como en castellano: "
-   "*posso*, *dormo*. Y de que con *loro* la fuerza va al principio: *VEN-go-no*."),
+    "*posso*, *dormo*. Y de que con *loro* la fuerza no se corre al final: *VEN-go-no*."),
   "table": {"head": ["", "essere", "avere", "andare", "fare", "venire"],
    "rows": [["io", "sono", "ho", "vado", "faccio", "vengo"],
     ["tu", "sei", "hai", "vai", "fai", "vieni"],
@@ -2719,7 +2723,7 @@ LESSONS = {
   "ex": [["*posso*, *dormo*, penso", "1. Sin el diptongo del castellano."],
    ["*PAR*lano, *A*bitano", "2. loro: acento en la raíz."],
    ["*il mio* libro", "3. Artículo con el posesivo."],
-   ["*Vedo Marco*.", "4. Sin «a» ante el objeto directo."],
+   ["*Vedo Marco*.", "4. Sin «a» delante de la persona que ves."],
    ["Studio *da* due anni.", "5. Presente + da para lo que sigue."]]},
 
  {"h": "A Roma, in Italia, da Marco: repaso",

@@ -22,7 +22,7 @@ EXTRA_BLOCKS = {
   "ex": [["Quanto hai *speso*?", "¿Cuánto gastaste?"],
    ["Il frigorifero vecchio *consuma* troppa corrente.", "La heladera vieja gasta demasiada luz."],
    ["Abbiamo *sprecato* un'ora.", "Perdimos una hora al divino botón."]],
-  "warn": "«Gastar **en** zapatos» es *spendere **per** le scarpe*."},
+  "warn": "«Gastar **en** zapatos» es *spendere **in** scarpe* o *spendere **per** le scarpe*."},
     ],
     32: [
         {"h": "Chiedere di, chiedere se, ordinare",

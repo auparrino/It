@@ -500,25 +500,3 @@ ch(48, "pr", PR, "«Un bono por única vez.»", ["un bonus una tantum", "un bonu
 ch(49, "pr", PR, "Il reddito ___ è salito del due per cento.", ["pro capite", "una tantum", "ad hoc"], "pro capite",
    "*pro capite* = per cápita, por persona. " + PRN)
 
-IT = "italiano regionale"
-STD = "Lo oís en el sur o en la charla. ¿Cómo se dice en italiano estándar?"
-ITN = ("En el sur, *tenere* y *stare* invaden *avere* y *essere* (*tengo fame*, *sto stanco*), "
-       "como en castellano. Reconocelo al oír; vos usá el estándar.")
-ch(27, "it", IT, "«Sto stanco.»", ["Sono stanco.", "Ho stanco.", "Sto stanco."], "Sono stanco.", ITN, prompt=STD)
-ch(27, "it", IT, "«Tengo fame.»", ["Ho fame.", "Sono fame.", "Tengo fame."], "Ho fame.", ITN, prompt=STD)
-ch(38, "it", IT, "«Noi si va al mare domani.»", ["Noi andiamo al mare domani.", "Noi si andiamo al mare domani.",
-                                                  "Noi va al mare domani."],
-   "Noi andiamo al mare domani.",
-   "*Noi si va* es toscano: *si* + 3.ª persona por *noi*. En el estándar, *andiamo*.",
-   prompt="Lo oís en Florencia. ¿Cómo se dice en italiano estándar?")
-ch(38, "it", IT, "«Stamattina andai al mercato.»",
-   ["Stamattina sono andato al mercato.", "Stamattina andavo al mercato.", "Stamattina vado al mercato."],
-   "Stamattina sono andato al mercato.",
-   "En el sur el *passato remoto* se usa también para hoy; en el estándar, un hecho de esta mañana va en *passato prossimo*.",
-   prompt=STD)
-ch(48, "it", IT, "«Ci ho fame, mangiamo?»", ["Ho fame, mangiamo?", "Ne ho fame, mangiamo?", "Ci ho fame, mangiamo?"],
-   "Ho fame, mangiamo?",
-   "*Ci ho* es el *ci* de apoyo del habla: en un texto, *ho fame*. " + ITN, prompt=STD)
-ch(51, "it", IT, "«Sto preoccupato per l'esame.»",
-   ["Sono preoccupato per l'esame.", "Ho preoccupato per l'esame.", "Sto preoccupato per l'esame."],
-   "Sono preoccupato per l'esame.", "Un estado de ánimo va con *essere*. " + ITN, prompt=STD)

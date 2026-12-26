@@ -179,9 +179,8 @@ LESSONS = {
  {"h": "Parlavo, vendevo, dormivo",
   "r": ("Sacale *-re* al verbo y poné *-vo, -vi, -va, -vamo, -vate, -vano*: *parlare* da "
    "*parlavo*, hablaba; *dormire* da *dormivo*, dormía."),
-  "p": [("Es el tiempo más regular del italiano. Sirve para todo lo que en castellano termina en "
-    "«-aba» o «-ía», y se llama *imperfetto*."),
-   "Solo *essere* es distinto: *ero, eri, era, eravamo, eravate, erano*."],
+  "p": ["Es el tiempo más regular del italiano. Es el de «hablaba», «comía» y «vivía», y se llama *imperfetto*. ",
+    " Solo *essere* es distinto: *ero, eri, era, eravamo, eravate, erano*."],
   "table": {"head": ["", "parlare", "vendere", "dormire", "essere"],
    "rows": [["io", "parlavo", "vendevo", "dormivo", "ero"],
     ["tu", "parlavi", "vendevi", "dormivi", "eri"],
@@ -326,8 +325,9 @@ LESSONS = {
     "why": "*Accorgersi* va con *essere*: *si è accorto*. *Si accorge* es ahora."}],
   "r": ("«Nos conocimos», «se saludaron»: también llevan la palabrita, y por eso también van con "
    "*essere*: *ci siamo conosciuti a Milano*."),
-  "p": [("Lo mismo los que en italiano la llevan siempre, como *dimenticarsi* (olvidarse) y "
-    "*accorgersi* (darse cuenta): *mi sono dimenticato le chiavi*.")],
+  "p": [("Lo mismo los que en italiano la llevan siempre, como *accorgersi* (darse cuenta) y "
+     "*pentirsi* (arrepentirse). «Olvidar» se dice de las dos maneras: *ho dimenticato le "
+     "chiavi* o *mi sono dimenticato le chiavi*.")],
   "ex": [["*Ci siamo conosciuti* a Milano.", "Nos conocimos en Milán."],
    ["*Si sono salutati* alla stazione.", "Se despidieron en la estación."],
    ["*Mi sono dimenticata* le chiavi.", "Me olvidé las llaves."],
@@ -502,8 +502,9 @@ LESSONS = {
     "answer": "ogni giorno",
     "options": ["ogni giorno", "ogni giorni", "qualche giorno"],
     "why": "*Ogni* va con singular y no cambia. *Qualche giorno* es «algunos días»."}],
-  "r": ("Dos palabras van siempre con singular, aunque hables de varios: *qualche libro*, algunos"
-   " libros; *ogni giorno*, todos los días."),
+  "r": ("Dos palabras van con singular, aunque hables de varios: *qualche libro*, algunos "
+    "libros; *ogni giorno*, todos los días. Solo con un número *ogni* lleva plural: *ogni "
+    "due giorni*, cada dos días."),
   "p": [("*Nessuno* (nadie) y *niente* (nada) se usan como en castellano, con *non* adelante: *non"
     " c'è nessuno*, no hay nadie; *non ho visto niente*, no vi nada."),
    ("Las demás son fáciles: *qualcuno* (alguien), *qualcosa* (algo), *tutti i giorni* (todos "
@@ -595,7 +596,7 @@ LESSONS = {
   "r": ("«Que» es *che*: *il libro che leggo*, el libro que leo. Si adelante hay una palabra como"
    " *con*, *di* o *in*, va *cui*: *la ragazza **con cui** esco*, la chica con la que salgo."),
   "p": [("*Cui* no cambia nunca y va sin artículo. Nuestro «con la que», «con los que», «con el "
-    "que» es siempre *con cui*.")],
+     "que» se puede decir siempre *con cui*.")],
   "table": {"head": ["Castellano", "Italiano"],
    "rows": [["el libro que leo", "il libro che leggo"],
     ["la ciudad en la que vivo", "la città in cui vivo"],
@@ -607,8 +608,8 @@ LESSONS = {
    ["La città *in cui* vivo è piccola.", "La ciudad en la que vivo es chica."],
    ["La ragazza *con cui* esco è di Verona.", "La chica con la que salgo es de Verona."],
    ["Il film *di cui* ti ho parlato è stupendo.", "La película de la que te hablé es buenísima."]],
-  "warn": ("«Con la que», «en el que», «del que»: el castellano pone artículo; el italiano no. Nunca"
-   " «con che» ni «con la che»: *con cui*."),
+  "warn": ("«Con la que», «en el que», «del que»: el castellano pone artículo, y con *cui* no va. "
+    "Nunca «con che» ni «con la che»: *con cui*."),
   "tip": ("Nuestra «a» de persona no cuenta. «El hombre **al que** vi» es *l'uomo **che** ho "
    "visto*, porque en italiano *vedere* va sin *a*."),
   "more": ["*il cui* (cuyo), *il quale* y *chi* llegan en la semana 34."]},
@@ -824,8 +825,8 @@ LESSONS = {
  {"h": "Quando avrò finito: ya terminado",
   "r": ("Para algo que ya va a estar hecho en ese momento, *avrò* o *sarò* y el verbo: *tra "
    "un'ora avremo finito*, en una hora ya vamos a haber terminado."),
-  "p": [("Después de *quando* dice qué va primero: *quando avrò finito, ti chiamerò*, cuando "
-    "termine, te llamo. Primero termino, después llamo.")],
+  "p": [("Con *quando*, este tiempo marca qué pasa primero: *quando avrò finito, ti chiamerò*, "
+     "cuando termine, te llamo. Primero termino, después llamo.")],
   "ex": [["Quando *avrò finito*, ti chiamerò.", "Cuando termine, te llamo."],
    ["Tra un'ora *avremo finito*.", "En una hora ya vamos a haber terminado."],
    ["*Saranno* già *partiti*.", "Ya se habrán ido."],
@@ -863,7 +864,9 @@ LESSONS = {
     "why": "Tras *appena*, lo que falta que pase va en futuro, donde decimos «pueda»."}],
   "r": ("Después de *quando* y de *appena* (apenas), si hablás de lo que viene, va futuro: "
    "*quando **arriverai**, ti darò le chiavi*, cuando llegues, te doy las llaves."),
-  "p": ["Nosotros ahí decimos «llegues». El italiano es más directo: si va a pasar, futuro."],
+  "p": [("Nosotros ahí decimos «llegues». El italiano es más directo: si va a pasar, futuro. Al "
+     "hablar también vas a oír el presente: *quando arrivi, chiamami*, cuando llegues, "
+     "llamame.")],
   "ex": [["Quando *arriverai*, ti darò le chiavi.", "Cuando llegues, te doy las llaves."],
    ["Appena *potrò*, ti chiamerò.", "Apenas pueda, te llamo."],
    ["Ti scriverò quando *sarò* a Roma.", "Te escribo cuando esté en Roma."]],
@@ -988,7 +991,7 @@ LESSONS = {
     "stem": "Signor Conti, ___ aiuto io.",
     "answer": "La",
     "options": ["La", "Le", "Ti"],
-    "why": "*Aiutare* lleva objeto directo: *La*, también para un señor. *Le* es «a usted»."}],
+    "why": "*Aiutare* va sin *a*, así que es *La*, también para un señor. *Le* va con los verbos que llevan *a*."}],
   "r": ("*Lei* lleva el verbo de «él» o «ella», pero lo demás sigue a la persona de verdad. A un "
    "señor, *Lei è stanc**o**?*; a una señora, *Lei è stanc**a**?*"),
   "p": [("En cambio, «lo» y «la» de usted son siempre *La*, también para un hombre: *dottore, La "
@@ -1034,8 +1037,9 @@ LESSONS = {
     "answer": "Se potessi, ti aiuterei.",
     "options": ["Se potessi, ti aiuterei.", "Se potrei, ti aiuterei.", "Se potrei, ti aiutavo."],
     "why": "Detrás de *se* va *potessi*, y el condizionale queda para lo que harías."}],
-  "r": ("Detrás de «si» nunca van estas formas. Es *se avessi tempo, verrei*, si tuviera tiempo, "
-   "vendría, y no *se avrei*. En castellano tampoco se dice «si tendría»."),
+  "r": ("Detrás del «si» que pone una condición nunca van estas formas. Es *se avessi tempo, "
+    "verrei*, si tuviera tiempo, vendría, y no *se avrei*. En castellano tampoco se dice «si "
+    "tendría»."),
   "p": [("*Avessi* y *potessi* son otro tiempo, que ves en la semana 33. Por ahora aprendé las dos"
     " frases enteras.")],
   "ex": [["Se *avessi* tempo, *verrei*.", "Si tuviera tiempo, vendría."],
@@ -1161,8 +1165,8 @@ LESSONS = {
    ["Non *ci* capisco niente.", "No entiendo nada de esto."]],
   "warn": "Es para cosas. Con una persona se usa su palabra: *penso a Marco*, *penso a lui*.",
   "more": [("Más verbos y adjetivos con *a* que lo usan: *riuscire a → ci riesco* (lo logro), *essere"
-    " abituato a → ci sono abituato* (estoy acostumbrado), *passare da → ci passo dopo* (paso"
-    " después).")]},
+    " abituato a → ci sono abituato* (estoy acostumbrado). También *passare da*: *ci passo dopo*"
+    " (paso después).")]},
 
  {"h": "Ci vuole, ci metto, me ne vado",
   "r": ("En algunas frases *ci* y *ne* ya no quieren decir nada por su cuenta. *Ci vuole un'ora* "
@@ -1236,7 +1240,7 @@ LESSONS = {
     "cambiar. *Ne voglio parlare* y *voglio parlarne* son lo mismo.")],
   "table": {"head": ["Preposición", "Clítico", "Ejemplo"],
    "rows": [["di + cosa / cantidad", "ne", "ne parlo, ne ho due"],
-    ["da + lugar (más acotado)", "ne", "uscirne, andarsene"],
+    ["da + lugar (salir o irse de ahí)", "ne", "uscirne, andarsene"],
     ["a / in + lugar", "ci", "ci vado, ci abito"],
     ["a / su + cosa", "ci", "ci penso, ci conto"],
     ["con + cosa", "ci", "ci scrivo"]]},
@@ -1263,7 +1267,8 @@ LESSONS = {
   "r": ("Podés empezar por la cosa de la que hablás, igual que en castellano, y después "
    "retomarla: *il caffè **lo** prendo amaro*, el café lo tomo amargo; *a Roma **ci** vado "
    "domani*."),
-  "p": ["La palabra que la retoma no se puede sacar."],
+  "p": [("Cuando la palabra que retoma es *lo*, *la*, *li*, *le* o *ne*, como arriba, no se puede "
+     "sacar. Con un lugar es optativa: también se dice *a Roma vado domani*.")],
   "ex": [["*Il caffè lo* prendo amaro.", "El café lo tomo amargo."],
    ["*Di pane ne* compro due chili.", "De pan, compro dos kilos."],
    ["*A Roma ci* vado domani.", "A Roma voy mañana."],
@@ -1440,8 +1445,8 @@ LESSONS = {
    ["Sono *stanca di* aspettare.", "Estoy cansada de esperar."],
    ["Siamo *pronti a* partire.", "Estamos listos para salir."],
    ["Sono *interessato a* questo corso.", "Me interesa este curso."]],
-  "warn": ("Dos se apartan del castellano: «listo **para**» es *pronto **a***, e «interesado "
-   "**en**», *interessato **a***.")},
+  "warn": ("«Listo para» se dice casi siempre *pronto **a*** delante de un verbo, aunque también "
+    "vas a oír *pronto per*. «Interesado **en**» es *interessato **a***.")},
 ]},
 
 23: {
@@ -1458,14 +1463,13 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Più alto di Luca, più bello che comodo",
-  "r": ("Si comparás dos personas o dos cosas, «que» es *di*: *Marco è più alto **di** Luca*. Si "
-   "comparás dos cualidades, dos acciones o dos cantidades de lo mismo, es *che*: *è più "
-   "bello **che** comodo*, es más lindo que cómodo."),
-  "p": [("Una prueba rápida: si después de «que» viene un nombre o un pronombre que podría ser el "
-    "dueño de la frase, *di*. *Marco è alto, Luca è alto*: *di*. En «más lindo que cómodo», "
-    "cómodo no es nadie: *che*."),
-   ("Con un número también va *di*: *più di venti*. Se pega al artículo: *più bella **della**"
-    " sorella*.")],
+  "r": ("Si medís cuánto tienen de algo dos personas o dos cosas, «que» es *di*: *Marco è più "
+    "alto **di** Luca*. Si comparás dos cualidades, dos acciones o dos cosas que van con el "
+    "mismo verbo, es *che*: *è più bello **che** comodo*, es más lindo que cómodo."),
+  "p": [("Una prueba rápida: ¿se mide cuánto tiene cada uno? «Marco es alto, Luca es alto»: *di*. "
+     "En «más lindo que cómodo» se comparan dos cualidades: *che*. En «tomo más café que té» "
+     "el café y el té son las dos cosas que tomo: *che*. "),
+    " Con un número también va *di*: *più di venti*. Se pega al artículo: *più bella **della** sorella*."],
   "table": {"head": ["Se usa", "Cuándo", "Ejemplo"],
    "rows": [["di", "ante sustantivo o pronombre", "Marco è più alto di Luca."],
     ["di", "ante número", "Ho più di venti libri."],
@@ -1528,8 +1532,8 @@ LESSONS = {
     ["cattivo (malo: peor)", "peggiore", "il peggiore", "pessimo"],
     ["grande (grande: mayor)", "maggiore", "il maggiore", "massimo"],
     ["piccolo (chico: menor)", "minore", "il minore", "minimo"],
-    ["bene, adv. (bien: mejor)", "meglio", "—", "benissimo"],
-    ["male, adv. (mal: peor)", "peggio", "—", "malissimo"]]},
+    ["bene (bien: mejor)", "meglio", "—", "benissimo"],
+    ["male (mal: peor)", "peggio", "—", "malissimo"]]},
   "ex": [["È il mio *migliore* amico.", "Es mi mejor amigo."],
    ["Canta *meglio* di me.", "Canta mejor que yo."],
    ["Oggi sto *peggio*.", "Hoy estoy peor."]],
@@ -1581,10 +1585,11 @@ LESSONS = {
 "blocks": [
  {"h": "Vengo, venga: cómo se arma",
   "r": ("Tomá la forma de *io*, sacale la *-o* y poné la vocal cruzada. Los verbos en *-are* "
-   "terminan en *-i*: *parlo*, *che parli*. Todos los demás, en *-a*: *prendo*, *che "
-   "prenda*; *vengo*, *che venga*."),
-  "p": [("Como sale de *io*, los irregulares se arman solos: *faccio*, *faccia*; *dico*, *dica*. "
-    "Es lo mismo que «digo», «diga».")],
+    "terminan en *-i*: *parlo*, *che parli*. Los demás, en *-a*: *prendo*, *che prenda*; "
+    "*vengo*, *che venga*. Ojo con *andare* y *fare*, que van en *-a*: *che vada*, *che "
+    "faccia*."),
+  "p": [("Como sale de *io*, casi todos los irregulares se arman solos: *faccio*, *faccia*; "
+     "*dico*, *dica*. Es lo mismo que «digo», «diga».")],
   "table": {"head": ["", "-are (parlare)", "-ere (prendere)", "-ire (dormire)", "-isc (finire)"],
    "rows": [["io", "parli", "prenda", "dorma", "finisca"],
     ["tu", "parli", "prenda", "dorma", "finisca"],
@@ -1624,8 +1629,9 @@ LESSONS = {
    "falta el cambio.")},
 
  {"h": "Sia, abbia, vada: los irregulares",
-  "r": ("Cinco no salen de *io* y hay que aprenderlos: *sia* (sea), *abbia* (tenga), *sappia* "
-   "(sepa), *dia* (dé), *stia* (esté). Los demás sí: *vado*, *vada*; *posso*, *possa*."),
+  "r": ("Estos no salen de *io* y hay que aprenderlos: *sia* (sea), *abbia* (tenga), *sappia* "
+    "(sepa), *dia* (dé), *stia* (esté) y *debba* (deba). La mayoría de los otros sí: *vado*, "
+    "*vada*; *posso*, *possa*."),
   "p": [("Con *noi* no hay nada nuevo, es igual que siempre: *che andiamo*. Con *voi* cambia el "
     "final, *-iate*: *che andiate*.")],
   "table": {"head": ["Verbo", "io/tu/lui", "noi", "voi", "loro"],
@@ -1672,7 +1678,7 @@ LESSONS = {
    ["Voglio che *mangi* qualcosa.", "Quiero que coma algo."]]},
 
  {"h": "Spero che, voglio che, credo che",
-  "r": ("Para practicar, por ahora alcanza con cuatro comienzos que siempre lo piden: *spero che*"
+  "r": ("Para practicar, por ahora alcanza con cuatro comienzos que piden esta forma del verbo: *spero che*"
    " (espero que), *voglio che* (quiero que), *credo che* (creo que) y *è meglio che* (es "
    "mejor que)."),
   "table": {"head": ["Señal", "Ejemplo"],
@@ -1926,14 +1932,15 @@ LESSONS = {
 
  {"h": "Ho o sono: repaso",
   "r": ("Va *sono* si la persona terminó en otro lugar o en otro estado, *sono uscito*, *sono "
-   "diventato papà*; si el verbo lleva *mi*, *ti*, *si*; y con *piacere* y su familia. Para "
-   "todo lo demás, *ho*."),
+    "diventato papà*. También con lo que es estar o quedarse, *sono stato*, *sono rimasto*, "
+    "y con lo que pasa, *è successo*. Va *sono* si el verbo lleva *mi*, *ti*, *si*, y con "
+    "*piacere* y su familia. Para casi todo lo demás, *ho*."),
   "p": ["*Camminare*, *viaggiare* y *nuotare* son de moverse, pero cuentan la actividad y van con *ho*."],
   "ex": [["Anna *è uscita* presto.", "Ana salió temprano."],
    ["*Sono diventato* papà.", "Me convertí en papá."],
    ["*Ho camminato* tanto.", "Caminé mucho."],
    ["Mi *è piaciuta* la cena.", "Me gustó la cena."]],
-  "warn": "Con *ho*, el final cambia solo si delante hay *lo, la, li, le* o *ne*: *le ho vist**e***.",
+  "warn": "Con *ho*, el final cambia si delante hay *lo, la, li, le* o *ne*: *le ho vist**e***.",
   "more": [("Con *essere*, el participio concuerda con el sujeto: *Anna è uscita*, *i ragazzi sono "
     "arrivati*. También van con *essere* los verbos con *mi, ti, si* (*mi sono accorto*) y los "
     "impersonales (*è successo*).")]},
@@ -1974,12 +1981,13 @@ LESSONS = {
   "ex": [["Penso che *sia* tardi.", "Creo que es tarde."],
    ["Voglio che tu *venga*.", "Quiero que vengas."],
    ["So che *è* tardi.", "Sé que es tarde. (dato: indicativo)"]],
-  "warn": ("*Credo che sia tardi*, nunca «credo che è tardi». Y con el mismo sujeto, *di* + "
-   "infinitivo: *credo di avere ragione*.")},
+  "warn": ("*Credo che sia tardi*. Al escribir, no «credo che è tardi». Y con el mismo sujeto, *di* "
+    "+ infinitivo: *credo di avere ragione*.")},
 
  {"h": "Tres errores con los verbos",
   "r": ("Tres cosas para revisar. Es *mi **sono** lavato*, nunca con *ho*. *Parleremo* es "
-   "«hablaremos» y *parleremmo*, «hablaríamos». Y si hablás de algo que todavía no pasó, después de *quando* va futuro: *quando arriverai*."),
+    "«hablaremos» y *parleremmo*, «hablaríamos». Y donde decimos «cuando llegues», con algo "
+    "que todavía no pasó, va futuro: *quando arriverai*."),
   "ex": [["Stamattina *mi sono alzato* tardi.", "Hoy a la mañana me levanté tarde."],
    ["Domani *parleremo* con lui.", "Mañana vamos a hablar con él."],
    ["*Parleremmo* volentieri con lui.", "Hablaríamos con gusto con él."],

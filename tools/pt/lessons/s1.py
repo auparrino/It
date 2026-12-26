@@ -236,8 +236,9 @@ LESSONS = {
    ["Tenho *alergia* a camarão.", "a-ler-GI-a"],
    ["A *polícia* está aqui.", "po-LÍ-cia: la tilde marca dónde cae"],
    ["O *nível* é alto.", "NÍ-vel, no «ni-VEL»"]],
-  "warn": ("Las palabras que terminan en *-i* o en *-u* no llevan tilde, aunque la fuerza vaya al "
-   "final: *aqui*, *Peru*.")},
+  "warn": ("Cuando la fuerza va en una *-i* o una *-u* del final, casi nunca hace falta tilde: "
+    "*aqui*, *Peru*. Sí la lleva cuando esa *i* o esa *u* suena separada de la vocal de "
+    "antes: *açaí*, *baú*.")},
 ]},
 
 2: {
@@ -287,8 +288,8 @@ LESSONS = {
     "answer": "os pães",
     "options": ["os pães", "os pões", "os pais"],
     "why": "Pista: «panes» termina en *-anes*, y entonces va *-ães*: *pães*."}],
-  "r": ("Las palabras en *-ão* tienen tres plurales posibles, y el castellano te dice cuál. "
-   "«Estaciones» termina en «-ones»: *estação*, *estações*."),
+  "r": ("Las palabras en *-ão* tienen tres plurales posibles, y el castellano casi siempre te "
+    "dice cuál. «Estaciones» termina en «-ones»: *estação*, *estações*."),
   "p": ["«Panes» termina en «-anes»: *pão*, *pães*. «Manos» termina en «-anos»: *mão*, *mãos*.",
    "Si no hay una palabra castellana que te ayude, probá con *-ões*, que es la más común."],
   "table": {"head": ["Plural", "Ejemplos", "Pista del español"],
@@ -422,13 +423,13 @@ LESSONS = {
    ["*as* ruas da Lapa", "las calles de Lapa"]],
   "warn": ("No confundas esa *a* con nuestra «a» de «veo **a** Bia». En *conheço a Bia* es el "
    "artículo, «la Bia». Con un varón se ve claro: *conheço o João*."),
-  "more": [("Por eso *Conheço a Bia* no lleva «a» personal: esa *a* es el artículo de *Bia*. Con un "
-    "masculino se ve claro: *conheço o João*, nunca «conheço ao João». El portugués no marca "
-    "el objeto directo de persona con preposición."),
-   ("Casi todos los países llevan artículo: *o Brasil*, *a Argentina*, *os Estados Unidos* "
-    "(*do Brasil*, *na Argentina*). Sin artículo: *Portugal*, *Angola*, *Cuba*. También "
-    "algunos estados (*a Bahia*, *o Ceará*) y ciudades (*o Rio*, *o Porto*); la mayoría de "
-    "las ciudades, no: *São Paulo*, *Lisboa*.")]},
+  "more": [("Por eso *Conheço a Bia* no lleva la «a» que ponemos en «conozco a Bia»: esa *a* es "
+     "«la», el artículo de *Bia*. Con un varón se ve claro: *conheço o João*, nunca «conheço "
+     "ao João». "),
+    (" Casi todos los países llevan artículo: *o Brasil*, *a Argentina*, *os Estados Unidos* "
+     "(*do Brasil*, *na Argentina*). Sin artículo: *Portugal*, *Angola*, *Cuba*. También "
+     "algunos estados (*a Bahia*, *o Ceará*) y ciudades (*o Rio*, *o Porto*). La mayoría de "
+     "las ciudades no lo lleva: *São Paulo*, *Lisboa*.")]},
 
  {"h": "Um, uma: un, una",
   "r": ("«Un» es *um* y «una» es *uma*: *um hotel*, *uma praia*. «Unos» y «unas» son *uns* y "
@@ -710,8 +711,8 @@ LESSONS = {
   "warn": "Tres palabras engañan: *esquisito* es raro, *chato* es pesado o aburrido y *bravo* es enojado.",
   "tip": "*obrigado* es «agradecido»: concuerda con quien habla. Ella dice *obrigada*; él, *obrigado*.",
   "more": [("Para el pelo: *cabelo liso* (lacio), *cacheado* o *crespo* (rulos), *loiro* (rubio), "
-    "*ruivo* (pelirrojo), *careca* (pelado). *pelado* en portugués significa «desnudo»: no lo"
-    " uses para un calvo.")]},
+     "*ruivo* (pelirrojo), *careca* (pelado). En portugués, *pelado* se entiende sobre todo "
+     "como «desnudo», así que para un calvo usá *careca*.")]},
 
  {"h": "Sotaque da semana: Rio de Janeiro",
   "q": [{"prompt": "En Río, «Que maneiro!» quiere decir…", "answer": "¡Qué copado!", "options": ["¡Qué copado!", "¡Qué manera!", "¡Qué maniático!"], "why": "*Maneiro* es «copado» en la jerga de Río: no tiene que ver con «manera»."}],
@@ -792,9 +793,10 @@ LESSONS = {
    ["Nós *bebemos* mate na praia.", "Tomamos mate en la playa."],
    ["Eles *abrem* a loja cedo.", "Abren el negocio temprano."]],
   "warn": "Esa *-m* final no se pronuncia: la vocal sale por la nariz. *Falam* suena casi «fálaun».",
-  "more": [("Un regular que vas a oír a cada rato: *gostar de* = gustar, pero dado vuelta. El que "
-    "siente el gusto es el sujeto y lo que gusta va con *de*: *eu gosto de samba* (me gusta "
-    "el samba), *ela gosta do Rio* (de + o). Lo practicás en la semana 6 y a fondo en la 14.")]},
+  "more": [("Un verbo regular que vas a oír a cada rato es *gostar de*. Es como «gustar», pero dado "
+     "vuelta: la persona manda el verbo y lo que gusta va después de *de*. *Eu gosto de "
+     "samba* es «me gusta el samba» y *ela gosta do Rio* (de + o) es «le gusta Río». Lo "
+     "practicás en la semana 6 y a fondo en la 14.")]},
 
  {"h": "Você fala, vocês falam",
   "r": ("*Você* va con el verbo de «él» y *vocês*, con el de «ellos»: *você fala português?*, "
@@ -840,9 +842,9 @@ LESSONS = {
     "answer": "Eu conheço Ipanema.",
     "options": ["Eu conheço Ipanema.", "Eu conhece Ipanema.", "Eu conheça Ipanema."],
     "why": "En *eu*, la *c* pasa a *ç* para seguir sonando s: *conheço*; *conhece* es de *ele*."}],
-  "r": ("El sonido del verbo no cambia de una persona a otra, y para lograrlo a veces cambia una "
-   "letra. *Conhecer* da *conheço*, conozco, con *ç*. *Dirigir* (manejar) da *dirijo*, con "
-   "*j*."),
+  "r": ("La consonante del verbo suena igual en todas las personas, y para lograrlo a veces "
+    "cambia una letra. *Conhecer* da *conheço*, conozco, con *ç*. *Dirigir* (manejar) da "
+    "*dirijo*, con *j*."),
   "p": [("Pasa solo con *eu*, porque ahí el final es *-o*. Con las demás queda la letra del "
     "infinitivo: *conhece*, *dirige*.")],
   "table": {"head": ["Infinitivo", "eu", "ele", "Cambio"],
@@ -1170,20 +1172,21 @@ LESSONS = {
   "tip": ("Si dudás, contá con los dedos desde el domingo. El domingo es el uno y el lunes es el "
     "dos, *segunda*. El martes es el tres, *terça*. El jueves es el cinco, *quinta*."),
   "more": [("Los meses van con minúscula: *janeiro, fevereiro, março, abril, maio, junho, julho, "
-    "agosto, setembro, outubro, novembro, dezembro*. El día 1 se dice *primeiro* (*1º de "
-    "maio*); los demás, cardinales: *dois de maio*. En la charla se abrevia: *na segunda, na "
-    "terça, na sexta*."),
-   ("Cumplir años se dice *fazer anos*: *a Bia faz trinta anos na quarta* (Bia cumple treinta"
-    " el miércoles). El cumpleaños es *o aniversário*; para saludar, *parabéns!* o *feliz "
-    "aniversário!*")]},
+     "agosto, setembro, outubro, novembro, dezembro*. El día 1 se dice *primeiro* (*1º de "
+     "maio*). Los demás días van con el número común: *dois de maio*. En la charla se "
+     "abrevia: *na segunda, na terça, na sexta*. "),
+    (" Cumplir años se dice *fazer anos*: *a Bia faz trinta anos na quarta* (Bia cumple "
+     "treinta el miércoles). El cumpleaños es *o aniversário*. Para saludar, *parabéns!* o "
+     "*feliz aniversário!*")]},
 
  {"h": "¿Qué hora es?",
   "q": [{"prompt": "«A las tres.»",
     "answer": "Às três.",
     "options": ["Às três.", "As três.", "Há três."],
     "why": "«A las» junta la preposición *a* con el artículo *as*, y esa unión lleva acento grave: *às*."}],
-  "r": ("Se pregunta *que horas são?* y se contesta en plural, *são três horas*, salvo la una: *é"
-   " uma hora*. Y media se dice *e meia*: *são três e meia*."),
+  "r": ("Se pregunta *que horas são?* y casi siempre se contesta en plural: *são três horas*. "
+    "Van en singular la una, el mediodía y la medianoche: *é uma hora*, *é meio-dia*, *é "
+    "meia-noite*. Y media se dice *e meia*: *são três e meia*."),
   "p": ["«A las» es *às*, con la tilde de las dos *a*: *a festa começa às dez*.",
    "Para «menos cuarto» se dicen los minutos que faltan: *quinze para as oito*, quince para las ocho."],
   "ex": [["*É* uma hora. *São* três e meia.", "Es la una. Son las tres y media."],
@@ -1245,8 +1248,9 @@ LESSONS = {
     "answer": "Volto daqui a dois dias.",
     "options": ["Volto daqui a dois dias.", "Volto há dois dias.", "Volto desde dois dias."],
     "why": "Contando desde ahora, «dentro de» es *daqui a*; *há dois dias* mira hacia atrás."}],
-  "r": ("Los meses y los años van con *em* solo: *em março*, *em 2020*. Los días, las fechas y "
-   "las estaciones llevan también el artículo: *na segunda*, *no dia 15*, *no verão*."),
+  "r": ("Los meses y los años van con *em* solo: *em março*, *em 2020*. Los días de la semana y "
+    "las estaciones llevan también el artículo: *na segunda*, *no verão*. Con la fecha es "
+    "*no dia 15*, pero *em 15 de março*."),
   "p": ["Lo que se repite va con *a*: *aos domingos*, los domingos, todos."],
   "table": {"head": ["Español", "Portugués"],
    "rows": [["el lunes, el sábado", "na segunda, no sábado"],
@@ -1394,7 +1398,9 @@ LESSONS = {
   "r": "Las muletillas ordenan la charla: *né?* pide acuerdo, *então* arranca o concluye, *olha* llama la atención y *tá bom* acepta.",
   "table": {"head": ["Português", "Español"], "rows": [["né?", "¿no?, ¿viste?"], ["então", "entonces, bueno"], ["olha", "mirá"], ["tá bom", "dale, bueno"]]},
   "ex": [["Tá calor hoje, *né*?", "Hace calor hoy, ¿no?"], ["*Então*, vamos?", "Bueno, ¿vamos?"], ["*Olha*, eu acho que vai chover.", "Mirá, me parece que va a llover."], ["— Te ligo amanhã. — *Tá bom*!", "—Te llamo mañana. —¡Dale!"]],
-  "warn": "*né* es *não é* achicado y *tá* es *está*: son del habla, no de un texto formal. *Tá bom* es «dale», no «está bueno».",
+  "warn": ("*né* es *não é* achicado y *tá* es *está*: son del habla, no de un texto formal. Para "
+    "contestar, *tá bom* es «dale». Dicho de una comida o de una cosa, sí es «está bueno»: "
+    "*o bolo tá bom*."),
   "tip": "Son de las palabras más frecuentes del portugués hablado: prestales atención en las escuchas. La síntesis, en la semana 38."},
 
  {"h": "Sotaque da semana: São Paulo",
@@ -1694,9 +1700,8 @@ LESSONS = {
     "why": "*De + aquela* se funde en *daquela*; *naquela* sería «en aquella»."}],
   "r": ("*Em* y *de* también se juntan con estas palabras. «En este» es *neste*; «de ese», "
    "*desse*; «en aquella», *naquela*: *moro neste prédio*, vivo en este edificio."),
-  "p": [("Se arman todas de la misma manera: *em* deja una *n* adelante y *de* deja una *d*. Lo "
-    "demás no cambia."),
-   "*A* se junta solo con *aquele*: *vou àquele bar*, voy a aquel bar."],
+  "p": ["Se arman todas de la misma manera: *em* deja una *n* adelante y *de* deja una *d*. Lo demás no cambia. ",
+    " De todas estas palabras, *a* solo se junta con *aquele* y su familia: *vou àquele bar*, voy a aquel bar."],
   "table": {"head": ["", "Significa", "Formas", "Ejemplo"],
    "rows": [["em + este / isto", "en este, en esto", "neste, nesta, nestes, nestas, nisto", "*neste* prédio"],
     ["em + esse / isso", "en ese, en eso", "nesse, nessa, nesses, nessas, nisso", "*nessa* praia"],
@@ -2094,8 +2099,8 @@ LESSONS = {
     "options": ["Yo te llamo a vos.", "Vos me llamás a mí.", "Yo me llamo así."],
     "why": ("*Eu* es el que llama y *te*, el llamado. Al revés sería *você me liga*. Y llamarse es "
      "*eu me chamo*.")}],
-  "r": ("*Me* y *te* son también lo que otro te hace a vos: *te vejo lá*, te veo allá; *me dá uma"
-   " ajuda?*, ¿me das una mano? Van delante del verbo."),
+  "r": ("*Me* y *te* también marcan a quién le llega la acción. *Te vejo lá* es «te veo allá» y "
+    "*me dá uma ajuda?* es «¿me das una mano?». Van delante del verbo."),
   "p": [("Mirá el final del verbo para saber quién hace la acción. *Te ligo* termina en *-o*: "
     "llamo yo. *Me liga* no: llamás vos.")],
   "ex": [["*Me liga* amanhã.", "Llamame mañana."],
@@ -2162,7 +2167,7 @@ LESSONS = {
     ["eles / vocês", "falam", "vão", "fazem", "podem"]]},
   "ex": [["*A gente vai* à praia?", "¿Vamos a la playa?"],
    ["*Você quer* um mate?", "¿Querés un mate?"],
-   ["Ela *dorme* pouco.", "Duerme poco: sin diptongo."]]},
+   ["Ela *dorme* pouco.", "Duerme poco: en portugués no hay «ue»."]]},
 
  {"h": "Vou viajar, estou comendo",
   "r": ("Lo que vas a hacer, *vou viajar*, sin la «a» del castellano. Lo que está pasando ahora, "
@@ -2201,7 +2206,7 @@ LESSONS = {
   "r": "Seis cosas que el castellano nos empuja a decir mal. Leelas despacio y fijate cuál es la tuya.",
   "ex": [["*Estou na* praia.", "1. Contracción obligatoria."],
    ["*muito* bonita", "2. Nunca «muy»."],
-   ["*a gente fala*", "3. a gente + tercera singular."],
+   ["*a gente fala*", "3. *a gente* lleva el verbo de «él»."],
    ["*Vou viajar.*", "4. ir + infinitivo sin «a»."],
    ["Vi *o* João.", "5. Sin «a» personal."]],
   "warn": ("La sexta son las palabras que engañan: *acordar* es despertarse, *esquisito* es raro, "

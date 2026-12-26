@@ -120,7 +120,9 @@
    "Lascia stare, me ne occupo io"
   ],
   "cx-a-21-02": [
-   "Non riesco a crederci!"
+   "Non riesco a crederci!",
+   "Non posso crederlo!",
+   "Non lo posso credere!"
   ],
   "cx-a-21-07": [
    "Pensaci bene prima di prendere una decisione",
@@ -688,7 +690,8 @@
    "Dove si trova il cinema?"
   ],
   "rf-4-23": [
-   "Le ragazze argentine sono simpaticissime"
+   "Le ragazze argentine sono simpaticissime",
+   "Le ragazze argentine sono tanto simpatiche"
   ],
   "rf-4-25": [
    "Che scarpe belle!"
@@ -742,7 +745,8 @@
    "È Marta ad aver ragione"
   ],
   "rf2-35-05": [
-   "La finestra fu rotta dai bambini"
+   "La finestra fu rotta dai bambini",
+   "La finestra venne rotta dai ragazzi"
   ],
   "rf2-44-11": [
    "Finita la riunione, ce ne siamo andate",
@@ -1243,7 +1247,9 @@
   ],
   "s:r18-03c:a": [
    "È da due anni che imparo l'italiano.",
-   "È da due anni che studio l'italiano."
+   "È da due anni che studio l'italiano.",
+   "Sono due anni che imparo l'italiano.",
+   "Sono due anni che studio l'italiano."
   ],
   "s:r18-03c:b": [
    "È un paio di mesi che abito qui.",
@@ -1255,7 +1261,8 @@
    "È da gennaio che usciamo insieme."
   ],
   "s:r18-03c:d": [
-   "È da tre mesi che ci conosciamo."
+   "È da tre mesi che ci conosciamo.",
+   "Sono tre mesi che ci conosciamo."
   ],
   "s:r18-03c:e": [
    "È dall'anno scorso che non ci sentiamo.",
@@ -1726,7 +1733,9 @@
    "Avrebbe potuto andare via"
   ],
   "c1-co-31-02": [
-   "rompesse"
+   "rompesse",
+   "avesse bruciato",
+   "avesse tagliato"
   ],
   "gr3-31-02": [
    "Sembra caro; ma costa pochissimo."
@@ -1767,7 +1776,8 @@
   "m3-32-02": [
    "Ero sicuro che lei sarebbe arrivata in ritardo",
    "Ero sicura che sarebbe arrivata in ritardo",
-   "Ero sicura che lei sarebbe arrivata in ritardo"
+   "Ero sicura che lei sarebbe arrivata in ritardo",
+   "Ero sicuro che arrivava tardi"
   ],
   "m3-32-05": [
    "Non sapevo che avessero cambiato casa"
@@ -2346,6 +2356,267 @@
   ],
   "pi09-004": [
    "un po' di"
+  ],
+  "s:r02-01c:e": [
+   "neppure un"
+  ],
+  "s:r02-01c:f": [
+   "neppure un"
+  ],
+  "d05-022": [
+   "interessante libro"
+  ],
+  "d05-027": [
+   "simpatico zio"
+  ],
+  "mj-04-09": [
+   "Ho tanto caldo"
+  ],
+  "l2-c-65": [
+   "siamo"
+  ],
+  "d07-067": [
+   "Non siete in vena."
+  ],
+  "l2-d-02": [
+   "Speriamo!"
+  ],
+  "lg-08-01": [
+   "Il libro quanto costa?"
+  ],
+  "lg-08-02": [
+   "Il treno quando arriva?"
+  ],
+  "lg-08-03": [
+   "Anna dove lavora?"
+  ],
+  "lg-08-04": [
+   "Il professore cosa dice?"
+  ],
+  "mj-09-06": [
+   "Arrivo col treno delle nove."
+  ],
+  "gr2-11-pa-01": [
+   "Ho comprato dei libri ieri."
+  ],
+  "lx-08-01": [
+   "Marco dove abita?"
+  ],
+  "lx-08-02": [
+   "Queste scarpe quanto costano?"
+  ],
+  "cx-b-22-05": [
+   "Me ne sono andato dalla festa presto",
+   "Me ne sono andata dalla festa presto"
+  ],
+  "c1-ci-04": [
+   "ci metto | ci metto",
+   "ci ho messo | ci metto"
+  ],
+  "b2-pass-04": [
+   "hanno dovuto"
+  ],
+  "cx-a-16-03": [
+   "Stamattina mi sono alzato alle sei."
+  ],
+  "t4it27-28-p11": [
+   "Anche se è tardi, restiamo ancora un po'."
+  ],
+  "gr3-29-04": [
+   "Anche se fa freddo, Luca esce in maglietta."
+  ],
+  "gr1-29-01": [
+   "È l'unico amico che mi ha aiutato davvero."
+  ],
+  "gr3-29-01": [
+   "Resto a casa fino che non smette di piovere."
+  ],
+  "c1-co-29-05": [
+   "mantenuto"
+  ],
+  "s:r24-01b:b": [
+   "lui non abbia capito"
+  ],
+  "s:r24-01b:d": [
+   "se ne siano dimenticati"
+  ],
+  "g2-ct-39": [
+   "Penso che siano già arrivate"
+  ],
+  "c1-co-30-02": [
+   "avrebbe preso"
+  ],
+  "cx-a-30-03": [
+   "È il film più bello che ho mai visto."
+  ],
+  "c1-tf-32-06": [
+   "veniva"
+  ],
+  "lx-32-06": [
+   "Le ho chiesto che venisse"
+  ],
+  "s:r24-05b:d": [
+   "lui fosse uscito presto"
+  ],
+  "c1-co-33-02": [
+   "avrebbe perso"
+  ],
+  "gr1-33-01": [
+   "ho provato",
+   "ho mai provato"
+  ],
+  "t4it27-34-r08": [
+   "in cui | che | da dove"
+  ],
+  "mj-35-05": [
+   "I cittadini sono stati sorpresi dalla decisione."
+  ],
+  "pi35-004": [
+   "fu progettata",
+   "venne progettata"
+  ],
+  "pi35-017": [
+   "restati"
+  ],
+  "s:r26-02:b": [
+   "Avrebbero dovuto essere più aiutati."
+  ],
+  "c1-co-36-03": [
+   "arrotondare"
+  ],
+  "g2-cb-26": [
+   "È uscito dopo che ha finito il lavoro."
+  ],
+  "g2-va-62": [
+   "Qui si vive tranquillamente."
+  ],
+  "mj-36-10": [
+   "In questo paese uno non si annoia mai"
+  ],
+  "s:r20-01f:a": [
+   "finì"
+  ],
+  "s:r20-01f:c": [
+   "ebbe sentito"
+  ],
+  "pi38-012": [
+   "mi sbaglio"
+  ],
+  "lx-38-08": [
+   "sarà"
+  ],
+  "gr2-38-re-01": [
+   "per il quale"
+  ],
+  "rf2-38-08": [
+   "andassi"
+  ],
+  "g2-va-68": [
+   "Ha detto che sarebbe venuta alla festa."
+  ],
+  "m3-38-10": [
+   "Mi ha detto che sarebbe arrivata il giorno dopo."
+  ],
+  "c1-er-04": [
+   "Mi ha detto che sarebbe venuta il giorno dopo."
+  ],
+  "m3-38-11": [
+   "Mi ha chiesto se fossi libero quella sera."
+  ],
+  "s:r24-05c:a": [
+   "si sarebbe dimesso"
+  ],
+  "d19-031": [
+   "se fossi al tuo posto"
+  ],
+  "mj-40-07": [
+   "Non lo lasciarono entrare."
+  ],
+  "t4it40-51-p10": [
+   "Terminato"
+  ],
+  "s:r16-04:a": [
+   "A quanto"
+  ],
+  "t4it40-49-rb01": [
+   "la cui | Laddove"
+  ],
+  "s:r18-01b:g": [
+   "Non posso aprire la finestra."
+  ],
+  "s:r20-04:b": [
+   "sono stato | è piaciuto",
+   "sono stata | è piaciuto"
+  ],
+  "c1-er-10": [
+   "La riunione a cui ho partecipato è durata tre ore."
+  ],
+  "c1-tf-43-07": [
+   "toccate"
+  ],
+  "c1-nonfin-05": [
+   "Studio ancora l'italiano",
+   "Studio ancora italiano",
+   "Sto ancora studiando l'italiano"
+  ],
+  "g2-ct-60": [
+   "Studio ancora l'italiano",
+   "Studio ancora italiano",
+   "Sto ancora studiando l'italiano"
+  ],
+  "c1-rs-44-01": [
+   "compiti",
+   "incarichi"
+  ],
+  "m3-44-10": [
+   "Studio il tedesco da due anni e ancora non lo parlo bene.",
+   "Sono due anni che studio il tedesco e ancora non lo parlo bene."
+  ],
+  "m3-44-11": [
+   "Ci hanno consegnato una cassa contenente documenti riservati.",
+   "Ci hanno consegnato una cassa che contiene documenti riservati."
+  ],
+  "cx-a-48-01": [
+   "È il libro più difficile che ho letto"
+  ],
+  "m3-48-01": [
+   "Le chiavi, gliele ho date a tuo fratello stamattina.",
+   "Le chiavi gliele ho date a tuo fratello stamattina."
+  ],
+  "m3-48-06": [
+   "l'ho dato"
+  ],
+  "s:r20-01g:f": [
+   "Se riesco a convincere mia moglie, mi piacerebbe tornare il prossimo anno."
+  ],
+  "s:r20-02d:b": [
+   "ogni volta che si sentiva giù, chiamava sua sorella oppure andava a fare una passeggiata nel parco là vicino"
+  ],
+  "s:r21-03b:c": [
+   "gli sarebbe piaciuto venire. Gli piacerebbe venire la prossima settimana"
+  ],
+  "s:r21-04b:a": [
+   "Non avrebbe dovuto comprare quelle scarpe."
+  ],
+  "s:r21-04b:d": [
+   "Non avrebbero dovuto prendere quel vino."
+  ],
+  "s:r22-01b:d": [
+   "Ci prepari un caffè"
+  ],
+  "s:r22-05:b": [
+   "dille che venga | le dica che venga",
+   "digli che venga | gli dica che venga"
+  ],
+  "s:r22-05:c": [
+   "va' lì | vada lì",
+   "va' là | vada là"
+  ],
+  "s:r25-01:c": [
+   "Vestii mia figlia."
+  ],
+  "s:r27-06b:b": [
+   "Falle"
   ]
  },
  "quitar": {
@@ -2438,9 +2709,6 @@
   ],
   "g2-cb-27": [
    "Ero così stanco che mi sono addormentato sul divano."
-  ],
-  "gr2-38-re-01": [
-   "per il quale"
   ],
   "s:r13-02:c": [
    "Hanno aumentato l'affitto, e ciò non è giusto.",
@@ -2784,6 +3052,22 @@
   "t4it27-27-e07": [
    "A quest'ora Marco avrà già finito.",
    "Marco a quest'ora avrà già finito."
+  ],
+  "s:r24-01b:d": [
+   "abbiano dimenticato"
+  ],
+  "s:r10-15:c": [
+   "Quanta ne avete consumato di benzina",
+   "Quanta ne avete consumato, di benzina"
+  ],
+  "g2-va-12": [
+   "Non mi piace il pesce. — Neanch'io."
+  ],
+  "cx-a-42-06": [
+   "Ti sposi a giugno? Non ci posso credere!"
+  ],
+  "gr4-48-pr-03": [
+   "Ti mando una mail stasera con tutti i dettagli."
   ]
  },
  "cambiar": {
@@ -2852,6 +3136,1039 @@
   },
   "s:r11-01b:g": {
    "stem": "Vieni con noi domani? – ___ (¡Ni loco! / ¡Qué va!), domani c'è l'esame! – ___ (¡Ay, Dios!), l'avevo dimenticato!"
+  },
+  "a2-ort-06": {
+   "note": "Es un solo sonido, con la lengua contra el paladar. Solo en unas pocas palabras se oyen la g y la l separadas, como en *glicine* o *negligente*."
+  },
+  "asc-1-05": {
+   "note": "*casa*, con una sola s. En el norte de Italia suena como la s de «mismo» y en otras zonas como la de «sopa». *Cassa* (caja) tiene la s larga."
+  },
+  "pi01-007": {
+   "stem": "Un ___lato, per favore. (helado: falta el sonido de la «j» de «jeans»)"
+  },
+  "pi01-013": {
+   "note": "La tilde va cuando la fuerza cae en la última vocal: *città*. Además la llevan algunas palabras cortas, como *è* o *più*."
+  },
+  "pi01-020": {
+   "note": "Acá «estoy» también es *sono*: para decir cómo está alguien (cansado, contento) va *essere*."
+  },
+  "d03-018": {
+   "note": "Mirá dónde va la fuerza. En *medico* cae lejos del final, y la c cambia de sonido: *medici*. En *fuoco* cae justo antes de la última sílaba, y la c se queda como está: *fuochi*. *Amico* es una excepción: *amici*."
+  },
+  "g2-gd-32": {
+   "note": "Si la fuerza cae justo antes de la última sílaba, *-co* suele hacer *-chi*: *fuoco*, *fuochi*. Si cae más atrás, suele hacer *-ci*: *medico*, *medici*. *Amico* es una excepción: *amici*, como *nemico*, *greco* y *porco*."
+  },
+  "g2-sc-06-a": {
+   "options": [
+    "le stazioni",
+    "le stazione",
+    "la stazioni"
+   ]
+  },
+  "g2-sc-06-b": {
+   "options": [
+    "i mesi",
+    "i mese",
+    "il mesi"
+   ]
+  },
+  "g2-gd-37": {
+   "note": "El masculino singular usa *lo* delante de s + consonante, z, ps, gn o y: *lo studente*, *lo zaino*, *lo psicologo*. En castellano «el» sirve para todo. En italiano depende del sonido que sigue."
+  },
+  "g2-va-84": {
+   "note": "*Bella* va con doble l. *Bela*, con una sola, es otra cosa: es lo que hace la oveja, «bala»."
+  },
+  "pi02-021": {
+   "note": "Cambia de género: *l'uovo* es masculino y *le uova*, femenino."
+  },
+  "pi02-023": {
+   "note": "*Il dito* es masculino, pero en plural es femenino: *le dita*."
+  },
+  "pi02-037": {
+   "options": [
+    "città",
+    "cittadina",
+    "cittadini"
+   ]
+  },
+  "t4it1-2-n07": {
+   "note": "*otto* (8), con doble t. *diciotto* (18) se arma con *dici-* y *otto*, sin agregar nada en el medio."
+  },
+  "s:r02-11:b": {
+   "note": "Acá va *di* sin artículo: *Carlo Alberto di Savoia*, como se nombra a los reyes."
+  },
+  "d05-011": {
+   "note": "Delante de un masculino, *buono* se acorta como *un*: *buon giorno*. Queda entero donde iría *uno*: delante de z, de s + consonante, de gn o de ps."
+  },
+  "d05-013": {
+   "note": "En plural *santo* es regular: *Santi Apostoli*. En singular cambia según lo que sigue: *San Pietro*, *Sant'Anna*, *Santo Stefano*."
+  },
+  "d05-023": {
+   "note": "*Grande* puede ir delante o detrás. Delante suele querer decir «gran, importante» cuando habla de personas: *un grande scrittore*. Detrás habla del tamaño: *una casa grande*."
+  },
+  "g2-gd-45": {
+   "stem": "(muy lindas) → ___",
+   "note": "*Molto* delante de una cosa o una persona quiere decir «mucho» y cambia: *molte case*. Delante de «lindo» o detrás de «comer» quiere decir «muy» o «mucho» y no cambia: *molto belle*, *mangiano molto*."
+  },
+  "pi04-010": {
+   "answer": "una cartera cara",
+   "options": [
+    "una cartera cara",
+    "una cartera muy querida",
+    "una cartera bastante vieja"
+   ]
+  },
+  "d06-034": {
+   "note": "*lui* de los verbos en *-ere* termina en *-e*: *chiude*."
+  },
+  "d06-067": {
+   "note": "«Conocer» un lugar o a una persona es *conoscere*. Y el italiano no pone *a* delante de eso: *conoscono Roma*."
+  },
+  "l2-c-07": {
+   "note": "Estar equivocado → *avere torto*. Con *essere*, *essere torto* querría decir «estar torcido»."
+  },
+  "l2-c-20": {
+   "options": [
+    "prendiamo il sole",
+    "facciamo il sole",
+    "beviamo il sole"
+   ],
+   "note": "Tomar sol → *prendere il sole*. «Hace sol» es *c'è il sole*, no ✗*fa sole*."
+  },
+  "l2-c-45": {
+   "options": [
+    "fare",
+    "tenere",
+    "stare"
+   ]
+  },
+  "l2-c-69": {
+   "options": [
+    "stare",
+    "fare",
+    "avere"
+   ]
+  },
+  "d04-029": {
+   "note": "Fecha = artículo + número: *il nove*. Delante de *otto* y *undici* el artículo se acorta: *l'otto*, *l'undici*."
+  },
+  "s:r17-01:k": {
+   "note": "*Mille* va sin *un* adelante. *Euro* no cambia en plural: *mille euro*."
+  },
+  "d11-013": {
+   "note": "Para elegir entre varios, «qué» delante de una cosa es *quale*, igual para masculino y femenino: *quale macchina*."
+  },
+  "g2-va-15": {
+   "note": "*Esame* lleva una sola *m*, como «examen». No todas las palabras italianas tienen letra doble."
+  },
+  "s:r10-01b:e": {
+   "note": "*Che ci vai a fare?* es «¿a qué vas?». El *ci* repite el lugar (Londres). Es muy común al hablar, pero también se dice *che vai a fare a Londra?*"
+  },
+  "s:r10-01b:f": {
+   "note": "*Che ci fai qui?* es «¿qué hacés acá?». El *ci* refuerza el lugar y al hablar es muy común, aunque *che fai qui?* también se dice."
+  },
+  "g2-va-59": {
+   "note": "Falta la preposición, y acá va unida al artículo: *vado al cinema*. Otros lugares van sin artículo: *vado in banca*, *vado a casa*."
+  },
+  "g2-gd-39": {
+   "note": "En italiano no existe la «a» personal. A quien ves, conocés o esperás lo ponés sin nada adelante: *vedo Marco*, *conosco Anna*, *aspetto Luca*. Con *scrivere* y *telefonare* sí va *a*, porque se le escribe o se le telefonea a alguien."
+  },
+  "t4it1-10-d10": {
+   "note": "Sin «a» delante de la persona que ves: *vedo Marco*. La *a* va con otros verbos, como *scrivo a Marco*."
+  },
+  "t4it1-10-d04": {
+   "note": "*vedere* es directo: *Marco* → *lo*. ✗ *le vedo* sería «las veo» y ✗ *gli vedo* sería «le veo» algo a él, no «lo veo»."
+  },
+  "g2-ct-07": {
+   "note": "*Bere* hace *bevuto*. El vaso para tomar es *bicchiere*, porque en italiano *vaso* es florero o maceta. En *molto bene* la palabra *molto* no cambia."
+  },
+  "l2-c-54": {
+   "note": "*Dare un esame*, y en pasado *dato*. *Matematica* se escribe sin h y sin letras dobles."
+  },
+  "d09-022": {
+   "note": "*Mangiamo* quiere decir a la vez «comemos» y «comamos». No hay una forma aparte para decir «comamos»."
+  },
+  "cx-a-12-03": {
+   "prompt": "Esto lo cuenta una mujer en una charla. Una palabra no es la que se usa hablando de ayer: tocala y cambiala.",
+   "note": "*Andai* no está mal: es la forma de los relatos escritos. Charlando sobre ayer se dice *sono andata*. *Andare* va con *essere*."
+  },
+  "cx-c-12-01": {
+   "note": "Para estar o ir a lo de una persona va *da*, con artículo si hace falta: *dal dentista*. *Sono al dentista* se oye al hablar, pero lo cuidado es *dal*."
+  },
+  "lg-12-01": {
+   "note": "Acá se practica *riposarsi*, que lleva pronombre: *mi riposo*. También existe *riposo*, sin pronombre."
+  },
+  "pi12-005": {
+   "note": "«Descansar» se dice *riposarsi*, con la palabrita: *mi riposo*. También vale *riposo* solo."
+  },
+  "mj-12-10": {
+   "options": [
+    "dammi",
+    "darmi",
+    "datti"
+   ]
+  },
+  "d15-014": {
+   "note": "*appena* quiere decir «apenas» o «en cuanto». Hablando de algo que va a pasar se dice con el presente o con el futuro: *appena arrivo* o *appena arriverò*."
+  },
+  "d15-018": {
+   "note": "Cuando *solo* quiere decir «solamente», no cambia nunca. Cuando quiere decir «sin compañía», cambia: *sono sola*."
+  },
+  "g2-ct-10": {
+   "note": "*Piacciono* va en plural porque lo que gusta son las películas. *Film* no cambia en plural: *i film*. *Molto* con un verbo no cambia nunca."
+  },
+  "d08-019": {
+   "note": "Una persona masculina que recibe la acción es *lo*: *lo vedo*. En italiano nunca se usa *le* para un hombre, aunque en castellano se oiga «le veo»."
+  },
+  "t4it1-10-d09": {
+   "note": "En castellano se oye «le veo», pero en italiano *le* delante de *vedo* quiere decir «las». A Marco: *lo vedo*."
+  },
+  "t4it1-13-t16": {
+   "note": "A él, con *aspettare*, va *lo*: *lo aspetto* (o *l'aspetto*). *Le aspetto* quiere decir «las espero», aunque en castellano se oiga «le espero»."
+  },
+  "l2-d-39": {
+   "note": "«Dai» = dale, vamos (para animar). También muestra que no lo podés creer: «ma dai!» = ¡no me digas! Viene de *dare*, pero acá no quiere decir «dar»."
+  },
+  "g2-gd-26": {
+   "note": "Con essere el participio concuerda con el sujeto como un adjetivo: Maria è arrivata, le ragazze sono arrivate. En castellano «ha llegado» no cambia nunca: por eso se te escapa la -a."
+  },
+  "g2-gd-06": {
+   "note": "Mettere → messo (y sus parientes: promesso, permesso, ammesso). «Puesto» no ayuda a adivinarlo, así que hay que aprenderlo de memoria."
+  },
+  "asc-1-14": {
+   "options": [
+    "bagno",
+    "banco",
+    "ballo"
+   ]
+  },
+  "cx-b-22-09": {
+   "note": "*gliel'ho* = *glie* + *l'* + *ho*: suena parecido a «lieló», con una *l* más en el medio que *gli ho* («lió»). *gliel'ho detto* es «se lo dije». *gli ho detto* es «le dije», sin decir qué."
+  },
+  "d15-028": {
+   "note": "«Es mejor» + verbo = *è meglio*: *è meglio non farlo*. *Migliore* se usa para una cosa o una persona: *questo vino è migliore*."
+  },
+  "c1-comp-01": {
+   "note": "*Di* delante de un nombre o de *quello*: *migliore di quello*. *Che* cuando se comparan dos cualidades, dos verbos o dos cantidades: *più bello che comodo*."
+  },
+  "g2-sc-14": {
+   "note": "Si comparás dos personas o dos cosas, va *di*: *più grande di Firenze*, *più alto di me*. Si comparás dos verbos, dos cualidades de lo mismo o dos cantidades, va *che*: *più facile parlare che scrivere*, *più libri che dischi*. También va *che* delante de *in*, *a*, *con*: *più in treno che in aereo*."
+  },
+  "lx-24-03": {
+   "note": "El trabajo no te deja: no tenés la ocasión → *potere*."
+  },
+  "mj-24-01": {
+   "options": [
+    "parli",
+    "parla",
+    "parlare"
+   ],
+   "note": "Los verbos en *-are* hacen *-i* en esta forma: *che tu parli*. *Parla* es lo que se dice de él sin *spero che* delante: *lui parla*."
+  },
+  "mj-24-12": {
+   "options": [
+    "debbano",
+    "devono",
+    "debba"
+   ]
+  },
+  "cx-c-27-01": {
+   "note": "*essere da* + persona es «estar en lo de»: *sono stato da Marta*. En pasado *essere* va con *essere*, así que el final cambia según quién habla: *sono stato* o *sono stata*."
+  },
+  "cx-c-25-02": {
+   "note": "*occorrere*, *servire* y *volerci* concuerdan con lo que hace falta: *due foto*, plural. *Foto* es femenino y en plural no cambia: *una foto, due foto*."
+  },
+  "pr-25-03": {
+   "stem": "En una reunión, creés que la propuesta de un colega es buena."
+  },
+  "gr2-27-su-01": {
+   "note": "*arci-* delante de una cualidad la lleva al máximo: *arcinoto* = conocidísimo. Dice lo mismo que *-issimo*: *notissimo*."
+  },
+  "mj-27-01": {
+   "options": [
+    "piano",
+    "pianamente",
+    "piana"
+   ]
+  },
+  "mj-27-02": {
+   "options": [
+    "caro",
+    "cari",
+    "caramente"
+   ],
+   "note": "*Costare caro*: *caro* puede quedar igual para todo (*la borsa costa caro*). También se oye y es correcto copiar a la cosa: *la borsa costa cara*."
+  },
+  "d15-007": {
+   "note": "Los adjetivos que terminan en vocal + *-le* o *-re* pierden la *-e*: *singolare* → *singolarmente*."
+  },
+  "s:r12-05:a": {
+   "note": "«Cualquier» = *qualsiasi* o *qualunque*: no cambian nunca de forma, y delante de la cosa la piden en singular (*a qualsiasi ora*)."
+  },
+  "c1-co-28-06": {
+   "options": [
+    "pena",
+    "spesa",
+    "colpa"
+   ]
+  },
+  "gr3-28-04": {
+   "note": "*finché (non)* = hasta que. El *non* se puede poner o no, y no niega, como en «hasta que no termines». Cuando el castellano dice «apenas llegue» o «hasta que vuelvas» de algo que todavía no pasó, el italiano pone el futuro (lo cuidado) o el presente (charlando)."
+  },
+  "gr3-28-07": {
+   "note": "«Apenas termine el curso» → *appena finirò* (o *finisco*). Si el que termina es el curso, *appena finirà*. Cuando el castellano dice «apenas llegue» o «hasta que vuelvas» de algo que todavía no pasó, el italiano pone el futuro (lo cuidado) o el presente (charlando)."
+  },
+  "g2-cb-01": {
+   "note": "*Perché* dice la causa y va después de lo que pasó. Si querés empezar la frase por la causa, usá *siccome* o *dato che*."
+  },
+  "mj-28-01": {
+   "options": [
+    "aver lavato",
+    "lavare",
+    "lavando"
+   ]
+  },
+  "pi14-018": {
+   "note": "En italiano *il film* es masculino: por eso *piaciuto*."
+  },
+  "b2-pass-04": {
+   "answer": "sono dovuti",
+   "note": "Cuando *dovere* va con otro verbo, lo normal es usar el auxiliar de ese verbo. *Partire* va con *essere*: *sono dovuti partire*. También se oye *hanno dovuto partire*."
+  },
+  "g2-sc-08": {
+   "note": "Regla: el imperfetto describe (andavo ogni estate, mentre studiavo). El passato prossimo cuenta hechos completos (ho comprato, ha suonato). Se parece a «iba» y «fui» en castellano, con una diferencia: el passato prossimo sirve para «fui» y también para «he ido»."
+  },
+  "t4it14-15-rb01": {
+   "stem": "Quando ___ (essere, io) bambino ___ (passare) le estati dal nonno, in un paese della Puglia. La casa ___ (essere) bianca e ___ (avere) un grande fico nel cortile."
+  },
+  "t4it14-15-rb03": {
+   "stem": "Un giorno, però, ___ (succedere) una cosa strana: mentre ___ (raccogliere, io) i fichi, ___ (vedere) un piccolo cane sotto l'albero. Il nonno l'___ (adottare) subito."
+  },
+  "t4it14-16-l01": {
+   "note": "Con *essere* el participio concuerda con la persona que hace la acción, que acá es la que habla: *svegliata* (mujer), *svegliato* (hombre). La última vocal lo dice todo."
+  },
+  "g2-gd-28": {
+   "note": "El posesivo italiano lleva artículo (il mio libro), salvo con parientes en singular: mia madre, tuo fratello, sua sorella. Con plurales o diminutivos vuelve el artículo: i miei fratelli, la mia sorellina. Con «mamma» y «papà» valen las dos: mia mamma o la mia mamma."
+  },
+  "g2-va-66": {
+   "note": "Lo normal es que mai, già, ancora y sempre vayan entre el auxiliar y el participio: non ho mai visto il mare. *Mai* no se pone entre *non* y el auxiliar."
+  },
+  "g2-ct-22": {
+   "note": "Me gustaría = mi piacerebbe (o vorrei). Plata = soldi. Pero = ma (o però, con acento). *Pero*, sin acento, en italiano es el árbol que da peras."
+  },
+  "cx-a-21-02": {
+   "note": "*Credere a qualcosa* → *ci credo*. Por eso lo más común para «no lo puedo creer» es *non ci posso credere*. También existe *non posso crederlo*, pero se usa menos."
+  },
+  "l2-c-77": {
+   "options": [
+    "avere a che fare",
+    "essere a che fare",
+    "tenere a che fare"
+   ]
+  },
+  "pi18-009": {
+   "note": "Hablando de cosas sin nombrarlas, «nada» es *niente*. *Nessuno*, solo, es «nadie»."
+  },
+  "s:r14-03:e": {
+   "note": "*Assolutamente* o *proprio* refuerzan: *non … assolutamente niente*. *Mica* no va bien acá: se usa sobre todo para contradecir algo que la otra persona da por hecho."
+  },
+  "g2-va-32": {
+   "note": "La cantidad de algo se retoma con «ne»: ne ho molti. *Ci* no sirve para contar: se usa para un lugar o para «en eso»."
+  },
+  "g2-gd-55": {
+   "note": "Cuando hay una cantidad (due, molti, un po'), hace falta «ne»: ne compro due. En castellano «compro dos» no lleva nada, y por eso la tentación es no poner nada o poner «li»."
+  },
+  "d13-014": {
+   "note": "*poco* concuerda y en plural agrega una h para que siga sonando «k»: *pochi studenti*."
+  },
+  "c1-ci-04": {
+   "note": "*Metterci* dice cuánto tarda alguien: *ci metto un'ora*. *Volerci* dice cuánto hace falta, sin decir quién: *ci vuole un'ora*, *ci vogliono due ore*."
+  },
+  "s:r19-01:a": {
+   "options": [
+    "scriverò",
+    "scrivevo",
+    "scritto"
+   ]
+  },
+  "s:r19-01:b": {
+   "options": [
+    "dormirà",
+    "dormiva",
+    "dormito"
+   ]
+  },
+  "s:r19-01:c": {
+   "options": [
+    "Torneranno",
+    "Tornavano",
+    "Tornato"
+   ]
+  },
+  "s:r21-01:a": {
+   "options": [
+    "laveresti",
+    "laverebbe",
+    "lavereste"
+   ]
+  },
+  "s:r21-01:b": {
+   "options": [
+    "cerchereste",
+    "cercheresti",
+    "cercherebbero"
+   ]
+  },
+  "mj-20-01": {
+   "options": [
+    "cercherebbero",
+    "cercherebbe",
+    "cerchereste"
+   ],
+   "prompt": "Elegí la forma correcta."
+  },
+  "mj-20-05": {
+   "options": [
+    "verremmo",
+    "verremo",
+    "venivamo"
+   ]
+  },
+  "gr1-29-01": {
+   "stem": "È l'unico amico che mi sia aiutato davvero.",
+   "note": "*Aiutare* va con *avere*: *che mi abbia aiutato*. Después de *l'unico*, *il primo* o *l'ultimo* + *che*, el italiano cuidado pone congiuntivo. El castellano pone indicativo («el único que me ayudó»). Hablando también se oye *che mi ha aiutato*.",
+   "bad": "sia",
+   "good": "abbia"
+  },
+  "gr3-29-01": {
+   "stem": "Resto a casa fino non smette di piovere.",
+   "note": "«Hasta que» es *finché*, *fino a che* o *fino a quando*. *Fino* solo no alcanza.",
+   "bad": "fino",
+   "good": "finché"
+  },
+  "gr3-29-02": {
+   "note": "*dopo che* va con indicativo, aunque el castellano diga «después de que hable». Su opuesto, *prima che*, va con congiuntivo."
+  },
+  "c1-tf-29-10": {
+   "prompt": "Las dos cosas las hace el mismo: se puede decir más corto, con *dopo* y el infinitivo. Escribí solo lo que falta.",
+   "note": "Mismo sujeto: *dopo* + infinitivo compuesto (*dopo aver mangiato*). En castellano «después de comer» usa el infinitivo simple. En italiano va el compuesto, salvo en frases hechas como *dopo mangiato*."
+  },
+  "lx-29-02": {
+   "note": "«Me quedé en casa» es *sono rimasto a casa*: es *rimanere*, sin pronombre."
+  },
+  "s:r24-01b:d": {
+   "answer": "si siano dimenticati"
+  },
+  "c1-co-30-06": {
+   "note": "«Compartir» en redes es *condividere*. *Compartire* es una palabra culta que quiere decir repartir en partes. *Spartire* es repartirse algo, como un botín o una herencia."
+  },
+  "c1-co-30-07": {
+   "options": [
+    "rilanciato",
+    "rilevato",
+    "rinnovato"
+   ]
+  },
+  "c1-cong-04": {
+   "note": "*Dico che è* afirma algo y va con indicativo. *Non dico che sia* no lo afirma y va con congiuntivo."
+  },
+  "c1-cong-10": {
+   "options": [
+    "abbia",
+    "avessi",
+    "avrò"
+   ],
+   "note": "Después de «el más… que», el italiano cuidado pone congiuntivo: *il libro più bello che io abbia mai letto*."
+  },
+  "c1-fp-30-06": {
+   "note": "De *rapido* sale *rapidità* (rapidez). Las palabras en *-ità* son femeninas, llevan tilde y no cambian en plural."
+  },
+  "cx-a-30-03": {
+   "stem": "È il film più bello che abbia mai vista.",
+   "note": "*Film* es masculino: *visto*. Después de *il più bello che*, el italiano cuidado pone congiuntivo: *che abbia mai visto*. Charlando se oye *che ho mai visto*.",
+   "bad": "vista",
+   "good": "visto"
+  },
+  "c1-co-31-06": {
+   "options": [
+    "cambiare",
+    "spostare",
+    "scambiare"
+   ]
+  },
+  "c1-co-31-08": {
+   "note": "*Rovinare una carriera* = arruinarla. Con *carriera* no se usan *rompere* ni *guastare*."
+  },
+  "c1-fp-32-03": {
+   "note": "*-anza* y *-enza* forman palabras femeninas. De *cittadino* sale *cittadinanza* (ciudadanía)."
+  },
+  "c1-co-32-07": {
+   "options": [
+    "crollata",
+    "fallita",
+    "rotta"
+   ],
+   "note": "Un edificio que se derrumba *crolla*: *la casa era crollata*."
+  },
+  "c1-conc-06": {
+   "options": [
+    "sarebbe partito",
+    "partirebbe",
+    "parta"
+   ]
+  },
+  "mj-31-01": {
+   "options": [
+    "si sarebbe dimesso",
+    "si è dimesso",
+    "si dimetterà"
+   ]
+  },
+  "mj-31-07": {
+   "options": [
+    "sarebbe dovuta",
+    "sarebbe dovuto",
+    "sarebbero dovute"
+   ]
+  },
+  "gr3-31-03": {
+   "note": "«Cuando lleguen» es *quando arriverete* (o *arrivate*). *Arriviate* es un congiuntivo calcado del castellano. Cuando el castellano dice «apenas llegue» o «hasta que vuelvas» hablando de algo que va a pasar, el italiano pone indicativo: futuro, o presente al charlar."
+  },
+  "lx-32-01": {
+   "options": [
+    "di parlare",
+    "a parlare",
+    "che parlava"
+   ],
+   "stem": "Le ho chiesto ___ più piano. (Le pedí que hablara.)"
+  },
+  "lx-32-02": {
+   "stem": "Le ho chiesto ___ inglese. (Le pregunté si hablaba.)"
+  },
+  "lx-32-06": {
+   "note": "Lo más común es *chiedere di* + infinitivo: *Le ho chiesto di venire*."
+  },
+  "c1-co-33-09": {
+   "options": [
+    "pentirai",
+    "pentirei",
+    "pentissi"
+   ]
+  },
+  "gr1-33-03": {
+   "note": "Con *se*, el castellano nunca pone futuro («si venís»). El italiano sí puede cuando la consecuencia está en futuro: *se finiremo, verremo*. El presente (*se finiamo*) también vale."
+  },
+  "gr3-33-01": {
+   "note": "«Cuando sea grande» habla de algo que va a pasar: se dice *quando sarò grande*, con futuro. Donde el castellano dice «apenas llegue» o «hasta que vuelvas», el italiano pone futuro (lo cuidado) o presente (charlando)."
+  },
+  "lx-33-15": {
+   "options": [
+    "Mi sono reso conto",
+    "Ho reso conto",
+    "Ho assunto"
+   ],
+   "note": "Darse cuenta = *rendersi conto di*, con *mi* y con *essere*. *Rendere conto* sin *mi* es dar explicaciones."
+  },
+  "c1-rel-03": {
+   "options": [
+    "quello che",
+    "il che",
+    "quello"
+   ]
+  },
+  "rf-38-05": {
+   "options": [
+    "i cui",
+    "il cui",
+    "le cui"
+   ]
+  },
+  "rf-38-06": {
+   "options": [
+    "la cui",
+    "il cui",
+    "le cui"
+   ]
+  },
+  "gr3-35-01": {
+   "options": [
+    "La ragazza che parla è mia sorella.",
+    "La ragazza la quale parla è mia sorella.",
+    "La ragazza chi parla è mia sorella."
+   ]
+  },
+  "c1-pass-01": {
+   "options": [
+    "sono firmati",
+    "hanno firmato",
+    "si firma"
+   ]
+  },
+  "c1-co-34-06": {
+   "options": [
+    "propone",
+    "prepone",
+    "espone"
+   ]
+  },
+  "c1-co-35-06": {
+   "options": [
+    "andato",
+    "camminato",
+    "caduto"
+   ]
+  },
+  "g2-sc-19": {
+   "note": "*che* va sin preposición: hace la acción o la recibe. *cui* va después de una preposición: *con cui, di cui, in cui, a cui*. *cui* no cambia nunca. En castellano ponés artículo («con la que») y en italiano no: *con cui*."
+  },
+  "s:r13-02:b": {
+   "note": "*il quale* dice que se va el marido y *la quale* que se va la dueña. Con *che* puede ser cualquiera de los dos."
+  },
+  "s:r13-03:b": {
+   "stem": "A Parigi abbiamo trovato un ristorante italiano, ___ ci è molto piaciuto."
+  },
+  "lx-35-03": {
+   "options": [
+    "Hanno chiuso",
+    "È chiusa",
+    "Sono chiusi"
+   ]
+  },
+  "c1-co-36-03": {
+   "stem": "Molti affittano una stanza per ___ un reddito modesto. (complementar)"
+  },
+  "c1-tf-36-09": {
+   "note": "Obligación sin decir quién: *si deve* + infinitivo, como «hay que». Con una cosa en plural el verbo va en plural: *si devono pagare i biglietti*."
+  },
+  "gr1-36-01": {
+   "note": "En castellano decimos «si mañana hace buen tiempo», sin futuro. El italiano puede poner el futuro: *se domani farà bel tempo, andremo al mare*. El presente *fa* también vale, pero como la otra parte va en futuro (*andremo*), queda más prolijo *farà*."
+  },
+  "mj-36-01": {
+   "options": [
+    "Lo si",
+    "Si lo",
+    "La si"
+   ]
+  },
+  "mj-36-14": {
+   "stem": "Un amigo dice «Domani si parte». ¿Qué equivale?",
+   "note": "En la charla, *si* + el verbo como para él o ella puede querer decir «nosotros»: *domani si parte* = *domani partiamo*."
+  },
+  "a2-pr-03": {
+   "note": "Aunque el verbo cambie mucho en *io* (*dissi*), con *tu* sigue su forma de siempre: *dicesti*, no «dissesti»."
+  },
+  "lx-38-03": {
+   "note": "*Se non sbaglio* es «si no me equivoco». También se dice *se non mi sbaglio*."
+  },
+  "cx-a-40-01": {
+   "note": "Detrás de «el más…», «el mejor» o «el único», el italiano cuidado usa *conosca* y no *conosco* (es la forma que se llama congiuntivo). Acá se habla de hoy: *che io conosca*. El *io* ayuda, porque *conosca* sirve para tres personas."
+  },
+  "g2-ct-53": {
+   "note": "Para decir que otro hace el trabajo: *ho fatto riparare*. El auto es *la macchina* o *l'auto*. *Auto* es femenino y en plural no cambia: *le auto*."
+  },
+  "mj-40-04": {
+   "note": "Con *fare* conjugado, el pronombre va delante: *lo faccio venire*. Se pega cuando *fare* está en infinitivo, en imperativo o en gerundio: *farlo venire*, *fallo venire*, *facendolo venire*."
+  },
+  "g2-va-12": {
+   "answer": "Non mi piace il pesce. — Neanche a me.",
+   "note": "«A mí tampoco» es *neanche a me* (o *nemmeno a me*): el italiano tiene una palabra para «tampoco», y *anche a me no* es un calco. Lleva *a me* porque la frase anterior es *non mi piace*.",
+   "stem": "Non mi piace il pesce. — Anche a me no.",
+   "bad": "Anche a me no",
+   "good": "Neanche a me",
+   "goodAlt": [
+    "Nemmeno a me",
+    "Neppure a me"
+   ]
+  },
+  "t4it40-50-c02": {
+   "options": [
+    "reso",
+    "dato",
+    "messo"
+   ],
+   "note": "Para «dar a conocer», el italiano dice *rendere noto*: *ha reso noti i risultati*. También existe *fare noto*. «Dar» no se traduce con *dare*."
+  },
+  "t4it40-50-c08": {
+   "stem": "Il ministro ha dato noto il suo programma.",
+   "bad": "dato"
+  },
+  "t4it40-50-f02": {
+   "note": "*efficace* → *efficacia*, como en castellano. La forma *efficacità* es muy rara: no la uses."
+  },
+  "t4it40-50-f03": {
+   "note": "*rimborsare* → *il rimborso* (el reembolso): la palabra queda sin ninguna terminación agregada. *Rimborsamento* casi no se usa."
+  },
+  "t4it40-50-f04": {
+   "note": "*assumere* (contratar) → *assunzione* (contratación). Acá no es «asunción». *Assunzione* también es tomar un remedio (*l'assunzione di un farmaco*) o hacerse cargo (*l'assunzione di responsabilità*)."
+  },
+  "mj-49-10": {
+   "note": "*Laddove possibile* = donde sea posible, si es posible. *Malgrado* y *nonostante* quieren decir «a pesar de», y acá no tienen sentido."
+  },
+  "gr4-49-al-01": {
+   "note": "*macchina* + *-one*: *il macchinone* (también se dice *la macchinona*). *-ino* y *-etto* achican o dan cariño. *-one* agranda, y muchas veces vuelve masculina una palabra femenina (*la porta*, *il portone*). *-accio* critica. No toda palabra los acepta todos."
+  },
+  "t4it40-49-p12": {
+   "note": "Pasás de «a pesar del cansancio» a una frase con verbo: *benché fosse stanco*. También vale *anche se era stanco*."
+  },
+  "s:r16-01b:a": {
+   "stem": "Cosa avete da bere? – ___ (Tenemos cerveza o vino.)"
+  },
+  "l2-c-90": {
+   "options": [
+    "faccio",
+    "posso",
+    "riesco"
+   ]
+  },
+  "l2-c-92": {
+   "options": [
+    "me ne vado",
+    "mi vado",
+    "ne vado"
+   ]
+  },
+  "l2-c-80": {
+   "options": [
+    "mi manchi",
+    "ti manco",
+    "mi manco"
+   ]
+  },
+  "l2-c-52": {
+   "options": [
+    "ha fatto",
+    "si è fatto",
+    "ha dato"
+   ]
+  },
+  "mj-49-08": {
+   "options": [
+    "La chiusura",
+    "La chiusa",
+    "La clausura"
+   ]
+  },
+  "c1-ord-03": {
+   "options": [
+    "ci",
+    "lo",
+    "ne"
+   ]
+  },
+  "c1-nonfin-04": {
+   "options": [
+    "aver",
+    "essere",
+    "avendo"
+   ]
+  },
+  "a2-num-01": {
+   "options": [
+    "undicesimo",
+    "undici",
+    "decimo"
+   ]
+  },
+  "a2-num-06": {
+   "options": [
+    "20",
+    "ventesimo",
+    "ventina"
+   ]
+  },
+  "rf-48-06": {
+   "options": [
+    "È stato",
+    "È stata",
+    "Era stata"
+   ],
+   "note": "Para marcar quién fue: *è stato* + el nombre + *che*. *È stato Leonardo che ha dipinto la Gioconda*."
+  },
+  "rf2-35-12": {
+   "options": [
+    "è stata",
+    "è stato",
+    "ha"
+   ]
+  },
+  "g2-va-77": {
+   "note": "*Squisito*, sin la e del principio. En italiano las palabras pueden empezar con *s* y otra consonante, sin vocal adelante: *Spagna*, *stazione*, *studente*."
+  },
+  "mj-51-07": {
+   "note": "Después de *sei tu che*, el verbo va con la persona nombrada antes: *sei tu che hai sbagliato*."
+  },
+  "rf-48-01": {
+   "note": "Cuando la cosa se nombra primero, se la repite delante del verbo con *lo, la, li, le*: *la pasta la cucino io*."
+  },
+  "rf-48-03": {
+   "note": "Si lo que va primero empieza con *di*, se repite con *ne*: *di questa storia non ne voglio sapere*."
+  },
+  "rf-48-04": {
+   "note": "Si lo que va primero es un lugar con *a* o *in*, se repite con *ci*: *al mare non ci andiamo*."
+  },
+  "rf-48-05": {
+   "note": "«A tu madre» va primero y se repite con *le*, como en castellano: «a tu madre, ¿le dijiste?»."
+  },
+  "rf-48-07": {
+   "note": "En «es por esto que…» el italiano usa siempre *che*, aunque adelante haya una palabra como *per*: *è per questo che*."
+  },
+  "rf-48-09": {
+   "note": "Para presentar a alguien y contar qué hace: *c'è* + la persona + *che*. Se usa mucho al hablar."
+  },
+  "rf-48-12": {
+   "note": "Cuando se habla de una cantidad y la cosa va primero, se repite con *ne*: *di soldi non ne ho*."
+  },
+  "rf-48-13": {
+   "note": "*Il giornale* va primero y se repite con *lo*. Quién lo compra queda al final, para destacarlo."
+  },
+  "rf-48-15": {
+   "note": "*A Marco* va primero y se repite con *gli*, como el «le» del castellano. Es de la charla. Con *piacere*, en cambio, no se repite: *a Marco piace il calcio* (semana 14)."
+  },
+  "rf-48-18": {
+   "note": "Para destacar a quién: *è a te che devo chiedere scusa*. Va *che*, no *a cui*."
+  },
+  "rf-48-19": {
+   "note": "En castellano decimos «fue en 1861 cuando». El italiano usa *che*: *è nel 1861 che*, *è qui che*."
+  },
+  "ex-fp-14": {
+   "note": "Sufijo *-anza* con verbos en *-are*: *sperare → speranza*, *mancare → mancanza*, *allearsi → alleanza*."
+  },
+  "rf-16-10": {
+   "options": [
+    "mai",
+    "niente",
+    "nessuno"
+   ]
+  },
+  "rf-16-13": {
+   "options": [
+    "a poco a poco",
+    "da poco",
+    "di poco"
+   ]
+  },
+  "rf-16-18": {
+   "options": [
+    "violentemente",
+    "violenti",
+    "violenta"
+   ]
+  },
+  "rf-1-01": {
+   "options": [
+    "palla",
+    "pala",
+    "palo"
+   ]
+  },
+  "rf2-47-04": {
+   "options": [
+    "migliaia",
+    "migliaio",
+    "mille"
+   ]
+  },
+  "rf2-47-10": {
+   "options": [
+    "decina",
+    "decima",
+    "dieci"
+   ]
+  },
+  "s:r08-04:d": {
+   "note": "Con «mamma» se oye mucho «la mia mamma», pero «mia mamma» también está bien. Con «fratellino» va artículo, porque es un diminutivo."
+  },
+  "s:r10-01c:h": {
+   "note": "«Quale penna» y «che penna» sirven las dos para preguntar cuál. «Chi» se usa solo para personas."
+  },
+  "s:r10-15:c": {
+   "note": "Con «ne», el participio concuerda con lo que se cuenta: «quanta ne avete consumata». La cosa va al final, con «di»."
+  },
+  "s:r15-20:a": {
+   "note": "Acá «con» va con artículo: «con la macchina»."
+  },
+  "a2-pr-04": {
+   "note": "Trapassato remoto: se usa después de palabras de tiempo como *appena*, *quando* o *dopo che*, con la otra parte en passato remoto."
+  },
+  "c1-tf-37-03": {
+   "note": "Trapassato remoto: se usa después de palabras de tiempo como *appena*, *quando* o *dopo che*, con la otra parte en passato remoto."
+  },
+  "t4it40-41-s01": {
+   "answer": "¡Mirá qué rico olor!",
+   "options": [
+    "¡Mirá qué rico olor!",
+    "¿Escuchás ese olor?",
+    "Sentí pena por el olor."
+   ],
+   "note": "*sentire* también es oler y probar: *senti che profumo!* = ¡mirá qué rico olor!, *senti che buono!* = ¡probá qué rico! *Profumo* es cualquier olor rico, no solo el perfume."
+  },
+  "c1-co-42-06": {
+   "options": [
+    "rende",
+    "mette",
+    "prende"
+   ]
+  },
+  "c1-co-42-07": {
+   "options": [
+    "attenuti",
+    "mantenuti",
+    "contenuti"
+   ]
+  },
+  "cx-a-42-06": {
+   "stem": "Finire oggi? Non lo riesco proprio.",
+   "answer": "Finire oggi? Non ci riesco proprio.",
+   "note": "*Riuscire a* fare qualcosa: «eso» se dice *ci*, no *lo*. *Non ci riesco* es «no puedo, no me sale»."
+  },
+  "mj-42-06": {
+   "note": "*Preferire*, igual que *potere* o *volere*, va pegado al verbo que sigue, sin *di*: *preferisco restare*."
+  },
+  "s:r28-01b:a": {
+   "prompt": "Completá con a + infinitivo (finalidad, sucesión o simultaneidad)."
+  },
+  "s:r28-01b:c": {
+   "prompt": "Completá con a + infinitivo (finalidad, sucesión o simultaneidad)."
+  },
+  "s:r28-01b:d": {
+   "prompt": "Completá con a + infinitivo (finalidad, sucesión o simultaneidad)."
+  },
+  "s:r28-01b:e": {
+   "prompt": "Completá con a + infinitivo (finalidad, sucesión o simultaneidad)."
+  },
+  "s:r28-01b:b": {
+   "prompt": "Completá con a + infinitivo (finalidad, sucesión o simultaneidad). Acá también podría ir per."
+  },
+  "c1-tf-43-02": {
+   "prompt": "Las dos cosas las hace el mismo: decilo sin *che*, con *dopo* y el infinitivo. Escribí solo lo que falta."
+  },
+  "g2-ct-58": {
+   "note": "Antes de + infinitivo = *prima di* + infinitivo. Imperativo de tu en -ere: *chiudi*."
+  },
+  "c1-nonfin-05": {
+   "note": "«Seguir + gerundio» no se calca: el italiano dice *continuare a* + infinitivo. También vale *studio ancora*. «Sto studiando» es lo que está pasando ahora."
+  },
+  "rf2-44-05": {
+   "options": [
+    "Essendo arrivati",
+    "Essendo arrivato",
+    "Essere arrivati"
+   ]
+  },
+  "c1-co-45-07": {
+   "note": "*Discreto* acá quiere decir «bastante»: *una discreta creatività* es bastante creatividad y *una discreta somma* es una buena suma. También puede ser «discreto», como en castellano."
+  },
+  "cx-b-45-06": {
+   "note": "*Non ce la faccio più* (no doy más) habla de ahora. *Non la faccio più* sería «no la hago más» (una torta, por ejemplo)."
+  },
+  "gr3-45-01": {
+   "stem": "Chissà si Marco si ricorda di noi.",
+   "answer": "Chissà se Marco si ricorda di noi.",
+   "note": "*chissà se…* es «quién sabe si…», «me pregunto si…». Ese «si» de duda se dice *se*. *Chissà* también se puede escribir separado: *chi sa*.",
+   "bad": "si",
+   "good": "se"
+  },
+  "mj-45-12": {
+   "note": "*Sentirsela* es animarse a algo. Cambia la persona y *la* queda siempre igual: *non me la sento di* + infinitivo."
+  },
+  "mj-45-14": {
+   "note": "*Non fare che* + infinitivo = no hacer más que. Con *altro* o sin él es lo mismo: *non fa altro che lamentarsi*."
+  },
+  "pi45-018": {
+   "note": "Después de *come se* va el congiuntivo en pasado: acá, *fossi*."
+  },
+  "mj-46-03": {
+   "options": [
+    "amichetto",
+    "amicone",
+    "amichetta"
+   ]
+  },
+  "mj-46-04": {
+   "options": [
+    "laghetto",
+    "laghetti",
+    "lagone"
+   ]
+  },
+  "mj-46-06": {
+   "options": [
+    "chiacchierone",
+    "chiacchiericcio",
+    "chiacchierata"
+   ]
+  },
+  "lx-46-06": {
+   "note": "*I fuoristrada* no cambia en plural. El auto no es una calle: es el que anda *fuori strada*."
+  },
+  "c1-tf-47-04": {
+   "note": "*Metà* lleva tilde y no cambia en plural: *la metà*, *le metà*."
+  },
+  "c1-er-18": {
+   "note": "Los números con *cento* y *mila* van en una sola palabra: *duemila*, *ventimila*, *centomila*. *Milione* va aparte: *due milioni*."
+  },
+  "mj-47-07": {
+   "note": "Delante del sustantivo, *mezzo* concuerda siempre: *mezzo bicchiere*, *mezza bottiglia*. Después de *e* puede concordar (*due ore e mezza*, lo más común) o quedar en *mezzo* (*due ore e mezzo*)."
+  },
+  "t4it40-47-b03": {
+   "note": "*bell'e* + participio quiere decir «ya del todo»: *la cena è bell'e pronta*, *è bell'e finito*. Se usa *bell'e* aunque la palabra sea femenina."
+  },
+  "c1-er-19": {
+   "note": "Para destacar una parte con *è…* se sigue con *che*: *è qui che abito*. «Es aquí donde vivo» no se calca."
+  },
+  "c1-er-20": {
+   "note": "En *sono stata io che…* el verbo que sigue va con *io*: *che ho rotto* (o *io a rompere*)."
+  },
+  "m3-48-07": {
+   "note": "*Sono stati i vicini a chiamare*: para señalar quién fue se usa *essere*, después *a* y el verbo sin cambiar. *Essere* va en plural porque son *i vicini*."
+  },
+  "gr1-48-01": {
+   "note": "La pregunta con *che* + congiuntivo es una suposición: el castellano la hace con futuro («¿se habrá ido?»). Sin otro verbo adelante, *che* + congiuntivo puede ser una orden para otro (*che entri*) o una duda (*che sia partito?*)."
+  },
+  "gr1-48-02": {
+   "note": "Es una orden para alguien que no está en la charla: «que espere». Sin otro verbo adelante, *che* + congiuntivo puede ser una orden para otro (*che entri*) o una duda (*che sia partito?*)."
+  },
+  "gr1-48-03": {
+   "note": "Sin otro verbo adelante, *che* + congiuntivo puede ser una orden para otro (*che entri*) o una duda (*che sia partito?*). La duda se puede decir así (*che se ne sia dimenticato?*) o, como en castellano, con futuro (*se ne sarà dimenticato?*). Las dos valen."
+  },
+  "gr1-48-04": {
+   "note": "«Que espere» = *che aspetti*, con congiuntivo, igual que en castellano. Sin otro verbo adelante, *che* + congiuntivo puede ser una orden para otro (*che entri*) o una duda (*che sia partito?*)."
+  },
+  "gr3-48-05": {
+   "options": [
+    "Explica: «apurate, que es tarde» (causal, de la charla).",
+    "Pregunta algo: «apurate, ¿qué es tarde?».",
+    "Es un error: tendría que decir «il che è tardi»."
+   ]
+  },
+  "gr4-48-pr-03": {
+   "stem": "Ho ricevuto tre mails con tutti i dettagli.",
+   "answer": "Ho ricevuto tre mail con tutti i dettagli.",
+   "note": "Las palabras tomadas del inglés no llevan *-s* en plural: *tre mail*. En singular se oye casi siempre *una mail*, como *la posta*.",
+   "bad": "mails",
+   "good": "mail"
+  },
+  "g2-ct-65": {
+   "note": "Delante de *libro*, *quello* se acorta a *quel*. *Lo* + *ho* da *l'ho*. *Già* va entre *ho* y *letto*."
+  },
+  "m3-48-01": {
+   "note": "Las llaves van primero y se retoman con *le*, y el participio concuerda: *le ho date*. También vale *gliele ho date a tuo fratello*, sobre todo al hablar."
+  },
+  "m3-48-06": {
+   "note": "El libro se retoma con *lo*. También se suele retomar a Marco: *gli* + *lo* = *glielo*, y delante de *ho* queda *gliel'ho dato*."
+  },
+  "pr-48-07": {
+   "stem": "En una reunión, el director, que se llama Marco, te dice «diamoci del tu». Unos minutos después le hablás."
+  },
+  "c1-co-49-08": {
+   "options": [
+    "compiere",
+    "riempire",
+    "completare"
+   ]
+  },
+  "s:r21-03c:c": {
+   "stem": "L'ufficio ci ha appena avvisato che avrebbe inviato il codice fiscale al più presto: lo aspettiamo domani."
   }
  },
  "porque": {}

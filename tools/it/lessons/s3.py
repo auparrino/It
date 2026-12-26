@@ -342,8 +342,7 @@ LESSONS = {
     "Apenas llegue, te llamo (charlando, también *appena arrivo, ti chiamo*)."],
    ["Ti aspetto *finché* non arrivi.", "Te espero hasta que llegues."]],
   "more": [("Ojo con el modo: donde el castellano pone subjuntivo (*apenas llegue*, *hasta que "
-    "vuelvas*, *después de que hable*), el italiano pone indicativo: *appena arriverò*, "
-    "*finché non torni*, *dopo che ho parlato*. Solo *prima che* pide congiuntivo: *prima che"
+    "vuelvas*, *después de que hable*), el italiano pone indicativo: *appena arriverò*, *finché non torni*, *dopo che avrò parlato*. Solo *prima che* pide congiuntivo: *prima che"
     " piova*.")]},
 
  {"h": "Innanzitutto, d'altra parte, infine",
@@ -539,8 +538,8 @@ LESSONS = {
   "warn": "Con *io* y con *tu* es igual, así que decí quién si hay dudas: *volevo che **tu** parlassi*."},
 
  {"h": "Facessi, dicessi, dessi",
-  "r": ("Se arman con el mismo comienzo que *facevo* y *dicevo*: *facessi*, *dicessi*, *bevessi*."
-   " Solo dos se apartan: *dare* da *dessi* y *stare*, *stessi*."),
+  "r": ("Se arman con el mismo comienzo que *facevo* y *dicevo*: *facessi*, *dicessi*, "
+    "*bevessi*. Además de *essere*, se apartan dos: *dare* da *dessi* y *stare*, *stessi*."),
   "table": {"head": ["Verbo", "io/tu", "lui/lei", "loro"],
    "rows": [["fare (hacer)", "facessi", "facesse", "facessero"],
     ["dire (decir)", "dicessi", "dicesse", "dicessero"],
@@ -561,12 +560,13 @@ LESSONS = {
   "ex": [["Credevo che *fosse partito*.", "Creía que se había ido."],
    ["Pensavo che *aveste* già *mangiato*.", "Pensaba que ya habían comido."],
    ["Magari l'*avessi saputo* prima!", "¡Ojalá lo hubiera sabido antes!"]],
-  "more": [("También es la forma obligatoria en el *se* de la hipótesis imposible del pasado (*se "
+  "more": [("También es la forma que va, al escribir, en el *se* de la hipótesis imposible del pasado (*se "
     "l'avessi saputo...*). La frase completa, con su condizionale, la armás en la semana 33.")]},
 
  {"h": "Credevo che venisse, vorrei che venisse",
-  "r": ("Aparecen cuando el primer verbo está en pasado, o es *vorrei*: *credevo che "
-   "**venisse***, creía que venía; *vorrei che tu **venissi***, querría que vinieras."),
+  "r": ("*Venisse* y *fosse venuto* aparecen cuando el primer verbo está en pasado, o es "
+    "*vorrei*: *credevo che **venisse***, creía que venía; *vorrei che tu **venissi***, "
+    "querría que vinieras."),
   "p": [("Si lo otro pasó antes todavía, dos piezas: *credevo che **fosse venuto***, creía que "
     "había venido."),
    ("Con *volevo* y *vorrei* el castellano hace exactamente lo mismo. Con *credevo* no: "
@@ -674,7 +674,9 @@ LESSONS = {
    ["Il ministro *si sarebbe dimesso* ieri sera.", "El ministro habría renunciado anoche."]]},
 
  {"h": "Trampas del hispanohablante",
-  "r": "Cuatro calcos frecuentes: auxiliar equivocado, condicional simple, *potrei* por *avrei potuto* y reflexivo sin *essere*.",
+  "r": ("Cuatro errores que salen del castellano. Usar *avere* donde va *essere*. Usar una sola "
+    "palabra, *verrebbe*, donde van dos. Decir *potrei* en lugar de *avrei potuto*. Y "
+    "olvidar *essere* con los verbos que llevan *mi*, *ti*, *si*."),
   "ex": [["*Sarei uscito* con voi.", "Habría salido con ustedes."],
          ["Ha detto che *sarebbe uscito* più tardi.", "Dijo que saldría más tarde."],
          ["Adesso *potrei* aiutarti; ieri *avrei potuto*.", "Ahora podría ayudarte; ayer habría podido."]],
@@ -768,7 +770,7 @@ LESSONS = {
    ["Pensavo che *sarebbe stato* più facile.", "Pensaba que iba a ser más fácil."]],
   "warn": ("Nosotros usamos una sola palabra, «llegaría», y por eso sale *arriverebbe*. En italiano "
    "ahí no va."),
-  "more": [("Vale con congiuntivo o sin él. La forma es *avrei* / *sarei* + participio (*avrebbe "
+  "more": [("Vale igual después de *pensavo che* y después de *ha detto che* o *sapevo che*. La forma es *avrei* / *sarei* + participio (*avrebbe "
     "capito*, *sarebbe arrivato*); la tabla completa y sus otros usos los viste en la semana "
     "31.")]},
 
@@ -832,14 +834,15 @@ LESSONS = {
    ["Se *avessi* tempo, ti *chiamerei*.", "Si tuviera tiempo, te llamaría."],
    ["Se *avessi avuto* tempo, ti *avrei chiamato*.", "Si hubiera tenido tiempo, te habría llamado."],
    ["Se *verrai* a Roma, ti *porterò* al Colosseo.", "Si venís a Roma, te llevo al Coliseo."]],
-  "warn": ("Una sola diferencia, en la primera: si hablás del futuro, el italiano pone futuro en las"
-   " dos partes, *se **verrai** a Roma, ti **porterò** al Colosseo*."),
+  "warn": ("Una sola diferencia, en la primera: si hablás del futuro, el italiano puede poner "
+    "futuro en las dos partes, *se **verrai** a Roma, ti **porterò** al Colosseo*. También "
+    "vale el presente: *se **vieni**, ti **porto***."),
   "more": [("El tipo I habla de algo que puede pasar de verdad. El II, de algo improbable o contrario"
     " a los hechos de hoy. El III, de algo que ya no puede pasar porque el momento pasó.")]},
 
  {"h": "Se potessi, verrei: nunca «se potrei»",
-  "r": ("Detrás de *se* va siempre *potessi*, *avessi*, *fossi*. Las formas en *-rei* van en la "
-   "otra mitad: *se **potessi**, **verrei** subito*."),
+  "r": ("Cuando imaginás algo, detrás de *se* va *potessi*, *avessi*, *fossi*. Las formas en "
+    "*-rei* van en la otra mitad: *se **potessi**, **verrei** subito*."),
   "p": ["Es lo mismo que con «si podría»: se oye, pero está mal."],
   "ex": [["Se *fossi* ricco, *comprerei* una casa al mare.", "Si fuera rico, me compraría una casa en la playa."],
    ["Se *potessi*, *verrei* subito.", "Si pudiera, iría enseguida."],
@@ -999,7 +1002,7 @@ LESSONS = {
    {"prompt": "¿Cuál está bien?",
     "answer": "La ragazza che parla è mia sorella.",
     "options": ["La ragazza che parla è mia sorella.", "La ragazza la quale parla è mia sorella.", "La ragazza cui parla è mia sorella."],
-    "why": "Es ella la que habla: *che*. *La quale* solo va entre comas, y *cui*, tras preposición."}],
+    "why": "Es ella la que habla: *che*. Sin preposición delante, *la quale* pide una coma, y *cui* va tras preposición."}],
   "r": ("Las comas cambian el sentido, igual que en castellano. *Gli studenti che hanno studiato*"
    " son solo los que estudiaron. *Gli studenti, che hanno studiato,* son todos, y además "
    "estudiaron."),
@@ -1034,7 +1037,7 @@ LESSONS = {
     "answer": "da",
     "options": ["da", "che", "di"],
     "why": ("«Nada **que** hacer» es *niente da fare*: *da* + infinitivo es lo que hay que hacer. "
-     "*Che* no va con infinitivo.")}],
+     "Acá *che* no sirve.")}],
   "r": ("Si buscás algo que todavía no encontraste, congiuntivo: *cerco un appartamento che "
    "**abbia** un balcone*. Si ya existe, no: *ho trovato un appartamento che **ha** un "
    "balcone*."),
@@ -1226,7 +1229,7 @@ LESSONS = {
   "warn": "*Se lo beve* existe, pero quiere decir que alguien se lo toma él."},
 
  {"h": "Si va? ¿Vamos?",
-  "q": [{"prompt": "En el habla toscana, «andiamo al cinema» es…",
+  "q": [{"prompt": "En la charla, dicho con *si*, «andiamo al cinema» es…",
     "answer": "si va al cinema",
     "options": ["si va al cinema", "si andiamo al cinema", "si vanno al cinema"],
     "why": "*Si* + tercera singular vale por *noi*. El verbo no pasa a *andiamo* ni a *vanno*."},
@@ -1263,8 +1266,7 @@ LESSONS = {
  {"h": "Parlò, vendé, partirono",
   "r": ("Se parecen a las nuestras: *parlò* es «habló», *partì*, «partió», *parlarono*, "
    "«hablaron», *partirono*, «partieron». Las de «él» y «ellos» son las que más vas a leer."),
-  "p": [("Los verbos en *-ere* tienen dos formas para lo mismo, y las dos valen: *vendé* o "
-    "*vendette*, vendió.")],
+  "p": ["Muchos verbos en *-ere* tienen dos formas para lo mismo, y las dos valen: *vendé* o *vendette*, vendió."],
   "table": {"head": ["", "parlare", "vendere", "dormire"],
    "rows": [["io", "parlai", "vendei / vendetti", "dormii"],
     ["tu", "parlasti", "vendesti", "dormisti"],
@@ -1315,12 +1317,12 @@ LESSONS = {
    ["La guerra *finì* nel 1945.", "La guerra terminó en 1945."],
    ["Un giorno *arrivò* uno straniero.", "Un día llegó un forastero."],
    ["Stamattina *ho preso* il treno.", "Esta mañana tomé el tren."]],
-  "more": [("Ninguna de las dos costumbres regionales es incorrecta al hablar. Pero en un texto "
-    "escrito, un hecho histórico va en passato remoto y lo que todavía pesa en el presente, "
-    "en passato prossimo."),
-   ("Los siglos se nombran por los cientos: *il Cinquecento* = los 1500, el siglo XVI; *il "
-    "Settecento* = el XVIII; *il Novecento* = el XX. *Leonardo dipinse la Gioconda nel "
-    "Cinquecento.*")]},
+  "more": [("Al hablar, unas zonas de Italia usan este pasado y otras casi no, y las dos costumbres "
+     "son correctas. En un texto escrito, un hecho histórico va en passato remoto y lo que "
+     "todavía pesa en el presente, en passato prossimo. "),
+    (" Los siglos se nombran por los cientos: *il Cinquecento* = los 1500, el siglo XVI; *il "
+     "Settecento* = el XVIII; *il Novecento* = el XX. *Leonardo dipinse la Gioconda nel "
+     "Cinquecento.*")]},
 
  {"h": "Appena ebbe finito: solo para leer",
   "r": ("En las novelas vas a encontrar *ebbe finito* o *fu partito* después de *appena* y "
@@ -1550,9 +1552,8 @@ LESSONS = {
    ["«Vengo» → Disse che *veniva*.", "Dijo que venía."],
    ["«Verrò» → Disse che *sarebbe venuto*.", "Dijo que vendría."]]},
 
- {"h": "Los cuatro errores que más nos salen",
-  "r": ("Cuatro frases que el castellano nos hace decir mal. Tapá la columna de la derecha, "
-   "corregilas vos y después mirá."),
+ {"h": "Los errores que más nos salen",
+  "r": "Frases que el castellano nos hace decir mal. Tapá la columna de la derecha, corregilas vos y después mirá.",
   "table": {"head": ["No", "Sí"],
    "rows": [["credo che è tardi", "credo che sia tardi"],
     ["che lui parla (-are)", "che lui parli"],
