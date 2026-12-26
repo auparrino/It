@@ -117,7 +117,7 @@
       out = out.concat(take(before.filter(function (it) { return it.type !== "listen"; }), 5 - out.length));
       // two sentences where the form changes what is said, and one form of a verb:
       // what the learner asked for most lived only in the library
-      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1)).concat(de(root.Finos, "calcos", w.week, state, 1));
+      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1)).concat(de(root.Finos, "calcos", w.week, state, 1)).concat(de(root.Taller, "semana", w.week, state, 1));
       out = out.concat(take(own, r.n - out.length - otros.length));
       out = mix(D.firstRecognize(out, state, w.week, own));
       otros.forEach(function (it, k) { out.splice(Math.min(out.length, 3 + 3 * k), 0, it); });
@@ -129,8 +129,12 @@
     // the same sentence written twice in the course is one
     var dicha = {}, una = function (it) { var s = String(/_{2,}/.test(it.stem || "") ? it.stem.replace(/_{2,}/, it.answer).replace(/\s*\([^)]*\)/g, "") : it.answer).toLowerCase().replace(/[^\p{L} ]/gu, "").trim(); if (s.split(" ").length < 3) return true; if (dicha[s]) return false; return (dicha[s] = true); };
     var unas = out.filter(una);
+    // two of the ten ask for the place of a word or for the stress (taller.js)
+    var tl = r.id === "elegir" ? de(root.Taller, "semana", w.week, state, 2) : [];
     if (unas.length < r.n) unas = unas.concat(take(own, r.n * 2).map(function (it) { return r.id === "elegir" ? recog(it) : it; }).filter(function (it) { return it && unas.indexOf(it) < 0 && una(it); }));
-    return order(unas.slice(0, r.n));
+    unas = order(unas.slice(0, r.n - tl.length));
+    tl.forEach(function (it, k) { unas.splice(Math.min(unas.length, 3 + 4 * k), 0, it); });
+    return unas;
   }
   // n questions of another module (the pairs, the verbs), no two of the same pair or verb.
   function de(M, f, week, state, n) {
@@ -159,7 +163,7 @@
     return hecha(x);
   }
 
-  var api = { LISTA: LISTA, PASA: PASA, byId: byId, paraQue: paraQue, plan: plan, build: build, done: done };
+  var api = { LISTA: LISTA, PASA: PASA, byId: byId, paraQue: paraQue, plan: plan, build: build, order: order, done: done };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rondas = api;
 })(typeof window !== "undefined" ? window : globalThis);

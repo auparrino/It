@@ -65,3 +65,5 @@ de44-101 | De tal palo, tal astilla. | es otro refrán: Lügen haben kurze Beine
 de45-089 | mala: lo rechazaron | ese aviso dice bewilligt, aprobado
 de45-090 | buena: lo aprobaron | ese aviso dice abgelehnt, rechazado
 de45-092 | a la atención de | ésa pregunta por z. B., no por z. Hd.
+de35-014 | Er sagt, dass er krank ist. | es correcto al hablar; acá se pide la forma del diario, con *sei*
+de21-001 | Ich kann nicht kommen. | acá es en pasado: «no pude ir»

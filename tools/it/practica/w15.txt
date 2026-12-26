@@ -1,0 +1,50 @@
+# 0
+H | Da bambino ___ in campagna. (abitare, io) | abitavo | *Abita-re* más *-vo*: *abitavo*.
+H | Da giovani, i miei nonni ___ molto. (lavorare) | lavoravano | «Ellos»: *-vano*, y la fuerza va en *-ra-*.
+H | Da piccolo tu ___ sempre fino a tardi. (dormire) | dormivi | *Dormi-re* más *-vi*: *dormivi*.
+H | Nel 1990 noi ___ piccoli. (essere) | eravamo | «Éramos»: *eravamo*.
+Q | Pasá al pasado, como costumbre. | Leggo molto. → Da ragazzo ___ molto. | leggevo | *Legge-re* más *-vo*: *leggevo*.
+Q | Pasá al pasado, como costumbre. | Giochiamo a calcio. → Da bambini ___ a calcio. | giocavamo | De *giocare*, sin la *h*: *giocavamo*.
+T | Mi abuelo tenía un perro. | Mio nonno aveva un cane. | *Ave-re* más *-va*: *aveva*.
+T | Cuando era chica vivía en Rosario. (vivir: abitare) | Da piccola abitavo a Rosario. ~ Da bambina abitavo a Rosario. ~ Quando ero piccola abitavo a Rosario. ~ Quando ero piccola, abitavo a Rosario. ~ Quando ero bambina abitavo a Rosario. ~ Quando ero bambina, abitavo a Rosario. ~ Abitavo a Rosario da piccola. ~ Abitavo a Rosario da bambina. ~ Abitavo a Rosario quando ero piccola. ~ Abitavo a Rosario quando ero bambina. | *Da piccola* es «cuando era chica».
+# 1
+H | Da bambino ___ molto sport. (fare, io) | facevo | *Fare* se alarga: *facevo*.
+H | Da bambino ___ sempre la verità. (dire, tu) | dicevi | *Dire* se alarga: *dicevi*.
+H | Da giovane, mio padre ___ troppo caffè. (bere) | beveva | *Bere* se alarga: *beveva*.
+H | Da piccoli ___ i compiti insieme. (fare, noi) | facevamo | *Fare* hace *facevamo*, desde *fac-*.
+# 2
+E | Mentre ___, è suonato il telefono. | dormivo / ho dormito / dormo | Es lo que estaba pasando de fondo: *dormivo*.
+E | Ieri ___ tre caffè. | ho bevuto / bevevo / bevo | Dice cuántos: es algo que pasó.
+E | Da bambino ___ al mare ogni estate. | andavo / sono andato / vado | *Ogni estate*: era costumbre.
+E | ___ e faceva freddo quando siamo usciti. | Pioveva / È piovuto / Piove | Cómo estaba todo: *pioveva*.
+H | Ieri sera ___ un film. (vedere, io) | ho visto | Una vez y terminó: *ho visto*.
+H | Mentre mangiavamo, ___ Marco. (arrivare) | è arrivato | Lo que pasó, sobre el fondo: *è arrivato*.
+T | Estaba cansado y me fui a casa. (estar: essere) | Ero stanco e sono andato a casa. ~ Ero stanco e sono tornato a casa. | *Ero*, cómo estabas; *sono andato*, qué hiciste.
+T | Llovía cuando salí. (yo, un varón) | Pioveva quando sono uscito. ~ Quando sono uscito pioveva. ~ Quando sono uscito, pioveva. | *Pioveva* es el fondo; *sono uscito*, lo que pasó.
+P | ¿Costumbre o una vez? | Andavamo al cinema il sabato. | costumbre / una vez / no se sabe | *Andavamo* y *il sabato*: todos los sábados.
+X | Ieri {andavo=sono andato} dal medico, una volta sola. (yo, un varón) | Una sola vez, ayer: *sono andato*.
+# 3
+P | ¿Desde cuándo lo sabe? | Ho saputo che Anna parte. | se acaba de enterar / lo sabía desde siempre / todavía no lo sabe | *Ho saputo* es «me enteré».
+E | ___ Marco a una festa, due anni fa. (lo conocí) | Ho conosciuto / Conoscevo / Conosco | El día que lo viste por primera vez: *ho conosciuto*.
+E | Non ___ che eri malato! (no sabía) | sapevo / ho saputo / so | No lo tenías en la cabeza: *sapevo*.
+P | ¿Se fue? | È dovuto partire. | sí: tuvo que irse, y se fue / no: tenía que irse y no se fue / no se sabe | *È dovuto partire* cuenta algo que pasó.
+T | Ya conocía a tu hermana. (yo) | Conoscevo già tua sorella. ~ Io conoscevo già tua sorella. ~ Già conoscevo tua sorella. | Desde antes: *conoscevo*, y sin *a*.
+# 4
+E | ___ un caffè, per favore. (pedido amable) | Volevo / Ho voluto / Voleva | «Quería un café»: *volevo* suaviza.
+H | Buongiorno, ___ informazioni sui treni. (cercare, yo: con suavidad) | cercavo | *Cercavo*: pedís con suavidad, como «buscaba».
+P | ¿Es pasado de verdad? | Buongiorno, cercavo il signor Rossi. | no: suena amable / sí: lo buscaba ayer / sí: ya lo encontró | Como nuestro «quería» en un negocio.
+# 5
+P | ¿Dónde se dice así? | Se lo sapevo, non venivo. | al hablar, con confianza / en una carta formal / en ningún lado: está mal | Escrito va *se l'avessi saputo*, que viene más adelante.
+P | ¿Vino o no vino? | Se lo sapevo, non venivo. | vino / no vino / va a venir | Es nuestro «si lo sabía, no venía».
+# 0
+H | Quanti anni ___ tua nonna nel 1960? (avere) | aveva | «Cuántos años tenía»: *aveva*.
+# 1
+T | ¿Qué hacías? (vos, a esa hora) | Che cosa facevi? ~ Cosa facevi? ~ Che facevi? ~ Che cosa stavi facendo? ~ Cosa stavi facendo? | *Fare* se alarga: *facevi*.
+# 2
+E | Ogni domenica ___ dai nonni. (noi) | mangiavamo / abbiamo mangiato | *Ogni domenica*: era costumbre.
+H | Eravamo a tavola quando ___ la luce. (andare via: se cortó) | è andata via | Lo que pasó de golpe: *è andata via*.
+P | ¿Qué estaba de fondo? | Leggevo, quando hai chiamato. | leer / llamar / las dos cosas | *Leggevo* ya estaba pasando; *hai chiamato* lo cortó.
+# 3
+E | Ieri ___ che Marco si sposa. (me enteré) | ho saputo / sapevo / so | «Me enteré» es *ho saputo*.
+# 4
+T | Te quería preguntar una cosa. (con «volere» y «chiedere») | Volevo chiederti una cosa. ~ Ti volevo chiedere una cosa. | *Volevo* pide con suavidad.

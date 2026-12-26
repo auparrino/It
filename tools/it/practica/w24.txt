@@ -1,0 +1,44 @@
+# 0
+H | Spero che ___ anche Marco. (venire) | venga | *Vengo*, sin la *-o* y con *-a*: *venga*.
+H | Voglio che tu ___ la verità. (dire) | dica | *Dico* pasa a *dica*.
+H | Spero che i bambini ___. (dormire) | dormano | «Ellos»: *dorma* más *-no*.
+H | Credo che Anna ___ alle sei. (finire) | finisca | *Finisco* pasa a *finisca*.
+E | Spero che tu ___ il treno. (tomes) | prenda / prendi / prendere | De *prendo*, con la vocal cruzada: *prenda*.
+E | Voglio che voi ___ con lui. (hablen) | parliate / parlate / parlino | Con *voi*, *-iate*: *parliate*.
+Q | Pasalo detrás de «spero che». | Luca parte domani. → Spero che Luca ___ domani. | parta | *Parto* pasa a *parta*.
+Q | Pasalo detrás de «spero che». | Loro capiscono. → Spero che loro ___. | capiscano | *Capisco* da *capisca*, y «ellos», *capiscano*.
+# 1
+P | ¿Por qué dice «lui»? | Penso che lui venga. | porque «venga» sirve para yo, vos y él / porque en italiano siempre va el pronombre / para sonar más formal | Las tres personas tienen la misma forma: hay que decir quién.
+H | Credo che ___ abbia ragione. (vos) | tu | *Abbia* no dice quién: lo dice *tu*.
+# 2
+E | Credo che lui ___ bene italiano. (hable) | parli / parla / parlare | Los en *-are* hacen *-i*: *parli*.
+E | Spero che loro ___ presto. (lleguen) | arrivino / arrivano / arrivare | Los en *-are*, con «ellos», *-ino*: *arrivino*.
+H | Spero che ti ___ la cena. (piacere) | piaccia | *Piaccio* pasa a *piaccia*.
+H | Voglio che lei ___ con noi. (restare) | resti | Los en *-are* hacen *-i*: *resti*.
+T | Espero que llegue pronto. (él; llegar: arrivare) | Spero che arrivi presto. ~ Spero che lui arrivi presto. | *Arrivare* es de los en *-are*: *arrivi*.
+# 3
+E | Spero che ___ vero. (sea) | sia / è / essere | *Essere* hace *sia*.
+E | Credo che ___ fame. (ellos tienen) | abbiano / hanno / abbia | *Abbia* más *-no*: *abbiano*.
+H | Spero che tu ___ bene. (stare) | stia | *Stare* hace *stia*.
+H | Voglio che tutti lo ___. (sapere) | sappiano | *Sappia* más *-no*: *sappiano*.
+H | Spero che ___ un bel film. (essere) | sia | Una sola película: *sia*.
+H | Voglio che voi ___ via subito. (andare) | andiate | Con *voi*, *andiate*.
+X | Spero che Marco {ha=abbia} ragione. | Detrás de *spero che* va *abbia*.
+T | Espero que estés bien. (vos) | Spero che tu stia bene. ~ Spero che stia bene. | *Stare* hace *stia*, y conviene decir *tu*.
+T | Creo que es tarde. | Credo che sia tardi. ~ Penso che sia tardi. | *Essere* hace *sia*, detrás de *credo che*.
+# 4
+P | ¿A quién le habla? | Senta, scusi! | a un desconocido / a un amigo / a varios chicos | *Senta* y *scusi* son la forma de usted.
+H | Mi ___, dottore! (dire, usted: dígame) | dica | «Que usted me diga»: *mi dica*.
+# 5
+E | Spero che tu ___ con la carta. (pagues) | paghi / paga / pagare | Con *h*, para que la *g* siga fuerte.
+H | Voglio che ___ qualcosa. (mangiare, tu) | mangi | *Mangiare* no repite la *i*: *mangi*.
+H | Credo che ___ un'altra casa. (cercare, loro) | cerchino | Con *h*: *cerchino*.
+# 6
+T | Quiero que vengas. | Voglio che tu venga. ~ Voglio che venga. | *Venire* hace *venga*, y conviene decir *tu*.
+T | Es mejor que pagues vos. | È meglio che paghi tu. ~ È meglio che tu paghi. | *È meglio che* más *paghi*.
+E | So che Marco ___ ragione. (tiene) | ha / abbia / avere | *So che* dice algo seguro: va *ha*.
+# 7
+E | Non ___ a dormire. (no me sale) | riesco / posso / so | Lo intentás y no te sale: *riuscire a*.
+E | Stasera non ___ venire: lavoro. | posso / riesco / so | No es que no te salga: no te dejan. *Potere*.
+E | Mio figlio non ___ nuotare. (no aprendió) | sa / può / riesce | Lo que se aprende: *sapere*.
+T | No logro abrir la ventana. (la ventana: la finestra) | Non riesco ad aprire la finestra. ~ Non riesco a aprire la finestra. ~ Io non riesco ad aprire la finestra. | *Riuscire a*, y delante de *a-*, *ad*.

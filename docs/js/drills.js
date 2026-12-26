@@ -1129,6 +1129,7 @@
     if (Banca && id.indexOf("b:") === 0) return Banca.item(id);
     if (Duelli && id.indexOf("duel:") === 0) return Duelli.reviewItem(id);
     if (root.Finos && /^(oido|calco):/.test(id)) return root.Finos.reviewItem(id);
+    if (root.Taller && /^(lug|fza|crece):/.test(id)) return root.Taller.reviewItem(id);
     if (root.Sentido && id.indexOf("sent:") === 0) return root.Sentido.reviewItem(id);
     if (root.Expediente && id.indexOf("caso:") === 0) return root.Expediente.reviewItem(id);   // a paper of a case misread
     if (root.Verbos && id.indexOf("verb:") === 0) return root.Verbos.reviewItem(id);
@@ -1153,6 +1154,7 @@
                !(id.indexOf("own:ct:") === 0 && (state.own[id].it || {}).prompt !== "Completá la palabra")) ||
               (Banca && Banca.loaded() && id.indexOf("b:") === 0 && Banca.item(id)) ||
               (root.Finos && /^(oido|calco):/.test(id) && !!root.Finos.reviewItem(id)) ||
+              (root.Taller && /^(lug|fza|crece):/.test(id) && !!root.Taller.reviewItem(id)) ||
               (root.Sentido && id.indexOf("sent:") === 0 && !!root.Sentido.reviewItem(id)) ||
               (root.Expediente && id.indexOf("caso:") === 0 && !!root.Expediente.reviewItem(id)) ||
               (root.Verbos && id.indexOf("verb:") === 0 && !!root.Verbos.reviewItem(id)) ||

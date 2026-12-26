@@ -1,0 +1,37 @@
+# 0
+E | Mi ___ i film italiani. | piacciono / piace / piaccio | Son varias películas: *piacciono*.
+E | Mi ___ leggere la sera. | piace / piacciono / piaccio | Un verbo cuenta como una sola cosa: *piace*.
+E | Ad Anna ___ i gatti. | piacciono / piace / piacere | Manda *i gatti*, no Anna: *piacciono*.
+H | Ti ___ le canzoni di Mina? (piacere) | piacciono | Manda *le canzoni*: *piacciono*.
+X | {Marco piace=A Marco piace} il calcio. | El que siente el gusto lleva *a*, como en castellano.
+T | Me gusta el mar. | Mi piace il mare. ~ A me piace il mare. | Una sola cosa: *mi piace*.
+T | ¿Te gustan los perros? | Ti piacciono i cani? ~ A te piacciono i cani? | Son varios: *ti piacciono*.
+P | ¿Quién le gusta a quién? | Piaci a Luca. | vos le gustás a Luca / Luca te gusta a vos / a Luca le gusta algo | *Piaci* es «vos gustás».
+# 1
+E | A me piace, a ___ no. (a él) | lui / gli / lo | Para comparar, después de *a*: *lui*.
+X | {Mi non=Non mi} piace la pioggia. (lluvia) | El *non* va primero de todo: *non mi piace*.
+T | A mí me gusta, a ella no. | A me piace, a lei no. | Al comparar, *a me* y *a lei*.
+T | A Marco no le gusta bailar. | A Marco non piace ballare. ~ Non piace ballare a Marco. | Con *a Marco* ya está: no se repite *gli*.
+# 2
+E | Mi è ___ la cena. (gustó) | piaciuta / piaciuto / piaciute | Copia a *la cena*: *piaciuta*.
+E | Mi ___ piaciuti i quadri. | sono / hanno / è | Con *essere*, y son varios: *sono*.
+H | Ti è ___ il film? (piacere) | piaciuto | Copia a *il film*: *piaciuto*.
+X | {Mi ha piaciuto=Mi è piaciuto} il libro. | «Me gustó» va con *essere*.
+T | Me gustaron las fotos. | Mi sono piaciute le foto. ~ Le foto mi sono piaciute. | *Le foto* son varias y femeninas: *piaciute*.
+T | ¿Te gustó la película? | Ti è piaciuto il film? ~ Il film ti è piaciuto? | En italiano, *il film* es masculina.
+# 3
+P | ¿Quién extraña a quién? | Mi manchi. | yo a vos / vos a mí / los dos | «Me faltás»: el que falta es el otro.
+E | Mi ___ due euro. (me hacen falta) | servono / serve / servo | Son dos: *servono*.
+H | Mi ___ i miei amici. (mancare: los extraño) | mancano | Mandan *i miei amici*: *mancano*.
+T | ¿Me extrañás? | Ti manco? ~ Io ti manco? | «¿Te falto?»: *ti manco?*
+T | Necesito una lapicera. (con «servire») | Mi serve una penna. ~ Una penna mi serve. | «Me hace falta»: *mi serve*.
+X | {Ti manco=Mi manchi} tanto, torna presto! (te extraño mucho) | El que falta manda: vos me faltás, *mi manchi*.
+# 4
+P | Te invitan y no podés. ¿Qué decís? | (querés quedar bien) | Mi dispiace, lavoro. / No, non mi piace. / Non mi interessa. | *Mi dispiace* es «lo lamento».
+E | Ti va ___ uscire stasera? | di / a / per | «¿Tenés ganas **de** salir?»: *ti va di*.
+P | ¿Aceptó? | — Vieni a cena? — Volentieri! | sí, con gusto / no puede / lo va a pensar | *Volentieri*: «con gusto».
+H | ___ non posso: ho un esame. (lamentablemente) | Purtroppo | *Purtroppo* avisa la mala noticia.
+# 5
+E | Vieni alla festa? — Sì, ___! | vengo / vado / porto | Vas adonde está el que te invita: *vengo*.
+E | Domani ___ a Roma con mia sorella. (voy; vos te quedás acá) | vado / vengo / porto | Un tercer lugar, donde no está el otro: *vado*.
+T | Mañana voy a tu casa. (con «da») | Domani vengo da te. ~ Vengo da te domani. ~ Io domani vengo da te. | Vas hacia el otro: *vengo*.

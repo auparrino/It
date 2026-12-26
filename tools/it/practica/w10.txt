@@ -1,0 +1,25 @@
+# 0
+E | Vieni con ___? (conmigo) | me / mi / io | Detrás de *con* va *me*.
+E | ___ chiamo stasera. (te) | Ti / Te / Tu | Con un verbo, *ti*: *ti chiamo*.
+E | Questo caffè è per ___. (vos) | te / ti / tu | Detrás de *per* va *te*.
+X | Marco parla sempre di {ti=te}. | Detrás de *di* va *te*.
+T | ¿Me esperás? (esperar: aspettare) | Mi aspetti? ~ Tu mi aspetti? ~ M'aspetti? | Con un verbo, *mi*: *mi aspetti*.
+T | Mi mamá nos llama. (llamar: chiamare) | Mia madre ci chiama. ~ Mia mamma ci chiama. ~ La mia mamma ci chiama. ~ Mamma ci chiama. | «Nos» es *ci*, delante del verbo.
+# 1
+E | Anna? ___ scrivo stasera. (le escribo) | Le / La / Gli | «Le» a ella: *le*.
+E | Marco? ___ telefono domani. (lo llamo por teléfono) | Gli / Lo / Le | *Telefonare* va con *a*: *telefono a Marco*, *gli telefono*.
+E | Marco? ___ chiamo domani. (lo llamo) | Lo / Gli / Le | *Chiamare* va directo: *chiamo Marco*, *lo chiamo*.
+Q | Cambiá «a mia madre» por la palabrita. | Scrivo a mia madre. → ___ scrivo. | Le | *A mia madre* es «a ella»: *le*.
+Q | Cambiá «mia madre» por la palabrita. | Aspetto mia madre. → ___ aspetto. | L' ~ La | *Aspettare* va directo: *la*, que delante de vocal es *l'*.
+P | ¿A quién le habla? | Le dico la verità. | a ella / a él / a mí | *Le* es «a ella»; a él sería *gli*.
+T | Le doy el libro. (a él) | Gli do il libro. ~ Io gli do il libro. | «Le», a él, es *gli*.
+# 2
+E | Le chiavi? Non ___ trovo. | le / la / li | Son varias y femeninas: *le*.
+E | I biglietti? ___ compro io. | Li / Le / Lo | Son varios: *li*.
+Q | Cambiá la cosa por la palabrita. | Compro il pane. → ___ compro. | Lo | *Il pane* es uno y masculino: *lo*.
+T | Los veo mañana. (a ellos) | Li vedo domani. ~ Domani li vedo. | «Los», a ellos, es *li*.
+# 3
+E | Voglio ___ domani. (llamarte) | chiamarti / chiamarmi / chiamarci | «Te» es *ti*, pegado atrás: *chiamarti*. *Chiamarmi* es llamarme.
+Q | Decilo con la palabrita atrás. | Lo posso aiutare. → Posso ___. | aiutarlo | *Aiutare* pierde la *-e* y suma *lo*.
+T | No la conozco. (a ella) | Non la conosco. ~ Io non la conosco. | *Non*, después *la*, y el verbo.
+T | Quiero verte. | Voglio vederti. ~ Ti voglio vedere. ~ Io voglio vederti. | *Vedere* pierde la *-e*: *vederti*. También va adelante de todo.

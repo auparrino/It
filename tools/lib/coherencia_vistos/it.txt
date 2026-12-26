@@ -75,3 +75,7 @@ d13-040 | i suoi libri | acá es «de ellos»: i loro libri; i suoi libri es de 
 g2-out-pro-11 | Gli scrivo domani. | acá es a ella: le scrivo; gli scrivo es a él
 g2-out-pro-11 | Gli scrivo domani | acá es a ella: le scrivo; gli scrivo es a él
 g2-out-acc-10 | Sono arrivati tardi. | acá son varias mujeres: arrivate; arrivati es de un grupo con algún varón
+pi01-035 | Come ti chiami? | acá se le habla de usted a un señor mayor: come si chiama?
+pi14-025 | Non mi interessa. | es italiano correcto; acá se pregunta cómo quedar bien al decir que no
+pi23-023 | Oggi sto bene. | es italiano correcto; la pista pide «mejor»
+pi47-017 | Che ore sono? | es italiano correcto; acá se pregunta cuánto cuesta

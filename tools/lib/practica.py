@@ -25,9 +25,9 @@ import os
 import re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-LENGUA = {"de": "alemán", "el": "griego", "pt": "portugués"}
+LENGUA = {"de": "alemán", "el": "griego", "pt": "portugués", "it": "italiano"}
 # lo que se escribe de dos maneras y vale igual
-GEMELAS = {"pt": [], "de": [("zu Hause", "zuhause"), ("nach Hause", "nachhause"), ("gern", "gerne")]}
+GEMELAS = {"pt": [], "it": [], "de": [("zu Hause", "zuhause"), ("nach Hause", "nachhause"), ("gern", "gerne")]}
 CAMPOS = {"T": 3, "U": 4, ">": 4, "H": 3, "E": 3, "O": 3, "X": 2, "D": 2, "Q": 4, "P": 4}
 
 
@@ -40,7 +40,8 @@ def leer(lang, week, lesson, ya=()):
     if not os.path.exists(f):
         return []
     parte = {}
-    for k, p in enumerate(lesson["parts"]):
+    # una lección sin partes (el italiano avanzado) es una sola
+    for k, p in enumerate(lesson.get("parts") or [{"blocks": range(len(lesson["blocks"]))}]):
         for b in p["blocks"]:
             parte[b] = k
     out, bloque, vistos = [], None, {(i["type"], i["stem"], i["answer"]) for i in ya if i}
