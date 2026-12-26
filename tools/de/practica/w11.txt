@@ -11,32 +11,32 @@ D | Wir haben gestern lange getanzt. | *Getanzt* termina en *-t*: un verbo regul
 Q | Escribí el participio. | machen → ich habe ___ | gemacht | *ge-* + raíz + *-t*.
 Q | Escribí el participio. | spielen → er hat ___ | gespielt | *ge-* + *spiel* + *-t*.
 Q | Escribí el participio. | arbeiten → wir haben ___ | gearbeitet | La raíz termina en *-t*: entra una *e*, *gearbeit-e-t*.
-E | Hast du die Rechnung ___? | bezahlt / gebezahlt / bezahlen | *Bezahlen* empieza con *be-*: no lleva *ge-*.
+H | Hast du die Rechnung ___? (bezahlen) | bezahlt | *Bezahlen* empieza con *be-*: no lleva *ge-*.
 X | Ich habe viel {gelernen=gelernt}. | *Lernen* es regular: termina en *-t*.
 # 2
 Q | Escribí el participio. | trinken → ich habe ___ | getrunken | La *i* pasa a *u*: *getrunken*.
 Q | Escribí el participio. | sprechen → sie hat ___ | gesprochen | La *e* pasa a *o*: *gesprochen*.
 Q | Escribí el participio. | nehmen → er hat ___ | genommen | Cambia entero: *genommen*, con doble *m*.
-E | Ich habe dir einen Brief ___. | geschrieben / geschreibt / geschreiben | *Schreiben*: la *ei* se da vuelta y queda *ie*, *geschrieben*.
-E | Hast du Paul ___? | gesehen / gesieht / geseht | *Sehen* → *gesehen*: la vocal no cambia en el participio.
+H | Ich habe dir einen Brief ___. (schreiben) | geschrieben | *Schreiben*: la *ei* se da vuelta y queda *ie*, *geschrieben*.
+H | Hast du Paul ___? (sehen) | gesehen | *Sehen* → *gesehen*: la vocal no cambia en el participio.
 X | Er hat zu viel {geesst=gegessen}. | *Essen* suma una *g* de más: *gegessen*.
 T | No tomé café. | Ich habe keinen Kaffee getrunken. | *Keinen Kaffee* en el medio y *getrunken* al final.
 T | ¿Hablaste con tu hermana? | Hast du mit deiner Schwester gesprochen? | *Gesprochen* cierra. *Mit deiner Schwester* queda en el medio.
 # 3
-E | Ich habe es nicht ___. (saber) | gewusst / gewissen / gewisst | *Wissen* mezcla: cambia la vocal y termina en *-t*, *gewusst*.
-E | Er hat den Kuchen ___. (traer) | gebracht / gebringt / gebrungen | *Bringen* → *gebracht*, como en inglés *brought*.
+H | Ich habe es nicht ___. (wissen) | gewusst | *Wissen* mezcla: cambia la vocal y termina en *-t*, *gewusst*.
+H | Er hat den Kuchen ___. (bringen) | gebracht | *Bringen* → *gebracht*, como en inglés *brought*.
 H | Woran hast du ___? (denken) | gedacht | *Denken* → *gedacht*: cambia la vocal y lleva *-t*.
 # 4
 Q | Contalo en pasado. | Ich rufe meine Mutter an. | Ich habe meine Mutter angerufen. | El *ge-* se mete en el medio: *an-ge-rufen*.
 Q | Contalo en pasado. | Wir kaufen am Samstag ein. | Wir haben am Samstag eingekauft. | *Ein-ge-kauft*, todo junto y al final.
-E | Hast du dein Zimmer ___? | aufgeräumt / geaufräumt / aufräumt | El *ge-* va entre las dos partes: *aufgeräumt*.
+H | Hast du dein Zimmer ___? (aufräumen) | aufgeräumt | El *ge-* va entre las dos partes: *aufgeräumt*.
 X | Sie hat mich {geabholt=abgeholt}. | *Ab-ge-holt*: el *ge-* en el medio.
 T | A la noche miré televisión. | Am Abend habe ich ferngesehen. ~ Ich habe am Abend ferngesehen. | *Fern-ge-sehen*, en una palabra.
 D | Ich habe gestern viel eingekauft. | Se oye el *ge* en el medio: *ein-ge-kauft*.
 # 5
-E | Wir haben Oma ___. | besucht / gebesucht / besuchen | *Besuchen* empieza con *be-*: sin *ge-*.
-E | Sie hat eine Stunde ___. | telefoniert / getelefoniert / telefonieren | Los que terminan en *-ieren* no llevan *ge-*: *telefoniert*.
-E | Hast du das ___? | verstanden / geverstanden / versteht | *Verstehen* empieza con *ver-*: sin *ge-*, y termina en *-en*.
+H | Wir haben Oma ___. (besuchen) | besucht | *Besuchen* empieza con *be-*: sin *ge-*.
+H | Sie hat eine Stunde ___. (telefonieren) | telefoniert | Los que terminan en *-ieren* no llevan *ge-*: *telefoniert*.
+H | Hast du das ___? (verstehen) | verstanden | *Verstehen* empieza con *ver-*: sin *ge-*, y termina en *-en*.
 X | Ich habe die Stadt {gefotografiert=fotografiert}. | *-ieren* y *ge-* no van juntos.
 T | No entendí la pregunta. (la pregunta: die Frage) | Ich habe die Frage nicht verstanden. | *Nicht* justo antes de *verstanden*, que no lleva *ge-*.
 # 6
@@ -47,3 +47,17 @@ Q | Decilo empezando por «Zuerst». | Ich habe zuerst gefrühstückt. | Zuerst 
 Q | Decilo empezando por «Danach». | Wir haben danach geputzt. | Danach haben wir geputzt. | *Danach* es «después de eso», y el verbo le sigue.
 O | (Después leí un libro.) | Dann habe ich ein Buch gelesen. / Dann ich habe ein Buch gelesen. / Dann habe ich gelesen ein Buch. | *Dann*, *habe*, *ich*… y *gelesen* cierra.
 X | Zuerst {wir haben=haben wir} eingekauft. | Después de *zuerst* va el verbo.
+# 0
+Q | Hacela pregunta. | Du hast gut geschlafen. | Hast du gut geschlafen? | *Hast* pasa adelante y *geschlafen* no se mueve.
+Q | Decí que no. | Ich habe den Film gesehen. | Ich habe den Film nicht gesehen. | *Nicht* justo delante de *gesehen*.
+# 1
+T | ¿Qué hiciste ayer? | Was hast du gestern gemacht? | *Was*, *hast*, *du*… y *gemacht* al final.
+# 2
+Q | Contalo en pasado. | Sie liest ein Buch. | Sie hat ein Buch gelesen. | *Lesen* → *gelesen*: la vocal vuelve a la *e*.
+X | Hast du meinen Brief {gelest=gelesen}? | *Lesen* termina en *-en* también en el participio.
+# 4
+T | ¿Ya hiciste las compras? (ya: schon) | Hast du schon eingekauft? | *Ein-ge-kauft*, en una palabra y al final.
+# 5
+Q | Contalo en pasado. | Ich bezahle die Rechnung. | Ich habe die Rechnung bezahlt. | *Be-* no deja entrar el *ge-*: *bezahlt*.
+# 7
+T | Primero cociné y después leí. | Zuerst habe ich gekocht und dann habe ich gelesen. ~ Zuerst habe ich gekocht, dann habe ich gelesen. ~ Zuerst habe ich gekocht und dann gelesen. | *Zuerst habe ich*, *dann habe ich*: el verbo, siempre segundo.

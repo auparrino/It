@@ -41,3 +41,17 @@ E | Im Restaurant ___ ich immer Suppe. | bestelle / bitte / verlange | Pedir com
 X | Ich habe ihn {für=um} Hilfe gebeten. | *Jemanden **um** etwas bitten*: la persona en acusativo y la cosa con *um*.
 T | Le pidió ayuda a su hermana. | Er hat seine Schwester um Hilfe gebeten. ~ Sie hat ihre Schwester um Hilfe gebeten. ~ Er bat seine Schwester um Hilfe. ~ Sie bat ihre Schwester um Hilfe. | Al revés que en castellano: la persona va directa, y la ayuda con *um*.
 H | Der Lehrer hat mich ___, lauter zu sprechen. (pidió) | gebeten | *Bitten, bat, gebeten*. *Geboten* es de *bieten*, «ofrecer».
+# 0
+X | Entweder kommst du mit, {weder=oder} du bleibst hier. | La pareja de *entweder* es *oder*.
+# 1
+Q | Uní con «weder … noch». | Sie trinkt keinen Kaffee. Sie trinkt keinen Tee. | Sie trinkt weder Kaffee noch Tee. | *Keinen* desaparece las dos veces: ya niega *weder*.
+# 2
+Q | Uní con «sowohl … als auch». | Er mag Tee. Er mag Kaffee. | Er mag sowohl Tee als auch Kaffee. | *Sowohl* va delante de la primera cosa que sumás.
+# 3
+Q | Uní con «nicht nur …, sondern auch». | Sie spricht Deutsch. Sie spricht auch Italienisch. | Sie spricht nicht nur Deutsch, sondern auch Italienisch. | *Nicht nur* va pegado a *Deutsch*, que es lo que se suma.
+# 4
+Q | Uní con «zwar …, aber». | Das Auto ist alt. Es fährt gut. | Das Auto ist zwar alt, aber es fährt gut. ~ Zwar ist das Auto alt, aber es fährt gut. | Primero concedés que es viejo; *aber* lo compensa.
+# 5
+Q | Uní con «je … desto». | Man wird alt. Man schläft wenig. | Je älter man wird, desto weniger schläft man. ~ Je älter man wird, umso weniger schläft man. | *Wird* cierra la primera parte y *schläft* va enseguida de *desto weniger*.
+T | Cuanto más estudio, más preguntas tengo. | Je mehr ich lerne, desto mehr Fragen habe ich. ~ Je mehr ich studiere, desto mehr Fragen habe ich. ~ Je mehr ich lerne, umso mehr Fragen habe ich. | *Fragen* va pegado a *mehr*, y después el verbo.
+D | Entweder du kommst jetzt, oder wir gehen allein. | *Entweder … oder*: hay que elegir.

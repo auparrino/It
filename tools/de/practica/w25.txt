@@ -42,3 +42,8 @@ E | Das ___ stimmen, aber ich bin nicht sicher. (podría) | könnte / konnte / k
 H | Eigentlich ___ ich jetzt arbeiten. (tendría que) | müsste | «Tendría que», y no lo estás haciendo: *müsste*, con diéresis.
 # 8
 Q | Contá tu sueño: «(viajar) por el mundo». | Am liebsten ___ ich um die Welt ___. | würde || reisen | *Würde* segundo y *reisen* al final.
+# 3
+T | Si no lloviera, iríamos al parque. | Wenn es nicht regnen würde, würden wir in den Park gehen. ~ Wenn es nicht regnete, würden wir in den Park gehen. ~ Wenn es nicht regnen würde, gingen wir in den Park. | *Regnen würde* cierra y *würden* abre: los dos se tocan en la coma.
+Q | Decilo empezando por «Ich würde». | Wenn ich Zeit hätte, würde ich dich besuchen. | Ich würde dich besuchen, wenn ich Zeit hätte. | Si la parte de *wenn* va segunda, *ich* vuelve al primer lugar.
+Q | Imaginalo: empezá con «Wenn». | Du bist nicht hier. Ich bin nicht glücklich. | Wenn du hier wärst, wäre ich glücklich. ~ Wenn du hier wärest, wäre ich glücklich. | *Wärst, wäre*: los dos *nicht* se van.
+E | Wenn du mich fragen würdest, ___ ich ja sagen. | würde / werde / wurde | Todo es imaginado: *würde*, con puntitos.

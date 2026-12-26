@@ -42,8 +42,8 @@ O | (El que ríe último ríe mejor.) | Wer zuletzt lacht, lacht am besten. / We
 X | Wer {kommt zu spät=zu spät kommt}, bekommt nichts. | *Wer*, «el que», manda el verbo al final.
 T | El que no quiere puede irse. | Wer nicht will, kann gehen. ~ Wer nicht will, der kann gehen. ~ Wer nicht möchte, kann gehen. | *Will* cierra y *kann* abre.
 # 9
-E | Nach der Arbeit bin ich ___. | todmüde / steinmüde / blitzmüde | Muerto de cansancio: *tod-*.
-E | Im Keller war es ___. | stockdunkel / eisdunkel / toddunkel | Cada una tiene la suya: *stock-* va con *dunkel*.
+E | Nach der Arbeit bin ich ___. | todmüde / eiskalt / steinreich | Muerto de cansancio: *tod-*.
+E | Im Keller war es ___. | stockdunkel / blitzschnell / nagelneu | Una boca de lobo: *stock-* va con *dunkel*.
 H | Das Wasser ist ___kalt! | eis | Como el hielo: *eiskalt*.
 H | Der Mann hat zehn Häuser, er ist ___reich. | stein | *Steinreich*, forrado. «Rico como las piedras».
 D | Ich verstehe nur Bahnhof. | Así, entera: «no entiendo nada».

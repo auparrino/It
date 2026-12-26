@@ -38,3 +38,16 @@ D | Er sagte, er habe keine Zeit gehabt. | *Habe* y *hatte* se parecen al oído:
 D | Die Polizei teilte mit, der Täter sei gefasst. | *Sei*, y no *ist*: lo dice la policía.
 Q | Pasalo a lo que dijo otro, como en un diario. | Die Firma teilt mit: «Der Termin fällt aus.» | Die Firma teilt mit, der Termin falle aus. ~ Die Firma teilte mit, der Termin falle aus. | *Fällt* pierde la diéresis en la forma de citar: *falle*, y *aus* sigue al final.
 T | El vocero confirmó que la reunión es mañana. (el vocero: der Sprecher; la reunión: die Sitzung) | Der Sprecher bestätigte, dass die Sitzung morgen ist. ~ Der Sprecher hat bestätigt, dass die Sitzung morgen ist. ~ Der Sprecher bestätigte, die Sitzung sei morgen. ~ Der Sprecher bestätigte, dass die Sitzung morgen sei. | Con *dass*, el verbo al final. En un diario, *sei*.
+# 0
+T | Dice que no sabe nada. (ella; como en un diario) | Sie sagt, sie wisse nichts. | *Wissen* → *sie wisse*: raíz y *-e*.
+# 1
+T | El vocero dice que la situación es seria. (el vocero: der Sprecher; la situación: die Lage; serio: ernst; como en un diario) | Der Sprecher sagt, die Lage sei ernst. ~ Der Sprecher sagt, dass die Lage ernst sei. | *Sei* deja claro que lo dice él.
+# 3
+X | Er sagte, er {sei=habe} nichts gesehen. | *Sehen* va con *haben*: *er habe … gesehen*.
+X | Sie sagte, sie {habe=sei} zu Hause geblieben. | *Bleiben* va con *sein*: *sie sei … geblieben*.
+# 5
+Q | Contalo: empezá con «Er sagt, dass». Cambiá lo que haga falta. | «Mein Bruder hilft mir.» | Er sagt, dass sein Bruder ihm hilft. ~ Er sagt, dass ihm sein Bruder hilft. ~ Er sagt, dass sein Bruder ihm helfe. | *Mein* → *sein* y *mir* → *ihm*: cambia todo lo que miraba desde él.
+# 6
+Q | Contá la pregunta: empezá con «Sie fragte». | «Warum hat er gelogen?» (gelogen: mentido) | Sie fragte, warum er gelogen habe. ~ Sie fragte, warum er gelogen hat. ~ Sie fragte, warum er gelogen hätte. | *Warum* abre, y el auxiliar pasa al final.
+Q | Contá la pregunta: empezá con «Der Reporter wollte wissen». | «Ist die Straße gesperrt?» (gesperrt: cortada) | Der Reporter wollte wissen, ob die Straße gesperrt sei. ~ Der Reporter wollte wissen, ob die Straße gesperrt ist. | De sí o no: *ob*, y *sei* al final.
+E | Er wollte wissen, ___ sie angekommen sei. (la hora) | wann / als / wenn | «Cuándo», de pregunta, es *wann*, también al contarla.

@@ -26,3 +26,10 @@ P | ¿Cuál dirías en un asado? | (por la huelga) | wegen dem Streik / infolge 
 Q | Pasalo a la charla, con «weil». | Aufgrund der hohen Preise kaufen die Leute weniger. | Die Leute kaufen weniger, weil die Preise hoch sind. ~ Weil die Preise hoch sind, kaufen die Leute weniger. | La cosa vuelve a ser una frase: *die Preise hoch sind*.
 D | Angesichts der Krise senkt die Firma die Preise. | *Angesichts* ocupa el primer lugar, y *senkt* le sigue.
 D | Er kam herein, ohne dass wir ihn hörten. | *Ohne dass*, y el verbo al final.
+# 7
+Q | Uní las dos ideas con «ohne … zu». | Er fuhr weg. Er sagte nichts. | Er fuhr weg, ohne etwas zu sagen. | *Ohne* ya niega: *nichts* pasa a *etwas*.
+Q | Uní las dos ideas con «ohne dass». | Sie ging. Niemand merkte es. | Sie ging, ohne dass es jemand merkte. ~ Sie ging, ohne dass jemand es merkte. | *Niemand* pasa a *jemand*, porque *ohne* ya niega.
+Q | Uní las dos ideas con «anstatt dass». | Die Chefs sparen nicht. Die Angestellten müssen sparen. (empezá por «Die Angestellten») | Die Angestellten müssen sparen, anstatt dass die Chefs sparen. ~ Die Angestellten müssen sparen, statt dass die Chefs sparen. | Son dos distintos: *anstatt dass*, con el verbo al final.
+E | Er kam herein, ohne ___ grüßen. | zu / dass / nicht zu | El mismo entra y no saluda: *ohne zu*. *Nicht* sobra.
+# 1
+Q | Pasalo a la charla, con «weil». | Infolge des Unfalls ist die Straße gesperrt. | Die Straße ist gesperrt, weil es einen Unfall gab. ~ Die Straße ist gesperrt, weil es einen Unfall gegeben hat. ~ Weil es einen Unfall gab, ist die Straße gesperrt. | Hace falta un verbo: *es gab einen Unfall*, y *gab* se va al final.

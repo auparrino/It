@@ -38,7 +38,18 @@ O | (Trabajó más que yo.) | Er hat mehr gearbeitet als ich. / Er hat mehr gear
 Q | Uní las dos con un relativo, al final. | Ich habe eine Frau getroffen. Sie kennt dich. | Ich habe eine Frau getroffen, die dich kennt. | La parte larga va detrás de *getroffen*.
 # 8
 E | Ich habe heute Nacht ___ geschlafen. (casi nada) | kaum / keineswegs / nirgends | «Apenas»: *kaum*.
-E | Ich kann meinen Schlüssel ___ finden. | nirgends / kaum jemand / keineswegs | «En ningún lado»: *nirgends*.
+E | Ich kann meinen Schlüssel ___ finden. (en ningún lado) | nirgends / niemand / nichts | «En ningún lado»: *nirgends*.
 E | Das ist ___ sicher. (de ninguna manera; en un informe) | keineswegs / nirgends / nie | *Keineswegs* es el «para nada» de los textos.
 D | Dem Kind hat niemand geholfen. | *Dem Kind* va primero, pero es el que recibe.
 D | Gestern hat mir mein Bruder geholfen. | *Hat mir* suena pegado.
+# 3
+X | Er ist heute {gekommen nicht=nicht gekommen}. | *Nicht* va justo delante de *gekommen*, que cierra.
+Q | Negá toda la oración. | Sie arbeitet heute im Büro. | Sie arbeitet heute nicht im Büro. | Detrás del tiempo y delante del lugar.
+# 6
+Q | Decilo empezando por «Das Buch». | Ich habe das Buch meiner Schwester geschenkt. | Das Buch habe ich meiner Schwester geschenkt. | El libro ocupa el primer lugar: después, *habe ich*.
+# 2
+T | Mañana viajo a Berlín con mi hermana. (viajar: fahren) | Ich fahre morgen mit meiner Schwester nach Berlin. ~ Morgen fahre ich mit meiner Schwester nach Berlin. | Cuándo, con quién, adónde: el lugar, siempre último.
+# 0
+T | ¿Me lo das? (a un amigo; «lo»: es) | Gibst du es mir? ~ Kannst du es mir geben? | *Es mir*: primero la cosa, al revés que «me lo».
+# 7
+O | (Me contó que se muda a Viena.) | Sie hat mir erzählt, dass sie nach Wien zieht. / Sie hat mir, dass sie nach Wien zieht, erzählt. / Sie hat erzählt mir, dass sie nach Wien zieht. | *Erzählt* cierra su parte, y lo largo queda afuera, detrás.

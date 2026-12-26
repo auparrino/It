@@ -8,10 +8,10 @@ E | Lena ___ Gitarre. | spielt / spiele / spielst | Lena es «ella»: *-t*.
 E | ___ lernst Deutsch. | Du / Ihr / Er | La *-st* es de *du*.
 H | Meine Eltern ___ viel. (arbeiten) | arbeiten | Son dos: *-en*, igual que el infinitivo.
 # 1
-E | Du ___ zu viel. | arbeitest / arbeitst / arbeitet | La raíz termina en *-t*: entra una *e* para poder decirlo, *arbeitest*.
+H | Du ___ zu viel. (arbeiten) | arbeitest | La raíz termina en *-t*: entra una *e* para poder decirlo, *arbeitest*.
 X | Er {arbeitt=arbeitet} heute. | Dos *t* seguidas no se pueden decir: *arbeit-e-t*.
 # 2
-E | ___ du Zeit? | Hast / Habst / Hat | *Haben* pierde la *b* con *du*: *hast*.
+H | ___ du Zeit? (haben) | Hast | *Haben* pierde la *b* con *du*: *hast*.
 X | Er {habt=hat} einen Hund. | Con *er*, *hat*, sin *b*. *Habt* es de *ihr*.
 # 6
 E | Ich habe ___ Zeit. | keine / nicht / kein | Negás un sustantivo: *kein-*. *Die Zeit* → *keine*.

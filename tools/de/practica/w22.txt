@@ -38,3 +38,7 @@ E | In zwei Wochen habe ich Urlaub. Ich freue mich ___ die Reise. | auf / über 
 E | Danke für das Geschenk! Ich habe mich sehr ___ gefreut. | darüber / darauf / davon | Ya lo recibiste: *sich freuen **über***, y como es una cosa, *darüber*.
 # 8
 H | Mein Chef ist sehr zufrieden ___ mir. | mit | «Contento con» es *zufrieden mit*, con dativo: *mit mir*.
+# 0
+D | Ich freue mich auf das Wochenende. | *Auf*: todavía no llegó, lo esperás.
+# 0
+E | Ich ärgere mich ___ den Lärm. | über / auf / von | «Enojarse por» es *sich ärgern über*, con acusativo.

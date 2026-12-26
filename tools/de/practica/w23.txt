@@ -35,3 +35,6 @@ O | (Creo que va a venir.) | Ich glaube, dass er kommen wird. / Ich glaube, dass
 # 0
 E | Sie will Ärztin ___. | werden / sein / bleiben | «Quiere ser médica» cuando sea grande: llegar a ser es *werden*.
 H | Im Winter ___ es früh dunkel. | wird | «Se hace de noche»: algo que cambia es *werden*, acá *wird*.
+# 0
+Q | Unilo con «als». | Ich war klein. Ich wohnte in Rosario. (empezá por «Als») | Als ich klein war, wohnte ich in Rosario. | *War, wohnte*: verbo, coma, verbo.
+D | Als ich klein war, hatte ich einen Hund. | *Als*, una época que pasó una sola vez.

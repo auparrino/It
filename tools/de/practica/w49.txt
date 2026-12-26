@@ -43,3 +43,23 @@ E | Diese Methode ___ oft Anwendung. | findet / kommt / steht | «Se aplica»: *
 E | Heute ___ ein neues Modell zur Diskussion. | steht / stellt / findet | Está en discusión: *stehen*. Con *stellen* alguien lo pone.
 D | Es handelt sich um ein neues Problem. | *Es handelt sich um*: la frase entera, sin cortes.
 D | Es ist davon auszugehen, dass er recht hat. | *Auszugehen*: el *zu* suena en el medio.
+# 0
+Q | Empezá con «Es wird angenommen, dass». | Die Zahl steigt weiter. | Es wird angenommen, dass die Zahl weiter steigt. ~ Es wird angenommen, dass die Zahl weiter steigen wird. | «Se supone que»: nadie aparece, y *steigt* va al final.
+Q | Empezá con «In dieser Arbeit wird untersucht, ob». | Hilft die Methode den Kindern? | In dieser Arbeit wird untersucht, ob die Methode den Kindern hilft. | La pregunta del trabajo se mete con *ob*, y *hilft* cierra.
+T | Se afirma que el método funciona. (con «Es wird»; la palabra: behaupten) | Es wird behauptet, dass die Methode funktioniert. | *Es wird behauptet, dass*, y el verbo al final.
+# 1
+Q | Empezá con «Daraus ergibt sich, dass». | Weitere Studien sind nötig. | Daraus ergibt sich, dass weitere Studien nötig sind. | «De ahí resulta que»: *daraus* ocupa el lugar del *es*.
+Q | Empezá con «Es lässt sich feststellen, dass». | Die Kosten sind gesunken. | Es lässt sich feststellen, dass die Kosten gesunken sind. | «Se puede constatar que»: *gesunken sind*, los dos al final.
+# 2
+Q | Empezá con «Es sei darauf hingewiesen, dass». | Die Gruppe war sehr klein. | Es sei darauf hingewiesen, dass die Gruppe sehr klein war. | «Cabe señalar que»: la fórmula entera, y *war* cierra.
+# 3
+T | No hay que subestimar el problema. (con «ist … zu»; subestimar: unterschätzen) | Das Problem ist nicht zu unterschätzen. | *Unterschätzen* no se parte: *zu* va delante.
+X | Dieses Ergebnis {hat=ist} schwer zu erklären. | Manda la cosa, no la persona: *sein … zu*.
+# 4
+Q | Decilo con «haben … zu». | Alle müssen das Formular ausfüllen. | Alle haben das Formular auszufüllen. | La persona manda: *haben*, y *auszufüllen* al final.
+Q | Achicalo: ponelo adelante, con «zu». | die Punkte, die man besprechen muss → die … Punkte | die zu besprechenden Punkte | «Los puntos a tratar»: *besprechend* + *-en*.
+# 5
+E | Aus den Daten kann man einen Schluss ___. | ziehen / stellen / bringen | «Sacar una conclusión»: *einen Schluss ziehen aus*.
+Q | Decilo con «in Betracht ziehen». | Man sollte beide Fälle berücksichtigen. | Man sollte beide Fälle in Betracht ziehen. | *In Betracht ziehen* junto, al final, detrás de los casos.
+# 6
+Q | Empezá con «Ich weiß nicht, wann». | Wann tritt das Gesetz in Kraft? | Ich weiß nicht, wann das Gesetz in Kraft tritt. | *In Kraft* queda pegado antes de *tritt*, que cierra.

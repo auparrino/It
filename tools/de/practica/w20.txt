@@ -39,12 +39,12 @@ E | Ich muss Geld ___. (sacar del cajero) | abheben / überweisen / bezahlen | S
 P | En el banco te dicen «Bitte unterschreiben Sie hier». ¿Qué hacés? | Bitte unterschreiben Sie hier. | firmás / pagás / esperás tu turno | *Unter* es debajo y *schreiben*, escribir: firmar.
 Q | Pedilo de usted, con «Ich möchte». | (abrir una cuenta) | Ich möchte ein Konto eröffnen. ~ Ich möchte bitte ein Konto eröffnen. | *Ein Konto eröffnen*, con el verbo al final.
 # 7
-E | Ich war gestern ___ Ana. | bei / zu / mit | Estabas en lo de una persona: *bei*.
+E | Ich war gestern ___ Ana. (en su casa) | bei / zu / mit | Estabas en lo de una persona: *bei*.
 E | Kommst du mit ___ Kino? | ins / im / zu | Vas adentro: *in das* → *ins*.
 Q | Decí de dónde venís. | Ich war beim Arzt. → Ich komme ___ Arzt. | vom ~ von dem | *Zum, beim, vom*: el trío de las personas.
 Q | Decí adónde vas. | Ich wohne in der Schweiz. → Ich fahre ___ Schweiz. | in die | Adónde: *in* + acusativo, porque *die Schweiz* lleva artículo.
 # 8
-E | Ich komme ___ einer Stunde zurück. | in / nach / seit | Dentro de una hora, contando desde ahora: *in*.
+E | Ich komme ___ einer Stunde zurück. (contando desde ahora) | in / nach / seit | Dentro de una hora, contando desde ahora: *in*.
 E | ___ Montag habe ich Urlaub. (a partir del) | Ab / Seit / Bis | De ahí para adelante: *ab*.
 E | Das Amt ist ___ zwölf Uhr offen. (hasta) | bis / ab / um | Hasta un límite: *bis*.
 T | Dentro de dos semanas viajo a Austria. (viajar: fahren) | In zwei Wochen fahre ich nach Österreich. ~ Ich fahre in zwei Wochen nach Österreich. | *In* es «dentro de». El tiempo va antes del lugar.

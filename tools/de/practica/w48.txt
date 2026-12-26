@@ -42,3 +42,19 @@ Q | Uní las dos ideas con «dass». | Bist du dir bewusst? Es ist gefährlich. 
 T | Soy consciente del problema. | Ich bin mir des Problems bewusst. | *Des Problems*, sin ninguna otra palabra para «de».
 D | Ich bin stolz darauf, dass du es geschafft hast. | *Darauf, dass*: así se arma «orgulloso de que».
 D | Sie hat keine Angst vor der Prüfung. | *Vor der*: miedo a, con dativo.
+# 0
+Q | Uní las dos ideas con «darauf, wie». | Ich bin gespannt. Wie reagiert sie? | Ich bin gespannt darauf, wie sie reagiert. ~ Ich bin darauf gespannt, wie sie reagiert. | *Gespannt auf* + frase = *darauf*; y *reagiert* pasa al final.
+E | Bist du wütend ___ mich? | auf / mit / von | «Enojado **con**» es *wütend auf*.
+# 1
+E | Wir sind ___ dem Hotel zufrieden. | mit / von / für | *Zufrieden mit*, con dativo: *dem Hotel*.
+T | Él es responsable del proyecto. (el proyecto: das Projekt) | Er ist für das Projekt verantwortlich. ~ Er ist verantwortlich für das Projekt. | *Verantwortlich für*, no *von*.
+# 2
+Q | Uní las dos ideas con «damit einverstanden, dass». | Ich bin einverstanden. Wir fahren später. | Ich bin damit einverstanden, dass wir später fahren. | *Einverstanden mit* → *damit*, y *fahren* al final.
+Q | Uní las dos ideas con «daran gewöhnt, … zu». | Er ist es gewöhnt. Er arbeitet nachts. (nachts: de noche) | Er ist daran gewöhnt, nachts zu arbeiten. | *Gewöhnt an* → *daran*. Es la misma persona: *zu arbeiten*.
+X | Ich bin {damit=davon} überzeugt, dass es klappt. | *Überzeugt von*: *davon*.
+# 3
+Q | Uní las dos ideas con «davor, … zu». | Er hat Angst. Er macht einen Fehler. | Er hat Angst davor, einen Fehler zu machen. | *Angst vor* → *davor*, y *zu machen* cierra.
+Q | Uní las dos ideas con «die Hoffnung, dass». | Sie hat die Hoffnung. Alles wird besser. | Sie hat die Hoffnung, dass alles besser wird. | «La esperanza de que»: *dass*, con *wird* al final.
+T | ¿Tenés ganas de un café? | Hast du Lust auf einen Kaffee? | *Lust auf* + acusativo: *einen Kaffee*.
+# 4
+Q | Pasalo al sustantivo. | Ich interessiere mich für Musik. → mein Interesse ___ Musik | an | El verbo lleva *für*; el sustantivo, *an*.

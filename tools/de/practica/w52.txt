@@ -1,6 +1,6 @@
 # 0
 E | Trotz ___ Wetters gingen wir spazieren. | des schlechten / dem schlechtem / das schlechte | *Trotz* + genitivo: *des*, y el adjetivo en *-en*.
-E | Ich habe mit einem neuen ___ gesprochen. | Kollegen / Kollege / Kolleges | *Der Kollege* suma *-n* siempre que no es el que hace.
+H | Ich habe mit einem neuen ___ gesprochen. (der Kollege) | Kollegen | *Der Kollege* suma *-n* siempre que no es el que hace.
 E | Ohne einen guten ___ sagt er nicht ab. | Grund / Grundes / Gründe | *Ohne* + acusativo: *einen guten Grund*.
 X | Er wohnt seit {letztes=letztem} Jahr hier. | *Seit* + dativo, y sin artículo la *-m* va en el adjetivo.
 X | Kennst du den Namen des {Student=Studenten}? | *Der Student* lleva *-en* también en genitivo.
@@ -31,7 +31,7 @@ P | En el examen dice «Kreuzen Sie an». ¿Qué hacés? | Kreuzen Sie die richt
 P | En el examen dice «Bearbeitungszeit: 65 Minuten». ¿Qué es? | Bearbeitungszeit: 65 Minuten | el tiempo que tenés / el tiempo que falta para empezar / lo que dura el audio | *Bearbeiten* es trabajar en algo.
 # 6
 E | Meines ___ ist das keine gute Lösung. | Erachtens / Meinung / Ansicht | *Meines Erachtens*, fijo. Con *Meinung* sería *meiner Meinung nach*.
-E | ___ spricht, dass viele keinen Computer haben. | Dagegen / Dafür / Darüber | «En contra está que»: *dagegen spricht, dass*.
+E | (en contra) ___ spricht, dass viele keinen Computer haben. | Dagegen / Dafür / Darüber | «En contra está que»: *dagegen spricht, dass*.
 Q | Da tu opinión con «Meiner Meinung nach». | Das ist ein Fehler. | Meiner Meinung nach ist das ein Fehler. | Ocupa el primer lugar: después va *ist*.
 Q | Contradecí con «Dem ist entgegenzuhalten, dass». | Nicht alle haben Internet. | Dem ist entgegenzuhalten, dass nicht alle Internet haben. | «A eso cabe responder que»: *haben* va al final.
 # 7

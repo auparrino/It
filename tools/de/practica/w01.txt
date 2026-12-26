@@ -47,3 +47,16 @@ P | Le hablás a un nene. | ¿du o Sie? | du / Sie / cualquiera de los dos | A l
 P | Le hablás al empleado del banco. | ¿du o Sie? | Sie / du / cualquiera de los dos | A un adulto que no conocés, *Sie*, aunque sea joven.
 P | ¿Cuál es para el señor Klein, que no conocés? | (preguntarle cómo está) | Wie geht es Ihnen? / Wie geht es dir? / Wie geht's dir? | *Ihnen*, con mayúscula, es el «le» de *Sie*.
 X | Wie geht es {dir=Ihnen}, Herr Klein? | *Herr Klein* es señor y apellido: va de usted, *Ihnen*.
+# 3
+P | Te despedís de tu profesora, de usted. | ¿Qué decís? | Auf Wiedersehen! / Tschüss, du! / Guten Tag! | *Auf Wiedersehen* es el «hasta luego» formal. Al irte no va *Guten Tag*.
+H | ___ Tag, Herr Müller! (de día) | Guten | *Tag* lleva *Guten*, como *Morgen* y *Abend*.
+Q | Escribí en alemán. | «¡Buenas noches!» (te vas a dormir) | Gute Nacht! | *Gute*, sin la *-n*, porque es *die Nacht*.
+# 4
+Q | Escribí en alemán. | «Sí, por favor.» | Ja, bitte. ~ Ja, bitte! | *Bitte* sirve para pedir, para aceptar y para decir «de nada».
+# 5
+Q | Preguntale cómo está a un amigo. | (¿Cómo andás?) | Wie geht es dir? ~ Wie geht's? ~ Wie geht's dir? | Se pregunta «¿cómo te va?»: *dir*.
+Q | Preguntale cómo está a la señora Klein. | (¿Cómo está usted?) | Wie geht es Ihnen? ~ Wie geht es Ihnen, Frau Klein? | De usted, *Ihnen*, con mayúscula.
+# 1
+P | ¿Cómo suena la «s» de *Sonne*? | Sonne (sol) | como un zumbido de abeja / como la s de «sol» / como «sh» | Delante de una vocal, la *s* alemana zumba.
+P | ¿Cómo empieza *Spanien*? | Spanien (España) | «shp» / «sp» / «esp» | Al principio, *sp* suena «shp», igual que *st* suena «sht».
+D | Auf Wiedersehen, Herr Weber! | La *w* suena como una v con los dientes: *Wiedersehen*, *Weber*.

@@ -48,3 +48,5 @@ T | Mis padres no me dejan ir. | Meine Eltern lassen mich nicht gehen. ~ Meine E
 X | Wir lassen die Wohnung {zu streichen=streichen}. | Con *lassen* no va *zu*.
 D | Hier wird nicht geraucht. | «Acá no se fuma»: *wird*, y nadie nombrado.
 D | Der Park wurde von den Kindern gepflegt. | *Wurde*, con u; *würde* sonaría con la boca más cerrada.
+# 3
+T | El puente se construyó hace cien años. (el puente: die Brücke) | Die Brücke wurde vor hundert Jahren gebaut. ~ Die Brücke wurde vor 100 Jahren gebaut. ~ Vor hundert Jahren wurde die Brücke gebaut. | *Wurde … gebaut*, y «hace» es *vor*.

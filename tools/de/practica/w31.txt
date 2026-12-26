@@ -24,7 +24,7 @@ X | Das Kabel {hat=ist} schon ersetzt worden. | *Worden* va con *sein*, nunca co
 T | Ya entregaron los repuestos. (entregar: liefern, geliefert) | Die Ersatzteile sind schon geliefert worden. ~ Die Ersatzteile wurden schon geliefert. | No decís quién: *sind … geliefert worden*.
 # 4
 E | Das Haus ist verkauft ___. | worden / geworden / werden | Hay otro participio antes, *verkauft*: *worden*.
-E | Es ist kalt ___. | geworden / worden / gewerden | *Werden* está solo y es «ponerse»: *geworden*.
+H | Es ist kalt ___. (werden) | geworden | *Werden* está solo y es «ponerse»: *geworden*.
 X | Sie ist Ärztin {worden=geworden}. | Se hizo médica: *werden* solo, *geworden*.
 X | Er ist gestern operiert {geworden=worden}. | Lo operaron: detrás de *operiert*, *worden*.
 # 5
@@ -45,3 +45,13 @@ E | Die Preise sind zu ___. | hoch / groß / laut | Los precios son *hoch*, como
 E | Sprich bitte ___, sie schläft! | leise / niedrig / klein | «Hablá bajo»: la voz es *leise*.
 D | Die Tür muss sofort repariert werden. | *Repariert werden* cierra la frase.
 D | Der Fernseher ist gestern geliefert worden. | *Worden*, sin *ge-*: hay otro participio antes.
+# 0
+Q | Pasalo a la voz pasiva. | Man sollte das Kabel prüfen. | Das Kabel sollte geprüft werden. | *Sollte* aconseja, y al final *geprüft werden*.
+# 1
+U | weil | Wir haben kein Wasser. Das Rohr muss repariert werden. (das Rohr: el caño) | Wir haben kein Wasser, weil das Rohr repariert werden muss. | *Repariert werden muss*: el modal, último.
+Q | Empezá con «Weißt du, ob». | Kann das Gerät repariert werden? | Weißt du, ob das Gerät repariert werden kann? | *Ob* manda *kann* al último lugar.
+# 3
+Q | Empezá con «Ich glaube, dass». | Der Drucker ist repariert worden. | Ich glaube, dass der Drucker repariert worden ist. | *Ist* cierra, detrás de *worden*.
+# 6
+T | La puerta está cerrada. | Die Tür ist geschlossen. ~ Die Tür ist zu. | Cómo está: *ist*. *Wird geschlossen* sería «la están cerrando».
+T | Están arreglando el auto. (con «gerade») | Das Auto wird gerade repariert. | Pasa ahora: *wird gerade repariert*.

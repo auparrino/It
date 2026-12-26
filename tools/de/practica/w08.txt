@@ -32,7 +32,7 @@ Q | Escribí la hora con «vor». | 3:40 | zwanzig vor vier | Se cuenta lo que f
 T | Son las ocho y diez. | Es ist zehn nach acht. ~ Es ist acht Uhr zehn. | Los minutos van adelante: *zehn nach acht*.
 # 5
 E | Passt es dir am Freitag? – Ja, das ___ gut. | passt / passe / passen | «Me viene bien»: *das passt gut*.
-E | Am Montag ___ ich leider nicht. | kann / muss / darf | Para decir que no podés: *leider kann ich nicht*.
+E | Am Montag ___ ich leider nicht. (no puedo) | kann / muss / will | Para decir que no podés: *leider kann ich nicht*.
 H | Wir treffen uns ___ vier. (a las) | um | A una hora: *um*.
 H | Der Termin ist ___ neun bis zehn. (de… a…) | von | *Von … bis …*: «de nueve a diez».
 T | ¿Nos encontramos a las cinco? (encontrarse: sich treffen) | Treffen wir uns um fünf? ~ Treffen wir uns um fünf Uhr? | Pregunta: el verbo primero, *treffen wir uns*.
@@ -43,7 +43,7 @@ Q | Invitalo con «einladen». | (Te invito al cine.) | Ich lade dich ins Kino e
 X | Leider {ich kann=kann ich} nicht mitkommen. | *Leider* ocupa el primer lugar: sigue el verbo.
 # 7
 E | Meine Oma ___ den Schlüssel immer. (vergessen) | vergisst / vergesst / vergesse | La *e* pasa a *i* con *sie*: *vergisst*.
-E | Du ___ schnell! | läufst / laufst / lauft | *Laufen*: *du läufst*, con *äu*, que suena «ói».
+H | Du ___ schnell! (laufen) | läufst | *Laufen*: *du läufst*, con *äu*, que suena «ói».
 H | Er ___ mir oft. (helfen) | hilft | *Helfen*: *er hilft*, con *i*.
 D | Sie trifft ihre Freunde um halb neun. | *Halb neun* son las ocho y media.
 D | Der Film fängt um Viertel nach acht an. | El *an* cierra la frase: sin él, *fängt* no dice «empieza».

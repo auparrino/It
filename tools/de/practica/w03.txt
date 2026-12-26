@@ -37,10 +37,17 @@ Q | Escribí el plural, con «die». | die Tasche → ___ | die Taschen | Femeni
 Q | Escribí el plural, con «die». | das Buch → ___ | die Bücher | *-er*, y la *u* suma puntitos: *Bücher*.
 Q | Escribí el plural, con «die». | der Mann → ___ | die Männer | *-er*, y la *a* pasa a *ä*.
 P | ¿Cuál es el plural de *das Zimmer*? | das Zimmer | die Zimmer / die Zimmern / die Zimmers | Muchos en *-er* no cambian: solo cambia el artículo.
-P | ¿Cuál es el plural de *das Handy*? | das Handy | die Handys / die Handyen / die Handye | Las palabras que vienen de afuera suman *-s*.
+P | ¿Cuál es el plural de *das Handy*? | das Handy | die Handys / das Handys / die Handy | Las palabras que vienen de afuera suman *-s*.
 # 7
 P | ¿Qué es *die Haustür*? | das Haus + die Tür | la puerta de la casa / la casa de la puerta / una casa con puertas | Manda la última: es una *Tür*. La primera dice de qué.
 P | ¿Qué artículo lleva *Tischlampe*? | der Tisch + die Lampe | die / der / das | El de la última palabra: *die Lampe*.
 P | ¿Qué es *das Kinderbuch*? | die Kinder + das Buch | un libro para chicos / un chico con un libro / los chicos del libro | Es un *Buch*; *Kinder* dice para quién.
 H | das Haus + der Schlüssel = ___ Hausschlüssel | der | El artículo lo pone la última: *der Schlüssel*.
 D | Die Kinder sind hier. | *Kinder* termina en una «a» muy corta: la *-er* casi no se oye.
+# 4
+E | Das ist ___ Lampe. (no es) | keine / nicht / kein | *Die Lampe*: «no es una» es *keine*, en una palabra.
+# 2
+T | ¿Dónde está el celular? Está acá. (el celular: das Handy) | Wo ist das Handy? Es ist hier. ~ Wo ist das Handy? – Es ist hier. | *Das Handy* → *es*. Y «está» necesita siempre su *es*.
+# 5
+T | Los libros están acá. | Die Bücher sind hier. | En plural, *die*; y *sind*, porque son varios.
+Q | Decí que no son. | Das sind Stühle. | Das sind keine Stühle. | En plural, «no son» es *das sind keine*.

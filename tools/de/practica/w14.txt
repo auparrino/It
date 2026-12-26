@@ -39,7 +39,7 @@ Q | Preguntá por lo que está entre paréntesis. | Ich hänge das Bild (an die 
 # 7
 Q | Contalo en pasado. | Ich stelle den Sessel ins Wohnzimmer. | Ich habe den Sessel ins Wohnzimmer gestellt. | *Stellen* es regular: *gestellt*. El destino sigue en *ins*.
 Q | Contalo en pasado. | Wir ziehen im Mai um. | Wir sind im Mai umgezogen. | Mudarse es ir de un lado a otro: *sind*, y el *ge-* en el medio.
-E | Das Buch hat drei Tage im Flur ___. | gelegen / gelegt / geliegt | Estuvo acostado: *liegen* → *gelegen*. *Gelegt* es «puesto».
+H | Das Buch hat drei Tage im Flur ___. (liegen) | gelegen | Estuvo acostado: *liegen* → *gelegen*. *Gelegt* es «puesto».
 # 8
 E | Komm ___! Ich bin hier. | her / hin / raus | Hacia el que habla: *her*.
 E | Es regnet. Komm schnell ___! (yo estoy adentro) | rein / raus / runter | Para adentro: *rein*.

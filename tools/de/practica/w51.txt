@@ -29,3 +29,27 @@ X | Danke für das schöne {Regal=Geschenk}! | Agradecés un regalo: *das Gesche
 T | El regalo está en la estantería. | Das Geschenk ist im Regal. ~ Das Geschenk liegt im Regal. ~ Das Geschenk steht im Regal. | Las dos palabras juntas, cada una en su lugar.
 D | Das Geschenk liegt im Regal. | *Geschenk*, el regalo; *Regal*, la estantería.
 D | Ich habe mir eine Notiz gemacht. | *Notiz* se dice «notíts», con la fuerza al final.
+# 0
+P | ¿Qué te preguntan? | Willste was trinken? | Willst du etwas trinken? / Will sie etwas trinken? / Wolltest du nichts trinken? | *Willst du* → *willste*, y *was* es *etwas*.
+P | ¿Qué te dicen? | Is mir egal. | Es ist mir egal. / Ist er mir egal? / Mir ist es nicht egal. | *Es ist* se achica a *is*.
+P | ¿Qué te preguntan? | Biste schon da? | Bist du schon da? / Bis wann bist du da? / Ist sie schon da? | *Bist du* → *biste*.
+Q | Escribilo entero, como en un texto. | Ich hab nix gegessen. | Ich habe nichts gegessen. | *Hab* es *habe* y *nix* es *nichts*.
+Q | Escribilo entero, como en un texto. | Weißte das nich? | Weißt du das nicht? | *Weißte* es *weißt du*, y a *nich* le falta la *-t*.
+Q | Escribilo entero, como en un texto. | Das is 'ne gute Idee. | Das ist eine gute Idee. | *Is* recupera la *-t*, y *'ne* es *eine*.
+Q | Escribilo entero, como en un texto. | Kannste ma kommen? | Kannst du mal kommen? | *Kannste* es *kannst du*, y *ma* es *mal*.
+# 1
+P | ¿Qué es *die Mappe*? | Die Mappe liegt auf dem Tisch. | una carpeta / un mapa / una mopa | El mapa es *die Landkarte*.
+P | ¿Qué es *die Firma*? | Die Firma ist sehr groß. | la empresa / la firma de un papel / la fama | La firma con lapicera es *die Unterschrift*.
+P | ¿Qué quiere decir? | Mein Opa bekommt eine gute Rente. | cobra una buena jubilación / paga un buen alquiler / tiene buenas ganancias de un campo | *Die Rente* es la jubilación. El alquiler es *die Miete*.
+E | Mein Sohn ist zwölf und geht aufs ___. | Gymnasium / Fitnessstudio / Studium | A los doce, al secundario: *das Gymnasium*.
+E | Ich brauche eine ___ für meine Papiere. | Mappe / Landkarte / Karte | Una carpeta: *die Mappe*.
+T | Hoy recibí una buena noticia. | Heute habe ich eine gute Nachricht bekommen. ~ Ich habe heute eine gute Nachricht bekommen. ~ Heute habe ich eine gute Nachricht erhalten. ~ Ich habe heute eine gute Nachricht erhalten. | *Die Nachricht*. *Die Notiz* sería un papelito con un apunte.
+U | weil | Er geht ins Fitnessstudio. Er will stark werden. | Er geht ins Fitnessstudio, weil er stark werden will. | *Werden will*: el que cambia va último.
+# 2
+E | Kinder, seid ___! (que se porten bien) | brav / wütend / tapfer | «Pórtense bien»: *brav*. No tiene nada que ver con «bravo».
+E | Mein Chef ist heute sehr ___. (furioso) | wütend / brav / rar | Enojado es *wütend*. *Brav* es buenito.
+E | Heute Abend essen wir in einem ___. | Lokal / Regal / Laden | *Das Lokal* es donde comés o tomás algo. El local de ventas es *der Laden*.
+P | ¿Qué trabajo tiene? | Er arbeitet als Artist im Zirkus. | acróbata / pintor / dueño del circo | *Der Artist* es de circo. El artista que pinta es *der Künstler*.
+P | ¿Qué quiere decir? | Wir zahlen in Raten. | pagamos en cuotas / pagamos de a ratos / pagamos al contado | *Die Rate* es la cuota.
+Q | Uní las dos con un relativo. | Das ist das Regal. Ich habe es gestern gekauft. | Das ist das Regal, das ich gestern gekauft habe. | *Das Regal* es la estantería; *es* pasa a *das*, y *habe* cierra.
+T | Mi hermana es artista. (pinta) | Meine Schwester ist Künstlerin. | *Künstlerin*, sin artículo y en femenino.

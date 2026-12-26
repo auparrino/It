@@ -45,3 +45,15 @@ H | Die Haltestelle ist gleich um die ___. (a la vuelta) | Ecke | *Um die Ecke* 
 Q | Indicáselo a alguien que tratás de usted. | (die zweite Straße links nehmen) | Nehmen Sie die zweite Straße links! ~ Nehmen Sie die zweite Straße links. | *Nehmen Sie*, y *die zweite Straße* es lo que toma.
 T | Vaya derecho hasta la esquina. (hasta la: bis zur) | Gehen Sie geradeaus bis zur Ecke. ~ Gehen Sie bis zur Ecke geradeaus. | *Gehen Sie*: el *Sie* no se saca nunca.
 D | Gehen Sie hier links und dann geradeaus. | *Links* y *geradeaus*: lo que hay que cazar en cualquier indicación.
+# 1
+T | ¡Vení acá! (a un amigo; acá: her) | Komm her! ~ Komm hierher! | *Du kommst* pierde la *-st*, y no se dice *du*.
+Q | Pedíselo a un amigo. | (leise sein) | Sei leise! ~ Sei bitte leise! | *Sein* tiene su propia forma: *sei*.
+# 0
+T | ¡Doble a la derecha, por favor! (usted) | Gehen Sie bitte rechts! ~ Gehen Sie bitte nach rechts! ~ Biegen Sie bitte rechts ab! ~ Fahren Sie bitte rechts! | El verbo adelante, *Sie*, y recién después *bitte*.
+# 3
+Q | Decí en qué vas. | (la bici: das Fahrrad) Ich fahre … | Ich fahre mit dem Fahrrad. | *Mit* cambia *das* a *dem*.
+# 5
+X | Wie komme ich {zur=zum} Museum? | *Das Museum*: *zu dem* → *zum*. *Zur* es para las palabras de *die*.
+# 6
+E | Nehmen Sie die ___ Straße rechts. (la segunda) | zweite / zwei / zweiten | Un ordinal: *zwei* + *-te*, «la segunda».
+D | Steigen Sie bitte am Bahnhof um! | *Um* cierra: hay que cambiar de tren o de línea.

@@ -1,13 +1,13 @@
 # 0
 E | Paul ___ gern Pizza. | isst / esst / esse | *Essen*: la *e* pasa a *i* con *er*, *isst*.
-E | Du ___ sehr gut Deutsch. | sprichst / sprechst / spricht | *Sprechen*: con *du*, la *e* pasa a *i*, *sprichst*.
+H | Du ___ sehr gut Deutsch. (sprechen) | sprichst | *Sprechen*: con *du*, la *e* pasa a *i*, *sprichst*.
 H | Meine Mutter ___ ein Buch. (lesen) | liest | *Lesen*: la *e* larga pasa a *ie*, *liest*.
 H | Er ___ den Bus. (nehmen) | nimmt | *Nehmen* cambia más: *nimmt*, con doble *m*.
 X | Anna {esst=isst} einen Apfel. | *Esst* es de *ihr*. Con *sie*, la vocal cambia: *isst*.
 T | ¿Hablás inglés? (inglés: Englisch) | Sprichst du Englisch? | Con *du* cambia la vocal: *sprichst*.
 # 1
 E | Der Bus ___ um acht. | fährt / fahrt / fahre | *Fahren*: con *er*, la *a* suma puntitos.
-E | Du ___ zu lange. | schläfst / schlafst / schläft | *Schlafen*: *schläfst*.
+H | Du ___ zu lange. (schlafen) | schläfst | *Schlafen*: *schläfst*.
 X | Das Kind {schlaft=schläft} schon. | Con *es*, *schläft*. *Schlaft* es de *ihr*.
 T | Mi hermano duerme hasta las diez. (hasta: bis) | Mein Bruder schläft bis zehn Uhr. ~ Mein Bruder schläft bis zehn. | *Schläft*: con *er*, la *a* pasa a *ä*.
 # 2

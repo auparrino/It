@@ -21,7 +21,7 @@ P | ¿Qué quiere decir? | der angekommene Zug | el tren que llegó / el tren qu
 E | Die ___ Blätter sind gelb. (cayeron) | gefallenen / fallenden / gefallene | Ya cayeron: *gefallen*, y en plural con *die*, *-en*.
 H | Die ___ Preise sind ein Problem. (steigen, ya subieron) | gestiegenen | *Steigen* → *gestiegen*, más *-en*.
 # 4
-E | Achtung, ___ Wasser! (está hirviendo) | kochendes / gekochtes / kochtes | Está hirviendo ahora: *-nd*, y la *-es* de *das*.
+E | Achtung, ___ Wasser! (está hirviendo) | kochendes / gekochtes / kochende | Está hirviendo ahora: *-nd*, y la *-es* de *das*.
 E | Zum Frühstück esse ich ein ___ Ei. | gekochtes / kochendes / gekochte | Ya está cocido: *gekocht*.
 E | Die ___ Mieten sind ein Problem: Sie werden jeden Monat höher. | steigenden / gestiegenen / steigende | Siguen subiendo: *-nd*.
 P | ¿Quién está leyendo? | (elegí) | der lesende Student / das gelesene Buch / der gelesene Student | *-nd* es el que lo hace; *ge-*, lo que le hicieron.
@@ -39,7 +39,7 @@ E | Im ___ sieht man ein Haus. (al fondo) | Hintergrund / Vordergrund / Boden | 
 Q | Describilo con la forma en -d. | (una mujer que está sentada) Im Vordergrund sieht man … | Im Vordergrund sieht man eine sitzende Frau. | *Sitzend* + *-e* detrás de *eine*.
 Q | Describilo con la forma en -d. | (un perro que duerme) Im Hintergrund sieht man … | Im Hintergrund sieht man einen schlafenden Hund. | *Der Hund* es lo que se ve: *einen schlafenden*.
 # 8
-E | Ist hier noch ___ frei? | ein Platz / ein Ort / eine Stelle | Un asiento o un lugarcito: *der Platz*.
+E | Ist hier noch ___ frei? (para sentarse) | ein Platz / ein Ort / eine Stelle | Un asiento o un lugarcito: *der Platz*.
 E | Wir suchen einen ruhigen ___ am Meer. | Ort / Platz / Raum | Un pueblo, un lugar del mapa: *der Ort*.
 E | An dieser ___ tut es weh. | Stelle / Ort / Platz | Un punto que se señala: *die Stelle*.
 D | Der lachende Mann ist mein Nachbar. | *Lachende*: se oye la *-nd-* en el medio.

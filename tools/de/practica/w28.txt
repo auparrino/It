@@ -23,3 +23,7 @@ X | Seitdem ich hier wohne, {ich kenne=kenne ich} alle Nachbarn. | Después de l
 # 0
 H | Als wir ankamen, ___ der Film schon angefangen. | hatte | Había empezado antes de que llegáramos: *hatte* + participio.
 H | Sie war traurig, weil ihr Freund nicht gekommen ___. | war | *Kommen* va con *sein*: «no había venido» es *nicht gekommen war*.
+# 3
+U | bevor | Ich rufe dich an. Ich fahre los. | Ich rufe dich an, bevor ich losfahre. | *Losfahre* se junta y cierra.
+# 6
+U | bis | Wir warten. Der Regen hört auf. | Wir warten, bis der Regen aufhört. | *Hört … auf* se junta al final: *aufhört*.

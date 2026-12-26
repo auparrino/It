@@ -42,3 +42,23 @@ Q | Contá lo que dice, como en un resumen. | Die Autorin schreibt: «Die Lage i
 H | ___ der Studie schlafen Jugendliche zu wenig. (según) | Laut | *Laut* abre la frase y el verbo le sigue.
 D | Er kam zu spät, was mich ärgerte. | *Was*, detrás de la coma: «lo cual».
 D | Ich bleibe hier, ich bin nämlich müde. | *Nämlich*, en el medio: «es que».
+# 0
+Q | Uní las ideas empezando la segunda con «Dadurch». | Viele Firmen sind weggezogen. Die Region ist ärmer geworden. | Viele Firmen sind weggezogen. Dadurch ist die Region ärmer geworden. ~ Viele Firmen sind weggezogen, dadurch ist die Region ärmer geworden. | *Dadurch* ocupa el primer lugar, y *ist* le sigue.
+# 2
+Q | Uní las dos oraciones con «was». | Sie hat nicht angerufen. Das wundert mich. (wundern: extrañar) | Sie hat nicht angerufen, was mich wundert. | *Das* pasa a *was* y manda *wundert* al final.
+Q | Uní las dos oraciones con «wodurch». | Der Bus kam zu spät. Dadurch verpasste ich den Zug. | Der Bus kam zu spät, wodurch ich den Zug verpasste. | *Dadurch* pasa a *wodurch*, y el verbo se va al final.
+E | Sie hat gewonnen, ___ niemand gerechnet hatte. | womit / was / wodurch | *Rechnen mit*: *wo* + *mit*.
+X | Er ist krank, was {macht mir Sorgen=mir Sorgen macht}. | *Was* manda *macht* al final.
+# 3
+Q | Sacá la conclusión con «Folglich». | Der Zug fällt aus. Wir nehmen den Bus. | Der Zug fällt aus. Folglich nehmen wir den Bus. ~ Der Zug fällt aus, folglich nehmen wir den Bus. | *Folglich*, «por lo tanto», y enseguida el verbo.
+# 4
+Q | Da el detalle con «und zwar». | Ich komme morgen. (a las ocho) | Ich komme morgen, und zwar um acht. ~ Ich komme morgen, und zwar um acht Uhr. | *Und zwar* precisa lo que acabás de decir.
+T | No voy, es que estoy cansado. (con «nämlich») | Ich komme nicht, ich bin nämlich müde. ~ Ich komme nicht. Ich bin nämlich müde. ~ Ich gehe nicht, ich bin nämlich müde. ~ Ich gehe nicht. Ich bin nämlich müde. ~ Ich gehe nicht hin, ich bin nämlich müde. | *Nämlich* va detrás del verbo.
+# 5
+Q | Empezá con «Zusammenfassend lässt sich sagen, dass». | Die Reform war ein Erfolg. | Zusammenfassend lässt sich sagen, dass die Reform ein Erfolg war. | *War* cierra, por *dass*.
+# 6
+Q | Empezá con «Die Autorin vertritt die These, dass». | Bildung sollte kostenlos sein. | Die Autorin vertritt die These, dass Bildung kostenlos sein sollte. | *Sein sollte*: el modal, último.
+Q | Empezá con «Der Autor kommt zu dem Schluss, dass». | Man muss mehr bauen. | Der Autor kommt zu dem Schluss, dass man mehr bauen muss. | «Llega a la conclusión de que»: *muss* al final.
+# 7
+Q | Contá lo que dice, como en un resumen: empezá con «Der Autor betont, dass». | «Die Zeit wird knapp.» | Der Autor betont, dass die Zeit knapp werde. ~ Der Autor betont, dass die Zeit knapp wird. | *Betonen* es subrayar; *werde* deja claro que lo dice él.
+Q | Contá lo que dice: empezá con «Sie räumt ein, dass». | «Wir haben einen Fehler gemacht.» (wir → sie) | Sie räumt ein, dass sie einen Fehler gemacht hätten. ~ Sie räumt ein, dass sie einen Fehler gemacht haben. | *Einräumen* se parte: *räumt ein*. Y con *sie* plural va *hätten*.

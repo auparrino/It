@@ -8,7 +8,7 @@ T | Este es nuestro baño. | Das ist unser Bad. | *Das Bad*: *unser*. «Este es�
 # 1
 E | Paul sucht ___ Schlüssel. (de él) | seinen / ihren / sein | Es de Paul, un varón: *sein-*. Y la llave es lo que busca: *-en*.
 E | Lena liebt ___ Hund. (de ella) | ihren / seinen / ihre | Es de Lena: *ihr-*. El castellano dice «su» para los dos.
-E | Frau Weber, ist das ___ Tasche? | Ihre / ihre / deine | De usted: *Ihre*, con mayúscula. Al oído es igual que «de ella».
+E | Frau Weber, ist das ___ Tasche? (de usted) | Ihre / ihre / deine | De usted: *Ihre*, con mayúscula. Al oído es igual que «de ella».
 H | Das ist Anna, und das ist ___ Bruder. | ihr | El hermano de Anna: *ihr Bruder*. *Sein* sería el de un varón.
 H | Das ist Tom, und das ist ___ Schwester. | seine | La hermana de Tom: *sein-* por Tom, y *-e* por *die Schwester*.
 X | Anna sucht {seinen=ihren} Mantel. | Es de Anna: *ihr-*. El alemán mira de quién es.

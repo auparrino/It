@@ -10,7 +10,7 @@ D | Das Haus ist dreiundfünfzig Jahre alt. | Se oye primero el tres y después 
 Q | Escribilo en letras. | 16 | sechzehn | *Sechs* pierde la *-s*: *sechzehn*.
 Q | Escribilo en letras. | 17 | siebzehn | *Sieben* pierde la *-en*: *siebzehn*.
 Q | Escribilo en letras. | 30 | dreißig | Es la única decena con *ß*: *dreißig*. Las demás van con *-zig*.
-P | ¿Cuál es 70? | 70 | siebzig / siebenzig / siebzehn | *Siebzig*. *Siebzehn* es 17.
+P | ¿Cuál es 70? | 70 | siebzig / siebzehn / sieben | *Siebzig*. *Siebzehn* es 17.
 # 0
 P | ¿Qué número es? | elf | 11 / 12 / 8 | *Elf* es once y *zwölf*, doce: hay que aprenderlos sueltos.
 # 7
@@ -39,3 +39,8 @@ E | Ich möchte ein ___ Kartoffeln. | Kilo / Kilos / Kilogramme | Las medidas no
 X | Zwei {Kilos=Kilo} Äpfel, bitte. | *Kilo* queda igual después de un número.
 T | Medio kilo de queso, por favor. (medio: ein halbes) | Ein halbes Kilo Käse, bitte. | Sin «de»: el queso va pegado al kilo.
 D | Was kosten die Eier? | *Eier* suena «áier»: los huevos, en plural.
+# 3
+T | ¿Cuánto cuestan los tomates? | Was kosten die Tomaten? ~ Wie viel kosten die Tomaten? | Son varios: *kosten*.
+# 5
+T | Quisiera un kilo de manzanas. | Ich hätte gern ein Kilo Äpfel. ~ Ich möchte ein Kilo Äpfel. ~ Ich hätte gern ein Kilo Äpfel, bitte. | *Ich hätte gern*, y *Äpfel* pegado a *Kilo*, sin «de».
+E | Ich nehme ___ Tee. | einen / ein / eine | *Der Tee* es lo que pedís: *einen*.

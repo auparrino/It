@@ -43,7 +43,7 @@ E | ___ Sommer fahren wir ans Meer. | Im / Am / In | Estaciones y meses, con *im
 E | ___ Januar ist es hier heiß. | Im / Am / Um | Los meses llevan *im*.
 # 8
 P | En inglés es *water*. ¿Cómo es en alemán? | (la *t* pasa a *ss*) | das Wasser / der Vater / das Wetter | *Water* → *Wasser*. *Wetter* es el tiempo.
-P | *Der Apfel* es, en inglés, … | (la *pf* era una *p*) | apple / april / offer | *pf* donde el inglés tiene *p*: *apple*, *Apfel*.
+P | *Der Apfel* es, en inglés, … | (la *pf* era una *p*) | apple / ample / offer | *pf* donde el inglés tiene *p*: *apple*, *Apfel*.
 # 9
 P | ¿Qué quiere decir? | Ich bekomme ein Geschenk. | Recibo un regalo. / Me vuelvo un regalo. / Traigo un regalo. | *Bekommen* es recibir. No tiene nada que ver con *become*.
 P | ¿Qué quiere decir? | Es ist fast acht Uhr. | Son casi las ocho. / Son las ocho en punto. / Rápido, son las ocho. | *Fast* es «casi». «Rápido» es *schnell*.

@@ -40,3 +40,19 @@ O | (Confirmo haber recibido los papeles.) | Ich bestätige, die Unterlagen erha
 X | Wir bedauern, Sie nicht {zu informiert haben=informiert zu haben}. | El participio primero, y después *zu haben*.
 D | Ich freue mich, Sie kennengelernt zu haben. | *Kennengelernt zu haben*: «haberlo conocido».
 D | Hiermit kündige ich meinen Vertrag. | *Hiermit* abre, y el verbo le sigue.
+# 2
+Q | Empezá con «Bezug nehmend auf Ihr Schreiben teile ich Ihnen mit, dass». | Ich kündige den Vertrag. | Bezug nehmend auf Ihr Schreiben teile ich Ihnen mit, dass ich den Vertrag kündige. | «En referencia a su carta»: ocupa el primer lugar, y *dass* manda *kündige* al final.
+# 3
+Q | Empezá con «Leider muss ich Ihnen mitteilen, dass». | Die Ware ist beschädigt angekommen. | Leider muss ich Ihnen mitteilen, dass die Ware beschädigt angekommen ist. | *Ist* cierra, detrás de *angekommen*.
+Q | Pedilo con «Ich bitte Sie, … zu». | (que me manden una copia: mir eine Kopie schicken) | Ich bitte Sie, mir eine Kopie zu schicken. | *Mir eine Kopie*, y *zu schicken* al final.
+# 4
+Q | Pedilo con «Ich wäre Ihnen dankbar, wenn Sie». | (que me conteste pronto: mir bald antworten, können) | Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. | *Antworten könnten*: el modal cierra.
+Q | Decilo sin «wenn», con «Sollte». | Wenn die Ware nicht ankommt, melde ich mich. | Sollte die Ware nicht ankommen, melde ich mich. | *Sollte* abre y *ankommen* queda entero al final.
+T | Si tuviera preguntas, llámeme. (a usted; con «Sollten») | Sollten Sie Fragen haben, rufen Sie mich an. ~ Sollten Sie Fragen haben, rufen Sie mich bitte an. | *Sollten Sie … haben*, sin *wenn*.
+# 8
+Q | Uní las dos ideas con «zu … haben». | Ich bedauere es. Ich habe nicht früher geantwortet. | Ich bedauere, nicht früher geantwortet zu haben. ~ Ich bedauere es, nicht früher geantwortet zu haben. ~ Ich bedaure, nicht früher geantwortet zu haben. ~ Ich bedaure es, nicht früher geantwortet zu haben. | «Lamento no haber contestado antes»: *geantwortet zu haben*.
+E | Ich bestätige, die Unterlagen erhalten zu ___. | haben / sein / werden | *Erhalten* va con *haben*.
+# 5
+T | Hay que presentar la solicitud hasta el viernes. (con «ist … einzureichen»; la solicitud: der Antrag) | Der Antrag ist bis Freitag einzureichen. | *Ist … einzureichen*: una obligación, dicha como las oficinas.
+# 1
+X | Sehr {geehrte=geehrter} Herr Weber, | A un hombre, *geehrter*: la *-r* de *der Herr*.

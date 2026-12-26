@@ -8,17 +8,17 @@ X | Ich kann {spielen Gitarre=Gitarre spielen}. | El segundo verbo va último: p
 X | Er muss morgen {arbeitet=arbeiten}. | Al final va el infinitivo: el que cambia con la persona es *muss*.
 T | Quiero viajar a Alemania. (viajar a: nach … fahren) | Ich will nach Deutschland fahren. ~ Ich möchte nach Deutschland fahren. | *Fahren* al final, sin nada que diga «a» delante.
 # 1
-E | ___ du gut kochen? | Kannst / Könnst / Kann | *Können* cambia la vocal en singular: *du kannst*.
-E | Er ___ sehr gut tanzen. | kann / kannt / könnt | Los modales no llevan *-t* con *er*: *er kann*.
+H | ___ du gut kochen? (können) | Kannst | *Können* cambia la vocal en singular: *du kannst*.
+H | Er ___ sehr gut tanzen. (können) | kann | Los modales no llevan *-t* con *er*: *er kann*.
 H | Wir ___ heute nicht kommen. (poder) | können | En plural vuelve la *ö*: *wir können*.
 T | Mi hermana sabe cantar muy bien. | Meine Schwester kann sehr gut singen. | «Saber hacer algo» es *können*, no *wissen*.
 # 2
-E | Ich ___ heute lange arbeiten. | muss / müss / musst | En singular se va la diéresis: *ich muss*.
+H | Ich ___ heute lange arbeiten. (müssen) | muss | En singular se va la diéresis: *ich muss*.
 E | Du ___ nicht kommen. (no hace falta) | musst / darfst / kannst | *Nicht müssen* es «no hace falta». «No debés» sería *darfst nicht*.
 H | Ihr ___ mehr schlafen. (tener que) | müsst | *Ihr müsst*, con la *ü* del infinitivo.
 # 3
 E | Ich ___ gern einen Kaffee. | möchte / will / muss | *Möchte gern* es «quisiera». *Ich will gern* no se dice así.
-E | ___ du heute tanzen? (querer) | Willst / Wollst / Will | *Wollen* pasa a *will-* en singular: *du willst*.
+H | ___ du heute tanzen? (wollen) | Willst | *Wollen* pasa a *will-* en singular: *du willst*.
 Q | Decilo con más cortesía. | Ich will einen Tee. | Ich möchte einen Tee. ~ Ich hätte gern einen Tee. ~ Ich möchte bitte einen Tee. | *Will* exige; *möchte* pide.
 # 4
 E | Hier ___ man nicht rauchen. | darf / muss / will | «No se puede» porque está prohibido: *darf nicht*.
