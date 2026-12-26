@@ -113,9 +113,9 @@
     neg: "não",
     // O erro típico: o «no» castelhano no lugar de «não».
     negTrap: "no",
-    negNote: "*Não* vai antes do verbo e antes do pronome que se prende a ele: *não me chamo*, *não te conheço*. «No» é *em + o* (no Rio), nunca a negação.",
+    negNote: "*Não* va antes del verbo y antes de *me, te, se*: *não me chamo*, *não te conheço*. Ojo: *no* es *em + o*, «en el» (*no Rio*); no niega nada.",
     past: { tense: "perfeito", week: 11,
-            note: "o pretérito perfeito conta o que já aconteceu e terminou: *falei, comi, saí*; *ir* e *ser* dividem as formas: *fui*." },
+            note: "es lo que ya pasó y terminó, como «hablé, comí, salí»: *falei, comi, saí*. *Ir* y *ser* comparten la misma forma: *fui*." },
     weeks: { per: 1, neg: 1, obj: 3, plu: 2 }
   };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -2247,8 +2247,14 @@
       var lema = toque ? g[0].replace(/^(?:der|die|das|ο|η|το|οι|τα)\s+/, "") : g[0];
       return nucleo(lema).some(function (w) { return pide.indexOf(w) >= 0; }) ? dice(g[1]) : lema + " — " + dice(g[1]);
     }
-    var at = 0;
-    return raw.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/).map(function (t, k) {
+    var at = 0, trozos = [];
+    // «porta-voz» is not a door: the whole word when the dictionary has it, or else its pieces
+    raw.split(/([A-Za-zÀ-ÿ]+(?:-[A-Za-zÀ-ÿ]+)+)/).forEach(function (t, k) {
+      var p = k % 2 && (D[t.toLowerCase()] || D[t]) ? ["", t, ""] : t.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/);
+      if (trozos.length) trozos[trozos.length - 1] += p.shift();
+      trozos = trozos.concat(p);
+    });
+    return trozos.map(function (t, k) {
       var desde = at; at += t.length;
       if (k % 2 === 0) return esc(t);
       var min = t.toLowerCase(), g = D[min], N = t !== min && D[t], sep = toque && separable(raw, desde, t);   // German: Suche is not suche

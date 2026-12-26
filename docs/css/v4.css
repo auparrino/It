@@ -430,7 +430,7 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .enr-m table { width: 100%; } .enr-m th { padding: 4px 2px; } .enr-m th .vin { width: 48px; margin: 0; } .enr-m td { padding: 7px 4px; font-size: .95rem; } .enr-m td small { color: var(--gri); }
 .enr-d summary:has(.vin) { display: flex; align-items: center; gap: 2px; } .enr-d summary .vin { flex: none; display: inline-block; width: 52px; height: auto; vertical-align: middle; margin: -6px 10px -6px 4px; }
 .enr-r { list-style: none; margin: 0 0 10px; padding: 0; } .enr-r li { display: grid; grid-template-columns: 1fr 1.15fr; gap: 10px; padding: 8px 2px; border-top: 1px solid var(--fil); line-height: 1.35; } .enr-r li > span:first-child { color: var(--gri); }
-.enr-r b { color: var(--ac); } .enr-r li > span:first-child b { color: var(--tin); } .enr-r .nada { opacity: .7; font-weight: 600; } .enr-r i { font-style: normal; font-weight: 650; }
+.enr-r b { color: var(--ac); } .enr-r li > span:first-child b { color: var(--tin); } .enr-r li > small { grid-column: 1 / -1; margin-top: -4px; color: var(--gri); } .enr-r .nada { opacity: .7; font-weight: 600; } .enr-r i { font-style: normal; font-weight: 650; }
 .mapa-svg.vin .claro { stroke: var(--mapa-bg, #fff); }
 .mapa-svg.vin .gm { fill: var(--gen-m, #2f6fd0); } .mapa-svg.vin .gf { fill: var(--gen-f, #d0433a); } .mapa-svg.vin .gn { fill: var(--gen-n, #2f9a55); }
 

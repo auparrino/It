@@ -14,6 +14,7 @@
  *   items: [[semana, oración con ___, respuesta, castellano, grupo, [[rival, grupo]…] | 0, porqué, [también vale]]],
  *   -- modo:  tabla: [[infinitivo, forma del grupo 0, del 1…]], leer: [[semana, oración, grupo, castellano]]
  *   -- con:   verbos: [[verbo, castellano con la **preposición**, grupo, "sin"|"con"|"otra"|"igual", semana, complemento]],
+ *             pareja: { verbo: en qué se distingue de otro verbo con el mismo castellano },
  *             items[4] es el verbo, y el grupo sale de él; lengua: "el italiano" }]
  */
 (function (root) {
@@ -225,7 +226,7 @@
     return ["sin", "con", "otra", "igual"].map(function (s) {
       var l = e.verbos.filter(function (r) { return r[3] === s; }); if (!l.length) return "";
       return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
-        var g = e.g[r[2]]; return "<li><span>" + mk(r[1]) + "</span><span><i>" + H.lang(r[0]) + "</i>" + (g.p ? " <b>" + H.lang(g.p) + "</b>" : g.marca ? ' <b class="nada">' + esc(g.marca) + "</b>" : ' <b class="nada" aria-label="sin nada">∅</b>') + (r[5] && !e.frase ? " " + H.lang(r[5]) : "") + "</span></li>"; }).join("") + "</ul></details>";
+        var g = e.g[r[2]]; return "<li><span>" + mk(r[1]) + "</span><span><i>" + H.lang(r[0]) + "</i>" + (g.p ? " <b>" + H.lang(g.p) + "</b>" : g.marca ? ' <b class="nada">' + esc(g.marca) + "</b>" : ' <b class="nada" aria-label="sin nada">∅</b>') + (r[5] && !e.frase ? " " + H.lang(r[5]) : "") + "</span>" + ((e.pareja || {})[r[0]] ? "<small>" + mk(e.pareja[r[0]]) + "</small>" : "") + "</li>"; }).join("") + "</ul></details>";
     }).join("");
   }
 

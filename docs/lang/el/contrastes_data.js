@@ -26,6 +26,10 @@
         [11, "Dos maneras de llamar: *παίρνω τηλέφωνο **τη** μαμά*, sin nada; *τηλεφωνώ **στη** μαμά*, con *σε*."],
         [11, "Reírse **de** algo es *γελάω **με***; parecerse **a** alguien, *μοιάζω **με***."]
       ],
+      pareja: {
+        "παίρνω τηλέφωνο": "*Παίρνω τηλέφωνο **τη** μαμά*, sin nada. El otro «llamar», *τηλεφωνώ*, lleva *σε*.",
+        "τηλεφωνώ": "*Τηλεφωνώ **στη** μαμά*. En cambio, *παίρνω τηλέφωνο **τη** μαμά*, sin nada."
+      },
       verbos: [
         ["βοηθάω", "ayudar **a** alguien", NADA, "sin", 11, "κάποιον"],
         ["περιμένω", "esperar **a** alguien", NADA, "sin", 11, "κάποιον"],

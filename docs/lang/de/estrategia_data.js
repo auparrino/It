@@ -61,7 +61,7 @@ window.ESTRATEGIA_DATA = {
     ],
     frases: [
       { id: "fr-bloque", t: "Aprendé la frase entera como un bloque, sin desarmarla: *Können Sie mir helfen?* sale de una sola vez cuando hace falta." },
-      { id: "fr-sombra", t: "Escuchá y repetí casi encima del audio (*shadowing*): copiá el ritmo y la melodía, no solo las palabras." }
+      { id: "fr-sombra", t: "Escuchá y repetí casi encima del audio: copiá el ritmo y la melodía, no solo las palabras." }
     ],
     parla: [
       { id: "par-ganar-tiempo", t: "Si te trabás, ganá tiempo en alemán: *Also…*, *Na ja…*, *Wie sagt man…?* Mejor eso que pasar al castellano." }

@@ -1355,7 +1355,7 @@
         ["¿Por qué los brasileños prefieren «dele» y «dela»?", ["porque «seu» es ambiguo", "porque «seu» es muy formal", "porque «seu» es poco amable", "porque «seu» es de Portugal"], "porque «seu» es ambiguo"],
         ["¿De quién es el chocolate?", ["de Carol", "de Bia", "de Martín", "de Rafa"], "de Carol"]
       ],
-      hunt: { label: "Tocá los posesivos que concuerdan con el dueño, no con la cosa", targets: ["dele", "dela", "deles", "delas"] } },
+      hunt: { label: "Tocá *dele, dela, deles, delas*: cambian con el dueño, no con la cosa", targets: ["dele", "dela", "deles", "delas"] } },
 
     { id: "fl-gostar", week: 14, series: "flood", n: 5, level: "A2", emoji: "🍮",
       title: "Do que você gosta?", grammar: "gostar de",
@@ -1394,9 +1394,9 @@
         ["gosta", "gosto", "gostam", "gostamos", "gostei", "gostou"] } },
 
     { id: "fl-proclise", week: 16, series: "flood", n: 6, level: "A2", emoji: "📱",
-      title: "Me liga!", grammar: "pronome antes do verbo (próclise)",
+      title: "Me liga!", grammar: "pronome antes do verbo",
       flood: { target: "me / te / se antes del verbo", forms: ["me", "te", "se", "liga-me", "espero-te"], n: 18,
-               es: "Mirá dónde va el pronombre: en el Brasil que habla va antes del verbo, incluso al principio de la frase («Me liga!», «Te espero»), cosa imposible en español («¡Llamame!»). En Portugal va después: «Liga-me», «Espero-te»." },
+               es: "Mirá dónde va el pronombre: en el Brasil que habla va antes del verbo, incluso al principio de la frase («Me liga!», «Te espero»), también donde el castellano lo pone atrás («¡Llamame!»). En Portugal va después: «Liga-me», «Espero-te»." },
       text:
         "Quando falam, os brasileiros colocam o pronome antes do verbo, até no começo da frase. " +
         "Veja as mensagens do Martín e da Bia numa quinta-feira qualquer.\n\n" +

@@ -229,7 +229,7 @@ _RAW = [
     (3, "plural", "Os lápises estão na mochila.", "lápises", "lápis",
      "Lápis no cambia en plural: o lápis, os lápis (como o ônibus, os ônibus)."),
     (5, "plural", "Os ônibuses passam na orla.", "ônibuses", "ônibus",
-     "Ônibus es invariable: os ônibus."),
+     "Ônibus no cambia en plural: os ônibus."),
     (3, "plural", "Os anels são de prata.", "anels", "anéis",
      "Anel hace anéis."),
     (11, "plural", "Fui duas vez ao Maracanã.", "vez", "vezes",

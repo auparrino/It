@@ -39,7 +39,7 @@
  "questions": [
   ["Che cosa c'era in via del Pratello quando Franca era bambina?", ["Tanti locali e ristoranti", "Tante botteghe e negozi", "Un grande parco pubblico", "Una scuola di calcio"], "Tante botteghe e negozi"],
   ["Dove andava Franca d'estate?", ["Al mare con la scuola", "In città dalla maestra", "Al paese dei nonni, in collina", "In barca con le amiche sul fiume"], "Al paese dei nonni, in collina"],
-  ["Perché Franca ricorda quel giorno d'inverno?", ["Per la neve e il saluto dei bambini del palazzo", "Perché ha preso un brutto voto a scuola", "Perché lo zio le ha regalato una barca", "Perché è andata a giocare a calcio con i maschi"], "Per la neve e il saluto dei bambini del palazzo"]
+  ["Perché Franca ricorda quel giorno d'inverno?", ["Perché è arrivata la neve e i bambini l'hanno salutata", "Perché ha preso un brutto voto a scuola", "Perché lo zio le ha regalato una barca", "Perché è andata a giocare a calcio con i maschi"], "Perché è arrivata la neve e i bambini l'hanno salutata"]
  ],
  "info": [
   ["Da bambina Franca aveva paura della maestra.", true],

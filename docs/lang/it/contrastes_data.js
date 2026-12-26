@@ -29,8 +29,17 @@
         [9, "*Contare **su*** alguien: te apoyás encima. El castellano se apoya «con».", "su"],
         [9, "*Pensare **a***: el pensamiento va hacia alguien. *Penso **a** te*, pienso en vos."],
         [9, "Decidir, esperar, prometer o necesitar algo lleva *di*, que el castellano no pone: *decido **di** partire, spero **di** venire, ho bisogno **di** te*."],
+        [9, "«Casarse con» se dice de dos maneras, y las dos están bien. Con *si*, lleva *con*: *Luca **si** sposa **con** Anna*. Sin *si*, no lleva nada: *Luca sposa Anna*. Lo que no va es mezclar: «sposa con Anna»."],
         [11, "*Chiamare* va sin nada y *telefonare* pide *a*, aunque los dos son «llamar a»: *chiamo Marta, telefono **a** Marta*."]
       ],
+      // el mismo castellano en dos renglones: cada uno dice en qué se distingue del otro
+      pareja: {
+        "sposare": "Sin *si*: *Luca sposa Anna*. Con *si* es otro verbo, *sposarsi con*.",
+        "sposarsi": "Con *si*: *Luca **si** sposa **con** Anna*. Sin *si*, nada: *Luca sposa Anna*.",
+        "chiamare": "*Chiamo Marta*. El otro «llamar», *telefonare*, sí lleva *a*.",
+        "telefonare": "*Telefono **a** Marta*. *Chiamare*, en cambio, no lleva nada: *chiamo Marta*.",
+        "incontrare": "*Incontro Paola*. Con *mi*, *ti*, *si*, lleva *con*: *mi incontro **con** Paola*."
+      },
       verbos: [
         ["aspettare", "esperar **a** alguien", NADA, "sin", 9, "qualcuno"],
         ["aiutare", "ayudar **a** alguien", NADA, "sin", 9, "qualcuno"],

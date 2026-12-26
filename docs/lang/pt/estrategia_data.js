@@ -34,7 +34,7 @@ window.ESTRATEGIA_DATA = {
     lectura: [
       { id: "lec-titulo", t: "Antes de leer, mirá el título y la primera línea y adiviná de qué va: leer con una expectativa es leer más rápido." },
       { id: "lec-preguntas", t: "Leé primero las preguntas: después buscá en el texto solo lo que piden, sin traducir todo." },
-      { id: "lec-cognados", t: "Ojo con los cognados: *esquisito* no es exquisito (es raro), *polvo* es pulpo, *apelido* es apodo. Si el sentido no cierra, sospechá." },
+      { id: "lec-cognados", t: "Ojo con las que se parecen al castellano: *esquisito* no es exquisito (es raro), *polvo* es pulpo, *apelido* es apodo. Si el sentido no cierra, sospechá." },
       { id: "lec-saltar", t: "Si una palabra no la sabés, seguí de largo: muchas veces la frase siguiente la explica. Tocala solo si sin ella no entendés." },
       { id: "lec-contracciones", t: "Desarmá las contracciones al leer: *no* es *em + o*, *pela* es *por + a*, *dele* es *de + ele*. Así no te confunden.", to: 26 },
       { id: "lec-subrayar", t: "Subrayá mentalmente los conectores (*porque*, *então*, *enquanto*, *embora*): son el esqueleto del texto.", from: 14 },
@@ -59,7 +59,7 @@ window.ESTRATEGIA_DATA = {
     ],
     frases: [
       { id: "fr-bloque", t: "Aprendé la frase entera como un bloque, sin desarmarla: *Pode me dar uma ajuda?* sale de una sola vez cuando hace falta." },
-      { id: "fr-sombra", t: "Escuchá y repetí casi encima del audio (*shadowing*): copiá el ritmo y la melodía, no solo las palabras." },
+      { id: "fr-sombra", t: "Escuchá y repetí casi encima del audio: copiá el ritmo y la melodía, no solo las palabras." },
       { id: "fr-situacion", t: "Imaginá la escena real (la padaria, la rodoviária) mientras repetís: la frase queda pegada al lugar donde la vas a usar." },
       { id: "fr-dias", t: "Volvé a las frases en días distintos, aunque sea dos minutos: lo que vuelve con días de por medio queda firme." }
     ],

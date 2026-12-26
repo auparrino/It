@@ -3361,10 +3361,10 @@
       [
        "Per la distanza tra le due città",
        "Per colpa del lavoro di Luca",
-       "Perché i due non comunicavano",
+       "Per la poca comunicazione tra i due",
        "Per le pressioni delle famiglie"
       ],
-      "Perché i due non comunicavano"
+      "Per la poca comunicazione tra i due"
      ],
      [
       "Che cosa rimprovera Chiara all'amica?",
@@ -5477,12 +5477,12 @@
      [
       "Perché l'autore è dovuto tornare all'ufficio del codice fiscale?",
       [
-       "Per una differenza nel cognome tra due documenti",
+       "Perché il cognome era diverso in due documenti",
        "Perché aveva lasciato il passaporto a casa",
        "Perché l'impiegata si era rifiutata di aiutarlo",
        "Perché quel giorno la fila era troppo lunga"
       ],
-      "Per una differenza nel cognome tra due documenti"
+      "Perché il cognome era diverso in due documenti"
      ],
      [
       "Che ruolo ha avuto la signora Gilda nella pratica della residenza?",

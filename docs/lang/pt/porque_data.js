@@ -104,7 +104,7 @@
     subjuntivo: { regla: "Después de deseo, duda, pedido, emoción y de *para que, embora, talvez* va el subjuntivo.",
                   es: "Se usa casi igual que en español: «quiero que vengas» = *quero que você venha*.",
                   ej: "Espero que você goste." },
-    participio: { regla: "Con *ter* va el participio regular e invariable (tinha pagado); con *ser, estar, ficar*, el irregular y concordado (foi paga).",
+    participio: { regla: "Con *ter* va el participio largo, que no cambia (tinha pagado); con *ser, estar, ficar*, el corto, que concuerda (foi paga).",
                   es: "En español hay un solo participio; el portugués tiene dos en varios verbos (aceitado / aceito, pagado / pago).",
                   ej: "A conta foi paga. Eu tinha aceitado o convite." },
     pronome: { regla: "Después de preposición va *mim* (para mim), con *com* se funden (comigo), y el objeto directo es *o, a*; el indirecto, *lhe*.",

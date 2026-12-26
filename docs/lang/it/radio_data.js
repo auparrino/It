@@ -1543,12 +1543,12 @@
     [
      "Perché Franca ricorda quel giorno d'inverno?",
      [
-      "Per la neve e il saluto dei bambini del palazzo",
+      "Perché è arrivata la neve e i bambini l'hanno salutata",
       "Perché ha preso un brutto voto a scuola",
       "Perché lo zio le ha regalato una barca",
       "Perché è andata a giocare a calcio con i maschi"
      ],
-     "Per la neve e il saluto dei bambini del palazzo"
+     "Perché è arrivata la neve e i bambini l'hanno salutata"
     ]
    ],
    "info": [

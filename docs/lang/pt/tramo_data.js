@@ -2394,7 +2394,7 @@
      [
       "O final do texto, com os dois iogurtes, sugere que…",
       [
-       "o autor tem mais bom gosto que a senhora.",
+       "o autor tem melhor gosto que a senhora.",
        "os iogurtes mais caros são sempre os piores.",
        "pensar demais nem sempre leva a uma escolha melhor.",
        "é melhor não comprar nada quando há dúvida."
@@ -4517,9 +4517,9 @@
        "Porque as peças estavam enferrujadas e quebradas.",
        "Porque o tabelião escondeu algumas peças da caixa.",
        "Porque o padre convenceu a vila de que era um mau presságio.",
-       "Faltava-lhes o saber que Joaquim transmitira a alguém."
+       "Porque lhes faltava o saber que Joaquim transmitira a alguém."
       ],
-      "Faltava-lhes o saber que Joaquim transmitira a alguém."
+      "Porque lhes faltava o saber que Joaquim transmitira a alguém."
      ],
      [
       "A frase “Quem o montar há de entender o que eu entendi” antecipa que…",
@@ -6435,12 +6435,12 @@
      [
       "Por que Diego acredita que haverá mudanças?",
       [
-       "Pela pressão dos consumidores e pelo lixo eletrônico.",
+       "Porque os consumidores pressionam e há muito lixo eletrônico.",
        "Porque as empresas mudaram de estratégia.",
        "Porque o Brasil acabou de aprovar uma lei de direito ao reparo.",
        "Porque os celulares ficaram mais baratos."
       ],
-      "Pela pressão dos consumidores e pelo lixo eletrônico."
+      "Porque os consumidores pressionam e há muito lixo eletrônico."
      ]
     ],
     "vf": [
@@ -7623,11 +7623,11 @@
       "Por que Helena e o pai discutiram na cozinha?",
       [
        "Porque ela não quis aprender o ofício dele.",
-       "Por causa do namorado com quem ela foi para São Paulo.",
+       "Porque ele não aceitava o namorado com quem ela foi embora.",
        "Porque ele tirara da parede o retrato de casamento.",
        "Porque ela deixara de responder às cartas dele."
       ],
-      "Por causa do namorado com quem ela foi para São Paulo."
+      "Porque ele não aceitava o namorado com quem ela foi embora."
      ],
      [
       "Segundo Dona Aurora, por que o pai nunca enviara as cartas que escrevera?",
@@ -8281,12 +8281,12 @@
      [
       "Por que a nova sala tem menos lugares do que a antiga?",
       [
-       "Para abrir espaço para um café e uma biblioteca.",
+       "Porque se abriu espaço para um café e uma biblioteca.",
        "Porque as normas de segurança atuais exigem corredores mais largos entre as fileiras.",
        "Porque o público atual é bem menor.",
        "Porque o projetor digital ocupa mais espaço."
       ],
-      "Para abrir espaço para um café e uma biblioteca."
+      "Porque se abriu espaço para um café e uma biblioteca."
      ],
      [
       "Qual é a crítica de alguns comerciantes?",
@@ -10003,26 +10003,17 @@
      ]
     ],
     "hunt": {
-     "label": "Toque nas palavras próprias do português europeu ou africano (as que no Brasil se dizem de outro jeito)",
+     "label": "Toque nas palavras que opõem uma ideia a outra (mas, porém, enquanto)",
      "targets": [
-      "telemóvel",
-      "autocarro",
-      "comboio",
-      "pequeno-almoço",
-      "ecrã",
-      "frigorífico",
-      "bué",
-      "kota",
-      "candengue",
-      "machimbombo",
-      "maningue",
-      "rapariga",
-      "facto"
+      "mas",
+      "porém",
+      "enquanto"
      ],
      "neutral": [
-      "casa",
-      "de",
-      "banho"
+      "ainda",
+      "assim",
+      "aliás",
+      "afinal"
      ]
     }
    },
