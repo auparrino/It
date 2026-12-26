@@ -1,0 +1,66 @@
+# 0
+Q | Pedíselo a un amigo. | θα γράψω → ___! | γράψε | El final pasa a *-ε*: *γράψε*.
+Q | Pedíselo a un amigo. | θα κλείσω → ___! | κλείσε | El final pasa a *-ε*: *κλείσε*.
+Q | Pedíselo a un amigo. | θα ανοίξω → ___! | άνοιξε | La fuerza se corre para atrás: *άνοιξε*.
+Q | Pedíselo a un amigo. | θα μιλήσω → ___! | μίλησε | La fuerza se corre para atrás: *μίλησε*.
+E | Νίκο, ___ την πόρτα, σε παρακαλώ. (abrí) | άνοιξε / ανοίξτε / ανοίξει | Le hablás a uno solo: *-ε*.
+H | Μαρία, ___ το μήνυμα. (διαβάζω, una vez) | διάβασε | *Διαβάσω* pasa a *διάβασε*.
+T | Escribí tu nombre. | Γράψε το όνομά σου. ~ Γράψε το όνομά σου! | *Γράψε*, y *όνομά* con sus dos acentos.
+T | Cerrá la ventana, por favor. | Κλείσε το παράθυρο, παρακαλώ. ~ Κλείσε το παράθυρο, σε παρακαλώ. ~ Παρακαλώ, κλείσε το παράθυρο. ~ Σε παρακαλώ, κλείσε το παράθυρο. | *Κλείσε*, a uno solo.
+# 1
+Q | Pasalo a «ustedes». | Γράψε εδώ! | Γράψτε εδώ! ~ Γράψτε εδώ | *-ε* pasa a *-τε*: *γράψτε*.
+Q | Pasalo a «ustedes». | Διάβασε το μάθημα! | Διαβάστε το μάθημα! ~ Διαβάστε το μάθημα | *-ε* pasa a *-τε*, y la fuerza se corre.
+Q | Pasalo a «usted». | Περίμενε λίγο! | Περιμένετε λίγο! ~ Περιμένετε λίγο | Este lleva *-ετε*: *περιμένετε*.
+E | Κύριε Νίκο, ___ εδώ, παρακαλώ. (escriba) | γράψτε / γράψε / γράφεις | De usted va como «ustedes»: *-τε*.
+H | Παιδιά, ___ την πόρτα! (κλείνω) | κλείστε | Son varios: *κλείστε*.
+X | Κυρία Άννα, {άνοιξε=ανοίξτε} το παράθυρο, σας παρακαλώ. | Le decís *σας*: de usted va *ανοίξτε*.
+T | Abran los libros. | Ανοίξτε τα βιβλία. ~ Ανοίξτε τα βιβλία! ~ Ανοίξτε τα βιβλία σας. | *Ανοίξτε*, para varios.
+# 2
+E | ___ εδώ, παιδιά! (vengan) | Ελάτε / Έλα / Ήρθατε | A varios: *ελάτε*. A uno, *έλα*.
+E | ___ μου την αλήθεια. (decime la verdad) | Πες / Δες / Μπες | *Πες* es «decí»; *δες*, «mirá»; *μπες*, «entrá».
+H | ___ ένα πιάτο, Κώστα. (παίρνω) | Πάρε | «Agarrá, tomá»: *πάρε*.
+H | Μαρία, ___ το φαγητό σου! (τρώω; la comida) | φάε | «Comé» se dice *φάε*.
+H | Παιδιά, ___ τι ωραία θάλασσα! (βλέπω) | δείτε | «Miren»: *δείτε*. A uno solo, *δες*.
+Q | Pasalo a «ustedes». | Πες το όνομά σου! | Πείτε το όνομά σας! ~ Πείτε το όνομά σας | *Πες* pasa a *πείτε*, y «tu», a *σας*.
+Q | Pasalo a «vos». | Βάλτε το πιάτο στο τραπέζι. | Βάλε το πιάτο στο τραπέζι. | *Βάλτε* pasa a *βάλε*.
+X | {Έρχεσαι=Έλα} εδώ, Νίκο! (vení) | *Έρχεσαι* es «venís». Para pedirlo, *έλα*.
+T | Vení acá. (a un amigo) | Έλα εδώ. ~ Έλα εδώ! | *Έλα* es corto y se aprende de memoria.
+T | Andá a la farmacia. | Πήγαινε στο φαρμακείο. ~ Πήγαινε στο φαρμακείο! | «Andá» es *πήγαινε*.
+# 3
+O | (decime) | πες μου / μου πες / πες με | La palabrita va detrás, como en «decime».
+E | ___ ένα μήνυμα. (escribile, a ella) | Γράψε της / Της γράψε / Γράψε την | Detrás del verbo, y «le», a ella, es *της*.
+H | Δώσε ___ το αλάτι, σε παρακαλώ. (a mí) | μου | «Dame» se dice *δώσε μου*.
+H | Μαρία, περίμενέ ___! (a mí) | με | «Esperame»: a mí, *με*, y aparece el segundo acento.
+Q | Ponelo como una orden. | Μου φέρνεις ένα ποτήρι. → ___ ένα ποτήρι! | Φέρε μου ~ Φέρ' μου | La palabrita pasa atrás: *φέρε μου*.
+X | {Μου δώσε=Δώσε μου} το μαχαίρι, σε παρακαλώ. | En una orden, la palabrita va detrás.
+T | Dame el libro. | Δώσε μου το βιβλίο. ~ Δώσ' μου το βιβλίο. ~ Δώσε μου το βιβλίο! | *Δώσε*, y *μου* detrás.
+T | Traeme la sal. | Φέρε μου το αλάτι. ~ Φέρ' μου το αλάτι. ~ Φέρε μου το αλάτι! | *Φέρε μου*, como «traeme».
+# 4
+Q | Prohibilo. | Άνοιξε την πόρτα! → Μην ___ την πόρτα! | ανοίξεις | *Μην* y la forma que va con *να*.
+Q | Prohibilo. | Φάε την τούρτα! → Μην ___ την τούρτα! | φας | *Μην* y *φας*, como «que no comas».
+Q | Prohibilo. | Έλα! → Μην ___! | έρθεις | *Έλα* pasa a *μην έρθεις*.
+E | Μην ___ το κρασί! (vos, no tomes) | πιεις / πιες / ήπιες | Detrás de *μην* va la forma de *να*: *πιεις*.
+X | {Δεν=Μην} φύγεις τώρα! | Para prohibir va *μην*, no *δεν*.
+X | Μην {κλείσε=κλείσεις} το παράθυρο! | Detrás de *μην* no va la orden: *κλείσεις*.
+H | Παιδιά, ___ φάτε όλη την τούρτα! (no; toda) | μην ~ μη | Para prohibir, *μην*.
+T | No abras la ventana. | Μην ανοίξεις το παράθυρο. ~ Μην ανοίγεις το παράθυρο. ~ Μην ανοίξεις το παράθυρο! | *Μην* + *ανοίξεις*.
+T | No se lo digas. (a él) | Μην του το πεις. ~ Μην του το πεις! | Al prohibir, las palabritas van adelante: *του το*.
+T | No te vayas. | Μη φύγεις. ~ Μην φύγεις. ~ Μη φύγεις! ~ Μην φεύγεις. ~ Μη φεύγεις. | *Μην* + *φύγεις*, de *φεύγω*.
+# 5
+P | ¿Una vez o seguido? | Γράφε μου κάθε μέρα! | seguido / una vez / ayer | *Γράφε*, y *κάθε μέρα*: que lo hagas siempre.
+E | ___ το όνομά σου εδώ. (una vez) | Γράψε / Γράφε / Γράφεις | Es una sola vez: *γράψε*.
+H | ___ λίγο κάθε βράδυ. (διαβάζω, vos, seguido) | Διάβαζε | *Κάθε βράδυ* es seguido: *διάβαζε*.
+# 6
+E | ___ το κρεμμύδι με το μαχαίρι. | Κόψε / Βράσε / Πιες | Con el cuchillo se corta: *κόψε*.
+E | Βάλε νερό στην ___. | κατσαρόλα / ντουλάπα / τσέπη | El agua va en la olla: *κατσαρόλα*.
+H | ___ λίγο αλάτι στη σαλάτα. (βάζω, vos) | Βάλε | «Poné» se dice *βάλε*.
+H | ___ το ψάρι στον φούρνο. (ψήνω, vos) | Ψήσε | *Ψήνω*, asar: *ψήσε*.
+Q | Pasá la receta a «ustedes». | Κόψε τα λεμόνια. | Κόψτε τα λεμόνια. ~ Κόψτε τα λεμόνια! | *Κόψε* pasa a *κόψτε*.
+T | Cortá la cebolla. | Κόψε το κρεμμύδι. ~ Κόψε το κρεμμύδι! | *Κόψε*, de *κόβω*.
+T | Poné los platos en la mesa. | Βάλε τα πιάτα στο τραπέζι. ~ Βάλε στο τραπέζι τα πιάτα. | *Βάλε*, de *βάζω*.
+# 7
+P | ¿Quién se mueve con la cosa? | Φέρε μου το βιβλίο! | el otro viene con el libro / el otro se va con el libro / nadie: el libro no está | *Φέρνω* es traer: venir con la cosa.
+E | ___ το παλτό σου, κάνει κρύο έξω! (el abrigo) | Πάρε / Φέρε μου / Πιες | Se va con el abrigo: *πάρε*, llevate.
+T | Traeme un plato. | Φέρε μου ένα πιάτο. ~ Φέρ' μου ένα πιάτο. ~ Φέρε μου ένα πιάτο! | Viene con el plato: *φέρε*.
+D | Πες μου το όνομά σου. | *Πες μου*: la palabrita va detrás.
+D | Μην ξεχάσεις τα κλειδιά σου! | *Μην* y la forma que va con *να*.

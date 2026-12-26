@@ -30,7 +30,6 @@ T | No voy a tener tiempo. | Δεν θα έχω χρόνο. ~ Εγώ δεν θα
 E | Θα πάμε στην Ελλάδα ___. (en mayo) | τον Μάιο / στον Μάιο / ο Μάιος | «En mayo» va solo con *τον*, sin *σε*.
 H | Τον ___ θα πάμε στην Κρήτη. (ο Αύγουστος) | Αύγουστο | «En agosto» es *τον Αύγουστο*, sin *-ς*.
 X | Τον {Μάρτιος=Μάρτιο} θα είμαι στην Ισπανία. | Detrás de *τον* se cae la *-ς*.
-T | En julio vamos a ir a la isla. | Τον Ιούλιο θα πάμε στο νησί. ~ Θα πάμε στο νησί τον Ιούλιο. ~ Εμείς θα πάμε στο νησί τον Ιούλιο. | «En julio»: *τον Ιούλιο*, sin *σε*.
 # 4
 E | ___ πάμε στη θάλασσα. (en verano) | Το καλοκαίρι / Στο καλοκαίρι / Τον χειμώνα | La estación va con el artículo, sin *σε*.
 P | ¿Qué estación es? | ο χειμώνας | invierno / verano / otoño | *Χειμώνας* es el invierno.

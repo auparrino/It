@@ -1,0 +1,62 @@
+# 0
+E | Το πλυντήριο είναι ___. (descompuesto) | χαλασμένο / χαλασμένη / χαλασμένος | *Το πλυντήριο* es neutra: *-μένο*.
+E | Η πόρτα είναι ___. (rota) | σπασμένη / σπασμένο / σπασμένα | *Η πόρτα* es femenina: *-μένη*.
+H | Οι γονείς μου είναι ___. (κουρασμένος) | κουρασμένοι | *Οι γονείς* es masculina y plural: *-μένοι*.
+H | Τα παράθυρα είναι ___. (σπασμένος) | σπασμένα | *Τα παράθυρα* es neutra y plural: *-μένα*.
+H | Βρήκα μια ___ βρύση. (χαλασμένος; una canilla) | χαλασμένη | *Η βρύση* es femenina: *-μένη*.
+X | Ο σωλήνας είναι {σπασμένο=σπασμένος}. (el caño) | *Ο σωλήνας* es masculina: *-μένος*.
+T | La lámpara está rota. (rota, partida) | Η λάμπα είναι σπασμένη. ~ Η λάμπα έσπασε. | *Η λάμπα* es femenina: *σπασμένη*.
+T | El colectivo está descompuesto. | Το λεωφορείο είναι χαλασμένο. ~ Το λεωφορείο χάλασε. ~ Το λεωφορείο έχει χαλάσει. | *Το λεωφορείο* es neutra: *χαλασμένο*.
+# 1
+Q | Decí cómo quedó. | κλείστηκε → είναι ___ (η πόρτα) | κλεισμένη ~ κλειστή | *-στηκε* pasa a *-σμένη*.
+Q | Decí cómo quedó. | γράφτηκε → είναι ___ (το γράμμα) | γραμμένο | *-φτηκε* pasa a *-μμένο*, con dos *μ*.
+Q | Decí cómo quedó. | δέθηκε → είναι ___ (ο σκύλος; atado) | δεμένος | *-θηκε* pasa a *-μένος*.
+Q | Decí cómo quedó. | σβήστηκε → είναι ___ (το φως; apagado) | σβησμένο ~ σβηστό | *-στηκε* pasa a *-σμένο*.
+H | Το βιβλίο είναι ___ στα ελληνικά. (γράφω, escrito) | γραμμένο | «Escrito»: *γραμμένο*, con dos *μ*.
+H | Ο λογαριασμός είναι ___. (πληρώνω, pagado) | πληρωμένος | «Pagado»: *πληρωμένος*, con *ω*.
+X | Το γράμμα είναι {γράφτηκε=γραμμένο} στο χέρι. | Detrás de *είναι* va «escrito», no «se escribió».
+# 2
+P | ¿Qué pasó o cómo está? | Η πόρτα είναι κλεισμένη. | cómo está ahora / qué pasó ayer / qué va a pasar | Con *είναι*, el resultado: está cerrada.
+E | Χθες τα φώτα ___ σβησμένα. (estaban) | ήταν / είναι / είχαν | Cómo estaban ayer: *ήταν*.
+H | Όταν έφτασα, το κατάστημα ___ κλεισμένο. (estaba) | ήταν | Cómo estaba: *ήταν* + *κλεισμένο*.
+Q | Decí el resultado. | Ο τεχνικός επισκεύασε τη βρύση. → Τώρα η βρύση είναι ___. (arreglada) | επισκευασμένη ~ φτιαγμένη | *Επισκευάζω* da *επισκευασμένη*.
+T | La luz estaba apagada. | Το φως ήταν σβηστό. ~ Το φως ήταν σβησμένο. ~ Τα φώτα ήταν σβηστά. | Cómo estaba: *ήταν σβηστό* o *σβησμένο*.
+# 3
+E | Το φαρμακείο είναι ___ σήμερα: είναι Κυριακή. | κλειστό / ανοιχτό / γεμάτο | El domingo no abre: *κλειστό*.
+E | Το ποτήρι είναι ___: δεν έχει νερό. | άδειο / γεμάτο / ανοιχτό | No tiene nada: vacío, *άδειο*.
+H | Το λεωφορείο ήταν ___ κόσμο. (lleno de) | γεμάτο | «Lleno **de** gente», sin nada en el medio.
+H | Η τράπεζα είναι ___ μέχρι τις δύο. (abierta) | ανοιχτή ~ ανοικτή | *Η τράπεζα* es femenina: *ανοιχτή*.
+Q | Escribí lo contrario. | Η πόρτα είναι ανοιχτή. | Η πόρτα είναι κλειστή. | *Κλειστός* es lo contrario de *ανοιχτός*.
+X | Το ψυγείο είναι {άδεια=άδειο}. | *Το ψυγείο* es neutra: *άδειο*.
+T | El restaurante está cerrado. | Το εστιατόριο είναι κλειστό. | *Το εστιατόριο* es neutra: *κλειστό*.
+T | La heladera está vacía. | Το ψυγείο είναι άδειο. | «La heladera» es neutra en griego: *άδειο*.
+# 4
+E | Έχω το εισιτήριο ___. (pagado) | πληρωμένο / πληρωμένος / πληρώσει | «Lo tengo pagado»: copia a *το εισιτήριο*.
+H | Το έχω ___ στο κινητό μου. (γράφω, escrito) | γραμμένο | «Lo tengo escrito»: *γραμμένο*.
+H | Έχουμε τις βαλίτσες ___. (έτοιμος, listas) | έτοιμες | Copia a *τις βαλίτσες*: *έτοιμες*.
+P | ¿Quién ató al perro? | Έχουν τον σκύλο δεμένο. | ellos: lo tienen atado / el perro se ató solo / nadie: está suelto | *Έχουν*, tienen, y *δεμένο*, atado.
+T | Tengo las ventanas cerradas. | Έχω τα παράθυρα κλειστά. ~ Έχω κλειστά τα παράθυρα. ~ Έχω τα παράθυρα κλεισμένα. | Copia a *τα παράθυρα*: *κλειστά*.
+# 5
+Q | Decilo como «leyendo, comiendo…». | διαβάζω → ___ | διαβάζοντας | Sin acento en el final: *-οντας*.
+Q | Decilo como «leyendo, comiendo…». | μιλάω → ___ | μιλώντας | Los en *-άω* hacen *-ώντας*, con *ώ*.
+Q | Decilo como «leyendo, comiendo…». | τρέχω → ___ | τρέχοντας | Sin acento en el final: *-οντας*.
+Q | Decilo como «leyendo, comiendo…». | γράφω → ___ | γράφοντας | Sin acento en el final: *-οντας*.
+E | Τα παιδιά πάνε στο σχολείο ___. (caminando) | περπατώντας / περπατάνε / περπάτησαν | «Caminando»: *-ώντας*, y no cambia nunca.
+H | Μαθαίνω ελληνικά ___ μουσική. (ακούω, escuchando; música) | ακούγοντας | Aparece una *γ*: *ακούγοντας*.
+H | ___ το λεωφορείο, διάβασα το μήνυμα. (περιμένω, esperando) | Περιμένοντας ~ περιμένοντας | «Esperando»: *-οντας*, sin acento en el final.
+X | Έμαθε ελληνικά {διαβάζει=διαβάζοντας} εφημερίδες. (leyendo) | Dice cómo aprendió: *διαβάζοντας*.
+T | Voy al trabajo caminando. | Πάω στη δουλειά περπατώντας. ~ Πηγαίνω στη δουλειά περπατώντας. ~ Πάω περπατώντας στη δουλειά. ~ Πάω στη δουλειά με τα πόδια. | *Περπατώντας* no cambia nunca.
+# 6
+E | ___ ένα βιβλίο τώρα. (estoy leyendo) | Διαβάζω / Διαβάζοντας / Διάβασα | «Estoy leyendo» es *διαβάζω*, sin más.
+P | ¿Cómo entró? | Μπήκε στο σπίτι τρέχοντας. | entró corriendo / corrió después de entrar / no quiso entrar | *Τρέχοντας* dice cómo entró.
+X | Τώρα {τρώγοντας=τρώω}, σε παίρνω σε λίγο. (estoy comiendo) | «Estoy comiendo» es *τρώω*, solo.
+Q | Decilo en una sola oración. | Τρώει. Βλέπει ειδήσεις. → Τρώει ___ ειδήσεις. (mirando) | βλέποντας | Las dos cosas las hace el mismo: *βλέποντας*.
+T | Estoy cocinando. | Μαγειρεύω. ~ Μαγειρεύω τώρα. ~ Εγώ μαγειρεύω. ~ Τώρα μαγειρεύω. | No hace falta «estoy»: *μαγειρεύω*.
+T | El chico entró corriendo. | Το παιδί μπήκε τρέχοντας. ~ Μπήκε τρέχοντας το παιδί. ~ Το αγόρι μπήκε τρέχοντας. | *Τρέχοντας*: cómo entró.
+# 7
+E | Θα ήθελα ___, παρακαλώ. (una copa con vino) | ένα ποτήρι κρασί / ένα ποτήρι του κρασιού / ένα ποτήρι από κρασί | Llena de vino: sin nada en el medio.
+P | ¿Qué te traen? | ένα ποτήρι του κρασιού | una copa para vino, vacía / una copa llena de vino / una botella de vino | *Του κρασιού* dice para qué es.
+H | Ένα ποτήρι ___, σε παρακαλώ, διψάω. (agua) | νερό | Un vaso con agua: sin nada en el medio.
+T | una taza de café (con café) | ένα φλιτζάνι καφέ ~ Ένα φλιτζάνι καφέ | Con café adentro: *καφέ*, sin nada en el medio.
+D | Το φαρμακείο είναι κλειστό. | *Κλειστό* termina como *το φαρμακείο*.
+D | Μπήκε στο σπίτι τρέχοντας. | *-οντας*, con *ο*, porque no lleva la fuerza.

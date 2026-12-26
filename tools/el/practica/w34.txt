@@ -1,0 +1,66 @@
+# 0
+E | ___ κράτος (el Estado) | το / ο / η | Termina en *-ος* y es neutra: *το κράτος*.
+E | Τα ___ της Ευρώπης (los Estados) | κράτη / κράτος / κράτους | *Το κράτος*, *τα κράτη*.
+Q | Pasá al plural. | το λάθος → τα ___ (el error) | λάθη | Las neutras en *-ος* hacen *-η*.
+Q | Pasá al plural. | το δάσος → τα ___ (el bosque) | δάση | Las neutras en *-ος* hacen *-η*.
+Q | Decí de qué es. | το τέλος → η αρχή του ___ (el principio del fin) | τέλους | Las neutras en *-ος* hacen *-ους*.
+H | Έκανα δύο ___. (το λάθος) | λάθη | Son dos: *λάθη*.
+H | Ο πρόεδρος του ___ (το κράτος; el presidente) | κράτους | «Del Estado»: *του κράτους*.
+X | {Ο=Το} μέγεθος δεν είναι σωστό. (el tamaño) | Termina en *-ος*, pero es neutra: *το μέγεθος*.
+T | El bosque es grande. | Το δάσος είναι μεγάλο. | *Το δάσος* es neutra: *μεγάλο*.
+T | Es un error. | Είναι λάθος. ~ Είναι ένα λάθος. ~ Αυτό είναι λάθος. | *Το λάθος*, neutra aunque termine en *-ος*.
+# 1
+P | ¿Dónde va la fuerza? | «del problema» | του προβλήματος / του πρόβληματος / του προβληματός | Suma una sílaba y la fuerza se corre un lugar.
+Q | Decí de qué es. | το θέμα → η λύση του ___ (el tema) | θέματος | *-μα* suma *-τος*: *θέματος*.
+Q | Pasá al plural. | το πρόβλημα → τα ___ | προβλήματα | La fuerza se corre: *προβλήματα*.
+H | Η αρχή του ___ είναι στις εννέα. (το μάθημα; el comienzo) | μαθήματος | La fuerza se corre: *μαθήματος*.
+H | Το χρώμα των ___ (τα μάτια) | ματιών | «De los ojos»: *των ματιών*, con *-ών*.
+X | Η λύση του {πρόβλημα=προβλήματος} είναι εύκολη. | «Del problema»: *προβλήματος*.
+T | la solución del problema | η λύση του προβλήματος ~ Η λύση του προβλήματος | *Του προβλήματος*, con la fuerza corrida.
+# 2
+E | Οι ___ των δύο χωρών είναι καλές. (relaciones) | σχέσεις / σχέση / σχέσεων | *Η σχέση*, *οι σχέσεις*.
+Q | Pasá al plural. | η απόφαση → οι ___ (la decisión) | αποφάσεις | *-η* pasa a *-εις*, y la fuerza se corre.
+Q | Pasá al plural. | η λύση → οι ___ | λύσεις | *-η* pasa a *-εις*.
+H | Οι αποφάσεις της ___ (η κυβέρνηση; el gobierno) | κυβέρνησης ~ κυβερνήσεως | Las femeninas suman una *-ς*.
+H | Ο αριθμός των ___ (οι λέξεις) | λέξεων | *Οι λέξεις* pasa a *των λέξεων*.
+X | Υπάρχουν πολλές {λύση=λύσεις}. | Son muchas: *λύσεις*.
+T | No hay una solución fácil. | Δεν υπάρχει εύκολη λύση. ~ Δεν υπάρχει μια εύκολη λύση. ~ Δεν υπάρχει μία εύκολη λύση. | *Η λύση* es femenina: *εύκολη*.
+# 3
+E | Οι ___ γράφουν βιβλία. (escritores) | συγγραφείς / συγγραφέας / συγγραφέα | *-έας* hace el plural en *-είς*.
+Q | Pasá al plural. | ο γραμματέας → οι ___ | γραμματείς | *-έας* pasa a *-είς*.
+H | Θέλω να μιλήσω με τον ___. (ο γραμματέας) | γραμματέα | Detrás de *τον* se cae la *-ς*.
+H | Διάβασα ένα βιβλίο αυτού του ___. (ο συγγραφέας) | συγγραφέα | «De este escritor»: pierde la *-ς*.
+X | Αυτοί οι {συγγραφέας=συγγραφείς} είναι διάσημοι. (famosos) | Son varios: *-είς*.
+T | Es un escritor famoso. (famoso: διάσημος) | Είναι ένας διάσημος συγγραφέας. ~ Είναι διάσημος συγγραφέας. | *Συγγραφέας* termina en *-έας*.
+# 4
+E | Οι ___ μου μένουν στην Κρήτη. (parientes) | συγγενείς / συγγενής / συγγενή | *Ο συγγενής*, *οι συγγενείς*.
+E | ___ είσοδος είναι εδώ. (la entrada) | Η / Ο / Το | Termina en *-ος* y es femenina: *η είσοδος*.
+H | Πού είναι ___ έξοδος; (la salida) | η | *Η έξοδος* es femenina, aunque termine en *-ος*.
+H | Η πόρτα της ___ είναι κλειστή. (η είσοδος) | εισόδου | «De la entrada»: *της εισόδου*.
+X | {Ο=Η} έξοδος είναι δεξιά. | *Έξοδος* es femenina: *η*.
+T | ¿Dónde está la salida? | Πού είναι η έξοδος; | *Η έξοδος*, femenina en *-ος*.
+# 5
+E | Ποια είναι η ___ ώρα; (exacta) | ακριβής / ακριβές / ακριβή | Con *η* queda como con *ο*: *ακριβής*.
+E | Αυτό το ρολόι είναι ___. (exacto; reloj) | ακριβές / ακριβής / ακριβείς | *Το ρολόι* es neutra: *ακριβές*.
+H | Το αεροδρόμιο είναι ___. (διεθνής, internacional) | διεθνές | *Το αεροδρόμιο* es neutra: *διεθνές*.
+H | Οι πληροφορίες δεν είναι ___. (ακριβής; los datos) | ακριβείς | En plural, *-είς*, para él y para ella.
+P | ¿Cuál es «caro» y no «exacto»? | (en griego) | ακριβός / ακριβής / ακριβές | *Ακριβός* es caro. Con *-ής*, exacto.
+X | Θέλω μια {σαφές=σαφή} απάντηση. (clara) | *Μια απάντηση*: *σαφή*, sin *-ς*.
+# 6
+E | Η θάλασσα εδώ είναι ___. (profunda) | βαθιά / βαθύ / βαθύς | *Η θάλασσα* es femenina: *βαθιά*, con *ι*.
+E | Η βαλίτσα μου είναι ___. (pesada) | βαριά / βαρύ / βαρύς | *Η βαλίτσα* es femenina: *βαριά*.
+H | Αυτό το κουτί είναι ___. (βαρύς; caja) | βαρύ | *Το κουτί* es neutra: *βαρύ*, con *ύ*.
+H | Ο δρόμος είναι ___. (μακρύς, largo) | μακρύς | *Ο δρόμος* es masculina: *μακρύς*.
+X | Η τσάντα είναι {βαρύ=βαριά}. | *Η τσάντα* es femenina: *βαριά*.
+T | La valija es liviana. (liviano: ελαφρύς) | Η βαλίτσα είναι ελαφριά. | *Η βαλίτσα* es femenina: *ελαφριά*, con *ι*.
+T | El mar es profundo acá. | Η θάλασσα είναι βαθιά εδώ. ~ Εδώ η θάλασσα είναι βαθιά. ~ Η θάλασσα εδώ είναι βαθιά. | *Η θάλασσα* es femenina: *βαθιά*.
+# 7
+E | Η αδελφή μου είναι ___: κοιμάται μέχρι τις δώδεκα. (vaga) | τεμπέλα / τεμπέλης / τεμπέλικο | De una mujer: *τεμπέλα*.
+P | ¿Cómo es? | Ο γιος μου είναι φαγάς. | come mucho / duerme mucho / trabaja mucho | *Φαγάς* sale de comer: comilón.
+H | Φοράει ένα ___ παντελόνι. (καφετής, marrón; pantalón) | καφετί ~ καφέ | *Το παντελόνι* es neutra: *καφετί*.
+# 8
+P | ¿Qué estudia ahí? | Ο γιος μου πάει στο γυμνάσιο. | la secundaria / gimnasia / la universidad | *Το γυμνάσιο* es la secundaria. El gimnasio es *το γυμναστήριο*.
+P | ¿Qué compró? | Αγόρασα ένα περιοδικό. | una revista / un diario / un cuaderno | *Το περιοδικό* es la revista. El diario es *η εφημερίδα*.
+E | Διαβάζω τις ειδήσεις στην ___. (el diario) | εφημερίδα / απολογία / μέθοδο | El diario es *η εφημερίδα*.
+D | Η λύση του προβλήματος είναι εύκολη. | *Προβλήματος*, con la fuerza en *-βλή-*.
+D | Πού είναι η έξοδος; | *Η έξοδος*: femenina, aunque termine en *-ος*.

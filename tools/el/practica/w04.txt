@@ -27,7 +27,7 @@ P | ¿Quién lo hace? | Δουλεύουν στην Αθήνα. | ellos / nosotr
 P | ¿Para qué va el pronombre? | Εγώ δουλεύω και αυτός διαβάζει. | para comparar a los dos / porque el verbo no dice quién / porque siempre va | El final ya dice quién. *Εγώ* y *αυτός* marcan el contraste.
 H | ___ μένω εδώ και ___ μένεις στην Κρήτη. (yo, vos) | Εγώ || εσύ | Comparás a los dos: ahí sí van los pronombres.
 # 3
-E | Ο Κώστας ___ ένα παιδί. | έχει / έχεις / έχω | «Él tiene»: *έχει*.
+E | Ο Κώστας ___ ένα παιδί. | έχει / έχεις / έχω | «Él tiene» se dice *έχει*.
 E | Εμείς δεν ___ νερό. | έχουμε / έχουν / έχετε | «Nosotros tenemos»: *έχουμε*.
 H | Εσείς ___ κινητό; (έχω) | έχετε | «Ustedes tienen»: *έχετε*.
 H | Αυτοί ___ ένα μεγάλο σπίτι. (έχω) | έχουν ~ έχουνε | «Ellos tienen»: *έχουν*.

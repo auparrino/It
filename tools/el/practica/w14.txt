@@ -1,0 +1,69 @@
+# 0
+E | Ο Πέτρος; Δεν ___ βλέπω. (a él) | τον / την / το | *Ο Πέτρος* es masculino: *τον*.
+E | Η πίτσα είναι έτοιμη. ___ θέλεις; | Την / Τον / Το | *Η πίτσα* es femenina: *την*.
+E | Το τσάι; ___ πίνω χωρίς ζάχαρη. | Το / Τον / Την | *Το τσάι* es neutra: *το*.
+H | Ο καφές; ___ θέλω με γάλα. (lo) | Τον ~ τον | Manda la palabra griega: *ο καφές*, *τον*.
+H | Η Άννα; Ναι, ___ ξέρω. (la) | την ~ τη | *Η Άννα* es femenina: *την*.
+Q | Cambiá la persona por «lo» o «la». | Βλέπω τη Μαρία. → ___ βλέπω. | Την ~ Τη | *Τη Μαρία* pasa a *την*, delante del verbo.
+Q | Cambiá la cosa por «lo» o «la». | Έχω το κινητό. → ___ έχω. | Το | *Το κινητό* es neutra: *το*.
+Q | Cambiá la cosa por «lo» o «la». | Διαβάζω τον χάρτη. → ___ διαβάζω. | Τον | *Τον χάρτη* pasa a *τον*: es igual al artículo.
+X | Το βιβλίο; {Τον=Το} διαβάζω τώρα. | *Το βιβλίο* es neutra: *το*, aunque en castellano sea «el».
+T | La conozco. | Την ξέρω. ~ Εγώ την ξέρω. ~ Τη γνωρίζω. ~ Την γνωρίζω. | *Την* va delante del verbo, como «la».
+T | Lo espero. (a él) | Τον περιμένω. ~ Εγώ τον περιμένω. | *Τον* va delante del verbo, como «lo».
+T | ¿La llave? La tengo yo. (la llave: το κλειδί) | Το κλειδί; Το έχω εγώ. ~ Το κλειδί; Εγώ το έχω. | «La llave» es neutra en griego: *το*.
+# 1
+E | Σε παρακαλώ, ___ περιμένεις λίγο; (a mí) | με / σε / μας | «Me esperás»: *με περιμένεις*.
+E | Είμαστε στην πλατεία. ___ βλέπεις; (a nosotros) | Μας / Σας / Τους | «¿Nos ves?»: *μας βλέπεις*.
+H | Μιλάς πολύ σιγά: δεν ___ ακούω. (a vos; bajito) | σε | «Te escucho»: *σε ακούω*.
+H | Οι γείτονες; ___ βλέπω κάθε μέρα. (los vecinos) | Τους ~ τους | *Οι γείτονες* es masculina, y son varios: *τους*.
+H | Οι βαλίτσες; ___ έχω στο δωμάτιο. (las valijas) | Τις ~ τις | *Οι βαλίτσες* es femenina, y son varias: *τις*.
+Q | Pasá al plural. | Τον ξέρω. | Τους ξέρω. ~ Εγώ τους ξέρω. | *Τον* pasa a *τους*.
+Q | Pasá al plural. | Το θέλω. | Τα θέλω. ~ Εγώ τα θέλω. | *Το* pasa a *τα*.
+X | Τα κλειδιά; {Τις=Τα} έχω εγώ. | *Τα κλειδιά* es neutra: *τα*, aunque en castellano sean «las».
+T | Te quiero. (querer: αγαπάω) | Σε αγαπάω. ~ Σ' αγαπάω. ~ Σε αγαπώ. ~ Σ' αγαπώ. ~ Εγώ σε αγαπάω. | *Σε* delante del verbo: «te».
+T | Nos esperan. | Μας περιμένουν. ~ Αυτοί μας περιμένουν. ~ Μας περιμένουνε. | *Μας* y el verbo en «ellos».
+# 2
+O | (no lo conozco: a él) | δεν τον ξέρω / τον δεν ξέρω / δεν ξέρω τον | *Δεν* adelante y *τον* pegado al verbo.
+O | (la voy a ver) | θα τη δω / τη θα δω / θα δω τη | *Θα*, después *τη*, y el verbo.
+O | (no lo quiero: el café) | δεν τον θέλω / τον δεν θέλω / δεν θέλω τον | *Δεν* adelante, *τον* pegado al verbo.
+H | Το βιβλίο; Δεν ___ έχω. | το | Entre *δεν* y el verbo va *το*.
+Q | Decí que no. | Σε ακούω. | Δεν σε ακούω. ~ Εγώ δεν σε ακούω. ~ Δε σε ακούω. ~ Δεν σ' ακούω. | *Δεν* va antes de *σε*.
+Q | Pasá a mañana: empezá con Αύριο. | Την περιμένω στον σταθμό. | Αύριο θα την περιμένω στον σταθμό. | *Θα* va antes de *την*, y *περιμένω* no cambia.
+X | Θέλω {το να=να το} αγοράσω. | Primero *να*, y después *το*, pegado al verbo.
+T | No te veo. | Δεν σε βλέπω. ~ Δε σε βλέπω. ~ Εγώ δεν σε βλέπω. | *Δεν* + *σε* + el verbo.
+T | Lo voy a comprar mañana. (el libro) | Θα το αγοράσω αύριο. ~ Αύριο θα το αγοράσω. ~ Εγώ θα το αγοράσω αύριο. | *Θα* + *το* + el verbo.
+T | Quiero verlo. (a él) | Θέλω να τον δω. ~ Εγώ θέλω να τον δω. | «Verlo» no se pega: *να τον δω*.
+# 3
+E | ___ δεν με είδε. (a mí) | Εμένα / Εγώ / Με | «A mí», con fuerza, es *εμένα*, y *με* se repite.
+H | ___ σε ξέρει, όχι εμένα. (a vos) | Εσένα ~ εσένα | «A vos», con fuerza, es *εσένα*.
+P | ¿Qué te dicen? | Εσένα πώς σε λένε; | ¿Y vos cómo te llamás? / ¿Y él cómo se llama? / ¿Y yo cómo me llamo? | *Εσένα* es «a vos», y *σε* se repite.
+T | Yo me llamo Nikos. ¿Y vos? (con «a mí») | Εμένα με λένε Νίκο. Εσένα; ~ Εμένα με λένε Νίκο, εσένα; ~ Εμένα με λένε Νίκο. Κι εσένα; ~ Εμένα με λένε Νίκο. Εσένα πώς σε λένε; | *Εμένα με λένε*: «a mí me dicen».
+# 4
+E | ___ γυναίκα είναι φιλόσοφος. (esta) | Αυτή η / Αυτή / Αυτός ο | El artículo queda en el medio: «esta la mujer».
+H | Εκείνος ___ άνθρωπος είναι σοφός. | ο | «Aquel el hombre»: no se puede perder el artículo.
+X | Αυτό {βιβλίο=το βιβλίο} είναι καλό. | «Este libro» lleva también el artículo: *αυτό το βιβλίο*.
+T | Este hombre es sabio. (hombre: άνθρωπος) | Αυτός ο άνθρωπος είναι σοφός. ~ Ο άνθρωπος αυτός είναι σοφός. | *Αυτός ο*, los dos juntos.
+T | Aquella casa es grande. | Εκείνο το σπίτι είναι μεγάλο. ~ Το σπίτι εκείνο είναι μεγάλο. | *Εκείνο το*: «la casa» es neutra.
+# 5
+Q | Escribí la forma de «yo» para ayer. | μπαίνω → ___ | μπήκα | *Μπαίνω*, entrar: *μπήκα*.
+Q | Escribí la forma de «yo» para ayer. | ανεβαίνω → ___ | ανέβηκα | *Ανεβαίνω*, subir: *ανέβηκα*.
+Q | Escribí la forma de «yo» para ayer. | μαθαίνω → ___ | έμαθα | *Μαθαίνω*, aprender: *έμαθα*, con *έ-*.
+Q | Escribí la forma que va después de «θέλω να». | μπαίνω → να ___ | μπω | *Μπήκα* pierde *-ηκα*: *μπω*, sin acento.
+H | Χθες η Άννα δεν ___ από το σπίτι. (βγαίνω) | βγήκε | «No salió»: *βγήκε*, con *-ε*.
+E | Χθες το βράδυ ___ από το σπίτι. (salir, nosotros) | βγήκαμε / μπήκαμε / κατεβήκαμε | *Βγαίνω* es salir. *Μπαίνω* es entrar.
+T | Ayer salí con Maria. | Χθες βγήκα με τη Μαρία. ~ Βγήκα με τη Μαρία χθες. ~ Χθες βγήκα με την Μαρία. ~ Χτες βγήκα με τη Μαρία. | *Βγήκα*, de *βγαίνω*.
+T | No entendí. | Δεν κατάλαβα. ~ Εγώ δεν κατάλαβα. | *Καταλαβαίνω* pasa a *κατάλαβα*.
+# 6
+E | Πού είναι τα γυαλιά μου; Τα ___ παντού. (busqué) | έψαξα / έχασα / ξέχασα | «Buscar» es *ψάχνω*: *έψαξα*.
+H | ___ το κινητό μου στο γραφείο. (ξεχνάω, yo, ayer) | Ξέχασα ~ ξέχασα | *Ξεχνάω*, olvidarse: *ξέχασα*, sin «me».
+H | Το ___ στο τραπέζι. (αφήνω, yo, ayer) | άφησα | *Αφήνω*, dejar: *άφησα*.
+X | {Βρήκα=Έψαξα} το πορτοφόλι μου παντού, αλλά δεν είναι εδώ. | No está: lo buscaste, *έψαξα*. *Βρήκα* es «encontré».
+T | Lo encontré. (el celular) | Το βρήκα. ~ Εγώ το βρήκα. | *Το* delante, y *βρήκα*, de *βρίσκω*.
+T | Busco mis llaves. | Ψάχνω τα κλειδιά μου. ~ Εγώ ψάχνω τα κλειδιά μου. | *Ψάχνω* es «busco».
+T | No encuentro mi billetera. | Δεν βρίσκω το πορτοφόλι μου. ~ Δε βρίσκω το πορτοφόλι μου. ~ Εγώ δεν βρίσκω το πορτοφόλι μου. | *Βρίσκω* es encontrar, y *δεν* va delante.
+D | Δεν τον ξέρω καλά. | *Δεν*, *τον* y el verbo, en ese orden.
+D | Θα σε περιμένω στην πλατεία. | *Θα* antes de *σε*.
+# 1
+T | ¿Me ayudás? | Με βοηθάς; ~ Εσύ με βοηθάς; ~ Μπορείς να με βοηθήσεις; | *Με* delante del verbo, como «me».
+# 6
+H | Συγγνώμη, δεν μπορώ να ___ τα γυαλιά μου. (encontrar, yo) | βρω | *Βρήκα* sin *-ηκα*: *βρω*, y no lleva acento.

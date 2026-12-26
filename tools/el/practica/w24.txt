@@ -1,0 +1,70 @@
+# 0
+E | Το βιβλίο ___ διαβάζω είναι ωραίο. | που / ότι / να | El «que» que describe una cosa es *που*.
+E | Οι φίλοι ___ είδα χθες είναι από τη Χιλή. | που / ότι / πού | Describe a los amigos: *που*, sin acento.
+Q | Uní las dos con «που». | Είδα μια ταινία. Η ταινία ήταν πολύ καλή. → Η ταινία ___ ήταν πολύ καλή. | που είδα | *Που* pega las dos y no cambia nunca.
+Q | Uní las dos con «που». | Ένας άντρας δουλεύει εδώ. Είναι γιατρός. → Ο άντρας ___ είναι γιατρός. | που δουλεύει εδώ | *Που* sirve también para personas.
+X | Η γυναίκα {ότι=που} μένει δίπλα είναι δασκάλα. (maestra) | Describe a la mujer: *που*.
+T | El libro que leo es lindo. | Το βιβλίο που διαβάζω είναι ωραίο. ~ Το βιβλίο που διαβάζω είναι όμορφο. | *Που*, sin acento, y no cambia.
+T | La película que vi ayer era muy buena. | Η ταινία που είδα χθες ήταν πολύ καλή. ~ Η ταινία που είδα χτες ήταν πολύ καλή. | *Η ταινία που είδα*, y *ήταν*.
+# 1
+E | Ο φίλος που ___ έδωσα το βιβλίο λέγεται Νίκος. | του / τον / της | «Al que **le** di»: a él, *του*.
+H | Η γυναίκα που ___ μίλησα είναι η μητέρα της Άννας. (a la que le hablé) | της | «A la que **le** hablé»: a ella, *της*.
+H | Ο φίλος που μένω μαζί ___ είναι από την Κρήτη. (con el que vivo) | του | «El amigo que vivo con **él**»: *μαζί του*.
+T | La amiga con la que vivo es de Italia. | Η φίλη που μένω μαζί της είναι από την Ιταλία. ~ Η φίλη με την οποία μένω είναι από την Ιταλία. | «La amiga que vivo con ella»: *που μένω μαζί της*.
+# 2
+E | Νομίζω ___ θα βρέξει. | ότι / που / να | Detrás de *νομίζω*, «que» es *ότι*.
+E | Ξέρω ___ έχεις δίκιο. (que) | ότι / που / να | Lo que se sabe va con *ότι*.
+E | Λέει ___ δεν έχει χρόνο. | πως / που / πώς | *Πως*, sin acento, es lo mismo que *ότι*. Con acento es «cómo».
+H | Πιστεύω ___ είναι αλήθεια. (que) | ότι ~ πως | Detrás de *πιστεύω*, *ότι* o *πως*.
+X | Νομίζω {να=ότι} έρχεται αύριο. | Lo que se cree va con *ότι*.
+T | Creo que tenés razón. (creer: νομίζω; razón: δίκιο) | Νομίζω ότι έχεις δίκιο. ~ Νομίζω πως έχεις δίκιο. ~ Εγώ νομίζω ότι έχεις δίκιο. | *Νομίζω ότι*, y *έχεις δίκιο*.
+T | Dice que no puede venir. (él) | Λέει ότι δεν μπορεί να έρθει. ~ Λέει πως δεν μπορεί να έρθει. ~ Αυτός λέει ότι δεν μπορεί να έρθει. | *Λέει ότι*, lo que dice; *μπορεί να*, poder.
+# 3
+E | Θέλω ___ έρθεις στο πάρτι μου. | να / ότι / που | Lo que se quiere va con *να*.
+E | Μου λέει ___ διαβάζω περισσότερο. (me pide que estudie) | να / ότι / που | Es un pedido, no un dato: *να*.
+P | ¿Qué te dice? | Μου λέει να έρθω. | que vaya, me lo pide / que viene, me lo cuenta / que fui, me lo recuerda | Con *να* es un pedido. Con *ότι* es un dato.
+H | Ελπίζω ___ βρεις δουλειά. (que encuentres) | να ~ ότι θα | Lo que se espera va con *να*.
+X | Θέλω {ότι=να} μείνεις εδώ. | Lo que se quiere va con *να*, no con *ότι*.
+T | El médico quiere que duerma más. (yo; más: περισσότερο) | Ο γιατρός θέλει να κοιμάμαι περισσότερο. ~ Ο γιατρός θέλει να κοιμάμαι πιο πολύ. ~ Ο γιατρός θέλει να κοιμηθώ περισσότερο. | *Να κοιμάμαι*, seguido.
+# 4
+E | Δεν ξέρω ___ θα έρθει. (si) | αν / ότι / που | El «si» de la duda es *αν*.
+E | Ρώτησε ___ έχουμε χρόνο. (si) | αν / ότι / να | Preguntó sí o no: *αν*.
+H | Δεν ξέρω ___ είναι το σπίτι του. (dónde) | πού | La pregunta queda igual adentro: *πού*, con acento.
+Q | Metelo adentro de «Δεν ξέρω». | Θα βρέξει; → Δεν ξέρω ___. | αν θα βρέξει | Pregunta de sí o no: *αν*.
+Q | Metelo adentro de «Δεν ξέρω». | Πού είναι τα κλειδιά; → Δεν ξέρω ___. | πού είναι τα κλειδιά ~ τα κλειδιά πού είναι | La pregunta queda igual.
+X | Δεν ξέρω {ότι=αν} έχει δουλειά αύριο. | Es una duda: «si», *αν*.
+T | No sé si tiene razón. (él) | Δεν ξέρω αν έχει δίκιο. ~ Εγώ δεν ξέρω αν έχει δίκιο. ~ Δεν ξέρω εάν έχει δίκιο. | El «si» de la duda es *αν*.
+T | ¿Sabés dónde vive María? | Ξέρεις πού μένει η Μαρία; ~ Εσύ ξέρεις πού μένει η Μαρία; ~ Ξέρεις πού ζει η Μαρία; | *Πού*, con acento, porque pregunta.
+# 5
+E | ___ έβρεχε, μείναμε στο σπίτι. (porque, al principio) | Επειδή / Γι' αυτό / Αν | «Porque» al principio de la frase es *επειδή*.
+E | Ήμουν άρρωστη, ___ δεν ήρθα. (por eso) | γι' αυτό / επειδή / γιατί | Es la consecuencia: *γι' αυτό*.
+H | Δεν ήρθα ___ είχα δουλειά. (porque) | γιατί ~ επειδή ~ διότι | «Porque» en el medio: *γιατί* o *επειδή*.
+Q | Uní las dos con «γι' αυτό». | Δεν είχα λεφτά. Δεν αγόρασα τίποτα. → Δεν είχα λεφτά, ___ τίποτα. | γι' αυτό δεν αγόρασα ~ γι αυτό δεν αγόρασα | Primero la causa; *γι' αυτό* trae la consecuencia.
+X | Έβρεχε, {επειδή=γι' αυτό} μείναμε στο σπίτι. | Quedarse es la consecuencia de la lluvia: *γι' αυτό*.
+T | No fui porque llovía. | Δεν πήγα γιατί έβρεχε. ~ Δεν πήγα επειδή έβρεχε. ~ Επειδή έβρεχε, δεν πήγα. ~ Εγώ δεν πήγα γιατί έβρεχε. | *Γιατί* pregunta y también contesta.
+# 6
+E | Κάνε ___ θέλεις. (lo que quieras) | ό,τι / ότι / που | «Lo que», con coma en el medio, es *ό,τι*. *Ότι* es «que».
+E | ___ θέλει, μπορεί να έρθει. (el que quiera) | Όποιος / Ποιος / Ό,τι | «El que quiera», cualquiera: *όποιος*.
+H | Πάμε ___ θέλεις. (donde) | όπου | «Donde quieras»: *όπου*.
+T | Comé lo que quieras. (a un amigo) | Φάε ό,τι θέλεις. ~ Φάε ό,τι θες. | *Ό,τι*, con la coma: «lo que».
+# 7
+E | Ο Νίκος και ο Πέτρος; Ήρθαν ___. (los dos) | και οι δύο / και τα δύο / και στους δύο | «Los dos», hombres: *και οι δύο*.
+H | Θέλω και ___ δύο βιβλία. (los dos) | τα | *Τα βιβλία* es neutra: *και τα δύο*.
+D | Το σπίτι που αγόρασα είναι μικρό. | *Που*, sin acento: describe la casa.
+D | Δεν ξέρω πού είναι. | *Πού*, con acento: es una pregunta metida adentro.
+# 0
+H | Ο σκύλος ___ βλέπεις είναι δικός μου. (que) | που | Describe al perro: *που*, sin acento.
+# 2
+T | Sé que es verdad. | Ξέρω ότι είναι αλήθεια. ~ Ξέρω πως είναι αλήθεια. ~ Εγώ ξέρω ότι είναι αλήθεια. | Lo que se sabe va con *ότι*.
+# 3
+E | Είναι αργά, αλλά θέλω ___ μείνω λίγο ακόμα. (quedarme) | να / ότι / που | Lo que se quiere va con *να*.
+# 6
+H | ___ ψάχνει, βρίσκει. (el que) | Όποιος | «El que busca, encuentra»: *όποιος*.
+# 5
+T | Estaba cansada, por eso me quedé en casa. | Ήμουν κουρασμένη, γι' αυτό έμεινα στο σπίτι. ~ Ήμουν κουρασμένη, γι' αυτό έμεινα σπίτι. | *Γι' αυτό* trae la consecuencia.
+# 4
+T | Preguntó si hay un banco por acá. | Ρώτησε αν υπάρχει τράπεζα εδώ κοντά. ~ Ρώτησε αν υπάρχει μια τράπεζα εδώ κοντά. ~ Ρώτησε αν έχει τράπεζα εδώ κοντά. | *Ρώτησε αν*: el «si» de la duda.
+# 7
+T | Quiero los dos. (los libros) | Θέλω και τα δύο. ~ Εγώ θέλω και τα δύο. ~ Τα θέλω και τα δύο. ~ Θέλω και τα δυο. | *Τα βιβλία* es neutra: *και τα δύο*.
+# 1
+Q | Uní las dos con «που». | Μίλησα σε μια γυναίκα. Είναι γιατρός. → Η γυναίκα ___ μίλησα είναι γιατρός. | που της | «A la que **le** hablé»: *που της μίλησα*.
