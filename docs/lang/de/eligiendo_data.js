@@ -171,7 +171,7 @@
     "w-12b": [
       ["Letztes Jahr *ist* Diego mit", "hat", "Viajó de un lugar a otro: *ist … gefahren*."],
       ["Der Zug *war* lang", "hatte", "«Era largo»: *war*."],
-      ["Kaffee getrunken. Seine Tasche *ist* in Wagen", "hat", "*bleiben* va con *sein*, aunque no se mueva."],
+      ["Brötchen gegessen. Seine Tasche *ist* in Wagen", "hat", "*bleiben* va con *sein*, aunque no se mueva."],
       ["In Hamm ist etwas *passiert*: Aus", "passieren", "Con *ist* va el participio, y *passieren* no lleva *ge-*."],
       ["ausgestiegen und *hat* die Bahn", "ist", "Llamar no es moverse: *hat … angerufen*."],
       ["Eine Stunde später *ist Diego* in Köln", "Diego ist", "Abre el tiempo: el verbo va segundo."]
@@ -237,7 +237,7 @@
       ["aber fast so alt *wie* das", "als", "*so* + adjetivo + *wie*: los dos tienen casi la misma edad. *als* va con *-er*."]
     ],
     "w-16b": [
-      ["ist es schon *dunkel*", "dunkler", "No compara con nada: va el adjetivo solo."],
+      ["ist es schon *dunkel*", "dunkle", "Después de *ist*, el adjetivo va pelado."],
       ["nicht kälter *als* in den Bergen", "wie", "Con *-er*, siempre *als*."],
       ["so viele Leute spazieren *wie* im", "als", "Antes hay *so*: la pareja es *wie*."],
       ["Sie ist *teurer* als die Miete", "teuer", "Está *als*: hace falta el que compara, *teurer*."],
@@ -273,7 +273,7 @@
       ["«Sie», *weil* sie älter ist", "denn", "*ist* está al final: *weil*. Con *denn* iría en su lugar normal."],
       ["bietet nur die *ältere* Person", "älterer", "Detrás de *die*, *-e*: *die ältere Person*."],
       ["das macht, *ist das* ein bisschen", "das ist", "La parte de *wenn* ocupa el primer lugar: después va el verbo."],
-      ["Nico freut sich, *weil* er jetzt", "dass", "Da la razón de su alegría: *weil*."],
+      ["Nico freut sich, *weil* er jetzt", "denn", "El verbo de esa parte va al final, *gehört*: *weil*, no *denn*."],
       ["ich hoffe, *dass* du morgen", "weil", "Dice qué espera: *dass*."]
     ],
     "w-19": [
@@ -309,7 +309,7 @@
       ["bekommt man nur mit *einer* Wohnung", "eine", "*mit* pide dativo: *einer*."],
       ["Dann geht Martín *zum* Amt", "zur", "*das Amt*: *zu dem* → *zum*."],
       ["«Ohne ein Papier *von* Ihrem", "aus", "De parte de alguien: *von*."],
-      ["Wohnen Sie einen Monat *bei* einem Freund", "mit", "En la casa de alguien: *bei*."]
+      ["Wohnen Sie einen Monat *bei* einem Freund", "zu", "Estar en la casa de alguien es *bei*; *zu* es ir."]
     ],
     "w-21": [
       ["*Als* Marie Juchacz ein", "Wenn", "La infancia pasó una sola vez: un período del pasado va con *als*."],
@@ -358,7 +358,7 @@
       ["haben sofort *angefangen* zu", "anfangen", "Con *haben* va el participio: *angefangen*."],
       ["«Wir sind hier, *um* frei zu", "damit", "Son los mismos, *wir*: *um … zu*."],
       ["es Regeln. *Damit* alle frei", "Um", "Son otros, *alle*, y hay un verbo que cambia: *damit*."],
-      ["August *werden* die Tomaten rot", "sind", "Están cambiando de color: *werden*."]
+      ["August *werden* die Tomaten rot", "wird", "Los tomates son varios: *werden*."]
     ],
     "w-24": [
       ["ein Soziologe, *den* lange", "der", "A él no lo conocía nadie: dentro de la relativa es el objeto, *den*."],
@@ -458,7 +458,7 @@
       ["beherrschen, *desto leichter beherrschen sie* auch", "desto leichter sie beherrschen", "En la parte de *je* el verbo va al final; después de *desto* + comparativo, enseguida."]
     ],
     "w-29b": [
-      ["Parkplatz? *Entweder* fuhr man", "Weder", "Más adelante viene *oder*: su pareja es *entweder*."],
+      ["Parkplatz frei? *Entweder* fuhr", "Weder", "Más adelante viene *oder*: su pareja es *entweder*."],
       ["Steuern *als auch* Versicherung", "und auch", "La pareja de *sowohl* es *als auch*."],
       ["Nowak ließ *weder* Benzin", "entweder", "Viene *noch*: ni una cosa ni la otra."],
       ["Schal im Auto, *sondern* auch", "aber", "Detrás de *nicht nur* va *sondern*."],
@@ -478,7 +478,7 @@
       ["«*Hätte* er doch vorher", "Hat", "Un lamento, «¡ojalá hubiera…!»: *hätte* abre la frase."],
       ["Wenn sie nicht so müde gewesen *wäre*, hätte", "hätte", "*sein* va con *sein*: *gewesen wäre*."],
       ["getrunken hätte, *wäre das* nicht", "das wäre", "La parte de *wenn* ocupa el primer lugar: después, el verbo."],
-      ["als ob sie nichts gelesen *hätten*", "haben", "«Como si no hubieran leído»: con *als ob*, *hätten*."],
+      ["als ob sie nichts gelesen *hätten*", "hätte", "Son todos los de la oficina: *hätten*."],
       ["«Du *warst* sehr mutig»", "wärst", "Esto sí pasó: *warst*, sin puntitos."],
       ["Ich hätte euch *fragen sollen*. Wenn", "gefragt sollen", "Con *sollen* al final van dos infinitivos."]
     ],
@@ -497,7 +497,7 @@
       ["Einkäufe bitte auch *repariert werden*? Elsa", "werden repariert", "Al final: participio y después *werden*."],
       ["«Das Ersatzteil *ist* geliefert worden", "hat", "Con *worden* va siempre *sein*."],
       ["Aufzug ist repariert *worden* und", "geworden", "Hay otro participio antes, *repariert*: *worden*."],
-      ["Die Liste *wird* trotzdem nicht", "ist", "Habla de lo que no se va a hacer: *wird*."]
+      ["Die Liste *wird* trotzdem nicht", "werden", "La lista es una sola: *wird*."]
     ],
     "w-32": [
       ["Ländern in Gang *bringen*", "kommen", "El tratado pone en marcha el diálogo (hay objeto): *in Gang bringen*. *kommen* = arrancar solo."],
@@ -546,9 +546,9 @@
       ["Zuerst war er *so* nervös", "zu", "Después viene *dass*: «tan… que», *so … dass*."],
       ["*Obwohl* er seit zehn Jahren", "Trotzdem", "El verbo de su parte va al final, *wohnte*: *obwohl*."],
       ["Er fand ihn trotzdem, *indem* er", "damit", "Dice cómo lo encontró, preguntando: *indem*."],
-      ["über Pferde, *statt* Nachrichten", "ohne", "Una cosa en lugar de otra: *statt … zu*."],
+      ["über Pferde, *statt* Nachrichten", "um", "Una cosa en lugar de otra: *statt … zu*."],
       ["im Handy, *sodass* er bar", "obwohl", "Es la consecuencia: «así que», *sodass*."],
-      ["Er zählte die Münzen, *ohne* sich", "statt", "«Sin avergonzarse»: *ohne … zu*."]
+      ["Er zählte die Münzen, *ohne* sich", "um", "«Sin avergonzarse»: *ohne … zu*."]
     ],
     "w-35": [
       ["1937 hatten *ihm* die Nazis", "ihn", "Le sacaron el puesto: la persona va en dativo, *ihm*, y *die Stelle* es el objeto."],
@@ -563,8 +563,8 @@
       ["Er *habe* gerade schwimmen", "hat", "Lo dice él, no el diario: *habe*."],
       ["sagte, das Tier *sei* mindestens", "ist", "El diario cita sin asegurarlo: *sei*."],
       ["*Ob* er Angst habe", "Wenn", "Una pregunta de sí o no, contada: *ob*."],
-      ["ein Krokodil *könne* in diesem", "könnte", "Cita lo que dijo el experto: *könne*. *könnte* sería «podría»."],
-      ["Eine Schülerin sagte, das *wisse* sie", "wüsste", "Cita lo que dijo la alumna: *wisse*. *wüsste* sería «sabría»."],
+      ["ein Krokodil *könne* in diesem", "kann", "El diario cita al experto sin asegurarlo: *könne*."],
+      ["Eine Schülerin sagte, das *wisse* sie", "weiß", "El diario cita lo que dijo la alumna: *wisse*."],
       ["und es *bestehe* aus Holz", "besteht", "Sigue siendo lo que informó la policía: *bestehe*."]
     ],
     "w-36": [
@@ -597,7 +597,7 @@
       ["«Er *muss* Künstler sein", "darf", "Olga está casi segura: *muss*."],
       ["Er *kann* keinen richtigen", "muss", "«No puede tener un trabajo»: con *kein-*, *kann*."],
       ["Der Mann *soll* früher beim", "will", "Es lo que se dice de él: *soll*."],
-      ["Das *will* Toms Friseur von", "soll", "Es lo que asegura el peluquero mismo: *will*."],
+      ["«Er *dürfte* eine große Familie", "durfte", "«Probablemente tenga»: *dürfte*, con puntitos."],
       ["«Es *könnte* Gift gewesen", "konnte", "Solo una posibilidad: *könnte*, con puntitos."]
     ],
     "w-38": [
@@ -648,7 +648,7 @@
       ["Werkzeug *öffnen lässt*. In", "lässt öffnen", "En la relativa, el que cambia va último: *lässt*."],
       ["Das *lässt sich* in fünf", "lässt", "«Se puede arreglar» lleva *sich*: *lässt sich*."],
       ["ein Radio nicht mehr *zu retten*, weil", "retten", "*sein* pide *zu*: «no se puede salvar»."],
-      ["im letzten Jahr siebenundsechzig *zu retten*. Bei", "gerettet", "«Se podían salvar»: *waren … zu retten*."]
+      ["im letzten Jahr siebenundsechzig *zu retten*. Bei", "retten", "«Se podían salvar»: *waren … zu retten*."]
     ],
     "w-41": [
       ["Materiell geht es *den* meisten", "die", "*es geht* + dativo, como *wie geht es dir?*: *den meisten*."],
@@ -814,8 +814,8 @@
     ],
     "w-50b": [
       ["*Dies* galt für Gedichte", "Dieser", "Retoma toda la idea de antes: *dies*."],
-      ["eine Aufgabe, *womit* niemand", "was", "*rechnen mit*: *wo* + *mit*."],
-      ["zusammenfassen, *und zwar* in", "nämlich", "Agrega un detalle: *und zwar*."],
+      ["kam etwas, *womit* niemand", "was", "*rechnen mit*: *wo* + *mit*."],
+      ["zusammenfassen, *und zwar* in", "sondern", "Agrega un detalle: *und zwar*."],
       ["*Letztere* merkten bald", "Letzterer", "Son varios, los que acortaron: *letztere*."],
       ["hieß in jeder Fassung anders, *was* peinlich", "das", "«Lo cual»: *was* retoma toda la idea."],
       ["Merkwürdiges übrig, *nämlich* genau", "denn", "Precisa qué quedó: *nämlich*, «a saber»."],
@@ -832,9 +832,7 @@
     ],
     "w-51b": [
       ["die Firma *sei* schon da", "ist", "Cuenta lo que dijo el jefe: *sei*."],
-      ["ob er auch auf dem Seil *laufe* und", "läuft", "Pregunta contada, con la forma de citar: *laufe*."],
       ["am Telefon, *wie hoch* seine", "wie viel", "Un importe se pregunta con *wie hoch*."],
-      ["nannte er ihr die Summe, *und zwar* auf", "nämlich", "Agrega un detalle: *und zwar*."],
       ["und verstand nicht, *warum* im Zimmer", "weil", "Es una pregunta metida en otra: *warum*."],
       ["Einmal schrieb *ihr* die Nachbarin", "sie", "Ella recibe el mensaje: *ihr*."],
       ["«Notiz: keine *Nachricht*. Nur", "Note", "*die Notiz* es un apunte; la noticia es *die Nachricht*."]
@@ -852,10 +850,9 @@
       ["«Meines *Erachtens* überwiegen", "Meinung", "*Meines Erachtens* es fija."],
       ["*Hätte* man ihm damals", "Wenn", "El verbo está primero y no hay *wenn*: *hätte*."],
       ["dass er eines Tages freiwillig über Vor- und Nachteile von Selbstbedienungskassen sprechen *würde*, hätte", "wurde", "Lo imagina: *würde*, con puntitos."],
-      ["Das Thema *wird* gezogen", "ist", "Lo están sorteando: es una acción, *wird*."],
+      ["Das Thema *wird* gezogen", "werden", "El tema es uno solo: *wird*."],
       ["Früher *wäre* er rot", "hätte", "*werden* va con *sein*: *wäre … geworden*."],
-      ["Sie hat aufgehört *zu schreiben*.", "schreiben", "*aufhören* pide *zu*."],
-      ["Man *teile* ihm das Ergebnis", "teilt", "Cuenta lo que le dijeron: *teile*, sin asegurarlo."]
+      ["Sie hat aufgehört *zu schreiben*.", "schreiben", "*aufhören* pide *zu*."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

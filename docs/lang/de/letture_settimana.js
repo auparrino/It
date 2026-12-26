@@ -736,7 +736,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los números escritos en letras",
+        "label": "Tocá los números escritos en letras, del dos en adelante",
         "targets": [
           "neunundzwanzig",
           "vierundfünfzig",
@@ -1511,7 +1511,7 @@
           "Es gibt Suppe."
         ],
         [
-          "Erika hat viele Stühle.",
+          "Erika hat einen Hund.",
           "steht nicht im Text"
         ],
         [
@@ -1711,7 +1711,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que dicen de quién es algo",
+        "label": "Tocá los posesivos (mi, tu, su, nuestro)",
         "targets": [
           "unsere",
           "ihr",
@@ -1828,13 +1828,13 @@
       "title": "Wer hat mein Paket?",
       "tema": "vida",
       "grammar": "el Perfekt con haben (hat geklingelt, hat genommen, habe gefragt)",
-      "text": "Am Montag hat der Postbote geklingelt, aber Clara hat gearbeitet. Am Abend hat sie einen Zettel gefunden: «Ihr Nachbar hat das Paket genommen.» Welcher Nachbar? Das hat der Postbote nicht geschrieben.\n\nClara hat zuerst im ersten Stock gefragt. Herr Kaya hat das Paket nicht gesehen, aber er hat Tee gemacht. Im zweiten Stock hat Olga viel erzählt und Kuchen gebracht. Im dritten Stock hat ein Student Musik gemacht, und Clara hat eine Stunde zugehört.\n\nIm vierten Stock hat eine Frau gelacht: «Ich habe Ihr Paket!»\n\nDrei Jahre hat Clara hier gewohnt, und an einem Abend hat sie alle Nachbarn kennengelernt. Im Paket? Nur eine Lampe. Clara hat sie nie gebraucht.",
+      "text": "Am Montag hat der Postbote geklingelt, aber Clara hat gearbeitet. Am Abend hat sie einen Zettel gefunden: «Ihr Nachbar hat das Paket angenommen.» Welcher Nachbar? Das hat der Postbote nicht geschrieben.\n\nClara hat zuerst im ersten Stock gefragt. Herr Kaya hat das Paket nicht gesehen, aber er hat Tee gemacht. Im zweiten Stock hat Olga viel erzählt und Kuchen gebracht. Im dritten Stock hat ein Student Musik gemacht, und Clara hat eine Stunde zugehört.\n\nIm vierten Stock hat eine Frau gelacht: «Ich habe Ihr Paket!»\n\nDrei Jahre hat Clara hier gewohnt, und an einem Abend hat sie alle Nachbarn kennengelernt. Im Paket? Nur eine Lampe. Clara hat sie nie gebraucht.",
       "gloss": {
         "paket": "paquete",
         "postbote": "cartero",
         "geklingelt": "tocado el timbre",
         "zettel": "papelito",
-        "genommen": "agarrado, recibido",
+        "angenommen": "recibido (en nombre de otro)",
         "welcher": "qué, cuál",
         "zuerst": "primero",
         "ersten": "primer",
@@ -1859,13 +1859,13 @@
       },
       "questions": [
         [
-          "¿Qué no dice el papelito del cartero?",
+          "¿Por qué Clara va piso por piso?",
           [
-            "a qué hora pasó el cartero",
-            "qué vecino tiene el paquete",
-            "para quién es el paquete"
+            "porque el cartero se equivocó de edificio",
+            "porque el papelito no dice qué vecino lo tiene",
+            "porque quiere invitar a todos los vecinos"
           ],
-          "qué vecino tiene el paquete"
+          "porque el papelito no dice qué vecino lo tiene"
         ],
         [
           "¿Qué pasa en el tercer piso?",
@@ -1892,7 +1892,7 @@
           "richtig"
         ],
         [
-          "Herr Kaya hat das Paket genommen.",
+          "Herr Kaya hat das Paket angenommen.",
           "falsch",
           "Herr Kaya hat das Paket nicht gesehen"
         ],
@@ -1915,7 +1915,7 @@
           "geklingelt",
           "gearbeitet",
           "gefunden",
-          "genommen",
+          "angenommen",
           "geschrieben",
           "gefragt",
           "gesehen",
@@ -2031,7 +2031,7 @@
       "title": "Ein Zug, zwei Züge",
       "tema": "vida",
       "grammar": "el Perfekt con sein (bin gefahren, ist gekommen) y war / hatte",
-      "text": "Letztes Jahr ist Diego mit dem Zug von Berlin nach Köln gefahren. Der Zug war lang, und Diego hatte Hunger. Er ist aufgestanden und hat im Zug einen Kaffee getrunken. Seine Tasche ist in Wagen 23 geblieben.\n\nIn Hamm ist etwas passiert: Aus einem Zug sind zwei geworden! Ein Teil ist nach Köln gefahren, der andere nach Düsseldorf. Diego war im falschen Teil. Seine Tasche ist allein nach Köln gereist.\n\nIn Düsseldorf ist er sofort ausgestiegen und hat die Bahn angerufen. Eine Frau in Wagen 23 hatte die Tasche schon.\n\nEine Stunde später ist Diego in Köln angekommen. Die Frau war noch da, mit der Tasche. «Das ist mir auch schon passiert», hat sie gesagt.",
+      "text": "Letztes Jahr ist Diego mit dem Zug von Berlin nach Köln gefahren. Der Zug war lang, und Diego hatte Hunger. Er ist aufgestanden und hat im Zug ein Brötchen gegessen. Seine Tasche ist in Wagen 23 geblieben.\n\nIn Hamm ist etwas passiert: Aus einem Zug sind zwei geworden! Ein Teil ist nach Köln gefahren, der andere nach Düsseldorf. Diego war im falschen Teil. Seine Tasche ist allein nach Köln gereist.\n\nIn Düsseldorf ist er sofort ausgestiegen und hat die Bahn angerufen. Eine Frau in Wagen 23 hatte die Tasche schon.\n\nEine Stunde später ist Diego in Köln angekommen. Die Frau war noch da, mit der Tasche. «Das ist mir auch schon passiert», hat sie gesagt.",
       "gloss": {
         "wagen": "vagón",
         "tasche": "bolso",
@@ -2296,7 +2296,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que muestran quién recibe",
+        "label": "Tocá las palabras en dativo (a quién), menos *der*",
         "targets": [
           "ihrer",
           "ihr",
@@ -2725,6 +2725,8 @@
         "targets": [
           "schwarze",
           "braune",
+          "richtige",
+          "andere",
           "grünen",
           "grüne",
           "alte",
@@ -3971,9 +3973,9 @@
           [
             "porque Elsa se portaba mal",
             "porque no quería mandarla a la escuela",
-            "porque no había con qué llenarla"
+            "porque no había con qué llenar el cucurucho"
           ],
-          "porque no había con qué llenarla"
+          "porque no había con qué llenar el cucurucho"
         ],
         [
           "¿Qué descubre Elsa en el aula?",
@@ -3985,7 +3987,7 @@
           "que a todos les pusieron papas"
         ],
         [
-          "¿Por qué pone una papa en la de sus nietos?",
+          "¿Por qué pone una papa en el cucurucho de sus nietos?",
           [
             "para que coman algo sano",
             "para recordar aquel día",
@@ -4345,13 +4347,14 @@
       "title": "Die Hecke darf 1,25 Meter hoch werden",
       "tema": "vida",
       "grammar": "um … zu, damit, el infinitivo con zu y werden",
-      "text": "Paul und Marie wohnen in Hannover im vierten Stock und träumen davon, Tomaten zu pflanzen. Um einen Schrebergarten zu bekommen, mussten sie sich auf eine Liste setzen. Sie haben vier Jahre gewartet.\n\nIm März war es so weit: 300 Quadratmeter, ein kleines Haus aus Holz und ein Apfelbaum. Sie haben sofort angefangen zu arbeiten.\n\nAm zweiten Samstag stand Herr Krause vom Verein vor der Tür. Er hatte einen Zollstock dabei.\n\n«Ihre Hecke ist 1,40 Meter», sagte er. «Sie darf nur 1,25 Meter hoch werden. Und von eins bis drei ist es verboten, Lärm zu machen.»\n\nPaul wurde rot. «Wir sind hier, um frei zu sein!»\n\n«Ich auch», sagte Herr Krause. «Deshalb gibt es Regeln. Damit alle frei sind.»\n\nMarie hat dann Kaffee gemacht, um die Situation zu retten. Herr Krause hat sich gesetzt, um ihr zu zeigen, wie man Tomaten pflanzt. Er ist bis zum Abend geblieben.\n\nIm August werden die Tomaten rot. Die Hecke ist genau 1,25 Meter hoch. Und jeden Samstag kommt Herr Krause vorbei, ohne Zollstock, aber mit Kuchen.\n\n«Es wird ein guter Sommer», sagt er. Paul hat keine Lust mehr, frei zu sein. Er hat Hunger.",
+      "text": "Paul und Marie wohnen in Hannover im vierten Stock und träumen davon, Tomaten zu pflanzen. Um einen Schrebergarten zu bekommen, mussten sie sich in eine Liste eintragen. Sie haben vier Jahre gewartet.\n\nIm März war es so weit: 300 Quadratmeter, ein kleines Haus aus Holz und ein Apfelbaum. Sie haben sofort angefangen zu arbeiten.\n\nAm zweiten Samstag stand Herr Krause vom Verein vor der Tür. Er hatte einen Zollstock dabei.\n\n«Ihre Hecke ist 1,40 Meter hoch», sagte er. «Sie darf nur 1,25 Meter hoch werden. Und von eins bis drei ist es verboten, Lärm zu machen.»\n\nPaul wurde rot. «Wir sind hier, um frei zu sein!»\n\n«Ich auch», sagte Herr Krause. «Deshalb gibt es Regeln. Damit alle frei sind.»\n\nMarie hat dann Kaffee gemacht, um die Situation zu retten. Herr Krause hat sich gesetzt, um ihr zu zeigen, wie man Tomaten pflanzt. Er ist bis zum Abend geblieben.\n\nIm August werden die Tomaten rot. Die Hecke ist genau 1,25 Meter hoch. Und jeden Samstag kommt Herr Krause vorbei, ohne Zollstock, aber mit Kuchen.\n\n«Es wird ein guter Sommer», sagt er. Paul hat keine Lust mehr, frei zu sein. Er hat Hunger.",
       "gloss": {
         "hecke": "cerco de plantas",
         "pflanzen": "plantar",
         "pflanzt": "planta",
         "schrebergarten": "parcela con huerta que alquila un club",
         "liste": "lista",
+        "eintragen": "anotar",
         "weit": "(es war so weit: llegó el momento)",
         "quadratmeter": "metros cuadrados",
         "holz": "madera",
@@ -4670,7 +4673,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos que cierran una parte con «que» (un relativo)",
+        "label": "Tocá los verbos que cierran una parte que empieza con der, die, das, den o dem («que»)",
         "targets": [
           "wohnt",
           "braucht",
@@ -4792,7 +4795,7 @@
       "title": "Wenn wir gewinnen würden",
       "tema": "vida",
       "grammar": "el Konjunktiv II: wenn … hätte / wäre, würde + infinitivo",
-      "text": "Einmal im Jahr kauft Familie Berger ein Los. An diesem Abend sitzen alle am Tisch und machen Pläne.\n\n«Wenn wir eine Million hätten, würde ich nie wieder arbeiten», sagt der Vater.\n\n«Wenn du nicht arbeiten würdest, wärst du den ganzen Tag zu Hause», sagt die Mutter. «Das wäre mein Problem.»\n\n«Ich hätte gern ein Pferd», sagt Lena.\n\n«Wo würde das Pferd schlafen? Wir wohnen im dritten Stock!»\n\n«Wenn wir reich wären, hätten wir ein Haus.»\n\n«Ich würde in der Stadt bleiben», sagt Tom.\n\nNach einer Stunde sprechen alle sehr laut. Die Mutter möchte am Meer wohnen, der Vater in den Bergen. Tom sagt, er würde lieber allein leben. Lena weint, weil niemand das Pferd will.\n\n«An eurer Stelle würde ich erst mal die Zahlen lesen», sagt Oma Inés.\n\nSie lesen die Zahlen. Keine ist richtig.\n\nEinen Moment ist es ganz still. Dann lacht der Vater, und dann lachen alle.\n\n«Zum Glück», sagt die Mutter. «Wenn wir gewonnen hätten, müssten wir jetzt umziehen.»\n\nNächstes Jahr kaufen sie wieder ein Los. Aber Lena sagt schon heute: Das Pferd könnte auch auf dem Balkon wohnen.",
+      "text": "Einmal im Jahr kauft Familie Berger ein Los. An diesem Abend sitzen alle am Tisch und machen Pläne.\n\n«Wenn wir eine Million hätten, würde ich nie wieder arbeiten», sagt der Vater.\n\n«Wenn du nicht arbeiten würdest, wärst du den ganzen Tag zu Hause», sagt die Mutter. «Das wäre mein Problem.»\n\n«Ich hätte gern ein Pferd», sagt Lena.\n\n«Wo würde das Pferd schlafen? Wir wohnen im dritten Stock!»\n\n«Wenn wir reich wären, hätten wir ein Haus.»\n\n«Ich würde in der Stadt bleiben», sagt Tom.\n\nNach einer Stunde sprechen alle sehr laut. Die Mutter will am Meer wohnen, der Vater in den Bergen. Tom sagt, er würde lieber allein leben. Lena weint, weil niemand das Pferd will.\n\n«An eurer Stelle würde ich erst mal die Zahlen lesen», sagt Oma Inés.\n\nSie lesen die Zahlen. Keine ist richtig.\n\nEinen Moment ist es ganz still. Dann lacht der Vater, und dann lachen alle.\n\n«Zum Glück», sagt die Mutter. «Wenn wir gewonnen hätten, müssten wir jetzt umziehen.»\n\nNächstes Jahr kaufen sie wieder ein Los. Aber Lena sagt schon heute: Das Pferd könnte auch auf dem Balkon wohnen.",
       "gloss": {
         "los": "billete de lotería",
         "pläne": "planes",
@@ -4863,7 +4866,7 @@
         [
           "Der Vater möchte am Meer wohnen.",
           "falsch",
-          "Die Mutter möchte am Meer wohnen, der Vater in den Bergen."
+          "Die Mutter will am Meer wohnen, der Vater in den Bergen."
         ],
         [
           "Das Los kostet zehn Euro.",
@@ -5688,7 +5691,7 @@
       "title": "Ein Auto für vier",
       "tema": "vida",
       "grammar": "entweder … oder, weder … noch, sowohl … als auch, zwar … aber, je … desto",
-      "text": "Vier Nachbarn in Köln, vier Autos, und jeden Abend dieselbe Frage: Wo ist noch ein Parkplatz? Entweder fuhr man zwanzig Minuten im Kreis, oder man ließ das Auto falsch stehen.\n\nEines Tages rechnete Frau Yilmaz nach. Ihr Auto stand 23 von 24 Stunden am Tag. Es kostete sowohl Steuern als auch Versicherung, und es wurde zwar älter, aber nicht benutzt. Den Nachbarn ging es genauso.\n\n«Wir brauchen nicht vier Autos», sagte sie. «Wir brauchen eins und einen Kalender.»\n\nAm Anfang war es schwierig. Herr Nowak ließ weder Benzin im Tank noch das Radio in Ruhe. Tom vergaß nicht nur seinen Schal im Auto, sondern auch einmal eine Pizza. Und an Weihnachten wollten natürlich alle fahren.\n\nDann machten sie drei Regeln. Erstens: Wer fährt, tankt. Zweitens: Je früher man das Auto reserviert, desto sicherer bekommt man es. Drittens: Man isst entweder vorher oder nachher, aber nicht im Auto.\n\nHeute funktioniert es seit zwei Jahren. Je länger sie teilen, desto weniger fahren sie. Zum Supermarkt geht niemand mehr allein: Entweder nimmt einer die Listen von allen mit, oder sie fahren zu viert und trinken danach Kaffee.\n\nDas Auto ist zwar weder neu noch schön, aber es hat einen Namen. Es heißt «Uns».",
+      "text": "Vier Nachbarn in Köln, vier Autos, und jeden Abend dieselbe Frage: Wo ist ein Parkplatz frei? Entweder fuhr man zwanzig Minuten im Kreis, oder man parkte falsch.\n\nEines Tages rechnete Frau Yilmaz nach. Ihr Auto stand 23 von 24 Stunden am Tag. Es kostete sowohl Steuern als auch Versicherung, und es wurde zwar älter, aber nicht benutzt. Den Nachbarn ging es genauso.\n\n«Wir brauchen nicht vier Autos», sagte sie. «Wir brauchen eins und einen Kalender.»\n\nAm Anfang war es schwierig. Herr Nowak ließ weder Benzin im Tank noch das Radio in Ruhe. Tom vergaß nicht nur seinen Schal im Auto, sondern auch einmal eine Pizza. Und an Weihnachten wollten natürlich alle fahren.\n\nDann machten sie drei Regeln. Erstens: Wer fährt, tankt. Zweitens: Je früher man das Auto reserviert, desto sicherer bekommt man es. Drittens: Man isst entweder vorher oder nachher, aber nicht im Auto.\n\nInzwischen funktioniert es seit zwei Jahren. Je länger sie teilen, desto weniger fahren sie. Zum Supermarkt geht niemand mehr allein: Entweder nimmt einer die Listen von allen mit, oder sie fahren zu viert und trinken danach Kaffee.\n\nDas Auto ist zwar weder neu noch schön, aber es hat einen Namen. Es heißt «Uns».",
       "gloss": {
         "falsch": "mal",
         "parkplatz": "lugar para estacionar",
@@ -5720,6 +5723,9 @@
         "benutzt": "usado",
         "genauso": "igual",
         "ließ": "dejaba",
+        "parkte": "estacionaba",
+        "frei": "libre",
+        "inzwischen": "ya",
         "vergaß": "se olvidaba",
         "eins": "uno",
         "weihnachten": "Navidad",
@@ -5783,7 +5789,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que van de a dos",
+        "label": "Tocá estas palabras de pareja: entweder, oder, weder, noch, sowohl, zwar, je, desto",
         "targets": [
           "entweder",
           "oder",
@@ -5940,7 +5946,7 @@
         [
           "¿Cuál fue el error de Carla?",
           [
-            "le escribió al jefe por equivocación",
+            "le mandó el mail a otra Lena",
             "le mandó el mail a toda la empresa",
             "se olvidó de adjuntar el plan"
           ],
@@ -6421,7 +6427,7 @@
           "richtig"
         ],
         [
-          "Die Bank steht nur im Sommer im Hof.",
+          "Die Bank hat 300 Euro gekostet.",
           "steht nicht im Text"
         ]
       ],
@@ -6568,7 +6574,7 @@
       "title": "Zu sauber",
       "tema": "vida",
       "grammar": "los participios delante de la cosa (die putzende Frau, das zerstörte Werk)",
-      "text": "Im Herbst 2011 stand in einem Dortmunder Museum ein hoher Turm aus Holz. Darunter lag eine Gummiwanne mit einem getrockneten, weißlichen Fleck, als wäre dort Wasser aus der Decke getropft. Das Werk von Martin Kippenberger war 800 000 Euro wert.\n\nFür die Putzfrau war es eine schmutzige Wanne. Also machte sie ihre Arbeit, und sie machte sie gut. Danach standen erschrockene Museumsleute vor einem strahlend sauberen Kunstwerk. Der gemalte Fleck war weg.\n\nEs war nicht das erste Mal. 1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt. Leider war auch sie Kunst, ein Werk von Joseph Beuys.\n\nDie Zeitungen lachten, und viele Lesende lachten mit. Aber die Geschichte ist nicht nur lustig. Ein Kind kann nicht sehen, ob ein vergessener Eimer in einer Ausstellung Kunst ist oder nicht. Eine putzende Frau auch nicht, wenn es ihr niemand sagt. In Dortmund gab es übrigens eine geltende Regel: Das Putzpersonal sollte Abstand zu den Werken halten. Die Regel war offenbar nicht bei allen angekommen.\n\nDas Werk blieb trotzdem im Museum stehen, mit seiner gereinigten Wanne. Und wer genau hinsieht, stellt sich vielleicht die beste Frage: Wer hat hier eigentlich etwas geschaffen, und wer hat etwas zerstört?",
+      "text": "Im Herbst 2011 stand in einem Dortmunder Museum ein hoher Turm aus Holz. Darunter stand eine Gummiwanne mit einem getrockneten, weißlichen Fleck, als wäre dort Wasser aus der Decke getropft. Das Werk von Martin Kippenberger war 800 000 Euro wert.\n\nFür die Putzfrau war es eine schmutzige Wanne. Also machte sie ihre Arbeit, und sie machte sie gut. Danach standen erschrockene Museumsleute vor einem strahlend sauberen Kunstwerk. Der gemalte Fleck war weg.\n\nEs war nicht das erste Mal. 1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt. Leider war auch sie Kunst, ein Werk von Joseph Beuys.\n\nDie Zeitungen lachten, und viele Lesende lachten mit. Aber die Geschichte ist nicht nur lustig. Ein Kind kann nicht sehen, ob ein vergessener Eimer in einer Ausstellung Kunst ist oder nicht. Eine putzende Frau auch nicht, wenn es ihr niemand sagt. In Dortmund gab es übrigens eine geltende Regel: Das Putzpersonal sollte Abstand zu den Werken halten. Die Regel war offenbar nicht bei allen angekommen.\n\nDas Werk blieb trotzdem im Museum stehen, mit seiner gereinigten Wanne. Und wer genau hinsieht, stellt sich vielleicht die beste Frage: Wer hat hier eigentlich etwas geschaffen, und wer hat etwas zerstört?",
       "gloss": {
         "turm": "torre",
         "holz": "madera",
@@ -6798,8 +6804,9 @@
       "title": "Ein Prozent",
       "tema": "vida",
       "grammar": "obwohl, trotzdem, sodass, so … dass, indem, ohne … zu, statt … zu",
-      "text": "Um neun Uhr morgens hatte Felix noch ein Prozent Akku. Um 9:04 Uhr war das Handy tot, und das Ladekabel lag in Hamburg.\n\nZuerst war er so nervös, dass er dreimal in einer Stunde auf den schwarzen Bildschirm sah. Obwohl er seit zehn Jahren in dieser Stadt wohnte, wusste er den Weg zum Zahnarzt nicht. Er fand ihn trotzdem, indem er eine alte Dame fragte. Sie erklärte ihn so genau, dass er auch noch erfuhr, wo es das beste Brot gab und warum ihr Sohn geschieden war.\n\nIm Wartezimmer las er eine Zeitschrift über Pferde, statt Nachrichten zu lesen. Er interessierte sich nicht für Pferde. Trotzdem weiß er jetzt sehr viel über sie.\n\nMittags hatte er keine Karte im Handy, sodass er bar bezahlen musste. Er zählte die Münzen, ohne sich zu schämen.\n\nAm Nachmittag wartete er im Park auf Ana. Sie kam zwanzig Minuten zu spät. Obwohl er ihr nicht schreiben konnte, blieb er einfach sitzen. Er sah zu, wie ein Hund versuchte, einen viel zu großen Ast nach Hause zu tragen, sodass er die Zeit ganz vergaß.\n\n«Warum hast du nicht geantwortet?», rief Ana. «Ich habe mir solche Sorgen gemacht!»\n\n«Ich war den ganzen Tag da», sagte Felix.\n\nAm Abend hat er ein neues Kabel gekauft. Er hat das Handy geladen, indem er es in ein anderes Zimmer legte. Dort liegt es seitdem jeden Sonntag, ohne dass jemand es vermisst. Außer seiner Mutter.",
+      "text": "Um neun Uhr morgens hatte Felix noch ein Prozent Akku. Um 9:04 Uhr war das Handy tot, und das Ladekabel lag in Hamburg.\n\nZuerst war er so nervös, dass er dreimal in einer Stunde auf den schwarzen Bildschirm sah. Obwohl er seit zehn Jahren in dieser Stadt wohnte, wusste er den Weg zum Zahnarzt nicht. Er fand ihn trotzdem, indem er eine alte Dame fragte. Sie erklärte ihn so genau, dass er auch noch erfuhr, wo es das beste Brot gab und warum ihr Sohn geschieden war.\n\nIm Wartezimmer las er eine Zeitschrift über Pferde, statt Nachrichten zu lesen. Er interessierte sich nicht für Pferde. Trotzdem weiß er jetzt sehr viel über sie.\n\nMittags hatte er keine Karte im Handy, sodass er bar bezahlen musste. Er zählte die Münzen, ohne sich zu schämen.\n\nAm Nachmittag wartete er im Park auf Ana. Sie kam zwanzig Minuten zu spät. Obwohl er ihr nicht schreiben konnte, blieb er einfach sitzen. Er sah zu, wie ein Hund versuchte, einen viel zu großen Ast nach Hause zu tragen, sodass er die Zeit ganz vergaß.\n\n«Warum hast du nicht geantwortet?», rief Ana. «Ich habe mir solche Sorgen gemacht!»\n\n«Ich war den ganzen Tag da», sagte Felix.\n\nAm Abend hat er ein neues Kabel gekauft. Er hat das Handy geladen und es dabei in ein anderes Zimmer gelegt. Dort liegt es seitdem jeden Sonntag, ohne dass jemand es vermisst. Außer seiner Mutter.",
       "gloss": {
+        "dabei": "mientras tanto",
         "akku": "batería",
         "prozent": "por ciento",
         "tot": "muerto",
@@ -7520,7 +7527,7 @@
       "title": "Die Wohnung gegenüber",
       "tema": "vida",
       "grammar": "suponer: er muss … sein, könnte, dürfte; dicen que: soll, will",
-      "text": "In der Wohnung gegenüber brennt jede Nacht bis vier Uhr Licht. Das ganze Haus fragt sich, warum.\n\n«Er muss Künstler sein», sagt Olga. «Kein normaler Mensch hat so viele Pflanzen.»\n\n«Oder ein Dieb», meint Herr Nowak. «Tagsüber sieht man ihn nie. Er kann keinen richtigen Beruf haben.»\n\nTom hat eine andere Theorie. Der Mann soll früher beim Zirkus gearbeitet haben. Das will Toms Friseur von einem Kunden gehört haben. Im Supermarkt hat ihn Frau Yilmaz mit zwanzig Kilo Mehl gesehen. «Er dürfte eine große Familie haben», sagt sie, «oder ein großes Problem.»\n\nClara hat ihn einmal im Treppenhaus getroffen. Er habe müde ausgesehen, erzählt sie, und er habe nach etwas gerochen. Nach etwas Warmem.\n\n«Es könnte Gift gewesen sein», sagt Herr Nowak.\n\nAn einem Sonntag klingelt es bei allen gleichzeitig. Vor jeder Tür steht eine Papiertüte. Darin liegen vier Brötchen, noch warm, und eine Karte: «Hallo! Ich bin der Neue von gegenüber. Seit März habe ich die Bäckerei an der Ecke. Ich arbeite leider nachts und dürfte Sie mit meinem Licht gestört haben. Entschuldigung! Ihr Emil Weber.»\n\nEs ist lange still auf der Treppe.\n\n«Ich habe ja immer gesagt, dass er Bäcker sein muss», sagt Herr Nowak und beißt in sein Brötchen.",
+      "text": "In der Wohnung gegenüber brennt jede Nacht ab zwei Uhr Licht. Das ganze Haus fragt sich, warum.\n\n«Er muss Künstler sein», sagt Olga. «Kein normaler Mensch hat so viele Pflanzen.»\n\n«Oder ein Dieb», meint Herr Nowak. «Tagsüber sieht man ihn nie. Er kann keinen richtigen Beruf haben.»\n\nTom hat eine andere Theorie. Der Mann soll früher beim Zirkus gearbeitet haben. Das will Toms Friseur von einem Kunden gehört haben. Im Supermarkt hat ihn Frau Yilmaz mit zwanzig Kilo Mehl gesehen. «Er dürfte eine große Familie haben», sagt sie, «oder ein großes Problem.»\n\nClara hat ihn einmal im Treppenhaus getroffen. Er habe müde ausgesehen, erzählt sie, und er habe nach etwas gerochen. Nach etwas Warmem.\n\n«Es könnte Gift gewesen sein», sagt Herr Nowak.\n\nAn einem Sonntag klingelt es bei allen gleichzeitig. Vor jeder Tür steht eine Papiertüte. Darin liegen vier Brötchen, noch warm, und eine Karte: «Hallo! Ich bin der Neue von gegenüber. Seit März habe ich die Bäckerei an der Ecke. Ich stehe leider nachts auf und dürfte Sie mit meinem Licht gestört haben. Entschuldigung! Ihr Emil Weber.»\n\nEs ist lange still auf der Treppe.\n\n«Ich habe ja immer gesagt, dass er Bäcker sein muss», sagt Herr Nowak und beißt in sein Brötchen.",
       "gloss": {
         "gegenüber": "de enfrente",
         "brennt": "está prendida",
@@ -7574,11 +7581,11 @@
         [
           "¿Por qué tiene la luz prendida de noche?",
           [
-            "porque no puede dormir",
-            "porque trabaja a esa hora",
-            "porque cuida las plantas"
+            "porque nunca logra dormirse temprano",
+            "porque a esa hora se levanta a trabajar",
+            "porque cuida las plantas de noche"
           ],
-          "porque trabaja a esa hora"
+          "porque a esa hora se levanta a trabajar"
         ],
         [
           "¿Qué muestra la última frase de Herr Nowak?",
@@ -7989,7 +7996,7 @@
       "title": "Das längste Wort",
       "tema": "vida",
       "grammar": "cómo se arman las palabras: un-, -bar, -los, -keit, -ung y los compuestos",
-      "text": "Sofía fand Deutsch unlernbar. Schuld waren die Wörter. Kein Mensch, sagte sie, brauche ein Wort mit dreißig Buchstaben.\n\n«Es geht noch länger», sagte ihr Lehrer. In Mecklenburg-Vorpommern gab es ein Gesetz mit einem unaussprechlichen Namen: Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz. Dreiundsechzig Buchstaben! Es ging darum, wer die Etiketten auf dem Rindfleisch kontrolliert. 2013 wurde es abgeschafft, und in den Zeitungen stand, Deutschland habe sein längstes Wort verloren.\n\n«Das Wort ist nicht unlesbar», sagte der Lehrer. «Es ist nur ein Zug. Man muss die Wagen zählen.»\n\nEr zeigte ihr, wie es geht. Man beginnt hinten, denn der letzte Wagen sagt, was es ist: ein Gesetz. Alles davor erklärt nur, was für eins.\n\nZuerst war es hoffnungslos. Dann wurde es ein Spiel. Sofía las im Bus die Schilder: «Haltestellenverbot»? Das gab es nicht, das hatte sie falsch gelesen. «Fahrradabstellmöglichkeit»: eine Möglichkeit, das Fahrrad abzustellen. Machbar!\n\nNach einem Monat baute sie selbst. Wenn sie etwas nicht wusste, klebte sie zwei Wörter zusammen und hoffte. Oft lachten die Leute. Aber oft gab es das Wort.\n\nNeulich hat sie ihrer Mutter geschrieben, dass sie Heimweh habe. «Heim» und «Weh»: das Haus, das wehtut. Dafür, dachte sie, gibt es im Spanischen kein Wort. Zumindest keins, das so kurz ist.",
+      "text": "Sofía fand Deutsch unlernbar. Schuld waren die Wörter. Kein Mensch, sagte sie, brauche ein Wort mit dreißig Buchstaben.\n\n«Es geht noch länger», sagte ihr Lehrer. In Mecklenburg-Vorpommern gab es ein Gesetz mit einem unaussprechlichen Namen: Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz. Dreiundsechzig Buchstaben! Es ging darum, wer die Etiketten auf dem Rindfleisch kontrolliert. 2013 wurde es abgeschafft, und in den Zeitungen stand, Deutschland habe sein längstes Wort verloren.\n\n«Das Wort ist nicht unlesbar», sagte der Lehrer. «Es ist nur ein Zug. Man muss die Wagen zählen.»\n\nEr zeigte ihr, wie es geht. Man beginnt hinten, denn der letzte Wagen sagt, was es ist: ein Gesetz. Alles davor erklärt nur, was für eins.\n\nZuerst war es hoffnungslos. Dann wurde es ein Spiel. Sofía las im Bus die Schilder: «Haltestellenverbot»? Das gab es nicht, das hatte sie falsch gelesen. «Fahrradabstellmöglichkeit»: eine Möglichkeit, das Fahrrad abzustellen. Machbar!\n\nNach einem Monat baute sie selbst welche. Wenn sie etwas nicht wusste, klebte sie zwei Wörter zusammen und hoffte. Oft lachten die Leute. Aber oft gab es das Wort.\n\nNeulich hat sie ihrer Mutter geschrieben, dass sie Heimweh habe. «Heim» und «Weh»: das Haus, das wehtut. Dafür, dachte sie, gibt es im Spanischen kein Wort. Zumindest keins, das so kurz ist.",
       "gloss": {
         "unlernbar": "imposible de aprender",
         "schuld": "culpa (schuld waren: la culpa era de)",
@@ -8044,7 +8051,8 @@
         "oft": "muchas veces",
         "länger": "más largo",
         "erklärt": "explica",
-        "selbst": "ella misma"
+        "selbst": "ella misma",
+        "welche": "algunas"
       },
       "questions": [
         [
@@ -8089,7 +8097,7 @@
           "steht nicht im Text"
         ],
         [
-          "Sofía beginnt vorne im Wort.",
+          "Man beginnt vorne im Wort.",
           "falsch",
           "Man beginnt hinten, denn der letzte Wagen sagt, was es ist"
         ],
@@ -8238,7 +8246,7 @@
       "title": "Es lässt sich fast alles reparieren",
       "tema": "vida",
       "grammar": "lo que se puede hacer: lässt sich, -bar, ist zu + infinitivo, man",
-      "text": "Jeden ersten Samstag im Monat riecht es im Gemeindesaal nach Kaffee und verbranntem Kabel. Dann öffnet das Reparaturcafé. Zehn Freiwillige warten mit Schraubenziehern, Nähmaschinen und viel Geduld. Man bringt etwas Kaputtes mit, setzt sich an einen Tisch und repariert es: nicht allein, sondern mit jemandem, der es kann.\n\nDie Regeln hängen an der Tür. «1. Die Hilfe ist kostenlos. 2. Ein Erfolg ist nicht garantierbar. 3. Schrauben sind in die Schachtel zu legen, nicht in die Hosentasche.»\n\nFelix kommt mit seinem Toaster. «Der ist nicht mehr zu retten», sagt er. Der Hersteller hatte ihm geschrieben, das Modell sei nicht reparierbar; ein neues koste nur dreißig Euro.\n\nFrau Hartmann, früher Elektrikerin, setzt die Brille auf. «Nicht reparierbar heißt meistens: nicht aufschraubbar.» Sie zeigt auf den Boden des Geräts. Die Schrauben haben eine Form, die sich mit keinem normalen Werkzeug öffnen lässt. In ihrem Koffer liegt eins, das sich doch eignet.\n\nInnen findet sich eine Menge Krümel und ein Draht, der sich gelöst hat. Das lässt sich in fünf Minuten beheben. Nach sechs Minuten springt eine warme Scheibe Brot in die Luft, und der ganze Saal klatscht. Felix isst sie sofort auf, ohne Butter, vor lauter Freude.\n\nNicht jede Geschichte geht so aus. Am Nebentisch ist ein Radio nicht mehr zu retten, weil das Ersatzteil nicht mehr erhältlich ist. Trotzdem geht der Besitzer zufrieden nach Hause. «Jetzt weiß ich wenigstens, woran es gestorben ist», sagt er.\n\nAn einer Wand wird gezählt. Von hundert Geräten waren im letzten Jahr siebenundsechzig zu retten. Bei zwölf war nur der Stecker nicht in der Steckdose gewesen.\n\nBeim Abschied fragt Felix, was er zu bezahlen habe. «Nichts», sagt Frau Hartmann. «Aber nächsten Monat sitzen Sie auf dieser Seite des Tisches. Toaster können Sie ja jetzt.»",
+      "text": "Jeden ersten Samstag im Monat riecht es im Gemeindesaal nach Kaffee und verbranntem Kabel. Dann öffnet das Reparaturcafé. Zehn Freiwillige warten mit Schraubenziehern, Nähmaschinen und viel Geduld. Man bringt etwas Kaputtes mit, setzt sich an einen Tisch und repariert es: nicht allein, sondern mit jemandem, der es kann.\n\nDie Regeln hängen an der Tür. «1. Die Hilfe ist kostenlos. 2. Ein Erfolg ist nicht garantierbar. 3. Schrauben sind in die Schachtel zu legen, nicht in die Hosentasche.»\n\nFelix kommt mit seinem Toaster. «Der ist nicht mehr zu retten», sagt er. Der Hersteller hatte ihm geschrieben, das Modell sei nicht reparierbar; ein neues koste nur dreißig Euro.\n\nFrau Hartmann, früher Elektrikerin, setzt die Brille auf. «Nicht reparierbar heißt meistens: nicht aufschraubbar.» Sie zeigt auf den Boden des Geräts. Unten sitzt eine Schraube, die sich mit keinem normalen Werkzeug öffnen lässt. In ihrem Koffer liegt eins, das sich doch eignet.\n\nInnen findet sich eine Menge Krümel und ein Draht, der sich gelöst hat. Das lässt sich in fünf Minuten beheben. Nach sechs Minuten springt eine warme Scheibe Brot in die Luft, und der ganze Saal klatscht. Felix isst sie sofort auf, ohne Butter, vor lauter Freude.\n\nNicht jede Geschichte geht so aus. Am Nebentisch ist ein Radio nicht mehr zu retten, weil das Ersatzteil nicht mehr erhältlich ist. Trotzdem geht der Besitzer zufrieden nach Hause. «Jetzt weiß ich wenigstens, woran es gestorben ist», sagt er.\n\nAn einer Wand wird gezählt. Von hundert Geräten waren im letzten Jahr siebenundsechzig zu retten. Bei zwölf war nur der Stecker nicht in der Steckdose gewesen.\n\nBeim Abschied fragt Felix, was er zu bezahlen habe. «Nichts», sagt Frau Hartmann. «Aber nächsten Monat sitzen Sie auf dieser Seite des Tisches. Toaster können Sie ja jetzt.»",
       "gloss": {
         "freiwillige": "voluntarios",
         "schraubenziehern": "destornilladores",
@@ -8265,7 +8273,8 @@
         "freude": "alegría",
         "sofort": "enseguida",
         "boden": "base",
-        "form": "forma",
+        "unten": "abajo",
+        "schraube": "tornillo",
         "werkzeug": "herramienta",
         "eignet": "(sich eignet: sirve)",
         "innen": "adentro",
@@ -8489,7 +8498,7 @@
       "title": "Der letzte Laden im Dorf",
       "tema": "vida",
       "grammar": "aufgrund, infolge, trotz, statt, innerhalb, laut + genitivo; ohne … zu y ohne dass",
-      "text": "Aufgrund sinkender Einnahmen schloss 2019 in Altendorf der letzte Laden. Der Besitzer war 74 und fand niemanden, der ihn übernehmen wollte. Infolge der Schließung gab es innerhalb eines Jahres auch keinen Bäcker, keinen Geldautomaten und keinen Grund mehr, sich auf dem Platz zu treffen.\n\nAngesichts dieser Lage taten die 612 Einwohner etwas Ungewöhnliches: Statt eines Beschwerdebriefs gründeten sie eine Firma. Jeder konnte einen Anteil kaufen, für zweihundert Euro. Laut einer alten Lehrerin war das «der teuerste Liter Milch meines Lebens, aber der beste».\n\nMittels dieser Anteile kamen innerhalb von vier Monaten 58 000 Euro zusammen. Handwerker aus dem Dorf arbeiteten am Wochenende, ohne eine Rechnung zu schreiben. Die Regale stammten aus einem Schulkeller, die Kasse aus einem Museum. Sie funktioniert, trotz ihres Alters. Statt eines Namens bekam der Laden eine Frage, über die Tür gemalt: «Brauchst du noch was?» Sie gefiel allen, außer dem Lehrer, wegen des kleinen «was».\n\nAm ersten Morgen standen hundert Leute vor der Tür. Am zweiten waren es neun.\n\n«Ein Laden stirbt nicht, weil er schlecht ist», sagt Marie, die Geschäftsführerin. «Er stirbt, ohne dass es jemand merkt, weil alle am Samstag in die Stadt fahren.» Also änderten sie das Konzept. Außerhalb der Öffnungszeiten kommt man jetzt mit einer Karte hinein. Hinter der Kasse stehen zwei Tische, an denen man Kaffee trinken kann, statt sofort wieder zu gehen. Und einmal pro Woche schneidet dort jemand Haare.\n\nEinem Bericht der Zeitung zufolge macht der Laden inzwischen einen kleinen Gewinn: 1 214 Euro im letzten Jahr. Hinsichtlich der Zukunft ist man trotzdem vorsichtig.\n\nWas sich wirklich verändert hat, steht in keiner Bilanz. Seit es den Laden wieder gibt, weiß man im Dorf, wer krank ist. Wer zwei Tage lang kein Brot holt, bekommt es gebracht.",
+      "text": "Aufgrund sinkender Einnahmen schloss 2019 in Altendorf der letzte Laden. Der Besitzer war 74 und fand niemanden, der ihn übernehmen wollte. Infolge der Schließung gab es innerhalb eines Jahres auch keinen Bäcker, keinen Geldautomaten und keinen Grund mehr, sich auf dem Platz zu treffen.\n\nAngesichts dieser Lage taten die 612 Einwohner etwas Ungewöhnliches: Statt eines Beschwerdebriefs gründeten sie eine Firma. Jeder konnte einen Anteil kaufen, für zweihundert Euro. Laut einer alten Lehrerin war das «der teuerste Liter Milch meines Lebens, aber der beste».\n\nMittels dieser Anteile kamen innerhalb von vier Monaten 58 000 Euro zusammen. Handwerker aus dem Dorf arbeiteten am Wochenende, ohne eine Rechnung zu schreiben. Die Regale stammten aus einem Schulkeller, die Kasse aus einem Museum. Sie funktioniert, trotz ihres Alters. Statt eines Namens bekam der Laden eine Frage, über die Tür gemalt: «Brauchst du noch was?» Sie gefiel allen, außer dem Lehrer, wegen des kleinen «was».\n\nAm ersten Morgen standen hundert Leute vor der Tür. Am zweiten waren es neun.\n\n«Ein Laden stirbt nicht, weil er schlecht ist», sagt Marie, die Geschäftsführerin. «Er stirbt, ohne dass es jemand merkt, weil alle am Samstag in die Stadt fahren.» Also änderten sie das Konzept. Außerhalb der Öffnungszeiten kommt man jetzt mit einer Karte hinein. Hinter der Kasse stehen zwei Tische, an denen man Kaffee trinken kann, ohne gleich wieder gehen zu müssen. Und einmal pro Woche schneidet dort jemand Haare.\n\nEinem Bericht der Zeitung zufolge macht der Laden inzwischen einen kleinen Gewinn: 1 214 Euro im letzten Jahr. Hinsichtlich der Zukunft ist man trotzdem vorsichtig.\n\nWas sich wirklich verändert hat, steht in keiner Bilanz. Seit es den Laden wieder gibt, weiß man im Dorf, wer krank ist. Wer zwei Tage lang kein Brot holt, bekommt es gebracht.",
       "gloss": {
         "namens": "nombre",
         "gemalt": "pintada",
@@ -8527,7 +8536,7 @@
         "änderten": "cambiaron",
         "inzwischen": "ya, a esta altura",
         "zusammen": "(kamen zusammen: se juntaron)",
-        "sofort": "enseguida",
+        "gleich": "enseguida",
         "platz": "plaza",
         "holt": "viene a buscar",
         "lang": "durante",
@@ -8598,9 +8607,10 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras formales que dicen causa, tiempo, medio o fuente",
+        "label": "Tocá las preposiciones de causa, tiempo, medio o fuente, «a pesar de» y «en vez de»",
         "targets": [
           "aufgrund",
+          "wegen",
           "infolge",
           "innerhalb",
           "angesichts",
@@ -8852,8 +8862,9 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que contrastan, conceden o suman",
+        "label": "Tocá las palabras que contrastan o conceden",
         "targets": [
+          "aber",
           "einerseits",
           "andererseits",
           "während",
@@ -9084,7 +9095,7 @@
           "steht nicht im Text"
         ],
         [
-          "Der Erzähler hat früher in jede Pause geredet.",
+          "Der Erzähler hat früher in jede Pause hineingeredet.",
           "richtig"
         ],
         [
@@ -9578,12 +9589,15 @@
       "hunt": {
         "label": "Tocá las palabras que solo van en una carta formal",
         "targets": [
+          "geehrter",
           "hiermit",
           "mitzuteilen",
+          "mitteilen",
+          "gedenken",
           "bezüglich",
           "hochachtungsvoll",
           "bedauere",
-          "zuständige",
+          "beizufügen",
           "anlage"
         ]
       }
@@ -10076,7 +10090,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá lo que está en el primer lugar de la oración para darle fuerza (participios y verbos)",
+        "label": "Tocá lo que está en el primer lugar de la oración para darle fuerza (participios e infinitivos)",
         "targets": [
           "gemeint",
           "gelernt",
@@ -10218,7 +10232,7 @@
       "title": "Ein Tisch für eine Person",
       "tema": "vida",
       "grammar": "adjetivos y sustantivos con preposición: Angst vor, stolz auf, zufrieden mit, gewöhnt an, darauf, dass",
-      "text": "Früher hatte Diego Angst vor einer einzigen Frage: «Kommt noch jemand?» Der Kellner meinte sie freundlich. Diego hörte darin ein Urteil.\n\nEr war neu in Hamburg, zufrieden mit seiner Arbeit, aber nicht gewöhnt an die Abende. Die Sehnsucht nach den langen Tischen in Córdoba kam immer gegen acht. Also kaufte er etwas im Supermarkt und aß im Stehen, abhängig von der Mikrowelle und eifersüchtig auf jedes beleuchtete Fenster.\n\nIm Februar hatte die Mikrowelle genug von ihm. Es regnete. Diego ging in das kleine Lokal an der Ecke und sagte, bevor der Kellner fragen konnte: «Eine Person. Ich bin mir der Situation bewusst.»\n\nDer Kellner lachte nicht. «Fensterplatz?», fragte er.\n\nEs war schwerer als erwartet. Zehn Minuten lang war Diego überzeugt davon, dass ihn alle ansahen. Dann merkte er, dass niemand Interesse an ihm hatte. Die Leute waren mit sich selbst beschäftigt, mit ihren Handys, mit ihrem Streit. Am Nebentisch saß eine ältere Frau, ebenfalls allein, und aß ihren Fisch mit einer Ruhe, auf die er neidisch war.\n\n«Beim ersten Mal nimmt man ein Buch mit», sagte sie, ohne aufzusehen. «Beim zweiten Mal vergisst man es zu lesen.»\n\nEr kam wieder. Mit der Zeit freute er sich darauf, für niemanden interessant sein zu müssen. Er hörte zu, er schmeckte, was er aß. Und er war ein wenig stolz darauf, dass der Kellner ihn nun mit Namen begrüßte.\n\nEinsamkeit, denkt er heute, ist die Angst davor, allein zu sein. Hat man sie einmal hinter sich, ist es einfach nur Abendessen.\n\nNeulich setzte sich ein junger Mann an den Nebentisch, das Handy wie eine Mauer vor sich. «Kommt noch jemand?», fragte der Kellner. Der junge Mann wurde rot.\n\nDiego legte sein Buch zur Seite. «Beim ersten Mal nimmt man ein Buch mit», sagte er. «Möchten Sie meins?»",
+      "text": "Früher hatte Diego Angst vor einer einzigen Frage: «Kommt noch jemand?» Der Kellner meinte sie freundlich. Diego hörte darin ein Urteil.\n\nEr war neu in Hamburg, zufrieden mit seiner Arbeit, aber nicht gewöhnt an die Abende. Die Sehnsucht nach den langen Tischen in Córdoba kam immer gegen acht. Also kaufte er etwas im Supermarkt und aß im Stehen, abhängig von der Mikrowelle und eifersüchtig auf jedes beleuchtete Fenster.\n\nIm Februar hatte die Mikrowelle genug von ihm. Es regnete. Diego ging in das kleine Lokal an der Ecke und sagte, bevor der Kellner fragen konnte: «Eine Person. Ich bin mir der Situation bewusst.»\n\nDer Kellner lachte nicht. «Fensterplatz?», fragte er.\n\nEs war schwerer als erwartet. Zehn Minuten lang war Diego überzeugt davon, dass ihn alle ansahen. Dann merkte er, dass niemand Interesse an ihm hatte. Die Leute waren mit sich selbst beschäftigt, mit ihren Handys, mit ihrem Streit. Am Nebentisch saß eine ältere Frau, ebenfalls allein, und aß ihren Fisch mit einer Ruhe, auf die er neidisch war.\n\n«Beim ersten Mal nimmt man ein Buch mit», sagte sie, ohne aufzusehen. «Beim zweiten Mal vergisst man, es zu lesen.»\n\nEr kam wieder. Mit der Zeit freute er sich darauf, für niemanden interessant sein zu müssen. Er hörte zu, er schmeckte, was er aß. Und er war ein wenig stolz darauf, dass der Kellner ihn nun mit Namen begrüßte.\n\nEinsamkeit, denkt er heute, ist die Angst davor, allein zu sein. Hat man sie einmal hinter sich, ist es einfach nur Abendessen.\n\nNeulich setzte sich ein junger Mann an den Nebentisch, das Handy wie eine Mauer vor sich. «Kommt noch jemand?», fragte der Kellner. Der junge Mann wurde rot.\n\nDiego legte sein Buch zur Seite. «Beim ersten Mal nimmt man ein Buch mit», sagte er. «Möchten Sie meins?»",
       "gloss": {
         "einzigen": "única",
         "urteil": "juicio, condena",
@@ -10598,12 +10612,17 @@
         "targets": [
           "behauptet",
           "gezeigt",
+          "nennen",
           "angenommen",
           "handelt",
+          "ziehen",
           "auszugehen",
           "ergibt",
           "findet",
+          "zeigt",
           "hingewiesen",
+          "liegen",
+          "untersuchen",
           "festzuhalten"
         ]
       }
@@ -10729,7 +10748,7 @@
       "title": "Der Roman in drei Sätzen",
       "tema": "vida",
       "grammar": "retomar y conectar: dies, letzterer, was, womit, nämlich, und zwar, kurz gesagt",
-      "text": "Unser Deutschlehrer, Herr Schulz, hatte eine Leidenschaft: Zusammenfassungen. Sein Prinzip lautete: Was sich nicht kürzen lässt, hat man nicht verstanden. Dies galt für Gedichte, Kochrezepte und Liebesbriefe.\n\nIm letzten Schuljahr stellte er uns eine Aufgabe, womit niemand gerechnet hatte. Wir sollten einen Roman von sechshundert Seiten zusammenfassen, und zwar in drei Sätzen. Es gab zwei Reaktionen. Die einen schimpften, die anderen kürzten. Letztere merkten bald, dass Schimpfen leichter gewesen wäre.\n\nZunächst schrieb jeder eine Seite. Anschließend strichen wir die Namen, denn die Hauptfigur hieß in jeder Fassung anders, was peinlich war. Danach fielen die Landschaften weg, was niemandem leidtat, und zuletzt die Nebenfiguren. Es blieb etwas Merkwürdiges übrig, nämlich genau das, worüber wir uns stritten. War es nun ein Buch über den Krieg oder eines über einen Vater, der nicht reden kann? Ersteres stand hinten auf dem Umschlag. Letzteres stand nirgends, war aber kaum zu bestreiten.\n\nEine Mitschülerin, Ana, gab ein einziges Blatt ab. Darauf stand: «Ein Sohn wartet auf ein Wort. Der Vater hat es. Er stirbt damit.» Herr Schulz las es laut vor und sagte lange nichts, was bei ihm selten vorkam.\n\nIm Gegensatz dazu bekam mein Text mehrere rote Striche. «Zu lang», stand am Rand, obwohl es genau drei Sätze waren. Einer davon hatte allerdings elf Kommas, wodurch der Trick auffiel.\n\nVor Kurzem habe ich Herrn Schulz wiedergetroffen, auf dem Markt, zwischen Kartoffeln und Kohl. Er ist inzwischen über achtzig und erkannte mich sofort, und zwar an den Kommas. Ich fragte ihn, wie es ihm in all den Jahren ergangen sei. Er überlegte kurz.\n\n«Viel gelesen», sagte er. «Gut gegessen. Die richtige Frau.»\n\nDann sah er auf seinen Einkaufszettel und strich etwas durch. Kurz gesagt: Er hatte seine Hausaufgaben gemacht.",
+      "text": "Unser Deutschlehrer, Herr Schulz, hatte eine Leidenschaft: Zusammenfassungen. Sein Prinzip lautete: Was sich nicht kürzen lässt, hat man nicht verstanden. Dies galt für Gedichte, Kochrezepte und Liebesbriefe.\n\nIm letzten Schuljahr kam etwas, womit niemand gerechnet hatte. Wir sollten einen Roman von sechshundert Seiten zusammenfassen, und zwar in drei Sätzen. Es gab zwei Reaktionen. Die einen schimpften, die anderen kürzten. Letztere merkten bald, dass Schimpfen leichter gewesen wäre.\n\nZunächst schrieb jeder eine Seite. Anschließend strichen wir die Namen, denn die Hauptfigur hieß in jeder Fassung anders, was peinlich war. Danach fielen die Landschaften weg, was niemandem leidtat, und zuletzt die Nebenfiguren. Es blieb etwas Merkwürdiges übrig, nämlich genau das, worüber wir uns stritten. War es nun ein Buch über den Krieg oder eines über einen Vater, der nicht reden kann? Ersteres stand hinten auf dem Umschlag. Letzteres stand nirgends, war aber kaum zu bestreiten.\n\nEine Mitschülerin, Ana, gab ein einziges Blatt ab. Darauf stand: «Ein Sohn wartet auf ein Wort. Der Vater hat es. Er stirbt damit.» Herr Schulz las es laut vor und sagte lange nichts, was bei ihm selten vorkam.\n\nIm Gegensatz dazu bekam mein Text mehrere rote Striche. «Zu lang», stand am Rand, obwohl es genau drei Sätze waren. Einer davon hatte allerdings elf Kommas, wodurch der Trick auffiel.\n\nVor Kurzem habe ich Herrn Schulz wiedergetroffen, auf dem Markt, zwischen Kartoffeln und Kohl. Er ist inzwischen über achtzig und erkannte mich sofort, und zwar an den Kommas. Ich fragte ihn, wie es ihm in all den Jahren ergangen sei. Er überlegte kurz.\n\n«Viel gelesen», sagte er. «Gut gegessen. Die richtige Frau.»\n\nDann sah er auf seinen Einkaufszettel und strich etwas durch. Kurz gesagt: Er hatte seine Hausaufgaben gemacht.",
       "gloss": {
         "erkannte": "reconoció",
         "sofort": "enseguida",
@@ -10793,7 +10812,6 @@
         "kürzten": "acortaron",
         "genau": "exactamente",
         "namen": "nombres",
-        "aufgabe": "tarea",
         "wort": "palabra",
         "ersteres": "lo primero",
         "letzteres": "lo segundo",
@@ -10869,7 +10887,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que retoman algo ya dicho o lo explican",
+        "label": "Tocá estas palabras: dies, womit, wodurch, worüber, nämlich, letztere, letzteres, ersteres",
         "targets": [
           "dies",
           "womit",
@@ -10999,7 +11017,7 @@
       "title": "Ein Regal zum Geburtstag",
       "tema": "vida",
       "grammar": "los falsos amigos (Regal, Gymnasium, Rente, Firma, Notiz, Artist, brav) en una historia",
-      "text": "Meine Freundin Sofía lernte Deutsch in Rosario, und zwar schnell. Ihr Geheimnis: Sie vertraute den Wörtern, die sie schon kannte. In Leipzig wurde das zu einem Abenteuer.\n\nEs begann mit Jonas' Geburtstag. Sofía schrieb in die Gruppe: «Ich bringe ein großes Regal mit!» Alle waren beeindruckt. Jonas räumte eine ganze Wand frei. Am Samstag stand sie mit einem kleinen Päckchen vor der Tür und verstand nicht, warum im Zimmer ein so großes Loch war.\n\nAuf der Arbeit sollte sie einen Vertrag unterschreiben. «Hier fehlt noch meine Firma», sagte sie. Der Chef erklärte ihr geduldig, die Firma sei schon da, sie sitze gerade darin.\n\nBeim Mittagessen erzählte sie, ihr Neffe gehe dreimal pro Woche ins Gymnasium. «Nur dreimal?», fragte eine Kollegin streng. «Und die anderen Tage?» – «Da ruht er sich aus.» Danach hielt man die argentinischen Schulen für sehr modern.\n\nEinmal schrieb ihr die Nachbarin: «Unser Hund ist brav.» Sofía ging eine Woche lang nur noch über den Hinterhof. Umgekehrt stellte sie Frau Yilmaz ihren Cousin als «Artist» vor. Er malt Landschaften. Frau Yilmaz wollte wissen, ob er auch auf dem Seil laufe und ob das nicht gefährlich sei.\n\nAm schönsten war die Sache mit der Rente. Sofía suchte ein Zimmer und fragte einen älteren Herrn am Telefon, wie hoch seine Rente sei. Es wurde still in der Leitung. «Das ist eine sehr persönliche Frage», sagte er schließlich. Dann nannte er ihr die Summe, und zwar auf den Cent genau. Sie sprachen eine Stunde. Das Zimmer war längst vergeben, aber sie bekam eine Einladung zum Kaffee.\n\nHeute führt Sofía ein kleines Heft. Auf der ersten Seite steht: «Notiz: keine Nachricht. Nur für mich.»\n\nJonas hat die Wand übrigens nie wieder zugestellt. Dort hängt jetzt, in einem Rahmen, das Geschenkpapier.",
+      "text": "Meine Freundin Sofía lernte Deutsch in Rosario, und zwar schnell. Ihr Geheimnis: Sie vertraute den Wörtern, die sie schon kannte. In Leipzig wurde das zu einem Abenteuer.\n\nEs begann mit Jonas' Geburtstag. Sofía schrieb in die Gruppe: «Ich bringe ein großes Regal mit!» Alle waren beeindruckt. Jonas räumte eine ganze Wand frei. Am Samstag stand sie mit einem kleinen Päckchen vor der Tür und verstand nicht, warum im Zimmer eine so große Lücke war.\n\nAuf der Arbeit sollte sie einen Vertrag unterschreiben. «Hier fehlt noch meine Firma», sagte sie. Der Chef erklärte ihr geduldig, die Firma sei schon da, sie sitze gerade darin.\n\nBeim Mittagessen erzählte sie, ihr Neffe gehe dreimal pro Woche ins Gymnasium. «Nur dreimal?», fragte eine Kollegin streng. «Und die anderen Tage?» – «Da ruht er sich aus.» Danach hielt man die argentinischen Schulen für sehr modern.\n\nEinmal schrieb ihr die Nachbarin: «Unser Hund ist brav.» Sofía ging eine Woche lang nur noch über den Hinterhof. Umgekehrt stellte sie Frau Yilmaz ihren Cousin als «Artist» vor. Er malt Landschaften. Frau Yilmaz wollte wissen, ob er auch auf dem Seil laufe und ob das nicht gefährlich sei.\n\nAm schönsten war die Sache mit der Rente. Sofía suchte ein Zimmer und fragte einen älteren Herrn am Telefon, wie hoch seine Rente sei. Es wurde still in der Leitung. «Das ist eine sehr persönliche Frage», sagte er schließlich. Dann nannte er ihr die Summe, und zwar auf den Cent genau. Sie sprachen eine Stunde. Das Zimmer war längst vergeben, aber sie bekam eine Einladung zum Kaffee.\n\nHeute führt Sofía ein kleines Heft. Auf der ersten Seite steht: «Notiz: keine Nachricht. Nur für mich.»\n\nJonas hat die Wand übrigens nie wieder zugestellt. Dort hängt jetzt, in einem Rahmen, das Geschenkpapier.",
       "gloss": {
         "geheimnis": "secreto",
         "vertraute": "confiaba en",
@@ -11008,7 +11026,7 @@
         "räumte": "(räumte frei: despejó)",
         "frei": "(räumte frei: despejó)",
         "päckchen": "paquetito",
-        "loch": "hueco",
+        "lücke": "hueco",
         "geduldig": "con paciencia",
         "mittagessen": "almuerzo",
         "neffe": "sobrino",
@@ -11253,7 +11271,7 @@
       "title": "Fünfzehn Minuten",
       "tema": "vida",
       "grammar": "todo junto: estilo indirecto, irreales, conectores, pasiva y partículas",
-      "text": "Um 13:20 Uhr sitzt Martín auf einem Flur, der nach Putzmittel riecht, und wiederholt im Kopf einen Satz: «Meines Erachtens überwiegen die Vorteile.» Neben ihm sitzt eine Frau aus Vietnam und isst einen Apfel, ohne ein Geräusch zu machen. Um 13:35 Uhr ist er dran. Mündliche Prüfung, C1.\n\nVor neun Jahren hatte er in Buenos Aires seinen ersten deutschen Satz gesagt: «Ich bin Martín.» Danach war lange nichts gekommen. Hätte man ihm damals erzählt, dass er eines Tages freiwillig über Vor- und Nachteile von Selbstbedienungskassen sprechen würde, hätte er das Fenster geöffnet und wäre gegangen.\n\nDrinnen sitzen zwei Prüferinnen. Die eine lächelt, die andere schreibt, noch bevor er etwas gesagt hat. Das Thema wird gezogen: «Sollte man Dinge, die man nicht versteht, trotzdem unterschreiben?»\n\nEinerseits, beginnt Martín. Und dann passiert es: Das Wort ist weg. Nicht irgendeins, sondern das, worauf der ganze Satz gebaut war. Früher wäre er rot geworden. Früher hätte er «Entschuldigung» gesagt, vielleicht dreimal.\n\n«Mir fehlt gerade ein Wort», sagt er. «Es ist das Gegenteil von Vertrauen, aber freundlicher.»\n\n«Vorsicht?», fragt die Prüferin, die schreibt. Sie hat aufgehört zu schreiben.\n\n«Vorsicht! Genau.» Und plötzlich ist es keine Prüfung mehr. Er erzählt von einem Mietvertrag, den er unterschrieben hatte, ohne das Kleingedruckte zu lesen, und davon, wie er deshalb zwei Jahre lang jeden zweiten Samstag die Treppe putzen musste. Die Prüferin lacht. Das ist im Protokoll nicht vorgesehen.\n\nNach fünfzehn Minuten ist es vorbei. Man teile ihm das Ergebnis schriftlich mit, heißt es, es könne sechs Wochen dauern.\n\nAuf dem Flur steht die Frau aus Vietnam auf. «Wie war's denn?», fragt sie.\n\nMartín überlegt. Er könnte sagen, es sei gut gelaufen. Er könnte sagen, er habe ein Wort vergessen.\n\n«Ach», sagt er, «wir haben uns eigentlich nur unterhalten.»\n\nErst auf der Straße merkt er, was er da gesagt hat. Und dass er es nicht vorher geübt hatte.",
+      "text": "Um 13:20 Uhr sitzt Martín auf einem Flur, der nach Putzmittel riecht, und wiederholt im Kopf einen Satz: «Meines Erachtens überwiegen die Vorteile.» Neben ihm sitzt eine Frau aus Vietnam und isst einen Apfel, ohne ein Geräusch zu machen. Um 13:35 Uhr ist er dran. Mündliche Prüfung, C1.\n\nVor neun Jahren sagte er in Buenos Aires seinen ersten deutschen Satz: «Ich bin Martín.» Danach kam lange nichts. Hätte man ihm damals erzählt, dass er eines Tages freiwillig über Vor- und Nachteile von Selbstbedienungskassen sprechen würde, hätte er das Fenster geöffnet und wäre gegangen.\n\nDrinnen sitzen zwei Prüferinnen. Die eine lächelt, die andere schreibt, noch bevor er etwas gesagt hat. Das Thema wird gezogen: «Sollte man Dinge, die man nicht versteht, trotzdem unterschreiben?»\n\nEinerseits, beginnt Martín. Und dann passiert es: Das Wort ist weg. Nicht irgendeins, sondern das, worauf der ganze Satz gebaut war. Früher wäre er rot geworden. Früher hätte er «Entschuldigung» gesagt, vielleicht dreimal.\n\n«Mir fehlt gerade ein Wort», sagt er. «Es ist das Gegenteil von Vertrauen, aber freundlicher.»\n\n«Vorsicht?», fragt die Prüferin, die schreibt. Sie hat aufgehört zu schreiben.\n\n«Vorsicht! Genau.» Und plötzlich ist es keine Prüfung mehr. Er erzählt von einem Mietvertrag, den er unterschrieben hatte, ohne das Kleingedruckte zu lesen, und davon, wie er deshalb zwei Jahre lang jeden zweiten Samstag die Treppe putzen musste. Die Prüferin lacht. Das ist im Protokoll nicht vorgesehen.\n\nNach fünfzehn Minuten ist es vorbei. Man teile ihm das Ergebnis schriftlich mit, heißt es, es könne sechs Wochen dauern.\n\nAuf dem Flur steht die Frau aus Vietnam auf. «Wie war's denn?», fragt sie.\n\nMartín überlegt. Er könnte sagen, es sei gut gelaufen. Er könnte sagen, er habe ein Wort vergessen.\n\n«Ach», sagt er, «wir haben uns eigentlich nur unterhalten.»\n\nErst auf der Straße merkt er, was er da gesagt hat. Und dass er es nicht vorher geübt hatte.",
       "gloss": {
         "flur": "pasillo",
         "putzmittel": "producto de limpieza",

@@ -52,7 +52,7 @@ Am nächsten Sonntag bringt Clara dem alten Mann die zwei Karten. Er sieht die k
        ["¿De quién era el tapado?", "de la mujer del vendedor", "de la madre del vendedor", "de una clienta del vendedor"],
        ["¿Con qué se queda el hombre?", "con las entradas", "con el tapado", "con la plata y nada más"]],
       [["Der schwarze Mantel passt Clara gut.", F, "Der schwarze Mantel ist zu eng"], ["Der Mantel kostet zwanzig Euro.", R], ["Der Film kommt aus Italien.", N], ["Der alte Mann möchte die Karten haben.", R], ["Die Frau von dem alten Mann hat den Film schön gefunden.", N]],
-      ["Tocá los adjetivos que llevan terminación", "schwarze braune grünen grüne alte linken rechten alten kleinen nächsten"])],
+      ["Tocá los adjetivos que llevan terminación", "schwarze braune richtige andere grünen grüne alte linken rechten alten kleinen nächsten"])],
     16: [_l("🌧️", "Kein schlechtes Wetter", "el comparativo y el superlativo (kälter als, so … wie, am schönsten) y el tiempo", """
 Lucía kommt aus Salta und wohnt seit Januar in Hamburg. In Salta scheint die Sonne öfter, und der Himmel ist blauer. In Hamburg ist im Winter alles grau: der Himmel, das Wasser und die Mäntel. Um vier Uhr ist es schon dunkel.
 
@@ -178,9 +178,9 @@ Elsa sagte nichts. Aber sie sah nach links, und das Kind neben ihr hatte auch Ka
 
 Und immer wenn ein Enkel in die Schule kam, legte sie oben in die Tüte einen Apfel. Und ganz unten, unter die Schokolade, eine Kartoffel.
 """, {"erzählte": "contaba", "schultag": "día de clases", "schultüte": "cucurucho que reciben el primer día de escuela", "süßigkeiten": "golosinas", "voll": "lleno", "fast": "casi", "still": "callada", "ganze": "toda", "leute": "gente", "klasse": "aula", "tüte": "cucurucho", "darunter": "abajo", "kartoffeln": "papas", "kartoffel": "papa", "kartoffelsuppe": "sopa de papas", "lachte": "se rió", "holte": "fue a buscar", "topf": "olla", "enkel": "nieto", "schokolade": "chocolate", "papier": "papel", "nichts": "nada", "erster": "primer", "stand": "estaba (parado)", "lag": "estaba (acostado)", "saß": "estaba sentada", "oben": "arriba", "unten": "abajo", "legte": "ponía", "wurde": "(wurde still: se quedó callada)", "bekommen": "reciben", "ganz": "(ganz unten: bien abajo)", "wieder": "otra vez"},
-      [["¿Por qué se quedó callada la mamá de Elsa?", "porque no había con qué llenarla", "porque Elsa se portaba mal", "porque no quería mandarla a la escuela"],
+      [["¿Por qué se quedó callada la mamá de Elsa?", "porque no había con qué llenar el cucurucho", "porque Elsa se portaba mal", "porque no quería mandarla a la escuela"],
        ["¿Qué descubre Elsa en el aula?", "que a todos les pusieron papas", "que ella es la única con papas", "que la maestra no les deja abrirlas"],
-       ["¿Por qué pone una papa en la de sus nietos?", "para recordar aquel día", "para que coman algo sano", "para hacerles una broma pesada"]],
+       ["¿Por qué pone una papa en el cucurucho de sus nietos?", "para recordar aquel día", "para que coman algo sano", "para hacerles una broma pesada"]],
       [["Der erste Schultag von Elsa war 1947.", R], ["In der Tüte waren viele Süßigkeiten.", F, "Darunter waren nur Kartoffeln und altes Papier."], ["Elsa hatte drei Brüder.", N], ["Die Lehrerin holte einen Topf.", R], ["Die Lehrerin war sehr jung.", N]],
       ["Tocá las palabras que dicen «cuando»", "als wenn"])],
     22: [_l("🗣️", "Auf Deutsch träumen", "los verbos con preposición (warten auf, sprechen über, träumen von) y darauf / worüber", """
@@ -206,13 +206,13 @@ Heute kommt Ana zu spät und ist ganz rot. «Ich muss dir etwas erzählen», sag
       [["Ana und Felix treffen sich am Donnerstag.", R], ["Felix interessiert sich für Politik.", F, "Felix interessiert sich für Fußball, Ana interessiert sich für Politik."], ["Ana lernt seit zwei Jahren Deutsch.", N], ["Ana hat von einer Prüfung geträumt.", R], ["Felix arbeitet in einer Schule.", N]],
       ["Tocá las palabras que juntan la preposición con «eso» o «qué»", "worüber darauf wovon"])],
     23: [_l("🌱", "Die Hecke darf 1,25 Meter hoch werden", "um … zu, damit, el infinitivo con zu y werden", """
-Paul und Marie wohnen in Hannover im vierten Stock und träumen davon, Tomaten zu pflanzen. Um einen Schrebergarten zu bekommen, mussten sie sich auf eine Liste setzen. Sie haben vier Jahre gewartet.
+Paul und Marie wohnen in Hannover im vierten Stock und träumen davon, Tomaten zu pflanzen. Um einen Schrebergarten zu bekommen, mussten sie sich in eine Liste eintragen. Sie haben vier Jahre gewartet.
 
 Im März war es so weit: 300 Quadratmeter, ein kleines Haus aus Holz und ein Apfelbaum. Sie haben sofort angefangen zu arbeiten.
 
 Am zweiten Samstag stand Herr Krause vom Verein vor der Tür. Er hatte einen Zollstock dabei.
 
-«Ihre Hecke ist 1,40 Meter», sagte er. «Sie darf nur 1,25 Meter hoch werden. Und von eins bis drei ist es verboten, Lärm zu machen.»
+«Ihre Hecke ist 1,40 Meter hoch», sagte er. «Sie darf nur 1,25 Meter hoch werden. Und von eins bis drei ist es verboten, Lärm zu machen.»
 
 Paul wurde rot. «Wir sind hier, um frei zu sein!»
 
@@ -223,7 +223,7 @@ Marie hat dann Kaffee gemacht, um die Situation zu retten. Herr Krause hat sich 
 Im August werden die Tomaten rot. Die Hecke ist genau 1,25 Meter hoch. Und jeden Samstag kommt Herr Krause vorbei, ohne Zollstock, aber mit Kuchen.
 
 «Es wird ein guter Sommer», sagt er. Paul hat keine Lust mehr, frei zu sein. Er hat Hunger.
-""", {"hecke": "cerco de plantas", "pflanzen": "plantar", "pflanzt": "planta", "schrebergarten": "parcela con huerta que alquila un club", "liste": "lista", "weit": "(es war so weit: llegó el momento)", "quadratmeter": "metros cuadrados", "holz": "madera", "apfelbaum": "manzano", "verein": "club, asociación", "zollstock": "metro plegable, para medir", "dabei": "(hatte dabei: traía)", "verboten": "prohibido", "lärm": "ruido", "frei": "libre, libres", "deshalb": "por eso", "regeln": "reglas", "situation": "situación", "retten": "salvar", "zeigen": "mostrar", "vorbei": "(kommt vorbei: pasa a visitar)", "lust": "ganas", "genau": "exactamente", "sofort": "enseguida", "meter": "metros", "vierten": "cuarto", "tomaten": "tomates", "stock": "piso", "träumen": "sueñan", "davon": "con (soñar)", "hoch": "alto", "angefangen": "empezado", "bekommen": "conseguir", "geblieben": "quedado", "wurde": "(wurde rot: se puso colorado)", "stand": "estaba parado", "mehr": "(keine … mehr: ya no)", "eins": "la una", "jeden": "cada", "sommer": "verano"},
+""", {"hecke": "cerco de plantas", "pflanzen": "plantar", "pflanzt": "planta", "schrebergarten": "parcela con huerta que alquila un club", "liste": "lista", "eintragen": "anotar", "weit": "(es war so weit: llegó el momento)", "quadratmeter": "metros cuadrados", "holz": "madera", "apfelbaum": "manzano", "verein": "club, asociación", "zollstock": "metro plegable, para medir", "dabei": "(hatte dabei: traía)", "verboten": "prohibido", "lärm": "ruido", "frei": "libre, libres", "deshalb": "por eso", "regeln": "reglas", "situation": "situación", "retten": "salvar", "zeigen": "mostrar", "vorbei": "(kommt vorbei: pasa a visitar)", "lust": "ganas", "genau": "exactamente", "sofort": "enseguida", "meter": "metros", "vierten": "cuarto", "tomaten": "tomates", "stock": "piso", "träumen": "sueñan", "davon": "con (soñar)", "hoch": "alto", "angefangen": "empezado", "bekommen": "conseguir", "geblieben": "quedado", "wurde": "(wurde rot: se puso colorado)", "stand": "estaba parado", "mehr": "(keine … mehr: ya no)", "eins": "la una", "jeden": "cada", "sommer": "verano"},
       [["¿Por qué viene Herr Krause la primera vez?", "porque el cerco es demasiado alto", "porque el ruido lo molesta", "porque falta pagar la cuota"],
        ["¿Para qué hay reglas, según él?", "para que todos puedan estar tranquilos", "para que nadie plante lo que quiera", "para que el club gane plata"],
        ["¿Cómo cambia la relación?", "él pasa los sábados a comer torta", "ellos dejan la parcela en agosto", "él les corta el cerco cada semana"]],
@@ -246,7 +246,7 @@ Clara hat das Buch nicht nach Hause mitgenommen. Sie hat es wieder in den Schran
        ["¿Qué hizo Clara antes de devolverlo?", "anotó cuándo y dónde lo leyó", "le puso una tapa nueva", "buscó a Anna por la ciudad"],
        ["¿Quién aparece al final?", "la dueña del libro perdido", "el hombre que firmaba con H", "la autora de la novela"]],
       [["Der Schrank steht in der Wohnung von Clara.", F, "In der Straße, in der Clara wohnt, gibt es einen alten Schrank"], ["Anna hat das Buch im Zug vergessen.", R], ["H. ist der Bruder von Anna.", N], ["Clara hat das Buch schon als Kind gekannt.", R], ["Das Buch hat 300 Seiten.", N]],
-      ["Tocá los verbos que cierran una parte con «que» (un relativo)", "wohnt braucht gefällt hatte machte kommt gefiel habe haben steht"])],
+      ["Tocá los verbos que cierran una parte que empieza con der, die, das, den o dem («que»)", "wohnt braucht gefällt hatte machte kommt gefiel habe haben steht"])],
     25: [_l("🎟️", "Wenn wir gewinnen würden", "el Konjunktiv II: wenn … hätte / wäre, würde + infinitivo", """
 Einmal im Jahr kauft Familie Berger ein Los. An diesem Abend sitzen alle am Tisch und machen Pläne.
 
@@ -262,7 +262,7 @@ Einmal im Jahr kauft Familie Berger ein Los. An diesem Abend sitzen alle am Tisc
 
 «Ich würde in der Stadt bleiben», sagt Tom.
 
-Nach einer Stunde sprechen alle sehr laut. Die Mutter möchte am Meer wohnen, der Vater in den Bergen. Tom sagt, er würde lieber allein leben. Lena weint, weil niemand das Pferd will.
+Nach einer Stunde sprechen alle sehr laut. Die Mutter will am Meer wohnen, der Vater in den Bergen. Tom sagt, er würde lieber allein leben. Lena weint, weil niemand das Pferd will.
 
 «An eurer Stelle würde ich erst mal die Zahlen lesen», sagt Oma Inés.
 
@@ -277,7 +277,7 @@ Nächstes Jahr kaufen sie wieder ein Los. Aber Lena sagt schon heute: Das Pferd 
       [["¿Qué pasa mientras hacen planes?", "se terminan peleando", "se dan cuenta de que ganaron", "se les pierde el billete"],
        ["¿Qué propone la abuela?", "mirar los números antes de discutir", "comprar una casa para todos", "darle el caballo a Lena"],
        ["¿Por qué la madre dice «por suerte»?", "porque no van a tener que mudarse", "porque el billete salió barato", "porque les tocó un premio chico"]],
-      [["Lena möchte ein Pferd haben.", R], ["Der Vater möchte am Meer wohnen.", F, "Die Mutter möchte am Meer wohnen, der Vater in den Bergen."], ["Das Los kostet zehn Euro.", N], ["Die Familie hat gewonnen.", F, "Keine ist richtig."], ["Tom würde gern allein wohnen.", R]],
+      [["Lena möchte ein Pferd haben.", R], ["Der Vater möchte am Meer wohnen.", F, "Die Mutter will am Meer wohnen, der Vater in den Bergen."], ["Das Los kostet zehn Euro.", N], ["Die Familie hat gewonnen.", F, "Keine ist richtig."], ["Tom würde gern allein wohnen.", R]],
       ["Tocá los verbos que imaginan algo", "hätten würde würdest wärst wäre hätte wären müssten könnte"])],
     26: [_l("📢", "Grund dafür ist ein Schaf", "el genitivo (wegen des…, der Anfang der Reise) y las preguntas indirectas con ob, wann, warum", """
 Der Zug nach Hannover steht. Niemand weiß, warum er steht und wann er weiterfährt.

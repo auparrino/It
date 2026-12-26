@@ -204,9 +204,9 @@
       x: "En el pasado, *ich* y *er/sie/es* son iguales: *ich hatte, sie hatte*. *Hattet* es la forma de *ihr*." }
   ],
   "w-12b": [
-    { t: "hat", n: 1, w: 12, q: "¿Por qué dice *ist aufgestanden* pero *hat getrunken*?",
-      o: ["porque tomó una sola cosa", "porque el café es masculino", "porque tomar no es cambiar de lugar"], a: 2,
-      x: "Levantarse es un cambio, *sein*; tomar un café no lo es, *haben*." },
+    { t: "hat", n: 1, w: 12, q: "¿Por qué dice *ist aufgestanden* pero *hat gegessen*?",
+      o: ["porque comió una sola cosa", "porque el pancito es neutro", "porque comer no es cambiar de lugar"], a: 2,
+      x: "Levantarse es un cambio, *sein*; comer un pancito no lo es, *haben*." },
     { t: "hatte", n: 1, w: 12, q: "¿Por qué dice *Diego hatte Hunger* y no «war Hunger»?",
       o: ["porque el hambre se tiene", "porque es de noche", "porque pasó una vez"], a: 0,
       x: "Como en castellano, «tenía hambre»: *haben*, en pasado *hatte*." }
@@ -321,7 +321,7 @@
     { t: "weil", n: 1, w: 18, q: "¿Por qué *ist* cierra en *weil sie älter ist*?",
       o: ["porque *älter* va primero", "porque es una pregunta", "porque *weil* lo manda al final"], a: 2,
       x: "En la parte con *weil, dass* o *wenn*, el verbo que cambia va último." },
-    { t: "ist", n: 4, w: 18, q: "En *wenn ein junger Mann das macht, ist das…*, ¿por qué *ist* va pegado a la coma?",
+    { t: "ist", n: 5, w: 18, q: "En *wenn ein junger Mann das macht, ist das…*, ¿por qué *ist* va pegado a la coma?",
       o: ["porque lo de antes ocupa el primer lugar", "porque la frase es una pregunta", "porque *ist* siempre va primero"], a: 0,
       x: "Toda la parte de *wenn* cuenta como lo primero: después de la coma va el verbo." }
   ],

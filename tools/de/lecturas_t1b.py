@@ -98,7 +98,7 @@ Leere Flaschen sind in Deutschland kein Müll. Viele Menschen haben nicht viel G
        ["¿Cuánto le devuelven hoy a Julia?", "5,80 euros", "5,40 euros", "8,50 euros"],
        ["¿Por qué hay gente que junta botellas?", "porque necesita la plata", "porque cuida el medio ambiente", "porque la ciudad les paga un sueldo"]],
       [["Eine leere Flasche Bier bringt fünfundzwanzig Cent.", F, "Eine Flasche Bier bringt acht Cent"], ["Julia kauft heute ein Brot.", R], ["Julia hat heute dreißig Flaschen.", R], ["Der Supermarkt ist am Sonntag offen.", N], ["Das Brot kostet drei Euro.", N]],
-      ["Tocá los números escritos en letras", "neunundzwanzig vierundfünfzig fünfundzwanzig acht zwanzig zehn fünf achtzig zwei vier"])],
+      ["Tocá los números escritos en letras, del dos en adelante", "neunundzwanzig vierundfünfzig fünfundzwanzig acht zwanzig zehn fünf achtzig zwei vier"])],
     6: [_l("🤫", "Heute ist Sonntag!", "los verbos que cambian la vocal (schläft, isst, liest, spricht), los días y la hora", """
 Es ist Sonntag, zehn Uhr. Carla kommt aus Córdoba und wohnt jetzt in Köln. Sie putzt die Wohnung und hört Musik, sehr laut.
 
@@ -173,7 +173,7 @@ Zettel 6: «Liebe Erika, vielen Dank! Gib mir bitte das Rezept! Und komm auch ma
       [["¿Qué les molesta a los del segundo piso?", "el ruido de la familia Schulz", "las bicicletas del pasillo", "el frío que entra por la puerta"],
        ["¿Cómo arregla la pelea Erika?", "los invita a todos a comer", "escribe las reglas de la casa", "llama al dueño del edificio"],
        ["¿Qué le pide Tom a Erika?", "la receta de la sopa", "una silla para el viernes", "que no haga ruido"]],
-      [["Familie Schulz wohnt im ersten Stock.", R], ["Am Freitag gibt es Pizza.", F, "Es gibt Suppe."], ["Erika hat viele Stühle.", N], ["Tom möchte das Rezept haben.", R], ["Der zweite Stock hat ein Auto.", N]],
+      [["Familie Schulz wohnt im ersten Stock.", R], ["Am Freitag gibt es Pizza.", F, "Es gibt Suppe."], ["Erika hat einen Hund.", N], ["Tom möchte das Rezept haben.", R], ["Der zweite Stock hat ein Auto.", N]],
       ["Tocá los verbos que piden algo", "machen seien nehmt fahrt lies seid kommt bringt gib komm"])],
     10: [_l("🗝️", "Zimmer frei", "los posesivos (unser, dein, ihr), es gibt y el adjetivo después de ist", """
 «Unsere WG sucht dich! Wir sind drei: Lena, ihr Hund und ich, Tom. Unsere Wohnung ist alt, aber gemütlich. Dein Zimmer ist klein und hell. Es gibt ein Bett und einen Schrank, aber keinen Tisch. Die Miete: 380 Euro warm.»
@@ -190,23 +190,23 @@ Am Abend schreibt Tom: «Elf Leute möchten das Zimmer. Aber unser Hund sagt, da
        ["¿Qué hace Carla cuando visita el departamento?", "encuentra la pelota del perro", "cocina con Lena", "firma el contrato"],
        ["¿Por qué eligen a Carla?", "porque al perro le gustó", "porque paga más que los otros", "porque llegó primera"]],
       [["Die Wohnung ist neu.", F, "Unsere Wohnung ist alt, aber gemütlich."], ["Es gibt einen Balkon.", F, "Einen Balkon gibt es leider nicht."], ["Lena hat einen Hund.", R], ["Carla arbeitet in Köln.", N], ["Das Zimmer ist hell.", R]],
-      ["Tocá las palabras que dicen de quién es algo", "unsere ihr dein mein seinen unser"])],
+      ["Tocá los posesivos (mi, tu, su, nuestro)", "unsere ihr dein mein seinen unser"])],
     11: [_l("📦", "Wer hat mein Paket?", "el Perfekt con haben (hat geklingelt, hat genommen, habe gefragt)", """
-Am Montag hat der Postbote geklingelt, aber Clara hat gearbeitet. Am Abend hat sie einen Zettel gefunden: «Ihr Nachbar hat das Paket genommen.» Welcher Nachbar? Das hat der Postbote nicht geschrieben.
+Am Montag hat der Postbote geklingelt, aber Clara hat gearbeitet. Am Abend hat sie einen Zettel gefunden: «Ihr Nachbar hat das Paket angenommen.» Welcher Nachbar? Das hat der Postbote nicht geschrieben.
 
 Clara hat zuerst im ersten Stock gefragt. Herr Kaya hat das Paket nicht gesehen, aber er hat Tee gemacht. Im zweiten Stock hat Olga viel erzählt und Kuchen gebracht. Im dritten Stock hat ein Student Musik gemacht, und Clara hat eine Stunde zugehört.
 
 Im vierten Stock hat eine Frau gelacht: «Ich habe Ihr Paket!»
 
 Drei Jahre hat Clara hier gewohnt, und an einem Abend hat sie alle Nachbarn kennengelernt. Im Paket? Nur eine Lampe. Clara hat sie nie gebraucht.
-""", {"paket": "paquete", "postbote": "cartero", "geklingelt": "tocado el timbre", "zettel": "papelito", "genommen": "agarrado, recibido", "welcher": "qué, cuál", "zuerst": "primero", "ersten": "primer", "zweiten": "segundo", "dritten": "tercer", "vierten": "cuarto", "stock": "piso", "erzählt": "contado", "gebracht": "traído", "stunde": "hora", "zugehört": "escuchado", "gelacht": "reído", "kennengelernt": "conocido", "nie": "nunca", "gewohnt": "vivido", "gebraucht": "necesitado, usado", "nur": "solo", "nachbar": "vecino", "nachbarn": "vecinos", "student": "estudiante", "einem": "(an einem Abend: en una noche)"},
-      [["¿Qué no dice el papelito del cartero?", "qué vecino tiene el paquete", "a qué hora pasó el cartero", "para quién es el paquete"],
+""", {"paket": "paquete", "postbote": "cartero", "geklingelt": "tocado el timbre", "zettel": "papelito", "angenommen": "recibido (en nombre de otro)", "welcher": "qué, cuál", "zuerst": "primero", "ersten": "primer", "zweiten": "segundo", "dritten": "tercer", "vierten": "cuarto", "stock": "piso", "erzählt": "contado", "gebracht": "traído", "stunde": "hora", "zugehört": "escuchado", "gelacht": "reído", "kennengelernt": "conocido", "nie": "nunca", "gewohnt": "vivido", "gebraucht": "necesitado, usado", "nur": "solo", "nachbar": "vecino", "nachbarn": "vecinos", "student": "estudiante", "einem": "(an einem Abend: en una noche)"},
+      [["¿Por qué Clara va piso por piso?", "porque el papelito no dice qué vecino lo tiene", "porque el cartero se equivocó de edificio", "porque quiere invitar a todos los vecinos"],
        ["¿Qué pasa en el tercer piso?", "Clara se queda oyendo música", "Clara come torta", "nadie le abre a Clara"],
        ["¿Qué fue lo mejor de esa noche?", "conocer a los vecinos", "recuperar la lámpara", "terminar el trabajo"]],
-      [["Der Postbote hat am Montag geklingelt.", R], ["Herr Kaya hat das Paket genommen.", F, "Herr Kaya hat das Paket nicht gesehen"], ["Die Lampe hat 50 Euro gekostet.", N], ["Clara hat drei Jahre hier gewohnt.", R], ["Der Student hat Gitarre gespielt.", N]],
-      ["Tocá los verbos que cierran la frase en pasado", "geklingelt gearbeitet gefunden genommen geschrieben gefragt gesehen gemacht erzählt gebracht zugehört gelacht gewohnt kennengelernt gebraucht"])],
+      [["Der Postbote hat am Montag geklingelt.", R], ["Herr Kaya hat das Paket angenommen.", F, "Herr Kaya hat das Paket nicht gesehen"], ["Die Lampe hat 50 Euro gekostet.", N], ["Clara hat drei Jahre hier gewohnt.", R], ["Der Student hat Gitarre gespielt.", N]],
+      ["Tocá los verbos que cierran la frase en pasado", "geklingelt gearbeitet gefunden angenommen geschrieben gefragt gesehen gemacht erzählt gebracht zugehört gelacht gewohnt kennengelernt gebraucht"])],
     12: [_l("🚆", "Ein Zug, zwei Züge", "el Perfekt con sein (bin gefahren, ist gekommen) y war / hatte", """
-Letztes Jahr ist Diego mit dem Zug von Berlin nach Köln gefahren. Der Zug war lang, und Diego hatte Hunger. Er ist aufgestanden und hat im Zug einen Kaffee getrunken. Seine Tasche ist in Wagen 23 geblieben.
+Letztes Jahr ist Diego mit dem Zug von Berlin nach Köln gefahren. Der Zug war lang, und Diego hatte Hunger. Er ist aufgestanden und hat im Zug ein Brötchen gegessen. Seine Tasche ist in Wagen 23 geblieben.
 
 In Hamm ist etwas passiert: Aus einem Zug sind zwei geworden! Ein Teil ist nach Köln gefahren, der andere nach Düsseldorf. Diego war im falschen Teil. Seine Tasche ist allein nach Köln gereist.
 
@@ -234,5 +234,5 @@ Clara sagt nichts. Der Tante ist sehr heiß.
        ["¿Quién se lo regala a la abuela en diciembre?", "un amigo", "su nieta", "la tía de Clara"],
        ["¿Qué no sabe la abuela?", "que es el mismo florero", "que Clara lo rompió", "que la tía no vino"]],
       [["Der Tante gefällt die Vase.", F, "Aber sie gefällt auch ihr nicht."], ["Oma Inés gefällt die Vase.", R], ["Die Vase kommt aus Italien.", N], ["Die Tante hat im Juli Geburtstag.", F, "Im Mai hat Claras Tante Geburtstag."], ["Der Nachbar ist Lehrer.", N]],
-      ["Tocá las palabras que muestran quién recibe", "ihrer ihr dem seiner einem mir meiner"])],
+      ["Tocá las palabras en dativo (a quién), menos *der*", "ihrer ihr dem seiner einem mir meiner"])],
 }
