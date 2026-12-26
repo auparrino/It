@@ -159,7 +159,7 @@
     return hecha(x);
   }
 
-  var api = { LISTA: LISTA, PASA: PASA, byId: byId, paraQue: paraQue, plan: plan, build: build, done: done };
+  var api = { LISTA: LISTA, PASA: PASA, byId: byId, paraQue: paraQue, plan: plan, build: build, order: order, done: done };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rondas = api;
 })(typeof window !== "undefined" ? window : globalThis);

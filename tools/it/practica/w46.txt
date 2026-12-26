@@ -1,0 +1,23 @@
+# 0
+P | ¿Qué opina del tiempo? | Che tempaccio! | que es horrible / que está lindo / que está fresquito | *-accio* se queja.
+# 1
+P | ¿Qué es? | il mattone | un ladrillo / una mañana larga / un loco grande | Termina en *-one* y no agranda nada.
+# 3
+Q | Decí lo contrario, con «s-». | contento → ___ | scontento | *S-* da vuelta la palabra.
+P | ¿Cómo estaba el tren? | Il treno era strapieno. | repleto / medio vacío / vacío | *Stra-* exagera.
+# 7
+Q | Armá la palabra. | porta + chiavi → il ___ | portachiavi | Lo que lleva las llaves: el llavero.
+# 9
+Q | Pasá al plural. | il capolavoro → i ___ | capolavori | Cambia solo el final: *capolavori*.
+# 0
+P | ¿Qué siente por el lugar? | Vivono in una casetta al mare. | le da ternura / le da miedo / le parece enorme | *-etta* achica con cariño.
+# 2
+P | ¿Qué hora es? | È prestino. | temprano / tardísimo / justo la hora | *Presto* con *-ino*: «tempranito».
+# 3
+Q | Decí que lo hacés de nuevo, con «ri-». | leggere → ___ | rileggere | *Ri-* repite: volver a leer.
+# 4
+Q | Hacelo chiquito. | cane → ___ (perrito) | cagnolino | *Cane* se estira: *cagnolino*, no «canino».
+# 5
+P | ¿Cómo quedó? | Che figuraccia! | muy mal / muy bien / muy elegante | *Fare una figuraccia* es pasar vergüenza.
+# 7
+P | ¿Qué es? | l'asciugacapelli | el secador de pelo / la toalla / el peine | *Asciuga* + *capelli*: lo que seca el pelo.

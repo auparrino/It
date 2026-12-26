@@ -1,0 +1,37 @@
+# 0
+Q | Escribí el número con letras. | 28 | ventotto | *Venti* pierde la *i* delante de *otto*.
+Q | Escribí el número con letras. | 23 | ventitré | *Tre* solo no lleva tilde; al final de un número largo, sí.
+Q | Escribí el número con letras. | 200 | duecento | *Cento* no tiene plural: *duecento*.
+Q | Escribí el número con letras. | 3.000 | tremila | *Mille* es mil; de dos mil en adelante, *-mila*.
+Q | Escribí el número con letras. | 67 | sessantasette | *Sessanta* es sesenta; *settanta*, setenta.
+P | ¿Qué número es? | settantasei | 76 / 66 / 67 | *Settanta* es setenta, y *sei*, seis.
+P | ¿Qué número es? | sessanta | 60 / 70 / 7 | *Sessanta*, con dos *s*, de *sei*.
+E | La macchina costa ___ euro. (2.000) | duemila / mille / duecento | De dos mil en adelante, *-mila*, y todo junto.
+Q | Escribí el número con letras. | 21 | ventuno | *Venti* pierde la *i* delante de *uno*.
+# 1
+Q | Escribilo como «primo, secondo…». | tre → ___ | terzo | «Tercero» es *terzo*.
+Q | Escribilo como «primo, secondo…». | undici → ___ | undicesimo | Sacás la *-i* y ponés *-esimo*.
+E | Abito al ___ piano. (quinto piso) | quinto / cinque / quinta | El piso va con el orden: *quinto piano*.
+H | È la ___ volta che vengo qui. (segunda) | seconda | Copia a *volta*: *seconda*.
+# 2
+T | Hoy es el 5 de mayo. (con el número en cifras) | Oggi è il 5 maggio. ~ È il 5 maggio. ~ Oggi è il 5 di maggio. | Sin «de»: *il 5 maggio*.
+X | Oggi è il {tre di aprile=tre aprile}. | Entre el número y el mes no va nada.
+E | Siamo ___ 2027. (estamos en) | nel / in / il | Con el año, *nel*: «en el 2027».
+E | Il compleanno di Anna è ___ primo marzo. | il / al / nel | La fecha lleva *il*, y el uno se dice *primo*.
+# 3
+E | ___ le tre. (son) | Sono / È / Ci sono | «Son las tres»: *sono le tre*.
+E | ___ l'una. (es) | È / Sono / Ha | La una es una sola: *è l'una*.
+H | Il treno parte ___ otto. (a las) | alle | «A las» es *alle*.
+P | ¿Qué hora es? | Sono le cinque meno un quarto. | 4:45 / 5:15 / 5:45 | «Las cinco menos cuarto».
+P | ¿Qué hora es? | Sono le due e mezza. | 2:30 / 1:30 / 2:15 | *Mezza* es «media»: las dos y media.
+T | ¿Qué hora es? | Che ore sono? ~ Che ora è? | Se puede en plural o en singular.
+T | La película empieza a las nueve. | Il film comincia alle nove. ~ Il film inizia alle nove. | «A las nueve»: *alle nove*.
+Q | Escribí la hora con letras. | 1:00 → È ___ | l'una | La una va en singular: *è l'una*.
+# 4
+P | ¿Este domingo o todos? | La domenica vado al mare. | todos los domingos / este domingo / el domingo pasado | Con el artículo, es costumbre.
+P | ¿Este sábado o todos? | Sabato vado al cinema. | este sábado / todos los sábados / el sábado pasado | Sin artículo, es este que viene.
+E | Il mio compleanno è ___ maggio. (en) | a / nel / di | Con los meses, *a*: *a maggio*.
+H | ___ inverno fa freddo. (en) | D' ~ In | «En invierno»: *d'inverno*, y también *in inverno*.
+T | Los lunes trabajo. | Il lunedì lavoro. ~ Lavoro il lunedì. ~ Di lunedì lavoro. ~ Ogni lunedì lavoro. ~ Tutti i lunedì lavoro. | El artículo solo, en singular, dice «todos los lunes».
+H | Il mio esame è ___ giugno. (en) | a ~ in | Con los meses va *a*, y también se dice *in*.
+T | Hoy es jueves. | Oggi è giovedì. ~ È giovedì. | Los días van con minúscula, y *giovedì* lleva tilde.

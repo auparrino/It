@@ -1,0 +1,23 @@
+# 1
+E | Ieri ___ andato al mare. (yo) | sono / ho / è | Ir va con *essere*: *sono andato*.
+E | Ieri ___ dormito fino a tardi. (yo) | ho / sono / è | Dormir va con *avere*: *ho dormito*.
+E | Marco ___ rimasto a casa. | è / ha / sta | Quedarse va con *essere*: *è rimasto*.
+X | {Ho=Sono} arrivato in ritardo. | Llegar va con *essere*: *sono arrivato*.
+T | Salí a las ocho. (una mujer) | Sono uscita alle otto. ~ Alle otto sono uscita. ~ Io sono uscita alle otto. | *Uscire* va con *essere*, y sos mujer: *uscita*.
+# 2
+H | Anna e Giulia sono ___ ieri. (partire) | partite | Son dos mujeres: *partite*.
+H | Mia nonna è ___ a Napoli. (nascere) | nata | *Nascere* hace *nato*, y copia a la abuela: *nata*.
+# 3
+E | Il film ___ finito alle dieci. | è / ha / sono | La película termina sola: *è finito*.
+E | ___ finito il lavoro alle sei. (yo) | Ho / Sono / È | Vos terminaste otra cosa: *ho finito*.
+# 4
+E | ___ dovuto andare dal medico. (yo) | Sono / Ho / È | *Andare* va con *essere*: *sono dovuto andare*.
+# 5
+H | Che cosa hai ___ ieri? (fare) | fatto | *Fare* hace *fatto*.
+H | Non ho ___ il messaggio. (leggere) | letto | *Leggere* hace *letto*.
+H | Ho ___ la finestra. (chiudere) | chiuso | *Chiudere* hace *chiuso*.
+# 6
+Q | Agregá «già» en su lugar. | Ho mangiato. → Ho ___. | già mangiato | *Già* va entre las dos piezas.
+# 7
+E | Le chiavi? Le ho ___ sul tavolo. | lasciate / lasciato / lasciati | Copia a *le*, las llaves: *lasciate*.
+T | La vi ayer. (a ella) | L'ho vista ieri. ~ Ieri l'ho vista. ~ Io l'ho vista ieri. | *L'ho*, y *vista* copia a ella.

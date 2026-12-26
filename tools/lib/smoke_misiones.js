@@ -39,7 +39,7 @@ const PLAYS = {
   default: 2
 };
 // Missions whose «done» needs days to pass: one play must move them, not finish them.
-const NEEDS_DAYS = { scene: 1 };
+const NEEDS_DAYS = { scene: 1, mas: 1 };        // «Más ejercicios»: ten of the eighty left, it moves
 
 (async () => {
   const port = +(process.env.PORT || 8745);

@@ -1,0 +1,44 @@
+# 0
+E | Stamattina ___ sono svegliato tardi. (yo) | mi / ci / ti | «**Me** desperté»: *mi sono svegliato*.
+E | Anna si ___ vestita in fretta. | è / ha / sono | Con la palabrita, siempre *essere*: *è*.
+E | I ragazzi si sono ___. (divertirse) | divertiti / divertito / divertite | Son varios chicos: *divertiti*.
+H | Marta, a che ora ti sei ___? (alzarsi) | alzata | Marta es mujer: *alzata*.
+H | Mi ___ dimenticato le chiavi. (essere o avere) | sono | Con *mi*, *essere*: *mi sono dimenticato*.
+X | {Mi ho=Mi sono} fatto la barba. (me afeité) | Con la palabrita no va *avere*: *mi sono fatto*.
+X | Ci siamo {annoiato=annoiati} alla festa. (noi, varones) | Somos varios: *annoiati*.
+T | Me levanté a las siete. (yo, una mujer) | Mi sono alzata alle sette. ~ Alle sette mi sono alzata. ~ Io mi sono alzata alle sette. | Con *essere*, y como sos mujer, *alzata*.
+T | ¿Te divertiste? (a un varón) | Ti sei divertito? ~ Tu ti sei divertito? | *Ti sei*, y *divertito*.
+# 1
+E | ___ svegliato i bambini alle otto. (yo) | Ho / Mi sono / Sono | Despertaste a otros: *ho svegliato*.
+E | ___ svegliato alle otto. (yo) | Mi sono / Ho / Sono | Te despertaste vos: *mi sono*.
+P | ¿Quién quedó limpio? | Ho lavato il cane. | el perro / yo / los dos | A otro, con *avere*: *ho lavato*.
+Q | Pasalo a vos mismo. | Ho lavato la macchina. → ___ lavato le mani. (yo) | Mi sono | «Me lavé las manos»: *mi sono lavato*.
+T | Lavé el auto. | Ho lavato la macchina. ~ Io ho lavato la macchina. ~ Ho lavato l'auto. | A otra cosa: *ho lavato*.
+# 2
+E | Ci ___ conosciuti a Milano. | siamo / abbiamo / sono | «Nos conocimos», uno al otro: con *essere*.
+H | Marco e Anna si sono ___ alla stazione. (salutare) | salutati | Uno al otro, y son dos: *salutati*.
+T | Nos conocimos en Roma. (nosotros) | Ci siamo conosciuti a Roma. ~ A Roma ci siamo conosciuti. ~ Ci siamo conosciute a Roma. | Uno al otro: *ci siamo conosciuti*.
+P | ¿Qué hicieron? | Si sono abbracciati. | se dieron un abrazo / abrazaron a otro / los abrazaron | *Si* acá es «uno al otro».
+# 3
+E | Mi ___ dovuto alzare presto. | sono / ho / è | Con *mi* adelante, *essere*.
+E | ___ dovuto alzarmi presto. | Ho / Sono / Mi sono | Con *mi* pegado atrás, *avere*.
+Q | Decilo con «mi» adelante. | Ho dovuto fermarmi. → ___ dovuto fermare. | Mi sono | Si *mi* se adelanta, cambia a *essere*.
+Q | Decilo con «mi» atrás. | Mi sono potuto riposare. → Ho potuto ___. | riposarmi | *Mi* se pega atrás y el verbo pierde la *-e*.
+X | {Mi ho dovuto=Mi sono dovuto} sbrigare. (apurarme) | *Mi* adelante pide *essere*.
+# 4
+E | Quando sono arrivato, il treno ___ già partito. | era / è / aveva | Se había ido antes de que llegaras: *era partito*.
+E | Non avevo fame perché ___ già mangiato. | avevo / ho / ero | Comer fue antes: *avevo mangiato*.
+H | Anna ___ già uscita quando ho telefonato. (essere) | era | «Ya había salido»: *era uscita*.
+Q | Escribilo como algo de antes. | Ho visto il film. → ___ già visto il film. (ya había visto) | Avevo | *Ho* pasa a *avevo*.
+T | Ya había comido. (yo) | Avevo già mangiato. ~ Io avevo già mangiato. ~ Già avevo mangiato. | *Avevo mangiato*, con *già* en el medio.
+P | ¿Qué pasó primero? | Quando siamo entrati, il film era cominciato. | empezó la película / entramos nosotros / las dos cosas a la vez | *Era cominciato* es lo de antes.
+# 5
+E | Qui ___ parla italiano. | si / ci / mi | «Se habla»: *si parla*.
+E | Si ___ biciclette usate. (vender) | vendono / vende / vendere | Son varias bicicletas: *si vendono*.
+H | In Italia ___ mangia bene. (se) | si | «Se come bien»: *si mangia bene*.
+T | ¿Cómo se dice «chau» en italiano? | Come si dice «chau» in italiano? ~ Come si dice chau in italiano? ~ Come si dice "chau" in italiano? | *Come si dice*: el «se» es *si*.
+D | Mi sono svegliata tardi. | *Mi sono svegliata*: habla una mujer.
+# 1
+E | Il taxi si è ___ davanti a casa. | fermato / fermata / fermati | Copia a *il taxi*: *fermato*.
+# 4
+H | Quando sono tornata, tutti ___ già andati a letto. (essere) | erano | Se habían ido antes: *erano andati*.

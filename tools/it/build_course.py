@@ -634,6 +634,26 @@ def load_authored() -> list:
     return out
 
 
+def load_practica(authored: list, lessons: dict) -> list:
+    """Los ejercicios escritos en renglones (tools/it/practica/wNN.txt)."""
+    sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
+    import practica
+    out = []
+    for spec in WEEKS:
+        w = spec["w"]
+        if w not in lessons:
+            continue
+        ya = [i for i in authored if i.get("w") == w and i.get("stem")]
+        for k, it in enumerate(practica.leer("it", w, lessons[w], ya), 1):
+            it["bl"] = "%d.%d" % (w, it.pop("bloque"))
+            it["pezzo"] = it.pop("part")
+            it.update(id="pi%02d-%03d" % (w, k), w=w, level=spec["level"].split("-")[0].split(" ")[0],
+                      topic="pratica", src="autore")
+            it.setdefault("accept", [it["answer"]])
+            out.append(it)
+    return out
+
+
 def place_by_syllabus(weeks: list, by_id: dict, challenges: list) -> None:
     """Nothing is asked before its theory.
 
@@ -659,7 +679,8 @@ def place_by_syllabus(weeks: list, by_id: dict, challenges: list) -> None:
     feats = {iid: sillabo.min_week(it)[1] for iid, it in by_id.items()}
     for iid, it in by_id.items():
         # vocabulary: what the learner writes must be known by then
-        feats[iid].update(lessico.item_vocab(it, seen_words))
+        if (it.get("w"), it.get("stem")) not in sillabo.PRATICA_FISSA or not iid.startswith("pi"):
+            feats[iid].update(lessico.item_vocab(it, seen_words))
     need = {iid: max(f.values()) if f else 1 for iid, f in feats.items()}
     for iid, it in by_id.items():
         # first week that can ask it: test_game.js checks every week against it
@@ -783,7 +804,8 @@ def clean_week_50(weeks: list, by_id: dict) -> None:
     w50["items"] = keep
 
 
-ITEMS_CAP = 90
+# 90 hasta la 5.5: los otros idiomas llegaron a 110 por semana
+ITEMS_CAP = 110
 
 
 def cap_week_items(weeks: list, by_id: dict, challenges: list) -> None:
@@ -1035,8 +1057,9 @@ def main() -> None:
             })
 
     authored = load_authored()
-    aviso_pragmatica(authored)
     lessons = load_lessons()
+    authored += load_practica(authored, lessons)
+    aviso_pragmatica(authored)
     for it in authored:
         it.setdefault("accept", [it["answer"]] + list(it.get("alt", [])))
 
@@ -1225,6 +1248,8 @@ def main() -> None:
                     break
             if fixed:
                 home = fixed[0]
+            if it.get("pezzo") is not None and it.get("w") == w["week"]:
+                home = it["pezzo"]
             compiled[home]["items"].append(iid)
         w["parts"] = compiled
         blocks_in_parts = sorted(b for p in parts for b in p["blocks"])

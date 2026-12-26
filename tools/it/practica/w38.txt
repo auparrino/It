@@ -1,0 +1,18 @@
+# 0
+Q | Contalo: «Disse che…». | «Sono stanco.» → Disse che ___ stanco. | era | *Sono* da un paso atrás: *era*.
+Q | Contalo: «Disse che…». | «Ho finito.» → Disse che ___ finito. | aveva | *Ho finito* pasa a *aveva finito*.
+E | Disse che ___ il giorno dopo. («verrò domani») | sarebbe venuto / verrebbe / verrà | «Vendría», contado: *sarebbe venuto*.
+# 1
+E | «Parto domani» → Disse che partiva ___. | il giorno dopo / il giorno prima / quel giorno | «Mañana», contado, es *il giorno dopo*.
+E | «L'ho visto ieri» → Disse che l'aveva visto ___. | il giorno prima / il giorno dopo / quel giorno | «Ayer», contado, es *il giorno prima*.
+# 2
+E | Mi chiese ___ venivo. («Vieni?») | se / che / dove | Era de sí o no: *se*.
+H | Mi chiese ___ abitavo. («Dove abiti?») | dove | La palabra de la pregunta queda: *dove*.
+# 3
+P | ¿Qué hizo al decirlo? | Ha ammesso di aver sbagliato. | reconoció que se equivocó / negó que se equivocó / prometió no equivocarse | *Ammettere* es admitir.
+E | Mi ha ___ di prendere il treno. (sugerido) | suggerito / ammesso / ribadito | «Sugerir» es *suggerire*.
+# 4
+P | ¿Por qué o cuándo? | Essendo tardi, siamo andati via. | por qué: como era tarde / cuándo: después de la tarde / cómo: tarde y rápido | *Essendo tardi* da la razón.
+# 7
+P | ¿Está seguro? | Il museo, a quanto pare, è chiuso. | no del todo: es lo que parece / sí: lo vio cerrado / sí: trabaja ahí | *A quanto pare* es «por lo que parece».
+H | Se non ___, ci siamo già visti. (sbagliare, io) | sbaglio | «Si no me equivoco»: *se non sbaglio*.

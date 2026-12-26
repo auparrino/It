@@ -1,0 +1,28 @@
+# 0
+P | ¿Qué te piden? | Mi passi il burro? | la manteca / el burro / la barra | *Il burro* es la manteca; el burro es *l'asino*.
+P | ¿Qué le pasa? | Sono molto imbarazzata. | tiene vergüenza / está embarazada / está confundida | Embarazada es *incinta*.
+E | ___ sull'autobus e trova un posto. (sube) | Sale / Esce / Scende | Subir es *salire*; salir, *uscire*.
+E | L'insalata vuole più ___. (vinagre) | aceto / olio / burro | *Aceto* es vinagre; el aceite es *olio*.
+T | Mi prima está embarazada. | Mia cugina è incinta. ~ Mia cugina aspetta un bambino. | Prima es *cugina*, y embarazada, *incinta*.
+# 1
+E | ___ un momento, per favore. (espere, usted) | Attenda / Assista / Pretenda | *Attendere* es esperar.
+P | ¿Qué hizo? | Ho assistito all'incidente. | lo vio / ayudó a los heridos / lo causó | *Assistere a* es presenciar.
+P | ¿Qué le pasó? | L'hanno licenziato ieri. | lo echaron del trabajo / se recibió / le dieron el registro | *Licenziare* es despedir.
+# 2
+E | ___ Marco? (lo conocés) | Conosci / Sai / Puoi | A una persona se la *conosce*.
+E | È un ___ cuoco. (hábil) | bravo / buono / bello | *Bravo* es el que hace bien algo; *buono*, el rico o el de buen corazón.
+E | Vado a ___ i bambini a scuola. (ir a buscar) | prendere / portare / venire | Ir a buscar es *andare a prendere*.
+# 3
+P | ¿Dónde lo leés? | La situazione è notevolmente peggiorata. | en un informe / en un mensaje a un amigo / en una pared | *Notevolmente* es de texto formal.
+P | ¿Con quién hablás así? | Che casino in ufficio! | con un amigo / con un juez / con un cliente nuevo | *Casino* es «quilombo»: solo de confianza.
+Q | Decilo como en un informe. | molto peggiorata → ___ peggiorata | notevolmente ~ considerevolmente | *Notevolmente* es el «mucho» de los informes.
+# 4
+P | ¿Está llena? | una tazza da tè | no se sabe / sí: está llena de té / no: está rota | *Da* dice para qué sirve: es una taza para té.
+E | La ragazza ___ occhi verdi è mia sorella. (de) | dagli / degli / agli | Un rasgo de alguien va con *da*.
+E | una giacca ___ lana (de) | di / da / a | De qué está hecha: *di*.
+E | una camicia ___ righe (a rayas) | a / di / da | Cómo es el dibujo: *a righe*.
+# 7
+E | Ho avuto molte ___ con il visto. | difficoltà / difficili / facilità | La dificultad es *difficoltà*, no sale calcando.
+Q | Escribí el nombre de la acción. | assumere (contratar) → l'___ | assunzione | *Assunzione* es también «contratación».
+# 5
+Q | Pasá al femenino. | lo scrittore → la ___ | scrittrice | *-tore* pasa a *-trice*.

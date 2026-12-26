@@ -447,7 +447,23 @@ MIN_WEEK.update({
 })
 
 
+# La práctica escrita en renglones (tools/it/practica/) que el detector corre
+# de semana sin razón, mirada a mano: la lección de esa semana ya enseña lo que
+# pide (los saludos de la 1, los números hasta el 20 de la 2, «migliore» de la
+# 23) o la respuesta está en castellano.  (semana, frase tal como está)
+PRATICA_FISSA = {
+    (1, "che"), (1, "Ho sete."), (1, "la penna"), (1, "Sono vent'anni. (tengo veinte años)"),
+    (1, "(¿cómo se llama usted?)"), (1, "¿Cómo te llamás?"), (1, "Buongiorno, come si chiama?"),
+    (2, "dos libros"), (2, "tres casas"), (2, "i laghi"), (2, "I dita della mano sono cinque."),
+    (2, "C'è due penne sul tavolo."), (2, "17"), (2, "13"),
+    (4, "Las ventanas son grandes."), (4, "un vecchio amico"), (4, "una borsa cara"),
+    (23, "Es el mejor café de Roma."),
+}
+
+
 def min_week(item):
+    if str(item.get("id", "")).startswith("pi") and (item.get("w"), item.get("stem")) in PRATICA_FISSA:
+        return 1, {}
     feats = item_features(item)
     if item.get("id") in MIN_WEEK:
         wk, why = MIN_WEEK[item["id"]]

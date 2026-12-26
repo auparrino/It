@@ -1,0 +1,37 @@
+# 0
+Q | Pasá al plural. | la casa nuova → le case ___ | nuove | Copia a *case*: *nuove*.
+Q | Pasá al femenino. | un ragazzo alto → una ragazza ___ | alta | Los de *-o* cambian: *alta*.
+Q | Pasá al plural. | il treno veloce → i treni ___ | veloci | Los de *-e* hacen *-i*, sin importar el género.
+E | Le scarpe sono ___. (verdes) | verdi / verde | *Verde* es de los de *-e*: en plural, *verdi*.
+E | Marco e Anna sono ___. (italianos) | italiani / italiane / italiano | Un varón y una mujer: va el masculino plural.
+X | Le case sono {grande=grandi}. | Son varias: *grandi*, también en femenino.
+Q | Pasá al femenino. | un amico intelligente → un'amica ___ | intelligente | Los de *-e* no cambian en femenino.
+T | Las ventanas son grandes. | Le finestre sono grandi. | *Grande* hace *grandi*, para *i* y para *le*.
+# 1
+P | ¿Qué amigo es? | un vecchio amico | uno de hace muchos años / uno que tiene muchos años / uno que ya no es amigo | Adelante, *vecchio* habla de la amistad, no de la edad.
+P | ¿Qué quiere decir? | una borsa cara | una cartera que sale mucho / una cartera muy querida / una cartera vieja | Detrás, *cara* habla del precio.
+# 2
+E | ___ studente è bravo. (ese) | Quello / Quel / Quell' | *Lo studente* lleva *lo*: entonces, *quello*.
+E | ___ libro è mio. (ese) | Quel / Quello / Quell' | *Il libro* lleva *il*: entonces, *quel*.
+E | ___ amici sono di Roma. (esos) | Quegli / Quei / Quelli | *Gli amici* lleva *gli*: entonces, *quegli*.
+E | Che ___ occhi! (lindos) | begli / bei / belli | *Gli occhi* lleva *gli*: entonces, *begli*.
+Q | Pasá al plural. | quel ragazzo → ___ ragazzi | quei | *Il* pasa a *i*, y *quel* pasa a *quei*.
+X | {Quello=Quel} cane è vecchio. | *Il cane* lleva *il*: entonces, *quel*.
+# 3
+E | ___ scarpe sono nuove. (estas) | Queste / Questi / Quelle | *Le scarpe* son femeninas: *queste*.
+H | ___ libri sono vecchi. (estos) | Questi | *I libri*: *questi*.
+T | Esta casa es linda. (linda: bella) | Questa casa è bella. ~ È bella questa casa. | *Questa* copia a *casa*, y después de *è*, *bella* va entera.
+# 4
+E | Marco è un ___ amico. (buen) | buon / buono / buona | Como *un amico*: *un buon amico*, sin apóstrofo.
+E | È una ___ idea. (buena) | buona / buon / buono | *Idea* es femenina: *buona*.
+# 5
+Q | Pasá al plural. | la strada lunga → le strade ___ | lunghe | Con *h*, para que la *g* siga fuerte.
+Q | Pasá al plural. | il ragazzo stanco → i ragazzi ___ | stanchi | Con *h*, para que la *c* siga sonando «k».
+# 6
+E | Le case sono ___ grandi. (muy) | molto / molte / molti | «Muy» no cambia nunca: *molto*.
+E | Ho ___ amiche a Roma. (muchas) | molte / molto / molti | «Muchas» copia a *amiche*: *molte*.
+X | Anna è {molta=molto} stanca. | «Muy cansada»: *molto* no cambia.
+T | Tengo mucha hambre. | Ho molta fame. ~ Ho tanta fame. | *Fame* es femenina: *molta*.
+# 7
+T | Soy alemana. | Sono tedesca. ~ Io sono tedesca. | Sin artículo y con minúscula: *tedesca*.
+X | Luca è {un dentista=dentista}. | La profesión va sin artículo, como en castellano.

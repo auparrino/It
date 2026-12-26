@@ -1,0 +1,7 @@
+# 0
+E | Penso che Anna ___ ieri. | sia partita / parta / partisse | Pensás hoy algo que ya pasó: *sia partita*.
+E | Pensavo che tu ___ a casa. (en ese momento) | fossi / sia / sarai | «Pensaba» manda al pasado: *fossi*.
+E | Speravo che voi ___ domani. (vinieran) | veniste / veniate / venite | «Esperaba» manda al pasado: *veniste*.
+Q | Pasalo al pasado. | Credo che abbia ragione. → Credevo che ___ ragione. | avesse | *Credevo* pide *avesse*.
+Q | Pasalo al pasado. | Spero che stia bene. → Speravo che ___ bene. | stesse | *Speravo* pide *stesse*.
+T | Pensaba que estabas en Roma. (vos) | Pensavo che tu fossi a Roma. ~ Pensavo che fossi a Roma. ~ Credevo che tu fossi a Roma. ~ Credevo che fossi a Roma. ~ Pensavo che eri a Roma. | *Pensavo che* más *fossi*. Al hablar se oye también *eri*.
