@@ -1095,7 +1095,7 @@
       hunt: { label: "Toque nos falsos amigos (palavras que em espanhol significam outra coisa)", targets: ["esquisito", "esquisita", "escritório", "apelido", "polvo"], neutral: ["brincadeira"] } },
 
     { id: "w-46", week: 46, n: 46, level: "C1", emoji: "🎩", title: "O poeta é um fingidor",
-      grammar: "variação: Brasil, Portugal e África",
+      grammar: "o pretérito perfeito para contar; para ler: o português de Portugal e da África",
       text:
         "O seu Manuel emprestou à Sofía um livro de Fernando Pessoa numa edição de Lisboa. Pessoa " +
         "(1888-1935) inventou dezenas de heterónimos, assim, com acento agudo, na grafia de Portugal: " +
@@ -1117,8 +1117,8 @@
         ["O que chamou a atenção da Sofía no prefácio?", ["o português de Angola", "o português de Portugal", "as palavras inventadas", "a falta de pronomes"], "o português de Portugal"],
         ["Por que Mia Couto é famoso?", ["por inventar heterônimos", "por inventar palavras", "por escrever em Lisboa", "por traduzir Pessoa"], "por inventar palavras"]
       ],
-      vf: [["Em Portugal se diz \"autocarro\" para ônibus.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso", "Álvaro de Campos, o engenheiro moderno e angustiado"], ["O seu Manuel conheceu Mia Couto.", "não se diz"], ["Pessoa inventou só três poetas.", "falso", "inventou dezenas de heterónimos"], ["O livro de Pessoa era da Bia.", "falso", "O seu Manuel emprestou à Sofía um livro de Fernando Pessoa"]],
-      hunt: { label: "Toque nas formas típicas de Portugal", targets: ["heterónimos", "autocarro", "disse-lhe", "conheci-o", "ler"], neutral: ["estou", "a", "fala-se"] } },
+      vf: [["No boteco, a Sofía leu uma parte de um poema de Pessoa.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso", "Álvaro de Campos, o engenheiro moderno e angustiado"], ["O seu Manuel conheceu Mia Couto.", "não se diz"], ["Pessoa inventou só três poetas.", "falso", "inventou dezenas de heterónimos"], ["O livro de Pessoa era da Bia.", "falso", "O seu Manuel emprestou à Sofía um livro de Fernando Pessoa"]],
+      hunt: { label: "Toque nos verbos no pretérito perfeito (o que aconteceu e terminou)", targets: ["emprestou", "inventou", "estranhou", "explicou", "leu"], neutral: ["disse-lhe", "conheci-o"] } },
 
     { id: "w-47", week: 47, n: 47, level: "C1", emoji: "⚖️", title: "O jeitinho: virtude ou vício?",
       grammar: "argumentação e modalização",

@@ -10,6 +10,9 @@
 var pack = require("./pack.js"), solo = pack.ALL.indexOf(process.argv[2]) >= 0 ? process.argv[2] : "", n = 0, mal = 0;
 function ok(c, m) { n++; if (!c) { mal++; if (mal <= 40) console.log("  ✗ " + m); } }
 function plano(s) { return String(s || "").replace(/\s+/g, " ").replace(/[’']/g, "'").toLowerCase(); }
+// «Der 8. Mai»: the full stop of the day is not the end of a sentence
+var MES = /^(januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)(?!\p{L})/u;
+function entera(t, c) { var q = plano(c), i = t.indexOf(q); return !(MES.test(q) && /\d\.\s*$/.test(t.slice(0, i))); }
 (solo ? [solo] : pack.ALL).forEach(function (l) {
   var x = pack(l), course = pack.data(l, "course.json");
   x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
@@ -19,6 +22,7 @@ function plano(s) { return String(s || "").replace(/\s+/g, " ").replace(/[’']/
         var c = ((x.CITAS_VF || {})[e.id] || {})[i];
         ok(c, l + " " + e.id + ": «" + a[0] + "» es verdadero y no dice dónde lo dice el texto (CITAS_VF)");
         if (c) ok(t.indexOf(plano(c)) >= 0, l + " " + e.id + ": «" + c + "» no está así en el texto");
+        if (c) ok(entera(t, c), l + " " + e.id + ": «" + c + "» empieza cortada, después del número de la fecha");
       }
       if (!/^(fals[oa]|falsch|λάθος)$/i.test(a[1])) return;
       ok(a[2], l + " " + e.id + ": «" + a[0] + "» es falso y no dice qué dice el texto");
@@ -30,7 +34,7 @@ function plano(s) { return String(s || "").replace(/\s+/g, " ").replace(/[’']/
   x.Letture.EPISODI.concat((x.Reale || {}).DATA || [], (x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
     var q = e.questions || [], c = citas[e.id], t = plano(e.text); if (!q.length) return;
     ok(c && c.length === q.length, l + " " + e.id + ": " + q.length + " preguntas y " + (c || []).length + " citas (docs/lang/" + l + "/citas_data.js)");
-    (c || []).forEach(function (f, i) { preg++; if (!f) vacias++; else ok(t.indexOf(plano(f)) >= 0, l + " " + e.id + ", pregunta " + i + ": «" + f + "» no está así en el texto"); });
+    (c || []).forEach(function (f, i) { preg++; if (!f) vacias++; else { ok(t.indexOf(plano(f)) >= 0, l + " " + e.id + ", pregunta " + i + ": «" + f + "» no está así en el texto"); ok(entera(t, f), l + " " + e.id + ", pregunta " + i + ": «" + f + "» empieza cortada, después del número de la fecha"); } });
   });
   ok(vacias <= preg / 15, l + ": " + vacias + " preguntas de " + preg + " sin cita");
   // the gaps of a text: each one with its why, whatever was written

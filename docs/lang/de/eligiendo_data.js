@@ -436,11 +436,11 @@
     "w-51": [
       ["Kann man wegen *eines* Salats", "einem", "Por escrito *wegen* va con genitivo; lo confirma la *-s* de *Salats*."],
       ["Plakate kleben, auf *denen* stand", "den", "Relativo en dativo plural: *denen*. *den* es el artículo."],
-      ["Es ging um *Kartoffeln*, gemeint", "Tomaten", "*Erdäpfel* es «papas» en Austria. Los tomates son *Paradeiser*."],
+      ["EU genauso viel *wie* die", "als", "Valen lo mismo: con *genauso* va *wie*. *als* necesita un comparativo, como *mehr*."],
       ["*Als ob* die Identität", "Als", "*wohnte* está al final: *als ob*. Con *als* solo, el verbo iría pegado."],
       ["möglichst nichts mehr mit *den* Deutschen", "die", "*mit* pide siempre dativo; en plural, *die → den*."],
       ["man nehme *den* Kindern", "die", "Les sacan algo a los chicos: la persona va en dativo plural, *den Kindern*."],
-      ["Das «*Grüezi*» öffnet", "Servus", "Habla de la Suiza alemana, y ahí se saluda *Grüezi*. *Servus* es de Austria y Baviera."]
+      ["Für ein Kind, *das* zu Hause", "dass", "Retoma *ein Kind*, «un chico **que** habla»: relativo neutro, con una sola s."]
     ],
     "w-52": [
       ["höfliche Dankrede erwarten *können*", "gekonnt", "*hätte* + dos infinitivos: con otro verbo al lado, el modal no va en participio."],
