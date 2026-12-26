@@ -2,25 +2,25 @@
 E | Στον ___ παρουσιάζω το θέμα. (introducción) | πρόλογο / επίλογο / σύνδεσμο | *Ο πρόλογος* abre la redacción.
 E | Ο ___ κλείνει την έκθεση. (cierre) | επίλογος / πρόλογος / τίτλος | *Ο επίλογος* cierra.
 P | ¿Qué no va en el *επίλογος*? | (el cierre de una redacción) | un argumento nuevo / un resumen de lo dicho / la conclusión | El cierre no agrega nada nuevo.
-P | ¿Dónde va cada argumento? | (en una έκθεση) | στο κύριο μέρος, σε δική του παράγραφο / στον πρόλογο, όλα μαζί / στον επίλογο, για έκπληξη | El desarrollo: un párrafo por argumento.
+P | ¿Dónde va cada argumento? | (en una έκθεση) | στο κύριο μέρος / στον πρόλογο / στον επίλογο | El desarrollo: un párrafo por argumento.
 H | Κάθε επιχείρημα έχει τη δική του ___. (párrafo) | παράγραφο | *Η παράγραφος* es femenina en *-ος*.
 Q | Ordenalas: ¿cuál va primero? Escribila. | επίλογος · κύριο μέρος · πρόλογος | πρόλογος ~ ο πρόλογος | *Πρόλογος*, *κύριο μέρος*, *επίλογος*.
-T | En la introducción presento el tema. | Στον πρόλογο παρουσιάζω το θέμα. ~ Παρουσιάζω το θέμα στον πρόλογο. ~ Στον πρόλογο παρουσιάζουμε το θέμα. | *Στον πρόλογο*, y *παρουσιάζω*.
+T | En la introducción presento el tema. | Στον πρόλογο παρουσιάζω το θέμα. ~ Παρουσιάζω το θέμα στον πρόλογο. ~ Στον πρόλογο παρουσιάζουμε το θέμα. ~ Στην εισαγωγή παρουσιάζω το θέμα. ~ Παρουσιάζω το θέμα στην εισαγωγή. | *Στον πρόλογο*, y *παρουσιάζω*.
 # 1
 E | ___, πρέπει να ορίσουμε το θέμα. (en primer lugar) | Καταρχάς / Εν κατακλείδι / Εν ολίγοις | Para abrir: *καταρχάς*.
 E | ___, η λύση είναι στα χέρια μας. (para concluir) | Εν κατακλείδι / Καταρχάς / Ενδεικτικά | Para cerrar: *εν κατακλείδι*.
 E | ___, δεν συμφωνώ με την πρόταση. (en pocas palabras) | Εν ολίγοις / Καταρχάς / Επιπλέον | Para achicar: *εν ολίγοις*.
 P | ¿En qué parte del texto está? | Συμπερασματικά, το μέτρο δεν βοήθησε. | al final / al principio / en el segundo párrafo | «En conclusión»: *συμπερασματικά*.
 H | Η πόλη έχει πολλά προβλήματα. ___, δεν έχει νερό. (por ejemplo, dos palabras) | Για παράδειγμα | *Για παράδειγμα*, o más culto, *ενδεικτικά*.
-Q | Decilo más formal. | Στην αρχή, θα ορίσω το θέμα. → ___, θα ορίσω το θέμα. | Καταρχάς ~ Πρώτα απ' όλα | *Καταρχάς* abre un texto formal.
-X | {Εν κατακλείδι=Καταρχάς}, θα παρουσιάσω το θέμα και μετά τα επιχειρήματα. | Todavía empieza: *καταρχάς*.
+Q | Decilo más formal. | Στην αρχή, θα ορίσω το θέμα. → ___, θα ορίσω το θέμα. | Καταρχάς ~ Κατ' αρχάς ~ Πρώτα απ' όλα ~ Πρώτον | *Καταρχάς* abre un texto formal.
+E | ___, θα παρουσιάσω το θέμα και μετά τα επιχειρήματα. | Καταρχάς / Εν κατακλείδι / Συμπερασματικά | Todavía empieza: *καταρχάς*.
 T | En primer lugar, no es fácil. | Καταρχάς, δεν είναι εύκολο. ~ Καταρχάς δεν είναι εύκολο. ~ Πρώτον, δεν είναι εύκολο. ~ Πρώτα απ' όλα, δεν είναι εύκολο. ~ Κατ' αρχάς, δεν είναι εύκολο. | *Καταρχάς* abre.
 # 2
 E | ___ Διευθυντά, (carta a un diario) | Κύριε / Κύριος / Αγαπητή | Le hablás a él: *κύριε διευθυντά*.
 E | Με ___ το άρθρο σας, θα ήθελα να… (a raíz de) | αφορμή / εκτίμηση / συνοχή | «A raíz de»: *με αφορμή*.
-P | ¿Qué es? | Αξίζει να το διαβάσετε: η πλοκή είναι έξυπνη. | el final de una reseña / una carta de reclamo / un titular | Una reseña termina recomendándolo o no.
+P | ¿Qué es? | Αξίζει να το διαβάσετε: η πλοκή είναι έξυπνη. | una reseña / una carta de reclamo / un titular | Una reseña termina recomendándolo o no.
 H | Με ___, Μαρτίν Γκαρσία, Αθήνα (atentamente) | εκτίμηση | Así se cierra la carta al diario.
-T | Vale la pena leerlo. (el libro; vos) | Αξίζει να το διαβάσεις. ~ Αξίζει να διαβάσεις το βιβλίο. ~ Αξίζει να το διαβάσετε. ~ Αξίζει να διαβαστεί. | *Αξίζει να* + *το διαβάσεις*.
+T | Vale la pena leerlo. (el libro; vos) | Αξίζει να το διαβάσεις. ~ Αξίζει να διαβάσεις το βιβλίο. ~ Αξίζει να το διαβάσετε. ~ Αξίζει να διαβαστεί. ~ Αξίζει τον κόπο να το διαβάσεις. | *Αξίζει να* + *το διαβάσεις*.
 # 3
 E | Πρέπει να ___ την άποψή σου με στοιχεία. (fundamentar; datos) | τεκμηριώσεις / παραθέσεις / διορθώσεις | Dar pruebas: *τεκμηριώνω*.
 E | ___ τα λόγια ενός συγγραφέα με εισαγωγικά. (cito) | Παραθέτω / Αναπτύσσω / Συμμετέχω | Citar es *παραθέτω*.
@@ -36,19 +36,19 @@ P | ¿De qué se queja? | Η διαφθορά είναι μεγάλο πρόβλ
 H | Στην αρχαία Αθήνα η δημοκρατία ήταν ___. (directa) | άμεση | *Η δημοκρατία* es femenina: *άμεση*.
 # 5
 P | ¿Qué signo es? | ; | el de pregunta / el punto y coma / el de exclamación | En griego, *;* cierra la pregunta.
-P | ¿Qué signo es? | · | nuestro punto y coma / un punto común / un acento | *Η άνω τελεία*, el punto alto.
-P | ¿Cómo se escribe bien? | (¿Quién habla?) | Ποιος μιλάει; / ¿Ποιος μιλάει; / Ποιος μιλάει? | La pregunta lleva *;* y solo al final.
-Q | Ponele el signo que falta. | Τι ώρα είναι | Τι ώρα είναι; | La pregunta lleva *;* al final.
+P | ¿Qué signo es? | · | nuestro «;» / el punto común / el acento | *Η άνω τελεία*, el punto alto.
+Q | Escribila como en griego, con sus signos. | ¿Ποιος μιλάει? → ___ | Ποιος μιλάει; | La pregunta lleva *;* y solo al final.
+P | ¿Qué signo va al final? | Τι ώρα είναι | nuestro punto y coma / nuestro signo de pregunta / un punto solo | La pregunta griega termina en *;*, y no lleva nada al principio.
 E | Τα λόγια κάποιου άλλου πάνε μέσα σε ___. (comillas) | εισαγωγικά / κόμμα / παρένθεση | Las comillas: *τα εισαγωγικά*, «…».
 # 6
 E | Ο δάσκαλος ___ τα λάθη. | διορθώνει / διορθώνεις / διόρθωση | Un verbo con «él» termina en *-ει*. La cosa, *διόρθωση*, en *-η*.
 E | Η ___ των λαθών είναι δύσκολη. | διόρθωση / διορθώσει / διορθώνει | Una cosa con *η* termina en *-η*.
-H | Η ___ σου είναι πολύ καλή. (la redacción, con sus letras) | έκθεσή ~ έκθεση | *-ση* con *η*, y el segundo acento por *σου*.
+H | Η ___ σου είναι πολύ καλή. (la redacción, con sus letras) | έκθεσή | *-ση* con *η*, y el segundo acento por *σου*.
 H | Ο Νίκος θα ___ την έκθεση αύριο. (γράφω, una vez) | γράψει | Un verbo con «él»: *-ει*.
 Q | Escribí el nombre de la acción. | διορθώνω → η ___ | διόρθωση | Con *η* al final, porque es *η διόρθωση*.
 X | Η Άννα {γράφη=γράφει} μια επιστολή. | Un verbo con «ella» termina en *-ει*.
 X | Η {έκθεσι=έκθεση} είναι έτοιμη. | Una cosa con *η* termina en *-η*.
-P | ¿Con qué se escribe la «o» del final? | «διορθών_» (yo corrijo) | ω: es un verbo con «yo» / ο: es una cosa / ου: es de alguien | «Yo» termina siempre en *-ω*.
+P | ¿Con qué se escribe la «o» del final? | «διορθών_» (yo corrijo) | ω: la de «yo» / ο: la de una cosa / ου: la de alguien | «Yo» termina siempre en *-ω*.
 # 7
 H | Το ___ της εβδομάδας είναι έτοιμο. (programa) | πρόγραμμα | *Πρόγραμμα* lleva dos *μ*.
 H | Το ___ αρχίζει τον Σεπτέμβριο. (la escuela) | σχολείο | Los lugares terminan en *-είο*, con *ει*.

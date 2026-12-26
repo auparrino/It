@@ -33,8 +33,6 @@ el31-092 | no: se lo imagina | acá la frase es de las que pueden pasar
 el31-093 | sí, puede pasar | acá la frase es de lo que ya no fue
 el32-084 | sí, puede pasar | acá la frase es de lo que ya no fue
 el38-059 | al que cumple años | acá la frase es la de los novios
-el38-060 | a los novios | acá la frase es la del cumpleaños
-el38-061 | al que cumple años | acá la frase es la de los padres
 el39-105 | sí, puede pasar | acá la frase es de lo que ya no fue
 el41-060 | saca la conclusión | *επιπλέον* suma; el que concluye es *συνεπώς*
 el42-037 | un dato confirmado | acá la noticia es un rumor
@@ -47,3 +45,8 @@ el47-097 | Μπορεί να έφυγε. | se pregunta cuál es la más segura; 
 el16-031 | Δεν της το είπα. | acá se lo dijo a él
 el16-031 | Εγώ δεν της το είπα. | acá se lo dijo a él
 el16-058 | Της γράφω ένα μήνυμα. | acá le escribe a él
+el47-006 | No, ni loco. | acá aceptan sin ganas: *έστω* no es un no
+el26-057 | Δεν του το είπα. | acá se lo dijo a ella
+el26-057 | Εγώ δεν του το είπα. | acá se lo dijo a ella
+el26-057 | Αυτό δεν του το είπα. | acá se lo dijo a ella
+el26-057 | Δεν του το 'πα. | acá se lo dijo a ella

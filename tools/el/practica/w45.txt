@@ -13,17 +13,17 @@ H | Η Άννα έβαλε τα δυνατά ___. (lo mejor de ella) | της | 
 H | Αύριο θα ___ τα δυνατά μου. (βάζω, una vez) | βάλω | *Βάζω* con *θα*, una vez: *βάλω*.
 Q | Pasá a «vos». | Έβαλα τα δυνατά μου. → ___ τα δυνατά ___. | Έβαλες || σου | Cambian el verbo y *μου*, que pasa a *σου*.
 X | Βάλαμε τα δυνατά {μου=μας}. | El verbo es de «nosotros»: *μας*.
-T | Di lo mejor de mí. | Έβαλα τα δυνατά μου. ~ Εγώ έβαλα τα δυνατά μου. ~ Έδωσα τον καλύτερό μου εαυτό. | «Puse mis fuertes»: *έβαλα τα δυνατά μου*.
+T | Di lo mejor de mí. (con «δυνατά») | Έβαλα τα δυνατά μου. ~ Εγώ έβαλα τα δυνατά μου. ~ Έβαλα όλα τα δυνατά μου. | «Puse mis fuertes»: *έβαλα τα δυνατά μου*.
 T | Lo arruiné todo. (con «θάλασσα») | Τα έκανα θάλασσα. ~ Εγώ τα έκανα θάλασσα. | «Las hice mar»: *τα έκανα θάλασσα*.
 # 2
 E | Με δύο παιδιά και μία δουλειά, δεν ___ βγάζω πέρα. | τα / το / τους | Ese *τα* es fijo, como el «las» de «me las arreglo».
-E | Θα ___ καταφέρεις, είμαι σίγουρος! | τα / το / την | «Lo vas a lograr»: *τα* es fijo.
+E | ___ πάω καλά με τους γείτονες. (me llevo bien) | Τα / Το / Την | «Me llevo bien»: *τα πάω καλά*, y ese *τα* es fijo.
 H | Πώς ___ πας στη δουλειά; – Πολύ καλά. | τα | «¿Cómo te va?»: *πώς τα πας;*
 H | Δεν τα ___ πέρα με αυτόν τον μισθό. (βγάζω, nosotros) | βγάζουμε | «No nos las arreglamos»: el verbo cambia.
 P | ¿Le va bien? | Τα βγάζει πέρα μόνη της. | sí: se las arregla sola / no: necesita ayuda / no se sabe: se mudó | *Τα βγάζω πέρα* es arreglárselas.
 X | {Τη=Τα} βγάζω πέρα μόνος μου. (me las arreglo) | La frase hecha va con *τα*.
 T | Me las arreglo. | Τα βγάζω πέρα. ~ Εγώ τα βγάζω πέρα. ~ Τα καταφέρνω. | *Τα* es fijo, como el «las».
-T | ¡Lo logramos! | Τα καταφέραμε! ~ Τα καταφέραμε. | *Τα καταφέρνω* pasa a *τα καταφέραμε*.
+T | ¡Lo logramos! | Τα καταφέραμε! ~ Τα καταφέραμε. ~ Το καταφέραμε! | *Τα καταφέρνω* pasa a *τα καταφέραμε*.
 # 3
 E | Μου ___ δίνει όταν αργείς. (me saca) | τη / το / τα | «Me saca»: el *τη* es fijo.
 E | ___ πάτησα με αυτό το κινητό. (caí como un gil) | Την / Το / Τα | «La embarré»: el *την* es fijo.
@@ -45,7 +45,7 @@ P | ¿A quién se lo dirías? | Φίλε, τα έκανα θάλασσα! | a un
 Q | Decilo formal. | Τα έκανα θάλασσα. → Έκανα πολλά ___. (errores) | λάθη | Formal: «cometí muchos errores».
 E | Σε ένα επίσημο γράμμα: «Με ___ ο θόρυβος.» (formal; molesta) | ενοχλεί / τη δίνει / βγάζει πέρα | Formal: *με ενοχλεί*.
 # 6
-P | ¿Cuándo se dice? | Κάλλιο αργά παρά ποτέ. | cuando algo llega tarde, pero llega / cuando algo no llega nunca / cuando algo llega temprano | «Mejor tarde que nunca».
+P | ¿Cuándo se dice? | Κάλλιο αργά παρά ποτέ. | cuando algo llega, aunque tarde / cuando algo no llega nunca más / cuando algo llega demasiado temprano | «Mejor tarde que nunca».
 P | ¿Qué refrán nuestro es? | Ένα χελιδόνι δεν φέρνει την άνοιξη. | Una golondrina no hace verano. / Más vale pájaro en mano. / Al que madruga, Dios lo ayuda. | *Χελιδόνι* es golondrina, y *άνοιξη*, primavera.
 P | ¿Qué aconseja? | Όποιος βιάζεται σκοντάφτει. | no apurarse / salir temprano / no viajar solo | «El que se apura tropieza».
 E | Κάλλιο αργά παρά ___. (nunca) | ποτέ / πάντα / αύριο | «Mejor tarde que nunca»: *ποτέ*.

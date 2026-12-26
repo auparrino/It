@@ -11,7 +11,7 @@ Q | Separalo como se escribe hoy. | νάχεις → ___ | να έχεις | Se 
 Q | Separalo como se escribe hoy. | απ' τους → ___ | από τους | Se comió la *ό*: *από τους*.
 Q | Separalo como se escribe hoy. | θάβγαινες → ___ | θα έβγαινες | Se comió la *έ-*: *θα έβγαινες*.
 P | ¿Qué quiere decir? | να εύχεσαι νάναι μακρύς ο δρόμος | deseá que el camino sea largo / caminá mucho cada día / el camino es demasiado largo | *Νάναι* es *να είναι*, «que sea».
-P | ¿Qué quiere decir? | Πάντα στον νου σου νάχεις την Ιθάκη. | tené siempre a Ítaca en la mente / nunca vuelvas a Ítaca / Ítaca queda siempre lejos | *Νάχεις* es *να έχεις*, «que tengas».
+P | ¿Qué quiere decir? | Πάντα στον νου σου νάχεις την Ιθάκη. | pensá siempre en Ítaca / nunca vuelvas a Ítaca / Ítaca queda siempre lejos | *Νάχεις* es *να έχεις*, «que tengas».
 P | ¿Qué quiere decir? | Η Ιθάκη σ' έδωσε τ' ωραίο ταξίδι. | Ítaca te dio el lindo viaje / Ítaca es un lindo viaje / vos le diste a Ítaca un viaje | *Σ' έδωσε*, te dio; *τ' ωραίο*, el lindo.
 # 2
 Q | Escribilo en la forma más corta. | λέγανε → ___ | έλεγαν | Las dos dicen «decían».
@@ -39,14 +39,14 @@ T | El libro cuenta la historia de una familia. (contar: αφηγούμαι) | �
 T | El protagonista es un pescador. | Ο πρωταγωνιστής είναι ένας ψαράς. ~ Ο πρωταγωνιστής είναι ψαράς. | *Ο πρωταγωνιστής*, el protagonista; *ο ψαράς*, el pescador.
 T | Me gustó mucho el final. | Μου άρεσε πολύ το τέλος. ~ Το τέλος μου άρεσε πολύ. ~ Εμένα μου άρεσε πολύ το τέλος. | «Me gustó»: *μου άρεσε*.
 # 5
-P | ¿Qué es *η ξενιτιά*? | Ζει στην ξενιτιά είκοσι χρόνια. | vivir lejos de la propia tierra / una casa en el campo / la vida de soltero | Es un tema que vuelve siempre en las canciones.
+P | ¿Qué es *η ξενιτιά*? | Ζει στην ξενιτιά είκοσι χρόνια. | vivir lejos de casa / una casa en el campo / la vida de soltero | Es un tema que vuelve siempre en las canciones.
 P | ¿Qué siente? | Νιώθει νοσταλγία για το χωριό του. | lo extraña / le da miedo / lo aburre | *Η νοσταλγία*, la nostalgia: volver y dolor.
 E | Ο ___ έγραψε την «Ιθάκη». | Καβάφης / Σολωμός / Βιζυηνός | Kavafis, de Alejandría.
 E | Ο ___ έγραψε τον «Ύμνον εις την Ελευθερίαν». | Σολωμός / Καβάφης / Παπαδιαμάντης | De ahí sale el himno griego.
 H | Ο ήρωας ζει μακριά από την ___ του. (patria) | πατρίδα | *Η πατρίδα* es la patria.
 # 0
 Q | Escribí el verso en griego de hoy. | Σαν έρθει η άνοιξη → ___ | Όταν έρθει η άνοιξη ~ Όταν έρθει η άνοιξη. | *Σαν* + verbo es *όταν*.
-X | {Όταν=Σαν} δάσκαλος, ήταν πολύ καλός. (como maestro) | Delante de una persona, «como»: *σαν*.
+X | Μιλάει {όταν=σαν} δάσκαλος. (como un maestro) | Delante de una persona, «como»: *σαν*.
 # 1
 E | «Νάναι» είναι ___. | να είναι / να έχει / να ήταν | Se comió *εί-*: *να είναι*.
 E | «Θάρθει» είναι ___. | θα έρθει / θα πάρει / να έρθει | Se comió la *έ-*: *θα έρθει*.
@@ -63,7 +63,7 @@ H | Το βιβλίο έχει δώδεκα ___. (διήγημα, cuentos) | δ�
 P | ¿Quién lo publicó? | Ο εκδότης έβγαλε νέα έκδοση του μυθιστορήματος. | el editor / el autor / el lector | *Ο εκδότης* es el editor, y *η έκδοση*, la edición.
 T | Leí una novela muy interesante. | Διάβασα ένα πολύ ενδιαφέρον μυθιστόρημα. ~ Έχω διαβάσει ένα πολύ ενδιαφέρον μυθιστόρημα. | *Το μυθιστόρημα* es neutra: *ενδιαφέρον*.
 # 5
-P | ¿De qué trata? | Το ποίημα μιλάει για τον γυρισμό στην πατρίδα. | de volver a la patria / de irse de la patria / de una guerra | *Ο γυρισμός* es el regreso.
+P | ¿De qué trata? | Το ποίημα μιλάει για τον γυρισμό στην πατρίδα. | de volver a la patria / de irse de la patria / de defender la patria | *Ο γυρισμός* es el regreso.
 H | Ο Καβάφης έζησε στην Αλεξάνδρεια, μακριά ___ την Ελλάδα. | από | «Lejos **de**»: *μακριά από*.
 # 6
 P | ¿Cambia cómo se lee? | Ένα παλιό βιβλίο έχει πολλούς τόνους και πνεύματα. | no: se lee igual / sí: cambia la fuerza / sí: hay sonidos nuevos | Leelo como si tuviera una sola tilde.

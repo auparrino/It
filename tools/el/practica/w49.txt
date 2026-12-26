@@ -11,11 +11,11 @@ T | Les voy a hablar del sueño. (el sueño: ο ύπνος) | Θα σας μιλ
 T | Primero, el síntoma. Segundo, el tratamiento. | Πρώτον, το σύμπτωμα. Δεύτερον, η θεραπεία. ~ Πρώτον το σύμπτωμα, δεύτερον η θεραπεία. ~ Πρώτον, το σύμπτωμα· δεύτερον, η θεραπεία. | *Πρώτον* y *δεύτερον* ordenan la charla.
 # 1
 E | Ο ιός αλλάζει, ___ γίνεται διαφορετικός. (o sea) | δηλαδή / όμως / πρώτον | Lo dice de nuevo, más claro: *δηλαδή*.
-P | ¿Por qué conviene esperar? | Με άλλα λόγια, το φάρμακο δεν δουλεύει. | lo está repitiendo más fácil / va a cambiar de tema / va a dar un número | «En otras palabras»: es la segunda oportunidad.
+P | ¿Qué está haciendo el que habla? | Με άλλα λόγια, το φάρμακο δεν δουλεύει. | lo repite más fácil / dice otra cosa / da un número | «En otras palabras»: es la segunda oportunidad.
 P | ¿Qué sigue? | Για παράδειγμα, … | un ejemplo / la conclusión / una pregunta | *Για παράδειγμα* es «por ejemplo».
 H | Με ___ λόγια, πρέπει να κοιμόμαστε περισσότερο. (otras) | άλλα | «En otras palabras»: *με άλλα λόγια*.
 H | Για ___, πολλοί δεν κοιμούνται καλά. (ejemplo) | παράδειγμα | «Por ejemplo»: *για παράδειγμα*.
-H | Δεν το είπα έτσι. ___ ότι είναι δύσκολο. (quiero decir) | Εννοώ | Aclara: *εννοώ*, «quiero decir».
+H | Δεν το είπα έτσι. ___ ότι είναι δύσκολο. (quiero decir) | Εννοώ ~ Θέλω να πω | Aclara: *εννοώ*, «quiero decir».
 T | En otras palabras, no hay tratamiento. | Με άλλα λόγια, δεν υπάρχει θεραπεία. ~ Με άλλα λόγια δεν υπάρχει θεραπεία. ~ Με άλλα λόγια, δεν έχει θεραπεία. | *Με άλλα λόγια*: lo dice otra vez.
 # 2
 E | ___, δεν άκουσα καλά. (perdón, formal) | Με συγχωρείτε / Με ακούτε / Μπράβο σας | «Disculpe»: *με συγχωρείτε*.
@@ -27,7 +27,7 @@ T | Disculpe, no entendí. (de usted) | Με συγχωρείτε, δεν κατ
 T | ¿Puede repetirlo, por favor? (de usted) | Μπορείτε να το επαναλάβετε, παρακαλώ; ~ Μπορείτε να το επαναλάβετε, σας παρακαλώ; ~ Θα μπορούσατε να το επαναλάβετε, παρακαλώ; ~ Παρακαλώ, μπορείτε να το επαναλάβετε; | *Να το επαναλάβετε*: *το* antes del verbo.
 T | ¿Me escuchan? | Με ακούτε; ~ Εσείς με ακούτε; ~ Ακούγομαι; | *Με* delante del verbo, a ustedes.
 # 3
-P | ¿Dice algo importante? | Ε…, κοιτάξτε, βασικά… | no: está ganando tiempo / sí: es el tema / sí: es la conclusión | Son muletillas: prestá atención a lo que sigue.
+P | ¿Dice algo importante? | Ε…, κοιτάξτε, βασικά… | no: gana tiempo / sí: es el tema / sí: es la conclusión | Son muletillas: prestá atención a lo que sigue.
 P | ¿Qué busca? | Είναι σημαντικό, έτσι; | que estés de acuerdo / que le expliques cómo / que te calles | *Έτσι;* al final es «¿no?».
 E | ___, πού είχαμε μείνει; (bueno, para retomar) | Λοιπόν / Τέλος / Δηλαδή | Para retomar: *λοιπόν*.
 H | ___, δεν είναι τόσο απλό. (miren, de usted) | Κοιτάξτε | «Mire», «miren»: *κοιτάξτε*.
@@ -37,25 +37,25 @@ E | Ο πυρετός είναι ένα ___. (síntoma) | σύμπτωμα / μ�
 E | ___ μέθοδος είναι νέα. | Η / Ο / Το | *Μέθοδος* termina en *-ος* y es femenina.
 H | Τα ___ είναι πυρετός και πόνος. (το σύμπτωμα) | συμπτώματα | *-μα* pasa a *-ματα*, y la fuerza se corre.
 H | Οι ___ περιμένουν τον γιατρό. (ο ασθενής, los pacientes) | ασθενείς | *Ο ασθενής*, *οι ασθενείς*.
-H | Η ___ πήγε καλά. (la operación) | εγχείρηση | *Η εγχείρηση*: lo que hace el cirujano.
+H | Η ___ πήγε καλά. (la operación) | εγχείρηση ~ επέμβαση ~ εγχείριση | *Η εγχείρηση*: lo que hace el cirujano.
 Q | Pasá al plural. | η μέθοδος → οι ___ | μέθοδοι | *-ος* pasa a *-οι*, y sigue siendo femenina.
-P | ¿Qué hace un *επιστήμονας*? | Ο επιστήμονας δουλεύει στο εργαστήριο. | investiga: es un científico / arregla autos / escribe novelas | *Η επιστήμη* es la ciencia.
-P | ¿Qué está enfermo? | καρδιολόγος | nada: es el médico del corazón / el corazón / el que tiene dolor | *Καρδιά*, corazón, y *-λόγος*, el que estudia.
+P | ¿Qué hace un *επιστήμονας*? | Ο επιστήμονας δουλεύει στο εργαστήριο. | investiga, hace ciencia / arregla autos viejos / escribe novelas | *Η επιστήμη* es la ciencia.
+P | ¿Quién es? | ο καρδιολόγος | el médico del corazón / el que está enfermo del corazón / el que vende remedios | *Καρδιά*, corazón, y *-λόγος*, el que estudia.
 X | {Ο=Η} μέθοδος αυτή δεν δούλεψε. | *Μέθοδος* es femenina: *η*.
 T | El paciente tiene fiebre. | Ο ασθενής έχει πυρετό. ~ Η ασθενής έχει πυρετό. | *Ο ασθενής*, el paciente.
 T | Los científicos descubrieron un nuevo tratamiento. | Οι επιστήμονες ανακάλυψαν μια νέα θεραπεία. ~ Οι επιστήμονες ανακάλυψαν μία νέα θεραπεία. ~ Οι επιστήμονες ανακάλυψαν νέα θεραπεία. | *Ο επιστήμονας*, *οι επιστήμονες*.
 # 5
-P | ¿Qué te preguntan en Chipre? | Ίντα κάμνεις; | cómo estás / dónde estás / qué hora es | *Ίντα* es *τι*, y *κάμνεις*, *κάνεις*.
-Q | Decilo en el griego que aprendiste. | Εν ξέρω. → ___ | Δεν ξέρω. ~ Δεν ξέρω | En Chipre, *εν* es *δεν*.
-P | ¿Qué te preguntan en Chipre? | Πού έν ο Γιώργος; | dónde está Yorgos / quién es Yorgos / cuándo viene Yorgos | *Έν* es *είναι*.
+E | Ο Κώστας είναι από την Κύπρο και μιλάει ελληνικά: είναι ___. (grecochipriota) | Ελληνοκύπριος / Τουρκοκύπριος / Ελληνοκύπριοι | Uno solo, y de habla griega: *Ελληνοκύπριος*, con mayúscula.
+Q | Pasá al plural. | ο Ελληνοκύπριος → οι ___ | Ελληνοκύπριοι | *-ος* pasa a *-οι*, y la mayúscula queda.
+E | Μιλάει ελληνικά με ξένη ___. (acento) | προφορά / διατροφή / αναπνοή | *Η προφορά* es el acento con el que se habla.
 # 6
 Q | Escribilo con letras griegas. | kserw | ξέρω | *Ks* es *ξ*, y *w*, *ω*.
 Q | Escribilo con letras griegas. | 8a er8w avrio | Θα έρθω αύριο. ~ Θα έρθω αύριο | El 8 hace de *Θ*.
 Q | Escribilo con letras griegas. | kalhmera | καλημέρα | La *h* hace de *η*, por la forma.
 P | ¿Qué es el 8? | 8a ertheis? | la letra θ / el número ocho / la letra β | Se parece a la *Θ*: *θα έρθεις;*
-P | ¿Qué dice el cretense? | Αυτός είναι κουζουλός! | que está loco / que es cretense / que es muy alto | *Κουζουλός* es *τρελός*, en Creta.
+Q | Escribilo con letras griegas. | ti kaneis? | Τι κάνεις; ~ Τι κάνεις | *Ei* queda *ει*, y el *?* pasa a *;*.
 # 0
-H | Το θέμα μας σήμερα είναι ο ___. (el cerebro) | εγκέφαλος | *Ο εγκέφαλος*: de *κεφάλι*, cabeza.
+H | Το θέμα μας σήμερα είναι ο ___. (el cerebro) | εγκέφαλος | *Ο εγκέφαλος*: *εν*, en, y *κεφαλή*, cabeza: lo que está adentro.
 E | Πρώτον… Δεύτερον… Στη ___… Τέλος… (a continuación) | συνέχεια / σύνδεση / μέθοδο | «A continuación»: *στη συνέχεια*.
 # 1
 P | ¿Es igual o es algo nuevo? | Είναι χρόνια ασθένεια, δηλαδή κρατάει χρόνια. | es lo mismo, explicado / es otra enfermedad / es un ejemplo contrario | *Δηλαδή* explica lo que acaba de decir.

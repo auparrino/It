@@ -6,7 +6,7 @@ H | Παιδιά, να ___! (προσέχω: tener cuidado) | προσέχετε
 Q | Pasalo a varios. | Να περάσεις καλά! | Να περάσετε καλά! ~ Να περάσετε καλά | *Περάσεις* pasa a *περάσετε*.
 X | Να {δεν=μη} χαθούμε! (no nos perdamos de vista) | Un deseo con «no» lleva *μη*, no *δεν*.
 T | ¡Que la pases bien! | Να περάσεις καλά! ~ Να περάσεις καλά. ~ Να περνάς καλά! | *Να* es nuestro «¡que…!».
-T | ¡Que te mejores! (con «να») | Να γίνεις καλά! ~ Να γίνεις καλά. ~ Να γίνεις γρήγορα καλά! ~ Να γίνεις καλά γρήγορα! | «Que te pongas bien»: *να γίνεις καλά*.
+T | ¡Que te pongas bien pronto! (con «να»; pronto: γρήγορα) | Να γίνεις γρήγορα καλά! ~ Να γίνεις καλά γρήγορα! ~ Να γίνεις σύντομα καλά! | «Que te pongas bien»: *να γίνεις καλά*.
 # 1
 P | ¿A quién se le dice? | Να ζήσετε! | a los novios / al que cumple años / a un enfermo | «¡Que vivan!»: en el casamiento.
 P | ¿A quién se le dice? | Να τα εκατοστήσεις! | al que cumple años / a los que se casan / al que se muda | «¡Que llegues a los cien!».

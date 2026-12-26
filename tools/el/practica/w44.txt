@@ -16,10 +16,10 @@ T | Quisiera una constancia. | Θα ήθελα μια βεβαίωση. ~ Θα �
 T | ¿Dónde tengo que firmar? | Πού πρέπει να υπογράψω; ~ Πού πρέπει να υπογράψω εγώ; ~ Πού υπογράφω; | *Πρέπει να* + *υπογράψω*.
 # 2
 E | ___ διαβατήριο. (se requiere, cartel) | Απαιτείται / Απαιτεί / Απαιτούνται | Uno solo: *απαιτείται*.
-E | ___ να περιμένετε. (se les ruega) | Παρακαλείσθε / Παρακαλώ / Παρακαλούνται | A ustedes, en un cartel: *παρακαλείσθε*.
+E | ___ να περιμένετε. (se les ruega) | Παρακαλείσθε / Παρακαλείται / Παρακαλούνται | A ustedes, en un cartel: *παρακαλείσθε*.
 H | Δεν ___ φωτογραφία. (απαιτώ, se requiere) | απαιτείται | «Se requiere»: *απαιτείται*.
 P | ¿A quién le piden algo? | Παρακαλούνται οι επιβάτες να περιμένουν. | a los pasajeros / al conductor / a nadie | *Παρακαλούνται*: «se ruega a los pasajeros».
-Q | Decilo como un cartel. | Χρειάζεστε ταυτότητα. (documento) → ___ ταυτότητα. | Απαιτείται | «Necesita» pasa a «se requiere».
+Q | Decilo como un cartel, con «απαιτώ». | Χρειάζεστε ταυτότητα. (documento) → ___ ταυτότητα. | Απαιτείται | «Necesita» pasa a «se requiere».
 X | {Απαιτείται=Απαιτούνται} δύο φωτογραφίες. | Son dos: *απαιτούνται*.
 T | Se requiere una firma. (la firma: η υπογραφή) | Απαιτείται υπογραφή. ~ Απαιτείται μια υπογραφή. ~ Απαιτείται μία υπογραφή. ~ Χρειάζεται υπογραφή. | *Απαιτείται*, en singular.
 # 3
@@ -33,9 +33,9 @@ X | Οι αιτήσεις {υποβάλλεται=υποβάλλονται} μέ
 T | La solicitud fue aprobada. | Η αίτηση εγκρίθηκε. ~ Εγκρίθηκε η αίτηση. ~ Η αίτηση έχει εγκριθεί. | *Εγκρίθηκε*: «fue aprobada».
 # 4
 E | Το ___ 4 μιλάει για την ισότητα. (artículo) | άρθρο / έντυπο / δίκαιο | Una ley tiene artículos: *το άρθρο*.
-H | Σύμφωνα με το άρθρο 5, όλοι ___ ίσοι. (είμαι) | είναι | Las leyes van en presente: *είναι*.
+H | Σύμφωνα με το άρθρο 4, οι Έλληνες ___ ίσοι. (είμαι, ellos) | είναι | Las leyes van en presente: *είναι*.
 H | Διάβασε την ___ 2. (inciso) | παράγραφο | *Η παράγραφος* es femenina en *-ος*: *την παράγραφο*.
-P | ¿Qué hace la ley? | Ο νόμος ισχύει από το 2020. | está vigente desde 2020 / terminó en 2020 / se discute desde 2020 | *Ισχύει* es «está vigente».
+P | ¿Qué hace la ley? | Ο νόμος ισχύει από το 2020. | vale desde 2020 / terminó en 2020 / se discute desde 2020 | *Ισχύει* es «está vigente».
 X | {Ο=Η} παράγραφος 3 είναι δύσκολη. | *Παράγραφος* es femenina, aunque termine en *-ος*.
 T | según el artículo 4 | σύμφωνα με το άρθρο 4 ~ Σύμφωνα με το άρθρο 4 ~ κατά το άρθρο 4 ~ βάσει του άρθρου 4 | *Σύμφωνα με* + *το άρθρο*.
 # 5
@@ -43,8 +43,8 @@ E | Κάθε πολίτης ___ να πληρώνει φόρους. (está oblig
 E | Κάθε εργαζόμενος ___ να πάρει άδεια. (tiene derecho) | δικαιούται / οφείλει / υποχρεούται | Es un derecho: *δικαιούται να*.
 H | Ο ιδιοκτήτης ___ να επισκευάσει τη βρύση. (está obligado; el dueño) | οφείλει ~ υποχρεούται | «Está obligado a»: *οφείλει* o *υποχρεούται*.
 P | ¿Puede o tiene que? | Δικαιούστε να ζητήσετε αύξηση. | puede: tiene derecho / tiene que: es obligatorio / no puede: está prohibido | *Δικαιούμαι* es tener derecho.
-P | ¿Puede o tiene que? | Οφείλετε να πληρώσετε μέχρι τη Δευτέρα. | tiene que: es obligatorio / puede: si quiere / no puede: ya es tarde | *Οφείλω να* es estar obligado a.
-Q | Decilo más formal. | Πρέπει να υπογράψετε. → ___ να υπογράψετε. | Οφείλετε ~ Υποχρεούστε | *Πρέπει να* pasa a *οφείλετε να*.
+P | ¿Puede o tiene que? | Οφείλετε να πληρώσετε μέχρι τη Δευτέρα. | tiene que: es obligatorio / puede: si le parece bien / no puede: ya es tarde | *Οφείλω να* es estar obligado a.
+Q | Decilo más formal. | Πρέπει να υπογράψετε. → ___ να υπογράψετε. | Οφείλετε ~ Υποχρεούστε ~ Υποχρεούσθε | *Πρέπει να* pasa a *οφείλετε να*.
 T | Tenés derecho a pedir licencia. (δικαιούμαι; la licencia: άδεια) | Δικαιούσαι να ζητήσεις άδεια. ~ Εσύ δικαιούσαι να ζητήσεις άδεια. ~ Δικαιούσαι να πάρεις άδεια. | *Δικαιούμαι* con «vos»: *δικαιούσαι να*.
 # 6
 E | Χωρίς υπογραφή, η σύμβαση είναι ___. (nula) | άκυρη / έγκυρη / νόμιμη | Sin firma no vale: *άκυρη*.
@@ -61,7 +61,7 @@ Q | Pasalo a carta formal. | Σου γράφω για τη δουλειά. → _
 H | Σας στέλνω τα ___. (los papeles del trámite) | δικαιολογητικά ~ έγγραφα ~ χαρτιά | *Τα δικαιολογητικά* son los papeles que acompañan.
 E | Μπορείτε να συμπληρώσετε αυτό το ___; (formulario) | έντυπο / άρθρο / δίκαιο | *Το έντυπο* es el formulario.
 # 2
-H | ___ να μην καπνίζετε. (se les ruega, a ustedes) | Παρακαλείσθε | De cartel y formal: *παρακαλείσθε να*.
+H | ___ να μην καπνίζετε. (se les ruega, a ustedes) | Παρακαλείσθε ~ Παρακαλείστε | De cartel y formal: *παρακαλείσθε να*.
 D | Η αίτησή σας εγκρίθηκε. | *Αίτησή*, con dos acentos por el *σας*.
 D | Απαιτείται διαβατήριο. | *Απαιτείται*, con *αι* al final: suena «e».
 # 3
