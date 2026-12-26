@@ -923,7 +923,7 @@
     "i-15": [
       ["Ποια είναι η πατρίδα *του* Ομήρου", "τον", "«La patria de Homero»: de quién, así que va *του Ομήρου*. *Τον Όμηρο* es a quién se ve o se lee."],
       ["ποίημα δίνει τα ονόματα επτά *πόλεων*", "πόλεις", "«Los nombres de siete ciudades»: de qué, en plural: *πόλεων*."],
-      ["πήγε στα χωριά *της* Βοσνίας", "την", "«Los pueblos de Bosnia»: *της Βοσνίας*."],
+      ["πήγε στα χωριά *της* Γιουγκοσλαβίας", "την", "«Los pueblos de Yugoslavia»: *της Γιουγκοσλαβίας*."],
       ["με πάνω από δώδεκα χιλιάδες *στίχους*", "στίχοι", "Después de *από* el plural masculino termina en *-ους*: *στίχους*."],
       ["Δεν *έμαθε* το τραγούδι λέξη λέξη", "έμαθα", "Lo hizo él, Avdo: *έμαθε*. *Έμαθα* es «aprendí»."],
       ["η ερώτηση *των* επτά πόλεων", "τις", "«La pregunta de las siete ciudades»: de quiénes, *των*."],
@@ -979,7 +979,7 @@
       ["Ο στρατός θα ήταν καλύτερος αν *είχε*", "έχει", "«Sería mejor si tuviera»: con *θα ήταν*, después de *αν* va el pasado, *είχε*."],
       ["Οι *άλλοι* έλεγαν «είμαστε Ρωμαίοι»", "άλλους", "Son los que lo decían: *οι άλλοι*."],
       ["οι άνθρωποι θα *προσεύχονταν* ξανά", "προσευχόταν", "«La gente rezaría»: *οι άνθρωποι* son varios, *θα προσεύχονταν*."],
-      ["*Μακάρι* να ξέραμε", "Πρέπει", "«Ojalá supiéramos»: un deseo imposible, *μακάρι να*."],
+      ["*Μακάρι* να ξέραμε", "Πρέπει", "«Ojalá supiéramos»: un deseo imposible, *μακάρι να*. *Πρέπει να ξέραμε* es «seguro que sabíamos», y el libro se quemó."],
       ["κάποιος θα έλεγε: ας το *δοκιμάσουμε*", "δοκιμάσαμε", "«Probémoslo»: con *ας* va la forma de *να δοκιμάσουμε*. *Δοκιμάσαμε* es «ya probamos»."]
     ],
     "i-34": [
@@ -994,7 +994,7 @@
     "i-36": [
       ["Το χρώμα *έβγαινε* από τη ρίζα", "βγήκε", "Cuenta cómo se hacía siempre: *έβγαινε*. *Βγήκε* es una sola vez."],
       ["Η *ποιότητα* ήταν εξαιρετική", "ποσότητα", "Habla de lo bueno que era: *ποιότητα*, calidad. *Ποσότητα* es cantidad."],
-      ["που *ανταγωνίζονταν* η μία την άλλη", "ανταγωνίστηκαν", "Duró años, hasta 1778: *ανταγωνίζονταν*, competían."],
+      ["που *ανταγωνίζονταν* η μία την άλλη", "ανταγωνίστηκαν", "Cuenta cómo era todo al principio, igual que *υπήρχαν*: *ανταγωνίζονταν*, «competían»."],
       ["Στη Βιέννη *είχε* μεταφράσει", "έχει", "Lo había hecho antes de ese momento del relato: *είχε μεταφράσει*."],
       ["Με τα κέρδη δεν *χτίστηκαν* μόνο", "έχτισαν", "Las mansiones «se construyeron»: *χτίστηκαν*. *Έχτισαν* es «ellos construyeron»."],
       ["ήταν ο πρώτος *συνεταιρισμός* του κόσμου", "συνέταιρος", "La institución termina en *-ισμός*: cooperativa. *Συνέταιρος* es la persona, el socio."],
@@ -1002,7 +1002,7 @@
     ],
     "i-38": [
       ["εργοστάσια και της *έλειπαν* χέρια", "έλειπε", "Lo que falta son *χέρια*, varias: *έλειπαν*, como «le faltaban»."],
-      ["«*Να* προσέχεις!»", "Θα", "Es un deseo y un consejo, «cuidate»: *να*. Con *θα* sería un anuncio."],
+      ["«*Να* προσέχεις!»", "Θα", "En el andén se dicen deseos, *ευχές*, y el deseo va con *να*. *Θα προσέχεις* también se oye, pero es una orden."],
       ["Του χρόνου να *'ρθεις*", "'ρχεσαι", "Que venga una vez, el año que viene: *να έρθεις*, dicho rápido *να 'ρθεις*."],
       ["πολλοί *καθισμένοι* πάνω στη βαλίτσα", "καθισμένους", "Los que viajan sentados son los que hacen el viaje, *πολλοί*: *καθισμένοι*."],
       ["*Τον* φιλοξενούμενο τον καλωσορίζεις", "Ο", "Al huésped lo recibís vos: va *τον*, aunque esté al principio, y *τον* se repite después."],
@@ -1020,7 +1020,7 @@
       ["θα *ήσουν* ένοχος", "είσαι", "«Serías culpable»: *θα* + imperfecto, *θα ήσουν*."]
     ],
     "i-40": [
-      ["Ο αυτοκράτορας Λέων Γ΄, ο *οποίος* έχανε", "οποία", "Habla del emperador, masculino: *ο οποίος*."],
+      ["Ο αυτοκράτορας Λέων Γ΄, ο *οποίος* πολεμούσε", "οποία", "Habla del emperador, masculino: *ο οποίος*."],
       ["ήταν θυμωμένος λόγω *των* εικόνων", "τις", "*Λόγω*, «a causa de», pide genitivo: *λόγω των εικόνων*."],
       ["Έτσι άρχισε η Εικονομαχία, η *οποία* κράτησε", "οποίος", "Habla de *η Εικονομαχία*, femenina: *η οποία*."],
       ["Όσοι ήταν *κατά* των εικόνων", "υπέρ", "Son los que traen argumentos contra las imágenes: *κατά* + genitivo. *Υπέρ* es a favor."],

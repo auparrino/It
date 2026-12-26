@@ -342,7 +342,8 @@ body.kar-audio .text { filter: blur(6px); pointer-events: none; }
 .card.goalweek { padding-bottom: 12px; }
 
 /* --- esame --- */
-.equestions { padding-left: 20px; }
+.equestions { padding-left: 0; list-style: none; }
+.qn { display: block; font-size: .8rem; font-weight: 700; color: var(--gri, var(--muted)); font-variant-numeric: tabular-nums; }
 .equestions li { margin: 10px 0; }
 .eopt { display: block; padding: 4px 0; }
 .egap { width: 100%; max-width: 220px; }

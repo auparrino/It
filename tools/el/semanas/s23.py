@@ -417,7 +417,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Cómo se nombraba a la mayoría de los magistrados en Atenas?", ["Por sorteo", "Por su edad", "Por votación"], "Por sorteo"],
-                ["Según el texto, ¿quiénes tenían muchas veces más poder que los reyes de Esparta?", ["Los cinco éforos", "Los veintiocho ancianos", "Los ilotas"], "Los cinco éforos"],
+                ["Según el texto, ¿quiénes solían tener más poder que los reyes de Esparta?", ["Los cinco éforos", "Los veintiocho ancianos", "Los ilotas"], "Los cinco éforos"],
                 ["¿Qué dice el texto sobre los ilotas de Esparta?", ["Que eran más que los ciudadanos", "Que eran más libres que en Atenas", "Que tenían su propia tierra"], "Que eran más que los ciudadanos"],
             ],
             "vf": [

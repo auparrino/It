@@ -130,6 +130,7 @@ details.capa .capa-m { flex: none; white-space: nowrap; }
 .mission { border: 0; border-radius: 14px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); padding: 12px 14px; }
 .mission b { font-size: 1.03rem; font-weight: 700; line-height: 1.28; }
 .mission small { font-size: .88rem; font-weight: 400; line-height: 1.38; color: var(--gri); }
+.mission small .cnt { color: var(--tin); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .mission .mi { background: color-mix(in srgb, var(--prim) 12%, transparent); color: var(--prim); }
 .mission .mi .ico { width: 24px; height: 24px; } .mission .mi .ic { margin: 0; vertical-align: 0; }
 .mission.done .mi { background: var(--bien); color: var(--hoja); }

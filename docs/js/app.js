@@ -1423,7 +1423,81 @@
     }
     return out;
   }
-  function pasosOf(w, cur) { return Camino.pasos(weekPlan(w), caminoExtra(w, cur)); }
+  function pasosOf(w, cur) { return Camino.pasos(conCuenta(weekPlan(w), w), conCuenta(caminoExtra(w, cur), w)); }
+
+  /* «Cuánto de cuántos» in every mission, before opening it: «0 de 12», «5 de
+     12» if the round was left halfway, «12 de 12» when it is done.  What a
+     round has comes from the same function that builds it (kept: it is asked
+     each time the path is drawn). */
+  var UNIDADES = {};
+  function unidades(x, w) {
+    var u = Math.min(state.unlocked || 1, NW()), wk = w.week, wu = Math.min(wk, u), a = x.arg, n = 0, que = "";
+    var ep, t = window.Tramo && Tramo.week ? Tramo.week(wk) : null, len = function (l) { return l ? l.length : 0; };
+    var c = function (L) { return L.filter(function (y) { return y.id === a; })[0]; };
+    switch (x.kind) {
+      case "lez": n = len(Lezione.steps(w.lesson, Math.random, wk, function () { return false; }, (sessionsOf(w)[+a] || {}).blocks)); que = "pasos"; break;
+      case "play": n = wk === 52 && window.EsameData ? PROVE.length : w.boss ? len(Drills.buildBoss(course, w, state, { map: itemMap, silent: state.silent })) : Rondas.plan(state, wk).next.n; que = wk === 52 && window.EsameData ? "partes" : ""; break;
+      case "play2": n = Drills.dominaSize(weekStat(wk)); break;
+      case "debil": n = Math.min(15, len(Drills.weakItems(course, w, state, itemMap)) || 15); break;
+      case "duello": n = len(Duelli.session(a, {})); break;
+      case "enredo": n = len(Enredos.sesion(a, { unlocked: u, cards: {} })); break;
+      case "taller": n = len(Taller.semana(wu, {})); break;
+      case "contesta": n = len(Taller.contesta(wu, {})); break;
+      case "pieza": n = len(Taller.pasa(a)); break;
+      case "crece": n = len(Taller.sube(a)); break;
+      case "prep": n = len(Prep.items(a, u)); break;
+      case "verbos": n = len(a ? Verbos.items(a, u) : Verbos.semana(u, {})); break;
+      case "sentido": n = len(Sentido.sesion(u, {})); break;
+      case "oido": case "calcos": n = len(Finos[x.kind](u, {})); break;
+      case "suoni": n = len(Suoni.session(state, wk, { silent: state.silent })); break;
+      case "estacion": n = len(Estacion.build(course, a, state, { map: itemMap })); break;
+      case "trabajo": n = len(Trabajo.session(a, state, { silent: state.silent })); break;
+      case "b-forme": case "b-ident": n = 12; break;
+      case "b-tr": case "b-err": n = 8; break;
+      case "b-gap": n = 10; break;
+      case "ep": n = len(Letture.session(Letture.byId(a))); break;
+      case "crase": n = len(Crase.ronda()); break;
+      case "eligiendo": ep = Letture.byId(a); n = len(Eligiendo.huecos(ep, u)); que = "lugares"; break;
+      case "cadena": n = (c(Finos.CADENAS).text.match(/\*[^*]+\*/g) || []).length; que = "lugares"; break;
+      case "puntata": ep = Puntate.byId(a); n = len(ep && ep.questions); break;
+      case "reale": n = len(Reale.byId(a).questions); break;
+      case "expediente": n = len(c(Expediente.DATA).docs); que = "papeles"; break;
+      case "enigma": ep = c(Enigmas.DATA); n = len(ep.frases || ep.cruces || Enigmas.piezas(ep)); que = ep.frases ? "frases" : ep.cruces ? "cruces" : "datos"; break;
+      case "repleer": n = len(readingReview().targets); que = "palabras"; break;
+      case "dictogloss": n = len(Suoni.dgFor(wk).chunks) || 6; que = "bloques"; break;
+      case "radio": ep = Radio.episode(wk); n = len(ep.questions || ep.q); break;
+      case "tr-asc": n = len(t.ascolto.questions) + len(t.ascolto.vf); break;
+      case "tr-brv": n = len(t.breve.tabella) + len(t.breve.info); break;
+      case "tr-scr": n = t.compito.min; que = "palabras"; break;
+      case "scrivi": n = Scrivi.TASKS[wk].min; que = "palabras"; break;
+      case "debate": n = 1; que = "texto"; break;
+      case "parla": n = 3; que = "objetivos"; break;
+      case "esc-ordenar": n = Escritos.partes(state, a); que = "partes"; break;
+      case "tappa": n = len(Drills.buildBoss(course, w, state, { map: itemMap, silent: state.silent })); break;
+      case "esame": n = PROVE.length || 3; que = "partes"; break;
+    }
+    return { n: n, que: que };
+  }
+  function conCuenta(l, w) {
+    var pd = loadPending();
+    l.forEach(function (x) {
+      if (x.cuanto) return;
+      var y = /(\d+) \/ (\d+)/.exec(x.sub || "");
+      // what has a goal of its own (the pairs heard, the words seen) already counts
+      if (y && /^(ponte|falsi|capire)$/.test(x.kind)) { x.cuanto = y[1] + " de " + y[2]; return; }
+      if (x.kind === "lez" && /^sin preguntas/.test(x.sub || "")) return;
+      var k = [x.kind, x.arg, w.week, state.unlocked, x.kind === "play" || x.kind === "play2" ? x.title + x.sub : ""].join("|"), u = UNIDADES[k];
+      if (!u) { try { u = unidades(x, w); } catch (e) { u = { n: 0 }; } UNIDADES[k] = u; }
+      if (!u.n) return;
+      var va = 0;
+      if (pd && pd.week === w.week && !x.done) {
+        if (pd.type === "round" && ((x.kind === "play" && pd.round.kind === "practica") || (x.kind === "play2" && pd.round.kind === "domina") || (pd.round.kind === x.kind && String(pd.round.arg || "") === String(x.arg || "")))) va = Math.min(pd.round.i, u.n);
+        else if (pd.type === "lezione" && x.kind === "lez" && String(pd.sess) === String(x.arg)) va = Math.min(pd.i, u.n);
+      }
+      x.cuanto = (x.done || x.half && !va ? u.n : va) + " de " + u.n + (u.que ? " " + u.que : "");
+    });
+    return l;
+  }
   function isCurrent(w) { return w.week === Math.min(state.unlocked || 1, NW()); }
   // The mission of the step to do now (the button of the path).
   function nextStep(w) {
@@ -1442,7 +1516,7 @@
     return '<button class="mission' + (x.done ? " done" : x.half ? " half" : "") + (x.cls ? " " + x.cls : "") +
       '" data-m="' + x.kind + '"' + (x.arg ? ' data-arg="' + esc(x.arg) + '"' : "") + ">" +
       '<span class="mi">' + (x.done ? "★" : x.half ? '<span class="halfstar" title="a medias">☆</span>' : x.ico) + "</span><span><b>" + (k == null ? "" : k + 1 + ". ") + x.title +
-        (x.half ? ' <em class="muted">· a medias</em>' : "") + "</b><small>" + x.sub + "</small></span>" +
+        (x.half ? ' <em class="muted">· a medias</em>' : "") + "</b><small>" + (x.cuanto && x.sub.indexOf(x.cuanto) < 0 ? '<span class="cnt">' + x.cuanto + "</span> · " : "") + x.sub + "</small></span>" +
       '<span class="go">›</span></button>';
   }
 
@@ -1502,7 +1576,7 @@
   // «Todo lo de esta semana»: every piece, folded by what it is.
   function todoHtml(w, o) {
     var F = window.Capas ? Capas.fold : function (k, t, m, b) { return "<h3>" + t + "</h3>" + b; };
-    var plan = weekPlan(w), req = plan.filter(function (x) { return !x.opt; }), nChal = (w.challenges || []).length, refs = refsOf(w);
+    var plan = conCuenta(weekPlan(w), w), req = plan.filter(function (x) { return !x.opt; }), nChal = (w.challenges || []).length, refs = refsOf(w);
     var wide = !!(window.matchMedia && matchMedia("(min-width: 1000px)").matches);
     var prod = (w.vocab || []).filter(function (v) { return (state.cards["v:" + v[0]] || {}).prod; }).length;
     var can = window.Puedo && Puedo.list(w).length ? Puedo.introHtml(w, state) :
@@ -3644,7 +3718,7 @@
   }
 
   function missions(w, st, nChal) {
-    var plan = weekPlan(w), req = plan.filter(function (x) { return !x.opt; }), more = plan.filter(function (x) { return x.opt; });
+    var plan = conCuenta(weekPlan(w), w), req = plan.filter(function (x) { return !x.opt; }), more = plan.filter(function (x) { return x.opt; });
     var doneN = req.filter(function (x) { return x.done; }).length;
     var left = pendingToAdvance(w);
     var html = '<div class="card mis"><h2>Misiones ' + starsHtml(weekStars(w)) +
@@ -3999,7 +4073,7 @@
   // «4 de 12», and after the last one, «Para revisar 1 de 2».
   function countLabel() {
     var n = round.n || round.items.length, end = n + clues(round.items.length), it = currentItem();
-    if (it && it.ins) return "La pista";         // asked after a duel missed: it is not one of the ten
+    if (it && it.ins) return "La pista · " + Math.max(1, round.i - clues(round.i)) + UI.of + n;         // asked after a duel missed: it is not one more of the ten
     return round.i < end ? (round.i + 1 - clues(round.i)) + UI.of + n : "Para revisar " + (round.i - end + 1) + UI.of + (round.items.length - end);
   }
   // The clues put in after a miss, up to a place of the round.
@@ -7235,6 +7309,16 @@
     });
   }
 
+  /* The questions that come all on one screen (a listening, an exam): each one
+     says which it is and how many there are, «3 de 9», its data to write included. */
+  function numera(box) {
+    var l = [].filter.call(box.querySelectorAll("ol.equestions > li, table.res tr"), function (x) { return x.querySelector("input, select, button"); });
+    l.forEach(function (x, i) {
+      var q = document.createElement("span"); q.className = "qn"; q.textContent = (i + 1) + " de " + l.length;
+      var c = x.tagName === "TR" ? x.cells[0] : x; if (c) c.insertBefore(q, c.firstChild);
+    });
+  }
+
   function render() {
     var html = "";
     var s = view.screen;
@@ -7303,6 +7387,7 @@
     }
     applySobrio();
     app().innerHTML = sobText(html);
+    numera(app());
     // a save from before modo sobrio: said once, on a calm screen
     if (sobrioNote && s === "oggi") {
       sobrioNote = false;
@@ -8548,7 +8633,7 @@
       '<div class="missions">' + PROVE.map(function (p, k) {
         var x = r[p[0]], opt = proveOptional(p[0]);
         return '<button class="mission' + (x && x.pct >= 55 ? " done" : "") + (opt ? " half" : "") + '" data-prova="' + p[0] + '"><span class="mi">' + (x && x.pct >= 55 ? "★" : p[2]) + "</span>" +
-          "<span><b>" + (k + 1) + ". " + p[1] + (opt ? " · opcional" : "") + "</b><small>" +
+          "<span><b>" + (k + 1) + " de " + PROVE.length + " · " + p[1] + (opt ? " · opcional" : "") + "</b><small>" +
           (x ? x.pct + " % · " + x.ok + " / " + x.n + (x.pct < 55 && !opt ? " · por debajo del mínimo" : "") : (EX.sub || {})[p[0]] || "") +
           "</small></span><span class=\"go\">›</span></button>";
       }).join("") + "</div>";
@@ -10115,8 +10200,8 @@
       lessonCut: function (n) { LES_CUT = n; },
       // the missions of a week, as the percorso shows them (test_misiones)
       plan: function (week) {
-        return weekPlan(course.weeks[week - 1]).map(function (x) {
-          return { kind: x.kind, arg: x.arg == null ? null : String(x.arg), done: !!x.done, half: !!x.half, opt: !!x.opt, title: x.title, sub: x.sub };
+        var pw = course.weeks[week - 1]; return conCuenta(weekPlan(pw), pw).concat(conCuenta(caminoExtra(pw, false), pw)).map(function (x) {
+          return { kind: x.kind, arg: x.arg == null ? null : String(x.arg), done: !!x.done, half: !!x.half, opt: !!x.opt, title: x.title, sub: x.sub, cuanto: x.cuanto || "" };
         });
       },
       // open a mission as its button does

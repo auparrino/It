@@ -170,10 +170,10 @@
       ],
       vf: [
         ["Luca è un cuoco di Palermo.", "vero"],
-        ["Il ristorante apre alle otto.", "falso", "Alle undici, ma arrivo alle otto."],
+        ["Il ristorante apre alle otto.", "falso", "\"Quando apri la mattina?\" \"Alle undici, ma arrivo alle otto.\""],
         ["Luca abita vicino al porto.", "non si dice"],
-        ["Luca cucina soprattutto carne.", "falso", "Pesce, soprattutto"],
-        ["La nonna di Luca lavora con lui.", "non si dice"]
+        ["Luca cucina soprattutto carne.", "falso", "\"Che cosa cucini di solito?\" \"Pesce, soprattutto. E la pasta con le sarde.\""],
+        ["La nonna di Luca abita a Palermo.", "non si dice"]
       ],
       hunt: { label: "Tocá las palabras interrogativas", targets: ["chi", "dove", "quando", "che", "quanti", "perché", "come", "cosa"], skip: ["perché amo"] } },
 
@@ -198,7 +198,7 @@
       ],
       vf: [
         ["La nonna ha già molti libri.", "vero"],
-        ["I nipoti regalano un libro alla nonna.", "falso", "No, la nonna ha già tanti libri e non li legge più"],
+        ["I nipoti regalano un libro alla nonna.", "falso", "Marco chiama il fioraio e gli chiede un'orchidea bianca."],
         ["L'orchidea costa molto.", "non si dice"],
         ["Il fioraio è un amico di Marco.", "non si dice"],
         ["La nonna ha un balcone grande.", "non si dice"]
@@ -644,7 +644,7 @@
       ],
       vf: [
         ["Anna e Luca sono partiti da Padova.", "vero"],
-        ["Luca ha comprato una maschera.", "falso", "Anna ha comprato una maschera per sua sorella"],
+        ["Luca ha comprato una maschera.", "falso", "Anna ha comprato una maschera per sua sorella, Luca ha fatto molte foto."],
         ["A Murano hanno comprato due bicchieri.", "non si dice"],
         ["A Venezia Anna e Luca hanno mangiato pesce.", "vero"],
         ["L'osteria è vicino a piazza San Marco.", "non si dice"]
@@ -751,7 +751,7 @@
         ["¿Por qué no comió al mediodía?", ["no tenía plata", "no tenía tiempo", "no tenía hambre", "no tenía llaves"], "no tenía plata"]
       ],
       vf: [
-        ["La mattina non ha mangiato niente.", "vero"],
+        ["È andato al lavoro senza fare colazione.", "vero"],
         ["A pranzo ha mangiato un panino.", "falso", "A pranzo non ho mangiato neanche un panino"],
         ["Un amico è arrivato con le chiavi.", "non si dice"],
         ["Il capo era già in ufficio.", "falso", "Il capo non c'era ancora"],
@@ -807,7 +807,7 @@
         ["Marco lavora in banca.", "vero"],
         ["Marco vorrebbe un ristorante in montagna.", "falso", "Vorrei aprire un piccolo ristorante al mare."],
         ["Paolo sa cucinare molto bene.", "non si dice"],
-        ["Paolo vuole lavorare con Marco in cucina.", "falso", "Forse... ma solo come cliente!"],
+        ["Paolo vuole lavorare con Marco in cucina.", "falso", "Marco ride: \"Hai ragione. Però almeno sarei libero. Tu verresti a lavorare con me?\" \"Forse... ma solo come cliente!\""],
         ["Marco sa già cucinare bene.", "falso", "dovresti imparare a cucinare!"]
       ],
       hunt: { label: "Tocá los verbos en condizionale", targets: ["piacerebbe", "vorrei", "apriresti", "cucinerei", "guarderei", "sarebbe", "dovresti", "potrebbe", "sarei", "verresti"] } },
@@ -831,7 +831,7 @@
       ],
       vf: [
         ["Il signor Bepi vende la frutta.", "vero"],
-        ["Compra un chilo di parmigiano.", "falso", "Ne vorrei due etti"],
+        ["Compra un chilo di parmigiano.", "falso", "\"Il parmigiano? Ne vorrei due etti.\""],
         ["Lucia vende il pesce al mercato.", "non si dice"],
         ["Al banco del pesce ci sono sempre molte persone.", "vero"],
         ["Al mercato Lucia parla anche dei figli.", "vero"]
@@ -963,9 +963,9 @@
       ],
       vf: [
         ["Luca non è andato al concerto.", "vero"],
-        ["Luca ha perso il treno.", "falso", "Ho avuto la febbre tutta la notte."],
+        ["Luca ha perso il treno.", "falso", "Stamattina Luca ha telefonato: \"Scusate! Mi dispiace che siate rimasti ad aspettarmi. Ho avuto la febbre tutta la notte.\""],
         ["Il concerto è finito a mezzanotte.", "non si dice"],
-        ["Paolo pensa che Luca sia malato.", "falso", "Penso che se ne sia dimenticato"],
+        ["Paolo pensa che Luca sia malato.", "falso", "\"Penso che se ne sia dimenticato\", risponde Paolo."],
         ["Gli amici hanno aspettato Luca per un'ora.", "non si dice"]
       ],
       hunt: { label: "Tocá los auxiliares del congiuntivo passato", targets: ["abbia", "sia", "siate"] } },
@@ -1041,7 +1041,7 @@
       ],
       vf: [
         ["Luca costruirebbe un parco giochi.", "vero"],
-        ["Marco vorrebbe cominciare la scuola alle otto.", "falso", "Se comandassi io, la scuola comincerebbe alle dieci!"],
+        ["Marco vorrebbe cominciare la scuola alle otto.", "falso", "Marco, invece, ride: \"Se comandassi io, la scuola comincerebbe alle dieci!\""],
         ["La maestra conosce il sindaco.", "non si dice"],
         ["Giulia pensa alle persone senza casa.", "vero"],
         ["È Luca che vuole chiudere le strade.", "falso", "\"Avremmo chiuso le strade alle macchine\", dice Giulia"]
@@ -1253,7 +1253,7 @@
       ],
       vf: [
         ["Luca ha smesso di fumare.", "vero"],
-        ["Luca si è iscritto a un corso di chitarra.", "falso", "non è riuscito a trovare il tempo"],
+        ["Luca si è iscritto a un corso di chitarra.", "falso", "Ha anche pensato di iscriversi a un corso di chitarra, ma non è riuscito a trovare il tempo."],
         ["Luca ha perso cinque chili.", "non si dice"],
         ["Adesso Luca si sveglia presto.", "vero"],
         ["Anche la moglie corre ogni mattina.", "non si dice"]
