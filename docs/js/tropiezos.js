@@ -67,6 +67,7 @@
     var GR = ((root.LANG || {}).rules || {}).gender; if (GR && GR.size && !GR.size() && root.Juez && root.Juez.curso) GR.learn(root.Juez.curso);
     var c = root.Hoja.compara(given, answer), W = function (s) { return String(s).trim().split(/\s+/).map(pela).filter(Boolean); }, U = { low: low, norm: norm, verbo: function (w) { return (root.Devolucion && root.Devolucion.verbo ? root.Devolucion.verbo(w) : null) || []; } };
     var ga = W(given), ta = W(answer), junta = function (l) { return l.map(norm).sort().join(" "); }, sal = function (o) { return o ? { label: o.l, hint: o.p, exp: o.e, d: o.d || "" } : null; };
+    if (!ga.length || !ta.length) return null;             // a sign on its own («·», «;»): no words to compare
     // the same words: only the order changes
     if (ga.length === ta.length && junta(ga) === junta(ta)) return D.orden ? sal(D.orden(ga, ta, String(answer), week || 52, U)) : null;
     if (!c.mal.length && c.bien.length === 1 && D.falta) return sal(D.falta(pela(c.bien[0]), ta, c.b.findIndex(function (x) { return x.x; }), week || 52, U));

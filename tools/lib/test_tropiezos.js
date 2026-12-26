@@ -65,5 +65,17 @@ Object.keys(CASOS).forEach(function (l) {
   ok(dicho / tot > 0.55, l + ": solo " + dicho + " de " + tot + " cambios tienen su regla");
   console.log("  " + l + ": " + dicho + " de " + tot + " cambios de una palabra chica, con su regla");
 });
+// Every wrong option of the four courses is judged without breaking (el51-031: the options are signs, not words).
+["it", "pt", "de", "el"].forEach(function (l) {
+  var x = pack(l);
+  pack.data(l, "course.json").items.forEach(function (it) {
+    if (!it.options || it.type === "listen") return;
+    it.options.forEach(function (o) {
+      if (String(o) === String(it.answer)) return;
+      var e = ""; try { x.Juez.juzga(it, o, { semana: 52 }); } catch (err) { e = err.message; }
+      ok(!e, l + " " + it.id + " «" + o + "»: la corrección se rompe: " + e);
+    });
+  });
+});
 console.log("los tropiezos   controles: " + n + "   errores: " + mal);
 process.exit(mal ? 1 : 0);
