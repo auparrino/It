@@ -11,7 +11,7 @@
   "use strict";
   root.RAZONES_DATA = {
     "1|La sigma final y cómo escribir en griego": "Es la misma letra con dos dibujos, y suena igual. La *ς* marca el final de la palabra, como una mayúscula marca el principio. Viene de la escritura a mano, donde el último trazo se soltaba.",
-    "2|μπ, ντ, γκ: la b, la d y la g duras": "La *β*, la *δ* y la *γ* antiguas se ablandaron: hoy suenan «v», «d» de «dedo» y «g» suave. El griego se quedó sin letra para la «b» fuerte, y la arma con dos: la nariz de la *μ* y el golpe de la *π* juntos.",
+    "2|μπ, ντ, γκ: la b, la d y la g duras": "La *β*, la *δ* y la *γ* antiguas se ablandaron: hoy suenan «v», «d» de «nada» y «g» suave. El griego se quedó sin letra para la «b» fuerte, y la arma con dos: la nariz de la *μ* y el golpe de la *π* juntos.",
     "2|αυ y ευ: «av / ev» o «af / ef»": "La *υ* se volvió una consonante, y se contagia de la que sigue. Delante de una vocal o de un sonido con voz vibra, «v»; delante de *κ, π, τ, σ*, que no vibran, tampoco vibra, «f».",
     "2|Las cinco «i» y las letras dobles": "Hace dos mil años sonaban distinto. Con el tiempo las cinco se juntaron en una sola «i», pero la escritura guardó la diferencia. Por eso la ortografía muestra de qué familia es la palabra, y no se deduce del sonido.",
     "2|El verbo είμαι: ser y estar": "El castellano partió la idea en dos con el latín *esse* y *stare*. El griego no la partió: dice que algo es de cierta manera, sin aclarar si es para siempre. Si hace falta, lo aclara el resto de la frase.",
@@ -50,7 +50,7 @@
     "22|Όταν φτάσω: «cuando llegue»": "Llegar pasa una vez y todavía no pasó: raíz de una vez, sin nada más. El griego no tiene un modo aparte como el subjuntivo, y *όταν* ya dice que falta. Por eso no lleva *θα*.",
     "23|Πιο… από: más… que": "*Από* es «desde»: la comparación se mide desde el otro. *Πιο ψηλός από τον Νίκο*, «más alto partiendo de Nico». Como es una preposición, lo que sigue va en acusativo.",
     "24|Ότι y πως: lo que se sabe, se dice o se cree": "El griego tiene tres «que» porque hacen tres trabajos: *που* describe algo, *ότι* trae una información, *να* trae algo que se quiere o se puede. El castellano usa «que» en los tres y deja que el modo del verbo lo aclare.",
-    "25|Βαριέμαι: el presente en -ιέμαι": "Son verbos en los que la acción se queda en quien la siente: aburrirse, acordarse, quejarse. El castellano lo marca con «me»; el griego, con el final, y por eso no lleva pronombre.",
+    "25|Βαριέμαι: el presente en -ιέμαι": "Son verbos en los que la acción se queda en quien la siente: aburrirse, amargarse, quejarse. El castellano lo marca con «me»; el griego, con el final, y por eso no lleva pronombre.",
     "28|Γράφεται: el verbo con las terminaciones de -μαι": "Es el mismo final de *πλένομαι*. En los dos casos la acción cae sobre el sujeto: uno se lava, una palabra se escribe. El castellano también usa lo mismo para las dos cosas, «se lava», «se escribe».",
     "30|Χαλασμένο: un adjetivo que sale del verbo": "Cuenta el resultado, no la acción: algo se rompió antes y así quedó. Como describe a una cosa, cambia con ella: *χαλασμένη πόρτα*, *χαλασμένο κινητό*.",
     "30|El gerundio no es el «estoy -ando»": "El presente griego ya muestra la acción en marcha: *γράφω* es «escribo» y «estoy escribiendo». El gerundio quedó libre para otra cosa: decir cómo o mientras qué se hace algo, *φεύγοντας*.",

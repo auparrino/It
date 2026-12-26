@@ -223,7 +223,7 @@
     vf.forEach(function (y) {
       var x = y[0], i = y[1];
       var a = (VF.hasOwnProperty(String(x[1]).toLowerCase()) && VF[String(x[1]).toLowerCase()]) || x[1];
-      var dice = x[2] || ((root.CITAS_VF || {})[ep.id] || {})[i] || "";      // where the text says so
+      var dice = pares(x[2] || ((root.CITAS_VF || {})[ep.id] || {})[i] || "");      // where the text says so
       out.push({ id: "lettura:" + ep.id + ":vf" + i, src: "lettura", ep: ep.id, type: "choice",
                  prompt: VF_CFG.prompt || "¿Verdadero, falso o no se dice?", stem: x[0], options: VF_OPTIONS.slice(),
                  answer: a, accept: [a], withText: true,
@@ -244,7 +244,24 @@
      guessed by the words in common, and one in four proved nothing. */
   function evidence(ep, it) {
     var m = /:(\d+)$/.exec(it.id || ""), c = (root.CITAS_DATA || {})[ep.id];
-    return m && c ? c[+m[1]] || "" : "";
+    return m && c ? pares(c[+m[1]] || "") : "";
+  }
+
+  /* A piece cut out of a dialogue can keep half of its quotation marks
+     («Ci lavora mia cugina.), and it is shown inside quotation marks: the one
+     that opens the piece goes, one that opens later is closed, and a closing
+     one with nothing to close goes too. */
+  function pares(s) {
+    [["\u00ab", "\u00bb"], s.indexOf("\u201e") >= 0 ? ["\u201e", "\u201c"] : ["\u201c", "\u201d"]].forEach(function (q) {
+      var abre = [], sobra = [], i;
+      for (i = 0; i < s.length; i++) {
+        if (s.charAt(i) === q[0]) abre.push(i);
+        else if (s.charAt(i) === q[1]) { if (abre.length) abre.pop(); else sobra.push(i); }
+      }
+      if (abre[0] === 0) { sobra.push(0); abre.shift(); }
+      s = s.split("").filter(function (c, k) { return sobra.indexOf(k) < 0; }).join("") + abre.map(function () { return q[1]; }).join("");
+    });
+    return s;
   }
 
   function byId(id) {
@@ -400,7 +417,7 @@
     glossFor: glossFor,
     mcTargets: mcTargets,
     mcOptions: mcOptions,
-    huntTargets: huntTargets, evidence: evidence,
+    huntTargets: huntTargets, evidence: evidence, pares: pares,
     gradeHunt: gradeHunt,
     session: session,
     byId: byId,

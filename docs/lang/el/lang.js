@@ -23,8 +23,8 @@
                 ["articulo", "los nombres propios llevan artículo: ο Νίκος, η Μαρία, η Ελλάδα"],
                 ["acusativo", "el acusativo cambia el artículo: βλέπω τον Νίκο, θέλω έναν καφέ"],
                 ["tilde", "el acento se escribe siempre: καλημέρα, ευχαριστώ"],
-                ["aspecto", "después de να y θα va el otro tema del verbo: θέλω να αγοράσω"],
-                ["negacion", "δεν con el indicativo, μην después de να"],
+                ["aspecto", "después de να y θα, si es una sola vez, el verbo cambia: αγοράζω → θέλω να αγοράσω"],
+                ["negacion", "«no» es δεν (δεν πάω), pero después de να es μην (να μην πάω)"],
                 ["ortografia", "cinco maneras de escribir «i»: η, ι, υ, ει, οι"],
                 ["falso_amigo", "falsos amigos: η εμπάθεια (rencor), ο ιδιώτης (particular), η σκάλα (escalera)"]];
 
@@ -91,7 +91,7 @@
 
     interlang: {
       title: "📓 Cuaderno de greñol",
-      blurb: "Las interferencias del español que se fosilizan. Verde: catorce días sin ese error.",
+      blurb: "Los errores que el castellano te hace cometer y que, si nadie los corrige, se quedan. Verde: catorce días sin ese error.",
       list: function () { return (root.Diagnosi && root.Diagnosi.GRENOL) || GREÑOL; }
     },
 

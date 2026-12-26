@@ -29,6 +29,16 @@ function entera(t, c) { var q = plano(c), i = t.indexOf(q); return !(MES.test(q)
       if (a[2]) ok(a[2].split(/\s*…\s*/).every(function (p) { return t.indexOf(plano(p)) >= 0; }), l + " " + e.id + ": «" + a[2] + "» no está así en el texto");
     });
   });
+  // the piece is shown inside quotation marks: whatever it brings of its own comes in pairs (Letture.pares)
+  var pares = x.Letture.pares, cuenta = function (z, c) { return z.split(c).length; };
+  [["«Ci lavora lei.", "Ci lavora lei."], ["dice. «Ci lavora", "dice. «Ci lavora»"], ["non fumo!»", "non fumo!"], ["la «speranza» è", "la «speranza» è"], ["“As telas.", "As telas."]].forEach(function (z) {
+    ok(pares(z[0]) === z[1], l + ": las comillas de «" + z[0] + "» quedan «" + pares(z[0]) + "»");
+  });
+  [x.CITAS_DATA, x.CITAS_VF].forEach(function (C) {
+    Object.keys(C || {}).forEach(function (id) { Object.keys(C[id]).forEach(function (i) {
+      var z = pares(C[id][i] || ""); ok(cuenta(z, "«") === cuenta(z, "»"), l + " " + id + ": «" + z + "» tiene una comilla sin pareja");
+    }); });
+  });
   // the questions of comprehension: the piece of the text that answers each (citas_data.js)
   var citas = x.CITAS_DATA || {}, vacias = 0, preg = 0;
   x.Letture.EPISODI.concat((x.Reale || {}).DATA || [], (x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {

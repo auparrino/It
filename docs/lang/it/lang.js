@@ -72,7 +72,7 @@
        que se fosilizan; las claves son categorías de diagnosi.js. */
     interlang: {
       title: "📓 Cuaderno itañol",
-      blurb: "Las interferencias del español que se fosilizan (Della Putta). Verde: catorce días sin ese error.",
+      blurb: "Los errores que el castellano te hace cometer y que, si nadie los corrige, se quedan. Verde: catorce días sin ese error.",
       list: [["a_personale", "«a» personal: conosco Jorge, no «a Jorge»"], ["doppie", "dobles: nonno / nono"],
              ["accento", "è / e, vocales abiertas y cerradas"], ["ausiliare", "essere / avere"],
              ["participio_accordo", "sono andata: el participio concuerda"], ["ci_ne", "ci y ne"],
