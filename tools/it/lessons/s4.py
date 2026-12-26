@@ -1035,6 +1035,7 @@ LESSONS = {
     "why": "Es el imperfetto de los diarios: cuenta lo que pasó una vez como si lo estuvieras viendo."}],
   "r": ("En las biografías y en las crónicas, lo que pasó se cuenta en presente: *Dante **nasce**"
    " a Firenze nel 1265*. En castellano también, y da la sensación de estar viéndolo."),
+  "p": ["Los diarios hacen algo más raro: cuentan en *imperfetto* lo que pasó una sola vez. *Il giorno dopo, il ministro **si dimetteva*** es «al día siguiente, el ministro renunció», no «renunciaba». Sirve para leer: al escribir, usá *si è dimesso*."],
   "ex": [["Dante *nasce* a Firenze nel 1265 e *muore* a Ravenna nel 1321.",
     "Dante nace en Florencia en 1265 y muere en Rávena en 1321."],
    ["Nel 1860 Garibaldi *parte* da Quarto con mille uomini.", "En 1860 Garibaldi parte de Quarto con mil hombres."],
@@ -1192,6 +1193,7 @@ LESSONS = {
  {"h": "Malgrado, laddove, ove: solo para leer",
   "r": ("Los vas a encontrar en textos formales. *Malgrado* es «a pesar de»; *ove* y *laddove*, "
    "«donde» o «en caso de que». Alcanza con reconocerlos."),
+  "p": ["También hay dos verbos que casi solo se leen, y casi siempre con «él» o «ellos». ***Urge** una risposta* es «hace falta una respuesta ya». ***Suole** arrivare tardi* es «suele llegar tarde»; al hablar se dice *di solito arriva tardi*. En los libros se llaman *difettivi*, porque les faltan formas."],
   "table": {"head": ["Conector", "Valor", "Ejemplo"],
    "rows": [["malgrado + sustantivo", "concesión (= nonostante)", "malgrado la pioggia"],
     ["laddove + adjetivo", "condición (= qualora)", "laddove possibile"],
