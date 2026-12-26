@@ -16,12 +16,26 @@
       ["1961 *ist sie* in Jerusalem", "sie ist", "El verbo va segundo: si arranca el año, sigue *ist* y recién después *sie*."],
       ["Nein: *er ist* normal", "ist", "En alemán el pronombre no se omite: *er ist normal*, aunque digamos «es normal»."]
     ],
+    "w-02b": [
+      ["aber heute *ist sie* in Berlin", "sie ist", "*heute* ocupa el primer lugar: después va el verbo y recién después *sie*."],
+      ["Hier *sind* zwanzig Klingeln", "ist", "Son veinte: *sind*."],
+      ["Ich bin hier. *Wie* heißt du?", "Wer", "«¿**Cómo** te llamás?»: *wie*. *wer* es quién."],
+      ["Guten Tag! *Wer* sind Sie?»", "Wo", "Contesta con su nombre: preguntó quién, *wer*."],
+      ["Und Sie? *Wohnen* Sie hier", "Wohnst", "Le habla de *Sie*: la forma en *-en*."]
+    ],
     "w-03": [
       ["Wittenberg ist *keine* große Stadt", "nicht", "Negás «una ciudad», un sustantivo que iría con *eine*: *keine*, no *nicht*."],
       ["*Das* Haus ist alt", "Die", "«La casa», pero *Haus* es neutro: *das Haus*."],
       ["Die Bibel ist *ein* Buch", "eine", "*ein* concuerda con *Buch* (*das*), no con *die Bibel*."],
       ["«Das ist *nicht* gut", "kein", "*gut* es un adjetivo: se niega con *nicht*. *kein* va con sustantivos."],
       ["Jetzt ist *sie* auf Deutsch", "es", "Habla de *die Bibel*: el pronombre sigue al artículo, *die → sie*."]
+    ],
+    "w-03b": [
+      ["Hier ist *ein* Tisch, und hier", "eine", "*der Tisch*: *ein*, sin *-e*."],
+      ["Sie ist *eine* Freundin und", "ein", "*die Freundin* lleva *eine*."],
+      ["«Das ist *eine* Tür.»", "ein", "*die Tür*: *eine*. En castellano también es femenina."],
+      ["Zettel. Auch *die* Stühle, die", "der", "Son varias: en plural, siempre *die*."],
+      ["Mozart ist *eine* Katze", "ein", "*die Katze*: las palabras en *-e* suelen ser femeninas."]
     ],
     "w-04": [
       ["1796 ist *der* Vater tot", "den", "*Vater* es el sujeto de *ist*: nominativo, *der*. *den* es para el objeto."],
@@ -30,12 +44,26 @@
       ["1838 *beginnen sie* ein", "sie beginnen", "El verbo va segundo: después del año viene *beginnen* y después el sujeto."],
       ["Wilhelm macht *den* Buchstaben D", "der", "La letra es lo que él hace, el objeto: masculino en acusativo, *den*."]
     ],
+    "w-04b": [
+      ["«Haben Sie *einen* Hund und", "ein", "*der Hund* es lo que tenés: *ein* pasa a *einen*."],
+      ["Sie hat *eine* Schwester,", "einen", "*die Schwester* no cambia: *eine*."],
+      ["Hund hat sie *nicht*. Die Wohnung", "kein", "El perro ya está dicho adelante, con *einen*: se niega el verbo, *nicht*."],
+      ["hat *keine* Frau und", "nicht", "Negás «mujer», un sustantivo: *keine*."],
+      ["Heute kennt Olga *ihn* gut", "er", "A él lo conoce: *er* pasa a *ihn*."]
+    ],
     "w-05": [
       ["Gutenberg hat *eine* Idee", "einen", "*die Idee* es femenino: en acusativo no cambia. *einen* es solo para masculinos."],
       ["und druckt *ein* Buch", "einen", "*das Buch* es neutro: en acusativo sigue *ein*."],
       ["hat zwei *Spalten*, eine", "Spalte", "Son dos, plural: *die Spalte → zwei Spalten*."],
       ["1455 *verliert Gutenberg* einen", "Gutenberg verliert", "El verbo va segundo: arranca el año, sigue *verliert* y después el sujeto."],
       ["Was *kostet* eine Bibel heute", "kosten", "Preguntás por una sola (*eine Bibel*): *kostet*. *Was kosten…?* es para varias cosas."]
+    ],
+    "w-05b": [
+      ["Julia kauft *eine* Flasche", "ein", "*die Flasche* no cambia: *eine*."],
+      ["Die Flasche *kostet* auch", "kosten", "Una sola botella: *kostet*."],
+      ["Vier Flaschen, *ein* Euro", "eine", "*der Euro*: *ein*."],
+      ["Sie kauft *ein* Brot", "einen", "*das Brot* es neutro: en acusativo no cambia."],
+      ["Deutschland *kein* Müll. Viele", "nicht", "Negás «basura», un sustantivo: *kein*."]
     ],
     "w-06": [
       ["*Um* fünf Uhr ist die Nacht", "Am", "La hora va con *um*: *um fünf Uhr*. *am* es para los días y las partes del día."],
@@ -45,6 +73,14 @@
       ["*Am* Nachmittag, um halb vier", "Im", "Las partes del día van con *am*: *am Nachmittag*. *im* es para los meses."],
       ["Um zehn Uhr *schläft er*", "er schläft", "Arranca la hora: el verbo sigue segundo y *er* va detrás."]
     ],
+    "w-06b": [
+      ["*Um* Viertel nach zehn ist", "Am", "A una hora, *um*. *am* es para los días."],
+      ["Er *spricht* leise", "sprecht", "*sprechen* cambia con *er*: *er spricht*."],
+      ["sagt Carla, «*am* Montag arbeite", "um", "Los días llevan *am*."],
+      ["Meine Frau *schläft* bis elf", "schlaft", "*schlafen* suma puntitos con *sie*: *schläft*."],
+      ["Sie *liest* ein Buch", "lest", "*lesen* pasa a *ie* con *sie*: *liest*."],
+      ["um zwei *fährt sie* Fahrrad", "sie fährt", "Abre la hora: el verbo va segundo."]
+    ],
     "w-07": [
       ["ein Sonntag *im* April", "am", "Los meses van con *im*: *im April*. *am* es para los días: *am Sonntag*."],
       ["Hier *macht das Volk* die", "das Volk macht", "Arranca *hier*: el verbo va segundo y el sujeto, detrás."],
@@ -52,6 +88,13 @@
       ["Ein Mann kann *den Degen mitbringen*", "mitbringen den Degen", "Con un modal (*kann*), el infinitivo se va al final de todo."],
       ["auf dem Platz, *dürfen* sie nicht wählen", "müssen", "Los hombres no quieren: está prohibido, *nicht dürfen*. *nicht müssen* = no hace falta."],
       ["1990 *muss* das Bundesgericht", "musst", "En los modales, *er/sie/es* no lleva *-t*: *das Gericht muss*. *musst* va con *du*."]
+    ],
+    "w-07b": [
+      ["Aires und *will* nicht warten", "wollt", "*wollen* pasa a *will* con *er*."],
+      ["«*Darf* ich gehen?»", "Muss", "Pide permiso: *darf ich*."],
+      ["Bei Rot *muss* man warten", "darf", "Es una obligación: *muss*."],
+      ["«Kinder *können* uns sehen»", "kann", "Los chicos son varios: *können*."],
+      ["Jetzt *dürfen* Sie!»", "dürft", "A alguien de usted, *Sie dürfen*, y ahora está permitido."]
     ],
     "w-08": [
       ["fängt eine Pressekonferenz *an*.", "auf", "El verbo es *anfangen* (empezar): *an-* se separa y va al final."],
@@ -61,12 +104,28 @@
       ["*Um* halb zwölf macht", "Am", "La hora va con *um*: *um halb zwölf* (a las once y media)."],
       ["Harald Jäger das Tor *auf*.", "zu", "La gente pasa y el muro queda abierto: *aufmachen*, abrir. *zumachen* es cerrar."]
     ],
+    "w-08b": [
+      ["Martín ruft Jonas *an*: «Ich", "auf", "Llamar por teléfono es *anrufen*: *an* al final."],
+      ["Kommst du *mit*?»", "an", "Venir con alguien es *mitkommen*. *ankommen* es llegar."],
+      ["Jonas macht den Kalender *auf*.", "zu", "*aufmachen* es abrir; *zumachen*, cerrar."],
+      ["am Samstag *lädt meine Schwester* mich", "meine Schwester lädt", "Abre el día: el verbo va segundo, y después la hermana."],
+      ["Martín zu Hause *fern*. Es ist", "an", "Mirar tele es *fernsehen*: *fern* al final."],
+      ["Es ist *halb fünf*. Ich bringe", "halb vier", "Son las 16:30: *halb* mira la hora que viene, las cinco."]
+    ],
     "w-09": [
       ["*Im* Dezember 1784", "Am", "Los meses van con *im*. *am* es para los días: *am Montag*."],
       ["Für Kant *denken viele* nicht", "viele denken", "Arranca *für Kant*: el verbo va segundo y el sujeto, detrás."],
       ["Frag! *Lies*!", ["Lest", "Liest"], "Le habla a *du*, como en *denk* y *frag*: *du liest → Lies!* *Lest!* es para varios."],
       ["zitiert ihn: «*Räsoniert*, so viel ihr", "Räsonier", "El rey les habla a varios (*ihr wollt*): el imperativo de *ihr* termina en *-t*."],
       ["Und Sie? *Antworten Sie* selbst", "Antwortet", "Con *Sie*, el imperativo es verbo + *Sie*. *Antwortet!* es para *ihr*."]
+    ],
+    "w-09b": [
+      ["Nachbarn! *Machen* Sie bitte", "Macht", "Trata a todos de usted: *machen Sie*."],
+      ["Schulz! *Seien* Sie bitte leise", "Seid", "De usted, *sein* da *seien Sie*. *seid* es para amigos."],
+      ["Hallo, zweiter Stock! *Nehmt* eure", "Nimm", "Les habla a varios, *eure*: *nehmt*."],
+      ["«Tom! *Lies* Zettel 2!", "Lest", "Tom es uno solo: *lies*."],
+      ["«*Seid* doch nett", "Sei", "Le habla a todos los vecinos: *seid*."],
+      ["*Gib* mir bitte das Rezept", "Gebt", "Le habla solo a Erika: *gib*."]
     ],
     "w-10": [
       ["*Sein* Haus ist groß", "Ihr", "El dueño es Goethe, un hombre: *sein*. *ihr* es «su» de ella o de ellos."],
@@ -75,6 +134,14 @@
       ["schreibt oft *in* der Nacht", "an", "*am Morgen, am Abend*, pero la noche es la excepción: *in der Nacht*."],
       ["*Seine* Frau Charlotte", "Ihre", "Manda el dueño, y es Schiller: *sein-*. La *-e* la pone *Frau*; «ihre Frau» sería la de ella."],
       ["Heute sind *ihre* Häuser", "seine", "Son las casas de los dos: «su» de ellos es *ihr-*. *seine* sería de uno solo."]
+    ],
+    "w-10b": [
+      ["drei: Lena, *ihr* Hund und", "sein", "El perro es de Lena, una mujer: *ihr*."],
+      ["Das ist *unsere* Küche", "unser", "*die Küche*: *unsere*, con *-e*."],
+      ["aber gemütlich. *Dein* Zimmer", "Deine", "*das Zimmer*: *dein*, sin nada."],
+      ["aber *keinen* Tisch", "kein", "*der Tisch*, y es lo que no hay: *keinen*."],
+      ["das ist *dein* Regal. Das", "deine", "*das Regal*: *dein*, sin nada."],
+      ["Der Hund sucht *seinen* Ball", "sein", "La pelota es de él y es lo que busca: *seinen*."]
     ],
     "w-11": [
       ["Dann hat er *kein* Geld", "nicht", "*Geld* va sin artículo: un sustantivo así se niega con *kein*."],
@@ -85,6 +152,14 @@
       ["Hat der Plan *funktioniert*", "funktionieren", "Con *hat* va el participio. Los de *-ieren* no llevan *ge-*: *funktioniert*."],
       ["haben weiter *gewonnen*. Aber", "gewinnen", "*haben* + participio: *gewinnen → gewonnen*. El infinitivo va con los modales."]
     ],
+    "w-11b": [
+      ["Am Montag *hat der Postbote* geklingelt", "der Postbote hat", "Abre el día: el verbo va segundo."],
+      ["sie einen Zettel *gefunden*: «Ihr", "finden", "*finden* → *gefunden*, y cierra la frase."],
+      ["ersten Stock *gefragt*. Herr", "fragt", "Con *hat* va el participio: *gefragt*."],
+      ["hat Olga viel *erzählt* und", "erzählen", "Con *hat* va el participio. *erzählen* no lleva *ge-*: *erzählt*."],
+      ["ein Student Musik *gemacht*, und", "macht", "*machen* es regular: *gemacht*."],
+      ["*Drei Jahre hat Clara* hier", "Drei Jahre Clara hat", "*Drei Jahre* ocupa el primer lugar: después, *hat*."]
+    ],
     "w-12": [
       ["Die Hanse war *kein* Staat", "nicht", "«No era un Estado»: el sustantivo iría con *ein*, y eso se niega con *kein*."],
       ["Sie *hatte* keinen König", "war", "*keinen* es acusativo, algo que se tiene: *hatte*, el pasado de *haben*."],
@@ -93,6 +168,14 @@
       ["Lüneburg ist *über Lübeck nach Norden gegangen*", "gegangen über Lübeck nach Norden", "El participio va al final de todo, después de los lugares."],
       ["Danach *ist* die Hanse", "hat", "*verschwinden* (desaparecer) es un cambio de estado: Perfekt con *sein*."]
     ],
+    "w-12b": [
+      ["Letztes Jahr *ist* Diego mit", "hat", "Viajó de un lugar a otro: *ist … gefahren*."],
+      ["Der Zug *war* lang", "hatte", "«Era largo»: *war*."],
+      ["Kaffee getrunken. Seine Tasche *ist* in Wagen", "hat", "*bleiben* va con *sein*, aunque no se mueva."],
+      ["In Hamm ist etwas *passiert*: Aus", "passieren", "Con *ist* va el participio, y *passieren* no lleva *ge-*."],
+      ["ausgestiegen und *hat* die Bahn", "ist", "Llamar no es moverse: *hat … angerufen*."],
+      ["Eine Stunde später *ist Diego* in Köln", "Diego ist", "Abre el tiempo: el verbo va segundo."]
+    ],
     "w-13": [
       ["gehören jetzt *seiner* Tochter", "seine", "*gehören* pide dativo: *die Tochter → seiner Tochter*."],
       ["Das gefällt *vielen* Fürsten", "viele", "*gefallen* pide dativo, y en plural es *-en*: *vielen Fürsten*."],
@@ -100,6 +183,14 @@
       ["Sie sucht *ihren* Töchtern", "ihre", "Les busca maridos a las hijas: el «a quién» es dativo plural, *ihren Töchtern*."],
       ["1774 gibt sie *dem* Land", "das", "Le da algo al país: el «a quién» va en dativo, *das Land → dem Land*."],
       ["nicht nur *den* Reichen", "die", "*gehören* pide dativo; en plural, *die → den*."]
+    ],
+    "w-13b": [
+      ["Oma Inés schenkt *ihrer* Enkelin", "ihre", "La nieta recibe: *ihre* pasa a *ihrer*."],
+      ["Clara schenkt *der* Tante", "die", "La tía recibe: *die Tante* pasa a *der Tante*."],
+      ["sie die Vase *dem* Nachbarn", "den", "El vecino recibe: *dem*, y *Nachbarn* con *-n*."],
+      ["schenkt sie *einem* Freund", "einen", "El amigo recibe: *einem*."],
+      ["Alle gratulieren *ihr*. Ein", "sie", "*gratulieren* pide *ihr*."],
+      ["Die gefällt *mir*! Genau", "mich", "*gefallen* va con *mir*, como «me gusta»."]
     ],
     "w-14": [
       ["In *die* Paulskirche", "der", "Contesta *wohin?*, adónde van: acusativo, *in die*."],

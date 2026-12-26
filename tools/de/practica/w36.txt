@@ -5,8 +5,8 @@ E | Die gestern ___ Studie ist interessant. | veröffentlichte / veröffentlicht
 E | Mit dem neu ___ Bericht sind alle zufrieden. | veröffentlichten / veröffentlichte / veröffentlicht | *Dem* pide *-en*.
 X | Die im Garten {spielen Kinder=spielenden Kinder} sind laut. | Delante de *Kinder* no va el verbo común: va *spielend* + *-en*.
 # 1
-P | ¿A qué palabra pertenece el «der» del principio? | der um acht Uhr in Berlin angekommene Zug | a *Zug* / a *Uhr* / a *Berlin* | El artículo espera a su sustantivo, que está al final: *der … Zug*.
-P | ¿A qué palabra pertenece el «die» del principio? | die vom Ministerium im Mai veröffentlichte Studie | a *Studie* / a *Mai* / a *Ministerium* | *Die … Studie*: todo lo del medio la describe.
+P | ¿A qué palabra pertenece el «der» del principio? | der um acht Uhr in Berlin angekommene Zug | a «Zug» / a «Uhr» / a «Berlin» | El artículo espera a su sustantivo, que está al final: *der … Zug*.
+P | ¿A qué palabra pertenece el «die» del principio? | die vom Ministerium im Mai veröffentlichte Studie | a «Studie» / a «Mai» / a «Ministerium» | *Die … Studie*: todo lo del medio la describe.
 P | ¿Qué se está renovando? | Ein seit zehn Jahren geschlossenes Kino wird renoviert. | un cine / diez años / una ciudad | *Ein … Kino*: lo del medio dice cómo estaba.
 # 2
 Q | Abrilo con una relativa. | die im Büro arbeitenden Kollegen | die Kollegen, die im Büro arbeiten | *-nd* es lo que están haciendo: *die … arbeiten*, con el verbo al final.

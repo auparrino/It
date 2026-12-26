@@ -13,6 +13,14 @@
       o: ["porque empieza con una palabra W", "porque se contesta con sí o no", "porque el sujeto está en plural"], a: 1,
       x: "En la pregunta de sí o no el verbo va primero y el sujeto, después: *Ist er…?*" }
   ],
+  "w-02b": [
+    { t: "heißt", n: 1, w: 2, q: "¿Por qué Marta dice *Wie heißt du?* y no «Wie heißen Sie?»?",
+      o: ["porque Paul es un amigo", "porque Paul es mayor", "porque son dos personas"], a: 0,
+      x: "A un amigo se le dice *du*: *du heißt*. *Sie heißen* es para alguien que tratás de usted." },
+    { t: "wohnen", n: 1, w: 2, q: "¿Por qué el verbo va primero en *Wohnen Sie hier?*",
+      o: ["porque pregunta por un lugar", "porque se contesta con sí o no", "porque es una orden"], a: 1,
+      x: "Sin palabra que pregunte, el verbo abre: *Wohnen Sie…?*" }
+  ],
   "w-03": [
     { t: "das", n: 3, w: 3, q: "¿Por qué dice *das Zimmer* y no «die», si en castellano es «la habitación»?",
       o: ["porque Zimmer es masculino", "porque Zimmer está en plural", "porque Zimmer es neutro"], a: 2,
@@ -23,6 +31,14 @@
     { t: "keine", n: 1, w: 3, q: "¿Por qué dice *keine große Stadt* y no «nicht große Stadt»?",
       o: ["porque niega un nombre que iría con *eine*", "porque niega un verbo y no un nombre", "porque niega un nombre propio"], a: 0,
       x: "Un sustantivo que iría con *ein* o *eine* se niega con *kein* o *keine*." }
+  ],
+  "w-03b": [
+    { t: "die", n: 3, w: 3, q: "¿Por qué dice *die Stühle*, si la silla es *der Stuhl*?",
+      o: ["porque es femenina", "porque está primero", "porque son varias"], a: 2,
+      x: "En plural, el artículo es siempre *die*: *der Stuhl, die Stühle*." },
+    { t: "kein", n: 2, w: 3, q: "¿Por qué dice *Mozart ist kein Mann* y no «nicht ein Mann»?",
+      o: ["porque «no es un» es una palabra", "porque Mozart es un nombre", "porque *nicht* va con mujeres"], a: 0,
+      x: "«No un» se dice *kein*: *ein* con una *k* adelante." }
   ],
   "w-04": [
     { t: "einen", n: 1, w: 4, q: "¿Por qué dice *einen Plan* y no «ein Plan»?",
@@ -35,6 +51,14 @@
       o: ["porque su plural solo pone diéresis", "porque acá está en singular", "porque es una palabra extranjera"], a: 0,
       x: "El plural alemán tiene varios modelos y la *-s* es poco común: *der Bruder* → *die Brüder*, como *Apfel* → *Äpfel*." }
   ],
+  "w-04b": [
+    { t: "einen", n: 3, w: 4, q: "¿Por qué dice *Einen Hund hat sie nicht* y no «Ein Hund»?",
+      o: ["porque el perro va primero", "porque el perro es lo que tiene", "porque el perro es de otro"], a: 1,
+      x: "Lo que tenés va en acusativo, aunque abra la frase: *einen Hund*." },
+    { t: "keine", n: 1, w: 4, q: "¿Por qué dice *keine Zeit* y no «nicht Zeit»?",
+      o: ["porque niega un verbo", "porque *Zeit* es plural", "porque niega un sustantivo"], a: 2,
+      x: "A un sustantivo sin *der* o *die* se lo niega con *kein-*: *keine Zeit*." }
+  ],
   "w-05": [
     { t: "eine", n: 1, w: 4, q: "¿Por qué dice *eine Idee* y no «einen Idee», si es lo que tiene?",
       o: ["porque Idee es masculino", "porque Idee es femenino", "porque Idee es neutro"], a: 1,
@@ -45,6 +69,14 @@
     { t: "kauft", n: 1, w: 2, q: "¿Por qué *kauft* va antes de *die Universität*?",
       o: ["porque «1978» ocupa el primer lugar", "porque la oración es una pregunta", "porque la oración es una orden"], a: 0,
       x: "El verbo va segundo: si la oración abre con el año, el sujeto pasa detrás del verbo." }
+  ],
+  "w-05b": [
+    { t: "fünfundzwanzig", n: 1, w: 5, q: "¿Por qué 25 se dice *fünfundzwanzig*?",
+      o: ["porque primero va el cinco", "porque primero va el veinte", "porque es un precio"], a: 0,
+      x: "Los números de dos cifras se dicen al revés: cinco-y-veinte." },
+    { t: "cent", n: 1, w: 5, q: "¿Por qué dice *neunundzwanzig Cent* y no «Cents»?",
+      o: ["porque es menos de un euro", "porque detrás de un número no cambia", "porque está escrito en letras"], a: 1,
+      x: "Con un número, *Euro* y *Cent* quedan igual: *zehn Euro, acht Cent*." }
   ],
   "w-06": [
     { t: "schläft", n: 1, w: 6, q: "¿Por qué dice *Kant schläft* y no «Kant schlaft»?",
@@ -57,6 +89,14 @@
       o: ["porque el sombrero es lo que agarra", "porque el sombrero es el sujeto", "porque Hut es neutro"], a: 0,
       x: "El objeto directo va en acusativo, y el masculino cambia: *der Hut* → *den Hut*." }
   ],
+  "w-06b": [
+    { t: "isst", n: 1, w: 6, q: "¿Por qué dice *sie isst* y no «sie esst»?",
+      o: ["porque son muchos fideos", "porque es domingo", "porque la vocal cambia con *sie*"], a: 2,
+      x: "*essen* pasa de *e* a *i* con *du* y con *er/sie*: *sie isst*." },
+    { t: "halb", n: 1, w: 6, q: "*Um halb vier*: ¿a qué hora vuelve Herr Krause?",
+      o: ["a las tres y media", "a las cuatro y media", "a las cuatro menos cuarto"], a: 0,
+      x: "*halb* mira la hora que viene: *halb vier* son las 3:30." }
+  ],
   "w-07": [
     { t: "mitbringen", n: 1, w: 7, q: "¿Por qué *mitbringen* va al final, lejos de *kann*?",
       o: ["porque la oración es una pregunta", "porque todo verbo cierra la oración", "porque con un modal el infinitivo cierra"], a: 2,
@@ -67,6 +107,14 @@
     { t: "darf", n: 1, w: 7, q: "¿Por qué dice *wer darf* y no «wer darft»?",
       o: ["porque los modales van así con *er*", "porque *wer* pide el verbo en plural", "porque la *-t* se pierde al preguntar"], a: 0,
       x: "En presente, los modales van igual con *ich* y con *er/sie/es*, sin *-t*: *er darf, er kann, er muss*. *Wer* va como *er*." }
+  ],
+  "w-07b": [
+    { t: "warten", n: 1, w: 7, q: "¿Por qué *warten* va al final y no cambia?",
+      o: ["porque es una pregunta", "porque ya cambió *will*", "porque habla de ahora"], a: 1,
+      x: "Con *will, muss, kann…*, ese es el que cambia, y el otro va al final en infinitivo." },
+    { t: "darf", n: 1, w: 7, q: "¿Por qué pregunta *Darf ich gehen?* y no «Kann ich»?",
+      o: ["porque pregunta si es capaz", "porque pregunta si hace falta", "porque pregunta si está permitido"], a: 2,
+      x: "*dürfen* es tener permiso; *können* es poder, ser capaz." }
   ],
   "w-08": [
     { t: "auf", n: 1, w: 8, q: "¿Por qué hay un *auf* solo al final de la oración?",
@@ -79,6 +127,14 @@
       o: ["porque es neutro y es el objeto", "porque es masculino y es el sujeto", "porque es masculino y es el objeto"], a: 2,
       x: "*kein* se comporta como *ein*: con un objeto directo masculino pasa a *keinen*." }
   ],
+  "w-08b": [
+    { t: "ein", n: 1, w: 8, q: "¿Por qué *ein* queda suelto en *kaufe ich ein*?",
+      o: ["porque es parte de *einkaufen*", "porque falta el sustantivo", "porque compra una sola cosa"], a: 0,
+      x: "*einkaufen* se parte: *kaufe* va segundo y *ein*, al final." },
+    { t: "lädt", n: 1, w: 8, q: "¿Por qué dice *lädt* y no «ladt»?",
+      o: ["porque es una pregunta", "porque la vocal cambia con *sie*", "porque son dos personas"], a: 1,
+      x: "*einladen* suma los puntitos con *du* y con *er/sie*: *sie lädt … ein*." }
+  ],
   "w-09": [
     { t: "lies", n: 1, w: 9, q: "¿Por qué dice *Lies!* y no «Les!»?",
       o: ["porque sale de la forma de *ihr*", "porque sale de la forma de *du*", "porque sale de la forma de *wir*"], a: 1,
@@ -89,6 +145,14 @@
     { t: "ihn", n: 1, w: 4, q: "¿Por qué dice *Kant zitiert ihn* y no «Kant zitiert er»?",
       o: ["porque el rey es el citado", "porque el rey está en plural", "porque el rey es el que cita"], a: 0,
       x: "El objeto directo va en acusativo también en los pronombres: *er* → *ihn*." }
+  ],
+  "w-09b": [
+    { t: "lies", n: 1, w: 9, q: "¿Por qué dice *Lies* y no «Liest»?",
+      o: ["porque Tom es un amigo", "porque es una pregunta", "porque para pedir se va la *-t*"], a: 2,
+      x: "De *du liest* se saca *du* y la terminación: *lies!*" },
+    { t: "fahrt", n: 1, w: 9, q: "¿Por qué dice *Fahrt mit dem Bus!* sin puntitos?",
+      o: ["porque les habla a varios", "porque el colectivo es lento", "porque lo dice de usted"], a: 0,
+      x: "*ihr fahrt* no lleva puntitos, y para pedir va igual: *fahrt!*" }
   ],
   "w-10": [
     { t: "ihre", n: 1, w: 10, q: "¿Por qué dice *ihre Häuser* y no «seine Häuser»?",
@@ -101,6 +165,14 @@
       o: ["porque va antes del sustantivo", "porque Wohnung está en plural", "porque va después de *sein*"], a: 2,
       x: "Después de *sein* el adjetivo no cambia ni por género ni por número: *Die Wohnung ist groß*." }
   ],
+  "w-10b": [
+    { t: "klein", n: 1, w: 10, q: "¿Por qué dice *Dein Zimmer ist klein* y no «kleines»?",
+      o: ["porque es una pieza sola", "porque va después de *ist*", "porque *Zimmer* es neutro"], a: 1,
+      x: "Después de *ist*, el adjetivo va pelado: *ist klein*." },
+    { t: "einen", n: 1, w: 10, q: "¿Por qué dice *einen Schrank* pero *ein Bett*?",
+      o: ["porque *Schrank* está segundo", "porque *Bett* es más chico", "porque *Schrank* es masculino"], a: 2,
+      x: "Lo que hay va como lo que tenés: solo el masculino cambia, *einen Schrank*." }
+  ],
   "w-11": [
     { t: "verboten", n: 1, w: 11, q: "¿Por qué dice *verboten* y no «geverboten»?",
       o: ["porque *ver-* no se separa", "porque *verbieten* es regular", "porque *ver-* se va al final"], a: 0,
@@ -111,6 +183,14 @@
     { t: "hat", n: 4, w: 11, q: "¿Por qué dice *Dann hat Bismarck* y no «Dann Bismarck hat»?",
       o: ["porque *dann* no cuenta, como *und*", "porque *dann* ocupa el primer lugar", "porque *dann* abre una pregunta"], a: 1,
       x: "*dann* es adverbio y ocupa la posición 1: el verbo va enseguida y el sujeto, detrás." }
+  ],
+  "w-11b": [
+    { t: "erzählt", n: 1, w: 11, q: "¿Por qué dice *erzählt* y no «geerzählt»?",
+      o: ["porque empieza con *er-*", "porque habló mucho", "porque termina en *-t*"], a: 0,
+      x: "Los que empiezan con *be-, er-, ver-* no llevan *ge-*: *erzählt*." },
+    { t: "zugehört", n: 1, w: 11, q: "¿Por qué el *ge* está en el medio de *zugehört*?",
+      o: ["porque escuchó una hora", "porque *zuhören* se parte", "porque es irregular"], a: 1,
+      x: "En los que se parten, el *ge-* se mete entre las dos partes: *zu-ge-hört*." }
   ],
   "w-12": [
     { t: "sind", n: 2, w: 12, q: "¿Por qué dice *sind … gefahren* y no «haben … gefahren»?",
@@ -123,6 +203,14 @@
       o: ["porque va con *sie*, «ella»: la Hanse", "porque va con *ihr*, «ustedes»", "porque va con *sie*, «ellos»: los reyes"], a: 0,
       x: "En el pasado, *ich* y *er/sie/es* son iguales: *ich hatte, sie hatte*. *Hattet* es la forma de *ihr*." }
   ],
+  "w-12b": [
+    { t: "hat", n: 1, w: 12, q: "¿Por qué dice *ist aufgestanden* pero *hat getrunken*?",
+      o: ["porque tomó una sola cosa", "porque el café es masculino", "porque tomar no es cambiar de lugar"], a: 2,
+      x: "Levantarse es un cambio, *sein*; tomar un café no lo es, *haben*." },
+    { t: "hatte", n: 1, w: 12, q: "¿Por qué dice *Diego hatte Hunger* y no «war Hunger»?",
+      o: ["porque el hambre se tiene", "porque es de noche", "porque pasó una vez"], a: 0,
+      x: "Como en castellano, «tenía hambre»: *haben*, en pasado *hatte*." }
+  ],
   "w-13": [
     { t: "seiner", n: 1, w: 13, q: "¿Por qué dice *seiner Tochter* y no «seine Tochter»?",
       o: ["porque la hija es el sujeto", "porque *gehören* pide acusativo", "porque *gehören* pide dativo"], a: 2,
@@ -133,6 +221,14 @@
     { t: "dem", n: 1, w: 13, q: "¿Por qué dice *dem Land* y no «das Land»?",
       o: ["porque el país da la reforma", "porque el país recibe la reforma", "porque el país es lo que ella da"], a: 1,
       x: "Con *geben*, el que recibe va en dativo (*dem Land*) y lo que se da, en acusativo (*eine Reform*)." }
+  ],
+  "w-13b": [
+    { t: "gefällt", n: 1, w: 13, q: "¿Por qué dice *die Vase gefällt ihr* y no «sie gefällt die Vase»?",
+      o: ["porque Clara es mujer", "porque el florero es el que gusta", "porque el florero es de la abuela"], a: 1,
+      x: "Funciona como «gustar»: la cosa hace, y a ella le llega, *ihr*." },
+    { t: "nachbarn", n: 1, w: 13, q: "¿Por qué dice *dem Nachbarn*, si es un solo vecino?",
+      o: ["porque son varios vecinos", "porque es un apellido", "porque *Nachbar* suma *-n*"], a: 2,
+      x: "*der Nachbar* lleva *-n* siempre que no es el que hace la acción." }
   ],
   "w-14": [
     { t: "den", n: 2, w: 14, q: "¿Por qué dice *über den Tisch* y no «über dem Tisch»?",

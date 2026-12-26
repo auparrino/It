@@ -104,9 +104,99 @@
       }
     },
     {
+      "id": "w-02b",
+      "week": 2,
+      "n": 2,
+      "level": "A1",
+      "emoji": "🔔",
+      "title": "Zwanzig Klingeln",
+      "tema": "vida",
+      "grammar": "sein, heißen, wohnen y kommen; du y Sie; las preguntas con W",
+      "text": "Marta kommt aus Rosario, aber heute ist sie in Berlin. Paul wohnt hier, in der Kantstraße 12. Aber wo? Hier sind zwanzig Klingeln und keine Nummern. Nur Namen: «Weber», «Yilmaz», «Schmidt», «Nowak» …\n\nPaul ist ein Vorname. Marta schreibt: «Hallo, Paul! Ich bin hier. Wie heißt du?»\n\nPaul schreibt: «Ich heiße Paul!»\n\nMarta schreibt: «Ja, ja! Und der Nachname?»\n\n«Ach so! Nowak.»\n\nEine Frau ist auch da. «Guten Tag! Wer sind Sie?»\n\n«Guten Tag! Ich bin Marta. Ich komme aus Argentinien. Und Sie? Wohnen Sie hier?»\n\n«Ja. Ich bin Frau Schmidt. Willkommen in Berlin!»",
+      "gloss": {
+        "klingeln": "timbres",
+        "keine": "ningún (keine Nummern: ningún número)",
+        "nummern": "números",
+        "nur": "solo",
+        "namen": "nombres",
+        "vorname": "nombre de pila",
+        "nachname": "apellido",
+        "schreibt": "escribe",
+        "ach": "(ach so!: ¡ah, claro!)",
+        "da": "ahí",
+        "willkommen": "bienvenida",
+        "der": "(in der: en la)",
+        "aber": "pero",
+        "heute": "hoy",
+        "auch": "también",
+        "eine": "una",
+        "ein": "un"
+      },
+      "questions": [
+        [
+          "¿Por qué Marta no sabe qué timbre tocar?",
+          [
+            "porque los timbres solo tienen números",
+            "porque los timbres solo tienen apellidos",
+            "porque los timbres no tienen nada escrito"
+          ],
+          "porque los timbres solo tienen apellidos"
+        ],
+        [
+          "¿Cómo se llama Paul de apellido?",
+          [
+            "Weber",
+            "Schmidt",
+            "Nowak"
+          ],
+          "Nowak"
+        ],
+        [
+          "¿Quién es la señora de la puerta?",
+          [
+            "alguien que vive en la casa",
+            "la mamá de Paul",
+            "una amiga de Marta"
+          ],
+          "alguien que vive en la casa"
+        ]
+      ],
+      "vf": [
+        [
+          "Marta kommt aus Berlin.",
+          "falsch",
+          "Marta kommt aus Rosario"
+        ],
+        [
+          "Frau Schmidt wohnt in der Kantstraße.",
+          "richtig"
+        ],
+        [
+          "Paul ist Student.",
+          "steht nicht im Text"
+        ],
+        [
+          "Paul heißt Paul Nowak.",
+          "richtig"
+        ],
+        [
+          "Frau Schmidt kommt aus Köln.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las formas de sein (ser y estar)",
+        "targets": [
+          "ist",
+          "sind",
+          "bin"
+        ]
+      }
+    },
+    {
       "id": "w-03",
       "week": 3,
-      "n": 2,
+      "n": 3,
       "level": "A1",
       "emoji": "📜",
       "title": "Ein Mann und ein Buch",
@@ -195,9 +285,95 @@
       }
     },
     {
+      "id": "w-03b",
+      "week": 3,
+      "n": 4,
+      "level": "A1",
+      "emoji": "🏷️",
+      "title": "Überall Zettel",
+      "tema": "vida",
+      "grammar": "der / die / das, ein / eine, kein / keine y el plural",
+      "text": "Pablo ist Student. Hier ist ein Tisch, und hier ist ein Zettel: «der Tisch». Die Lampe? «die Lampe». Das Buch? «das Buch». Überall sind Zettel. Auch die Stühle, die Bücher und die Tür haben Zettel.\n\nHeute ist Anna da. Sie ist eine Freundin und kommt aus Köln.\n\n«Was ist das?», fragt Anna.\n\n«Das ist eine Tür.»\n\n«Ja, aber der Zettel ist falsch! Das ist kein ‹der›. Das ist ‹die Tür›.»\n\n«Oh!»\n\nMozart ist auch da. Mozart ist kein Mann und kein Kind. Mozart ist eine Katze. Und das hier? Ein Zettel! «die Katze».\n\n«Der Zettel ist richtig!», sagt Anna.",
+      "gloss": {
+        "überall": "por todos lados",
+        "zettel": "papelito, papelitos",
+        "falsch": "mal, equivocado",
+        "richtig": "bien, correcto",
+        "fragt": "pregunta",
+        "sagt": "dice",
+        "katze": "gata",
+        "da": "acá, presente",
+        "haben": "tienen",
+        "aber": "pero",
+        "heute": "hoy",
+        "oh": "oh"
+      },
+      "questions": [
+        [
+          "¿Para qué son los papelitos?",
+          [
+            "para encontrar las cosas que se pierden",
+            "para saber de quién es cada cosa",
+            "para aprender el artículo de cada cosa"
+          ],
+          "para aprender el artículo de cada cosa"
+        ],
+        [
+          "¿Qué papelito está mal?",
+          [
+            "el de la puerta",
+            "el de la mesa",
+            "el de la gata"
+          ],
+          "el de la puerta"
+        ],
+        [
+          "¿Quién es Mozart?",
+          [
+            "el vecino",
+            "la gata",
+            "un nene"
+          ],
+          "la gata"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Zettel für die Tür ist falsch.",
+          "richtig"
+        ],
+        [
+          "Anna kommt aus Berlin.",
+          "falsch",
+          "Sie ist eine Freundin und kommt aus Köln."
+        ],
+        [
+          "Die Lampe ist neu.",
+          "steht nicht im Text"
+        ],
+        [
+          "Mozart ist ein Kind.",
+          "falsch",
+          "Mozart ist kein Mann und kein Kind."
+        ],
+        [
+          "Die Katze ist fünf Jahre alt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las formas de «un» y «ningún» (ein, eine, kein)",
+        "targets": [
+          "ein",
+          "eine",
+          "kein"
+        ]
+      }
+    },
+    {
       "id": "w-04",
       "week": 4,
-      "n": 3,
+      "n": 5,
       "level": "A1",
       "emoji": "📚",
       "title": "Zwei Brüder und ein Wörterbuch",
@@ -289,9 +465,103 @@
       }
     },
     {
+      "id": "w-04b",
+      "week": 4,
+      "n": 6,
+      "level": "A1",
+      "emoji": "🐕",
+      "title": "Ein Hund für zwei",
+      "tema": "vida",
+      "grammar": "haben, el presente regular y el acusativo: einen Hund, keinen Hund, ihn",
+      "text": "Im Supermarkt hängt ein Zettel: «Haben Sie einen Hund und keine Zeit? Ich habe Zeit und keinen Hund! Olga».\n\nOlga ist siebzig. Sie hat eine Schwester, einen Bruder und viel Zeit. Einen Hund hat sie nicht. Die Wohnung ist zu klein.\n\nHerr Kaya hat einen Hund: Bello. Herr Kaya arbeitet viel und hat keine Frau und keine Kinder. Er findet den Zettel und fragt Olga: «Kennen Sie Bello? Er ist sehr nett!»\n\nHeute kennt Olga ihn gut. Sie hat immer noch keinen Hund. Aber sie besucht Bello jeden Tag, und Bello liebt sie. Und Herr Kaya? Er hat jetzt Zeit, und er hat eine Freundin im Haus.",
+      "gloss": {
+        "im": "en el, en la",
+        "aber": "pero",
+        "supermarkt": "supermercado",
+        "hängt": "cuelga, hay colgado",
+        "zettel": "papelito, aviso",
+        "siebzig": "setenta",
+        "zu": "demasiado",
+        "klein": "chica",
+        "findet": "encuentra",
+        "fragt": "pregunta a",
+        "heute": "hoy",
+        "immer": "(immer noch: todavía)",
+        "noch": "(immer noch: todavía)",
+        "besucht": "visita",
+        "jeden": "cada (jeden Tag: todos los días)",
+        "jetzt": "ahora",
+        "gut": "bien",
+        "viel": "mucho",
+        "kennt": "conoce"
+      },
+      "questions": [
+        [
+          "¿Qué ofrece Olga en el papelito?",
+          [
+            "vender su perro",
+            "limpiar departamentos",
+            "cuidar un perro ajeno"
+          ],
+          "cuidar un perro ajeno"
+        ],
+        [
+          "¿Por qué Olga no tiene un perro propio?",
+          [
+            "porque vive en un lugar chico",
+            "porque los perros le dan miedo",
+            "porque trabaja todo el día"
+          ],
+          "porque vive en un lugar chico"
+        ],
+        [
+          "¿Qué cambia para Herr Kaya?",
+          [
+            "se queda sin su perro",
+            "gana tiempo y una amiga",
+            "consigue otro trabajo"
+          ],
+          "gana tiempo y una amiga"
+        ]
+      ],
+      "vf": [
+        [
+          "Olga hat jetzt einen Hund.",
+          "falsch",
+          "Sie hat immer noch keinen Hund."
+        ],
+        [
+          "Herr Kaya hat drei Kinder.",
+          "falsch",
+          "Herr Kaya arbeitet viel und hat keine Frau und keine Kinder."
+        ],
+        [
+          "Olga hat eine Schwester.",
+          "richtig"
+        ],
+        [
+          "Bello ist zwei Jahre alt.",
+          "steht nicht im Text"
+        ],
+        [
+          "Herr Kaya arbeitet viel.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que cambiaron porque dicen lo que alguien tiene o conoce (acusativo masculino)",
+        "targets": [
+          "einen",
+          "keinen",
+          "den",
+          "ihn"
+        ]
+      }
+    },
+    {
       "id": "w-05",
       "week": 5,
-      "n": 4,
+      "n": 7,
       "level": "A1",
       "emoji": "🖨️",
       "title": "Was kostet eine Bibel?",
@@ -380,9 +650,111 @@
       }
     },
     {
+      "id": "w-05b",
+      "week": 5,
+      "n": 8,
+      "level": "A1",
+      "emoji": "🍾",
+      "title": "Leere Flaschen sind Geld",
+      "tema": "vida",
+      "grammar": "los números, los precios y kosten",
+      "text": "Ein Wasser kostet neunundzwanzig Cent. Julia kauft eine Flasche und bezahlt vierundfünfzig Cent. Warum? Die Flasche kostet auch Geld: fünfundzwanzig Cent. Das ist das «Pfand».\n\nIst die Flasche leer? Julia bringt die Flasche zum Supermarkt, und der Automat gibt das Geld zurück. Eine Flasche Bier bringt acht Cent, eine Flasche Wasser fünfundzwanzig.\n\nHeute hat Julia zwanzig Flaschen Wasser und zehn Flaschen Bier. Was macht das? Fünf Euro und achtzig Cent! Sie kauft ein Brot und zwei Brötchen.\n\nLeere Flaschen sind in Deutschland kein Müll. Viele Menschen haben nicht viel Geld und sammeln Flaschen. Vier Flaschen, ein Euro.",
+      "gloss": {
+        "flasche": "botella",
+        "flaschen": "botellas",
+        "leer": "vacía",
+        "leere": "vacías",
+        "pfand": "seña, depósito que te devuelven",
+        "bringt": "lleva (bringt acht Cent: da ocho centavos)",
+        "zum": "al",
+        "supermarkt": "supermercado",
+        "automat": "máquina",
+        "gibt": "(gibt zurück: devuelve)",
+        "zurück": "(gibt zurück: devuelve)",
+        "müll": "basura",
+        "menschen": "personas",
+        "sammeln": "juntan",
+        "geld": "plata",
+        "bezahlt": "paga",
+        "warum": "por qué",
+        "viele": "muchas",
+        "heute": "hoy",
+        "cent": "centavos",
+        "kauft": "compra",
+        "auch": "también"
+      },
+      "questions": [
+        [
+          "¿Por qué Julia paga más de lo que cuesta el agua?",
+          [
+            "porque paga también la botella",
+            "porque paga también un impuesto",
+            "porque compra dos botellas"
+          ],
+          "porque paga también la botella"
+        ],
+        [
+          "¿Cuánto le devuelven hoy a Julia?",
+          [
+            "5,40 euros",
+            "5,80 euros",
+            "8,50 euros"
+          ],
+          "5,80 euros"
+        ],
+        [
+          "¿Por qué hay gente que junta botellas?",
+          [
+            "porque cuida el medio ambiente",
+            "porque la ciudad les paga un sueldo",
+            "porque necesita la plata"
+          ],
+          "porque necesita la plata"
+        ]
+      ],
+      "vf": [
+        [
+          "Eine leere Flasche Bier bringt fünfundzwanzig Cent.",
+          "falsch",
+          "Eine Flasche Bier bringt acht Cent"
+        ],
+        [
+          "Julia kauft heute ein Brot.",
+          "richtig"
+        ],
+        [
+          "Julia hat heute dreißig Flaschen.",
+          "richtig"
+        ],
+        [
+          "Der Supermarkt ist am Sonntag offen.",
+          "steht nicht im Text"
+        ],
+        [
+          "Das Brot kostet drei Euro.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los números escritos en letras",
+        "targets": [
+          "neunundzwanzig",
+          "vierundfünfzig",
+          "fünfundzwanzig",
+          "acht",
+          "zwanzig",
+          "zehn",
+          "fünf",
+          "achtzig",
+          "zwei",
+          "vier"
+        ]
+      }
+    },
+    {
       "id": "w-06",
       "week": 6,
-      "n": 5,
+      "n": 9,
       "level": "A1",
       "emoji": "🕰️",
       "title": "Die Uhr von Königsberg",
@@ -489,9 +861,107 @@
       }
     },
     {
+      "id": "w-06b",
+      "week": 6,
+      "n": 10,
+      "level": "A1",
+      "emoji": "🤫",
+      "title": "Heute ist Sonntag!",
+      "tema": "vida",
+      "grammar": "los verbos que cambian la vocal (schläft, isst, liest, spricht), los días y la hora",
+      "text": "Es ist Sonntag, zehn Uhr. Carla kommt aus Córdoba und wohnt jetzt in Köln. Sie putzt die Wohnung und hört Musik, sehr laut.\n\nUm Viertel nach zehn ist Herr Krause da, der Nachbar. Er spricht leise: «Guten Morgen! Heute ist Sonntag.»\n\n«Ja», sagt Carla, «am Montag arbeite ich.»\n\n«Am Sonntag ist hier Ruhe. Meine Frau schläft bis elf.»\n\nOh! Am Sonntag putzt man nicht, und die Supermärkte sind zu. Was macht Carla? Sie liest ein Buch, sie isst Nudeln, und um zwei fährt sie Fahrrad.\n\nUm halb vier ist Herr Krause wieder da. Er spricht sehr laut: «Kaffee und Kuchen, bei uns! Jetzt!» Carla isst drei Stück.",
+      "gloss": {
+        "putzt": "limpia",
+        "hört": "escucha",
+        "laut": "fuerte, a todo volumen",
+        "leise": "bajito",
+        "viertel": "cuarto (Viertel nach zehn: diez y cuarto)",
+        "nach": "(Viertel nach zehn: diez y cuarto)",
+        "nachbar": "vecino",
+        "ruhe": "silencio",
+        "man": "uno (putzt man nicht: no se limpia)",
+        "supermärkte": "supermercados",
+        "zu": "cerrados",
+        "nudeln": "fideos",
+        "wieder": "otra vez",
+        "bei": "(bei uns: en casa)",
+        "uns": "(bei uns: en casa)",
+        "stück": "porciones",
+        "bis": "hasta",
+        "da": "ahí",
+        "sagt": "dice",
+        "jetzt": "ahora",
+        "oh": "ah",
+        "fahrrad": "bicicleta"
+      },
+      "questions": [
+        [
+          "¿Qué hace mal Carla?",
+          [
+            "hace ruido un domingo",
+            "invita gente un domingo",
+            "se levanta tarde un domingo"
+          ],
+          "hace ruido un domingo"
+        ],
+        [
+          "¿Por qué habla bajito Herr Krause?",
+          [
+            "porque está enfermo",
+            "porque su mujer duerme",
+            "porque le da vergüenza"
+          ],
+          "porque su mujer duerme"
+        ],
+        [
+          "¿A qué vuelve Herr Krause a la tarde?",
+          [
+            "a quejarse otra vez",
+            "a pedirle un disco",
+            "a invitarla a tomar café"
+          ],
+          "a invitarla a tomar café"
+        ]
+      ],
+      "vf": [
+        [
+          "Um halb vier isst Carla Kuchen.",
+          "richtig"
+        ],
+        [
+          "Frau Krause schläft am Sonntag bis zehn.",
+          "falsch",
+          "Meine Frau schläft bis elf."
+        ],
+        [
+          "Carla fährt um zwei Fahrrad.",
+          "richtig"
+        ],
+        [
+          "Herr Krause kommt aus Köln.",
+          "steht nicht im Text"
+        ],
+        [
+          "Am Montag schläft Carla lange.",
+          "falsch",
+          "am Montag arbeite ich"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que cambiaron la vocal",
+        "targets": [
+          "spricht",
+          "schläft",
+          "liest",
+          "isst",
+          "fährt"
+        ]
+      }
+    },
+    {
       "id": "w-07",
       "week": 7,
-      "n": 6,
+      "n": 11,
       "level": "A1",
       "emoji": "🗡️",
       "title": "Wer darf wählen?",
@@ -577,9 +1047,109 @@
       }
     },
     {
+      "id": "w-07b",
+      "week": 7,
+      "n": 12,
+      "level": "A1",
+      "emoji": "🚦",
+      "title": "Drei Uhr nachts",
+      "tema": "vida",
+      "grammar": "los verbos modales (dürfen, müssen, können, wollen) y el infinitivo al final",
+      "text": "Es ist drei Uhr nachts in Berlin. Die Straße ist leer: kein Auto, kein Fahrrad, kein Bus. Aber die Ampel ist rot.\n\nEin Mann steht da und wartet. Martín kommt aus Buenos Aires und will nicht warten.\n\n«Darf ich gehen?», fragt er.\n\n«Nein. Bei Rot muss man warten.»\n\n«Aber hier kann man alles sehen! Da ist kein Auto!»\n\n«Kinder können uns sehen», sagt der Mann.\n\n«Kinder? Um drei Uhr nachts?»\n\nDer Mann möchte etwas sagen, aber er sagt nichts. Bei Rot muss man in Deutschland fünf Euro bezahlen, wenn man geht. Jetzt ist die Ampel grün. Der Mann lacht: «Jetzt dürfen Sie!»",
+      "gloss": {
+        "nachts": "de la noche",
+        "bus": "colectivo",
+        "bezahlen": "pagar",
+        "leer": "vacía",
+        "ampel": "semáforo",
+        "rot": "rojo",
+        "grün": "verde",
+        "steht": "está parado",
+        "da": "ahí",
+        "bei": "(bei Rot: con el semáforo en rojo)",
+        "wenn": "si",
+        "lacht": "se ríe",
+        "fragt": "pregunta",
+        "sagt": "dice",
+        "etwas": "algo",
+        "nichts": "nada",
+        "alles": "todo",
+        "uns": "a nosotros",
+        "man": "uno, la gente",
+        "straße": "calle",
+        "wartet": "espera",
+        "warten": "esperar"
+      },
+      "questions": [
+        [
+          "¿Por qué Martín quiere cruzar?",
+          [
+            "porque no viene nadie",
+            "porque está apurado",
+            "porque el semáforo no anda"
+          ],
+          "porque no viene nadie"
+        ],
+        [
+          "¿Qué razón da el hombre para esperar?",
+          [
+            "que los puede ver la policía",
+            "que los puede ver un chico",
+            "que puede venir un auto"
+          ],
+          "que los puede ver un chico"
+        ],
+        [
+          "¿Qué pasa si cruzás en rojo?",
+          [
+            "vas a la comisaría",
+            "te sacan el documento",
+            "pagás cinco euros"
+          ],
+          "pagás cinco euros"
+        ]
+      ],
+      "vf": [
+        [
+          "Martín möchte warten.",
+          "falsch",
+          "Martín kommt aus Buenos Aires und will nicht warten."
+        ],
+        [
+          "Die Straße ist leer.",
+          "richtig"
+        ],
+        [
+          "Der Mann wohnt in Berlin.",
+          "steht nicht im Text"
+        ],
+        [
+          "Bei Rot darf man in Deutschland gehen.",
+          "falsch",
+          "Bei Rot muss man warten."
+        ],
+        [
+          "Der Mann hat zwei Kinder.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las formas de poder, tener que y querer",
+        "targets": [
+          "will",
+          "darf",
+          "muss",
+          "kann",
+          "können",
+          "möchte",
+          "dürfen"
+        ]
+      }
+    },
+    {
       "id": "w-08",
       "week": 8,
-      "n": 7,
+      "n": 13,
       "level": "A1",
       "emoji": "🧱",
       "title": "Sofort, unverzüglich",
@@ -675,9 +1245,104 @@
       }
     },
     {
+      "id": "w-08b",
+      "week": 8,
+      "n": 14,
+      "level": "A1",
+      "emoji": "📅",
+      "title": "In drei Wochen, um halb fünf",
+      "tema": "vida",
+      "grammar": "los verbos separables (anrufen, mitkommen, vorhaben, aufstehen) y la hora",
+      "text": "Martín ruft Jonas an: «Ich gehe jetzt einen Kaffee trinken. Kommst du mit?»\n\n«Jetzt? Das geht leider nicht. Warte, ich sehe nach …» Jonas macht den Kalender auf. «Am Montag lerne ich, am Mittwoch kaufe ich ein, und am Samstag lädt meine Schwester mich ein. Hast du in drei Wochen Zeit? Am Donnerstag, um halb fünf?»\n\nIn drei Wochen! Martín schreibt den Termin nicht auf.\n\nDrei Wochen später sieht Martín zu Hause fern. Es ist Donnerstag, vier Uhr dreißig. Es klingelt.\n\n«Hallo!», sagt Jonas. «Es ist halb fünf. Ich bringe Kuchen mit!»\n\nMartín macht schnell Kaffee. Der Nachmittag ist sehr schön, und um sieben holt Jonas den Kalender: «Wann treffen wir uns wieder?»",
+      "gloss": {
+        "nach": "(ich sehe nach: me fijo)",
+        "sehe": "(ich sehe nach: me fijo)",
+        "macht": "(macht auf: abre)",
+        "kalender": "agenda",
+        "termin": "cita",
+        "schreibt": "(schreibt auf: anota)",
+        "auf": "(macht auf: abre; schreibt auf: anota)",
+        "später": "después",
+        "klingelt": "suena el timbre",
+        "bringe": "(bringe mit: traigo)",
+        "holt": "va a buscar",
+        "wieder": "de nuevo",
+        "schnell": "rápido",
+        "geht": "(das geht nicht: no se puede)",
+        "sagt": "dice",
+        "wochen": "semanas",
+        "warte": "esperá",
+        "nachmittag": "tarde"
+      },
+      "questions": [
+        [
+          "¿Qué quiere hacer Martín?",
+          [
+            "tomar un café el jueves",
+            "tomar un café enseguida",
+            "ver una película"
+          ],
+          "tomar un café enseguida"
+        ],
+        [
+          "¿Qué hace Martín con la cita?",
+          [
+            "la cambia para otro día",
+            "la anota en la agenda",
+            "no la anota y se la olvida"
+          ],
+          "no la anota y se la olvida"
+        ],
+        [
+          "¿Cómo llega Jonas?",
+          [
+            "puntual y con torta",
+            "media hora tarde",
+            "puntual y sin avisar nada"
+          ],
+          "puntual y con torta"
+        ]
+      ],
+      "vf": [
+        [
+          "Jonas hat heute Zeit.",
+          "falsch",
+          "Das geht leider nicht."
+        ],
+        [
+          "Am Mittwoch kauft Jonas ein.",
+          "richtig"
+        ],
+        [
+          "Jonas kommt um vier.",
+          "falsch",
+          "Es ist halb fünf."
+        ],
+        [
+          "Martín sieht einen Film mit Jonas.",
+          "steht nicht im Text"
+        ],
+        [
+          "Jonas bringt Kuchen mit.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los pedacitos que se separaron del verbo",
+        "targets": [
+          "an",
+          "mit",
+          "nach",
+          "auf",
+          "ein",
+          "fern"
+        ]
+      }
+    },
+    {
       "id": "w-09",
       "week": 9,
-      "n": 8,
+      "n": 15,
       "level": "A1",
       "emoji": "💡",
       "title": "Habe Mut!",
@@ -770,9 +1435,114 @@
       }
     },
     {
+      "id": "w-09b",
+      "week": 9,
+      "n": 16,
+      "level": "A1",
+      "emoji": "📌",
+      "title": "Sechs Zettel",
+      "tema": "vida",
+      "grammar": "el imperativo: Machen Sie…, nehmt…, komm…, gib mir…",
+      "text": "Zettel 1: «An alle Nachbarn! Machen Sie bitte die Tür zu! Es ist kalt! Familie Schulz, erster Stock.»\n\nZettel 2: «Liebe Familie Schulz! Seien Sie bitte leise! Es ist jeden Abend laut! Zweiter Stock.»\n\nZettel 3: «Hallo, zweiter Stock! Nehmt eure Fahrräder aus dem Flur! Oder fahrt mit dem Bus! Tom, dritter Stock.»\n\nZettel 4: «Tom! Lies Zettel 2! Du bist auch laut!»\n\nZettel 5: «Seid doch nett! Kommt alle am Freitag um sieben! Es gibt Suppe. Bringt bitte Stühle mit! Oma Erika, vierter Stock.»\n\nZettel 6: «Liebe Erika, vielen Dank! Gib mir bitte das Rezept! Und komm auch mal zu mir! Tom.»",
+      "gloss": {
+        "zettel": "papelito, nota",
+        "stock": "piso",
+        "erster": "primer",
+        "zweiter": "segundo",
+        "dritter": "tercer",
+        "vierter": "cuarto",
+        "familie": "familia",
+        "kalt": "(es ist kalt: hace frío)",
+        "laut": "ruidoso",
+        "bringt": "traigan (bringt mit)",
+        "leise": "sin ruido",
+        "liebe": "querida",
+        "jeden": "cada",
+        "flur": "pasillo",
+        "eure": "sus (de ustedes)",
+        "rezept": "receta",
+        "doch": "(seid doch nett: a ver si son amables)",
+        "mal": "(komm auch mal: vení alguna vez)",
+        "alle": "todos",
+        "zu": "(machen Sie zu: cierren)",
+        "vielen": "(vielen Dank: muchas gracias)",
+        "dank": "(vielen Dank: muchas gracias)",
+        "nachbarn": "vecinos",
+        "oma": "abuela",
+        "suppe": "sopa"
+      },
+      "questions": [
+        [
+          "¿Qué les molesta a los del segundo piso?",
+          [
+            "el ruido de la familia Schulz",
+            "las bicicletas del pasillo",
+            "el frío que entra por la puerta"
+          ],
+          "el ruido de la familia Schulz"
+        ],
+        [
+          "¿Cómo arregla la pelea Erika?",
+          [
+            "escribe las reglas de la casa",
+            "los invita a todos a comer",
+            "llama al dueño del edificio"
+          ],
+          "los invita a todos a comer"
+        ],
+        [
+          "¿Qué le pide Tom a Erika?",
+          [
+            "una silla para el viernes",
+            "que no haga ruido",
+            "la receta de la sopa"
+          ],
+          "la receta de la sopa"
+        ]
+      ],
+      "vf": [
+        [
+          "Familie Schulz wohnt im ersten Stock.",
+          "richtig"
+        ],
+        [
+          "Am Freitag gibt es Pizza.",
+          "falsch",
+          "Es gibt Suppe."
+        ],
+        [
+          "Erika hat viele Stühle.",
+          "steht nicht im Text"
+        ],
+        [
+          "Tom möchte das Rezept haben.",
+          "richtig"
+        ],
+        [
+          "Der zweite Stock hat ein Auto.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que piden algo",
+        "targets": [
+          "machen",
+          "seien",
+          "nehmt",
+          "fahrt",
+          "lies",
+          "seid",
+          "kommt",
+          "bringt",
+          "gib",
+          "komm"
+        ]
+      }
+    },
+    {
       "id": "w-10",
       "week": 10,
-      "n": 9,
+      "n": 17,
       "level": "A1",
       "emoji": "🏛️",
       "title": "Zwei Häuser in Weimar",
@@ -861,9 +1631,101 @@
       }
     },
     {
+      "id": "w-10b",
+      "week": 10,
+      "n": 18,
+      "level": "A1",
+      "emoji": "🗝️",
+      "title": "Zimmer frei",
+      "tema": "vida",
+      "grammar": "los posesivos (unser, dein, ihr), es gibt y el adjetivo después de ist",
+      "text": "«Unsere WG sucht dich! Wir sind drei: Lena, ihr Hund und ich, Tom. Unsere Wohnung ist alt, aber gemütlich. Dein Zimmer ist klein und hell. Es gibt ein Bett und einen Schrank, aber keinen Tisch. Die Miete: 380 Euro warm.»\n\nCarla schreibt, und am Dienstag sieht sie die Wohnung.\n\nLena zeigt alles: «Das ist unsere Küche. Hier ist mein Regal, das ist Toms Regal, und das ist dein Regal. Das Bad ist klein. Einen Balkon gibt es leider nicht.»\n\nDer Hund sucht seinen Ball, und Carla findet ihn im Schrank. Jetzt liebt der Hund Carla.\n\nAm Abend schreibt Tom: «Elf Leute möchten das Zimmer. Aber unser Hund sagt, das Zimmer ist dein Zimmer!»",
+      "gloss": {
+        "wg": "departamento compartido",
+        "warm": "con gastos incluidos",
+        "zeigt": "muestra",
+        "alles": "todo",
+        "ball": "pelota",
+        "leute": "personas",
+        "sagt": "dice",
+        "ihr": "su (de ella)",
+        "regal": "estante",
+        "sucht": "busca",
+        "findet": "encuentra",
+        "leider": "lamentablemente",
+        "schreibt": "escribe",
+        "liebt": "quiere",
+        "hund": "perro"
+      },
+      "questions": [
+        [
+          "¿Qué le falta a la pieza?",
+          [
+            "una cama",
+            "luz",
+            "una mesa"
+          ],
+          "una mesa"
+        ],
+        [
+          "¿Qué hace Carla cuando visita el departamento?",
+          [
+            "encuentra la pelota del perro",
+            "cocina con Lena",
+            "firma el contrato"
+          ],
+          "encuentra la pelota del perro"
+        ],
+        [
+          "¿Por qué eligen a Carla?",
+          [
+            "porque paga más que los otros",
+            "porque al perro le gustó",
+            "porque llegó primera"
+          ],
+          "porque al perro le gustó"
+        ]
+      ],
+      "vf": [
+        [
+          "Die Wohnung ist neu.",
+          "falsch",
+          "Unsere Wohnung ist alt, aber gemütlich."
+        ],
+        [
+          "Es gibt einen Balkon.",
+          "falsch",
+          "Einen Balkon gibt es leider nicht."
+        ],
+        [
+          "Lena hat einen Hund.",
+          "richtig"
+        ],
+        [
+          "Carla arbeitet in Köln.",
+          "steht nicht im Text"
+        ],
+        [
+          "Das Zimmer ist hell.",
+          "richtig"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que dicen de quién es algo",
+        "targets": [
+          "unsere",
+          "ihr",
+          "dein",
+          "mein",
+          "seinen",
+          "unser"
+        ]
+      }
+    },
+    {
       "id": "w-11",
       "week": 11,
-      "n": 10,
+      "n": 19,
       "level": "A2",
       "emoji": "🏥",
       "title": "Bismarcks Plan",
@@ -958,9 +1820,119 @@
       }
     },
     {
+      "id": "w-11b",
+      "week": 11,
+      "n": 20,
+      "level": "A2",
+      "emoji": "📦",
+      "title": "Wer hat mein Paket?",
+      "tema": "vida",
+      "grammar": "el Perfekt con haben (hat geklingelt, hat genommen, habe gefragt)",
+      "text": "Am Montag hat der Postbote geklingelt, aber Clara hat gearbeitet. Am Abend hat sie einen Zettel gefunden: «Ihr Nachbar hat das Paket genommen.» Welcher Nachbar? Das hat der Postbote nicht geschrieben.\n\nClara hat zuerst im ersten Stock gefragt. Herr Kaya hat das Paket nicht gesehen, aber er hat Tee gemacht. Im zweiten Stock hat Olga viel erzählt und Kuchen gebracht. Im dritten Stock hat ein Student Musik gemacht, und Clara hat eine Stunde zugehört.\n\nIm vierten Stock hat eine Frau gelacht: «Ich habe Ihr Paket!»\n\nDrei Jahre hat Clara hier gewohnt, und an einem Abend hat sie alle Nachbarn kennengelernt. Im Paket? Nur eine Lampe. Clara hat sie nie gebraucht.",
+      "gloss": {
+        "paket": "paquete",
+        "postbote": "cartero",
+        "geklingelt": "tocado el timbre",
+        "zettel": "papelito",
+        "genommen": "agarrado, recibido",
+        "welcher": "qué, cuál",
+        "zuerst": "primero",
+        "ersten": "primer",
+        "zweiten": "segundo",
+        "dritten": "tercer",
+        "vierten": "cuarto",
+        "stock": "piso",
+        "erzählt": "contado",
+        "gebracht": "traído",
+        "stunde": "hora",
+        "zugehört": "escuchado",
+        "gelacht": "reído",
+        "kennengelernt": "conocido",
+        "nie": "nunca",
+        "gebraucht": "necesitado, usado",
+        "nur": "solo",
+        "nachbar": "vecino",
+        "nachbarn": "vecinos",
+        "student": "estudiante",
+        "einem": "(an einem Abend: en una noche)"
+      },
+      "questions": [
+        [
+          "¿Qué no dice el papelito del cartero?",
+          [
+            "a qué hora pasó el cartero",
+            "qué vecino tiene el paquete",
+            "para quién es el paquete"
+          ],
+          "qué vecino tiene el paquete"
+        ],
+        [
+          "¿Qué pasa en el tercer piso?",
+          [
+            "Clara come torta",
+            "nadie le abre a Clara",
+            "Clara se queda oyendo música"
+          ],
+          "Clara se queda oyendo música"
+        ],
+        [
+          "¿Qué fue lo mejor de esa noche?",
+          [
+            "conocer a los vecinos",
+            "recuperar la lámpara",
+            "terminar el trabajo"
+          ],
+          "conocer a los vecinos"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Postbote hat am Montag geklingelt.",
+          "richtig"
+        ],
+        [
+          "Herr Kaya hat das Paket genommen.",
+          "falsch",
+          "Herr Kaya hat das Paket nicht gesehen"
+        ],
+        [
+          "Die Lampe hat 50 Euro gekostet.",
+          "steht nicht im Text"
+        ],
+        [
+          "Clara hat drei Jahre hier gewohnt.",
+          "richtig"
+        ],
+        [
+          "Der Student hat Gitarre gespielt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que cierran la frase en pasado",
+        "targets": [
+          "geklingelt",
+          "gearbeitet",
+          "gefunden",
+          "genommen",
+          "geschrieben",
+          "gefragt",
+          "gesehen",
+          "gemacht",
+          "erzählt",
+          "gebracht",
+          "zugehört",
+          "gelacht",
+          "gewohnt",
+          "kennengelernt",
+          "gebraucht"
+        ]
+      }
+    },
+    {
       "id": "w-12",
       "week": 12,
-      "n": 11,
+      "n": 21,
       "level": "A2",
       "emoji": "⛵",
       "title": "Die Königin der Hanse",
@@ -1050,9 +2022,108 @@
       }
     },
     {
+      "id": "w-12b",
+      "week": 12,
+      "n": 22,
+      "level": "A2",
+      "emoji": "🚆",
+      "title": "Ein Zug, zwei Züge",
+      "tema": "vida",
+      "grammar": "el Perfekt con sein (bin gefahren, ist gekommen) y war / hatte",
+      "text": "Letztes Jahr ist Diego mit dem Zug von Berlin nach Köln gefahren. Der Zug war lang, und Diego hatte Hunger. Er ist aufgestanden und hat im Zug einen Kaffee getrunken. Seine Tasche ist in Wagen 23 geblieben.\n\nIn Hamm ist etwas passiert: Aus einem Zug sind zwei geworden! Ein Teil ist nach Köln gefahren, der andere nach Düsseldorf. Diego war im falschen Teil. Seine Tasche ist allein nach Köln gereist.\n\nIn Düsseldorf ist er sofort ausgestiegen und hat die Bahn angerufen. Eine Frau in Wagen 23 hatte die Tasche schon.\n\nEine Stunde später ist Diego in Köln angekommen. Die Frau war noch da, mit der Tasche. «Das ist mir auch schon passiert», hat sie gesagt.",
+      "gloss": {
+        "wagen": "vagón",
+        "tasche": "bolso",
+        "teil": "parte",
+        "andere": "otra",
+        "falschen": "equivocada",
+        "einem": "un",
+        "geworden": "(sind geworden: se hicieron)",
+        "gereist": "viajado",
+        "sofort": "enseguida",
+        "ausgestiegen": "bajado",
+        "später": "después",
+        "noch": "todavía",
+        "mir": "a mí",
+        "allein": "solo",
+        "bahn": "empresa de trenes",
+        "gesagt": "dicho",
+        "etwas": "algo",
+        "stunde": "hora",
+        "angerufen": "llamado por teléfono",
+        "aufgestanden": "levantado",
+        "schon": "ya"
+      },
+      "questions": [
+        [
+          "¿Por qué se levanta Diego?",
+          [
+            "porque tiene hambre",
+            "porque llegó a su estación",
+            "porque busca su bolso"
+          ],
+          "porque tiene hambre"
+        ],
+        [
+          "¿Qué pasa en Hamm?",
+          [
+            "el tren se rompe",
+            "el tren se divide en dos",
+            "Diego baja a comprar"
+          ],
+          "el tren se divide en dos"
+        ],
+        [
+          "¿Quién tiene el bolso?",
+          [
+            "un empleado del tren",
+            "la policía de Colonia",
+            "una pasajera del vagón 23"
+          ],
+          "una pasajera del vagón 23"
+        ]
+      ],
+      "vf": [
+        [
+          "Diego ist in Wagen 23 geblieben.",
+          "falsch",
+          "Seine Tasche ist in Wagen 23 geblieben."
+        ],
+        [
+          "Diego war zuerst in Düsseldorf und dann in Köln.",
+          "richtig"
+        ],
+        [
+          "Die Tasche war sehr teuer.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Tasche ist nach Köln gefahren.",
+          "richtig"
+        ],
+        [
+          "Diego hat in Köln Freunde besucht.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que hicieron el pasado con sein",
+        "targets": [
+          "gefahren",
+          "aufgestanden",
+          "geblieben",
+          "passiert",
+          "geworden",
+          "gereist",
+          "ausgestiegen",
+          "angekommen"
+        ]
+      }
+    },
+    {
       "id": "w-13",
       "week": 13,
-      "n": 12,
+      "n": 23,
       "level": "A2",
       "emoji": "👑",
       "title": "Wem gehören die Länder?",
@@ -1142,9 +2213,104 @@
       }
     },
     {
+      "id": "w-13b",
+      "week": 13,
+      "n": 24,
+      "level": "A2",
+      "emoji": "🏺",
+      "title": "Die Vase reist",
+      "tema": "vida",
+      "grammar": "el dativo: dem, der, ihr, ihm, y verbos como schenken, gefallen, danken",
+      "text": "Oma Inés schenkt ihrer Enkelin Clara eine Vase. Clara dankt ihr, aber die Vase gefällt ihr nicht. Sie ist groß, grün und hat Augen.\n\nIm Mai hat Claras Tante Geburtstag. Clara schenkt der Tante die Vase. Die Tante sagt: «Wie schön!» Aber sie gefällt auch ihr nicht. Im Juli gibt sie die Vase dem Nachbarn. Der Nachbar gibt sie seiner Lehrerin, und die Lehrerin schenkt sie einem Freund.\n\nIm Dezember feiert Oma Inés Geburtstag. Alle gratulieren ihr. Ein Freund bringt ihr ein Paket. Oma Inés macht es auf und ist glücklich:\n\n«So eine Vase! Die gefällt mir! Genau so eine habe ich im März meiner Clara geschenkt.»\n\nClara sagt nichts. Der Tante ist sehr heiß.",
+      "gloss": {
+        "vase": "florero",
+        "enkelin": "nieta",
+        "augen": "ojos",
+        "genau": "exactamente (genau so eine: una igualita)",
+        "paket": "paquete",
+        "macht": "(macht auf: abre)",
+        "auf": "(macht auf: abre)",
+        "glücklich": "feliz",
+        "heiß": "(der Tante ist heiß: a la tía le da calor)",
+        "tante": "tía",
+        "nichts": "nada",
+        "alle": "todos",
+        "nachbarn": "vecino",
+        "grün": "verde",
+        "claras": "de Clara",
+        "feiert": "festeja",
+        "bringt": "trae"
+      },
+      "questions": [
+        [
+          "¿Por qué Clara regala el florero?",
+          [
+            "porque es muy caro",
+            "porque se está por mudar",
+            "porque no le gusta"
+          ],
+          "porque no le gusta"
+        ],
+        [
+          "¿Quién se lo regala a la abuela en diciembre?",
+          [
+            "un amigo",
+            "su nieta",
+            "la tía de Clara"
+          ],
+          "un amigo"
+        ],
+        [
+          "¿Qué no sabe la abuela?",
+          [
+            "que Clara lo rompió",
+            "que es el mismo florero",
+            "que la tía no vino"
+          ],
+          "que es el mismo florero"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Tante gefällt die Vase.",
+          "falsch",
+          "Aber sie gefällt auch ihr nicht."
+        ],
+        [
+          "Oma Inés gefällt die Vase.",
+          "richtig"
+        ],
+        [
+          "Die Vase kommt aus Italien.",
+          "steht nicht im Text"
+        ],
+        [
+          "Die Tante hat im Juli Geburtstag.",
+          "falsch",
+          "Im Mai hat Claras Tante Geburtstag."
+        ],
+        [
+          "Der Nachbar ist Lehrer.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que muestran quién recibe",
+        "targets": [
+          "ihrer",
+          "ihr",
+          "dem",
+          "seiner",
+          "einem",
+          "mir",
+          "meiner"
+        ]
+      }
+    },
+    {
       "id": "w-14",
       "week": 14,
-      "n": 13,
+      "n": 25,
       "level": "A2",
       "emoji": "⛪",
       "title": "Ein Parlament in der Kirche",
@@ -1251,7 +2417,7 @@
     {
       "id": "w-15",
       "week": 15,
-      "n": 14,
+      "n": 26,
       "level": "A2",
       "emoji": "👗",
       "title": "Wer macht die Mode?",
@@ -1369,7 +2535,7 @@
     {
       "id": "w-16",
       "week": 16,
-      "n": 15,
+      "n": 27,
       "level": "A2",
       "emoji": "🌋",
       "title": "Der kalte Sommer 1816",
@@ -1483,7 +2649,7 @@
     {
       "id": "w-17",
       "week": 17,
-      "n": 16,
+      "n": 28,
       "level": "A2",
       "emoji": "🧼",
       "title": "Wasch dir die Hände!",
@@ -1581,7 +2747,7 @@
     {
       "id": "w-18",
       "week": 18,
-      "n": 17,
+      "n": 29,
       "level": "A2",
       "emoji": "🎓",
       "title": "Zwei Philosophen, eine Stunde",
@@ -1680,7 +2846,7 @@
     {
       "id": "w-19",
       "week": 19,
-      "n": 18,
+      "n": 30,
       "level": "A2",
       "emoji": "🧪",
       "title": "Kein sicherer Beruf",
@@ -1807,7 +2973,7 @@
     {
       "id": "w-20",
       "week": 20,
-      "n": 19,
+      "n": 31,
       "level": "A2",
       "emoji": "🪖",
       "title": "Der falsche Hauptmann",
@@ -1920,7 +3086,7 @@
     {
       "id": "w-21",
       "week": 21,
-      "n": 20,
+      "n": 32,
       "level": "B1",
       "emoji": "🎙️",
       "title": "Meine Herren und Damen!",
@@ -2033,7 +3199,7 @@
     {
       "id": "w-22",
       "week": 22,
-      "n": 21,
+      "n": 33,
       "level": "B1",
       "emoji": "⌚",
       "title": "Worauf warten die Männer?",
@@ -2136,7 +3302,7 @@
     {
       "id": "w-23",
       "week": 23,
-      "n": 22,
+      "n": 34,
       "level": "B1",
       "emoji": "🏔️",
       "title": "Der Millionär wird Lehrer",
@@ -2233,7 +3399,7 @@
     {
       "id": "w-24",
       "week": 24,
-      "n": 23,
+      "n": 35,
       "level": "B1",
       "emoji": "🍴",
       "title": "Mit drei Fingern essen",
@@ -2350,7 +3516,7 @@
     {
       "id": "w-25",
       "week": 25,
-      "n": 24,
+      "n": 36,
       "level": "B1",
       "emoji": "⏳",
       "title": "Noch einmal, genau so",
@@ -2448,7 +3614,7 @@
     {
       "id": "w-26",
       "week": 26,
-      "n": 25,
+      "n": 37,
       "level": "B1",
       "emoji": "🚋",
       "title": "Ein Putsch ohne Strom",
@@ -2554,7 +3720,7 @@
     {
       "id": "w-27",
       "week": 27,
-      "n": 26,
+      "n": 38,
       "level": "B1",
       "emoji": "🌹",
       "title": "Papier aus der Luft",
@@ -2671,7 +3837,7 @@
     {
       "id": "w-28",
       "week": 28,
-      "n": 27,
+      "n": 39,
       "level": "B1",
       "emoji": "🧱",
       "title": "Tunnel 29",
@@ -2783,7 +3949,7 @@
     {
       "id": "w-29",
       "week": 29,
-      "n": 28,
+      "n": 40,
       "level": "B1",
       "emoji": "🌾",
       "title": "Getreide, Geld und Theorie",
@@ -2895,7 +4061,7 @@
     {
       "id": "w-30",
       "week": 30,
-      "n": 29,
+      "n": 41,
       "level": "B1",
       "emoji": "🧳",
       "title": "Ein Tag zu spät",
@@ -2992,7 +4158,7 @@
     {
       "id": "w-31",
       "week": 31,
-      "n": 30,
+      "n": 42,
       "level": "B1",
       "emoji": "⏱️",
       "title": "Eine Küche mit der Stoppuhr",
@@ -3094,7 +4260,7 @@
     {
       "id": "w-32",
       "week": 32,
-      "n": 31,
+      "n": 43,
       "level": "B1",
       "emoji": "🕯️",
       "title": "Vierzehn Sekunden",
@@ -3207,7 +4373,7 @@
     {
       "id": "w-33",
       "week": 33,
-      "n": 32,
+      "n": 44,
       "level": "B2",
       "emoji": "🗿",
       "title": "Trauernde Eltern",
@@ -3322,7 +4488,7 @@
     {
       "id": "w-34",
       "week": 34,
-      "n": 33,
+      "n": 45,
       "level": "B2",
       "emoji": "🛵",
       "title": "Ein Moped für den Millionsten",
@@ -3420,7 +4586,7 @@
     {
       "id": "w-35",
       "week": 35,
-      "n": 34,
+      "n": 46,
       "level": "B2",
       "emoji": "⚖️",
       "title": "Vier Arten von Schuld",
@@ -3541,7 +4707,7 @@
     {
       "id": "w-36",
       "week": 36,
-      "n": 35,
+      "n": 47,
       "level": "B2",
       "emoji": "☁️",
       "title": "Die Wolke fragt nicht nach dem Pass",
@@ -3653,7 +4819,7 @@
     {
       "id": "w-37",
       "week": 37,
-      "n": 36,
+      "n": 48,
       "level": "B2",
       "emoji": "🕵️",
       "title": "Der Junge ohne Geschichte",
@@ -3757,7 +4923,7 @@
     {
       "id": "w-38",
       "week": 38,
-      "n": 37,
+      "n": 49,
       "level": "B2",
       "emoji": "❄️",
       "title": "Die Lösung im Schnee",
@@ -3876,7 +5042,7 @@
     {
       "id": "w-39",
       "week": 39,
-      "n": 38,
+      "n": 50,
       "level": "B2",
       "emoji": "🏛️",
       "title": "Einsamkeit und Freiheit",
@@ -3981,7 +5147,7 @@
     {
       "id": "w-40",
       "week": 40,
-      "n": 39,
+      "n": 51,
       "level": "B2",
       "emoji": "⚖️",
       "title": "Unantastbar",
@@ -4099,7 +5265,7 @@
     {
       "id": "w-41",
       "week": 41,
-      "n": 40,
+      "n": 52,
       "level": "B2",
       "emoji": "🦴",
       "title": "Der Bruch unter der Haut",
@@ -4222,7 +5388,7 @@
     {
       "id": "w-42",
       "week": 42,
-      "n": 41,
+      "n": 53,
       "level": "B2",
       "emoji": "🪧",
       "title": "Eine Straße wechselt den Namen",
@@ -4343,7 +5509,7 @@
     {
       "id": "w-43",
       "week": 43,
-      "n": 42,
+      "n": 54,
       "level": "C1",
       "emoji": "✂️",
       "title": "Als hätte er es selbst geschrieben",
@@ -4463,7 +5629,7 @@
     {
       "id": "w-44",
       "week": 44,
-      "n": 43,
+      "n": 55,
       "level": "C1",
       "emoji": "🪲",
       "title": "Tomaten, Käfer und andere Wörter",
@@ -4572,7 +5738,7 @@
     {
       "id": "w-45",
       "week": 45,
-      "n": 44,
+      "n": 56,
       "level": "C1",
       "emoji": "🗂️",
       "title": "Betreff: Einsicht in meine Akte",
@@ -4687,7 +5853,7 @@
     {
       "id": "w-46",
       "week": 46,
-      "n": 45,
+      "n": 57,
       "level": "C1",
       "emoji": "☕",
       "title": "Wer hört hier eigentlich zu?",
@@ -4803,7 +5969,7 @@
     {
       "id": "w-47",
       "week": 47,
-      "n": 46,
+      "n": 58,
       "level": "C1",
       "emoji": "✍️",
       "title": "Ein Satz am linken Rand",
@@ -4921,7 +6087,7 @@
     {
       "id": "w-48",
       "week": 48,
-      "n": 47,
+      "n": 59,
       "level": "C1",
       "emoji": "🕯️",
       "title": "Kann ein Land trauern?",
@@ -5045,7 +6211,7 @@
     {
       "id": "w-49",
       "week": 49,
-      "n": 48,
+      "n": 60,
       "level": "C1",
       "emoji": "🖼️",
       "title": "Was fehlt der besten Kopie?",
@@ -5163,7 +6329,7 @@
     {
       "id": "w-50",
       "week": 50,
-      "n": 49,
+      "n": 61,
       "level": "C1",
       "emoji": "🏘️",
       "title": "Dorf oder Großstadt?",
@@ -5275,7 +6441,7 @@
     {
       "id": "w-51",
       "week": 51,
-      "n": 50,
+      "n": 62,
       "level": "C1",
       "emoji": "🥔",
       "title": "Erdäpfelsalat bleibt Erdäpfelsalat",
@@ -5383,7 +6549,7 @@
     {
       "id": "w-52",
       "week": 52,
-      "n": 51,
+      "n": 63,
       "level": "C1",
       "emoji": "🎙️",
       "title": "Zumutbar",
