@@ -51,3 +51,9 @@ E | Er ___ eine blaue Jacke. (la tiene puesta) | trägt / bringt / holt | Llevar
 T | ¿Trajiste el currículum? | Hast du den Lebenslauf mitgebracht? | Llegaste con él: *mitgebracht*, con el *ge-* en el medio.
 D | Sie ist eine gute Chefin. | *Eine gute*: dos *-e* seguidas.
 D | Wir suchen einen freundlichen Kellner. | *Einen freundlichen*: las dos terminan en *-en*.
+# 4
+Q | Cambiá «der» por «ein». | der alte Kollege → ein ___ Kollege | alter | *Ein* no muestra la *-r*: la pone el adjetivo.
+Q | Cambiá «das» por «ein». | das neue Büro → ein ___ Büro | neues | *Ein* no muestra la *-s*: la pone el adjetivo.
+# 5
+Q | Sacá el artículo. | mit dem kalten Wasser → mit ___ Wasser | kaltem | Sin *dem*, la *-m* pasa al adjetivo.
+Q | Sacá el artículo. | der frische Kaffee → ___ Kaffee | frischer | Sin *der*, la *-r* pasa al adjetivo.

@@ -88,7 +88,41 @@
       [39, 8, "*um*·zie·hen", "mudarse", "*Ich ziehe um*: se separa, y la fuerza va en *um*."],
       [39, 0, "*un*·freund·lich", "poco amable", "*Un-* suele llevarse la fuerza: da vuelta la palabra."]
     ],
+    pieza: [
+      { id: "de-mantel", week: 15, b: 2, t: "El abrigo nuevo", q: "¿Con qué final va el adjetivo?", es: "neu, neue o neuen, según lo que tiene adelante", ops: ["neu", "neue", "neuen"],
+        dice: { "neu": "*Neu*, pelado, va solo detrás de *ist* o *sind*.", "neue": "*Neue* va detrás de *der, die, das*, si es una sola cosa y no cambió el artículo.", "neuen": "*Neuen* va detrás de *den* y de *dem*, y siempre que son varios." }, pasos: [
+        ["Der Mantel ist ___.", "neu", "El abrigo es nuevo.", "Detrás de *ist* no lleva nada: *neu*."],
+        ["Der ___ Mantel ist teuer.", "neue", "El abrigo nuevo es caro.", "Ahora va delante de la cosa, detrás de *der*: *neue*."],
+        ["Ich nehme den ___ Mantel.", "neuen", "Llevo el abrigo nuevo.", "*Der* pasó a *den*: con *den*, *neuen*."],
+        ["Die ___ Jacke gefällt mir.", "neue", "La campera nueva me gusta.", "*Die*, y una sola: *neue*."],
+        ["Die ___ Mäntel sind teuer.", "neuen", "Los abrigos nuevos son caros.", "También es *die*, pero son varios: *neuen*."],
+        ["Das ___ Hemd ist zu klein.", "neue", "La camisa nueva es muy chica.", "Con *das*, igual que con *der*: *neue*."],
+        ["Ich gehe mit dem ___ Mantel.", "neuen", "Voy con el abrigo nuevo.", "Con *dem*, siempre *neuen*."]] },
+      { id: "de-job", week: 19, b: 4, t: "Un buen trabajo, una buena oficina", q: "¿Con qué final va el adjetivo?", es: "der gute, ein guter, einen guten", ops: ["gut", "gute", "guter", "gutes", "guten"],
+        dice: { "gut": "*Gut*, pelado, va solo detrás de *ist*.", "gute": "*Gute* va detrás de *der, die, das* y de *eine*.", "guter": "*Guter* muestra la *-r* de *der*, cuando *ein* no la muestra.", "gutes": "*Gutes* muestra la *-s* de *das*, cuando *ein* no la muestra.", "guten": "*Guten* va cuando el artículo ya cambió: *den, einen, einem, einer*." }, pasos: [
+        ["Der ___ Job ist weg.", "gute", "El trabajo bueno ya no está.", "*Der* ya dice todo: alcanza con *gute*."],
+        ["Das ist ein ___ Job.", "guter", "Es un buen trabajo.", "*Ein* no dice si es *der* o *das*: lo dice el adjetivo, con la *-r* de *der*."],
+        ["Ich suche einen ___ Job.", "guten", "Busco un buen trabajo.", "*Einen* ya lo muestra: *guten*."],
+        ["Das ist ein ___ Büro.", "gutes", "Es una buena oficina.", "*Das Büro*: *ein* no muestra la *-s*, y la pone el adjetivo."],
+        ["Ich suche ein ___ Büro.", "gutes", "Busco una buena oficina.", "Con las de *das*, buscarla no cambia nada: *ein gutes*."],
+        ["Ich arbeite in einem ___ Büro.", "guten", "Trabajo en una buena oficina.", "*Einem* ya lo muestra: *guten*."],
+        ["Das Büro ist ___.", "gut", "La oficina es buena.", "Detrás de *ist* no lleva nada."],
+        ["Sie ist eine ___ Kollegin.", "gute", "Es una buena compañera.", "*Eine* ya muestra que es de *die*: *gute*."]] },
+      { id: "de-wein", week: 19, b: 5, t: "El vino, con artículo y sin él", q: "¿Con qué final va el adjetivo?", es: "sin artículo, el adjetivo hace su trabajo", ops: ["gute", "guter", "guten", "gutem"],
+        dice: { "gute": "*Gute* va detrás de *der, die, das*, o si son varios y no hay artículo.", "guter": "*Guter* lleva la *-r* de *der*: sin artículo, o detrás de *ein*.", "guten": "*Guten* lleva la *-n* de *den*, o va detrás de *den* y *dem*.", "gutem": "*Gutem* lleva la *-m* de *dem*, cuando *dem* no está." }, pasos: [
+        ["Der ___ Wein ist teuer.", "gute", "El vino bueno es caro.", "Está *der*: al adjetivo le alcanza con *-e*."],
+        ["Hier ist ___ Wein teuer.", "guter", "Acá el buen vino es caro.", "No hay artículo: el adjetivo se pone la *-r* de *der*."],
+        ["Ich trinke gern ___ Wein.", "guten", "Me gusta tomar buen vino.", "Sería *den Wein*: sin artículo, la *-n* la lleva el adjetivo."],
+        ["Ich koche mit ___ Wein.", "gutem", "Cocino con buen vino.", "Sería *mit dem Wein*: la *-m* pasa al adjetivo."],
+        ["Ich koche mit dem ___ Wein.", "guten", "Cocino con el vino bueno.", "Ahora *dem* está: el adjetivo ya no necesita la *-m*."],
+        ["Wir suchen ___ Weine.", "gute", "Buscamos buenos vinos.", "Son varios y sin artículo: la *-e* de *die*."]] }
+    ],
     crece: [
+      { id: "de-guter", week: 19, b: 3, t: "Un buen trabajo", de: "Der Job ist gut.", es: "el mismo adjetivo, cuatro finales", pasos: [
+        ["Empezá con «Das ist ein…».", "Das ist ein guter Job.", "Es un buen trabajo.", "*Ein* no muestra la *-r* de *der*: la pone *guter*."],
+        ["Ahora, que lo buscás. («Ich suche…»)", "Ich suche einen guten Job.", "Busco un buen trabajo.", "*Einen* ya lo muestra: *guten*."],
+        ["Cambiá «Job» por «Büro».", "Ich suche ein gutes Büro.", "Busco una buena oficina.", "*Das Büro*: la *-s* la pone *gutes*."],
+        ["Ahora, que trabajás ahí. («Ich arbeite in…»)", "Ich arbeite in einem guten Büro.", "Trabajo en una buena oficina.", "*Einem* ya lo muestra: *guten*."]] },
       { id: "de-modal", week: 7, b: 0, t: "Quiero, puedo, tengo que", de: "Ich spiele Tennis.", es: "dos verbos: uno segundo, otro al final", pasos: [
         ["Decí que te gustaría, con «möchte».", "Ich möchte Tennis spielen.", "Me gustaría jugar al tenis.", "*Möchte* toma el lugar del verbo, y *spielen* se va al final."],
         ["Empezá con «Heute».", "Heute möchte ich Tennis spielen.", "Hoy me gustaría jugar al tenis.", "*Heute* va primero, *möchte* sigue segundo e *ich* pasa atrás."],

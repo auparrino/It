@@ -32,7 +32,7 @@ De a una por vez.
 | | Idioma | Particularidad | Ejercicio | También en |
 |---|---|---|---|---|
 | [x] 1 | it | Partitivo: *del pane*, nada, *il pane*, *di*, *ne* | pieza | rondas, «¿Dónde va?», crece, calcos |
-| [ ] 2 | de | El final del adjetivo: *der gute*, *ein guter*, *mit gutem* | pieza | crece, rondas |
+| [x] 2 | de | El final del adjetivo: *der gute*, *ein guter*, *mit gutem* | pieza | crece, rondas |
 | [ ] 3 | el | Las cinco «i» (y *αι/ε*, *ο/ω*): *φίλοι, φίλη* | cómo se escribe | dictados, rondas |
 | [ ] 4 | pt | Contestar con el verbo: *Gosto. Tenho. Fui.* | contestar | diálogos, rondas |
 | [ ] 5 | it | El artículo mira a la palabra de al lado: *lo zio, il vecchio zio* | pieza | rondas |
