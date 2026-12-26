@@ -57,3 +57,32 @@ palabra; lo encontró el alumno, no la lectura); «Lo que se juega» del italian
 en apunte de gramática (reescrito; el del portugués sigue igual); opciones
 inventadas en el oído; un ejercicio que pedía clasificar pronombres en vez de
 usarlos; dos números que no cerraban en radio y tramo.
+
+## Portugués: lo que no es práctica (26/12)
+
+**Leído entero:** duelos, claves, «¿Qué notás?», porqués, lecturas de las 52
+semanas y de los tramos, casos, enigmas, enredos, historias, radio, oído,
+dictogloss, puntate, textos reales, examen, mediación, debate, laboratorio,
+estrategia, verbos, frases, guías de escritura, mapas, grilla, fórmulas, las
+listas del banco (sustantivos, verbos, adjetivos, palabras, falsos amigos, «del
+castellano al portugués»), las 700 oraciones con sus respuestas aceptadas y las
+5.023 tarjetas del glosario.
+
+**Leído sin cotejar cada una con su pregunta:** las citas que muestran dónde lo
+dice el texto.
+
+**Sin leer:** las respuestas alternativas de los ejercicios de práctica (8.443).
+
+**Lo que salió:** la tarjeta de tocar una palabra daba el significado de otra
+(*dados* «dar», *pós-graduação* «polvo», *raramente* «raro»; en italiano,
+*leggermente* «leer»): regla nueva en `tools/pt/lessico.py`, lista a mano y
+`tools/lib/test_glosario_sentido.js`; cuatro notas falsas (*tu* en Río, *por
+causa de*, *é mole?*, *copa*); respuestas buenas que no se aceptaban en unas 30
+oraciones, y una sin sentido que sí («todo vão ver»); preguntas de cómo se dice
+en Portugal que seguían en la semana 46; citas cortadas; opciones buenas que se
+notaban por empezar distinto. El idioma y los datos estaban bien.
+
+**Del alumno:** en italiano, *sposare* y *sposarsi con* aparecían los dos como
+«casarse con», en cuadros opuestos y sin decir en qué se distinguen. Ahora cada
+renglón lo dice, y `tools/lib/check_enredos.js` lo exige siempre que un mismo
+castellano tenga dos verbos.
