@@ -86,3 +86,40 @@ notaban por empezar distinto. El idioma y los datos estaban bien.
 «casarse con», en cuadros opuestos y sin decir en qué se distinguen. Ahora cada
 renglón lo dice, y `tools/lib/check_enredos.js` lo exige siempre que un mismo
 castellano tenga dos verbos.
+
+**Se había pasado en la lectura:** en la semana 46, la caza de formas y cuatro
+lugares de «leer eligiendo» todavía preguntaban cómo se dice en Portugal.
+Aparecieron al buscar lo mismo que en el alemán; ya no están.
+
+## Alemán: lo que no es práctica (26/12)
+
+**Leído entero:** «Lo que se juega» (1 a 52), duelos, claves, «¿Qué notás?»,
+porqués, lecturas de las 51 semanas y de los tramos (con las consignas y los
+modelos), casos, enigmas, enredos, historias por entregas, radio, oído,
+dictogloss, textos reales, leer eligiendo, debate, laboratorio, estrategia,
+antes de empezar, preposiciones, verbos, sentido, tropiezos, contrastes, mapas,
+fórmulas, guías de escritura con su corrector, textos de la interfaz y las 2.805
+tarjetas del glosario.
+
+**Leído sin cotejar cada una con su pregunta:** las citas que muestran dónde lo
+dice el texto.
+
+**Sin leer:** las respuestas alternativas de los ejercicios de práctica.
+
+**Lo que salió:** la tarjeta de tocar una palabra daba el significado de otra
+(unas 70, a mano en `tools/de/glosario_curso.txt`, y una regla para las
+mayúsculas); «Lo que se juega» de la 13 a la 52 en apunte de gramática
+(reescrito, `tools/de/claves_semana.py`); un puñado de notas enredadas; tres
+ejercicios de la semana 51 que preguntaban cómo se dice en Austria o en Suiza;
+una consigna con el verbo mal («überlegt» por «überleg»); un dato falso (el
+alemán tiene seis tiempos, no ocho); un modelo que recomendaba octubre y después
+decía noviembre; tres citas cortadas en la fecha. Los textos y los datos, muy
+bien.
+
+**Lo que ahora se controla solo:** que ninguna cita empiece cortada en una fecha
+(`tools/lib/test_porque_propio.js`) y que «leer eligiendo» y la caza de formas no
+pregunten de qué país es una palabra (`tools/lib/check_eligiendo.js`).
+
+**Del griego, nada de esta parte se leyó todavía.** Empezar por las tarjetas de
+tocar una palabra (`tools/el/glosario_curso.txt`), que en los otros tres idiomas
+fue donde más errores había.
