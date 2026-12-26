@@ -115,30 +115,30 @@
       [40, null, "EINGANG FREIHALTEN", "no bloquear la entrada", ["entrada gratis", "la entrada es por otro lado"], "*Freihalten* es dejar libre: no estaciones ni dejes cosas ahí."]
     ],
     contesta: [
-      [4, 9, "Hast du keinen Hunger?", "Que sí tenés, en una palabra.", "Doch. ~ Doch, ich habe Hunger.", "Sí, tengo.", "Te preguntan con «no» y es que sí: *doch*, no *ja*."],
-      [4, 9, "Hast du Hunger?", "Que sí, en una palabra.", "Ja. ~ Ja, ich habe Hunger.", "Sí.", "Sin «no» en la pregunta, *ja*."],
+      [4, 9, "Hast du keinen Hunger?", "Que sí tenés, en una palabra.", "Doch. ~ Doch, ich habe Hunger. ~ Doch, habe ich.", "Sí, tengo.", "Te preguntan con «no» y es que sí: *doch*, no *ja*."],
+      [4, 9, "Hast du Hunger?", "Que sí, en una palabra.", "Ja. ~ Ja, ich habe Hunger. ~ Ja, habe ich.", "Sí.", "Sin «no» en la pregunta, *ja*."],
       [4, 9, "Kommst du nicht aus Argentinien?", "Que sí venís de ahí, en una palabra.", "Doch. ~ Doch, ich komme aus Argentinien.", "Sí.", "La pregunta tiene *nicht*: para decir que sí, *doch*."],
-      [6, 2, "Wann kommst du?", "Que el lunes.", "Am Montag. ~ Ich komme am Montag.", "El lunes.", "Con los días, *am*: *am Montag*."],
-      [10, 7, "Hast du einen Stift?", "Que sí, sin repetir «Stift».", "Ja, ich habe einen. ~ Ich habe einen.", "Sí, tengo una.", "En castellano alcanza con «tengo»; en alemán, *einen* no se puede sacar."],
-      [10, 7, "Hast du ein Auto?", "Que no, sin repetir «Auto».", "Nein, ich habe keins. ~ Nein, ich habe keines. ~ Ich habe keins.", "No, no tengo.", "*Das Auto*: sin nombrarlo, *keins*."],
+      [6, 2, "Wann kommst du?", "Que el lunes, en dos palabras.", "Am Montag. ~ Ich komme am Montag.", "El lunes.", "Con los días, *am*: *am Montag*."],
+      [10, 7, "Hast du einen Stift?", "Que sí tenés una, sin repetir «Stift».", "Ja, ich habe einen. ~ Ich habe einen. ~ Ja, einen habe ich. ~ Ja, habe ich.", "Sí, tengo una.", "En castellano alcanza con «tengo»; *ich habe* solo queda cortado: va *einen*."],
+      [10, 7, "Hast du ein Auto?", "Que no tenés, sin repetir «Auto».", "Nein, ich habe keins. ~ Nein, ich habe keines. ~ Ich habe keins. ~ Nein, keins. ~ Nein, habe ich nicht.", "No, no tengo.", "*Das Auto*: sin nombrarlo, *keins*."],
       [13, 7, "Gibst du mir das Buch?", "Que sí, sin repetir «das Buch».", "Ja, ich gebe es dir. ~ Ich gebe es dir.", "Sí, te lo doy.", "Primero *es*, después *dir*: al revés que «te lo»."],
       [14, 6, "Wohin gehst du?", "Que al cine. (das Kino)", "Ins Kino. ~ Ich gehe ins Kino.", "Al cine.", "Vas hacia ahí: *ins*."],
       [14, 6, "Wo bist du?", "Que en el cine. (das Kino)", "Im Kino. ~ Ich bin im Kino.", "En el cine.", "Ya estás ahí, no vas hacia ahí: *im*."],
-      [15, 7, "Wie findest du den Mantel?", "Que te gusta, sin repetir «Mantel». (gut)", "Den finde ich gut. ~ Ich finde ihn gut.", "Me gusta.", "*Den* solo, adelante: «ese». Y el verbo segundo."],
-      [20, 9, "Seit wann lernst du Deutsch?", "Que hace dos años.", "Seit zwei Jahren. ~ Ich lerne seit zwei Jahren Deutsch.", "Desde hace dos años.", "*Seit* pide *-n*: *Jahren*. Y el verbo va en presente."],
-      [22, 5, "Wartest du auf den Bus?", "Que sí, sin repetir «den Bus».", "Ja, ich warte darauf. ~ Ich warte darauf.", "Sí, lo espero.", "Una cosa: *auf* más *da*, *darauf*."],
-      [22, 5, "Wartest du auf Anna?", "Que sí, sin repetir «Anna».", "Ja, ich warte auf sie. ~ Ich warte auf sie.", "Sí, la espero.", "Una persona: *auf sie*, nunca *darauf*."]
+      [15, 7, "Wie findest du den Mantel?", "Que te gusta, con «finden» y sin repetir «Mantel». (gut)", "Den finde ich gut. ~ Ich finde ihn gut. ~ Ich finde den gut. ~ Ihn finde ich gut.", "Me gusta.", "*Den* solo, adelante: «ese». Y el verbo segundo."],
+      [20, 9, "Seit wann lernst du Deutsch?", "Que hace dos años.", "Seit zwei Jahren. ~ Ich lerne seit zwei Jahren Deutsch. ~ Ich lerne Deutsch seit zwei Jahren. ~ Ich lerne seit zwei Jahren. ~ Schon seit zwei Jahren.", "Desde hace dos años.", "*Seit* pide *-n*: *Jahren*. Y el verbo va en presente."],
+      [22, 5, "Wartest du auf das Paket?", "Que sí, sin repetir «das Paket» (el paquete).", "Ja, ich warte darauf. ~ Ich warte darauf. ~ Ja, darauf warte ich. ~ Darauf warte ich.", "Sí, lo espero.", "Una cosa: *auf* más *da*, *darauf*."],
+      [22, 5, "Wartest du auf Anna?", "Que sí, sin repetir «Anna».", "Ja, ich warte auf sie. ~ Ich warte auf sie. ~ Ja, auf sie warte ich. ~ Ja, auf sie.", "Sí, la espero.", "Una persona: *auf sie*, nunca *darauf*."]
     ],
     pieza: [
       { id: "de-mantel", week: 15, b: 2, t: "El abrigo nuevo", q: "¿Con qué final va el adjetivo?", es: "neu, neue o neuen, según lo que tiene adelante", ops: ["neu", "neue", "neuen"],
-        dice: { "neu": "*Neu*, pelado, va solo detrás de *ist* o *sind*.", "neue": "*Neue* va detrás de *der, die, das*, si es una sola cosa y no cambió el artículo.", "neuen": "*Neuen* va detrás de *den* y de *dem*, y siempre que son varios." }, pasos: [
+        dice: { "neu": "*Neu*, pelado, va solo detrás de *ist* o *sind*.", "neue": "*Neue* va detrás de *der, die, das*, si es una sola cosa y no cambió el artículo.", "neuen": "*Neuen* va detrás de *den* y de *dem*, y detrás de *die* cuando son varios." }, pasos: [
         ["Der Mantel ist ___.", "neu", "El abrigo es nuevo.", "Detrás de *ist* no lleva nada: *neu*."],
         ["Der ___ Mantel ist teuer.", "neue", "El abrigo nuevo es caro.", "Ahora va delante de la cosa, detrás de *der*: *neue*."],
         ["Ich nehme den ___ Mantel.", "neuen", "Llevo el abrigo nuevo.", "*Der* pasó a *den*: con *den*, *neuen*."],
         ["Die ___ Jacke gefällt mir.", "neue", "La campera nueva me gusta.", "*Die*, y una sola: *neue*."],
         ["Die ___ Mäntel sind teuer.", "neuen", "Los abrigos nuevos son caros.", "También es *die*, pero son varios: *neuen*."],
         ["Das ___ Hemd ist zu klein.", "neue", "La camisa nueva es muy chica.", "Con *das*, igual que con *der*: *neue*."],
-        ["Ich gehe mit dem ___ Mantel.", "neuen", "Voy con el abrigo nuevo.", "Con *dem*, siempre *neuen*."]] },
+        ["Was machst du mit dem ___ Mantel?", "neuen", "¿Qué hacés con el abrigo nuevo?", "Con *dem*, siempre *neuen*."]] },
       { id: "de-job", week: 19, b: 4, t: "Un buen trabajo, una buena oficina", q: "¿Con qué final va el adjetivo?", es: "der gute, ein guter, einen guten", ops: ["gut", "gute", "guter", "gutes", "guten"],
         dice: { "gut": "*Gut*, pelado, va solo detrás de *ist*.", "gute": "*Gute* va detrás de *der, die, das* y de *eine*.", "guter": "*Guter* muestra la *-r* de *der*, cuando *ein* no la muestra.", "gutes": "*Gutes* muestra la *-s* de *das*, cuando *ein* no la muestra.", "guten": "*Guten* va cuando el artículo ya cambió: *den, einen, einem, einer*." }, pasos: [
         ["Der ___ Job ist weg.", "gute", "El trabajo bueno ya no está.", "*Der* ya dice todo: alcanza con *gute*."],
@@ -181,9 +181,9 @@
         ["Ich weiß nicht, ___ du wartest: auf den Bus oder auf die Bahn?", "worauf", "No sé qué esperás: ¿el colectivo o el tren?", "Preguntás por una cosa: *worauf*."],
         ["Ich weiß nicht, ___ du wartest: auf Paul oder auf Anna?", "auf wen", "No sé a quién esperás: ¿a Paul o a Anna?", "Preguntás por una persona: *auf wen*."],
         ["Bald ist Urlaub! Ich freue mich ___.", "darauf", "¡Pronto son las vacaciones! Las espero con ganas.", "*Sich freuen auf*, y es una cosa: *darauf*."],
-        ["Mein Bruder kommt morgen. Ich freue mich ___.", "auf ihn", "Mi hermano viene mañana. Tengo ganas de verlo.", "Es una persona: *auf ihn*."]] },
+        ["Mein Bruder ist nie pünktlich. Ich muss immer ___ warten.", "auf ihn", "Mi hermano nunca es puntual. Siempre tengo que esperarlo.", "Es una persona: *auf ihn*."]] },
       { id: "de-kein", week: 4, b: 6, t: "No tengo, no vivo, no es", q: "¿Con cuál se niega acá?", es: "nicht, kein, keine, keinen", ops: ["nicht", "kein", "keine", "keinen"],
-        dice: { "nicht": "*Nicht* niega lo que haría falta decir sin *ein*: un verbo, un lugar, cómo es algo.", "kein": "*Kein* niega una cosa de *das*, o una de *der* que no cambió.", "keine": "*Keine* niega una cosa de *die*, o varias.", "keinen": "*Keinen* niega una cosa de *der* que tenés o buscás." }, pasos: [
+        dice: { "nicht": "*Nicht* niega un verbo, un lugar o cómo es algo.", "kein": "*Kein* niega una cosa de *das*, o una de *der* que no cambió.", "keine": "*Keine* niega una cosa de *die*, o varias.", "keinen": "*Keinen* niega una cosa de *der* que tenés o buscás." }, pasos: [
         ["Ich habe ___ Hund.", "keinen", "No tengo perro.", "*Der Hund*, y es lo que tenés: *keinen*."],
         ["Ich habe ___ Zeit.", "keine", "No tengo tiempo.", "*Die Zeit*: *keine*."],
         ["Ich habe ___ Auto.", "kein", "No tengo auto.", "*Das Auto*: *kein*."],
@@ -203,7 +203,7 @@
       { id: "de-schon", week: 21, b: 9, t: "Ya, todavía, recién, ya no", q: "¿Cuál va acá?", es: "schon, noch, erst, nicht mehr", ops: ["schon", "noch", "erst", "nicht mehr"],
         dice: { "schon": "*Schon* es «ya».", "noch": "*Noch* es «todavía».", "erst": "*Erst* es «recién»: más tarde o menos de lo que esperabas.", "nicht mehr": "*Nicht mehr* es «ya no»." }, pasos: [
         ["Es ist ___ zwölf Uhr, wir müssen gehen!", "schon", "¡Ya son las doce, tenemos que irnos!", "Es más tarde de lo que querías: *schon*."],
-        ["Bleib ruhig, es ist ___ acht Uhr.", "erst", "Tranquilo, son recién las ocho.", "Es más temprano de lo que pensabas: *erst*."],
+        ["Bleib ruhig, es ist ___ acht Uhr.", "erst", "Tranquilo, recién son las ocho.", "Es más temprano de lo que pensabas: *erst*."],
         ["Sie ist umgezogen, sie wohnt ___ hier.", "nicht mehr", "Se mudó, ya no vive acá.", "Antes sí, ahora no: *nicht mehr*."],
         ["Er schläft ___, sei bitte leise.", "noch", "Todavía duerme, no hagas ruido.", "Sigue igual que antes: *noch*."],
         ["Der Bus kommt ___ in einer Stunde.", "erst", "El colectivo viene recién dentro de una hora.", "Más tarde de lo que querías: *erst*."],

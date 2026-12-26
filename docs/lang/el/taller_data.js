@@ -77,27 +77,27 @@
     contesta: [
       [5, 0, "Τι θέλεις;", "Que un café.", "Έναν καφέ. ~ Θέλω έναν καφέ. ~ Έναν καφέ, παρακαλώ.", "Un café.", "Aunque falte *θέλω*, *ένας* pasa a *έναν*, y *καφές* pierde la *-ς*."],
       [6, 0, "Πού είσαι;", "Que en casa. (το σπίτι)", "Στο σπίτι. ~ Είμαι στο σπίτι. ~ Σπίτι. ~ Είμαι σπίτι.", "En casa.", "*Σε* más *το*: *στο*."],
-      [9, 3, "Σου αρέσει ο καφές;", "Que sí, en tres palabras.", "Ναι, μου αρέσει. ~ Μου αρέσει.", "Sí, me gusta.", "*Σου* pasa a *μου*, y el verbo no cambia."],
-      [9, 3, "Σου αρέσουν οι ντομάτες;", "Que sí, en tres palabras.", "Ναι, μου αρέσουν. ~ Μου αρέσουν.", "Sí, me gustan.", "Son varias: *αρέσουν*."],
+      [9, 3, "Σου αρέσει ο καφές;", "Que sí, en tres palabras.", "Ναι, μου αρέσει. ~ Μου αρέσει. ~ Μου αρέσει πολύ. ~ Ναι, μου αρέσει πολύ. ~ Ναι, μ' αρέσει.", "Sí, me gusta.", "*Σου* pasa a *μου*, y el verbo no cambia."],
+      [9, 3, "Σου αρέσουν οι ντομάτες;", "Que sí, en tres palabras.", "Ναι, μου αρέσουν. ~ Μου αρέσουν. ~ Μου αρέσουν πολύ. ~ Ναι, μου αρέσουν πολύ. ~ Ναι, μ' αρέσουν.", "Sí, me gustan.", "Son varias: *αρέσουν*."],
       [14, 2, "Ξέρεις τον Νίκο;", "Que sí, sin repetir «Νίκο».", "Ναι, τον ξέρω. ~ Τον ξέρω.", "Sí, lo conozco.", "*Τον* va delante del verbo."],
       [14, 2, "Ξέρεις τη Μαρία;", "Que no, sin repetir «Μαρία».", "Όχι, δεν την ξέρω. ~ Δεν την ξέρω.", "No, no la conozco.", "*Δεν*, después *την*, y el verbo."],
       [15, 5, "Τίνος είναι το βιβλίο;", "Que de María.", "Της Μαρίας. ~ Είναι της Μαρίας.", "De María.", "«De María»: *της*, y la palabra suma una *-ς*."],
       [15, 5, "Τίνος είναι το αυτοκίνητο;", "Que de Nikos.", "Του Νίκου. ~ Είναι του Νίκου.", "De Nikos.", "«De Nikos»: *του*, y *Νίκος* pasa a *Νίκου*."],
       [16, 3, "Έδωσες το βιβλίο στη Μαρία;", "Que sí, sin repetir ni el libro ni María.", "Ναι, της το έδωσα. ~ Της το έδωσα.", "Sí, se lo di.", "Primero *της*, después *το*, y el verbo."],
-      [27, 1, "Έχεις δει την ταινία;", "Que sí, sin repetir «την ταινία».", "Ναι, την έχω δει. ~ Την έχω δει. ~ Ναι, την είδα.", "Sí, la vi.", "*Την* va delante de *έχω*."]
+      [27, 1, "Έχεις δει την ταινία;", "Que sí, sin repetir «την ταινία».", "Ναι, την έχω δει. ~ Την έχω δει. ~ Ναι, την είδα. ~ Την είδα.", "Sí, la vi.", "*Την* va delante de *έχω*."]
     ],
     pieza: [
       { id: "el-i", week: 8, b: 4, t: "Las cinco «i»", q: "Suenan igual. ¿Cuál se escribe acá?", oir: 1, es: "η, ι, οι, ει, υ: la elige la palabra, no el oído", ops: ["η", "ι", "οι", "ει", "υ"],
         dice: { "η": "*-η* es de las femeninas: *η φίλη*, *η πόλη*.", "ι": "*-ι* es de las que llevan *το*: *το σπίτι*, *το παιδί*.", "οι": "*-οι* es de varios masculinos: *οι φίλοι*.", "ει": "*-ει* es de un verbo con «él» o «ella»: *μένει*.", "υ": "*-υ* al final hay pocas, y se aprenden: *βράδυ*, *πολύ*." }, pasos: [
         ["Η φίλ___ μου είναι εδώ.", "η", "Mi amiga está acá.", "*Η* adelante y una sola: es femenina, con *-η*."],
         ["Οι φίλ___ μου είναι εδώ.", "οι", "Mis amigos están acá.", "*Οι* adelante: son varios, y la palabra termina igual que el artículo."],
-        ["Το σπίτ___ είναι μικρό.", "ι", "La casa es chica.", "Con *το*, casi siempre *-ι*."],
+        ["Το σπίτ___ είναι μικρό.", "ι", "La casa es chica.", "Con *το*, si al final suena «i», casi siempre es *-ι*."],
         ["Ο Νίκος μέν___ στην Αθήνα.", "ει", "Nikos vive en Atenas.", "Es lo que hace él: un verbo, con *-ει*."],
         ["Η πόλ___ είναι μεγάλη.", "η", "La ciudad es grande.", "Es femenina, *η πόλη*: con *-η*."],
         ["Έρχομαι το βράδ___.", "υ", "Vengo a la noche.", "*Το βράδυ* es de las pocas con *-υ*: hay que recordarla."],
         ["Οι δρόμ___ είναι μικροί.", "οι", "Las calles son chicas.", "*Ο δρόμος*, *οι δρόμοι*: varios masculinos."],
         ["Η Άννα έχ___ έναν αδελφό.", "ει", "Anna tiene un hermano.", "Lo que hace ella: un verbo, con *-ει*."]] },
-      { id: "el-oe", week: 10, b: 0, t: "La «o» y la «e», de dos maneras", q: "Suenan igual. ¿Cuál se escribe acá?", oir: 1, es: "ω u ο, αι o ε", ops: ["ω", "ο", "αι", "ε"],
+      { id: "el-oe", week: 10, b: 0, t: "La «o» y la «e», de dos maneras", q: "Suenan igual de a dos. ¿Cuál se escribe acá?", oir: 1, es: "ω u ο, αι o ε", ops: ["ω", "ο", "αι", "ε"],
         dice: { "ω": "*-ω* es de un verbo con «yo»: *πίνω*.", "ο": "*-ο* es de las que llevan *το*: *το βιβλίο*.", "αι": "*-αι* cierra los verbos en *-μαι, -σαι, -ται*.", "ε": "*-ε* cierra los verbos con «nosotros» y «ustedes»: *μένουμε, μένετε*." }, pasos: [
         ["Πίν___ καφέ.", "ω", "Tomo café.", "Un verbo con «yo»: *-ω*."],
         ["Το βιβλί___ είναι εδώ.", "ο", "El libro está acá.", "Una cosa con *το*: *-ο*."],
@@ -143,7 +143,7 @@
         dice: { "στον": "*Στον* va con las de *ο*.", "στην": "*Στην* va con las de *η*.", "στο": "*Στο* va con las de *το*." }, pasos: [
         ["Ο Νίκος είναι ___ σπίτι.", "στο", "Nikos está en casa.", "*Το σπίτι*: *στο*."],
         ["Η Μαρία δουλεύει ___ τράπεζα.", "στην", "María trabaja en el banco.", "*Η τράπεζα*: *στην*, aunque «banco» sea masculina."],
-        ["Πάω ___ σταθμό.", "στον", "Voy a la estación.", "*Ο σταθμός*: *στον*. «En» y «a» son lo mismo."],
+        ["Πάω ___ Πειραιά.", "στον", "Voy al Pireo.", "*Ο Πειραιάς*: *στον*. «En» y «a» son lo mismo."],
         ["Μένω ___ Αθήνα.", "στην", "Vivo en Atenas.", "*Η Αθήνα*: las ciudades también llevan artículo."],
         ["Το πλοίο είναι ___ λιμάνι.", "στο", "El barco está en el puerto.", "*Το λιμάνι*: *στο*."],
         ["Τρώμε ___ ταβέρνα.", "στην", "Comemos en la taberna.", "*Η ταβέρνα*: *στην*."]] },

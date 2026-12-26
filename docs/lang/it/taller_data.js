@@ -7,7 +7,7 @@
  */
 (function (root) {
   "use strict";
-  var PART = { "del": "*Del* es «un poco de», sin decir cuánto.", "il": "*Il* es «el»: ése que los dos ya saben cuál es.", "di": "*Di* solo va cuando ya hay una cantidad delante, o detrás de *ho bisogno*.", "(nada)": "Sin nada va con *non*: cuando no hay o no querés." };
+  var PART = { "del": "*Del* es «un poco de», sin decir cuánto.", "il": "*Il* es «el»: ése que los dos ya saben cuál es.", "di": "*Di* solo va cuando ya hay una cantidad delante, o detrás de *ho bisogno*.", "(nada)": "Sin nada va con *non*, o cuando nombrás la cosa y no pensás en cuánto." };
   root.TALLER_DATA = {
     lugar: [
       [3, 7, "Dov'è {il} mio libro?", "¿Dónde está mi libro?", "El italiano pone el artículo delante de *mio*: «el mi libro»."],
@@ -84,10 +84,10 @@
     ],
     contesta: [
       [10, 2, "Conosci Marco?", "Que sí, sin repetir «Marco».", "Sì, lo conosco. ~ Lo conosco.", "Sí, lo conozco.", "*Marco* pasa a *lo*, delante del verbo."],
-      [10, 1, "Telefoni ad Anna?", "Que sí, sin repetir «Anna».", "Sì, le telefono. ~ Le telefono.", "Sí, la llamo.", "*Telefonare a*: a ella es *le*, no *la*."],
+      [10, 1, "Telefoni ad Anna?", "Que sí, con «telefonare» y sin repetir «Anna».", "Sì, le telefono. ~ Le telefono.", "Sí, la llamo.", "*Telefonare a*: a ella es *le*, no *la*."],
       [10, 2, "Compri tu le uova?", "Que sí, vos, sin repetir «le uova».", "Sì, le compro io. ~ Le compro io. ~ Sì, le compro.", "Sí, los compro yo.", "*Le uova* es femenina en plural: *le*. Y *io* atrás remarca."],
       [11, 7, "Hai visto le ragazze?", "Que sí, sin repetir «le ragazze».", "Sì, le ho viste. ~ Le ho viste.", "Sí, las vi.", "*Le* adelante, y *viste* las copia."],
-      [14, 0, "Ti piacciono i gatti?", "Que sí, en tres palabras.", "Sì, mi piacciono. ~ Mi piacciono. ~ Sì, mi piacciono molto.", "Sí, me gustan.", "Son varios: *piacciono*. *Ti* pasa a *mi*."],
+      [14, 0, "Ti piacciono i gatti?", "Que sí, en tres palabras.", "Sì, mi piacciono. ~ Mi piacciono. ~ Sì, mi piacciono molto. ~ Mi piacciono molto.", "Sí, me gustan.", "Son varios: *piacciono*. *Ti* pasa a *mi*."],
       [21, 0, "Quanti fratelli hai?", "Que dos, sin repetir «fratelli».", "Ne ho due. ~ Due. ~ Ho due fratelli.", "Tengo dos.", "Decís cuántos sin nombrarlos: *ne ho due*."],
       [21, 2, "Vai al mercato?", "Que sí, sin repetir «al mercato».", "Sì, ci vado. ~ Ci vado.", "Sí, voy.", "En castellano alcanza con «voy»; en italiano, *ci vado*."],
       [21, 1, "Parlate di politica?", "Que sí, ustedes, sin repetir «di politica».", "Sì, ne parliamo. ~ Ne parliamo.", "Sí, hablamos de eso.", "*Parlare di*: «de eso» es *ne*."],
@@ -98,8 +98,8 @@
     ],
     pieza: [
       { id: "it-panetteria", week: 3, b: 12, t: "El pan, en la panadería", es: "del pane, il pane, un chilo di pane, o nada", ops: ["del", "il", "di", "(nada)"], dice: PART, pasos: [
-        ["Compro ___ pane.", "del", "Compro un poco de pan.", "No decís cuánto: *del*. En castellano alcanza con «compro pan»."],
-        ["Non compro ___ pane.", "(nada)", "No compro pan.", "Con *non* no va nada: *non compro pane*."],
+        ["Compro ___ pane.", "del", "Compro un poco de pan.", "«Un poco», sin decir cuánto: *del*. *Compro pane*, sin nada, es «compro pan»."],
+        ["Non compro ___ pane né latte.", "(nada)", "No compro pan ni leche.", "Con *non*, y sin decir cuál, no va nada: ni con *pane* ni con *latte*."],
         ["Dov'è ___ pane?", "il", "¿Dónde está el pan?", "Es ese pan, el que ya se sabe: *il*, como nuestro «el»."],
         ["Un chilo ___ pane, per favore.", "di", "Un kilo de pan, por favor.", "Ya dijiste cuánto: *di* solo, sin artículo."],
         ["Vorrei ___ pane.", "del", "Quisiera un poco de pan.", "Otra vez, una cantidad que no decís: *del*."],
@@ -115,11 +115,11 @@
         ["Compro ___ olio.", "dell'", "Compro aceite.", "*L'olio*, como *l'acqua*: *dell'*."]] },
       { id: "it-frigo", week: 9, b: 8, t: "¿Qué hay en la heladera?", es: "cuando hay, cuando no hay y cuando necesitás", ops: ["del", "il", "di", "(nada)"], dice: PART, pasos: [
         ["In frigo c'è ___ latte.", "del", "En la heladera hay un poco de leche.", "Hay algo, y no decís cuánto: *del*."],
-        ["In frigo non c'è ___ latte.", "(nada)", "En la heladera no hay leche.", "No hay leche: con *non* no va nada."],
+        ["In frigo non c'è ___ latte né burro.", "(nada)", "En la heladera no hay leche ni manteca.", "No hay, y no decís cuál: con *non* no va nada."],
         ["Ho bisogno ___ latte.", "di", "Necesito leche.", "*Ho bisogno di*: el *di* ya está, y no se pega a ningún artículo."],
         ["Oggi ___ latte è finito.", "il", "Hoy la leche se terminó.", "La leche de la heladera, esa: *il*. Y es masculina."],
         ["Un litro ___ latte, per favore.", "di", "Un litro de leche, por favor.", "*Un litro* ya dice cuánto: *di* solo."],
-        ["Non bevo mai ___ latte.", "(nada)", "Nunca tomo leche.", "Con *non… mai*, tampoco va nada."]] },
+        ["Non bevo mai ___ latte né caffè.", "(nada)", "Nunca tomo leche ni café.", "Con *non… mai*, tampoco va nada: *latte né caffè*."]] },
       { id: "it-ne", week: 21, b: 0, t: "Hablando de manzanas", es: "ne, le, o nada", ops: ["ne", "le", "(nada)"], dice: { "ne": "*Ne* es «de eso»: una parte, o cuántos, sin nombrarlos.", "le": "*Le* es «las»: todas esas, enteras.", "(nada)": "Sin nada, falta decir de qué hablás." }, pasos: [
         ["Quante mele vuoi? — Oggi ___ prendo tre.", "ne", "¿Cuántas manzanas querés? — Hoy llevo tres.", "Decís cuántas y no las nombrás: hace falta *ne*."],
         ["Oggi ___ prendo tre mele.", "(nada)", "Hoy llevo tres manzanas.", "Las nombraste: *ne* sobra."],
@@ -127,12 +127,12 @@
         ["Hai mele? — No, non ___ ho.", "ne", "¿Tenés manzanas? — No, no tengo.", "En castellano no decimos nada; en italiano, *non ne ho*."],
         ["Le mele? Mia madre ___ compra al mercato.", "le", "¿Las manzanas? Mi mamá las compra en el mercado.", "Esas manzanas, enteras: *le*."],
         ["Ti piacciono le mele? — Sì, ___ mangio molte.", "ne", "¿Te gustan las manzanas? — Sí, como muchas.", "Muchas, sin nombrarlas: *ne*."]] },
-      { id: "it-qualche", week: 47, b: 7, t: "Algunos, y cuántos son", q: "«Algunos» o «un poco»: ¿cuál va con esta palabra?", es: "qualche, alcuni, alcune, un po' di", ops: ["qualche", "alcuni", "alcune", "un po' di"], dice: { "qualche": "*Qualche* pide la palabra en singular.", "alcuni": "*Alcuni* pide una palabra masculina y en plural.", "alcune": "*Alcune* pide una palabra femenina y en plural.", "un po' di": "*Un po' di* es para lo que no se cuenta de a uno." }, pasos: [
+      { id: "it-qualche", week: 47, b: 7, t: "Algunos, y cuántos son", q: "«Algunos» o «un poco»: ¿cuál va con esta palabra?", es: "qualche, alcuni, alcune, un po' di", ops: ["qualche", "alcuni", "alcune", "un po' di"], dice: { "qualche": "*Qualche* pide la palabra en singular.", "alcuni": "*Alcuni* pide una palabra masculina y en plural.", "alcune": "*Alcune* pide una palabra femenina y en plural.", "un po' di": "*Un po' di* va sobre todo con lo que no se cuenta de a uno." }, pasos: [
         ["Ho invitato ___ amico.", "qualche", "Invité a algunos amigos.", "*Amico* está en singular: solo puede ser *qualche*."],
-        ["Ho invitato ___ amici.", "alcuni", "Invité a algunos amigos.", "*Amici* está en plural: *alcuni*. Dice lo mismo que *qualche amico*."],
+        ["___ amici di Anna non sono venuti.", "alcuni", "Algunos amigos de Anna no vinieron.", "*Amici* está en plural: *alcuni*. Con *qualche* sería *qualche amico*."],
         ["Ho ancora ___ tempo.", "un po' di", "Todavía tengo un poco de tiempo.", "El tiempo no se cuenta de a uno: *un po' di*."],
-        ["Ho scritto ___ lettere.", "alcune", "Escribí algunas cartas.", "*Lettere* es femenina y plural: *alcune*."],
-        ["Fra ___ giorno parto.", "qualche", "En algunos días me voy.", "*Giorno* en singular, aunque sean varios: *qualche*."],
+        ["___ lettere sono arrivate ieri.", "alcune", "Algunas cartas llegaron ayer.", "*Lettere* es femenina y plural: *alcune*."],
+        ["Fra ___ giorno parto.", "qualche", "En unos días me voy.", "*Giorno* en singular, aunque sean varios: *qualche*."],
         ["C'è ancora ___ caffè?", "un po' di", "¿Queda un poco de café?", "El café no se cuenta: *un po' di*."]] },
       { id: "it-zio", week: 3, b: 3, t: "El tío, el viejo tío", q: "¿Qué «el» o «los» va acá?", es: "el artículo mira a la palabra de al lado", ops: ["il", "lo", "l'", "i", "gli"],
         dice: { "il": "*Il* va delante de una consonante común: *il libro*.", "lo": "*Lo* va delante de *z*, o de *s* y otra consonante.", "l'": "*L'* va delante de una vocal, si es uno solo.", "i": "*I* es el plural de *il*.", "gli": "*Gli* es el plural de *lo* y de *l'*." }, pasos: [
@@ -176,7 +176,7 @@
         ["Mi ___ i miei amici.", "mancano", "Extraño a mis amigos.", "Faltan ellos: *mancano*."],
         ["Ci ___ Buenos Aires.", "manca", "Extrañamos Buenos Aires.", "Falta una ciudad: *manca*, aunque la extrañemos varios."],
         ["Ti ___ due euro?", "mancano", "¿Te faltan dos euros?", "Son dos: *mancano*. Acá sí es «faltar»."]] },
-      { id: "it-roma", week: 9, b: 1, t: "A Roma, in Italia, da Marco, al mare", q: "«A»: ¿cuál va con este lugar?", es: "a, in, da, al, dal", ops: ["a", "in", "da", "al", "dal"],
+      { id: "it-roma", week: 9, b: 1, t: "A Roma, in Italia, da Marco, al mare", q: "¿Cuál va con este lugar?", es: "a, in, da, al, dal", ops: ["a", "in", "da", "al", "dal"],
         dice: { "a": "*A* sola va con ciudades y con *casa*.", "in": "*In* va con países y regiones, y con *ufficio* o *banca*.", "da": "*Da* va con una persona, por su nombre.", "al": "*Al* va con lugares de *il*: *al mare, al cinema*.", "dal": "*Dal* va con una persona de *il*: *dal medico*." }, pasos: [
         ["Domani vado ___ Roma.", "a", "Mañana voy a Roma.", "Una ciudad: *a*."],
         ["Domani vado ___ Italia.", "in", "Mañana voy a Italia.", "Un país: *in*, aunque sea «ir»."],
@@ -211,11 +211,11 @@
         ["Anna è più giovane ___ sorella.", "della", "Anna es más joven que su hermana.", "Dos personas, y *la sorella* lleva artículo: *della*."],
         ["Vado più al mare ___ in montagna.", "che", "Voy más al mar que a la montaña.", "Delante de *in*, *che*."]] },
       { id: "it-potere", week: 24, b: 7, t: "No puedo: no me dejan, no sé, no me sale", q: "«Puedo»: ¿cuál es acá?", es: "posso, so, riesco a", ops: ["posso", "so", "riesco a"],
-        dice: { "posso": "*Posso*: te dejan, o tenés tiempo.", "so": "*So*: lo aprendiste.", "riesco a": "*Riesco a*: lo intentás y te sale." }, pasos: [
-        ["Stasera non ___ uscire: lavoro.", "posso", "Esta noche no puedo salir: trabajo.", "Hay algo que te lo impide: *posso*."],
-        ["Non ___ dormire con questo caldo.", "riesco a", "No puedo dormir con este calor.", "Lo intentás y no te sale: *riesco a*."],
+        dice: { "posso": "*Posso*: te dejan, o nada te lo impide.", "so": "*So*: lo aprendiste.", "riesco a": "*Riesco a*: lo intentás y te sale." }, pasos: [
+        ["Stasera non ___ uscire: mia madre non vuole.", "posso", "Esta noche no puedo salir: mi mamá no quiere.", "No te dejan: *posso*."],
+        ["Ci provo, ma con questo caldo non ___ dormire.", "riesco a", "Lo intento, pero con este calor no puedo dormir.", "Lo intentás y no te sale: *riesco a*."],
         ["Non ___ nuotare: non ho mai imparato.", "so", "No sé nadar: nunca aprendí.", "Es algo que se aprende: *so*."],
-        ["La porta è bloccata, non ___ aprirla.", "riesco a", "La puerta está trabada, no puedo abrirla.", "Hacés fuerza y no te sale: *riesco a*."],
+        ["Spingo forte, ma non ___ aprire la porta.", "riesco a", "Empujo fuerte, pero no puedo abrir la puerta.", "Hacés fuerza y no te sale: *riesco a*."],
         ["___ fare una domanda?", "posso", "¿Puedo hacer una pregunta?", "Pedís permiso: *posso*."],
         ["___ cucinare solo la pasta.", "so", "Solo sé cocinar fideos.", "Lo que aprendiste a hacer: *so*."]] },
       { id: "it-ci-vuole", week: 45, b: 2, t: "Tarda una hora, tardo una hora", q: "¿Hace falta, o tarda alguien?", es: "ci vuole, ci vogliono, ci metto, ci mette", ops: ["ci vuole", "ci vogliono", "ci metto", "ci mette"],
@@ -230,8 +230,8 @@
     crece: [
       { id: "it-dipane", week: 21, b: 0, t: "El pan, un poco, nada, un kilo", de: "Compro il pane.", es: "il, del, nada, ne", pasos: [
         ["Cambiá: comprás un poco, sin decir cuánto.", "Compro del pane. ~ Compro un po' di pane.", "Compro un poco de pan.", "Una cantidad que no decís: *del pane*."],
-        ["Decí que no comprás.", "Non compro pane. ~ Non compro il pane. ~ Non compro del pane.", "No compro pan.", "Con *non*, lo normal es que no vaya nada."],
-        ["Contestá «Vuoi del pane?»: comprás un kilo, sin nombrarlo.", "Ne compro un chilo. ~ Sì, ne compro un chilo.", "Compro un kilo.", "Decís cuánto y no nombrás la cosa: *ne*."]] },
+        ["Decí que no comprás.", "Non compro pane. ~ Non compro il pane. ~ Non compro del pane. ~ Non ne compro.", "No compro pan.", "Con *non*, lo normal es que no vaya nada."],
+        ["Contestá «Compri del pane?»: comprás un kilo, sin nombrar el pan.", "Ne compro un chilo. ~ Sì, ne compro un chilo. ~ Ne prendo un chilo. ~ Sì, ne prendo un chilo.", "Compro un kilo.", "Decís cuánto y no nombrás la cosa: *ne*."]] },
       { id: "it-lo", week: 10, b: 3, t: "Lo veo, no lo veo, quiero verlo", de: "Vedo Marco.", es: "la palabrita y su lugar", pasos: [
         ["Cambiá «Marco» por la palabrita.", "Lo vedo.", "Lo veo.", "*Lo*, delante del verbo."],
         ["Decí que no.", "Non lo vedo.", "No lo veo.", "*Non* va antes de *lo*."],
