@@ -1,0 +1,57 @@
+# 0
+P | ¿Qué pasó? | Παραιτήθηκε ο υπουργός Παιδείας | renunció el ministro de Educación / asumió el ministro de Educación / murió el ministro de Educación | *Παραιτούμαι* es renunciar; el verbo va primero.
+P | ¿Qué falta en este título? | Σεισμός στην Κρήτη | el verbo / el lugar / nada: es una oración | El título ahorra palabras: «hubo».
+E | Στον τίτλο: «___ το λιμάνι λόγω απεργίας» (cierra) | Κλείνει / Κλείνουν / Κλείνοντας | En los títulos, el presente vale por lo que viene.
+Q | Pasá el título a una oración entera, empezando por «Ο υπουργός». | Παραιτήθηκε ο υπουργός | Ο υπουργός παραιτήθηκε. ~ Ο υπουργός παραιτήθηκε | En la oración, el que renuncia va primero.
+H | ___ δύο άνθρωποι σε ατύχημα (τραυματίζομαι, título, ayer) | Τραυματίστηκαν | Son dos, y el verbo va primero: *-αν*.
+# 1
+Q | Pasalo a una cosa, como en los diarios. | οι τιμές αυξήθηκαν → η ___ των τιμών | αύξηση | *Αυξάνω* da *η αύξηση*, el aumento.
+Q | Pasalo a una cosa, como en los diarios. | οι φόροι μειώθηκαν → η ___ των φόρων (bajaron) | μείωση | *Μειώνω* da *η μείωση*, la baja.
+Q | Pasalo a una cosa, como en los diarios. | ο υπουργός δήλωσε → η ___ του υπουργού | δήλωση | *Δηλώνω* da *η δήλωση*, la declaración.
+Q | Pasalo a una cosa, como en los diarios. | η αστυνομία ανακοίνωσε → η ___ της αστυνομίας | ανακοίνωση | *Ανακοινώνω* da *η ανακοίνωση*, el comunicado.
+E | Η αύξηση ___ τιμών ανησυχεί όλους. (de los) | των / τις / οι | «De los precios»: *των τιμών*.
+H | Η μείωση ___ μισθού μου ήταν μεγάλη. (del) | του | *Ο μισθός*: «del sueldo», *του μισθού*.
+X | Η αύξηση των {τιμές=τιμών} συνεχίζεται. | «De los precios»: *των* pide *-ών*.
+T | el aumento de los precios | η αύξηση των τιμών ~ Η αύξηση των τιμών | *Οι τιμές* pasa a *των τιμών*.
+T | la declaración del ministro | η δήλωση του υπουργού ~ Η δήλωση του υπουργού | *Ο υπουργός* pasa a *του υπουργού*.
+# 2
+E | ___ ότι ο υπουργός θα παραιτηθεί. (se dice) | Λέγεται / Λέει / Λέγονται | «Se dice»: *λέγεται*, uno solo.
+E | Αναμένεται ___ κλείσουν τα σχολεία. | να / ότι / αν | Todavía no pasó: *αναμένεται να*.
+H | ___ ότι έφυγαν χιλιάδες άνθρωποι. (se estima) | Εκτιμάται | «Se estima»: *εκτιμάται ότι*.
+H | Πιστεύεται ___ η φωτιά ξεκίνησε από ένα σπίτι. (que) | ότι ~ πως | Con un dato va *ότι*.
+P | ¿Ya anunció la ley? | Αναμένεται να ανακοινώσει τον νόμο αύριο. | no: se espera que lo haga / sí: lo hizo ayer / sí, pero en secreto | *Αναμένεται να* es «se espera que».
+X | Λέγεται {να=ότι} θα γίνουν εκλογές. | «Se dice **que**»: *λέγεται ότι*.
+T | Se dice que va a renunciar. (el ministro) | Λέγεται ότι θα παραιτηθεί. ~ Λέγεται πως θα παραιτηθεί. ~ Λένε ότι θα παραιτηθεί. ~ Λέγεται ότι ο υπουργός θα παραιτηθεί. | *Λέγεται ότι* + *θα παραιτηθεί*.
+# 3
+E | Ο υπουργός ___ να παραιτήθηκε. (habría renunciado) | φέρεται / φέρονται / φέρνει | «Habría renunciado», uno solo: *φέρεται να*.
+E | Οι δύο άντρες ___ να βρίσκονται στο εξωτερικό. | φέρονται / φέρεται / φέρνουν | Son dos: *φέρονται να*.
+P | ¿El diario está seguro? | Ο δήμαρχος φέρεται να έφυγε από τη χώρα. | no: no está confirmado / sí: lo vio / sí: el intendente lo dijo | *Φέρεται να* es nuestro «habría».
+H | Ο κατηγορούμενος φέρεται ___ είναι στο εξωτερικό. | να | «Estaría»: *φέρεται να*.
+Q | Escribilo como un rumor, sin confirmar. | Ο πρόεδρος παραιτήθηκε. → Ο πρόεδρος ___ παραιτήθηκε. | φέρεται να | «Habría renunciado»: *φέρεται να παραιτήθηκε*.
+T | El ministro habría renunciado. (no está confirmado) | Ο υπουργός φέρεται να παραιτήθηκε. ~ Ο υπουργός φέρεται να έχει παραιτηθεί. ~ Φέρεται να παραιτήθηκε ο υπουργός. | *Φέρεται να*: el «habría» de los diarios.
+# 4
+E | Σύμφωνα ___ την ανακοίνωση, δεν υπάρχουν τραυματίες. | με / από / για | «Según» es *σύμφωνα με*.
+E | ___ την αστυνομία, ο άντρας έφυγε. (según, más corto) | Κατά / Λόγω / Υπέρ | *Κατά* con *την* es «según».
+H | Σύμφωνα με ___, η κυβέρνηση ετοιμάζει νέο νόμο. (según trascendió) | πληροφορίες | «Según informaciones»: no dice quién.
+P | ¿Dice quién lo contó? | Σύμφωνα με πληροφορίες, το μουσείο θα κλείσει. | no / sí: el museo / sí: el gobierno | *Σύμφωνα με πληροφορίες* es «según trascendió».
+X | Σύμφωνα {από=με} τον υπουργό, όλα πάνε καλά. | «Según» es *σύμφωνα με*.
+T | Según el diario, hay dos heridos. (herido: τραυματίας) | Σύμφωνα με την εφημερίδα, υπάρχουν δύο τραυματίες. ~ Σύμφωνα με την εφημερίδα, δύο άνθρωποι τραυματίστηκαν. ~ Κατά την εφημερίδα, υπάρχουν δύο τραυματίες. ~ Σύμφωνα με την εφημερίδα υπάρχουν δύο τραυματίες. | *Σύμφωνα με* + *την εφημερίδα*.
+# 5
+P | ¿Dato, declaración o rumor? | Η αστυνομία επιβεβαίωσε ότι δεν υπάρχουν τραυματίες. | un dato confirmado / un rumor / la opinión del diario | *Επιβεβαιώνω* es confirmar.
+P | ¿Dato, declaración o rumor? | Λέγεται ότι η τράπεζα θα κλείσει. | un rumor / un dato confirmado / una declaración | «Se dice»: nadie lo firma.
+E | Η αστυνομία ___ ότι ο άντρας είναι καλά. (confirmó) | επιβεβαίωσε / φέρεται / αναμένεται | «Confirmó»: *επιβεβαίωσε*.
+H | Ο δήμαρχος ___ ότι δεν θα παραιτηθεί. (δηλώνω, declaró) | δήλωσε | *Δηλώνω* pasa a *δήλωσε*.
+# 6
+E | Υπάρχουν πολλοί ___ για αυτή την απόφαση. (razones) | λόγοι / λόγια / χρόνοι | Las razones son *οι λόγοι*.
+E | Τα ___ του με στενοχώρησαν. (sus palabras) | λόγια / λόγοι / χρόνια | Lo que uno dice: *τα λόγια*.
+H | Μένω εδώ δέκα ___. (años) | χρόνια | Los años son *τα χρόνια*.
+P | ¿Qué estudian? | Μαθαίνουμε τους χρόνους των ρημάτων. | los tiempos de los verbos / los años de las guerras / las horas de los barcos | *Οι χρόνοι* son los tiempos del verbo.
+X | Τα {λόγοι=λόγια} της μητέρας μου ήταν σοφά. (las palabras) | Lo que uno dice es *τα λόγια*. *Οι λόγοι* son las razones.
+T | Trabajo acá hace diez años. (con «εδώ και») | Δουλεύω εδώ εδώ και δέκα χρόνια. ~ Εδώ και δέκα χρόνια δουλεύω εδώ. ~ Δουλεύω εδώ δέκα χρόνια. | Los años: *τα χρόνια*, y acá *δέκα χρόνια*.
+# 2
+Q | Decilo sin decir quién lo dice. | Λένε ότι θα βρέξει. → ___ ότι θα βρέξει. | Λέγεται | *Λένε* pasa a *λέγεται*, más de diario.
+# 1
+P | ¿Qué cuenta el título? | Μείωση των φόρων από την 1η Ιανουαρίου | que bajan los impuestos / que suben los impuestos / que se pagan los impuestos | *Η μείωση* es la baja.
+# 4
+D | Σύμφωνα με πληροφορίες, ο υπουργός θα παραιτηθεί. | *Σύμφωνα με πληροφορίες*: «según trascendió».
+D | Η αύξηση των τιμών συνεχίζεται. | *Των τιμών*: «de los precios».

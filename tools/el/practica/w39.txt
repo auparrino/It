@@ -56,3 +56,22 @@ H | Τη σημαία ___ είδαμε στο μουσείο. | την | La band
 T | A Kostas lo vi en el puerto. (empezá por él) | Τον Κώστα τον είδα στο λιμάνι. | *Τον Κώστα* adelante, y *τον* otra vez.
 D | Αν χάσουμε το πλοίο, θα πάρουμε το επόμενο. | *Αν χάσουμε*, sin *θα*.
 D | Όταν φτάσαμε, το πλοίο είχε φύγει. | *Είχε φύγει*: antes de que llegaran.
+# 0
+Q | Escribí la forma que va con «έχω». | φεύγω → έχω ___ | φύγει | Sale de *θα φύγει*, igual para todos.
+H | Μέχρι σήμερα έχουμε ___ σε δέκα νησιά. (ταξιδεύω) | ταξιδέψει | Sale de *θα ταξιδέψει*.
+# 1
+X | Τα σπίτια {χτίστηκε=χτίστηκαν} το 1900. | Son varias: *-αν*.
+# 2
+Q | Decilo como «leyendo, comiendo…». | μιλάω → ___ | μιλώντας | Los en *-άω* hacen *-ώντας*.
+# 3
+P | ¿Todavía puede pasar? | Αν είχαμε φύγει νωρίς, θα είχαμε προλάβει. | no: ya no fue / sí, puede pasar / sí, si salen ahora | *Είχαμε* en las dos mitades: ya no fue.
+X | Αν {θα έχουμε=έχουμε} χρόνο, θα πάμε στο μουσείο. | Detrás de *αν*, para algo que puede pasar, no va *θα*.
+# 4
+H | Θα ___ ένα δωμάτιο για δύο μέρες. (θέλω, yo, quisiera) | ήθελα | «Quisiera»: *θα ήθελα*.
+# 5
+X | Μου είπε {ότι=να} μην αργήσω. | Una orden, con «no»: *να μην*.
+# 6
+H | Τα ___ των δύο χωρών (το σύνταγμα; las constituciones) | συντάγματα | *-μα* pasa a *-ματα*, y la fuerza se corre.
+# 7
+X | Το βιβλίο {έχω=το έχω} διαβάσει. | Lo ponés adelante y lo repetís: *το έχω διαβάσει*.
+T | Vine para verte. | Ήρθα για να σε δω. ~ Ήρθα να σε δω. ~ Εγώ ήρθα για να σε δω. | *Για να* + *σε δω*.

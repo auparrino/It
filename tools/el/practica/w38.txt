@@ -55,3 +55,23 @@ T | ¡Felicitaciones! | Συγχαρητήρια! ~ Συγχαρητήρια ~ �
 T | ¡Que te mejores! (en una sola palabra) | Περαστικά! ~ Περαστικά ~ Περαστικά σου! | «Que pase»: *περαστικά*.
 D | Καλό μήνα! | *Μήνα*, sin *-ς*: es lo que deseás.
 D | Να περάσεις καλά! | *Να* y la forma de una vez: *περάσεις*.
+# 0
+H | Να ___ καλό ταξίδι! (έχω, vos) | έχεις | «Que tengas buen viaje»: *να έχεις*.
+T | Gracias, ¡que estés bien! | Ευχαριστώ, να είσαι καλά! ~ Ευχαριστώ, να 'σαι καλά! ~ Ευχαριστώ, να είσαι καλά. ~ Ευχαριστώ! Να είσαι καλά! | *Να είσαι καλά* también agradece.
+# 1
+E | Στους νέους γονείς λέμε: ___ | Να σας ζήσει! / Να ζήσετε! / Να τα εκατοστήσεις! | A los padres de un bebé: *να σας ζήσει*.
+E | Στον γάμο λέμε στο ζευγάρι: ___ (pareja) | Να ζήσετε! / Να σας ζήσει! / Περαστικά! | A los novios: *να ζήσετε*.
+# 2
+E | ___ να κάνουμε; Θα περιμένουμε. (qué le vamos a hacer) | Τι / Πού / Πώς | «¿Qué le vamos a hacer?»: *τι να κάνουμε;*
+# 3
+# 4
+P | ¿Qué te preguntan? | Πού 'σαι; | dónde estás / cómo estás / quién sos | *Πού 'σαι* es *πού είσαι*, dicho rápido.
+# 5
+H | Καλή ___! (antes de un examen: éxito) | επιτυχία | *Επιτυχία* es éxito: ¡suerte!
+# 6
+H | Καλό ___! (Pascua) | Πάσχα | *Το Πάσχα* es neutra: *καλό Πάσχα*.
+# 7
+H | ___ σου! (que te mejores, a un enfermo) | Περαστικά | «Que pase»: *περαστικά σου*.
+P | ¿Qué le pasó a Kostas? | Συλλυπητήρια, Κώστα. | se le murió alguien / se casó / se recibió | *Συλλυπητήρια* es «mi pésame».
+# 3
+Q | Escribilo entero, sin apóstrofo. | να 'σαι καλά → να ___ καλά | είσαι | El apóstrofo reemplaza *εί-*.

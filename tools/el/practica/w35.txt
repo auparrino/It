@@ -54,3 +54,19 @@ X | Ήπια νερό αντί {να=για} κρασί. | *Κρασί* es una c
 T | En vez de dormir, leía. (él; seguido) | Αντί να κοιμάται, διάβαζε. ~ Αντί να κοιμηθεί, διάβαζε. ~ Διάβαζε αντί να κοιμάται. ~ Διάβαζε αντί να κοιμηθεί. | *Αντί να* + el verbo.
 D | Παρόλο που έβρεχε, βγήκαμε. | *Παρόλο που*: «a pesar de que».
 D | Ήρθα για να σε βοηθήσω. | *Για να*: «para», y también «para que».
+# 0
+H | ___ και είναι νέος, ξέρει πολλά. (aunque) | Αν | «Aunque» son dos palabras: *αν και*.
+# 1
+E | Το ένα παιδί διαβάζει, ___ το άλλο παίζει. | ενώ / για να / εκτός αν | Comparás a los dos: *ενώ*.
+# 3
+P | ¿Cuándo no va? | Θα έρθω, εκτός αν βρέξει. | si llueve / si no llueve / nunca va | *Εκτός αν βρέξει*: a menos que llueva.
+# 4
+T | Podés entrar, siempre que tengas entrada. (con «εφόσον») | Μπορείς να μπεις, εφόσον έχεις εισιτήριο. ~ Μπορείς να μπεις εφόσον έχεις εισιτήριο. ~ Εφόσον έχεις εισιτήριο, μπορείς να μπεις. | *Εφόσον* y el verbo de siempre: *έχεις*.
+# 5
+E | Έκλεισα το παράθυρο ___ μην κρυώσεις. (para que no) | για να / αν και / ότι | «Para que no»: *για να μην*.
+# 6
+X | Ήταν {πολύ=τόσο} ακριβό που δεν το αγόρασα. | «**Tan** caro que»: *τόσο… που*.
+# 7
+P | ¿Qué hace *δηλαδή*? | Έρχεται μεθαύριο, δηλαδή την Παρασκευή. | explica lo que acaba de decir / lo contradice / da la razón | «O sea»: lo dice de otra manera.
+# 8
+T | Quiero agua en vez de vino. | Θέλω νερό αντί για κρασί. ~ Αντί για κρασί, θέλω νερό. | Con una cosa, *αντί για*.

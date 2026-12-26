@@ -57,3 +57,18 @@ P | ¿Qué hacen? | Τσακώνονται κάθε μέρα. | se pelean entre 
 T | Se ayudan el uno al otro. | Βοηθάνε ο ένας τον άλλο. ~ Βοηθούν ο ένας τον άλλο. ~ Βοηθάνε ο ένας τον άλλον. ~ Βοηθιούνται. ~ Βοηθούν ο ένας τον άλλον. | *Ο ένας τον άλλο*: «el uno al otro».
 D | Τη Μαρία την ξέρω πολύ καλά. | *Τη Μαρία* adelante, y *την* otra vez.
 D | Μου λείπεις πολύ. | *Λείπεις*, con *ει* las dos veces.
+# 0
+E | Τις ντομάτες ___ αγόρασα στην αγορά. | τις / τους / οι | *Τις ντομάτες*, repetido con *τις*.
+# 1
+H | ___ το είπα της Άννας. (a ella) | Της ~ της | «A Anna **se** lo dije»: a ella, *της*.
+# 2
+T | ¿Es para mí? | Είναι για μένα; ~ Είναι για εμένα; ~ Για μένα είναι; ~ Αυτό είναι για μένα; | Detrás de *για*, *μένα*.
+# 3
+T | Extraño Argentina. | Μου λείπει η Αργεντινή. ~ Εμένα μου λείπει η Αργεντινή. ~ Η Αργεντινή μου λείπει. | «Me falta Argentina»: *μου λείπει*, y ella con *η*.
+H | Τα παιδιά μάς ___ πολύ. (λείπω, los extrañamos) | λείπουν ~ λείπουνε | «Nos faltan los chicos»: *λείπουν*, en plural.
+# 4
+P | ¿A quién retó? | Η μητέρα μάλωσε το παιδί. | la madre retó al chico / el chico retó a la madre / se pelearon los dos entre ellos | *Μαλώνω* directo es retar. Con *με* es pelearse.
+# 5
+X | Η Μαρία αγαπάει τον εαυτό {της Μαρίας=της}. | Alcanza con *της*: «a sí misma».
+# 6
+H | Η Άννα και η Ελένη βοηθάνε η ___ την άλλη. (la una) | μία ~ μια | Dos mujeres: *η μία την άλλη*.
