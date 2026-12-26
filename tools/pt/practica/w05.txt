@@ -1,0 +1,64 @@
+# 0
+E | Nós ___ português. | falamos / falam / falar | Con *nós*, *-amos*, igual que «hablamos».
+H | Eles ___ muito pão. (comer) | comem | Con *eles*, *-em*, con *m* al final.
+E | A loja ___ às nove. | abre / abrem / abro | *A loja* es una sola: *abre*.
+H | Eu ___ um café de manhã. (beber) | bebo | Con *eu*, *-o*: *bebo*.
+H | Os meus pais ___ em Rosario. (morar) | moram | Son dos: *moram*, con *m*, no «n».
+X | Eles {trabalhan=trabalham} no centro. | En portugués «ellos» termina en *-m*: *trabalham*.
+X | A Bia {mora em=mora no} Rio. | *O Rio* lleva artículo: *em + o* = *no Rio*.
+T | Mis amigos viven en Copacabana. | Os meus amigos moram em Copacabana. ~ Meus amigos moram em Copacabana. | «Vivir» en un lugar es, casi siempre, *morar*. *Viver* se usa más para la vida en general.
+D | Eles falam português muito bem. | *Falam* termina casi en «ãu», por la nariz.
+# 1
+E | Você ___ espanhol? | fala / falas / falam | *Você* lleva el verbo de «él»: *fala*.
+E | Vocês ___ carne? | comem / comeis / come | *Vocês* lleva el de «ellos»: *comem*.
+X | Você {hablas=fala} inglês? | Hablar es *falar*, y con *você*, *fala*, sin *-s*.
+T | ¿Trabajás acá? | Você trabalha aqui? ~ Trabalha aqui? | *Você trabalha*, y la pregunta no cambia el orden.
+T | ¿Dónde viven ustedes? | Onde vocês moram? ~ Vocês moram onde? | *Vocês* va antes del verbo, aunque sea pregunta.
+# 2
+E | A gente ___ no centro. | trabalha / trabalhamos / trabalham | *A gente* es «nosotros», pero lleva el verbo de «él»: *trabalha*.
+E | A gente ___ muito café. | bebe / bebemos / bebem | *A gente* va siempre en singular: *bebe*.
+Q | Decilo con «a gente». | Nós moramos em Niterói. | A gente mora em Niterói. | *Moramos* pasa a *mora*: *a gente* se porta como «él».
+Q | Decilo con «nós». | A gente come açaí. | Nós comemos açaí. | Con *nós* vuelve la forma en *-mos*.
+Q | Decilo con «a gente». | Nós abrimos a loja às oito. | A gente abre a loja às oito. | *Abrimos* → *abre*.
+X | A gente {falamos=fala} português. | *A gente* + verbo de «él»: *fala*.
+P | *A gente mora aqui*. ¿Quiénes viven acá? | A gente mora aqui. | nosotros / la gente / ellos | *A gente* al hablar es «nosotros». «La gente» es *as pessoas*.
+T | Comemos mucho pan. (con «a gente») | A gente come muito pão. | «Nosotros» hablado: *a gente* + *come*.
+D | A gente trabalha no sábado. | *Gente* suena «yénchi».
+# 3
+P | ¿Cuál suena más brasileño en una charla? | (Trabajo y estudio.) | Eu trabalho e estudo. / Trabalho e estudo eu. / Trabalho eu e estudo eu. | En Brasil se dice casi siempre *eu*, y va adelante.
+Q | Agregá quién lo hace, como se habla en Brasil. | Trabalho num banco. | Eu trabalho num banco. | *Eu* al principio: en castellano sobraría, acá es lo natural.
+# 4
+H | Eu ___ a Bia. (conhecer) | conheço | Con *eu*, la *c* lleva cedilla para sonar igual: *conheço*.
+H | Eu sempre ___ a chave. (esquecer) | esqueço | *Esqueço*, con *ç*. Es «me olvido», y va sin *me*.
+H | Eu não ___ à noite. (dirigir: manejar) | dirijo | La *g* pasa a *j* delante de *o*: *dirijo*.
+T | No manejo. | Eu não dirijo. ~ Não dirijo. | Manejar es *dirigir*: *dirijo*, con *j*.
+T | Conozco a Pedro. | Eu conheço o Pedro. ~ Conheço o Pedro. ~ Eu conheço Pedro. ~ Conheço Pedro. | Sin «a» delante de la persona: *conheço o Pedro*.
+# 5
+P | «Mi papá es médico.» | O meu pai é ___. | médico / um médico / o médico | El oficio va sin artículo: *é médico*.
+E | Trabalho num ___. (oficina, con computadoras) | escritório / oficina / ofício | La oficina es *o escritório*. *A oficina* es el taller mecánico.
+P | *O carro está na oficina*. ¿Dónde está el auto? | O carro está na oficina. | en el taller / en la oficina / en el garaje de casa | *Oficina* es el taller mecánico.
+T | Él es mozo en un bar. | Ele é garçom num bar. ~ Ele é garçom em um bar. | Mozo es *garçom*, y el oficio va sin «un». «En un» se pega: *num*.
+X | A Ana trabalha {numa oficina=num escritório} de advogados. | *Oficina* es un taller de autos. Donde trabajan los abogados es *o escritório*.
+# 6
+E | ___ eu corro na praia. | De manhã / Na manhã / A manhã | «A la mañana» es *de manhã*.
+E | Trabalho ___ noite. | à / na / em | «A la noche» es *à noite*, con la tilde para el otro lado.
+H | Eu ___ às sete. (me despierto) | acordo | *Acordar* es despertarse, y va sin *me*. No es «acordar».
+P | *Eu acordo às seis*. ¿Qué hace a las seis? | Eu acordo às seis. | se despierta / se acuerda de algo / llega a un acuerdo | *Acordar* es despertarse. «Acordarse» es *lembrar*.
+P | *A gente janta às nove*. ¿Qué hacen? | A gente janta às nove. | cenan / se juntan / almuerzan | *Jantar* es cenar.
+T | Almuerzo en el trabajo. | Eu almoço no trabalho. ~ Almoço no trabalho. | *Almoçar* da *almoço*, con *ç*.
+T | A veces trabajo el sábado. | Às vezes eu trabalho no sábado. ~ Às vezes trabalho no sábado. ~ Eu às vezes trabalho no sábado. ~ Às vezes eu trabalho aos sábados. ~ Às vezes trabalho aos sábados. | *Às vezes*, con la tilde al revés, y «el sábado» es *no sábado*.
+X | {En la mañana=De manhã} eu estudo. | «A la mañana» es *de manhã*, sin artículo.
+D | Todo dia eu acordo às sete. | *Dia* suena casi «yía».
+# 2
+E | Eu e a Bia ___ no centro. | moramos / mora / moram | *Eu e a Bia* es *nós*: *moramos*.
+# 6
+T | Desayuno a las siete. | Eu tomo café da manhã às sete. ~ Tomo café da manhã às sete. ~ Eu tomo café às sete. ~ Tomo café às sete. | «Desayunar» es *tomar café da manhã*, o *tomar café* a secas.
+# 5
+T | Mi hermana es abogada. | A minha irmã é advogada. ~ Minha irmã é advogada. | *Advogada*, con *d*, y sin «una».
+# 4
+X | Eu {dirigo=dirijo} um táxi. | Delante de *o*, la *g* pasa a *j* para sonar igual: *dirijo*.
+# 6
+Q | Decilo empezando por «À noite». | Eu estudo à noite. | À noite eu estudo. | «A la noche» es *à noite*, y *eu* queda delante del verbo.
+E | Eu ___ às onze da noite. (como, a la noche) | janto / almoço / acordo | Cenar es *jantar*; *almoçar*, almorzar; *acordar*, despertarse.
+# 1
+Q | Pasalo a «vocês». | Você mora aqui? | Vocês moram aqui? | *Mora* → *moram*, con *m*.

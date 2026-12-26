@@ -1,0 +1,66 @@
+# 0
+E | Αγοράζω ___ πατάτες. | τις / τους / οι | Lo que comprás, femenina y varias: *τις*.
+E | ___ ντομάτες είναι κόκκινες. | Οι / Τις / Τους | Hablás de los tomates: *οι*. No los estás comprando.
+H | Η Άννα τρώει ___ ελιές. (las) | τις | *Οι ελιές* pasa a *τις ελιές*.
+H | Θέλω ___ πορτοκάλια. (las: las naranjas) | τα | Las neutras no cambian: *τα*.
+X | Αγοράζω {οι=τις} πατάτες. | Lo que comprás: *οι* pasa a *τις*.
+# 1
+H | Θέλουμε τρεις ___, παρακαλώ. (ο χυμός) | χυμούς | *Οι χυμοί*, y los pedís: *χυμούς*.
+H | Έχουμε δύο ___. (ο σκύλος) | σκύλους | *Οι σκύλοι* pasa a *σκύλους*.
+Q | Pasá al plural. | Ξέρω τον φίλο σου. | Ξέρω τους φίλους σου. ~ Εγώ ξέρω τους φίλους σου. | *Τον φίλο* pasa a *τους φίλους*.
+X | Αγαπάω τους {φίλοι=φίλους} μου. | A quienes querés: *-οι* pasa a *-ους*.
+T | Tengo dos perros. | Έχω δύο σκύλους. ~ Έχω δυο σκύλους. ~ Εγώ έχω δύο σκύλους. | *-οι* pasa a *-ους*: son los que tenés.
+# 2
+Q | Pasá al plural. | Θέλω το μήλο. | Θέλω τα μήλα. ~ Εγώ θέλω τα μήλα. | Las neutras: *το μήλο*, *τα μήλα*.
+Q | Pasá al plural. | Αγοράζω την πατάτα. | Αγοράζω τις πατάτες. ~ Εγώ αγοράζω τις πατάτες. | *Την* pasa a *τις*, y *-α* a *-ες*.
+T | Compro los tomates. | Αγοράζω τις ντομάτες. ~ Εγώ αγοράζω τις ντομάτες. | *Οι ντομάτες* pasa a *τις ντομάτες*.
+T | Compro naranjas. | Αγοράζω πορτοκάλια. ~ Εγώ αγοράζω πορτοκάλια. | Sin artículo, como en castellano.
+# 3
+E | Μου ___ οι ελιές. | αρέσουν / αρέσει / αρέσεις | Son varias: *αρέσουν*, «me gustan».
+E | Μου ___ η θάλασσα. | αρέσει / αρέσουν / αρέσω | Es una sola: *αρέσει*, «me gusta».
+E | Μου αρέσει ___. | ο καφές / τον καφέ / τον καφές | Como en «me gusta el café», el café es el que gusta: *ο*.
+H | Δεν μου ___ τα ψάρια. (gustan) | αρέσουν ~ αρέσουνε | Son varios: *αρέσουν*.
+X | Μου {αρέσει=αρέσουν} τα φρούτα. | *Τα φρούτα* son varias cosas: *αρέσουν*.
+X | Μου αρέσει {τον χυμό=ο χυμός}. | El jugo es el que gusta: va con *ο*.
+T | Me gusta el vino. | Μου αρέσει το κρασί. ~ Εμένα μου αρέσει το κρασί. | *Μου αρέσει*, igual que «me gusta».
+T | Me gustan las aceitunas. | Μου αρέσουν οι ελιές. ~ Εμένα μου αρέσουν οι ελιές. | Son varias: *αρέσουν*, y *οι*.
+T | No me gusta la leche. | Δεν μου αρέσει το γάλα. ~ Δε μου αρέσει το γάλα. ~ Το γάλα δεν μου αρέσει. | *Δεν* va antes de *μου*.
+# 4
+E | ___ αρέσει η Αθήνα; (a vos) | Σου / Μου / Σας | A vos te gusta: *σου αρέσει*.
+E | Η Άννα τρώει πολλές ελιές. ___ αρέσουν. | Της / Του / Τους | A ella le gustan: *της αρέσουν*.
+H | Δεν ___ αρέσει το κρέας. (a él) | του | A él no le gusta: *δεν του αρέσει*.
+H | ___ αρέσουν τα νησιά. (a nosotros) | Μας ~ μας | A nosotros nos gustan: *μας αρέσουν*.
+T | ¿Te gusta el pescado? | Σου αρέσει το ψάρι; ~ Εσένα σου αρέσει το ψάρι; | *Σου* delante del verbo: «te gusta».
+T | A ella le gustan las frutas. | Της αρέσουν τα φρούτα. ~ Αυτής της αρέσουν τα φρούτα. | «Le», de ella: *της*.
+# 5
+E | Η ντομάτα είναι ___. | κόκκινη / κόκκινο / κόκκινος | *Η ντομάτα* es femenina: *-η*.
+E | Το κρασί είναι ___. | άσπρο / άσπρη / άσπρος | *Το κρασί* es neutra: *-ο*.
+H | Η γάτα μου είναι ___. (μαύρος) | μαύρη | *Η γάτα* es femenina: *-η*.
+H | Το μήλο είναι ___. (πράσινος) | πράσινο | *Το μήλο* es neutra: *-ο*.
+P | ¿De qué color son? | οι μαύρες ελιές | negras / verdes / rojas | *Μαύρος* es negro.
+T | La puerta es azul. | Η πόρτα είναι μπλε. | *Μπλε* no cambia nunca.
+T | el vino rojo (el tinto) | το κόκκινο κρασί ~ Το κόκκινο κρασί | El tinto en griego es «rojo», y va antes.
+# 6
+E | Θέλω τις ___ ελιές. | πράσινες / πράσινοι / πράσινα | El adjetivo copia a *τις ελιές*: *-ες*.
+H | Θέλω έναν ___ χυμό. (φρέσκος) | φρέσκο | Copia a *χυμό*: pierde la *-ς*.
+H | Οι πατάτες είναι ___. (φτηνός) | φτηνές | Copia a *οι πατάτες*: *-ές*.
+X | Αγοράζω τις {κόκκινη=κόκκινες} ντομάτες. | *Τις κόκκινες ντομάτες*: las tres palabras van juntas.
+T | Compro los tomates rojos. | Αγοράζω τις κόκκινες ντομάτες. ~ Εγώ αγοράζω τις κόκκινες ντομάτες. | Las tres en la misma forma: *τις κόκκινες ντομάτες*.
+T | El pescado es caro. | Το ψάρι είναι ακριβό. | *Το ψάρι* es neutra: *ακριβό*.
+# 7
+O | (un kilo de papas) | ένα κιλό πατάτες / ένα κιλό από πατάτες / ένα κιλό οι πατάτες | La cantidad y la cosa, una al lado de la otra.
+X | Θέλω ένα κιλό {από μήλα=μήλα}. | Sin «de»: *ένα κιλό μήλα*.
+T | Medio kilo de queso, por favor. | Μισό κιλό τυρί, παρακαλώ. | *Μισό κιλό τυρί*, sin «de».
+T | una botella de vino | ένα μπουκάλι κρασί ~ Ένα μπουκάλι κρασί | Sin «de»: *ένα μπουκάλι κρασί*.
+# 8
+E | Πόσο ___ οι ντομάτες; | κάνουν / κάνει / κάνετε | Son varios: *κάνουν*.
+E | Πόσο ___ το ψάρι; | κάνει / κάνουν / κάνεις | Es uno: *κάνει*.
+P | El puestero te dice «Τίποτε άλλο;». ¿Qué pregunta? | Τίποτε άλλο; | ¿Algo más? / ¿Cuánto es? / ¿Todo bien? | *Άλλο* es «otro»: ¿algo más?
+D | Μου αρέσουν τα πορτοκάλια. | *Αρέσουν*: son varias las que gustan.
+D | Αγοράζω τις κόκκινες ντομάτες. | *Τις*, y las dos en *-ες*.
+# 3
+Q | Pasá al plural. | Μου αρέσει το μήλο. | Μου αρέσουν τα μήλα. | Son varias: *αρέσει* pasa a *αρέσουν*.
+# 1
+E | Αγαπάω ___ μου. (a mis padres) | τους γονείς / οι γονείς / τις γονείς | A quienes querés: *οι* pasa a *τους*, y *γονείς* no cambia.
+# 7
+T | un kilo de manzanas | ένα κιλό μήλα ~ Ένα κιλό μήλα | La cantidad y la cosa, sin «de».

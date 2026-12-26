@@ -24,6 +24,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
 import puedo  # noqa: E402
 import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
+import base  # noqa: E402
 import practica  # noqa: E402  (tools/el/practica/)
 from parapano import PIO  # noqa: E402
 from reconocer import RECONOCER  # noqa: E402
@@ -117,7 +118,7 @@ def build():
         lesson = w["lesson"]
         parts = [{"h": p["h"], "blocks": list(p["blocks"]), "items": []} for p in lesson["parts"]]
         ids = []
-        for k, it in enumerate(w["items"] + practica.leer("el", n, lesson, w["items"]), 1):
+        for k, it in enumerate(w["items"] + base.practica_iguales(practica.leer("el", n, lesson, w["items"])), 1):
             if it is None:        # uno que se sacó: los demás conservan su número
                 continue
             if it["type"] not in TYPES:

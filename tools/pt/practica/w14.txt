@@ -1,0 +1,50 @@
+# 0
+E | Eu ___ muito das praias do Rio. | gosto / gostam / gosta | Las playas son muchas, pero el que gusta sos vos: *eu gosto*.
+E | Os meus filhos ___ de futebol. | gostam / gosta / gostamos | *Os meus filhos* son varios: *gostam*.
+E | A gente ___ de samba. | gosta / gostamos / gostam | *A gente* va como «él»: *gosta*.
+X | Eu {gostam=gosto} das músicas dele. | El verbo sigue a la persona, no a las músicas: *eu gosto*.
+T | Me gustan los perros. | Eu gosto de cachorros. ~ Gosto de cachorros. ~ Eu gosto dos cachorros. | Un solo «yo»: *gosto*, aunque los perros sean muchos.
+T | A Bia le gustan las playas. | A Bia gosta das praias. ~ A Bia gosta de praias. ~ Bia gosta de praias. ~ Bia gosta das praias. ~ A Bia gosta de praia. | *Gosta*, por Bia. Y las playas con *de*.
+# 1
+E | Gosto muito ___ mar. | do / de o / o | «De» es *de*, y se pega al artículo de *o mar*: *do mar*.
+E | Você gosta ___ comida brasileira? | da / a / de a | «De» es *de*, y con *a* se pega en una sola palabra: *da*.
+E | O João é legal. Eu gosto ___. | dele / de ele / ele | «De» es *de*, y con *ele* se pega en una sola palabra: *dele*. *Gosto dele* es «me cae bien».
+H | Ela não gosta ___ filmes de terror. (de + os) | dos ~ de | «De» es *de*, y con *os* se pega en una sola palabra: *dos*.
+X | Gosto {a Bia=da Bia}. | *Gostar* nunca va sin *de*: *da Bia*.
+X | Você gosta {o café=do café} daqui? | Acá *gostar* pide *de*, y *de* con *o* se pega: *do*.
+T | ¿Te gusta la música brasileña? | Você gosta da música brasileira? ~ Você gosta de música brasileira? ~ Gosta de música brasileira? | *Você gosta de*: nada de «te».
+# 2
+E | Eu gosto ___ dançar. | de / a / por | Delante de otro verbo también va *de*.
+X | Eu gosto {dançar=de dançar}. | Falta el *de*: *gosto de dançar*.
+E | — E o filme? — ___ muito! | Gostei / Gosto-me / Gostou | «Me gustó»: *gostei*. El que gustó fuiste vos.
+E | Ela ___ do presente ontem. | gostou / gostei / gosta | «Le gustó»: con «ella», *gostou*.
+T | Me gustó mucho la fiesta. | Eu gostei muito da festa. ~ Gostei muito da festa. | *Gostei*, y la fiesta con *da*.
+T | A mi hermana le gusta cocinar. | A minha irmã gosta de cozinhar. ~ Minha irmã gosta de cozinhar. | *Gosta de* + infinitivo.
+T | ¿Te gustó el libro? | Você gostou do livro? ~ Gostou do livro? | *Você gostou*, con *do*.
+Q | Pasalo a ayer. | A gente gosta do show. | A gente gostou do show. | *A gente gostou*, como «él».
+# 3
+E | Preciso ___ ajuda. | de / a / por | Con una cosa, *precisar* lleva *de*.
+E | Preciso ___ agora. | sair / de sair / a sair | Con un verbo va directo: *preciso sair*.
+X | Preciso {um táxi=de um táxi}. | «Necesito un taxi» lleva *de*: *de um táxi*.
+X | Eu {necesito=preciso} trabalhar. | Lo que se dice es *preciso*, sin *de*, porque sigue un verbo.
+T | Necesito plata. | Preciso de dinheiro. ~ Eu preciso de dinheiro. ~ Preciso de grana. | *Precisar de* + cosa.
+T | No hace falta. (con «precisar») | Não precisa. | *Não precisa!*, corto: así se dice.
+# 4
+E | Você lembra ___ meu irmão? | do / no / ao | Acordarse **de**: *lembrar de* + *o* = *do*.
+E | ___ carteira em casa! | Esqueci a / Me esqueci a / Esqueci na | Con la cosa directa, *esqueci* solo, sin *me*.
+X | Não me {acordo=lembro} do nome dela. | *Acordar* es despertarse. Acordarse es *lembrar*.
+T | Me olvidé las llaves. | Esqueci as chaves. ~ Eu esqueci as chaves. ~ Esqueci das chaves. ~ Eu me esqueci das chaves. ~ Me esqueci das chaves. ~ Esqueci as minhas chaves. ~ Esqueci minhas chaves. | *Esqueci as chaves*, sin *me*: es lo más usado.
+# 5
+E | Penso muito ___ você. | em / de / a | *Pensar em*, como «pensar en».
+E | Sonhei ___ a minha avó. | com / de / em | «Soñar **con**»: *sonhar com*.
+E | Ele casou ___ uma argentina. | com / a / de | *Casar com*: «casarse con».
+H | Tudo depende ___ tempo. (de + o) | do | Acá *depender* pide *de*, y *de* con *o* se pega: *do tempo*.
+X | Eu votei {a ela=nela}. | En portugués se vota *em*: *em + ela* = *nela*.
+T | Pienso mucho en mi familia. | Penso muito na minha família. ~ Eu penso muito na minha família. ~ Penso muito em minha família. | Acá *pensar* pide *em*, y *em* con *a* se pega: *na*.
+# 6
+E | ___ que vai chover. | Acho / Gosto / Preciso | «Creo que»: *acho que*.
+P | *Achei as chaves!* ¿Qué pasó? | Achei as chaves! | las encontró / las perdió / cree que son esas | *Achar* también es encontrar.
+P | *O que você acha?* ¿Qué te preguntan? | O que você acha? | tu opinión / qué encontraste en la calle / qué buscás | *Achar* es opinar, creer.
+T | Creo que ella no viene. | Acho que ela não vem. ~ Eu acho que ela não vem. ~ Acho que ela não vai vir. | *Achar que*: «me parece que».
+T | Creo que ella es brasileña. | Acho que ela é brasileira. ~ Eu acho que ela é brasileira. | *Acho que* + el verbo de siempre: *é*.
+D | Eu gosto muito dele. | *Dele*: «de él», y acá quiere decir que te cae bien.

@@ -1,0 +1,66 @@
+# 0
+Q | Decilo en una sola palabra: «otra vez». | βλέπω → ___ | ξαναβλέπω | *Ξανα-* pegado adelante: otra vez.
+Q | Decilo en una sola palabra: «otra vez». | διαβάζω → ___ | ξαναδιαβάζω | *Ξανα-* pegado adelante: otra vez.
+Q | Escribí lo contrario. | κλειδώνω → ___ | ξεκλειδώνω | *Ξε-* deshace: abrir con llave.
+H | Θέλω να ___ αυτή την ταινία. (ver otra vez, yo) | ξαναδώ | *Ξανα-* + *δω*: *ξαναδώ*, y ahora sí lleva acento.
+P | ¿Qué hizo? | Ξαναδιάβασε το γράμμα. | lo leyó otra vez / no lo quiso leer / lo leyó a medias | *Ξανα-* es «otra vez».
+E | ___ την πόρτα και μπήκε στο σπίτι. (abrió con llave) | Ξεκλείδωσε / Κλείδωσε / Έκλεισε | *Ξε-* deshace el cerrar con llave.
+T | Escribilo otra vez. (con «ξανα-»; el mensaje) | Ξαναγράψε το. ~ Ξανάγραψέ το. ~ Να το ξαναγράψεις. ~ Ξαναγράψ' το. | *Ξανα-* pegado a la orden *γράψε*.
+T | Lo volví a leer. (el libro) | Το ξαναδιάβασα. ~ Το διάβασα ξανά. ~ Εγώ το ξαναδιάβασα. ~ Ξαναδιάβασα το βιβλίο. | *Ξανα-* es nuestro «volver a».
+# 1
+E | Η Άννα ___ με μια μεγάλη εταιρεία. (colabora) | συνεργάζεται / αντιδράει / υπερβάλλει | *Συν-* es «co-»: trabajar con otro.
+E | Μην ___! Δεν ήταν τόσο άσχημα. (exageres) | υπερβάλλεις / προβλέπεις / αντιδράς | *Υπερ-* es «de más»: exagerar.
+P | ¿Qué hace el *προ-*? | Οι επιστήμονες προέβλεψαν τον σεισμό. (los científicos) | dice que lo vieron antes / dice que lo vieron de nuevo / dice que no lo vieron | *Προ-* es «pre-»: prever.
+Q | Escribí la forma de «yo» para ayer. | αντιδράω → ___ | αντέδρασα | *Αντιδράω*, reaccionar: *αντέδρασα*.
+H | Πώς ___ η μητέρα σου; (αντιδράω, reaccionó) | αντέδρασε | «Reaccionó»: *αντέδρασε*.
+# 2
+E | Η αδελφή μου είναι ___ σε ένα κατάστημα. (vendedora) | πωλήτρια / πωλητής / πώληση | «-dora» es *-τρια*.
+Q | Pasá a una mujer. | ο νοσηλευτής → η ___ (enfermero) | νοσηλεύτρια | *-τής* pasa a *-τρια*, y la fuerza se corre.
+Q | Pasá a un hombre. | η προγραμματίστρια → ο ___ | προγραμματιστής | *-τρια* pasa a *-τής*, con la fuerza al final.
+H | Οι ___ δουλεύουν πολλές ώρες. (ο εργάτης) | εργάτες | *Ο εργάτης*, *οι εργάτες*.
+X | Η Μαρία είναι {νοσηλευτής=νοσηλεύτρια}. | María es mujer: *-τρια*.
+T | Mi madre es enfermera. | Η μητέρα μου είναι νοσηλεύτρια. ~ Η μαμά μου είναι νοσηλεύτρια. ~ Η μητέρα μου είναι νοσοκόμα. | «-era» acá es *-τρια*, y va sin «una».
+# 3
+Q | Escribí el nombre de la acción. | συζητάω → η ___ | συζήτηση | *-ση* es nuestro «-ción», y es femenina.
+Q | Escribí el nombre de la acción. | αντιδράω → η ___ | αντίδραση | *-ση* es nuestro «-ción», y es femenina.
+Q | Escribí el nombre de la acción. | δηλώνω → η ___ (declarar) | δήλωση | *-ση* es nuestro «-ción», y es femenina.
+E | ___ πώληση του σπιτιού ήταν δύσκολη. | Η / Ο / Το | Las que terminan en *-ση* son femeninas.
+E | ___ λογαριασμός είναι λάθος. | Ο / Η / Το | Las que terminan en *-μός* son masculinas.
+H | Είχαμε μια μεγάλη ___. (συζητάω, conversación) | συζήτηση | *Συζητάω* da *η συζήτηση*.
+X | {Ο=Η} αντίδραση της Άννας ήταν περίεργη. | *-ση* es femenina: *η αντίδραση*.
+T | La venta de la casa fue fácil. | Η πώληση του σπιτιού ήταν εύκολη. | *Η πώληση*, femenina: *εύκολη*.
+# 4
+Q | Escribí la palabra en «-dad». | δυνατός → η ___ (posibilidad) | δυνατότητα | «-dad» es *-τητα*, siempre femenina.
+Q | Escribí la palabra en «-dad». | πόσος → η ___ (cantidad) | ποσότητα | *Πόσος*, cuánto; *ποσότητα*, cantidad.
+E | Αυτό το ψωμί είναι καλής ___. (calidad) | ποιότητας / ποσότητας / ταχύτητας | *Ποιότητα*, calidad, sale de *ποιος*, cuál.
+H | Η ___ του αυτοκινήτου ήταν μεγάλη. (ταχύς, la velocidad) | ταχύτητα | «-dad» es *-τητα*: *ταχύτητα*.
+X | Αυτό το κρασί είναι καλής {ποιότητα=ποιότητας}. | «**De** buena calidad»: suma una *-ς*.
+T | No tenemos la posibilidad. | Δεν έχουμε τη δυνατότητα. ~ Δεν έχουμε την δυνατότητα. ~ Εμείς δεν έχουμε τη δυνατότητα. | *Η δυνατότητα*, femenina: *τη*.
+# 5
+E | Αυτό το λεξικό είναι πολύ ___. (útil) | χρήσιμο / άχρηστο / πόσιμο | *-σιμος*: que se puede usar.
+Q | Escribí lo contrario. | γνωστός → ___ (conocido) | άγνωστος | Una *ά-* adelante dice que no.
+Q | Escribí lo contrario. | δίκαιος → ___ (justo) | άδικος | Una *ά-* adelante dice que no.
+H | Ο αδελφός μου είναι ___. (sin trabajo) | άνεργος | *Ά-* adelante, y una *ν* para unir: *άνεργος*.
+P | ¿Se puede tomar? | Το νερό δεν είναι πόσιμο. | no / sí / solo hervido | *Πόσιμο* sale de «tomar»: potable.
+H | Επισκεφτήκαμε ένα ___ κτίριο. (η ιστορία, histórico) | ιστορικό | *-ικός* es «-ico», y *κτίριο* es neutra.
+T | Es un libro útil. | Είναι ένα χρήσιμο βιβλίο. ~ Είναι χρήσιμο βιβλίο. | *Το βιβλίο* es neutra: *χρήσιμο*.
+# 6
+Q | Achicalo. | ο σκύλος → το ___ | σκυλάκι | *-άκι*, y pasa a ser neutra: *το σκυλάκι*.
+Q | Achicalo. | το σπίτι → το ___ | σπιτάκι | *-άκι* es nuestro «-ito».
+Q | Achicalo. | η γάτα → η ___ | γατούλα | *-ούλα*, y sigue siendo femenina.
+E | Έχουν ___ μικρό σκυλάκι. | ένα / έναν / μία | *-άκι* es siempre neutra: *ένα*.
+X | {Ο=Το} καφεδάκι είναι έτοιμο. | *Ο καφές* es masculina, pero *το καφεδάκι*, neutra.
+T | ¿Tomamos un cafecito? | Πίνουμε ένα καφεδάκι; ~ Θα πιούμε ένα καφεδάκι; ~ Πίνουμε καφεδάκι; ~ Να πιούμε ένα καφεδάκι; | *Το καφεδάκι*, neutra: *ένα*.
+# 7
+P | ¿Cómo es la película? | Είναι μια ασπρόμαυρη ταινία. | en blanco y negro / muy vieja / muda | *Άσπρος* y *μαύρος* pegados con una *ο*.
+Q | Pegá las dos palabras. | αλάτι + πιπέρι → το ___ | αλατοπίπερο | Se pegan con una *ο* en el medio.
+H | Δουλεύω από το σπίτι: κάνω ___. (teletrabajo) | τηλεργασία | *Τηλε-* es «tele-», y *εργασία*, trabajo.
+# 8
+E | ___ πενήντα ευρώ στην αγορά. (gasté) | Ξόδεψα / Κατανάλωσα / Κέρδισα | Plata: *ξοδεύω*.
+E | Το παλιό ψυγείο ___ πολύ ρεύμα. (gasta; luz) | καταναλώνει / ξοδεύεται / κερδίζει | Luz, agua o nafta: *καταναλώνω*.
+E | Μην ___ τον χρόνο σου! (gastes al divino botón) | σπαταλάς / καταναλώνεις / κερδίζεις | Al divino botón: *σπαταλάω*.
+T | Gastamos mucha plata. (ayer) | Ξοδέψαμε πολλά λεφτά. ~ Ξοδέψαμε πολλά χρήματα. ~ Εμείς ξοδέψαμε πολλά λεφτά. ~ Χθες ξοδέψαμε πολλά λεφτά. | *Ξοδεύω* pasa a *ξοδέψαμε*, sin acento adelante.
+D | Έχουμε ένα μικρό σπιτάκι στο χωριό. | *Σπιτάκι*, con *-άκι*: «casita».
+D | Η ποιότητα είναι πολύ καλή. | *Ποιότητα*, con *οι*, como *ποιος*.
+# 4
+E | Η ___ είναι ότι δεν έχουμε χρόνο. (la realidad) | πραγματικότητα / ποσότητα / ταχύτητα | *Πραγματικός*, real; *πραγματικότητα*, realidad.

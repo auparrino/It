@@ -1,0 +1,77 @@
+# 0
+E | Ακόμα κι αν ___ αύριο, θα βγούμε. (aunque llueva) | βρέξει / έβρεξε / βρέξεις | Todavía no se sabe: *ακόμα κι αν βρέξει*.
+E | ___ βρέχει, βγαίνουμε. (aunque llueve: es un hecho) | Αν και / Ακόμα κι αν / Έστω | Es un hecho: *αν και*.
+P | ¿Está lloviendo? | Ακόμα κι αν βρέξει, θα πάω. | puede que sí / sí, ahora mismo / no: llovió ayer | *Ακόμα κι αν* imagina: «aunque llueva».
+H | Ακόμα κι αν το ___, δεν θα σου το έλεγα. (ξέρω, yo, supiera) | ήξερα | «Aunque lo supiera»: *ήξερα*.
+H | Ακόμα ___ αν είναι ακριβό, θα το πάρω. | κι ~ και | «Aunque sea caro»: *ακόμα κι αν*.
+Q | Pasá del hecho a lo que no se sabe. | Αν και βρέχει, βγαίνουμε. → ___ βρέξει, θα βγούμε. | Ακόμα κι αν ~ Ακόμα και αν ~ Ακόμη κι αν | *Αν και* es un hecho; *ακόμα κι αν*, algo que puede pasar.
+E | ___ χάσουμε, θα είμαι περήφανος. (aunque perdamos; orgulloso) | Ακόμα κι αν / Αν και / Παρόλο που | Todavía no perdieron: *ακόμα κι αν*.
+T | Aunque llueva, vamos a ir a la playa. | Ακόμα κι αν βρέξει, θα πάμε στην παραλία. ~ Ακόμα και αν βρέξει, θα πάμε στην παραλία. ~ Ακόμη κι αν βρέξει, θα πάμε στην παραλία. ~ Θα πάμε στην παραλία ακόμα κι αν βρέξει. ~ Ακόμα κι αν βρέξει, θα πάμε στη θάλασσα. | *Ακόμα κι αν* + *βρέξει*.
+# 1
+E | Φάε κάτι, ___ και λίγο. (aunque sea) | έστω / ούτε / είτε | «Aunque sea un poco»: *έστω και λίγο*.
+P | ¿Está convencido? | – Πάμε με τα πόδια; – Έστω. | acepta sin muchas ganas / le encanta la idea / dice que no, enojado | *Έστω*, solo, es «bueno, dale».
+H | Πάρε με τηλέφωνο, ___ για πέντε λεπτά. (aunque sea) | έστω ~ έστω και | «Aunque sea cinco minutos»: *έστω*.
+# 2
+E | ___ μπορεί να το κάνει. (cualquiera) | Οποιοσδήποτε / Οτιδήποτε / Οπουδήποτε | Una persona cualquiera: *οποιοσδήποτε*.
+E | Μπορείς να με ρωτήσεις ___. (cualquier cosa) | οτιδήποτε / οποιοσδήποτε / οποτεδήποτε | Cualquier cosa: *οτιδήποτε*.
+E | Κοιμάται ___. (en cualquier lado) | οπουδήποτε / οτιδήποτε / οποιαδήποτε | En cualquier lado: *οπουδήποτε*.
+H | Έλα ___, θα είμαι στο σπίτι. (en cualquier momento) | οποτεδήποτε ~ όποτε θέλεις ~ οποιαδήποτε στιγμή ~ οποιαδήποτε ώρα | En cualquier momento: *οποτεδήποτε*.
+H | Πάρε ___ βιβλίο θέλεις. (cualquier) | οποιοδήποτε ~ όποιο ~ ό,τι | *Το βιβλίο* es neutra: *οποιοδήποτε*.
+X | Ρώτα {οποιοσδήποτε=οποιονδήποτε}. (a cualquiera) | «**A** cualquiera»: *οποιονδήποτε*.
+T | Cualquiera puede entrar. | Οποιοσδήποτε μπορεί να μπει. ~ Μπορεί να μπει οποιοσδήποτε. ~ Ο καθένας μπορεί να μπει. | *Οποιοσδήποτε* + *μπορεί να μπει*.
+# 3
+E | ___ κι αν κάνεις, θα σε αγαπάω. (hagas lo que hagas) | Ό,τι / Όποιος / Όπου | «Lo que sea que hagas»: *ό,τι κι αν*.
+E | ___ κι αν είναι, μην ανοίξεις. (sea quien sea) | Όποιος / Ό,τι / Όσο | «Sea quien sea»: *όποιος κι αν*.
+E | ___ κι αν προσπαθώ, δεν μπορώ. (por más que) | Όσο / Όπου / Όποιος | «Por más que intente»: *όσο κι αν*.
+H | Ό,τι ___ αν γίνει, θα σε περιμένω. (pase lo que pase) | κι ~ και | *Ό,τι κι αν*: las tres van juntas.
+H | ___ κι αν πας, θα σε βρω. (donde vayas) | Όπου | «Vayas donde vayas»: *όπου κι αν πας*.
+Q | Decilo en griego con «ό,τι κι αν» y «λένε». | (digan lo que digan) → ___, εγώ θα πάω. | Ό,τι κι αν λένε ~ Ό,τι και αν λένε ~ Ό,τι κι αν πουν | *Ό,τι κι αν* + el verbo.
+T | Pase lo que pase, te voy a llamar. (con «γίνει»; llamar: τηλεφωνώ) | Ό,τι κι αν γίνει, θα σου τηλεφωνήσω. ~ Ό,τι και αν γίνει, θα σου τηλεφωνήσω. ~ Ό,τι και να γίνει, θα σου τηλεφωνήσω. ~ Θα σου τηλεφωνήσω ό,τι κι αν γίνει. | *Ό,τι κι αν γίνει*: «pase lo que pase».
+# 4
+E | ___ έρθεις είτε όχι, εμείς θα φύγουμε. (vengas o no) | Είτε / Ή / Έστω | Da lo mismo: *είτε… είτε*.
+E | ___ θα διαβάσεις ή θα βγεις. (elegí una) | Ή / Ούτε / Έστω | Hay que elegir una: *ή… ή*.
+H | Είτε σου αρέσει ___ όχι, πρέπει να πας. | είτε | *Είτε… είτε*: van en pareja.
+H | Όπως ___ να 'χει, θα σε πάρω τηλέφωνο. (sea como sea) | και | «Sea como sea»: *όπως και να 'χει*.
+T | Vengas o no, nos vamos a las ocho. (nos vamos a ir) | Είτε έρθεις είτε όχι, θα φύγουμε στις οκτώ. ~ Είτε έρθεις είτε όχι, φεύγουμε στις οκτώ. ~ Είτε έρθεις είτε δεν έρθεις, θα φύγουμε στις οκτώ. ~ Είτε έρθεις είτε όχι, θα φύγουμε στις οχτώ. | *Είτε έρθεις είτε όχι*.
+# 5
+E | Δεν απαντάει. Θα πρέπει να ___. (debe de haberse ido) | έφυγε / φύγει / φεύγει | Suponés algo que ya pasó: *να έφυγε*.
+E | Πρέπει να ___ τώρα! (tiene que irse) | φύγει / έφυγε / έφευγε | Es una obligación: *να φύγει*.
+P | ¿Obligación o suposición? | Πρέπει να έβρεξε τη νύχτα. | una suposición / una obligación / un dato que vio | *Να* + el pasado: lo suponés.
+H | Τα φώτα είναι σβηστά. Θα πρέπει να ___. (κοιμάμαι, ellos: se durmieron) | κοιμήθηκαν | Suponés algo que ya pasó: *κοιμήθηκαν*.
+Q | Pasá de «tiene que» a «debe de haber…». | Πρέπει να το ξεχάσει. → Πρέπει να το ___. (se olvidó) | ξέχασε | Con el pasado, lo suponés: *ξέχασε*.
+H | Δεν είναι εδώ. Θα πρέπει να ___. (φεύγω: debe de haberse ido) | έφυγε ~ έχει φύγει | Ya se fue, lo suponés: *έφυγε*.
+T | Debe de haberse olvidado. (él; con «το») | Θα πρέπει να το ξέχασε. ~ Πρέπει να το ξέχασε. ~ Θα πρέπει να το έχει ξεχάσει. ~ Πρέπει να το έχει ξεχάσει. | *Θα πρέπει να* + *ξέχασε*.
+# 6
+E | Μπορεί να ___ τη νύχτα. Ο δρόμος είναι βρεγμένος. (haya llovido) | έβρεξε / βρέξει / βρέχει | Ya pasó: *μπορεί να έβρεξε*.
+E | Πάρε ομπρέλα: μπορεί να ___ αργότερα. (que llueva; paraguas) | βρέξει / έβρεξε / έβρεχε | Más adelante: *μπορεί να βρέξει*.
+H | Μπορεί να μην το ___. (ξέρω, él, sabía) | ήξερε | «Puede que no lo supiera»: *ήξερε*.
+P | ¿Qué dice? | Δεν μπορεί να το είπε αυτό! | no creo que lo haya dicho / no puede decirlo ahora / no quiere decirlo nunca | *Δεν μπορεί να* + el pasado: no lo creo.
+T | Puede que se haya ido. (ella) | Μπορεί να έφυγε. ~ Μπορεί να έχει φύγει. ~ Ίσως έφυγε. ~ Ίσως να έφυγε. | *Μπορεί να* + *έφυγε*.
+# 7
+E | ___ ότι θα έρθει, αλλά δεν είμαι σίγουρος. (supongo) | Υποθέτω / Ξέρω / Υπόσχομαι | «Supongo»: *υποθέτω*.
+H | ___ ότι είσαι κουρασμένη. (φαντάζομαι, me imagino) | Φαντάζομαι | «Me imagino»: *φαντάζομαι*.
+H | Ας ___ ότι κερδίζεις το λαχείο. (υποθέτω, supongamos) | υποθέσουμε | «Supongamos»: *ας υποθέσουμε*.
+P | ¿Qué hace? | Υποψιάζομαι ότι λέει ψέματα. | sospecha / está seguro / le da lo mismo | *Υποψιάζομαι* es sospechar.
+P | ¿Cuál es la más segura? | (que se fue) | Σίγουρα έφυγε. / Θα πρέπει να έφυγε. / Μπορεί να έφυγε. | De más a menos: *σίγουρα*, *θα πρέπει να*, *μπορεί να*.
+T | Supongo que sí. | Υποθέτω πως ναι. ~ Υποθέτω ότι ναι. ~ Φαντάζομαι πως ναι. ~ Φαντάζομαι ότι ναι. ~ Υποθέτω, ναι. | *Υποθέτω πως ναι*: «supongo que sí».
+# 2
+H | Μπορείς να μείνεις ___ θέλεις. (donde) | όπου ~ οπουδήποτε | «Donde quieras»: *όπου*.
+# 3
+P | ¿Lo logra? | Όσο κι αν προσπαθεί, δεν τα καταφέρνει. | no, aunque se esfuerza / sí, porque se esfuerza / no, porque no se esfuerza | *Όσο κι αν*: «por más que».
+# 0
+P | ¿Ganaron o perdieron? | Αν και χάσαμε, παίξαμε καλά. | perdieron / ganaron / todavía no jugaron | *Αν και* cuenta un hecho.
+# 5
+H | Η Άννα δεν ήρθε. Θα πρέπει να ___ άρρωστη. (είμαι, ella, ahora) | είναι | Suponés ahora: «debe de estar enferma», *είναι*.
+D | Ακόμα κι αν βρέξει, θα πάω. | *Ακόμα κι αν*: «aunque llueva».
+D | Θα πρέπει να έφυγε. | *Να* y el pasado: «debe de haberse ido».
+D | Ό,τι κι αν γίνει, θα έρθω. | *Ό,τι*, con la coma: «lo que».
+# 0
+Q | Imaginá lo contrario, con «ακόμα κι αν». | Δεν είχα χρόνο, και δεν ήθελα να πάω. → Ακόμα κι αν ___ χρόνο, δεν θα πήγαινα. (tuviera) | είχα | «Aunque tuviera tiempo»: *είχα*.
+# 3
+X | {Ό,τι=Όπου} κι αν πας, θα σου τηλεφωνώ. (vayas donde vayas) | Un lugar: *όπου κι αν*.
+# 4
+P | ¿Te deja elegir? | Είτε σου αρέσει είτε όχι, θα έρθεις. | no: vas igual / sí: vas si te gusta / sí: elegís el día | *Είτε… είτε*: da lo mismo una cosa que la otra.
+# 6
+H | Μπορεί να ___ τα κλειδιά στο γραφείο. (ξεχνάω, yo: me olvidé) | ξέχασα | «Puede que me haya olvidado»: *ξέχασα*.
+# 7
+T | Me imagino que estás cansada. | Φαντάζομαι ότι είσαι κουρασμένη. ~ Φαντάζομαι πως είσαι κουρασμένη. ~ Υποθέτω ότι είσαι κουρασμένη. | *Φαντάζομαι ότι* + *είσαι*.

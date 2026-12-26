@@ -1,0 +1,37 @@
+# 0
+E | ___ Sra. Souza, | Prezada / Prezado / Oi | A una señora, formal: *prezada*.
+Q | Escreva a abertura formal, com «Prezado». | (a un grupo, no sabés quién lee) | Prezados senhores, ~ Prezados senhores ~ Prezados, ~ Prezadas senhoras e prezados senhores, | *Prezados senhores*: para un grupo.
+X | {Querido=Prezado} Sr. Oliveira, (e-mail formal) | Para abrir un mail formal, *prezado*. *Querido* es para la familia y los amigos.
+# 1
+E | ___, Martín García (e-mail formal) | Atenciosamente / Beijos / Tchau | «Atentamente»: *atenciosamente*.
+E | Eu, desde já, ___ a atenção. | agradeço / agradece / agradecemos | «Desde ya, agradezco»: *agradeço*.
+X | {Beijos=Atenciosamente}, Ana Lima (e-mail formal) | *Beijos* es para la familia y los amigos. Un mail formal se cierra con *atenciosamente*.
+# 2
+E | A senhora ___ confirmar o horário? | poderia / poderias / poderiam | *A senhora* va con el verbo de «ella».
+Q | Passe para o tratamento formal: «o senhor». | Você pode assinar aqui? | O senhor pode assinar aqui? ~ O senhor poderia assinar aqui? | *Você* pasa a *o senhor*, con el mismo verbo.
+T | ¿Usted podría confirmar la fecha? (a una señora) | A senhora poderia confirmar a data? ~ A senhora pode confirmar a data? | *A senhora poderia*: «usted», a una mujer.
+# 3
+E | ___ em anexo os documentos. | Seguem / Segue / Sigo | *Os documentos* es plural: *seguem*.
+E | Fico no ___ de sua resposta. | aguardo / anexo / combinado | «Quedo a la espera»: *fico no aguardo*.
+Q | Complete a frase do e-mail: «según lo acordado». | ___ combinado, envio o contrato. | Conforme ~ Como | *Conforme combinado*: «según lo acordado».
+T | Adjunto el currículum. (con «segue») | Segue em anexo o currículo. ~ Segue em anexo o meu currículo. ~ Segue anexo o currículo. ~ Segue o currículo em anexo. ~ Segue anexo o meu currículo. ~ Segue em anexo meu currículo. | *Segue em anexo*: así se adjunta.
+X | {Segue=Seguem} em anexo as fotos. | *As fotos* es plural: el verbo también.
+# 4
+E | Gostaria ___ solicitar uma declaração. | de / a / por | *Gostaria de* + infinitivo.
+E | Agradeceria se o senhor ___ responder. | pudesse / puder / possa | *Agradeceria* arrastra a *pudesse*.
+Q | Reformule com mais cortesia, com «Poderia». | Me manda o formulário. (com «enviar») | Poderia me enviar o formulário? ~ O senhor poderia me enviar o formulário? ~ A senhora poderia me enviar o formulário? ~ Você poderia me enviar o formulário? | *Me manda* pasa a *poderia me enviar*.
+T | Quisiera solicitar una reunión. | Gostaria de solicitar uma reunião. ~ Eu gostaria de solicitar uma reunião. | *Gostaria de solicitar*: la fórmula de los mails.
+# 5
+E | Envio ___ senhora o relatório. | à / a / há | *A senhora* lleva artículo: *a + a* = *à*.
+E | Informo ___ V. Sa. que o prazo terminou. | a / à / ao | *V. Sa.* no lleva artículo: *a*, sin tilde.
+E | Fico ___ disposição. | à / a / na | Frase fija: *à disposição*.
+E | Em relação ___ seu pedido, respondo amanhã. | ao / à / o | «A» es *a*, y se pega al artículo de *o seu pedido*: *ao*.
+# 6
+Q | Reformule: tire o que sobra na frase do call center. | Vou estar enviando o boleto. | Vou enviar o boleto. ~ Enviarei o boleto. ~ Eu vou enviar o boleto. | *Vou enviar*: el *estar* sobra.
+X | Amanhã {vamos estar verificando=vamos verificar} o seu pedido. | Es una sola acción: *vamos verificar*.
+# 7
+E | Solicito que o valor ___ devolvido. | seja / é / será | *Solicito que* pide *seja*.
+E | Venho registrar minha insatisfação ___ o serviço. | com / de / a | *Insatisfação com*: «insatisfacción con».
+Q | Complete o pedido: comece com «Solicito que». | (cambien el producto: trocar o produto; vocês) | Solicito que vocês troquem o produto. ~ Solicito que troquem o produto. | *Trocar* → *troquem*, con *qu*.
+P | Qual frase é firme e cortês? | (te cobraron dos veces) | Solicito a devolução do valor. / Vocês roubaram o meu dinheiro! / Deixa pra lá, não faz mal. | Pide algo concreto y no insulta.
+D | Fico no aguardo de um retorno. | *No aguardo*: la frase con la que terminan casi todos los mails.

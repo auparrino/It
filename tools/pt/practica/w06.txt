@@ -1,0 +1,53 @@
+# 0
+E | A gente ___ à praia hoje. | vai / vamos / vão | *A gente* va como «él»: *vai*.
+E | Eles ___ da Argentina. (vienen) | vêm / vem / vão | «Vienen» lleva sombrerito: *vêm*. Sin él, *vem*, es uno solo.
+H | Eu ___ de ônibus. (vir) | venho | Vengo es *venho*, con *nh*.
+X | Você {vienes=vem} à festa? | Con *você*, *vem*: sin la «ie» del castellano.
+T | ¿Venís mañana? | Você vem amanhã? ~ Vem amanhã? | *Você vem*: suena por la nariz.
+# 1
+H | Eu ___ um bolo. (fazer) | faço | *Fazer* con *eu* cambia: *faço*, con *ç*.
+H | Ela ___ que está cansada. (dizer) | diz | *Dizer* pierde la *-e*: *ela diz*.
+H | O que vocês ___ no domingo? (fazer) | fazem | Con *vocês*, *fazem*.
+H | Eu ___ o vinho. (trazer) | trago | *Trazer* con *eu*: *trago*. En castellano sería «traigo».
+X | O João {hace=faz} ioga. | *Fazer*, y con «él», *faz*, terminado en *z*.
+T | ¿Qué hacés hoy a la noche? | O que você faz hoje à noite? ~ O que você vai fazer hoje à noite? | «Qué» delante del verbo es *o que*, y «a la noche», *à noite*.
+# 2
+H | Você ___ falar mais devagar? (poder) | pode | Con *você*, *pode*, sin «ue».
+E | Eles ___ comer agora. | querem / quer / querer | Con *eles*, *querem*.
+H | Eu não ___ onde ela mora. (saber) | sei | *Saber* con *eu*: *sei*.
+H | Eu ___ entrar? (poder) | posso | *Poder* con *eu*: *posso*, con doble *s*.
+X | Eu {quero de=quero} ir ao cinema. | *Querer* va pegado al otro verbo, sin nada en el medio.
+T | ¿Puedo entrar? | Posso entrar? ~ Eu posso entrar? | *Posso*: no se parte en «ue».
+T | No sé dónde está la llave. | Não sei onde está a chave. ~ Eu não sei onde está a chave. | *Sei*, y *onde* sin tilde.
+# 3
+H | Eu ___ o mar da janela. (ver) | vejo | *Ver* con *eu*: *vejo*.
+H | Ela ___ um livro por mês. (ler) | lê | *Ler* con «ella»: *lê*, con sombrerito.
+H | Eu ___ a mesa. (pôr) | ponho | *Pôr* con *eu*: *ponho*, con *nh*.
+T | Leo mucho. | Eu leio muito. ~ Leio muito. | *Leio*, con una *i* que el castellano no tiene.
+# 4
+H | Eu ___ às oito. (sair) | saio | *Sair* con *eu*: *saio*. No lleva la «lg» de «salgo».
+H | Eu ___ música no trem. (ouvir) | ouço | *Ouvir* con *eu*: *ouço*.
+X | Eu {salgo=saio} de casa cedo. | *Sair*: *eu saio*.
+T | Escucho música. | Eu ouço música. ~ Ouço música. ~ Eu escuto música. ~ Escuto música. | *Ouvir* o *escutar*: los dos valen.
+# 5
+H | Eu ___ pouco. (dormir) | durmo | La *o* pasa a *u* solo con *eu*: *durmo*.
+H | Ela ___ oito horas. (dormir) | dorme | Con «ella» vuelve la *o*: *dorme*.
+H | Eu ___ café. (preferir) | prefiro | *Prefiro*, con *i* y sin «ie».
+H | Você ___ entender? (conseguir) | consegue | «¿Lográs entender?»: *consegue*, con *e*.
+X | Ela {prefiere=prefere} o Rio. | La vocal no se parte: *prefere*.
+T | Prefiero el mate. | Eu prefiro o mate. ~ Prefiro o mate. ~ Eu prefiro mate. ~ Prefiro mate. | *Prefiro*, sin «ie».
+# 6
+P | Te invitan a la playa y te prendés. | ¿Qué decís? | Bora! / Fica para a próxima! / Não posso! | *Bora* sale de *vamos embora*: «¡dale, vamos!».
+P | Te invitan y no podés. | ¿Qué es lo más amable? | Fica para a próxima! / Não quero ir. / Topo! | *Fica para a próxima*: «queda para la próxima».
+E | Eu tenho ___ trabalhar amanhã. | que / de que / a | «Tengo que» es *tenho que*, igual que acá.
+# 7
+E | Eu gosto ___ samba. | de / o / a | El que gusta sos vos, y la cosa va con *de*.
+E | Você gosta ___ Rio? | do / o / de | Acá *gostar* pide *de*, y *de* con *o Rio* se pega: *gosta do Rio*.
+E | A gente gosta ___ praias do sul. | das / as / dos | «De» es *de*, y con *as* se pega en una sola palabra: *das*.
+X | {Me gosta=Eu gosto de} café. | No es «me gusta»: el que gusta es *eu*, y lleva *de*.
+X | Ela gosta {muito o=muito do} João. | *Gostar* siempre arrastra su *de*: *do João*.
+Q | Decí que te gusta. | (la música) | Eu gosto de música. ~ Gosto de música. ~ Eu gosto da música. ~ Gosto da música. | *Gosto de*: «yo gusto de música».
+T | ¿Te gusta el café? (en general) | Você gosta de café? ~ Gosta de café? | *Você gosta de*: nada de «te».
+T | No me gusta el pescado. (el pescado: peixe) | Eu não gosto de peixe. ~ Não gosto de peixe. | *Não gosto de*, sin «me».
+T | A ellos les gusta bailar. (bailar: dançar) | Eles gostam de dançar. | Ellos son los que gustan: *gostam de* + infinitivo.
+D | Eu gosto muito do Rio. | *Do Rio* suena «du ríu», con la *r* soplada.

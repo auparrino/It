@@ -16,7 +16,6 @@
     "frase:socorro:2": [[5, "pode"]],
     "frase:socorro:3": [[6, "diz"]],
     "frase:socorro:4": [[5, "significa"]],
-    "frase:socorro:5": [[5, "escreve"]],
     "frase:socorro:6": [[6, "sei"]],
     "frase:socorro:7": [[5, "lembro"]],
     "frase:socorro:8": [[8, "aprendendo"]],

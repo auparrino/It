@@ -1,0 +1,46 @@
+# 0
+E | Eu ___ trabalhado muito. | tenho / tem / sou | Se arma con *ter*: *tenho trabalhado*.
+E | A gente ___ saído pouco. | tem / temos / têm | *A gente* va como «él»: *tem*.
+E | Eles ___ comido fora. | têm / tem / tenho | Son varios: *têm*, con sombrerito.
+H | Eu tenho ___ pouco. (dormir) | dormido | *-ir* → *-ido*: *dormido*.
+X | Eu {he trabajado=tenho trabalhado} muito nesses meses. | No se arma con «haber»: *ter* + *-ado*.
+# 1
+H | O que você tem ___? (fazer) | feito | *Fazer* → *feito*, «hecho».
+H | Não tenho ___ a Bia. (ver) | visto | *Ver* → *visto*.
+H | Ela tem ___ muito. (escrever) | escrito | *Escrever* → *escrito*.
+Q | Escribí el participio. | abrir → ___ | aberto | *Abrir* → *aberto*, con *e*.
+Q | Escribí el participio. | dizer → ___ | dito | *Dizer* → *dito*, «dicho».
+Q | Escribí el participio. | vir → ___ | vindo | *Vir* → *vindo*: igual que la forma en *-ndo*.
+X | Ele tem {abrido=aberto} a loja mais cedo. | *Abrir* → *aberto*.
+# 2
+P | *Tenho dormido mal*. ¿Qué te dice? | Tenho dormido mal. | que viene durmiendo mal / que anoche durmió mal / que siempre durmió mal | Se viene repitiendo hasta hoy. Anoche sería *dormi mal*.
+P | *Tem chovido muito*. ¿Cuándo llueve? | Tem chovido muito. | en estos días, seguido / ayer, todo el día / ahora, en este momento | «Viene lloviendo mucho».
+T | Vengo comiendo mal. | Tenho comido mal. ~ Eu tenho comido mal. ~ Venho comendo mal. ~ Eu venho comendo mal. ~ Ando comendo mal. | *Tenho comido*: algo que se repite hasta hoy.
+T | Últimamente vengo trabajando mucho. | Ultimamente tenho trabalhado muito. ~ Ultimamente eu tenho trabalhado muito. ~ Tenho trabalhado muito ultimamente. ~ Ultimamente venho trabalhando muito. | *Ultimamente* y *tenho trabalhado* van juntos.
+Q | Decí que se viene repitiendo. | Ultimamente a gente (ir) à praia. → Ultimamente a gente ___ à praia. | tem ido ~ vem indo | *Tem ido*: varias veces, hasta hoy.
+# 3
+E | Hoje eu ___ às seis. | acordei / tenho acordado / tinha acordado | Pasó una vez, hoy: *acordei*.
+E | Ultimamente eu ___ às seis. | tenho acordado / acordei / acordarei | Se repite hasta hoy: *tenho acordado*.
+E | Você já ___ feijoada? | comeu / tem comido / tenha comido | «¿Alguna vez comiste?»: con *já*, una sola palabra.
+X | Ontem eu {tenho ido=fui} ao cinema. | *Ontem* ya terminó: *fui*.
+# 4
+T | Hoy no almorcé. | Hoje eu não almocei. ~ Hoje não almocei. ~ Eu não almocei hoje. ~ Não almocei hoje. | *Almocei*: también si para vos es «no he almorzado».
+X | Eu nunca {tenho comido=comi} acarajé. | Con *nunca*, una sola palabra: *comi*.
+# 5
+E | Quando cheguei, o filme já ___ começado. | tinha / tem / tenho | Ya había pasado antes: *tinha começado*.
+E | Eu nunca ___ visto o mar até aquele dia. | tinha / tenho / teve | «Nunca había visto»: *tinha visto*.
+H | Eles já tinham ___. (jantar) | jantado | *Jantar* → *jantado*: «ya habían cenado».
+Q | Uní las dos: lo primero, con «tinha». | Primeiro ela saiu. Depois eu liguei. → Quando eu liguei, ela já ___. | tinha saído ~ havia saído | Salió antes: *tinha saído*.
+Q | Uní las dos: lo primero, con «tinha». | Primeiro o ônibus passou. Depois nós chegamos. → Quando nós chegamos, o ônibus já ___. | tinha passado ~ havia passado | Pasó antes de que llegaran: *tinha passado*.
+T | Cuando llegué, ella ya se había ido. (irse: ir embora) | Quando cheguei, ela já tinha ido embora. ~ Quando eu cheguei, ela já tinha ido embora. ~ Quando cheguei, ela já havia ido embora. | *Tinha ido embora*: antes de que yo llegara.
+# 6
+E | A gente acabou ___ chegar. | de / a / por | «Recién llegamos»: *acabou de chegar*.
+T | Recién almorcé. | Acabei de almoçar. ~ Eu acabei de almoçar. ~ Acabo de almoçar. ~ Eu acabo de almoçar. | «Recién» se arma con *acabar de*. En Brasil, casi siempre en pasado: *acabei de*.
+Q | Decilo con «acabar de». | O João chegou agora mesmo. | O João acabou de chegar. ~ O João acaba de chegar. | *Acabou de* + infinitivo.
+E | Moro aqui ___ dois anos. | há / em / desde | «Hace dos años»: *há dois anos*, o *faz dois anos*.
+# 7
+E | Estou ___ as minhas chaves. Não sei onde estão. | procurando / buscando / levando | No sabés dónde están: *procurar*. *Buscar* es ir a traer.
+E | Vou ___ a Bia na rodoviária às oito. | buscar / procurar / achar | Sabés dónde está: *buscar*, pasar a buscar.
+P | *Você viu os meus óculos? Estou procurando.* ¿Qué pasa? | Estou procurando os meus óculos. | no los encuentra / los fue a retirar / los lleva puestos | *Procurar* es buscar lo que no aparece.
+T | La paso a buscar a las siete. (a ella) | Vou buscar ela às sete. ~ Eu vou buscá-la às sete. ~ Vou buscá-la às sete. ~ Eu vou buscar ela às sete. ~ Busco ela às sete. ~ Eu a busco às sete. | *Buscar*, porque sabés dónde está.
+D | Quando a gente chegou, o jogo já tinha começado. | *Tinha começado*: antes de llegar.

@@ -1,0 +1,46 @@
+# 0
+Q | Escreva o nome da ação. | reduzir → a ___ | redução | *-ção* es nuestro «-ción», y va en femenino.
+Q | Escreva o nome da ação. | crescer → o ___ | crescimento | *-mento* es «-miento», sin la «i» del castellano.
+Q | Escreva o nome da ação. | aumentar → o ___ | aumento | Igual que en castellano: *o aumento*.
+Q | Escreva o nome da ação. | investir → o ___ | investimento | «Inversión» acá va con *-mento*: *investimento*.
+Q | Escreva o nome da ação. | decidir → a ___ | decisão | «-sión» es *-são*: *decisão*.
+X | {La=A} decisão saiu ontem. | El artículo femenino es *a*.
+# 1
+Q | Escreva o nome da ação. | vender → a ___ | venda | Es de los cortos: *a venda*.
+Q | Escreva o nome da ação. | perder → a ___ | perda | «Pérdida» es *perda*, más corta.
+Q | Escreva o nome da ação. | escolher → a ___ | escolha | «Elección», de elegir algo, es *escolha*.
+E | A ___ ouviu duas mil pessoas. | pesquisa / perda / venda | «Encuesta» o «investigación»: *pesquisa*.
+E | A ___ dos preços foi de 5%. (bajaron) | queda / escolha / análise | *A queda* es la caída, la baja.
+X | {O análise=A análise} levou um mês. | En portugués es femenina: *a análise*.
+# 2
+Q | Transforme em nome, como num relatório. | Os preços caíram. → A ___ dos preços | queda | *Cair* da *a queda*.
+Q | Transforme em nome, como num relatório. | O museu fechou. → O ___ do museu | fechamento | «Cierre» es *fechamento*.
+Q | Transforme em nome, como num relatório. | Venderam o prédio. → A ___ do prédio | venda | *Vender* da *a venda*.
+Q | Transforme em nome, como num relatório. | A população cresceu. → O ___ da população | crescimento | *Crescer* da *o crescimento*.
+T | El aumento de los precios preocupa a todos. (sin «a») | O aumento dos preços preocupa todos. ~ O aumento dos preços preocupa todo mundo. ~ O aumento dos preços preocupa a todos. | *O aumento dos preços*: la frase entera, vuelta una cosa.
+# 3
+E | ___ três reuniões no mês passado. (relatório) | Houve / Houveram / Há | «Hubo», aunque sean tres, en singular.
+E | No ano que vem ___ mudanças. (relatório) | haverá / haverão / houve | «Habrá», también en singular.
+Q | Passe para um texto formal, com «haver». | Tem muitas reclamações. | Há muitas reclamações. | *Tem* pasa a *há*.
+Q | Passe para um texto formal, com «haver». | Tinha pouca gente. | Havia pouca gente. ~ Havia poucas pessoas. | *Tinha* pasa a *havia*.
+X | Ontem {houveram=houve} dois acidentes. | *Haver* de «hubo» no va nunca en plural.
+X | {Podem=Pode} haver atrasos no metrô. | Con *haver* de «hay», *poder* también queda en singular.
+T | Hubo tres accidentes. (texto formal) | Houve três acidentes. | *Houve*, en singular: igual que «hubo».
+# 4
+E | A reunião foi ___ no Centro. (relatório) | realizada / fornecida / constatada | *Realizar uma reunião*: más preciso que *fazer*.
+E | O pagamento deve ser ___ até o dia 10. | efetuado / constatado / fornecido | *Efetuar um pagamento*: es la pareja que se usa.
+P | «Constatou-se que a água estava suja.» Que quer dizer? | Constatou-se que a água estava suja. | se comprobó / se contestó / se negó | *Constatar* es comprobar un hecho.
+# 5
+Q | Troque a palavra repetida por «os». | Analisaram os dados e publicaram os dados. → Analisaram os dados e ___ publicaram. | os | *Os* reemplaza a *os dados* y va delante del verbo.
+P | «Ipanema e Leblon são vizinhos; este é mais caro.» Qual é mais caro? | Ipanema e Leblon são vizinhos; este é mais caro. | Leblon / Ipanema / os dois | *Este* es el último que se nombró.
+# 6
+E | ___ um aumento das chuvas. (relatório) | Observa-se / Observam-se / Observo | El informe no dice *eu*: *observa-se*.
+Q | Reformule sem dizer quem fez, com «se». | Nós realizamos três reuniões. → ___ três reuniões. | Realizaram-se | *Três reuniões* es plural: *realizaram-se*.
+Q | Reformule sem dizer quem fez, com «se». | Eu verifiquei que o prazo era curto. → ___ que o prazo era curto. | Verificou-se | «Se verificó que»: *verificou-se que*.
+# 8
+E | Eu e a Bia ___ ao cinema. | fomos / foram / foi | *Eu e a Bia* es «nosotros»: *fomos*.
+E | ___ as encomendas! | Chegaram / Chegou / Chegamos | *As encomendas* es plural, aunque venga detrás.
+X | {Faltou=Faltaram} dois alunos na prova. | *Dois alunos* manda, aunque venga después.
+X | 40% dos moradores {usa=usam} ônibus. | *Moradores* es plural: *usam*.
+T | Llegaron las cartas. | Chegaram as cartas. ~ As cartas chegaram. | El verbo va en plural esté adelante o atrás.
+D | Houve muitas reclamações este mês. | *Houve* en singular, aunque sean muchas.

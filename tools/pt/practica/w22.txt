@@ -1,0 +1,35 @@
+# 0
+H | A loja está ___. (abrir) | aberta | *A loja* es femenina, y *abrir* hace *aberto, aberta*.
+H | As cartas foram ___ à mão. (escrever) | escritas | Con *ser* cambia con la cosa: *as cartas, escritas*.
+X | A mesa já está {ponida=posta}. | *Pôr* → *posto, posta*.
+T | La torta fue hecha por mi abuela. | O bolo foi feito pela minha avó. ~ O bolo foi feito por minha avó. | Torta es masculino, *o bolo*, y «por mi», *pela minha*.
+# 1
+E | A conta está ___. (pagar) | paga / pagada / pago | La forma corta: *pago, paga*. Y *a conta* es femenina.
+H | O pacote foi ___ ontem. (entregar) | entregue | Con *ser*, la corta: *entregue*, que no cambia de género.
+H | O prefeito foi ___ em outubro. (eleger) | eleito | *Eleger*: la corta es *eleito*.
+# 2
+E | O correio tinha ___ a carta. | entregado / entregue / entrega | Con *ter*, la larga: *tinha entregado*.
+E | A luz ficou ___ a noite toda. (acender) | acesa / acendida / aceso | Para decir cómo está, la corta: *acesa*.
+E | Eu já tinha ___ o convite. | aceitado / aceito / aceita | Con *ter*, la larga: *aceitado*.
+# 3
+Q | Pasalo a la voz pasiva. | O arquiteto desenhou a casa. | A casa foi desenhada pelo arquiteto. | *Foi desenhada*, y quién, con *pelo*.
+Q | Pasalo a la voz pasiva. | A professora corrigiu as provas. | As provas foram corrigidas pela professora. | *As provas* manda: *foram corrigidas*.
+X | O livro foi escrito {por la=pela} minha tia. | «Por la» es *pela*.
+T | El puente fue construido en 1920. (construir: construído) | A ponte foi construída em 1920. | *A ponte* es femenina: *construída*.
+# 4
+E | O museu ___ fechado hoje. (así está) | está / foi / é | Cómo está hoy: *está fechado*.
+E | O museu ___ fechado em 2020 pela prefeitura. | foi / está / esteve | Lo que pasó, y quién lo hizo: *foi fechado pela*.
+# 5
+Q | Escribí el sustantivo. | feliz → a ___ | felicidade | «-dad» es *-dade*: *felicidade*.
+Q | Escribí el sustantivo. | pagar → o ___ | pagamento | «-miento» es *-mento*, sin la «i».
+# 6
+E | Ele ___ vegetariano. | virou / mudou / passou | Pasó a ser otra cosa: *virar*.
+E | Ela ___ nervosa com a prova. | ficou / virou / mudou | Cambió cómo está: *ficar*.
+T | Se puso colorado. | Ele ficou vermelho. ~ Ficou vermelho. | *Ficar* + cómo queda, sin *se*.
+# 7
+E | A cidade ___ muito nos últimos anos. | mudou / trocou / virou | Quedó distinta: *mudar*.
+E | Quero ___ esta camisa por outra maior. | trocar / mudar / virar | Una por otra: *trocar*.
+T | Nos mudamos en mayo. (con «casa»; ya pasó) | Mudamos de casa em maio. ~ Nós mudamos de casa em maio. ~ A gente mudou de casa em maio. ~ Nos mudamos de casa em maio. | *Mudar de*: de casa, de idea, de tema.
+D | A casa foi construída em 1950. | *Construída* tiene la fuerza en la *í*.
+# 3
+E | As provas foram corrigidas ___ professor. | pelo / por / do | Quién lo hizo: *por + o* = *pelo*.

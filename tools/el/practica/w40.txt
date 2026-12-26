@@ -1,0 +1,75 @@
+# 0
+E | Θα μαγειρέψω. ___, βάλε τα πιάτα στο τραπέζι. (mientras tanto) | Εν τω μεταξύ / Εκ των υστέρων / Εν μέρει | «Mientras tanto»: *εν τω μεταξύ*.
+E | Έχεις δίκιο ___, αλλά όχι σε όλα. (en parte) | εν μέρει / εξαρχής / εν τω μεταξύ | «En parte»: *εν μέρει*.
+P | ¿Cómo se dice todos los días? | εν πάση περιπτώσει | σε κάθε περίπτωση / από την αρχή / στο μεταξύ | «En todo caso»: la forma culta y la común.
+P | ¿Cuándo lo supo? | Το κατάλαβε εκ των υστέρων. | después de que pasó / antes de que pasara / mientras pasaba | *Εκ των υστέρων*: a posteriori.
+H | Το ήξερα ___. (desde el principio, una palabra) | εξαρχής | «Desde el principio»: *εξαρχής*, o *από την αρχή*.
+Q | Decilo con la forma de todos los días. | Εν τω μεταξύ, άρχισε να βρέχει. → ___, άρχισε να βρέχει. | Στο μεταξύ | *Εν τω* pasa a *στο*: *στο μεταξύ*.
+# 1
+Q | Escribilo en la forma de todos los días. | οι κάτοικοι της πόλεως → οι κάτοικοι της ___ | πόλης | *-εως* es la forma culta de *-ης*.
+Q | Escribilo en la forma de todos los días. | η απόφαση της κυβερνήσεως → η απόφαση της ___ | κυβέρνησης | *-εως* es la forma culta de *-ης*.
+P | ¿Qué quiere decir? | το κέντρο της πόλεως | el centro de la ciudad / el centro de las ciudades / la ciudad del centro | Es *της πόλης*, en la forma antigua.
+E | Στο έγγραφο: «οι κάτοικοι ___ πόλεως». (de la ciudad) | της / την / η | *Της πόλεως* es *της πόλης*, en la forma culta.
+# 2
+E | Ψήφισα υπέρ ___ πρότασης. (a favor de la propuesta) | της / την / τη | *Υπέρ* lleva la forma de «de la»: *της*.
+E | Είμαι ___ του πολέμου. (en contra; la guerra) | εναντίον / υπέρ / προς | «En contra de»: *εναντίον*.
+H | Μίλησε υπέρ ___ νόμου. (la ley) | του | *Ο νόμος*, con *υπέρ*: *του νόμου*.
+H | Είναι όλοι εναντίον ___. (de mí) | μου | «En contra de mí»: *εναντίον μου*.
+P | ¿Contra o según? | κατά τον Αριστοτέλη | según Aristóteles / contra Aristóteles / después de Aristóteles | Con *τον*, *κατά* es «según». Con *του*, «contra».
+P | ¿Contra o según? | κατά του νόμου | contra la ley / según la ley / durante la ley | Con *του*, *κατά* es «contra».
+X | Είμαστε εναντίον {τον νόμο=του νόμου}. | *Εναντίον* lleva la forma de «del»: *του νόμου*.
+T | Estoy a favor de la propuesta. (la propuesta: η πρόταση) | Είμαι υπέρ της πρότασης. ~ Εγώ είμαι υπέρ της πρότασης. ~ Είμαι υπέρ της προτάσεως. | *Υπέρ της* + *πρότασης*.
+T | En mi opinión, es un error. (con «κατά» y «γνώμη») | Κατά τη γνώμη μου, είναι λάθος. ~ Κατά την γνώμη μου, είναι λάθος. ~ Κατά τη γνώμη μου, αυτό είναι λάθος. ~ Κατά τη γνώμη μου, είναι ένα λάθος. | *Κατά τη γνώμη μου*: «según mi opinión».
+# 3
+E | Το σχολείο έκλεισε ___ της απεργίας. (debido a) | λόγω / μέσω / προς | «Debido a» se dice *λόγω*.
+E | Πήγαμε στην Κρήτη ___ Αθήνας. (vía) | μέσω / λόγω / βάσει | «Vía Atenas»: *μέσω*.
+E | Περπατούσαμε ___ τη θάλασσα. (hacia) | προς / λόγω / μέσω | «Hacia»: *προς*, y lleva *τη*.
+H | Άργησα λόγω ___ κίνησης. (del tránsito: η κίνηση) | της | *Λόγω* lleva la forma de «de la»: *της*.
+H | Βάσει ___ νόμου, απαγορεύεται. (la ley) | του | *Βάσει* lleva la forma de «del»: *του*.
+X | Αργήσαμε λόγω {τον Νίκο=του Νίκου}. | *Λόγω* lleva la forma de «del»: *του Νίκου*.
+Q | Decilo más formal, con «λόγω». | επειδή έβρεχε (la lluvia: η βροχή) → λόγω ___ | της βροχής ~ βροχής | *Λόγω* + *της βροχής*: «debido a la lluvia».
+T | El museo está cerrado debido a la huelga. (la huelga: η απεργία) | Το μουσείο είναι κλειστό λόγω της απεργίας. ~ Το μουσείο είναι κλειστό λόγω απεργίας. ~ Λόγω της απεργίας, το μουσείο είναι κλειστό. | *Λόγω της* + *απεργίας*.
+# 4
+E | Ο φίλος με ___ δουλεύω είναι από την Κρήτη. | τον οποίο / ο οποίος / του οποίου | Detrás de *με*, *τον οποίο*.
+E | Η γυναίκα για ___ μιλάμε είναι γιατρός. | την οποία / η οποία / της οποίας | Detrás de *για*, *την οποία*.
+E | Οι άνθρωποι με ___ ταξίδεψα ήταν πολύ καλοί. | τους οποίους / οι οποίοι / των οποίων | Detrás de *με*, y son varios: *τους οποίους*.
+H | Το σπίτι στο ___ μένω είναι παλιό. (el cual) | οποίο | *Το σπίτι* es neutra: *στο οποίο*.
+H | Ο συγγραφέας, ___ οποίου το βιβλίο διάβασα, είναι Έλληνας. (cuyo) | του | «Cuyo» es *του οποίου*: «del cual».
+Q | Decilo más formal. | ο φίλος που μένω μαζί του → ο φίλος με ___ μένω | τον οποίο | *Που… μαζί του* pasa a *με τον οποίο*.
+Q | Decilo como al hablar. | η εταιρεία στην οποία δουλεύω → η εταιρεία ___ δουλεύω | που ~ όπου | Al hablar alcanza con *που*.
+X | Η πόλη στην {οποίο=οποία} γεννήθηκα είναι μικρή. | *Η πόλη* es femenina: *στην οποία*.
+T | La empresa en la que trabajo es grande. (con «οποία») | Η εταιρεία στην οποία δουλεύω είναι μεγάλη. ~ Η εταιρεία στην οποία εργάζομαι είναι μεγάλη. | *Στην οποία*: copia a *η εταιρεία*.
+T | El amigo con el que viajo es médico. (con «οποίο») | Ο φίλος με τον οποίο ταξιδεύω είναι γιατρός. | *Με τον οποίο*: copia a *ο φίλος*.
+# 5
+E | Ο ___ νόμος άλλαξε το 2020. (vigente) | ισχύων / ισχύουσα / ισχύον | *Ο νόμος* es masculina: *-ων*.
+E | Είναι μια ___ ιδέα. (interesante) | ενδιαφέρουσα / ενδιαφέρον / ενδιαφέρων | *Η ιδέα* es femenina: *-ουσα*.
+H | Διάβασα ένα ___ βιβλίο. (interesante) | ενδιαφέρον | *Το βιβλίο* es neutra: *-ον*.
+H | Αυτή η ταινία είναι πολύ ___. (interesante) | ενδιαφέρουσα | *Η ταινία* es femenina: *-ουσα*.
+X | Είναι ένα {ενδιαφέρουσα=ενδιαφέρον} άρθρο. | *Το άρθρο* es neutra: *-ον*.
+T | Es una película interesante. | Είναι μια ενδιαφέρουσα ταινία. ~ Είναι μία ενδιαφέρουσα ταινία. ~ Είναι ενδιαφέρουσα ταινία. | *Η ταινία*: *ενδιαφέρουσα*.
+# 6
+E | Οι ___ ζητούν αυξήσεις. (los que trabajan) | εργαζόμενοι / εργαζόμενος / εργασίες | Son varios: *-όμενοι*.
+P | ¿Quién tiene que llamar? | Οι ενδιαφερόμενοι να τηλεφωνήσουν. | los interesados / los empleados / los vecinos | *Ενδιαφέρομαι*, interesarse: el que se interesa.
+H | Την ___ εβδομάδα έχουμε εκλογές. (que viene; elecciones) | ερχόμενη ~ επόμενη ~ άλλη | *Έρχομαι*, venir: *η ερχόμενη εβδομάδα*.
+H | Κάθε ___ παίρνει άδεια. (εργάζομαι: el que trabaja; licencia) | εργαζόμενος | Uno solo: *-όμενος*, el que trabaja.
+X | Οι {εργαζόμενος=εργαζόμενοι} κάνουν απεργία. | Son varios: *-όμενοι*.
+T | Los trabajadores piden aumentos. (aumentos: αυξήσεις) | Οι εργαζόμενοι ζητούν αυξήσεις. ~ Οι εργαζόμενοι ζητάνε αυξήσεις. ~ Οι εργάτες ζητούν αυξήσεις. | *Οι εργαζόμενοι*: los que trabajan.
+# 4
+P | ¿Qué quiere decir? | ο γείτονας, του οποίου η κόρη είναι δασκάλα | el vecino cuya hija es maestra / el vecino que es maestro / la hija del vecino que es maestro | *Του οποίου* es «cuyo».
+# 3
+P | ¿Qué quiere decir? | μέσω του υπουργείου | por medio del ministerio / debido al ministerio / en contra del ministerio | *Μέσω* es «por medio de», «vía».
+# 0
+T | En todo caso, no importa. (con «περίπτωση» y «πειράζει») | Σε κάθε περίπτωση, δεν πειράζει. ~ Εν πάση περιπτώσει, δεν πειράζει. ~ Σε κάθε περίπτωση δεν πειράζει. | La común, *σε κάθε περίπτωση*; la culta, *εν πάση περιπτώσει*.
+D | Ο φίλος με τον οποίο δουλεύω είναι γιατρός. | *Με τον οποίο*: el «con el que» de los textos.
+D | Το μουσείο έκλεισε λόγω της απεργίας. | *Λόγω της*: «debido a la».
+# 1
+Q | Escribilo en la forma de todos los días. | λόγω της καταστάσεως → λόγω της ___ (la situación) | κατάστασης | *-εως* es la forma culta de *-ης*.
+# 2
+E | ___ τη γνώμη μου, έχεις δίκιο. (según) | Κατά / Υπέρ / Λόγω | «Según mi opinión»: *κατά* con *τη*.
+# 3
+H | Έκλεισαν το λιμάνι ___ του αέρα. (debido al viento) | λόγω ~ εξαιτίας | «Debido a» lleva la forma de «del»: *λόγω του*.
+# 4
+E | Τα βιβλία ___ διάβασα ήταν όλα παλιά. (los cuales) | τα οποία / το οποίο / τις οποίες | *Τα βιβλία* es neutra y plural: *τα οποία*.
+H | Οι φίλοι στους ___ έγραψα δεν απάντησαν. (a los que) | οποίους | *Οι φίλοι*, detrás de *σε*: *στους οποίους*.
+# 6
+P | ¿Quién es *ο ενδιαφερόμενος*? | Ο ενδιαφερόμενος πρέπει να υπογράψει. | el interesado / el que atiende / el que ya firmó | Sale de *ενδιαφέρομαι*, interesarse.

@@ -1,0 +1,60 @@
+# 0
+E | Ontem eu ___ até tarde. | trabalhei / trabalhou / trabalho | Con *eu*, los en *-ar* terminan en *-ei*.
+E | A Ana ___ um carro novo. | comprou / comprei / compram | Con «ella», *-ou*: *comprou*.
+E | Eles ___ a janela. | abriram / abriu / abrimos | Con «ellos», *-iram*, con *m*.
+H | Eu ___ feijoada no sábado. (comer) | comi | *Comi*, sin tilde.
+H | Ontem a gente ___ cerveja na praia. (beber) | bebeu | *A gente* va como «él»: *bebeu*.
+H | Vocês já ___ a porta? (fechar: cerrar) | fecharam | Con *vocês*, *-aram*: *fecharam*.
+Q | Pasalo a ayer. | Eu falo com a Bia. | Eu falei com a Bia. ~ Ontem eu falei com a Bia. | *Falo* → *falei*.
+Q | Pasalo a ayer. | Ela acorda cedo. | Ela acordou cedo. ~ Ontem ela acordou cedo. | *Acordar*: con «ella», *-ou*, *acordou*.
+Q | Pasalo a ayer. | Nós moramos em Rosario. | Nós moramos em Rosario. | Con *nós*, presente y pasado son iguales: lo dice el resto de la frase.
+X | Eles {comieron=comeram} pizza. | *Comer*: *eles comeram*, sin «ie».
+X | A gente {comemos=comeu} na Lapa. | *A gente* + verbo de «él»: *comeu*.
+T | ¿Dormiste bien? | Você dormiu bem? ~ Dormiu bem? | *Dormir*: *você dormiu*.
+D | Eles falaram com a gente ontem. | *Falaram* tiene la fuerza en *LA* y termina en *-m*.
+# 1
+H | Eu ___ em casa ontem. (ficar) | fiquei | *Ficar*: *fiquei*, con *qu*, para sonar igual.
+H | Eu já ___ a conta. (pagar) | paguei | *Pagar*: *paguei*, con *gu*.
+H | Eu ___ o curso no ano passado. (começar) | comecei | Delante de *e* la cedilla se cae: *comecei*.
+X | Eu {llegué=cheguei} tarde. | *Chegar*: *cheguei*, con *ch*.
+T | Me quedé en casa. | Eu fiquei em casa. ~ Fiquei em casa. | «Quedarse» es *ficar*, sin *me*.
+# 2
+E | Eu ___ um problema com o carro. | tive / teve / tinha que | Con *eu*, *tive*. *Teve* es «él tuvo».
+H | O que você ___ ontem? (fazer) | fez | Con *você*, *fez*. *Fiz* es «yo hice».
+H | Ontem eles ___ ao cinema. (ir) | foram | *Foram*, con *m*: «fueron».
+X | Eu {hice=fiz} um bolo. | *Fazer*: *eu fiz*.
+P | *Eu fui médico*. ¿De qué verbo es *fui*? | Eu fui médico. | de «ser» / de «ir» / de «ficar» | «Fui médico»: ser. *Ser* e *ir* tienen el mismo pasado, como en castellano.
+T | ¿Adónde fuiste ayer? | Aonde você foi ontem? ~ Onde você foi ontem? ~ Para onde você foi ontem? ~ Você foi aonde ontem? | *Você foi*, sin la «-ste».
+T | Tuve que trabajar. | Tive que trabalhar. ~ Eu tive que trabalhar. ~ Tive de trabalhar. ~ Eu tive de trabalhar. | *Tive que*: «tuve que».
+# 3
+E | Ela ___ que não vem. | disse / disso / digo | *Dizer* en pasado: *disse*, con doble *s*.
+H | Quem ___ o vinho ontem? (trazer) | trouxe | *Trazer*: *trouxe*, que suena «trose».
+H | Eu não ___ sair ontem. (poder) | pude | *Pude*, igual que acá. «Él pudo» es *pôde*.
+X | Ele não {quiso=quis} vir. | *Querer*: *ele quis*, terminado en *s*.
+T | Ella me dijo la verdad. | Ela me disse a verdade. ~ Ela disse a verdade para mim. ~ Ela disse a verdade pra mim. | *Disse*, y *me* delante del verbo.
+# 4
+E | Eu ___ de carro. (venir) | vim / veio / vi | «Yo vine» es *vim*. *Vi* es «yo vi».
+E | A Bia ___ da praia agora. (venir) | veio / vim / viu | «Ella vino» es *veio*. *Viu* es «ella vio».
+H | Você ___ o jogo ontem? (ver) | viu | «¿Viste?»: *você viu*.
+P | *Ele viu* y *ele veio*. ¿Cuál es «vino»? | viu / veio | veio / viu / vim | *Vir*: *ele veio*. *Ver*: *ele viu*.
+T | ¿Viste la película? (la película: o filme) | Você viu o filme? ~ Viu o filme? | *Você viu*, y película es masculino: *o filme*.
+T | Mis amigos vinieron de la Argentina. | Os meus amigos vieram da Argentina. ~ Meus amigos vieram da Argentina. | *Vieram*: con *vir*, «ellos vinieron».
+# 5
+T | ¿Ya almorzaste? | Você já almoçou? ~ Já almoçou? | Una sola forma para «almorzaste» y «has almorzado».
+T | Nunca comí feijoada. | Nunca comi feijoada. ~ Eu nunca comi feijoada. | *Nunca comi* también es «nunca he comido».
+E | Você já ___ ao Brasil? | foi / foste / tem ido | «¿Alguna vez fuiste?»: *você já foi*.
+# 6
+Q | Ordená el relato: decilo con «primeiro» y «depois». | Fomos à praia. Almoçamos. | Primeiro fomos à praia e depois almoçamos. ~ Primeiro fomos à praia, depois almoçamos. ~ Primeiro nós fomos à praia e depois almoçamos. | *Primeiro*, y *depois* es «después».
+P | *Aí começou a chover*. ¿Qué hace *aí*? | Aí começou a chover. | dice qué pasó después / dice en qué lugar fue / muestra sorpresa | «Y ahí empezó a llover»: *aí* hace avanzar el cuento.
+X | A viagem {fue=foi} ótima. | *Ser* en pasado: *foi*, con *o*.
+D | Eu vim de ônibus e ela veio de carro. | *Vim* y *veio*: yo vine, ella vino.
+# 0
+E | Nós ___ a noite toda. | dançamos / dançaram / dançou | Con *nós*, *-amos*, igual que en presente.
+# 1
+E | Eu ___ às nove. (llegué) | cheguei / chegou / chegaram | Con *eu*, *-ei*: *cheguei*. *Chegou* es «él llegó».
+# 3
+H | Eles não ___ vir ontem. (querer) | quiseram | *Querer*, con «ellos»: *quiseram*, con *s*.
+# 4
+H | Ontem ela me ___ um beijo. (dar) | deu | *Dar*: *ela deu*, sin la «i» de «dio».
+# 2
+T | La fiesta fue muy linda. | A festa foi muito linda. ~ A festa foi muito bonita. ~ A festa foi ótima. | *Foi*, de *ser*, y «muy» es *muito*.

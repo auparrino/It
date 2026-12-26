@@ -1,0 +1,63 @@
+# 0
+E | Εγώ ___ ένα βιβλίο. | διαβάζω / διαβάζεις / διαβάζει | Con *εγώ*, el final es *-ω*.
+E | Τι ___; (vos) | γράφεις / γράφει / γράφω | «Vos»: el final es *-εις*.
+E | Το παιδί δεν ___. | καταλαβαίνει / καταλαβαίνεις / καταλαβαίνω | «Él»: el final es *-ει*.
+H | Εσύ ___ εδώ; (μένω) | μένεις | Con *εσύ*, el final es *-εις*.
+H | Η Άννα ___ στην Αθήνα. (δουλεύω) | δουλεύει | De Anna decís «ella»: el final es *-ει*.
+Q | Escribí la forma de αυτός. | θέλω → αυτός … | θέλει ~ αυτός θέλει | «Él»: *-ω* pasa a *-ει*.
+Q | Escribí la forma de εσύ. | ξέρω → εσύ … | ξέρεις ~ εσύ ξέρεις | «Vos»: *-ω* pasa a *-εις*.
+# 1
+E | Εσείς πού ___; | δουλεύετε / δουλεύουμε / δουλεύουν | «Ustedes»: el final es *-ετε*.
+E | Η Μαρία και ο Νίκος ___ ελληνικά. | ξέρουν / ξέρει / ξέρουμε | Son dos, «ellos»: *-ουν*.
+E | Εμείς ___ στην Αργεντινή. | μένουμε / μένουν / μένετε | Con «nosotros», el final es *-ουμε*.
+H | Αυτοί ___ ένα βιβλίο. (διαβάζω) | διαβάζουν ~ διαβάζουνε | Con «ellos», el final es *-ουν*.
+H | Εσείς τι ___; (θέλω) | θέλετε | Con «ustedes», el final es *-ετε*.
+H | Εμείς ___ ισπανικά. (ξέρω) | ξέρουμε | Con «nosotros», el final es *-ουμε*.
+Q | Pasá a «nosotros». | Μένω στην Αθήνα. | Μένουμε στην Αθήνα. ~ Εμείς μένουμε στην Αθήνα. | *-ω* pasa a *-ουμε*.
+Q | Pasá a «ellos». | Η Άννα δουλεύει εδώ. → Αυτοί ___ εδώ. | δουλεύουν ~ δουλεύουνε | *-ει* pasa a *-ουν*.
+Q | Pasá a «usted». | Τι θέλεις; | Τι θέλετε; ~ Εσείς τι θέλετε; | De usted va como «ustedes»: *-ετε*.
+X | Εμείς {μένουν=μένουμε} εδώ. | *Εμείς* pide *-ουμε*.
+X | Εσείς {δουλεύεις=δουλεύετε} στην Αθήνα; | *Εσείς* pide *-ετε*.
+T | Vivimos acá. | Μένουμε εδώ. ~ Εμείς μένουμε εδώ. ~ Εδώ μένουμε. | «Nosotros»: *-ουμε*, sin pronombre.
+T | Ellos quieren agua. | Αυτοί θέλουν νερό. ~ Θέλουν νερό. ~ Αυτοί θέλουνε νερό. | Con «ellos», el final es *-ουν*.
+T | ¿Qué escribe usted? | Τι γράφετε; ~ Εσείς τι γράφετε; ~ Τι γράφετε εσείς; | De usted: *-ετε*.
+# 2
+P | ¿Quién habla? | Μαθαίνουμε ελληνικά. | nosotros / ustedes / ellos | El final *-ουμε* ya lo dice.
+P | ¿Quién lo hace? | Δουλεύουν στην Αθήνα. | ellos / nosotros / ustedes | El final *-ουν* es de «ellos».
+P | ¿Para qué va el pronombre? | Εγώ δουλεύω και αυτός διαβάζει. | para comparar a los dos / porque el verbo no dice quién / porque siempre va | El final ya dice quién. *Εγώ* y *αυτός* marcan el contraste.
+H | ___ μένω εδώ και ___ μένεις στην Κρήτη. (yo, vos) | Εγώ || εσύ | Comparás a los dos: ahí sí van los pronombres.
+# 3
+E | Ο Κώστας ___ ένα παιδί. | έχει / έχεις / έχω | «Él tiene» se dice *έχει*.
+E | Εμείς δεν ___ νερό. | έχουμε / έχουν / έχετε | «Nosotros tenemos»: *έχουμε*.
+H | Εσείς ___ κινητό; (έχω) | έχετε | «Ustedes tienen»: *έχετε*.
+H | Αυτοί ___ ένα μεγάλο σπίτι. (έχω) | έχουν ~ έχουνε | «Ellos tienen»: *έχουν*.
+T | Tengo una casa chica. | Έχω ένα μικρό σπίτι. ~ Εγώ έχω ένα μικρό σπίτι. | *Έχω*, y el adjetivo antes de la cosa.
+T | Tenemos un libro. | Έχουμε ένα βιβλίο. ~ Εμείς έχουμε ένα βιβλίο. | «Nosotros»: *έχουμε*.
+# 4
+Q | Pasá la oración a negativa. | Ξέρω αγγλικά. | Δεν ξέρω αγγλικά. ~ Εγώ δεν ξέρω αγγλικά. | *Δεν* va pegado delante del verbo.
+O | (Nikos no trabaja acá.) | Ο Νίκος δεν δουλεύει εδώ. / Ο Νίκος δουλεύει δεν εδώ. / Δεν ο Νίκος δουλεύει εδώ. | *Δεν* va justo delante del verbo.
+X | {Όχι=Δεν} θέλω νερό. | Delante del verbo va *δεν*, no *όχι*.
+T | No tengo trabajo. | Δεν έχω δουλειά. ~ Εγώ δεν έχω δουλειά. | «No tengo»: *δεν* delante de *έχω*.
+T | Eleni no quiere café. | Η Ελένη δεν θέλει καφέ. ~ Η Ελένη δε θέλει καφέ. | *Δεν* delante del verbo.
+# 5
+E | ___ μένεις; – Στον Πειραιά. | Πού / Τι / Πώς | Contestan un lugar: «¿dónde?», *πού*.
+E | ___ διαβάζεις; – Ένα βιβλίο. | Τι / Πού / Πώς | Contestan una cosa: «¿qué?», *τι*.
+Q | Escribí la pregunta que va con esta respuesta (a un amigo). | – …; – Διαβάζω ένα βιβλίο. | Τι διαβάζεις; ~ Εσύ τι διαβάζεις; ~ Τι κάνεις; | *Τι* y el verbo enseguida, en *-εις*.
+T | ¿Entendés? | Καταλαβαίνεις; ~ Εσύ καταλαβαίνεις; ~ Καταλαβαίνεις | Una sola palabra y el signo «;».
+T | ¿Dónde vive Nikos? | Πού μένει ο Νίκος; ~ Ο Νίκος πού μένει; | El verbo va enseguida de *πού*.
+# 6
+E | Δουλεύουμε ___ Κρήτη. (η Κρήτη) | στην / στο / στον | *Η Κρήτη* es femenina: *στην*.
+E | Μένει ___ Μεξικό. (το Μεξικό) | στο / στην / στον | *Το Μεξικό* es neutro: *στο*.
+H | Μένω ___ Αργεντινή. | στην | *Η Αργεντινή* es femenina: *στην*.
+H | Μένουν ___ Πειραιά. | στον | *Ο Πειραιάς* es masculina: *στον*.
+H | Δουλεύω ___ γραφείο. (en la oficina) | στο | *Το γραφείο* es neutro: *στο*.
+X | Μένω {στην=στο} Μπουένος Άιρες. | *Το Μπουένος Άιρες*: *στο*.
+T | Vive en Grecia. (ella) | Μένει στην Ελλάδα. ~ Αυτή μένει στην Ελλάδα. | *Η Ελλάδα*: *στην Ελλάδα*.
+T | Trabajan en Atenas. (ellos) | Δουλεύουν στην Αθήνα. ~ Αυτοί δουλεύουν στην Αθήνα. ~ Δουλεύουνε στην Αθήνα. | *-ουν*, y *στην Αθήνα*.
+# 7
+E | Ξέρω ___. (inglés) | αγγλικά / αγγλικό / αγγλική | El idioma va en plural y con minúscula: *αγγλικά*.
+T | ¿Sabés español? | Ξέρεις ισπανικά; ~ Εσύ ξέρεις ισπανικά; ~ Ξέρεις ισπανικά | El idioma, sin artículo.
+# 8
+E | Μαθαίνω ελληνικά, ___ δεν γράφω καλά. (pero) | αλλά / και / ή | Lo segundo contradice: «pero».
+D | Δεν καταλαβαίνω καλά. | *Δεν* delante, y la «e» de *-βαί-* se escribe *αι*.
+D | Πού δουλεύετε; | *-ετε*: a ustedes, o de usted.

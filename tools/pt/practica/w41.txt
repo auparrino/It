@@ -1,0 +1,47 @@
+# 0
+Q | Escreva a forma dos romances para «ele tinha saído». | sair → ele ___ | saíra | *Saíram* cambia *-ram* por *-ra*: *saíra*.
+Q | Escreva a forma dos romances para «ele tinha feito». | fazer → ele ___ | fizera | *Fizeram* → *fizera*.
+Q | Escreva a forma dos romances para «ela tinha visto». | ver → ela ___ | vira | *Viram* → *vira*.
+Q | Escreva a forma dos romances para «eles tinham chegado». | chegar → eles ___ | chegaram | Con *eles* queda igual que el pasado simple: *chegaram*.
+Q | Escreva a forma dos romances para «ela tinha dito». | dizer → ela ___ | dissera | *Disseram* → *dissera*.
+Q | Passe para a forma que se fala. | Quando cheguei, ele já saíra. | Quando cheguei, ele já tinha saído. ~ Quando eu cheguei, ele já tinha saído. | *Saíra* es *tinha saído*.
+Q | Passe para a forma que se fala. | Ela nunca vira o mar. | Ela nunca tinha visto o mar. | *Vira* es *tinha visto*.
+Q | Passe para a forma que se fala. | Nós já fizéramos tudo. | Nós já tínhamos feito tudo. ~ A gente já tinha feito tudo. ~ Já tínhamos feito tudo. | *Fizéramos* es *tínhamos feito*.
+P | Que quer dizer? | Ele comera antes de sair. | había comido / comiera / comerá | *Comera* parece «comiera» y es «había comido».
+P | Que quer dizer? | Ela nunca vira o mar. | nunca había visto / nunca viera / nunca se da vuelta | *Vira* acá sale de *ver*: «había visto».
+P | «Foram» é de «ir». E «fora», num romance? | Ele fora ao porto cedo. | había ido / fuera / afuera | *Fora* es «había ido» o «había sido».
+# 1
+E | Se eu ___ tempo, iria. | tivesse / tivera / tiver | «Si tuviera» es *tivesse*. *Tivera* es «había tenido».
+E | Eu queria que você ___. | viesse / viera / vier | «Que vinieras» es *viesse*. *Viera* es «había venido».
+X | Se eu {falara=falasse} francês, moraria em Paris. | «Si hablara» es *falasse*. *Falara* es «había hablado».
+X | Eu queria que ele {dissera=dissesse} a verdade. | «Que dijera» es *dissesse*.
+P | «Ele dissera a verdade.» Mentiu? | Ele dissera a verdade. | no: había dicho la verdad / sí: ojalá la dijera / no se sabe: quizás la diga | *Dissera* es «había dicho».
+T | Si supiera la respuesta, te la diría. (sin «la») | Se eu soubesse a resposta, te diria. ~ Se eu soubesse a resposta, eu te diria. ~ Se soubesse a resposta, te diria. ~ Se eu soubesse a resposta, eu te dizia. ~ Se eu soubesse a resposta, diria a você. ~ Eu te diria se soubesse a resposta. ~ Se soubesse a resposta, eu te diria. | «Supiera» es *soubesse*, no *soubera*.
+# 2
+P | Qual é a da conversa? | (ya me había ido) | Eu já tinha ido embora. / Eu já havia ido embora. / Eu já fora embora. | *Tinha* se habla, *havia* se escribe, y *fora* es de novela.
+Q | Passe para um texto cuidado, com «haver». | O governo tinha prometido obras. | O governo havia prometido obras. | *Tinha* pasa a *havia*.
+Q | Passe para a fala. | A moça partira sem dizer nada. | A moça tinha partido sem dizer nada. | *Partira* es *tinha partido*.
+E | Quando o ônibus passou, eu já ___ ido embora. | tinha / tenho / terei | Pasó antes: *tinha ido*.
+T | Cuando llamaste, yo ya había comido. | Quando você ligou, eu já tinha comido. ~ Quando você ligou, eu já havia comido. | *Tinha comido* al hablar; *havia comido* en un texto.
+T | Nunca había estado acá. | Nunca tinha estado aqui. ~ Eu nunca tinha estado aqui. ~ Nunca havia estado aqui. ~ Eu nunca havia estado aqui. ~ Nunca tinha vindo aqui. ~ Eu nunca tinha vindo aqui. | *Tinha estado*: «había estado».
+# 3
+P | Num jornal: «o incêndio começara de madrugada». Quando começou? | O jornal informou que o incêndio começara de madrugada. | antes de la noticia / mientras lo contaban / todavía no empezó | *Começara* es «había empezado».
+P | Num conto: «Quando ele voltou, o pai já morrera.» O que aconteceu primeiro? | Quando ele voltou, o pai já morrera. | la muerte del padre / la vuelta / las dos cosas juntas | *Morrera* es «había muerto»: pasó antes.
+Q | Encontre o verbo que quer dizer «había llegado». | A carta chegara na véspera, mas ninguém a abriu. | chegara | *Chegara* termina en *-ra*: «había llegado».
+Q | Encontre o verbo que quer dizer «había perdido». | João procurou a chave que perdera na praia. | perdera | *Perdera* es *tinha perdido*.
+# 4
+E | ___ morar na praia! | Quem me dera / Tomara que / Pudera | «¡Quién pudiera vivir en la playa!»: *quem me dera* + infinitivo.
+E | — Ele está cansado. — ___! Trabalhou o dia todo. | Pudera / Tomara / Quem me dera | «¡Con razón!»: *pudera!*
+E | ___ que não chova no sábado. | Tomara / Pudera / Quem me dera | «Ojalá»: *tomara que*.
+Q | Complete a frase feita: «¡quién tuviera tiempo!». | Quem me ___ ter tempo! | dera | Frase hecha: *quem me dera*.
+T | Ojalá que no llueva. | Tomara que não chova. ~ Tomara que não chova! | *Tomara que* + *chova*.
+# 5
+E | ___ uma noite quente. Joana abriu a janela. (o fundo) | Era / Foi / Fora | El fondo de la historia: *era*.
+E | De repente, alguém ___ na porta. | bateu / batia / batera | Lo que pasa y corta el fondo: *bateu*.
+E | Joana lembrou que ___ a porta aberta. (había dejado; num romance) | deixara / deixava / deixaria | Lo había hecho antes: *deixara*, de novela.
+Q | Complete como num romance. | Pedro abriu a carta que a mãe ___ anos antes. (escrever) | escrevera | «Había escrito»: *escreveram* → *escrevera*.
+Q | Complete o conto: fundo, ação, antes. | ___ tarde quando ela ___ e viu que o trem já ___. (ser, chegar, partir) | Era || chegou || tinha partido ~ Era || chegou || partira ~ Era || chegou || havia partido | El fondo, lo que pasa y lo que ya había pasado.
+D | Quando cheguei, ele já saíra. | *Saíra*, con fuerza en la *í*: «había salido».
+D | Quem me dera ter mais tempo! | *Quem me dera*, todo junto, como un suspiro.
+# 0
+Q | Passe para a forma que se fala. | Ele já fizera a mala. | Ele já tinha feito a mala. | *Fizera* es *tinha feito*.

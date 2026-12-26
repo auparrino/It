@@ -1,0 +1,72 @@
+# 0
+P | ¿Cómo se lee? | κάτι (algo) | «káti» / «katí» / «kóti» | Todas las letras suenan como las nuestras, y la rayita marca la fuerza.
+P | ¿Cómo se lee? | μετά (después) | «metá» / «méta» / «netá» | La fuerza va donde está la rayita: al final.
+Q | Copiá con el teclado griego. | κάτι | κάτι | Cuatro letras que ya conocés, con el acento en la *ά*.
+Q | Copiá con el teclado griego. | μετά | μετά | El acento va en la última: *μετά*.
+Q | Escribí en letras griegas, con el acento. | «kakó» (malo) | κακό | *Κ*, *α* y *ο* se escriben como las nuestras.
+# 1
+P | ¿Cómo se lee? | χαρά (alegría) | «jará» / «xapá» / «kará» | La *χ* es nuestra «j», y la *ρ*, una «r».
+P | ¿Cómo se lee? | βιβλίο (libro) | «vivlío» / «biblío» / «vivlió» | La *β* es «v», con los dientes sobre el labio.
+P | ¿Cómo se lee? | ένα (uno) | «éna» / «éva» / «ená» | La *ν* parece una «v» y es una «n».
+P | ¿Cómo se lee? | χέρι (mano) | «jéri» / «xépi» / «kéri» | *χ* es «j» y *ρ* es «r»: ninguna suena como parece.
+P | ¿Qué letra parece una «p» y suena «r»? | (en griego) | ρ / π / φ | *Ρ, ρ* es la «r». La «p» se escribe *π*.
+P | ¿Qué letra suena «n»? | (en griego) | ν / η / υ | La *ν* es «n», aunque parezca una «v». La *η* es una «i».
+P | ¿Cuáles suenan igual? | ο · ω · υ | ο y ω / ο y υ / ω y υ | *Ο* y *ω* suenan las dos «o». La *υ* suena «i».
+P | ¿Cuáles suenan igual? | η · ι · ν | η y ι / η y ν / ι y ν | *Η* e *ι* suenan las dos «i». La *ν* es «n».
+Q | Copiá con el teclado griego. | χαρά | χαρά | La *χ* está en la tecla de la «x» y suena «j».
+Q | Copiá con el teclado griego. | ώρα | ώρα | Es la *ω*, la otra «o», con su acento.
+H | νε___ό (agua: «neró») | ρ | La «r» griega parece una «p».
+H | μητέ___α (madre: «mitéra») | ρ | Suena «r», así que va *ρ*, no *π*.
+H | ___αρά (alegría: «jará») | χ | La «j» de «jamón» es la *χ*.
+# 2
+P | ¿Cómo se lee? | γάλα (leche) | «gála» / «yála» / «jála» | Delante de *α*, la *γ* es una «g» suave.
+P | ¿Cómo se lee? | δέκα (diez) | «déka» / «léka» / «téka» | La *δ* es la «d» suave de «nada».
+P | ¿Cómo se lee? | ψάρι (pescado) | «psári» / «fári» / «psáki» | La *ψ* es una sola letra que suena «ps».
+P | ¿Cómo se lee? | λεμόνι (limón) | «lemóni» / «demóni» / «lemoní» | La *λ* es la «l».
+P | ¿Cómo se lee? | ξένος (extranjero) | «ksénos» / «zénos» / «xevós» | La *ξ* suena «ks», como en «taxi».
+P | ¿Cómo se lee? | θέμα (tema) | «théma» / «féma» / «déma» | La *θ* es la «z» de Madrid: la lengua entre los dientes.
+P | ¿Qué palabra es? | θέατρο | teatro / tratado / tratamiento | *Θ* es «th» y *τρ*, «tr»: «théatro».
+P | ¿Qué palabra es? | φιλοσοφία | filosofía / filología / fisiología | *Φ* es «f» y *λ*, «l»: «filosofía».
+P | ¿Qué palabra es? | κιθάρα | guitarra / quitar / cítrico | «Kithára»: de ahí viene nuestra «guitarra».
+P | ¿Qué palabra es? | σοκολάτα | chocolate / colador / escalada | «Sokoláta»: se reconoce apenas la leés en voz alta.
+P | ¿Qué palabra es? | δημοκρατία | democracia / demografía / burocracia | «Dimokratía»: es una palabra griega que usamos nosotros.
+P | ¿Cuál es la minúscula de esta letra? | Δ | δ / λ / α | *Δ δ*: el triángulo y una «d» con la cola para arriba.
+P | ¿Cuál es la minúscula de esta letra? | Φ | φ / ψ / θ | *Φ φ*: el círculo atravesado por un palo es la «f».
+P | ¿Cuál es la mayúscula de esta letra? | ξ | Ξ / Σ / Ζ | *Ξ ξ*: tres rayas acostadas son «ks».
+Q | Copiá con el teclado griego. | δέκα | δέκα | La *δ* está en la tecla de la «d».
+Q | Copiá con el teclado griego. | γάλα | γάλα | La *γ* está en la tecla de la «g».
+H | ___έκα (diez: «déka») | δ | La «d» suave es la *δ*.
+H | ___άλα (leche: «gála») | γ | La «g» suave es la *γ*.
+H | κα___ά (bien: «kalá») | λ | La «l» es la *λ*.
+# 3
+P | ¿Dónde va la fuerza? | καλησπέρα | en «spé»: «kalispéra» / en «ka»: «kálispera» / en «ra»: «kalisperá» | La rayita está sobre la *έ*.
+P | ¿Dónde va la fuerza? | παρακαλώ | en la última: «parakaló» / en la primera: «párakalo» / en la segunda: «parákalo» | La rayita está sobre la *ώ*, al final.
+P | ¿Qué significa? | πότε (con el acento en la primera) | cuándo / nunca / siempre | *Πότε* es «cuándo»; *ποτέ*, «nunca». Solo cambia el acento.
+X | {καλησπερα=Καλησπέρα}, Μαρία! | Toda palabra larga lleva su acento, y la frase empieza con mayúscula.
+# 4
+P | ¿Cómo se lee? | μουσική (música) | «musikí» / «mousikí» / «mosikí» | *Ου* son dos letras y un solo sonido: «u».
+P | ¿Cómo se lee? | παιδί (chico) | «pedí» / «paidí» / «padí» | *Αι* suena «e».
+P | ¿Cómo se lee? | γεια (hola) | «ya» / «geia» / «guia» | *Γ* delante de «i» suena «y», y *ει* es una «i».
+P | ¿Cómo se lee? | οικονομία (economía) | «ikonomía» / «oikonomía» / «ekonomía» | *Οι* suena «i», no «oi».
+H | κ___ (y: «ke») | αι | El sonido «e» de *και* se escribe con dos letras: *αι*.
+H | μ___σική (música: «musikí») | ου | El griego escribe la «u» con dos letras: *ου*.
+# 5
+H | ___αλάτα (ensalada) | σ | Al principio de la palabra va *σ*.
+H | σεισμό___ (terremoto) | ς | Al final de la palabra va *ς*.
+# 6
+P | ¿Qué decís? | Entrás a un negocio a la mañana y hay varias personas. | Καλημέρα σας! / Καλημέρα σου! / Καληνύχτα σας! | A varios se les dice *σας*. Y a la mañana, *καλημέρα*.
+P | ¿Qué decís? | Te despedís de un amigo. | Γεια σου! / Γεια σας! / Συγγνώμη! | *Γεια* sirve también de chau. A uno solo, *σου*.
+T | ¡Buen día! | Καλημέρα! ~ Καλημέρα ~ Καλημέρα σας! ~ Καλημέρα σου! | *Καλημέρα*, todo junto: hasta el mediodía.
+T | ¡Hola! (a varias personas) | Γεια σας! ~ Γεια σας | A varios, *σας*.
+T | Buenas noches. (te vas a dormir) | Καληνύχτα! ~ Καληνύχτα ~ Καληνύχτα σας! ~ Καληνύχτα σου! | *Καληνύχτα* es para despedirse.
+# 7
+P | ¿Qué decís? | Pisás a alguien sin querer. | Συγγνώμη! / Παρακαλώ! / Ευχαριστώ! | *Συγγνώμη* es «perdón».
+T | Gracias. – De nada. | Ευχαριστώ. – Παρακαλώ. ~ Ευχαριστώ! – Παρακαλώ! ~ Ευχαριστώ. Παρακαλώ. ~ Ευχαριστώ. - Παρακαλώ. ~ Ευχαριστώ - Παρακαλώ ~ Ευχαριστώ, παρακαλώ. ~ Ευχαριστώ παρακαλώ | «De nada» es *παρακαλώ*.
+T | Muchas gracias. | Ευχαριστώ πολύ. ~ Ευχαριστώ πολύ! ~ Ευχαριστώ πάρα πολύ! | *Πολύ* va detrás: «gracias mucho».
+# 8
+P | ¿Qué contestás? | Τι κάνεις; (andás más o menos) | Έτσι κι έτσι. / Πολύ καλά! / Παρακαλώ. | *Έτσι κι έτσι*: «así y así», más o menos.
+T | ¿Cómo andás? (a un amigo) | Τι κάνεις; ~ Τι κάνεις ~ Εσύ τι κάνεις; ~ Πώς είσαι; | *Τι κάνεις;* Y la pregunta termina con «;».
+T | Bien, gracias. ¿Y vos? | Καλά, ευχαριστώ. Εσύ; ~ Καλά, ευχαριστώ. Εσύ ~ Καλά, ευχαριστώ, εσύ; ~ Καλά, ευχαριστώ. Κι εσύ; ~ Καλά, ευχαριστώ, κι εσύ; ~ Καλά, ευχαριστώ. Και εσύ; ~ Καλά, ευχαριστώ, και εσύ; ~ Καλά ευχαριστώ, κι εσύ; ~ Καλά ευχαριστώ, εσύ; | *Εσύ;* solo ya pregunta «¿y vos?».
+D | Τι κάνεις; | «Ti kánis»: *ει* suena «i».
+D | Καλησπέρα! | La «i» de *καλησπέρα* se escribe con *η*.
+D | Παρακαλώ! | Termina en *ώ*, con la otra «o».

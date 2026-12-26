@@ -68,10 +68,42 @@ corrección, porque las opciones son signos («·», «;»). Corregido;
   unos 50 lugares; está todo corregido.
 - De paso: «das ist mir wurst» va con minúscula (Duden); el curso lo tenía con
   mayúscula.
+- **Portugués, ejercicios:** las 52 semanas tienen 110 o más. Son 1.897 nuevos,
+  en `tools/pt/practica/`. Lo propio del portugués va primero: *na, pelo, à*, el
+  futuro del subjuntivo (*quando eu for*), el infinitivo con persona (*para eles
+  lerem*), *tenho ido* y *fui*, *todo* y *tudo*, los falsos amigos, los géneros
+  que cambian y lo que se habla frente a lo que se escribe. El revisor aparte
+  marcó 141 renglones de 2.352; están corregidos. De paso se suavizaron tres
+  reglas de lecciones que eran más tajantes que el idioma: *outro* sin *um*
+  (semana 20) y *acredito que* con el verbo sin cambiar (28 y 47).
+- **Griego, ejercicios:** las 52 semanas tienen 110 o más (el promedio era 53).
+  Son 3.001 nuevos, en `tools/el/practica/`. Lo propio del griego va
+  primero: *θα γράφω* y *θα γράψω*, los acentos, los casos, las palabritas
+  *μου, σου, το* y dónde van, las letras que suenan igual. El revisor aparte
+  leyó las 52 semanas en cuatro tandas y marcó 233 renglones; están corregidos.
+- **Griego, variantes:** la práctica acepta ahora las mismas variantes que el
+  resto del curso (*δε/δεν, τη/την, χτες/χθες, μιλάω/μιλώ…*).
+
+## Cómo quedaron (26/12, después de lo anterior)
+
+| | Italiano | Portugués | Alemán | Griego |
+|---|---|---|---|---|
+| Ejercicios por semana, promedio | 110 | 124 | 114 | 111 |
+| La semana con menos | **67** | 110 | 110 | 110 |
+| Semanas con menos de 110 | **45** | 0 | 0 | 0 |
+| Lecturas | 156 | 142 | 114 | 112 |
+| Palabras para leer, 1 a 26 | 7.400 | 9.500 | 6.900 | 6.300 |
+| Palabras para leer, 27 a 52 | 22.600 | 24.700 | 19.100 | 21.400 |
+| Prueba de cada etapa y examen C1 | sí | sí | sí | sí |
+
+El promedio del italiano es alto por los repasos (la 13 tiene 557 y la 51, 620);
+en una semana común tiene entre 67 y 97.
 
 ## Sigue
 
-Portugués y griego a 110 por semana (faltan unos 1.770 y 2.950), cada uno con lo
-suyo: en portugués, el futuro del subjuntivo, el infinitivo con persona, las
-contracciones, los falsos amigos y los géneros que cambian; en griego, el
-aspecto con *θα* y *να*, los acentos, los casos y las palabritas *μου, σου, το*.
+1. Italiano: llevar cada semana a 110 (faltan unos 1.100).
+2. En alemán y griego no existen todavía: el banco de oraciones para traducir,
+   las frases de todos los días, la escucha larga, la mediación, «¿se dice?»,
+   las ideas, las variaciones y las fichas de afuera.
+3. Que cada opción mala tenga su propia explicación en alemán y griego, y más
+   «¿Por qué?» en portugués, alemán y griego.

@@ -1,0 +1,48 @@
+# 0
+Q | Reformule com o verbo em «-ndo». | Quando cheguei em casa, liguei para ela. → ___ em casa, liguei para ela. | Chegando | *-ndo* al principio puede decir cuándo.
+Q | Reformule com o verbo em «-ndo». | Como estava doente, não fui. → ___ doente, não fui. | Estando | *Estando* da el motivo: «como estaba».
+P | O que diz «Chovendo, o jogo muda de data»? | Chovendo, o jogo muda de data. | que cambia si llueve / que llovió / que jugaron con lluvia | *Chovendo* acá es «si llueve».
+# 1
+E | ___ chegar ao aeroporto, troque dinheiro. | Ao / No / Em | «Al llegar»: *ao chegar*.
+E | Depois ___ almoçar, fomos à praia. | de / que / a | *Depois de* + infinitivo.
+Q | Reformule com «ao». | Quando viu o mar, ela chorou. → ___ o mar, ela chorou. | Ao ver | «Al ver»: *ao* + infinitivo.
+Q | Reformule com «antes de». | Primeiro fechei a janela. Depois saí. → Fechei a janela antes ___. | de sair ~ de eu sair | *Antes de* + infinitivo.
+X | {Al sair=Ao sair}, apague a luz. | «Al» delante de un verbo es *ao*.
+T | Al llegar, me llamó. (ella) | Ao chegar, ela me ligou. ~ Ao chegar, me ligou. ~ Quando chegou, ela me ligou. ~ Quando ela chegou, me ligou. ~ Chegando, ela me ligou. | *Ao chegar*, y «me llamó» es *me ligou*.
+# 2
+Q | Reformule com «ao». | Quando chegamos à Lapa, chovia. → ___ à Lapa, chovia. | Ao chegarmos | Somos varios: *chegar* + *-mos*.
+Q | Reformule com «por». | Não fomos porque estávamos cansados. → Não fomos por ___ cansados. | estarmos ~ estar | *Estar* + *-mos*: queda claro quiénes.
+Q | Reformule com «por». | As bicicletas fazem sucesso porque são baratas. → As bicicletas fazem sucesso por ___ baratas. | serem ~ ser | Son varias: *ser* + *-em*.
+E | Apesar de ___ cansados, subimos o morro. (nós) | estarmos / estivermos / estamos | Detrás de *de*, el infinitivo con persona. *Estivermos* va con *quando* o *se*.
+E | Ao ___ do show, eles viram a chuva. | saírem / saíram / sairmos | *Eles*: *sair* + *-em*.
+T | Al llegar nosotros, ya había empezado. (con «ao») | Ao chegarmos, já tinha começado. ~ Ao chegarmos, já havia começado. | *Ao chegarmos*: la *-mos* dice «nosotros».
+# 3
+Q | Reformule: comece pelo particípio. | Quando a reunião terminou, saímos. → ___ a reunião, saímos. | Terminada | «Terminada la reunión»: el verbo primero, y concuerda.
+Q | Reformule: comece pelo particípio. | Depois que o pagamento foi feito, recebi o ingresso. → ___ o pagamento, recebi o ingresso. | Feito | *O pagamento*: *feito*.
+E | ___ o jantar, fomos dormir. | Terminado / Terminada / Terminados | *O jantar* es masculino y uno solo.
+T | Terminada la clase, fuimos al bar. | Terminada a aula, fomos ao bar. ~ Terminada a aula, a gente foi ao bar. ~ Terminada a aula, fomos para o bar. | *Aula* es femenina: *terminada*.
+# 4
+E | ___ as contas, sobrou pouco. | Feitas / Feita / Feitos | *As contas*: femenino plural.
+E | ___ os portões, todos entraram. | Abertos / Aberto / Abertas | *Os portões*: masculino plural.
+H | ___ o problema, a obra continuou. (resolver) | Resolvido | *O problema* es masculino: *resolvido*.
+X | {Resolvidas=Resolvidos} os problemas, a obra continuou. | *Problema* es masculino, como en castellano.
+# 5
+Q | Reformule com «tendo». | Como tinha estudado muito, ela passou. → ___ muito, ela passou. | Tendo estudado | Para lo que pasó antes: *tendo* + *-ado*.
+E | ___ lido o texto, ele respondeu. (habiendo leído) | Tendo / Sendo / Estando | «Habiendo leído»: con *ter*.
+Q | Complete com «não». | Como não recebeu resposta, ela ligou. → Não ___ resposta, ela ligou. | tendo recebido ~ recebendo | *Não* adelante: *não tendo recebido*.
+X | {Habiendo=Tendo} chegado tarde, perdi o começo. | Se arma con *ter*: *tendo chegado*.
+# 6
+Q | Reformule com «apesar de». | Embora seja caro, vale a pena. → Apesar de ___ caro, vale a pena. | ser | *Apesar de* + infinitivo: no hay que elegir el tiempo.
+Q | Reformule com «para». | Saímos cedo para que chegássemos a tempo. → Saímos cedo para ___ a tempo. | chegarmos ~ chegar | *Para* + *chegarmos*: más corto que *para que*.
+Q | Reformule com «sem». | Ele saiu e não disse nada. → Ele saiu sem ___ nada. | dizer ~ falar | *Sem* + infinitivo: «sin decir».
+Q | Reformule com «embora». | Apesar de ser tarde, ficamos. → Embora ___ tarde, ficamos. | fosse ~ seja | *Embora* pide el verbo cambiado; ya pasó: *fosse*.
+# 7
+P | Num jornal: «Pressionado, o prefeito recuou.» Quem foi pressionado? | Pressionado, o prefeito recuou. | el intendente / la gente / el diario | *Pressionado* habla del que viene después: *o prefeito*.
+Q | Desmonte a manchete, com «porque». | Pressionado, o prefeito recuou. → O prefeito recuou porque foi ___. | pressionado | La misma palabra, con *foi*: «porque lo presionaron».
+# 8
+E | Os preços ___ subindo desde março. | vêm / vão / são | Viene de antes, *desde março*: *vêm subindo*.
+E | Continue assim, e aos poucos você ___ aprendendo. | vai / vem / é | Avanza de a poco: *vai aprendendo*.
+T | Las ventas vienen creciendo. | As vendas vêm crescendo. ~ As vendas têm crescido. | *Vêm*, con sombrerito: son varias.
+P | «Vai entrando!» O que a pessoa quer? | Vai entrando, já desço! | que entres sin esperarla / que la esperes afuera / que vuelvas más tarde | «Andá entrando»: es una invitación.
+D | Ao chegarmos, o samba já tinha começado. | *Chegarmos*: el infinitivo que dice «nosotros».
+D | Terminada a aula, fomos à praia. | El verbo primero, como «terminada la clase».

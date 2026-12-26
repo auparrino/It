@@ -1,0 +1,69 @@
+# 0
+P | ¿Cómo se lee? | μπίρα (cerveza) | «bira» / «mpira» / «pira» | *Μπ* al principio es nuestra «b».
+P | ¿Cómo se lee? | πέντε (cinco) | «pénde» / «pénte» / «péte» | En el medio, *ντ* suena «nd».
+P | ¿Cómo se lee? | γκαράζ (garaje) | «garáz» / «karáz» / «yaráz» | *Γκ* es la «g» dura de «gato».
+P | ¿Qué palabra es? | μπανάνα | banana / manzana / panal | *Μπ* es «b»: «banána».
+P | ¿Qué letras ponés para la «b» de «Buenos Aires»? | (en griego) | μπ / β / ντ | La *β* suena «v». La «b» se arma con *μπ*.
+P | ¿Qué letras ponés para la «d» de «dólar»? | (en griego) | ντ / δ / μπ | La *δ* es la suave de «nada». La fuerte se arma con *ντ*.
+H | ___ομάτα (tomate: «domáta») | ντ | La «d» fuerte se escribe con dos letras.
+H | Αργε___ινή (Argentina) | ντ | Suena «nd»: se escribe *ντ*.
+Q | Copiá con el teclado griego. | ντομάτα | ντομάτα | Empieza con *ντ*, que suena «d».
+# 1
+P | ¿Cómo se lee? | τσάντα (cartera) | «tsánda» / «tánda» / «chánta» | *Τσ* es «ts» y *ντ*, «nd».
+P | ¿Cómo se lee? | τζιν (jean) | «dzin» / «tsin» / «tin» | *Τζ* es «dz», con zumbido.
+H | πί___α (pizza) | τσ | El «ts» de «pizza» son dos letras juntas: *τσ*.
+Q | Copiá con el teclado griego. | τσάι | τσάι | El té: *τσ* y el acento en la *ά*.
+# 2
+P | ¿Cómo se lee? | Ευρώπη (Europa) | «evrópi» / «efrópi» / «európi» | Delante de *ρ*, que vibra, *ευ* es «ev».
+P | ¿Cómo se lee? | ευρώ (euro) | «evró» / «efró» / «euró» | Delante de *ρ*, «ev».
+P | ¿Cómo suena el par αυ en esta palabra? | αυτή (ella) | «af» / «av» / «au» | Delante de *τ*, que no vibra, es «af».
+H | ___ρώπη (Europa: «evrópi») | Ευ | «Ev» se escribe *ευ*, y Europa va con mayúscula.
+H | ___χαριστώ (gracias: «efjaristó») | ευ ~ Ευ | «Ef» también se escribe *ευ*.
+# 3
+P | ¿Cómo se lee? | εμείς (nosotros) | «emís» / «eméis» / «emés» | *Ει* suena «i».
+P | ¿Cómo se lee? | φίλη (amiga) | «fíli» / «fíle» / «filí» | La *η* es una de las cinco «i».
+P | ¿Cuál es «ella»? | (las dos suenan «aftí») | αυτή / αυτοί / αυτός | «Ella» se escribe con *η*. Con *οι* es «ellos».
+H | εσ___ς (ustedes: «esís») | εί ~ ει | La «i» de *εσείς* y *εμείς* se escribe *ει*.
+H | εσ___ (vos: «esí») | ύ ~ υ | La «i» de *εσύ* se escribe con *υ*.
+H | Ε___άδα (Grecia: «eláda») | λλ | Se oye una sola «l» y se escriben dos.
+# 4
+P | ¿Qué significa? | εσείς | ustedes / nosotros / ellos | *Εσείς* son ustedes, y también «usted».
+P | Hablás de tus dos amigos. ¿Qué pronombre va? | ___ είναι εδώ. | Αυτοί / Εμείς / Εσείς | «Ellos» es *αυτοί*, con *οι*.
+P | Hablás de tu mamá. ¿Qué pronombre va? | ___ είναι από την Ιταλία. | Αυτή / Αυτός / Εσύ | «Ella» es *αυτή*.
+H | ___ είμαι εδώ. (yo) | Εγώ ~ εγώ | «Yo» es *εγώ*, con *ω*.
+H | ___ είστε από την Ελλάδα; (ustedes) | Εσείς ~ εσείς | *Είστε* va con *εσείς*.
+# 5
+E | Εμείς ___ εδώ. | είμαστε / είστε / είναι | «Nosotros somos, estamos»: *είμαστε*.
+E | Η Μαρία ___ από την Ιταλία. | είναι / είσαι / είμαι | Una persona, «ella»: *είναι*.
+E | Κύριε Παπαδόπουλε, ___ καλά; (de usted) | είστε / είσαι / είναι | De usted va como «ustedes»: *είστε*.
+H | Εσύ ___ εδώ; (είμαι) | είσαι | Con *εσύ*, *είσαι*.
+H | Ο Νίκος και η Άννα ___ από την Ελλάδα. (είμαι) | είναι | Dos personas, «ellos»: *είναι*, igual que «él».
+H | Εγώ ___ από την Ισπανία. (είμαι) | είμαι | Con *εγώ*, *είμαι*: la del diccionario.
+X | Εμείς {είστε=είμαστε} από την Αργεντινή. | *Εμείς* pide *είμαστε*.
+X | Η μαμά {είσαι=είναι} εδώ. | De la mamá se dice *είναι*.
+T | Ella es de España. | Αυτή είναι από την Ισπανία. ~ Είναι από την Ισπανία. | *Είναι* vale para «él» y «ella», y el país lleva artículo: *την Ισπανία*.
+T | ¿Están acá? (ustedes) | Είστε εδώ; ~ Εσείς είστε εδώ; ~ Είστε εδώ | «Estar» es el mismo verbo: *είστε*.
+# 6
+E | – Είσαι από την Ισπανία; – ___! | Όχι / Δεν / Και | El «no» que contesta solo es *όχι*.
+E | Αυτός ___ είναι εδώ. | δεν / όχι / ναι | Delante del verbo, *δεν*.
+X | Εγώ {όχι=δεν} είμαι από την Ιταλία. | *Όχι* contesta solo. Delante del verbo va *δεν*.
+Q | Pasá la oración a negativa. | Είμαι εδώ. | Δεν είμαι εδώ. ~ Εγώ δεν είμαι εδώ. | *Δεν* va justo delante del verbo.
+T | No estoy bien. | Δεν είμαι καλά. ~ Εγώ δεν είμαι καλά. | *Δεν* + *είμαι*, y «bien», *καλά*.
+T | Ellos no son de Grecia. | Αυτοί δεν είναι από την Ελλάδα. ~ Δεν είναι από την Ελλάδα. | *Δεν είναι*, y *από την Ελλάδα*.
+# 7
+E | – Πώς σε λένε; – ___ λένε Νίκο. | Με / Σε / Τον | «Me llamo»: *με λένε*.
+E | Αυτή είναι η φίλη μου. ___ λένε Σοφία. (mi amiga) | Την / Τον / Με | «A ella» la llaman: *την λένε*.
+H | ___ λένε Μαρτίν. (él) | Τον ~ τον | «A él» lo llaman: *τον λένε*.
+H | Πώς ___ λένε; (de usted) | σας | De usted, *σας*.
+X | {Τον=Την} λένε Ελένη. | Eleni es una mujer: *την λένε*.
+T | Se llama Sofía. (ella) | Την λένε Σοφία. ~ Τη λένε Σοφία. | *Την λένε*: «la llaman Sofía».
+T | Mucho gusto. | Χαίρω πολύ. ~ Χαίρω πολύ! | *Χαίρω πολύ* se dice al conocer a alguien.
+# 8
+E | Από ___ είσαι; – Από την Ελλάδα. | πού / πώς / τι | «¿De dónde?»: *από πού*.
+E | Είμαι από ___ Αθήνα. | την / το / η | *Αθήνα* es femenina, y detrás de *από* va *την*.
+H | Είμαι από ___ Μπουένος Άιρες. | το | Las ciudades de afuera como Buenos Aires van con *το*.
+X | Είμαι από {η=την} Ελλάδα. | Detrás de *από*, *η* pasa a *την*.
+T | María es de España. | Η Μαρία είναι από την Ισπανία. | *Από την* + el país, y el nombre con *η*.
+D | Από πού είσαι; | *Πού*, con acento: pregunta.
+D | Είμαστε καλά. | *Είμαστε*: «estamos», nosotros.
+D | Δεν είμαι από την Ιταλία. | *Δεν* delante del verbo.

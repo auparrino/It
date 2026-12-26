@@ -1,0 +1,65 @@
+# 0
+E | Πίνω ___. | τον χυμό / ο χυμός / τον χυμός | Lo que tomás: *ο* pasa a *τον* y se cae la *-ς*.
+E | Δεν ξέρω ___. (la calle) | τον δρόμο / ο δρόμος / τον δρόμος | Es lo que no sabés: *τον δρόμο*, sin *-ς*.
+H | Διαβάζω τον ___. (ο χάρτης) | χάρτη | Lo que leés pierde la *-ς*: *χάρτη*.
+H | Θέλω τον ___. (ο καφές) | καφέ | Lo que querés pierde la *-ς*: *καφέ*.
+Q | Pasá la palabra a la forma de lo que querés. | ο χυμός → Θέλω ___. | τον χυμό | *Ο* pasa a *τον*, y *-ος* a *-ο*.
+Q | Pasá la palabra a la forma de lo que conocés. | ο άντρας → Ξέρω ___. | τον άντρα | *Ο* pasa a *τον*, y *-ας* a *-α*.
+X | Θέλω τον {καφές=καφέ}. | Es lo que querés: sin *-ς*.
+X | {Τον καφέ=Ο καφές} είναι καλός. | Hablás del café: va con *ο* y con *-ς*.
+T | Quiero el jugo. | Θέλω τον χυμό. ~ Εγώ θέλω τον χυμό. ~ Θέλω το χυμό. | *Ο χυμός* pasa a *τον χυμό*.
+T | El jugo es bueno. | Ο χυμός είναι καλός. | Acá el jugo no es lo que querés: *ο χυμός*.
+# 1
+E | Η Άννα πίνει ___ μπίρα. (la) | την / η / το | *Η* pasa a *την*; la palabra no cambia.
+E | Θέλω ___ κρασί. (el) | το / τον / την | Las neutras no cambian nada: *το κρασί*.
+H | Ξέρεις ___ Αθήνα; (la) | την | *Η Αθήνα* pasa a *την Αθήνα*.
+H | Ο Νίκος τρώει ___ γλυκό. (el) | το | *Το γλυκό* es neutra: queda igual.
+X | Θέλω {η=τη} σαλάτα. | Lo que querés: *η* pasa a *τη* o *την*.
+T | Quiero la ensalada. | Θέλω τη σαλάτα. ~ Θέλω την σαλάτα. ~ Εγώ θέλω τη σαλάτα. | *Η σαλάτα* pasa a *τη σαλάτα*.
+T | ¿Tenés la llave? | Έχεις το κλειδί; ~ Εσύ έχεις το κλειδί; | *Το κλειδί* es neutra: no cambia.
+# 2
+E | ___ χυμό, παρακαλώ. | Έναν / Ένας / Ένα | *Ο χυμός* es masculina, y lo pedís: *έναν*.
+E | ___ μπίρα, παρακαλώ. | Μία / Έναν / Ένα | *Η μπίρα* es femenina: *μία*.
+H | Έχουμε ___ φίλο στην Ισπανία. (un) | έναν | Masculina, y es lo que tenés: *έναν*.
+H | Θέλω ___ τσάι. (un) | ένα | *Το τσάι* es neutra: *ένα*.
+X | {Ένας=Έναν} καφέ, παρακαλώ. | Lo que pedís va con *έναν*.
+T | Una ensalada, por favor. | Μία σαλάτα, παρακαλώ. ~ Μια σαλάτα, παρακαλώ. | *Η σαλάτα*: *μία*.
+T | Tengo un amigo en Grecia. | Έχω έναν φίλο στην Ελλάδα. ~ Εγώ έχω έναν φίλο στην Ελλάδα. | *Έναν φίλο*, sin *-ς*.
+# 3
+E | Ξέρεις ___; | τον Γιάννη / ο Γιάννης / τον Γιάννης | A quien conocés: *τον*, y sin *-ς*.
+E | Ξέρω ___ Ελένη. | την / η / τον | «Conozco **a** Eleni»: *η* pasa a *την*.
+H | Ξέρουμε τον ___. (ο Κώστας) | Κώστα | El nombre también pierde la *-ς*.
+X | Ξέρω τον {Γιώργος=Γιώργο}. | A quien conocés: sin *-ς*.
+P | ¿Quién conoce a quién? | Τον Νίκο ξέρει η Μαρία. | María conoce a Nikos / Nikos conoce a María / los dos se conocen | *Τον Νίκο* es el conocido, aunque vaya primero.
+T | Conozco a Nikos. | Ξέρω τον Νίκο. ~ Εγώ ξέρω τον Νίκο. | Sin «a»: alcanza con *τον* y sin la *-ς*.
+# 4
+E | Εσύ τι ___; | τρως / τρώει / τρώω | «Vos comés»: *τρως*.
+H | Τα παιδιά ___ γάλα. (πίνω) | πίνουν ~ πίνουνε | Los chicos son varios: *-ουν*.
+H | Αυτοί ___ σαλάτα. (τρώω) | τρώνε ~ τρων | «Ellos comen»: *τρώνε*.
+X | Η Άννα {τρως=τρώει} ένα γλυκό. | De Anna decís *τρώει*.
+T | Nikos no toma cerveza. | Ο Νίκος δεν πίνει μπίρα. ~ Ο Νίκος δεν πίνει μπύρα. | *Δεν* delante, y la bebida sola, sin artículo.
+T | ¿Qué comés? | Τι τρως; ~ Εσύ τι τρως; | *Τρως*, de una sola sílaba y sin acento.
+# 5
+E | Καφέ ___ ζάχαρη, παρακαλώ. (sin) | χωρίς / με / και | «Sin azúcar» es *χωρίς ζάχαρη*.
+H | Ένα τσάι ___ γάλα, παρακαλώ. (con) | με | «Con leche» es *με γάλα*.
+T | Tomo el café sin azúcar. | Πίνω τον καφέ χωρίς ζάχαρη. ~ Εγώ πίνω τον καφέ χωρίς ζάχαρη. ~ Πίνω τον καφέ μου χωρίς ζάχαρη. | *Τον καφέ* y *χωρίς ζάχαρη*.
+# 6
+P | ¿Qué número es? | οκτώ | 8 / 6 / 7 | Como «octógono»: ocho.
+Q | Escribí el número con letras. | 5 | πέντε | Como en «pentágono»: cinco.
+Q | Escribí el número con letras. | 10 | δέκα | Como en «década»: diez.
+Q | Escribí el resultado con letras. | δύο + δύο | τέσσερα | Cuatro, con dos *σ*.
+# 7
+P | El mozo te trae el café. ¿Qué dice? | (te lo pone en la mesa) | Ορίστε! / Τι θέλετε; / Πόσο κάνει; | *Ορίστε* es «acá tiene».
+T | Un café con leche, por favor. | Έναν καφέ με γάλα, παρακαλώ. | *Έναν καφέ*, porque lo pedís.
+# 8
+E | ___ κάνει ο χυμός; – Τρία ευρώ. | Πόσο / Πού / Πώς | «¿Cuánto?» es *πόσο*.
+H | Τον ___, παρακαλώ. (la cuenta) | λογαριασμό | *Ο λογαριασμός*, y como la pedís, sin *-ς*.
+T | ¿Cuánto sale la cerveza? | Πόσο κάνει η μπίρα; ~ Πόσο κάνει η μπύρα; ~ Πόσο έχει η μπίρα; | La cerveza es de lo que hablás: *η μπίρα*.
+T | Sale seis euros. | Κάνει έξι ευρώ. ~ Έξι ευρώ. ~ Κάνει έξι ευρώ | *Ευρώ* no cambia nunca.
+D | Έναν χυμό, παρακαλώ. | *Έναν* y *χυμό*, sin *-ς*: lo pedís.
+# 3
+T | Eleni conoce a Yannis. | Η Ελένη ξέρει τον Γιάννη. | La que conoce va con *η*; el conocido, con *τον* y sin *-ς*.
+# 7
+H | – Τι θέλετε; – ___ χυμό και μία σαλάτα, παρακαλώ. (un) | Έναν ~ έναν | *Ο χυμός* es masculina, y lo pedís: *έναν χυμό*.
+# 4
+H | Εσύ ___ καφέ με γάλα; (πίνω) | πίνεις | Con *εσύ*, el final es *-εις*.

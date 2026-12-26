@@ -177,7 +177,7 @@
       A("Parece que ___ chover mais tarde.", "vai", "vá", "Parece que", "*Parece que* + indicativo."),
       A("Vejo que vocês ___ cansados hoje.", "estão", "estejam", "Vejo que", "Lo que ves: indicativo."),
       A("Com certeza ele ___ amanhã cedo.", "vem", "venha", "Com certeza", "Certeza: indicativo."),
-      A("Acredito que o show ___ às nove.", "começa", "comece", "Acredito que", "*Acreditar que* afirmativo: indicativo."),
+      A("Acho que o show ___ às nove.", "começa", "comece", "Acho que", "Opinás que sí, con *acho que*: el verbo queda como siempre."),
       A("É claro que a gente ___ ir junto.", "pode", "possa", "É claro", "Evidencia: indicativo."),
       A("Ele diz que ___ muito cansado.", "está", "esteja", "diz que", "Lo que alguien afirma: indicativo."),
       B("Espero que você ___ bem.", "esteja", "está", "Espero que", "Deseo: subjuntivo."),

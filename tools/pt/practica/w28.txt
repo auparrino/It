@@ -1,0 +1,58 @@
+# 0
+E | Se eu ___ bem português, trabalharia no Brasil. | falasse / falava / falar | «Si hablara»: *falasse*.
+H | Se nós ___ aqui, seria mais fácil. (morar) | morássemos | Con *nós* lleva tilde: *morássemos*.
+H | Se eles ___ menos, dormiriam melhor. (comer) | comessem | *Comeram* sin *-ram* + *-ssem*.
+X | Se eu {hablara=falasse} com ela, ela entenderia. | *Falaram* sin *-ram* + *-sse*: *falasse*.
+# 1
+H | Se eu ___ dinheiro, compraria a casa. (ter) | tivesse | *Tiveram* → *tivesse*.
+H | Se ___ sol, iríamos à praia. (fazer) | fizesse | *Fizeram* → *fizesse*.
+H | Se ela ___ aqui, tudo seria diferente. (estar) | estivesse | *Estiveram* → *estivesse*.
+H | Se você ___, eu ficaria feliz. (vir) | viesse | *Vieram* → *viesse*: «si vinieras».
+H | Se eu ___, te contaria. (saber) | soubesse | *Souberam* → *soubesse*.
+E | Se eu ___, ia com vocês. | pudesse / puder / podia | «Si pudiera»: *pudesse*. *Puder* es «si puedo».
+X | Se eu {tuviera=tivesse} tempo, viajaria. | *Tiveram* → *tivesse*.
+# 2
+H | Se nós ___ ricos, moraríamos no Leblon. (ser) | fôssemos | *Foram* → *fosse*, y con *nós*, *fôssemos*.
+H | Se nós ___, ficaríamos mais uns dias. (poder) | pudéssemos | Con *nós*, tilde: *pudéssemos*.
+# 3
+Q | Reformule: imagine o contrário, começando por «Se». | Não tenho carro. Vou de ônibus. → Se eu ___ carro, não ___ de ônibus. | tivesse || iria ~ tivesse || ia | No tenés auto: lo imaginás, *tivesse*, y la consecuencia, *iria*.
+Q | Reformule: imagine o contrário, começando por «Se». | Ela mora longe. A gente não se vê. → Se ela não ___ longe, a gente se ___ mais. | morasse || veria ~ morasse || via | *Morasse*, y en la otra mitad, *veria*.
+E | Se eu ganhasse na loteria, ___ o mundo. | viajaria / viajarei / viajo | «Viajaría»: la consecuencia de algo imaginado.
+T | Si tuviera plata, viajaría más. | Se eu tivesse dinheiro, viajaria mais. ~ Se eu tivesse dinheiro, eu viajaria mais. ~ Se tivesse dinheiro, viajaria mais. ~ Se eu tivesse grana, viajaria mais. ~ Se eu tivesse dinheiro, viajava mais. | *Tivesse* y *viajaria*, las dos mitades como en castellano.
+T | ¿Qué harías si fueras presidente? | O que você faria se fosse presidente? ~ O que você faria se você fosse presidente? | *Faria* y *fosse*.
+P | Qual fala de uma coisa que ainda pode acontecer? | se eu tiver tempo / se eu tivesse tempo | se eu tiver tempo / se eu tivesse tempo / as duas | *Tiver* todavía puede pasar; *tivesse* lo imaginás.
+# 4
+Q | Passe para a fala: troque o condicional. | Se eu pudesse, compraria um apê. | Se eu pudesse, comprava um apê. ~ Se eu pudesse, eu comprava um apê. | Al hablar: «si pudiera, me compraba». *Compraria* pasa a *comprava*.
+T | Si pudiera, iba. (como se habla) | Se eu pudesse, eu ia. ~ Se eu pudesse, ia. ~ Se pudesse, ia. ~ Se pudesse, eu ia. | *Ia* por *iria*: igual que nosotros.
+# 5
+E | Eu queria que você ___ comigo. | viesse / venha / vier | *Queria* está en pasado: *viesse*, «que vinieras».
+E | Ela pediu que eu ___ o vinho. | trouxesse / traga / trouxer | *Pediu*, en pasado, pide *trouxesse*.
+Q | Passe para o passado. | Quero que você fique. → Eu queria que você ___. | ficasse | *Quero* → *fique*; *queria* → *ficasse*.
+Q | Passe para o passado. | É importante que eles saibam. → Era importante que eles ___. | soubessem | *Saibam* pasa a *soubessem*.
+X | Eu queria que você {venha=viesse} à festa. | Con *queria*, el segundo verbo también retrocede: *viesse*.
+T | Quería que me ayudaras. | Eu queria que você me ajudasse. ~ Queria que você me ajudasse. | *Ajudasse*: *ajudaram* sin *-ram* + *-sse*.
+# 6
+E | Ele fala como se ___ brasileiro. | fosse / for / é | «Como si fuera»: siempre con *-sse*.
+E | Se eu ___ você, não iria. | fosse / for / era | «Yo que vos»: *se eu fosse você*.
+T | Habla como si supiera todo. (ella) | Ela fala como se soubesse tudo. ~ Fala como se soubesse tudo. | *Como se* + *soubesse*, y «todo», solo, *tudo*.
+T | Yo que vos, hablaría con él. | Se eu fosse você, falaria com ele. ~ Se eu fosse você, eu falaria com ele. ~ Se eu fosse você, falava com ele. ~ Se eu fosse você, eu falava com ele. ~ No seu lugar, eu falaria com ele. | *Se eu fosse você*: «si yo fuera vos».
+# 7
+E | Talvez os jovens ___ de mais tempo. | precisem / precisam / precisar | *Talvez* deja la duda: *precisem*.
+E | Acho que isso ___ muito. | ajuda / ajude / ajudasse | Opinás que sí: el verbo queda como siempre.
+# 3
+D | Se eu tivesse tempo, iria com você. | *Tivesse*, con doble *s*: suena fuerte, no zumba.
+D | Queria que vocês viessem mais. | *Viessem*: «que vinieran».
+# 0
+Q | Escreva a forma de «se eu…». | dormir → se eu ___ | dormisse | *Dormiram* sin *-ram* + *-sse*.
+# 1
+H | Se eu ___ o preço, não comprava. (ver) | visse | *Viram* → *visse*: «si viera».
+H | Se eu ___, ficava em casa. (querer) | quisesse | *Quiseram* → *quisesse*.
+# 3
+X | Se você {vinha=viesse}, a gente jantaria junto. | Lo imaginás: *viesse*, de *vieram*.
+T | Si hiciera frío, nos quedaríamos en casa. (con «a gente») | Se fizesse frio, a gente ficaria em casa. ~ Se fizesse frio, a gente ficava em casa. | *Fizesse* y *ficaria*: las dos mitades, como en castellano.
+# 5
+E | Seria bom que vocês ___ cedo. | chegassem / cheguem / chegarem | *Seria* arrastra a *chegassem*.
+# 6
+X | Ele gasta como se {é=fosse} milionário. | *Como se* pide siempre *-sse*: *fosse*.
+# 4
+P | Onde você ouviria isto? | Se eu tivesse grana, comprava um carro. | numa conversa / num contrato / num discurso | *Comprava* por *compraria* es de la charla, como «me compraba».

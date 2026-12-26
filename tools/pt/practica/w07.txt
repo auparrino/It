@@ -1,0 +1,56 @@
+# 0
+Q | Escribilo en letras. | 16 | dezesseis | «Diez y seis» dicho de corrido: *dezesseis*.
+Q | Escribilo en letras. | 19 | dezenove | *Dezenove*, con una *e* en el medio.
+Q | Escribilo en letras. | 14 | catorze ~ quatorze | Las dos formas están bien.
+P | Te dicen «dezoito». ¿Qué número es? | dezoito | 18 / 80 / 12 | *Dez + oito*: dieciocho.
+E | Tenho ___ filhos. (2) | dois / duas / dos | *Filhos*, masculino: *dois*.
+# 1
+Q | Escribilo en letras. | 120 | cento e vinte | Entre las partes va *e*, que nosotros no decimos.
+Q | Escribilo en letras. | 215 | duzentos e quinze | *Duzentos*, con *z*, y la *e* en el medio.
+Q | Escribilo en letras. | 545 | quinhentos e quarenta e cinco | *Quinhentos*, y una *e* entre cada parte.
+P | Te dicen «setecentos e sessenta». ¿Cuánto es? | setecentos e sessenta | 760 / 670 / 706 | *Setecentos* es 700 y *sessenta*, 60.
+P | ¿Cuál es 60? | 60 | sessenta / setenta / sexta | *Sessenta*, con doble *s*. *Setenta* es 70.
+X | Custa cento {vinte=e vinte} reais. | En portugués va *e* entre las centenas y las decenas: *cento e vinte*.
+T | Son trescientos cincuenta reales. | São trezentos e cinquenta reais. | *Trezentos **e** cinquenta*, y *reais*.
+# 2
+E | Quero ___ cervejas, por favor. (2) | duas / dois / dos | *A cerveja* es femenina: *duas*.
+E | Quero ___ cafés, por favor. (2) | dois / duas / dos | *O café* es masculino: *dois*.
+E | Tem ___ pessoas na fila. (200) | duzentas / duzentos / dois centos | *A pessoa*: *duzentas pessoas*.
+X | Moro aqui com {dois=duas} amigas. | «Dos» cambia según lo que contás: *duas amigas*.
+H | Tenho ___ irmãs. (2) | duas | *Irmãs*, femenino: *duas*.
+T | Dos aguas, por favor. | Duas águas, por favor. | *A água* es femenina: *duas águas*.
+# 3
+E | Hoje é ___. (miércoles) | quarta-feira / terça-feira / quinta-feira | Contás desde el domingo: el miércoles es el cuarto día.
+E | A reunião é na ___. (viernes) | sexta / quinta / quarta | El viernes es el sexto día, contando desde el domingo.
+H | Na ___-feira eu trabalho. (lunes) | segunda | El lunes es el segundo día: *segunda-feira*.
+H | O jogo é na ___-feira. (martes) | terça | El martes es *terça-feira*.
+P | *Te vejo na quinta*. ¿Qué día se ven? | Te vejo na quinta. | el jueves / el viernes / en la casa de campo | *Quinta* es *quinta-feira*, el jueves.
+T | El sábado trabajo. | No sábado eu trabalho. ~ Eu trabalho no sábado. ~ No sábado trabalho. ~ Trabalho no sábado. | «El sábado» es *no sábado*: con *em*.
+T | Hoy es lunes. | Hoje é segunda-feira. ~ Hoje é segunda. | Lunes es *segunda-feira*, o *segunda* a secas.
+X | {El=No} domingo tem feira. | Los días llevan *em + o*: *no domingo*.
+# 4
+E | Que horas ___? | são / é / tem | Se pregunta siempre en plural: *que horas são?*
+E | ___ uma hora. | É / São / Tem | Solo la una, el mediodía y la medianoche van en singular.
+E | A aula começa ___ oito. | às / as / nas | «A las ocho» es *às oito*: *a + as*.
+Q | Escribí la hora. | 3:30 → são três e ___ | meia | «Y media» es *e meia*.
+Q | Escribí la hora con «para». | 7:45 → quinze para ___ oito | as | *Quinze para as oito*: «quince para las ocho».
+P | *É meio-dia*. ¿Qué hora es? | É meio-dia. | las 12 del día / las 12 de la noche / las 12 y media | *Meio-dia* es el mediodía; la medianoche, *meia-noite*.
+T | Son las dos y media. | São duas e meia. | La hora es femenina: *duas*, y no *dois*.
+T | El show empieza a las diez. | O show começa às dez. ~ O show começa às dez horas. | «A las» se escribe en una palabra, *às*, con la tilde al revés.
+X | {É=São} cinco horas. | Desde las dos va en plural: *são cinco horas*.
+# 5
+E | ___ custa o ingresso? | Quanto / Quantos / Qual | El precio se pregunta con *quanto*.
+P | Te dictan un teléfono: «nove, meia, dois». ¿Qué anotás? | nove, meia, dois | 962 / 9,5 y 2 / 932 | *Meia* es seis, de «media docena». Se usa para no confundirlo con *três*.
+T | ¿Cuánto cuesta el mate? | Quanto custa o mate? ~ Quanto é o mate? | *Quanto custa* o *quanto é*.
+Q | Escribilo en letras. | R$ 8,50 | oito reais e cinquenta ~ oito e cinquenta ~ oito reais e cinquenta centavos | *Real* en plural es *reais*.
+# 6
+E | É a ___ vez que venho ao Rio. | primeira / primeiro / primeiras | *A vez* es femenina: *primeira*.
+E | Moro no ___ andar. (3.º) | terceiro / terceira / três | *O andar*: *terceiro*. No se acorta a «tercer».
+X | Moro no {tercer=terceiro} andar. | No se acorta: *terceiro andar*, *primeiro dia*.
+# 7
+E | O carnaval é ___ fevereiro. | em / no / de | Los meses van con *em* solo.
+E | ___ verão a gente vai à praia. | No / Em / Na | Las estaciones llevan artículo: *no verão*.
+E | O meu aniversário é ___ dia 20. | no / em / o | «El 20» es *no dia 20*.
+P | *O ônibus sai daqui a dez minutos*. ¿Cuándo sale? | O ônibus sai daqui a dez minutos. | dentro de diez minutos / hace diez minutos / a diez minutos de acá | *Daqui a* es «dentro de», contando desde ahora.
+T | Mi cumpleaños es en marzo. | O meu aniversário é em março. ~ Meu aniversário é em março. | Cumpleaños es *aniversário*, y *em março* sin artículo.
+D | São duas e meia. | *Duas*, porque la hora es femenina.
