@@ -35,4 +35,14 @@ var A = pack.data("de", "toque.json");
   ok(A[x[0]] && x[1].test(A[x[0]][1]), "de " + x[0] + ": dice «" + (A[x[0]] || [])[1] + "»");
 });
 ["Hast", "Wollen", "Wäre", "preis", "anschluss"].forEach(function (f) { ok(!A[f], "de «" + f + "»: dice «" + (A[f] || [])[1] + "», y ahí es otra cosa"); });
+// griego: un verbo no es el sustantivo que se le parece, un día de la semana no es «segundo», y un nombre propio dice cuál
+var H = pack.data("el", "toque.json");
+[["αυξήσει", /^aumentar/], ["ζήτησες", /^pedir/], ["μειώσουμε", /^reducir/], ["δευτέρα", /lunes/], ["τρίτη", /martes/], ["τετάρτη", /miércoles/], ["περσών", /persas/],
+ ["συναντήσει", /encontrarse/], ["δουλεία", /esclavitud/], ["άδειοι", /vacío/], ["στάση", /^la parada/], ["αθήνα", /Atenas/]].forEach(function (x) {
+  ok(H[x[0]] && x[1].test(H[x[0]][1]), "el " + x[0] + ": dice «" + (H[x[0]] || [])[1] + "»");
+});
+Object.keys(H).forEach(function (k) {
+  ok(H[k][1] && H[k][1] !== "nombre propio", "el " + k + ": la tarjeta no dice qué es");
+  ok(!(/^(η|το|ο) /.test(H[k][0]) && /(ησει|ησουμε|ησουν|ωσει|ωσουμε|ωσουν)$/.test(k.normalize("NFD").replace(/[\u0300-\u036f]/g, ""))), "el " + k + ": es un verbo y dice «" + H[k][1] + "»");
+});
 T.done();

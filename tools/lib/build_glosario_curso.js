@@ -59,6 +59,9 @@ var FIN = {
         else if (!l.n && /e$/.test(raiz) && k.indexOf(raiz) === 0) hit[l.es] = l;
         return;
       }
+      // un sustantivo no se conjuga: «αυξήσει» es de αυξάνω, no «el aumento» (y un verbo no se declina)
+      if (l.n && /(ει|ω|ουμε|ετε|ουν|αμε|ατε|ανε|αει|εται|ονται|αται|ομαι|εσαι)$/.test(k) && !/(ω|ει)$/.test(l.f) && k !== l.f) return;
+      if (!l.n && /(ω|μαι)$/.test(l.f) && /(οσ|ου|οι|ουσ|ων|ματα|ματοσ|ματων|εωσ|εων|ιου|ιων)$/.test(k)) return;
       FIN.el.x.some(function (e) { var r = l.f.slice(-e.length) === e ? l.f.slice(0, -e.length) : ""; if (r.length < 4) return false; if (k.indexOf(r) === 0 && FIN.el.x.indexOf(k.slice(r.length)) >= 0) { hit[l.es] = l; return true; } return false; });
     });
     var h = Object.keys(hit); return h.length === 1 ? hit[h[0]] : null;
