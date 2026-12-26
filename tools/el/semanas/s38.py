@@ -38,12 +38,12 @@ WEEK = {
             {
                 "h": "Να + verbo: «¡que te mejores!»",
                 "r": "Nuestro «¡que…!» para desear es *να*: ***να** γίνεις καλά!*, ¡que te mejores!; ***να** περάσεις καλά!*, ¡que la pases bien!; ***να** είσαι καλά!*, ¡que estés bien!",
-                "table": {"head": ["Deseo", "Aspecto", "Castellano"], "rows": [
+                "table": {"head": ["Deseo", "¿Una vez o dura?", "Castellano"], "rows": [
                     ["Να περάσεις καλά!", "una vez", "¡Que la pases bien!"],
                     ["Να γίνεις γρήγορα καλά!", "una vez", "¡Que te mejores pronto!"],
                     ["Να είσαι καλά!", "algo que dura", "¡Que estés bien! (y: ¡gracias!)"],
                     ["Να προσέχεις!", "algo que dura", "¡Cuidate!"],
-                    ["Να μη χαθούμε!", "negativo", "¡No nos perdamos!"],
+                    ["Να μη χαθούμε!", "una vez, con «no»", "¡No nos perdamos!"],
                 ]},
                 "ex": [
                     ["Φεύγετε για τη Νάξο; *Να περάσετε* καλά!", "¿Se van a Naxos? ¡Que la pasen bien!"],

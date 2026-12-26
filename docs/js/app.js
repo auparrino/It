@@ -3,7 +3,7 @@
  * («oggi»), entrenar («frasi»), leer («leggi»), el camino («percorso»),
  * el perfil («io»), la semana (briefing), la teoría, la lección jugada, la
  * ronda, el relámpago («lampo»), el resultado, la escritura, el role-play,
- * el dictogloss y el examen C1.
+ * la escucha de la semana y el examen C1.
  *
  * El núcleo no nombra ningún idioma: los textos de la interfaz, la voz, el
  * prefijo de guardado, las listas de la lengua y la estética salen del
@@ -739,12 +739,12 @@
   /* ------------------------------------------------------------------ hoje */
 
   /* Según el dispositivo.  Las misiones de escribir largo (el texto de la
-     semana, el dictogloss, la charla con la IA, traducir) rinden más con un
+     semana, la charla con la IA, traducir) rinden más con un
      teclado de verdad; en el teléfono conviene lo corto.  Con las lecciones
      de la semana hechas (la teoría va primero en cualquier lado), al lado
      de «Seguir» se ofrece la misión que le queda mejor a este dispositivo.
      No cambia el orden del percorso: es una segunda puerta. */
-  var PC_KINDS = { scrivi: 1, dictogloss: 1, parla: 1, "b-tr": 1 };
+  var PC_KINDS = { scrivi: 1, parla: 1, "b-tr": 1 };
   function aqui() { return onPc() ? "esta computadora" : "este teléfono"; }
   function onPc() { return !!(window.matchMedia && matchMedia("(min-width: 1000px) and (pointer: fine)").matches); }
   function deviceMission(plan, nm, pc) {
@@ -1490,7 +1490,7 @@
       case "expediente": n = len(c(Expediente.DATA).docs); que = "papeles"; break;
       case "enigma": ep = c(Enigmas.DATA); n = len(ep.frases || ep.cruces || Enigmas.piezas(ep)); que = ep.frases ? "frases" : ep.cruces ? "cruces" : "datos"; break;
       case "repleer": n = len(readingReview().targets); que = "palabras"; break;
-      case "dictogloss": n = len(Suoni.dgFor(wk).chunks) || 6; que = "bloques"; break;
+      case "dictogloss": n = Escucha.total(wk); break;
       case "radio": ep = Radio.episode(wk); n = len(ep.questions || ep.q); break;
       case "tr-asc": n = len(t.ascolto.questions) + len(t.ascolto.vf); break;
       case "tr-brv": n = len(t.breve.tabella) + len(t.breve.info); break;
@@ -3584,10 +3584,10 @@
           sub: (sdone ? "Hecha · " : spct != null ? "Tu mejor: " + spct + " % · Te falta: 70 % · " : "Con 70 % queda hecha · ") +
             "pares mínimos, habla conectada, entonación y un dictado · " + sp.seen + " / " + sp.total + " pares oídos" });
     }
-    if (window.Suoni && Suoni.dgFor(w.week)) {
+    if (window.Escucha && Escucha.hay(w.week)) {
       var dgt = Suoni.dgFor(w.week), dgd = (state.dictogloss || {})[w.week];
-      m({ kind: "dictogloss", done: !!dgd, ico: "📝", title: "Dictogloss: " + dgt.title,
-          sub: dgd ? "Hecho · " + dgd.found + " / " + dgd.n + " bloques recuperados" : "Escuchalo dos veces, anotá y reconstruilo: seis bloques a recuperar" });
+      m({ kind: "dictogloss", done: !!dgd, ico: "📝", title: "Escuchá: " + dgt.title,
+          sub: dgd ? "Hecha · " + dgd.found + " de " + dgd.n + " bien" : "Sin escribir: encontrá lo que cambió y elegí lo que dijo" });
     }
     if (aiKey() && w.week >= 3) {
       var pl = (state.parlaLog || {})[w.week];
@@ -3720,7 +3720,7 @@
     else if (kind === "crase") showScreen("crase");
     else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
     else if (window.Estacion && Estacion.handles(kind)) startRound("estacion", arg);
-    else if (kind === "dictogloss") { dg = null; view.screen = "dictogloss"; render(); window.scrollTo(0, 0); }
+    else if (kind === "dictogloss") { Escucha.deja(); view.screen = "dictogloss"; render(); window.scrollTo(0, 0); }
     else if (kind === "parla") { view.screen = "parla"; render(); window.scrollTo(0, 0); }
     else if (kind === "storia") { view.screen = "storia"; render(); window.scrollTo(0, 0); }
     else if (window.Escritos && Escritos.handles(kind)) Escritos.go(kind, arg);
@@ -4044,7 +4044,8 @@
     }
     if (!items.length) { toast("No hay preguntas para este modo todavía."); return; }
     // the options in any order (the course lists the right one first)
-    items = items.map(Drills.mixOptions);
+    // a dictation is put together with pieces, not written (Drills.oidoFichas)
+    items = items.map(function (x) { return Drills.oidoFichas(x, itemMap); }).map(Drills.mixOptions);
     // the real voices of the pairs, looked up while the round starts
     if (window.Voci) Voci.prefetch(items.filter(function (x) { return x.type === "coppia" && !(LG.realVoiceSkip || {})[x.cat]; })
       .map(function (x) { return x.say; }));
@@ -4142,7 +4143,7 @@
      another exercise of the week; what is only sound (the pairs, the
      recordings) goes. */
   function needsEar(it) {
-    return !!it && (it.type === "listen" || it.type === "dictation" || !!SAY_TYPES[it.type] || !!it.dettato || !!it.audio);
+    return !!it && (it.type === "listen" || it.type === "dictation" || !!it.oido || !!SAY_TYPES[it.type] || !!it.dettato || !!it.audio);
   }
   function silentItems(items, w) {
     if (!items.some(needsEar)) return items;
@@ -4323,7 +4324,9 @@
         '<button class="btn" id="wsend">' + UI.check + "</button></div>";
       stem = "";
     } else if (it.type === "tiles") {
-      body = '<div class="tiles-answer" id="tans"></div>' +
+      if (it.oido) stem = "";       // it would be the answer
+      body = (it.oido ? '<div class="center"><button class="bigplay" id="play1">🔊</button><div><button class="tab" id="slow">🐢 más lento</button></div>' + (it.audio ? '<p class="muted small" id="vcredit"></p>' : "") + "</div>" : "") +
+        '<div class="tiles-answer" id="tans"></div>' +
         '<div class="tiles-bank" id="tbank"></div>' +
         '<div class="row" style="margin-top:12px">' +
           '<button class="btn" id="tcheck">' + UI.check + "</button>" +
@@ -7394,7 +7397,7 @@
     else if (s === "lezione") html = renderLezione();
     else if (s === "scrivi") html = renderScrivi(course.weeks[view.week - 1]);
     else if (s === "eplus" && window.EscrituraPlus) html = EscrituraPlus.render(epHost());
-    else if (s === "dictogloss") html = renderDictogloss(course.weeks[view.week - 1]);
+    else if (s === "dictogloss") html = Escucha.render(view.week);
     else if (s === "parla") html = renderParla(course.weeks[view.week - 1]);
     else if (s === "esame") html = renderEsame();
     else if (s === "esame-asc") html = renderEsameAscolto();
@@ -7853,7 +7856,7 @@
     wireIo();
     wireScrivi();
     if (view.screen === "eplus" && window.EscrituraPlus) EscrituraPlus.wire(epHost());
-    wireDictogloss();
+    if (view.screen === "dictogloss") { Escucha.wire("dictogloss", view.week); on("#esotra", function () { Escucha.deja(); render(); window.scrollTo(0, 0); }); }
     wireLettura();
     wireParla();
     wireStoria();
@@ -7873,155 +7876,29 @@
     });
   }
 
-  /* ------------------------------------------------------------ dictogloss */
-
-  /* Dictogloss (Wajnryb 1990; Swain & Lapkin): hear the text twice, note
-     key words the second time, reconstruct it in writing.  Scored by the
-     six chunks recovered (Yu, Boers & Tremblay 2025), then the local
-     checker marks the rest. */
-  var dg = null;
-  // The expressions of a dictogloss that nothing has taught yet (t.gloss:
-  // {expresión: significado}): shown before listening and with the text.
-  function dgGlossHtml(t) {
-    var g = t.gloss || {}, k = Object.keys(g);
-    if (!k.length) return "";
-    return '<details class="trgloss"' + (dg && dg.step === 0 ? " open" : "") + '><summary>Expresiones del audio que conviene saber</summary><ul>' +
-      k.map(function (w) { return '<li><b lang="' + LG.tts + '">' + esc(w) + "</b> — " + esc(g[w]) + "</li>"; }).join("") + "</ul></details>";
-  }
-
-  function renderDictogloss(w) {
-    var t = Suoni.dgFor(w.week);
-    if (!t) return '<button class="btn ghost" id="dgback">← a la semana</button><p>Esta semana no tiene dictogloss.</p>';
-    if (!dg || dg.week !== w.week) dg = { week: w.week, step: 0, plays: 0 };
-    var done = (state.dictogloss || {})[w.week];
-    var head = '<button class="btn ghost" id="dgback">← a la semana</button>' +
-      plate("Dictogloss · " + UI.week + " " + weekNum(w.week), esc(t.title));
-    if (dg.step === 0) {
-      var second = dg.plays >= 1;
-      return head + '<div class="card"><p>' + esc(t.es) + "</p>" + dgGlossHtml(t) +
-        '<p class="muted">Vas a escuchar el texto <b>dos veces</b>. La primera, solo escuchá. En la segunda, anotá acá abajo ' +
-        "las palabras que puedas. Después lo reconstruís en la app, con tus notas a la vista: no hace falta que sea igual, " +
-        "sino que diga lo mismo con las expresiones del texto. Se puntúan <b>seis bloques</b>.</p>" +
-        (done ? '<p class="note">Ya lo hiciste: ' + done.found + " / " + done.n + " bloques. Podés repetirlo.</p>" : "") +
-        '<div class="center"><button class="bigplay" id="dgplay">🔊</button><p class="muted" id="dgstate">' +
-          (dg.plays >= 2 ? "Listo: ahora reconstruilo" : second ? "Escucha 2 de 2: anotá mientras escuchás" : "Escucha 1 de 2") + "</p></div>" +
-        '<div id="dgkeys">' + (second ? dgKeysHtml(t) : "") + "</div>" +
-        '<label class="dgnotes"' + (second ? "" : " hidden") + '><span class="muted small">📝 Tus notas (palabras sueltas, como salgan)</span>' +
-          '<textarea id="dgnotes" class="grow" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="' + UI.dgNotes + '">' +
-          esc(dg.notes || "") + "</textarea></label>" +
-        '<button class="btn wide" id="dgwrite"' + (dg.plays >= 2 ? "" : " disabled") + '>Ya escuché las dos → reconstruir</button></div>';
+  /* ------------------------------------------- la escucha de la semana (escucha.js)
+     It was the dictogloss: hear it twice, note it down and write it again.  The one
+     who learns did not want to write all that is said nor to sum it up, and a free
+     text is not corrected well: now it is answered by touching.  The mission, the
+     screen and state.dictogloss keep their name (what was done still counts). */
+  if (window.Escucha) Escucha.attach({
+    esc: esc, mk: mk, tts: function () { return LG.tts; }, render: function () { render(); }, back: function () { return "a la semana"; },
+    leave: function () { if (!origen) view.tab = "percorso"; aLaSemana(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    calla: function () { pqStop(); if (window.speechSynthesis) speechSynthesis.cancel(); if (realAudio) try { realAudio.pause(); } catch (e) { /* */ } },
+    // the sentences one after the other, each with its recording
+    speak: function (l) { l.forEach(function (x, i) { speak(x, true, 0.95, { keep: i > 0 }); noteListening(x.split(/\s+/).length * 0.45); }); },
+    sigue: function (week) { return nextStepHtml(week, { id: "esotra", t: "Escuchar otra vez el mismo texto", sub: "" }); },
+    done: function (week, found, n) {
+      var w = course.weeks[week - 1], prev = (state.dictogloss = state.dictogloss || {})[week], before = doneCount(w), xp = Math.max(5, Math.round((found * 5 + (found >= n * 0.8 ? 15 : 0)) / (prev ? 3 : 1)));
+      // the best of all: a dictogloss done before (over six) keeps its share
+      state.dictogloss[week] = { found: Math.max(found, prev ? Math.round(prev.found / prev.n * n) : 0), n: n, at: Date.now() };
+      gain(xp); Engine.addStrand(state, "input", xp); Engine.touchStreak(state);
+      missionCheck(week, before).forEach(function (x) { toast(x); });
+      Engine.checkBadges(state); persist(); renderHeader();
+      if (origen) origen.visto = true;
+      if (found >= n * 0.8) setTimeout(confetti, 200);
     }
-    if (dg.step === 1) {
-      return head + '<div class="card">' +
-        (dg.notes && dg.notes.trim() ? '<p class="muted small">📝 Tus notas</p><p class="dgnotesview it">' + esc(dg.notes) + "</p>" : "") +
-        dgKeysHtml(t) +
-        '<p class="muted small">Escribí acá el texto en ' + UI.langEs + ": lo que recordás y tus notas, con tus palabras donde haga falta. " +
-        "Bloques a recuperar: " + t.chunks.length + ".</p>" +
-        '<textarea id="dgtext" class="grow scrivi" rows="7" spellcheck="false" autocapitalize="sentences" placeholder="' + UI.dgText + '">' + esc(dg.given || "") + "</textarea>" +
-        '<div class="row" style="margin-top:10px"><button class="btn" id="dgcheck">' + UI.check + "</button>" +
-        '<button class="tab" id="dgagain">🔊 escuchar otra vez (cuenta como ayuda)</button></div>' +
-        '<div id="dgout"></div></div>';
-    }
-    var r = dg.result;
-    var casi = r.partial || [], other = r.variant || [];
-    return head + '<div class="card"><div class="scorebig"><b>' + r.found.length + (casi.length ? " + " + casi.length + " casi" : "") + " / " + r.n + '</b><span>bloques recuperados</span><span>+' + dg.xp + " xp</span></div>" +
-      '<h3>El texto</h3><p class="muted small"><mark class="dgok">verde</mark>: lo recuperaste' + (casi.length ? ' · <mark class="dgcasi">amarillo</mark>: casi' : "") + ' · <mark class="dgmiss">rojo</mark>: faltó</p>' +
-      '<p class="model it" lang="' + LG.tts + '">' + dgMarked(t.text, r) + "</p>" + dgGlossHtml(t) +
-      (other.length ? '<h3>Los dijiste de otra forma</h3><p class="muted small">Cuentan enteros. Así estaban en el texto, para que notes la diferencia:</p><p lang="' + LG.tts + '">' + other.map(function (c) { return "<b>" + esc(c) + "</b>"; }).join(" · ") + "</p>" : "") +
-      (casi.length ? '<h3>Casi</h3><p class="muted small">Tenías parte de estos bloques (medio punto cada uno):</p><p lang="' + LG.tts + '">' + casi.map(esc).join(" · ") + "</p>" : "") +
-      (r.missed.length ? '<h3>Faltaron</h3><p lang="' + LG.tts + '">' + r.missed.map(esc).join(" · ") + "</p>" : "") +
-      '<h3>Tu versión</h3><p class="dgnotesview it">' + esc(dg.given || "") + "</p>" +
-      (dg.findings && dg.findings.length ? "<h3>Para revisar en tu versión</h3><ol class=\"findings\">" + dg.findings.map(function (f) { return "<li>" + mk(f.msg) + "</li>"; }).join("") + "</ol>" : "") +
-      '<div class="row" style="margin-top:14px"><button class="btn" id="dgback2">← Seguir ' + UI.pathEl + "</button>" +
-      '<button class="btn ghost" id="dgredo">Otra vez</button></div></div>';
-  }
-  function dgKeysHtml(t) {
-    return '<p class="muted small">Palabras clave: <i>' + t.keywords.map(esc).join(" · ") + "</i></p>";
-  }
-  // The original text with each chunk marked: recovered in green, missed in red.
-  function dgMarked(text, r) {
-    var marks = [];
-    [[r.found, "dgok"], [r.partial || [], "dgcasi"], [r.missed, "dgmiss"]].forEach(function (g) {
-      g[0].forEach(function (c) {
-        var at = text.toLowerCase().indexOf(String(c).toLowerCase());
-        if (at >= 0 && !marks.some(function (m) { return at < m.end && at + c.length > m.at; })) marks.push({ at: at, end: at + c.length, cls: g[1] });
-      });
-    });
-    marks.sort(function (a, b) { return a.at - b.at; });
-    var out = "", pos = 0;
-    marks.forEach(function (m) {
-      out += esc(text.slice(pos, m.at)) + '<mark class="' + m.cls + '">' + esc(text.slice(m.at, m.end)) + "</mark>";
-      pos = m.end;
-    });
-    return out + esc(text.slice(pos));
-  }
-  function wireDictogloss() {
-    if (view.screen !== "dictogloss") return;
-    var w = course.weeks[view.week - 1], t = Suoni.dgFor(w.week);
-    var back = function () { dg = null; window.speechSynthesis && speechSynthesis.cancel(); view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); };
-    on("#dgback", back); on("#dgback2", back);
-    if (!t) return;
-    on("#dgplay", function () {
-      var b = $("#dgplay"), st = $("#dgstate");
-      if (!b || b.disabled) return;
-      b.disabled = true;
-      var second = dg.plays >= 1;
-      if (second) {
-        var k = $("#dgkeys"); if (k) k.innerHTML = dgKeysHtml(t);
-        var nl = document.querySelector(".dgnotes"); if (nl) nl.hidden = false;
-        var nt = $("#dgnotes"); if (nt) nt.focus();
-      }
-      if (st) st.textContent = second ? "Escucha 2 de 2: anotá mientras escuchás…" : "Escucha 1 de 2…";
-      speak(t.text, true, 0.95, { onend: function () {
-        dg.plays++;
-        b.disabled = false;
-        if (st) st.textContent = dg.plays >= 2 ? "Listo: ahora reconstruilo" : "Escucha 2 de 2: tocá 🔊 y anotá mientras escuchás";
-        var wbtn = $("#dgwrite");
-        if (wbtn && dg.plays >= 2) wbtn.disabled = false;
-        noteListening(t.text.split(/\s+/).length * 0.45);
-      } });
-    });
-    var notes = $("#dgnotes");
-    if (notes) notes.oninput = function () { dg.notes = notes.value; };
-    var draft = $("#dgtext");
-    if (draft) draft.oninput = function () { dg.given = draft.value; };
-    on("#dgwrite", function () { var n = $("#dgnotes"); if (n) dg.notes = n.value; dg.step = 1; render(); window.scrollTo(0, 0); });
-    on("#dgagain", function () { dg.help = (dg.help || 0) + 1; speak(t.text, true, 0.95); });
-    on("#dgcheck", function () {
-      var box = $("#dgtext"), given = box ? box.value : "";
-      if (!given.trim()) return;
-      dg.given = given;
-      var r = Suoni.dgScore(t, given);
-      scriviLexicon();
-      // (German and Greek have no checker of a free text: the six blocks, and no marks)
-      var chk = Scrivi.check ? Scrivi.check(given, w.week) : { findings: [] };
-      dg.findings = (chk.findings || []).filter(function (f) { return !f.soft; }).slice(0, 8);
-      var first = !(state.dictogloss || {})[w.week];
-      var xp = r.found.length * 8 + (r.partial || []).length * 4 + (r.found.length >= 5 ? 20 : 0) - Math.min(20, (dg.help || 0) * 5);
-      xp = Math.max(5, first ? xp : Math.round(xp / 3));
-      if (!state.dictogloss) state.dictogloss = {};
-      var prev = state.dictogloss[w.week];
-      state.dictogloss[w.week] = { found: Math.max(r.found.length, prev ? prev.found : 0), n: r.n, at: Date.now() };
-      var before = doneCount(w);
-      gain(xp);
-      Engine.addStrand(state, "input", Math.round(xp / 2));
-      Engine.addStrand(state, "output", Math.round(xp / 2));
-      Engine.touchStreak(state);
-      // what the checker saw goes to the profile: what was written, the correction and why
-      if (window.Errores) Errores.recordFindings(state, dg.findings, given, {});
-      // the blocks missed no longer come back as a gap: a block of a text heard
-      // days ago cannot be guessed from its sentence, only remembered (3.20)
-      dg.extras = missionCheck(w.week, before);
-      Engine.checkBadges(state);
-      persist();
-      renderHeader();
-      dg.result = r; dg.xp = xp; dg.step = 2;
-      render();
-      if (r.found.length >= 5) setTimeout(confetti, 200);
-      window.scrollTo(0, 0);
-    });
-    on("#dgredo", function () { dg = { week: w.week, step: 0, plays: 0 }; render(); });
-  }
+  });
 
   /* --------------------------------------------------- leer y escuchar */
 
@@ -9630,7 +9507,7 @@
       });
     }
 
-    if (it.type === "dictation") {
+    if (it.type === "dictation" || it.oido) {
       on("#play1", function () { it.voice ? speakItem(it, true) : speak(it.answer, true); });
       on("#slow", function () { it.voice ? speakItem(it, true, 0.6) : speak(it.answer, true, 0.6); });
       setTimeout(function () { it.voice ? speakItem(it) : speak(it.answer); }, 250);

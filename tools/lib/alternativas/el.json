@@ -233,7 +233,9 @@
   ],
   "el10-053": [
    "Ο αδελφός μου είναι τριάντα ετών.",
-   "Ο αδελφός μου είναι τριάντα."
+   "Ο αδελφός μου είναι τριάντα.",
+   "Ο αδερφός μου είναι τριάντα ετών.",
+   "Ο αδερφός μου είναι τριάντα."
   ],
   "el10-056": [
    "Πάω στην παραλία με λεωφορείο.",
@@ -1244,6 +1246,9 @@
   "el52-089": [
    "Η συγγραφέας τονίζει ότι πρέπει να δράσουμε.",
    "Η συγγραφέας τονίζει πως πρέπει να δράσουμε."
+  ],
+  "el14-055": [
+   "τη"
   ]
  },
  "porque": {
@@ -1320,7 +1325,7 @@
    "Τ": "Ésa es la t, con el techo a los dos lados. A la *Γ* le sale el techo para uno solo."
   },
   "el01-019": {
-   "Ε": "Tiene tres rayas como la *Σ*, pero son rectas: es la mayúscula de *ε*, la e.",
+   "Ε": "Es la mayúscula de *ε*, la e: tres rayas acostadas pegadas a un palo. La *Σ* es un zigzag.",
    "Ξ": "Son tres rayas sueltas, una arriba de la otra: es la mayúscula de *ξ*, que suena «ks»."
   },
   "el01-020": {
@@ -3563,7 +3568,7 @@
    "της": "*Της* es «le» para una mujer. Acá el amigo es varón: *ο φίλος*."
   },
   "el24-068": {
-   "που": "*Που* se engancha a una cosa, como «la lluvia que». *Νομίζω* es un verbo.",
+   "που": "*Που* es el «que» de una cosa («la lluvia que») o el de un sentimiento (*χαίρομαι που…*). Acá das una opinión.",
    "να": "*Να* es para deseos y pedidos, y no va antes de *θα*. Acá das una opinión."
   },
   "el24-069": {

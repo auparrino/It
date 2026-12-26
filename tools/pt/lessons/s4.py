@@ -1120,13 +1120,12 @@ LESSONS = {
   "warn": ("La peor: ***ao encontro de*** es a favor, y ***de encontro a***, en contra. *O carro foi"
    " **de encontro ao** muro*.")},
 
- {"h": "Ideia, voo, linguiça: sin tilde",
+ {"h": "Ideia, voo, linguiça: lo que ya no se marca",
   "q": [{"prompt": "¿Cuál es la grafía brasileña actual?",
     "answer": "ideia",
     "options": ["ideia", "idéia", "idea"],
     "why": "Desde el Acuerdo, *ideia* se escribe sin tilde, y la *i* de *-eia* no se cae."}],
-  "r": ("Desde el último acuerdo, varias palabras perdieron la tilde: *ideia*, *voo*, *linguiça*."
-   " Si ves *idéia*, es un texto viejo."),
+  "r": ("Desde el último acuerdo, varias palabras se escriben más simples. *Ideia* y *voo* perdieron la tilde. *Linguiça* perdió los dos puntitos: antes era *lingüiça*. Si ves *idéia*, es un texto viejo."),
   "table": {"head": ["Brasil", "Portugal", "Español"],
    "rows": [["econômico", "económico", "económico"],
     ["gênero", "género", "género"],

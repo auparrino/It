@@ -8235,7 +8235,7 @@
         "δανεικά": "plata prestada",
         "κεράσει": "invitar, convidar (de κερνάω)",
         "μόρια": "partículas (de το μόριο)",
-        "εφορία": "la oficina de impuestos (la AFIP griega)",
+        "εφορία": "la oficina de impuestos (como nuestra ARCA, la ex AFIP)",
         "έκπληξη": "sorpresa"
       },
       "questions": [
@@ -8269,7 +8269,7 @@
       ],
       "vf": [
         [
-          "Ο Κώστας πιστεύει ότι ο Μανώλης κέρδισε το λαχείο.",
+          "Ο Κώστας πιστεύει αμέσως ότι ο Μανώλης κέρδισε το λαχείο.",
           "λάθος",
           "Σιγά μην κέρδισε!"
         ],

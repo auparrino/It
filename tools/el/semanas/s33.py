@@ -180,8 +180,8 @@ WEEK = {
                 "q": [
                     q("«Admitió que…» es…", "παραδέχτηκε ότι…", ["παραδέχτηκε ότι…", "παραδέχτηκε να…", "παραδέχτηκε αν…"],
                       why="Admitir es contar un hecho: va con *ότι*, no con *να*."),
-                    q("¿Qué agrega *δήθεν* en *Ήταν δήθεν άρρωστος*?", "que el que habla no se lo cree", ["que el que habla no se lo cree", "que es verdad", "que estaba muy enfermo"],
-                      why="*δήθεν* es «supuestamente»: el que lo cuenta marca que no lo cree."),
+                    q("¿Cuál deja la duda de si lo que cuenta es cierto?", "ισχυρίστηκε", ["ισχυρίστηκε", "δήλωσε", "παραδέχτηκε"],
+                      why="*Ισχυρίστηκε* es «sostuvo»: deja la duda. *Δήλωσε* solo informa y *παραδέχτηκε* lo da por cierto."),
                 ],
             },
             {

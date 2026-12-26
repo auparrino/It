@@ -853,6 +853,208 @@
       ["Das Thema *wird* gezogen", "werden", "El tema es uno solo: *wird*."],
       ["Früher *wäre* er rot", "hätte", "*werden* va con *sein*: *wäre … geworden*."],
       ["Sie hat aufgehört *zu schreiben*.", "schreiben", "*aufhören* pide *zu*."]
+    ],
+    "i-02": [
+      ["Helmut Simon *kommen* aus", "kommt", "Son dos, Erika y Helmut: *kommen*. *kommt* es para uno solo."],
+      ["*Wer* ist das? Ist er", "Wo", "Enseguida pregunta si es un turista: quiere saber quién es, *wer*. *wo* es dónde."],
+      ["*Wie* heißt er? Das", "Wer", "«¿**Cómo** se llama?»: *wie heißt er?* *wer* es quién."],
+      ["*Woher* kommt Ötzi", "Wo", "Lo que sigue es *aus Österreich oder aus Italien*: pregunta de dónde, *woher*. *wo* es dónde."],
+      ["wohnt» er *in* Bozen", "aus", "Dice dónde vive: *wohnen in*. *aus* va con *kommen*, de dónde viene."],
+      ["Und *wo* ist Bozen", "woher", "La respuesta es *In Italien*, el lugar donde está: *wo*. *woher* va con *kommen*."]
+    ],
+    "i-04": [
+      ["Lehrer und hat *eine* Idee", "einen", "*die Idee* es femenina y no cambia: *eine*. *einen* es solo para las palabras que llevan *der*."],
+      ["das Haus braucht *einen* Namen", "ein", "*der Name* es lo que la casa necesita: *ein* pasa a *einen*."],
+      ["Ein Kind ist wie *eine* Pflanze", "ein", "*die Pflanze* lleva *eine*. Las palabras que terminan en *-e* suelen ser femeninas."],
+      ["Die Kinder dort *haben* einen", "hat", "Son varios chicos: *haben*. *hat* es para uno solo."],
+      ["verbietet er *den* Kindergarten", "der", "*der Kindergarten* es lo que el ministro prohíbe: *der* pasa a *den*."],
+      ["Erst 1860 *haben die Kinder* in", "die Kinder haben", "El año ocupa el primer lugar: después va el verbo, *haben*, y recién ahí los chicos."],
+      ["gründet sie auch *einen*. Das", "eine", "Quiere decir «uno», un *Kindergarten*, y es lo que ella funda: *einen*. *eine* sería para una palabra con *die*."]
+    ],
+    "i-07": [
+      ["Er hat *einen* Herrn. Hans", "ein", "*der Herr* es lo que Hans tiene: *ein* pasa a *einen*."],
+      ["Er *darf* nicht weggehen", "muss", "No es libre: irse está prohibido, *darf nicht*. *muss nicht* quiere decir «no hace falta»."],
+      ["Hans *will* das nicht mehr", "wollt", "*wollen* cambia con *er*: *er will*. *wollt* es para *ihr*, ustedes."],
+      ["Er kann *in die Stadt gehen*", "gehen in die Stadt", "Ya está *kann*: el otro verbo, *gehen*, se va al final de todo."],
+      ["Dann *ist er* frei, und", "er ist", "*dann* ocupa el primer lugar: después va el verbo, y *er* queda detrás."],
+      ["Dann *muss* Hans zurück", "musst", "Habla de Hans: *er muss*, sin *-t*. *musst* es para *du*."],
+      ["Das *wollen* die Reichen", "will", "Los que quieren son los ricos, varios: *wollen*, aunque vengan después del verbo."]
+    ],
+    "i-10": [
+      ["und *sein* Geld ist überall", "ihr", "La plata es de Jakob Fugger, un hombre: *sein*. *ihr* es «su» de ella o de ellos."],
+      ["Kaiser braucht *seinen* Kredit", "sein", "*der Kredit* es lo que el emperador necesita: *sein* pasa a *seinen*."],
+      ["Heute *gibt es* dort 67", "es gibt", "*heute* ocupa el primer lugar: después va el verbo, *gibt*, y recién ahí *es*."],
+      ["Und *ihre* Miete? 88", "seine", "El alquiler es de la gente que vive ahí, de ellos: *ihre*. *seine* sería de un solo hombre."],
+      ["Nicht jeder *darf* dort wohnen", "dürfen", "*jeder* es «cada uno», y va como uno solo: *jeder darf*."],
+      ["Fugger und *seine* Familie", "sein", "El dueño es él, *sein-*, y la *-e* la pone *die Familie*: *seine*."],
+      ["*Dein* Bus kommt zu spät", "Deinen", "El colectivo es el que llega tarde: *dein Bus*. *deinen* es para lo que uno toma, ve o espera."]
+    ],
+    "i-13": [
+      ["ist Maler und zeigt *ihr* seine Arbeit", "sie", "Le muestra su trabajo **a ella**: *sie* pasa a *ihr*."],
+      ["Sie gibt *den* Raupen Blätter", "die", "Las orugas son las que reciben las hojas: en plural, *die* pasa a *den*."],
+      ["die Puppe und *den* Schmetterling", "der", "La mariposa es lo que ella ve, y es *der Schmetterling*: *der* pasa a *den*."],
+      ["verkauft und *ist* mit ihrer Tochter", "hat", "Viajó de un lugar a otro: *ist … gefahren*. *hat* va con vender, *hat … verkauft*."],
+      ["versklavte Frauen *ihr* geholfen", "sie", "Decimos «la ayudaron», pero *helfen* es «darle ayuda **a** alguien»: *ihr*."],
+      ["von ihrem Leben *erzählt*. Das", "erzählen", "Más atrás está *haben*: al final va la forma de pasado, *erzählt*. Los que empiezan con *er-* no llevan *ge-*."],
+      ["und hat *den* Forschern sehr", "die", "*gefallen* es «gustarle **a** alguien». A los investigadores: *die* pasa a *den*."]
+    ],
+    "i-16": [
+      ["viel mehr *als* seine Kollegen", "wie", "*mehr* compara, «más que»: va con *als*. *wie* va cuando antes hay *so*."],
+      ["und wählt die *beste*. Unsere", "bessere", "Elige una entre todas las posibles, la mejor de todas: *die beste*. *die bessere* es la mejor de dos."],
+      ["aber eine *bessere* ist nicht", "beste", "Compara con la nuestra, «una mejor que ésta»: *eine bessere*. *beste* es «la mejor de todas» y va con *die*."],
+      ["erleben die *schlimmsten* Dinge", "schlimmste", "*Dinge* son varias cosas: detrás de *die* en plural, el adjetivo termina en *-en*."],
+      ["Alles ist *am besten* so", "beste", "No sigue ningún sustantivo: «lo mejor» se dice *am besten*. *beste* va delante de uno, *die beste Welt*."],
+      ["und die *meisten* Leute", "meiste", "«La mayoría de la gente» es singular, pero *Leute* es plural: *die meisten Leute*."],
+      ["ist nicht so naiv *wie* er", "als", "Antes hay un *so*: «tan ingenuo **como** él», *so … wie*. *als* va con las formas en *-er*."]
+    ],
+    "i-18": [
+      ["Präsident steht *auf* und sagt", "an", "Se para para hablar: *aufstehen*. *anstehen* es hacer cola."],
+      ["das falsche Wort *gesagt hat*", "hat gesagt", "Empieza con *dass*: el verbo que cambia, *hat*, se va al final de todo."],
+      ["Er meint, *dass* der Präsident", "das", "«Opina **que**…»: *dass*, con dos eses. *das* es «el» o «eso»."],
+      ["Sitzung beenden, *weil* er nichts", "denn", "El verbo está al final, *erwartet*: eso lo hace *weil*. Con *denn* sería *denn er erwartet nichts Gutes*."],
+      ["ein falsches Wort sagen, *spricht vielleicht ein Wunsch* mit", "ein Wunsch spricht vielleicht", "La parte de *wenn* ocupa el primer lugar: después de la coma va el verbo."],
+      ["nicht, weil er uns *peinlich ist*", "ist peinlich", "Con *weil* el verbo cierra la frase: primero *peinlich*, último *ist*."],
+      ["*Wenn* wir müde sind", "Dass", "«**Cuando** estamos cansados, elegimos mal»: *wenn*. *dass* es «que», como en *sie sagen, dass…*"]
+    ],
+    "i-21": [
+      ["dreißig war, *suchte sie* eine", "sie suchte", "La parte de *als* ocupa el primer lugar: después de la coma va el verbo."],
+      ["Das gefiel *seiner* Mutter nicht", "seine", "No le gustó **a** la madre: *gefallen* pide la forma del que recibe, *seine* pasa a *seiner*."],
+      ["Sie *fuhr* nach Paris", "fährt", "Sigue *und arbeitete*: está contando en pasado. *fahren* cambia por dentro: *fuhr*."],
+      ["Das Paar *lebte* neun Jahre", "lebten", "La pareja son dos personas, pero *das Paar* es una sola palabra en singular: *lebte*."],
+      ["was der Krieg *ihr* nahm", "sie", "La guerra le sacó algo **a ella**: *ihr*. *sie* sería la cosa que se llevó."],
+      ["Aber *als* es endlich erschien", "wenn", "El libro salió una sola vez, en el pasado: *als*. *wenn* es «cada vez que»."],
+      ["Frau *den* Friedensnobelpreis", "der", "El premio es lo que ella recibe, y es *der Preis*: *der* pasa a *den*."],
+      ["Woche später *fielen* in Sarajevo", "fiel", "Lo que se oyó son dos tiros, *zwei Schüsse*, aunque vengan después: *fielen*."]
+    ],
+    "i-24": [
+      ["in zwei Zimmern, *die* klein", "denen", "Las piezas son las que son chicas: *die*. *denen* sería «en las que» o «a las que»."],
+      ["den Freund, *der* ihm oft", "den", "El amigo es el que manda la plata: *der*. El *den* de adelante es de la otra parte, no se copia."],
+      ["weil seine Röcke *im Pfandhaus sind*", "sind im Pfandhaus", "Con *weil* el verbo va al final de todo: *sind*."],
+      ["eine lange Jacke, *die* Männer", "den", "Los hombres la usaban a ella, a *die Jacke*, y *die* no cambia. *den* sería para una palabra con *der*."],
+      ["ist ein Ort, an *dem* man", "den", "Es el lugar **donde** uno recibe plata, no adonde va: *der Ort* da *an dem*."],
+      ["Einen Mann, *der* keinen", "den", "El hombre es el que no lleva abrigo: *der*. *einen* es porque a él no lo dejan entrar, y eso es la otra parte."],
+      ["Das Buch, an *dem* Marx", "das", "Trabajar en un libro es *an einem Buch schreiben*: *das Buch* da *an dem*."],
+      ["Ein Rock, *den* man trägt", "der", "Uno se pone la levita, ella no hace nada: *der Rock* pasa a *den*."]
+    ],
+    "i-27": [
+      ["Französisch und Russisch *gesprochen*. Wie", "sprechen", "«Se habla en cuatro idiomas», sin decir quién: *wird … gesprochen*. Con *sprechen* faltaría el que va a hablar."],
+      ["Bis dahin *wurde* vor Gericht", "hat", "«Se traducía», sin decir quién: *wurde … übersetzt*. Con *hat* haría falta nombrar al que traduce."],
+      ["auf jedem Platz *liegt* ein", "legt", "El auricular ya está ahí, apoyado: *liegen*. *legen* es ponerlo."],
+      ["Nach 85 Minuten *wird* die", "werden", "El grupo son varias personas, pero *die Gruppe* es una sola palabra en singular: *wird*."],
+      ["und was hier *erzählt wird*, ist", "wird erzählt", "«Lo que se cuenta acá»: después de *was*, el verbo que cambia, *wird*, va último."],
+      ["Er *wird* zum Tode verurteilt", "hat", "Sauckel no condena a nadie, lo condenan a él: *wird … verurteilt*."],
+      ["wurde bald *von* den Vereinten", "durch", "Quién lo adoptó se dice con *von*, y *den* lo confirma. Con *durch* sería *durch die*."],
+      ["und heute *wird* bei fast", "werden", "«Se trabaja así»: no se dice quién, y entonces va siempre como si fuera uno, *wird*."]
+    ],
+    "i-29": [
+      ["sowohl höflich *als* auch", "sondern", "*sowohl … als auch*: tanto una cosa como la otra. *sondern auch* va detrás de *nicht nur*."],
+      ["Er will *weder* höflich", "entweder", "Más adelante viene *noch*: ni una cosa ni la otra, *weder … noch*. *entweder* pide *oder*."],
+      ["zwar sterben, *aber* wir", "sondern", "*zwar* es «es cierto que…» y prepara un pero: *aber*. *sondern* necesita antes un *nicht*."],
+      ["nicht die Kultur, *sondern* die", "aber", "«No la cultura, **sino** la angustia»: después de un *nicht* que se corrige, *sondern*."],
+      ["denkt, desto *freier ist er*", "freier er ist", "Detrás de *desto* y la comparación va enseguida el verbo: *desto freier ist er*."],
+      ["sich entscheiden: *entweder* für", "weder", "Más adelante viene *oder*: o una cosa o la otra, *entweder … oder*. *weder* pide *noch*."],
+      ["weil er *Jude war*, und", "war Jude", "Con *weil* el verbo va al final de su parte: *war*."],
+      ["Zwar *ist man* nachher", "man ist", "*zwar* ocupa el primer lugar: después va el verbo, *ist*."]
+    ],
+    "i-31": [
+      ["Es ist komplett gebaut *worden*, aber", "geworden", "Ya hay otra forma de pasado, *gebaut*: «fue construida» se cierra con *worden*. *geworden* va solo, «se volvió»."],
+      ["in den Dörfern *wurde* diskutiert", "wurden", "«Se discutió»: no se dice quién, y va como si fuera uno, *wurde*. Los pueblos son el lugar, no los que discuten."],
+      ["Das Volk *soll* gefragt", "sollen", "El pueblo es mucha gente, pero *das Volk* es una palabra en singular: *soll*."],
+      ["denn *wer* Kreisky nicht", "wenn", "«**El que** no lo quería»: *wer*. Con *wenn*, «si», faltaría decir quién no lo quería."],
+      ["November 1978 *ist* abgestimmt", "hat", "El *worden* del final te avisa: «se votó» es *ist abgestimmt worden*. *hat* nunca va con *worden*."],
+      ["und nun *durfte* es nicht", "musste", "Ganó el No y quedó prohibido usarla: *durfte nicht*. *musste nicht* es «no hacía falta»."],
+      ["kein Atomkraftwerk betrieben *werden*. Kreisky", "worden", "Más atrás está *kann*, y pide un infinitivo al final: *werden*. *worden* va con *ist*."],
+      ["Auf dem Gelände *stehen* Solarzellen", "stellen", "Los paneles ya están ahí, parados: *stehen*. *stellen* es ponerlos."]
+    ],
+    "i-33": [
+      ["ein Institut, *das* es noch", "dass", "«Un instituto **que** no hay en otro lado»: habla de *das Institut*, *das* con una sola s."],
+      ["an den gut *besuchten* Frageabenden", "besuchenden", "La gente va a esas noches, ellas no visitan a nadie: *besucht-*. *besuchend-* es «que visita»."],
+      ["1920 *wird* er nach", "hat", "Al final dice *verprügelt*: le pegan a él, no pega él. Por eso *wird*."],
+      ["1933 stürmen *schreiende* Studenten", "schreienden", "Son varios y no hay artículo adelante: *schreiende*, con la *-e* de *die Studenten*."],
+      ["aus der *geplünderten* Bibliothek", "plündernden", "A la biblioteca la saquearon: *geplündert-*. *plündernd-* es «que saquea», como los estudiantes."],
+      ["fliegende Bücher, sein *brennendes* Lebenswerk", "brennende", "*das Lebenswerk*: *sein* no muestra esa *-s*, entonces la lleva el adjetivo, *brennendes*."],
+      ["Der *verhasste* Paragraf", "hassende", "El artículo no odia a nadie, lo odian a él: *verhasst*. *hassend* es «que odia»."],
+      ["Ganz verschwunden *ist* er", "hat", "Desaparecer es pasar de estar a no estar: esos cambios van con *sein*, *ist verschwunden*."]
+    ],
+    "i-35": [
+      ["hat es übersetzt und *ihm* gewidmet", "ihn", "El libro, *es*, es lo dedicado. Mendelssohn es **a quién** se lo dedica: *ihm*."],
+      ["Könne er das nicht, *müsse er* Christ", "er müsse", "«Si no puede…» ocupa el primer lugar, aunque no haya *wenn*: después va el verbo."],
+      ["glauben alle, er *habe* keine", "sei", "«**Tener** argumentos» va con *haben*, y contado como idea de otros es *er habe*. *sei* viene de *sein*."],
+      ["und mit *niemandem* darüber", "niemanden", "Después de *mit*: *niemandem*, con *-m*. El *niemanden* de antes es a quien no quiere convertir."],
+      ["alles drucken lassen, *was* er", "das", "«Todo **lo que** piensa»: después de *alles* va *was*."],
+      ["drei Söhne und *liebe* alle", "liebt", "Sigue contando Nathan, igual que en *er habe*: *und liebe*. No se cambia de forma a mitad de la frase."],
+      ["lasse er zwei Kopien *machen*", "gemacht", "«Las manda a hacer»: *lassen* va con el infinitivo, *machen*."],
+      ["Vielleicht *sei* der echte", "habe", "El anillo **está** perdido: *ist verloren*, y contado por Nathan, *sei*. Con *habe*, el anillo habría perdido algo."]
+    ],
+    "i-37": [
+      ["Auf dem Platz *soll* ein", "will", "«Dicen que había un sombrero»: *soll*. *will* es lo que alguien dice de sí mismo, y un sombrero no habla."],
+      ["einfach vorbeigegangen *sein*. Zur", "haben", "Pasar de largo es moverse, *ist vorbeigegangen*: con *soll* adelante, al final queda *sein*."],
+      ["Sie *dürfte* nur nicht wahr", "durfte", "«Es probable que no sea cierta»: *dürfte*, con puntitos. *durfte* es «tenía permiso»."],
+      ["Das *kann* kaum ein", "muss", "«Difícilmente **pueda** ser casualidad»: con *kaum*, *kann*. *muss* es para lo que das por seguro."],
+      ["in Altdorf *wurde* das kleine", "hat", "El librito no quema nada, lo queman a él: *wurde … verbrannt*."],
+      ["für die ganze Welt, *obwohl* er", "trotzdem", "El verbo está al final, *gewesen war*: *obwohl*. Con *trotzdem* iría enseguida, *trotzdem war er…*"],
+      ["er an sich selbst gedacht *haben*", "hat", "Más atrás está *dürfte*, «habrá pensado»: al final va el infinitivo, *haben*."],
+      ["richtige Frage nicht, *ob* es", "wenn", "Es una pregunta de sí o no, «si existió»: *ob*. *wenn* es una condición, «si pasa tal cosa»."]
+    ],
+    "i-39": [
+      ["Wer half *ihm*? Kein", "ihn", "«¿Quién **lo** ayudó?», pero *helfen* es «darle ayuda **a** alguien»: *ihm*."],
+      ["Schreibtisch aus *erreichbar* sein", "erreicht", "Que se **pueda** alcanzar desde la silla: *-bar* es «se puede». *erreicht* es «alcanzado»."],
+      ["sondern die *Unordnung*. Wer", "Ordnung", "Enseguida dice que ningún tema tiene su lugar: es lo contrario del orden, con *Un-*."],
+      ["und auf vielen *stehen* die Nummern", "liegen", "Lo que está escrito en un papel, en alemán «está parado»: *stehen*. *liegen* es para algo apoyado encima."],
+      ["Dort fragte man *ihn* nach", "ihm", "«**Le** preguntaron», pero *fragen* no va como *helfen*: pide *ihn*, como «ver a alguien»."],
+      ["nicht, dass Menschen *wertlos* sind", "wertvoll", "Aclara que la teoría no desprecia a nadie: no dice «sin valor», *-los*. *wertvoll* es valioso."],
+      ["ich denke, bleibt *unsichtbar*, bis", "sichtbar", "Hasta que lo digo nadie lo ve: *sichtbar* es «que se puede ver», y *un-* lo da vuelta."],
+      ["Kasten lesen, *kostenlos*, im", "kostbar", "Se lee gratis: *-los* es «sin», sin costo. *kostbar* es valioso, de mucho precio."]
+    ],
+    "i-41": [
+      ["*Infolge* der deutschen Herrschaft", "Weil", "Sigue un sustantivo, *der Herrschaft*, sin verbo propio: *infolge*, «a raíz de». *weil* pide una frase con verbo."],
+      ["Aufgrund *dieses* Unrechts", "diesem", "*aufgrund* es «a causa **de**» y pide la forma de «de»: *dieses*. La *-s* de *Unrechts* te lo confirma."],
+      ["Viele starben *vor* Durst", "von", "«Morirse **de** sed»: lo que uno siente y lo hace morir, gritar o temblar va con *vor*."],
+      ["Schätzungen *zufolge* wurden", "laut", "Las dos son «según», pero *zufolge* va detrás. *laut* va adelante: *laut Schätzungen*."],
+      ["Statt *eines* klaren Wortes", "einem", "*statt* es «en lugar **de**» y pide la forma de «de»: *eines*. La *-es* de *Wortes* te lo confirma."],
+      ["kritisierten, man *habe* über", "sei", "Negociar va con *haben*, *hat verhandelt*. Contado como queja de ellos, *man habe … verhandelt*."],
+      ["*Lässt* sich eine solche", "Kann", "«¿**Se puede** pagar?» es *lässt sich … bezahlen*. Con *kann* sería sin *sich*, y al final *bezahlt werden*."],
+      ["Er erinnert *an* den Tag", "auf", "«Hacer acordar **de**» es *erinnern an*. La palabrita viene fija con el verbo."]
+    ],
+    "i-43": [
+      ["und tun so, *als wäre es* ein", "als es wäre", "*als* solo, sin *ob*: el verbo va pegado, *als wäre es*."],
+      ["hält Sie deshalb *für* verrückt", "als", "«Tomar a alguien **por** loco» es *halten für*."],
+      ["längst veröffentlichen *können*, aber", "gekonnt", "«Habría podido publicarlo»: con *hätte* y otro verbo al lado, van dos infinitivos, *veröffentlichen können*."],
+      ["die handeln, *als ob* sie", "als", "El verbo está al final, *dächten*: *als ob*. Con *als* solo sería *als dächten sie…*"],
+      ["denn sonst *könnten* wir", "konnten", "«Si no, no **podríamos**»: algo imaginado, *könnten* con puntitos. *konnten* es «pudimos»."],
+      ["zu bequem, *als dass* man", "als ob", "«**Demasiado** cómoda **como para que** uno confíe»: *zu … als dass*. *als ob* es «como si»."],
+      ["über ihn, als *hätte* es", "wäre", "«Haber» de existir va con *haben*, *es hat ihn gegeben*: «como si no hubiera existido», *als hätte es*."],
+      ["sie schon, *es sei denn*, man", "ohne dass", "«**A menos que** uno quiera callarse»: *es sei denn*, y sigue el orden normal. *ohne dass* mandaría el verbo al final."]
+    ],
+    "i-45": [
+      ["für einen Mann, *den* in", "der", "La que no conoce es la gente, *jemand*. Él es el conocido: *den*."],
+      ["1935 verhaftete *ihn* die", "er", "La que detiene es la Gestapo, aunque venga después. A él lo detienen: *ihn*."],
+      ["Ende 1938 gelang *ihm* die", "er", "«Logró huir», pero *gelingen* es «salirle bien **a** alguien»: la huida le salió, *ihm*."],
+      ["den Mann gefunden *zu haben*, der", "zu sein", "Encontrar va con *haben*, *er hat ihn gefunden*: «haberlo encontrado» es *gefunden zu haben*."],
+      ["*Den* jüdischen Organisationen in", "Die", "Él les comunica algo **a** las organizaciones: son las que reciben, y en plural *die* pasa a *den*."],
+      ["misstraute er *der* deutschen", "die", "«Desconfiar **de**», pero *misstrauen* no lleva palabrita: va con la forma del que recibe, *der Justiz*."],
+      ["*Einen* Dank erhielt", "Ein", "El que no recibe es Hermann. El agradecimiento es lo recibido, aunque vaya primero: *einen*."],
+      ["Rückfragen stehen wir *Ihnen* gern", "Sie", "«Estamos a **su** disposición»: *zur Verfügung stehen* dice **a** quién, *Ihnen*."]
+    ],
+    "i-47": [
+      ["Zeit *haben wir* gespart", "wir haben", "Pone *Zeit* adelante para darle fuerza: ya ocupa el primer lugar, y sigue el verbo."],
+      ["Maschine, *den* Brief ersetzt", "der", "El mail reemplaza a la carta: ella es la reemplazada, aunque vaya primero. *der Brief* pasa a *den*."],
+      ["Wo *ist* sie geblieben", "hat", "*bleiben*, quedarse, va con *sein* aunque nada se mueva: *ist geblieben*."],
+      ["Wir schreiben aber *nicht genauso viele*, sondern", "genauso viele nicht", "Niega una sola parte y la corrige con *sondern*: *nicht* va justo delante de esa parte."],
+      ["Schuld *daran* ist, so", "davon", "«La culpa **de** eso», pero en alemán es *schuld an*: *daran*."],
+      ["weniger von der Gier *als* von", "wie", "*weniger* compara, «menos por la codicia **que** por el miedo»: *als*."],
+      ["Dass Romantisches darin steckt, *bestreitet Rosa* nicht", "Rosa bestreitet", "Toda la parte de *dass* ocupa el primer lugar: después de la coma va el verbo."],
+      ["mäht lieber selbst, *denn* dabei", "weil", "El verbo viene enseguida, *dabei ist er*: *denn*. Con *weil* iría al final."]
+    ],
+    "i-50": [
+      ["beruflich in Paris, *wobei* er", "dabei", "El verbo está al final, *hatte*: *wobei* cuelga de la frase anterior. *dabei* empezaría otra, *dabei hatte er…*"],
+      ["befasst sich *mit* einer", "von", "«Se ocupa **de** una pregunta», pero *sich befassen* va siempre con *mit*."],
+      ["hat ebenfalls Rezepte, *nämlich* die", "denn", "Aclara cuáles, «a saber, las de su casa»: *nämlich*. *denn* da una razón y pide una frase con verbo."],
+      ["*Ersterer* lebt in seiner", "Letzterer", "El que vive en su cultura sin verla es el del lugar, el primero que se nombró: *Ersterer*."],
+      ["*Daraus* zieht Schütz", "Davon", "«Sacar conclusiones **de** algo» es *Schlüsse ziehen aus*: *daraus*."],
+      ["als die Gruppe, *was* ihn", "das", "«**Lo cual** no lo hace muy querido»: retoma toda la idea y manda el verbo al final, *was*."],
+      ["Frei verfügt man *über* eine", "von", "«Disponer **de** un idioma», pero *verfügen* va siempre con *über*."],
+      ["Und *den* ersten Fluch", "der", "A la primera mala palabra se la festeja, no festeja ella: *der Fluch* pasa a *den*, aunque vaya primero."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

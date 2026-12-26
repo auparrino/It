@@ -321,7 +321,7 @@ WEEK = {
     "items": [
         # parte 0 — el aoristo en -θηκα y γεννήθηκα (1-16)
         ch(0, "¿Qué significa?", "Σήμερα σηκώθηκα αργά.", "Hoy me levanté tarde.", ["Hoy me levanté tarde.", "Hoy me levanto tarde.", "Hoy me voy a levantar tarde."], "*σηκώθηκα* es el aoristo de *σηκώνομαι*: el -μαι se fue y entró -θηκα. «Me levanto» es *σηκώνομαι*."),
-        ch(0, "¿Cuál es el aoristo?", "σηκώνομαι (εγώ, χθες)", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκώνεται"], "El acento va en la antepenúltima, *σηκώθηκα*, y la terminación es la -α del aoristo: en el pasado no queda nada del -μαι."),
+        ch(0, "¿Cuál es el aoristo?", "σηκώνομαι (εγώ, χθες)", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκώνεται"], "El acento cae tres sílabas antes del final, *ση-ΚΩ-θη-κα*, y la terminación es la -α del aoristo: en el pasado no queda nada del -μαι."),
         ch(0, "Elegí.", "Χθες το βράδυ εμείς ___ νωρίς. (κοιμάμαι)", "κοιμηθήκαμε", ["κοιμηθήκαμε", "κοιμηθήκατε", "κοιμήθηκαν"], "En «nosotros» hay una sílaba más y el acento se corre para quedar en la antepenúltima: *κοιμηθήκαμε*. *κοιμήθηκαν* es «ellos»."),
         ch(0, "Elegí el aoristo (εγώ, χθες).", "χρειάζομαι → ___", "χρειάστηκα", ["χρειάστηκα", "χρειαστώ", "χρειάζεται"], "Los verbos en *-ζομαι* hacen el aoristo con στ: *χρειάστηκα*, como *ετοιμάστηκα* y *κουράστηκα*."),
         ch(0, "Elegí.", "Ο Νίκος και η Άννα ___ πέρσι. (παντρεύομαι)", "παντρεύτηκαν", ["παντρεύτηκαν", "παντρεύτηκε", "παντρευτήκαμε"], "Son dos, «ellos»: *παντρεύτηκαν*. En castellano «se casaron» lleva «se»; en griego el aoristo no lleva nada delante."),

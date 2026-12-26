@@ -1620,7 +1620,7 @@ LESSONS = {
   "p": [("Si antes viene *em* o *de*, lo más común es ponerlo, y entonces se juntan: *na minha "
     "casa*, *o carro do meu pai*.")],
   "ex": [["*A minha* irmã mora em Niterói.", "Mi hermana vive en Niterói."],
-   ["*Minha* irmã mora em Niterói.", "Íd., sin artículo"],
+   ["*Minha* irmã mora em Niterói.", "Lo mismo, sin artículo"],
    ["Estou *na minha* casa.", "Estoy en mi casa."],
    ["O carro *do meu* pai é branco.", "El auto de mi papá es blanco."]]},
 

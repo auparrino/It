@@ -2410,7 +2410,7 @@
      [
       "O autor propõe que os vestibulandos sorteiem o curso.",
       "falso",
-      "nem que os vestibulandos sorteiem o curso"
+      "Não estou propondo que as prateleiras voltem a ter um único iogurte, nem que os vestibulandos sorteiem o curso."
      ],
      [
       "O autor dá aulas em um cursinho.",
@@ -2423,7 +2423,7 @@
      [
       "A senhora do supermercado ficou insatisfeita com a escolha.",
       "falso",
-      "e pareceu aliviada"
+      "ela acabou levando o primeiro iogurte que viu, o mais simples de todos, e pareceu aliviada"
      ]
     ],
     "hunt": {
@@ -2751,7 +2751,7 @@
     "emoji": "🎓",
     "genre": "guia informativo",
     "grammar": "infinitivo pessoal",
-    "text": "Todo semestre, milhares de universitários começam o primeiro estágio com a mesma mistura de entusiasmo e insegurança. Querem aprender, querem causar boa impressão e, muitas vezes, aceitam qualquer condição por medo de perderem a vaga. Preparamos este guia para vocês conhecerem seus direitos antes de assinarem qualquer papel.\n\nO que é, afinal, um estágio? Pela lei, o estágio é um ato educativo. Isso significa que a prioridade não é a produção da empresa, mas o aprendizado do estudante. Por isso, a instituição de ensino, a empresa e o estagiário assinam um termo de compromisso que descreve as atividades previstas. É fundamental vocês guardarem uma cópia desse documento: é ele que vai servir de prova se algo der errado.\n\nHorário e descanso. Para quem está no ensino superior, a jornada não pode passar de seis horas por dia. É comum, porém, os estagiários ficarem até mais tarde “só hoje”, e depois todos os dias, sem ninguém se dar conta. Hora extra não faz parte do estágio. Além disso, depois de um ano no mesmo lugar, vocês têm direito a um recesso de trinta dias, de preferência coincidindo com as férias escolares, justamente para poderem descansar da rotina dupla.\n\nBolsa e transporte. No estágio não obrigatório, aquele que o estudante faz por escolha própria, a empresa deve pagar uma bolsa e um auxílio-transporte. Desconfiem de propostas que oferecem apenas “experiência” como recompensa: experiência não paga aluguel nem passagem de ônibus.\n\nQuando algo não vai bem. Muitos colegas contam que passam o dia tirando cópias ou atendendo o telefone, tarefas que nada têm a ver com o curso. Antes de pedirem demissão, conversem com o supervisor da empresa e com o professor orientador. Eles existem justamente para os estágios cumprirem sua função. Se a situação não mudar, procurem a coordenação do curso: vocês têm o direito de serem ouvidos sem sofrerem represálias.\n\nPor fim, um lembrete: conhecer os direitos não é ser encrenqueiro. As boas empresas são as primeiras a quererem estagiários bem informados, porque sabem que um estágio bem feito é o começo de uma carreira sólida. Ao terminarem a leitura, compartilhem este guia com os colegas. Quanto mais estudantes souberem disso, mais difícil vai ser alguém abusar.\n\nColetivo Estágio Justo, centro acadêmico da Faculdade de Administração",
+    "text": "Todo semestre, milhares de universitários começam o primeiro estágio com a mesma mistura de entusiasmo e insegurança. Querem aprender, querem causar boa impressão e, muitas vezes, aceitam qualquer condição por medo de perderem a vaga. Preparamos este guia para vocês conhecerem seus direitos antes de assinarem qualquer papel.\n\nO que é, afinal, um estágio? Pela lei, o estágio é um ato educativo. Isso significa que a prioridade não é a produção da empresa, mas o aprendizado do estudante. Por isso, a instituição de ensino, a empresa e o estagiário assinam um termo de compromisso que descreve as atividades previstas. É fundamental vocês guardarem uma cópia desse documento: é ele que vai servir de prova se algo der errado.\n\nHorário e descanso. Para quem está no ensino superior, a jornada não pode passar de seis horas por dia. É comum, porém, os estagiários ficarem até mais tarde “só hoje”, e depois todos os dias, sem ninguém se dar conta. Hora extra não faz parte do estágio. Além disso, quando o estágio dura um ano ou mais, vocês têm direito a um recesso de trinta dias (se durar menos, o recesso é proporcional), de preferência coincidindo com as férias escolares, justamente para poderem descansar da rotina dupla.\n\nBolsa e transporte. No estágio não obrigatório, aquele que o estudante faz por escolha própria, a empresa deve pagar uma bolsa e um auxílio-transporte. Desconfiem de propostas que oferecem apenas “experiência” como recompensa: experiência não paga aluguel nem passagem de ônibus.\n\nQuando algo não vai bem. Muitos colegas contam que passam o dia tirando cópias ou atendendo o telefone, tarefas que nada têm a ver com o curso. Antes de pedirem demissão, conversem com o supervisor da empresa e com o professor orientador. Eles existem justamente para os estágios cumprirem sua função. Se a situação não mudar, procurem a coordenação do curso: vocês têm o direito de serem ouvidos sem sofrerem represálias.\n\nPor fim, um lembrete: conhecer os direitos não é ser encrenqueiro. As boas empresas são as primeiras a quererem estagiários bem informados, porque sabem que um estágio bem feito é o começo de uma carreira sólida. Ao terminarem a leitura, compartilhem este guia com os colegas. Quanto mais estudantes souberem disso, mais difícil vai ser alguém abusar.\n\nColetivo Estágio Justo, centro acadêmico da Faculdade de Administração",
     "gloss": {
      "estágio": "pasantía",
      "vaga": "puesto, lugar",
@@ -2839,7 +2839,7 @@
      [
       "O recesso de trinta dias vale para qualquer estagiário desde o primeiro mês.",
       "falso",
-      "depois de um ano no mesmo lugar"
+      "quando o estágio dura um ano ou mais"
      ],
      [
       "O Coletivo Estágio Justo oferece assessoria jurídica gratuita.",
@@ -3679,7 +3679,7 @@
      [
       "A tiragem do jornal hoje é maior do que nos anos de maior sucesso.",
       "falso",
-      "caíra para pouco mais de mil"
+      "a tiragem, que já tinha chegado a oito mil exemplares, caíra para pouco mais de mil"
      ],
      [
       "Tiago já trabalhou em um jornal digital de Salvador.",
@@ -3688,7 +3688,7 @@
      [
       "Marlene disse que nunca pensou em fechar o jornal.",
       "falso",
-      "Ela respondeu que pensava nisso todos os dias"
+      "Perguntei se ela tinha pensado em fechar. Ela respondeu que pensava nisso todos os dias"
      ],
      [
       "Segundo Tiago, quinhentos assinantes bastariam para sustentar o site.",
@@ -7172,7 +7172,7 @@
      [
       "O relatório considera os auxílios financeiros irrelevantes para a permanência.",
       "falso",
-      "cuja importância, contudo, não se questiona"
+      "auxílios financeiros, cuja importância, contudo, não se questiona"
      ],
      [
       "Poucos entrevistados recorreram à monitoria.",
@@ -9048,7 +9048,7 @@
      [
       "“Refri” e “niver” são palavras formadas por composição.",
       "falso",
-      "O encurtamento, muito comum entre os jovens, corta a palavra pela metade"
+      "O encurtamento, muito comum entre os jovens, corta a palavra pela metade: refrigerante vira refri, aniversário vira niver"
      ],
      [
       "Palavras como “portão” e “salão” já não transmitem a ideia de tamanho grande.",
@@ -9061,7 +9061,7 @@
      [
       "Segundo o texto, o sufixo -eiro deixou de formar palavras novas.",
       "falso",
-      "hoje produz concurseiro"
+      "O sufixo -eiro, que já nomeava ofícios antigos como padeiro e sapateiro, hoje produz concurseiro"
      ],
      [
       "Para a pesquisadora, o diminutivo permite pedir e reclamar sem confronto.",
@@ -9539,7 +9539,7 @@
      [
       "Segundo a narradora, no Brasil, “propina” é o dinheiro deixado para o garçom.",
       "falso",
-      "aqui significa suborno"
+      "A palavra propina, que no meu país é o dinheiro que deixamos para o garçom, aqui significa suborno"
      ],
      [
       "A narradora pretende voltar a morar na Argentina.",
@@ -9552,7 +9552,7 @@
      [
       "Em português, “escritório” designa o móvel onde se escreve.",
       "falso",
-      "não é o móvel onde escrevo estas linhas"
+      "escritório, para completar a confusão, não é o móvel onde escrevo estas linhas: esse é a escrivaninha"
      ]
     ],
     "hunt": {
@@ -9986,7 +9986,7 @@
      [
       "Em Cabo Verde, a maior parte da população usa o português no dia a dia.",
       "falso",
-      "o português fica reservado à escola, à administração e à imprensa"
+      "Em Cabo Verde e na Guiné-Bissau, o português divide o espaço com crioulos de base portuguesa, que a maioria da população usa no dia a dia"
      ],
      [
       "Palavras como “cafuné” e “caçula” vêm de línguas do grupo banto.",
@@ -9995,7 +9995,7 @@
      [
       "O Acordo Ortográfico de 1990 pretendia unificar também a pronúncia.",
       "falso",
-      "nem era essa a intenção"
+      "O Acordo Ortográfico de 1990 tentou aproximar a escrita dos países lusófonos, mas não apagou as diferenças — nem era essa a intenção."
      ],
      [
       "Nas escolas portuguesas, os alunos estudam o português do Brasil.",
@@ -10455,7 +10455,7 @@
      [
       "Para o autor, a tarifa zero deveria começar imediatamente em todas as linhas.",
       "falso",
-      "a implantação da gratuidade por etapas"
+      "a implantação da gratuidade por etapas, começando pelos domingos, pelos estudantes e pelas linhas que atendem os bairros mais pobres"
      ],
      [
       "O autor já foi vereador da cidade.",
@@ -11833,7 +11833,7 @@
      [
       "Segundo Marta, “chutar o balde” significa morrer.",
       "falso",
-      "é desistir de tudo, perder a paciência de vez"
+      "Quem conhece o inglês “kick the bucket” pode achar que chutar o balde também é morrer, mas em português é outra coisa: é desistir de tudo, perder a paciência de vez."
      ],
      [
       "A expressão “cair a ficha” vem da época dos telefones públicos.",

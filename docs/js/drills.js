@@ -56,6 +56,27 @@
     var c = Rv.choice({ id: it.id, type: "cloze", prompt: it.prompt, stem: it.stem, answer: a, accept: it.accept || [a] }, { week: it.week || it.wk || 52 });
     return c && c.options.length >= 3 ? c.options : it.options;
   }
+  /* A dictation, without writing it: what is heard is put together with its own
+     words and two more that sound like one of them (real words of the course).
+     One or two words are still written: there the spelling is what is learnt. */
+  var OIDAS = null;
+  function oidoFichas(it, map) {
+    if (!it || it.type !== "dictation" || !Frasi || !Frasi.tileWords) return it;
+    var own = Frasi.tileWords(it.answer), key = function (w) { return Frasi.words(w).join(" "); };
+    if (own.length < 3) return it;
+    if (!OIDAS) {
+      OIDAS = {};
+      Object.keys(map || {}).forEach(function (id) { var x = map[id]; if (x && (x.type === "translate" || x.type === "dictation") && x.dir !== "it-es") Frasi.tileWords(x.answer).forEach(function (w) { if (w.length > 2 && /^\p{L}+$/u.test(w)) OIDAS[w] = key(w); }); });
+      OIDAS = Object.keys(OIDAS).map(function (w) { return [w, OIDAS[w]]; });
+    }
+    var have = {}, near = []; own.forEach(function (w) { have[key(w)] = 1; });
+    own.forEach(function (w) {
+      var k = key(w); if (k.length < 3) return;
+      OIDAS.forEach(function (o) { if (!have[o[1]] && Math.abs(o[1].length - k.length) < 2 && o[1][0] === k[0] && Engine.editDistance(o[1], k) === 1) near.push(o); });
+    });
+    var extra = []; shuffle(near).forEach(function (o) { if (extra.length < 2 && !have[o[1]]) { have[o[1]] = 1; extra.push(o[0]); } });
+    return Object.assign({}, it, { type: "tiles", oido: true, tiles: shuffle(own.concat(extra)), prompt: "Escuchá y armá lo que oís." + (extra.length ? " Sobran " + (extra.length === 1 ? "una ficha" : "dos fichas") + "." : ""), prompt_es: "" });
+  }
   function mixOptions(it) {
     if (!it || !it.options || it.options.length < 2 || it.mixed) return it;
     var yes = String((root.LANG && root.LANG.exam && root.LANG.exam.yes) || "").toLowerCase();
@@ -1469,7 +1490,7 @@
 
   var api = {
     shuffle: shuffle,
-    mixOptions: mixOptions,
+    mixOptions: mixOptions, oidoFichas: oidoFichas,
     sample: sample,
     itemsById: itemsById,
     conjugationDrill: conjugationDrill,

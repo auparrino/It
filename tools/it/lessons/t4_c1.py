@@ -70,8 +70,7 @@ EXTRA_BLOCKS = {
    ["*Non sarà mica* arrabbiato?", "¿No estará enojado, no?"],
    ["*Sarà*, ma non ci credo.", "Puede ser, pero no lo creo."]]},
         {"h": "Come se niente fosse",
-  "r": ("*Come se* va siempre con *fosse* o *avesse*: ***come se** niente **fosse***, como si "
-   "nada; ***come se** non lo **sapessi***, como si no lo supiera."),
+  "r": ("*Come se* va siempre con las formas del tipo *fosse*, *sapessi*, *avesse detto*. ***Come se** niente **fosse*** es como si nada. ***Come se** non lo **sapessi*** es como si no lo supiera."),
   "ex": [["È entrato *come se niente fosse*.", "Entró como si nada."],
    ["Mi guarda *come se avessi detto* una sciocchezza.", "Me mira como si hubiera dicho una pavada."],
    ["Fai *come se fossi* a casa tua.", "Hacé de cuenta que estás en tu casa."]]},

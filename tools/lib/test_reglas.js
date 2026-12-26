@@ -224,12 +224,6 @@ pack.LANGS.forEach(function (code) {
   R.fromLesson(sl, lw2, qz);
   var lid = Object.keys(sl.own).filter(function (id) { return id.indexOf("own:lez:12:") === 0; })[0];
   ok(!!lid && sl.own[lid].it.options.length >= 2, tag + "un chequeo fallado de la lección entra al repaso");
-  var t = ctx.Suoni && ctx.Suoni.dgFor(12);
-  if (t) {
-    var n = R.fromDictogloss(sl, t, { missed: t.chunks.slice(0, 2), found: [] }, 12);
-    var dgs = Object.keys(sl.own).filter(function (id) { return id.indexOf("own:dg:") === 0; });
-    ok(n === dgs.length && n >= 1 && dgs.every(function (id) { return /___/.test(sl.own[id].it.stem); }), tag + "los bloques del dictogloss vuelven como hueco (" + n + ")");
-  }
   if (ctx.CTest) {
     var text = "Questa è la prima frase del testo. Poi arriva la seconda frase con molte parole diverse e lunghe. E la terza chiude tutto quanto il discorso.";
     var built = ctx.CTest.build(text, "ctest");

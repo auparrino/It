@@ -380,7 +380,7 @@
         ["Antes, todos los días. (Κάθε μέρα)", "Κάθε μέρα έγραφα στον Νίκο. ~ Έγραφα στον Νίκο κάθε μέρα.", "Todos los días le escribía a Nikos.", "Seguido, y en el pasado: *έγραφα*."],
         ["Ayer, una vez. (Χθες)", "Χθες έγραψα στον Νίκο.", "Ayer le escribí a Nikos.", "Una vez, y en el pasado: *έγραψα*."]] },
       { id: "el-oti", week: 24, b: 2, t: "Creo que viene, quiero que venga", de: "Ο Νίκος έρχεται.", es: "ότι, να, αν", pasos: [
-        ["Empezá con «Νομίζω».", "Νομίζω ότι ο Νίκος έρχεται. ~ Νομίζω ότι έρχεται ο Νίκος.", "Creo que Nikos viene.", "Lo que se cree: *ότι*, y el verbo no cambia."],
+        ["Empezá con «Νομίζω».", "Νομίζω ότι ο Νίκος έρχεται. ~ Νομίζω ότι έρχεται ο Νίκος. ~ Νομίζω πως ο Νίκος έρχεται. ~ Νομίζω πως έρχεται ο Νίκος.", "Creo que Nikos viene.", "Lo que se cree: *ότι*, y el verbo no cambia."],
         ["Ahora con «Θέλω».", "Θέλω να έρθει ο Νίκος. ~ Θέλω ο Νίκος να έρθει. ~ Θέλω να 'ρθει ο Νίκος.", "Quiero que venga Nikos.", "Lo que se quiere: *να*, con *έρθει*."],
         ["Ahora con «Δεν ξέρω»: no sabés si viene.", "Δεν ξέρω αν ο Νίκος έρχεται. ~ Δεν ξέρω αν έρχεται ο Νίκος. ~ Δεν ξέρω αν θα έρθει ο Νίκος. ~ Δεν ξέρω αν ο Νίκος θα έρθει.", "No sé si viene Nikos.", "La pregunta de sí o no: *αν*."]] },
       { id: "el-chtistike", week: 29, b: 0, t: "La casa fue construida", de: "Έχτισαν το σπίτι το 1900.", es: "χτίστηκε, χτίστηκαν, θα χτιστεί", pasos: [

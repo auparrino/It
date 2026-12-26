@@ -51,7 +51,7 @@
   // before calibration.  Measured on the simulation: a lesson session is
   // up to twelve steps; a round, twelve items; Dominala, thirty.
   var MISSION_MIN = {
-    lez: 4, vocab: 4, vocab2: 3, vocab3: 3, play: 4, mas: 4, taller: 4, crece: 3, pieza: 3, contesta: 3, play2: 7, scrivi: 8, scene: 3, suoni: 4, dictogloss: 8,
+    lez: 4, vocab: 4, vocab2: 3, vocab3: 3, play: 4, mas: 4, taller: 4, crece: 3, pieza: 3, contesta: 3, play2: 7, scrivi: 8, scene: 3, suoni: 4, dictogloss: 6,
     ponte: 3, falsi: 3, capire: 3, "b-forme": 4, "b-tr": 4, "b-gap": 4, duello: 3,
     parla: 8, debil: 5, storia: 6, "tr-asc": 10, radio: 7, "tr-scr": 25, review: 0, micro: 0, fuera: 15,
     pausa: 3, biblio: 8, facile: 6, boss: 8, tappa: 12, esame: 45

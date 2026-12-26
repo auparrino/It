@@ -157,5 +157,5 @@ if (ctx.Taller) {
 }
 // las frases de todos los días, escena por escena
 if (ctx.Frasi && ctx.Frasi.SCENES) ctx.Frasi.SCENES.forEach(function (e) { ctx.Frasi.ofScene(e.id).forEach(function (p) { add(p.it); }); });
-if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
+if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) { add(dgt.text); if (ctx.Escucha) ctx.Escucha.oraciones(dgt.text).forEach(add); } }
 process.stdout.write(JSON.stringify(out));

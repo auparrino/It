@@ -43,6 +43,6 @@ E | ___ gesagt gefällt mir das Bild nicht. (sinceramente) | Ehrlich / Kurz / Ge
 Q | Acortá la primera parte. | Nachdem sie in Köln angekommen war, rief sie an. → In Köln …, rief sie an. | In Köln angekommen, rief sie an. | Se van *nachdem*, *sie* y *war*: queda el participio al final de su parte.
 X | Zu Hause angekommen, {er rief=rief er} seine Mutter an. | Lo de antes de la coma ocupa el primer lugar: después, el verbo.
 P | ¿Quién llegó? | In Berlin angekommen, suchte Lena ein Hotel. | Lena / el hotel / no se sabe | El que hace lo de después de la coma es también el que llegó.
-D | Die im Park spielenden Kinder sind laut. | Dos veces *die… Kinder*, con *im Park spielenden* en el medio.
+D | Die im Park spielenden Kinder sind laut. | *Die … Kinder*, y en el medio va lo que dice cuáles son: *im Park spielenden*.
 D | Der gestern angekommene Brief ist für dich. | *Der … Brief*: todo lo del medio dice cuál.
 T | los libros comprados ayer (en una sola frase, sin relativa) | die gestern gekauften Bücher | *Gestern* primero, y *gekauft* + *-en* pegado a *Bücher*.

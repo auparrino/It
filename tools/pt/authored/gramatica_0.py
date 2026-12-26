@@ -159,8 +159,7 @@ cl(6, 2, AV, "Eu ___ (seguir) você no Instagram, mas você não me segue.", "si
    "*seguir*: *eu sigo*, *você segue*. La *e* pasa a *i* solo en *eu*; en las demás personas queda "
    "*e*, sin diptongo («sigue» es castellano).")
 cl(6, 2, AV, "Eu ___ (sentir) muita saudade de Buenos Aires.", "sinto",
-   "*sentir*: *eu sinto*, *ele sente*. Ojo: *sento* es de *sentar* (me siento en la silla). «Siento» "
-   "con diptongo no existe.")
+   "*sentir*: *eu sinto*, *ele sente*. Ojo: *sento* es de *sentar* (me siento en la silla). *Siento* no existe en portugués.")
 fx(6, 2, AV, "No inverno eu sento muito frio.", "sento", "sinto", "verbo_irregular",
    "«Siento frío» es *sinto frio* (de *sentir*). *Sento* es de *sentar*: *eu me sento aqui* (me "
    "siento acá).")

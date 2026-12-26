@@ -58,7 +58,7 @@
     "duel:sollwill": [[37, "soll: dicen que…"], [37, "will: él dice que…"]],
     "duel:nachnachdem": [38, "Cuándo: bei, nach, vor, während, seit"],
     "duel:schnellschnelle": [38, "El adverbio se vuelve adjetivo; la preposición se queda"],
-    "duel:aufvon": [[48, "Adjetivos con auf, über y an"], [48, "Adjetivos con von, mit, für, zu y um"]],
+    "duel:aufvon": [[48, "Adjetivos con auf, über y an"], [48, "Adjetivos con von, mit, für, zu, um y auf"]],
     "duel:istzuhatzu": [[49, "sein + zu: se puede, se debe"], [49, "haben + zu y el participio con zu"]],
     "duel:wasdas": [[50, "Lo cual: was, womit, wodurch, wobei"], [24, "was: alles, was…"]],
     "duel:firmaunterschrift": [51, "Falsos amigos con el castellano"],

@@ -149,9 +149,9 @@ WEEK = {
                 "more": ["Vas a oír también la media pegada a la hora: *δυόμισι* (2:30), *τρεισήμισι* (3:30). Con *δύο και μισή* te entienden siempre."],
                 "q": [
                     q("¿Qué hora es *τρεις και μισή*?", "3:30", ["3:30", "2:30", "3:15"],
-                      why="*μισή* es «media»: las tres y media; las 2:30 son *δύο και μισή*."),
+                      why="*μισή* es «media»: las tres y media. Las 2:30 son *δύο και μισή*."),
                     q("¿Qué hora es *οκτώ παρά τέταρτο*?", "7:45", ["7:45", "8:15", "8:45"],
-                      why="*παρά* resta: ocho menos cuarto, 7:45; las 8:15 son *οκτώ και τέταρτο*."),
+                      why="*παρά* resta: ocho menos cuarto, 7:45. Las 8:15 son *οκτώ και τέταρτο*."),
                     q("¿Cómo se dice «y cuarto»?", "και τέταρτο", ["και τέταρτο", "και μισή", "παρά τέταρτο"],
                       why="*και* suma, «y cuarto»; *παρά τέταρτο* es «menos cuarto»."),
                 ],

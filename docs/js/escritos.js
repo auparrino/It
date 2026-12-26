@@ -78,7 +78,7 @@
     if (src.as) return !!(((state.tramo || {}).asc || {})[src.as]);
     return !!(state.dictogloss || {})[src.dg];
   }
-  var KIND = { lectura: "Lectura", larga: "Lectura larga", dictogloss: "Dictogloss", escucha: "Escucha transcripta" };
+  var KIND = { lectura: "Lectura", larga: "Lectura larga", dictogloss: "Escucha de la semana", escucha: "Escucha transcripta" };
 
   /* ----------------------------------------------------------- pasajes */
 

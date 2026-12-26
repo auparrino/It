@@ -1266,7 +1266,7 @@ LESSONS = {
     "stem": "A conta está ___.",
     "answer": "paga",
     "options": ["paga", "pago", "pagos"],
-    "why": "Con *estar* va el participio corto, y concuerda con *a conta*: *paga*."}],
+    "why": "*Pagar* tiene dos formas, *pagado* y *pago*. Con *estar* va la corta, *pago*, que acá cambia a *paga* porque habla de *a conta*."}],
   "r": ("Igual que en castellano. *O museu **foi** fechado em 2020* cuenta lo que pasó. *O museu "
    "**está** fechado hoje* cuenta cómo está."),
   "ex": [["O museu *foi fechado* em 2020.", "El museo fue cerrado en 2020. (acción)"],

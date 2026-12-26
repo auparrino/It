@@ -451,7 +451,7 @@
         ["Morale della favola: mai fidarsi delle app.", "Moraleja: nunca confiar en las apps.", "*Morale della favola* = moraleja (literal «moral de la fábula»). *Mai* + infinitivo para consejos generales. *Fidarsi di*: *delle app*. *App* es invariable.", "n"],
         ["E indovina chi c'era?", "¿Y adiviná quién estaba?", "*Indovina* = adiviná (imperativo). *C'era* = había, estaba: imperfecto de *c'è*. Patrón: *indovina cosa ho trovato!*", "n"],
         ["Mi sono sentito morire.", "Me quería morir.", "*Sentirsi* + infinitivo = sentirse morir: *mi sono sentito morire*. Es una exageración muy común. Va con *essere*: una mujer dice *mi sono sentita*.", "n"],
-        ["Alla fine è andata bene.", "Al final salió bien.", "*Alla fine* = al final. *È andata*: *andare* impersonal en femenino, «la cosa fue». Donde decimos «salió bien», con *essere*.", "n"],
+        ["Alla fine è andata bene.", "Al final salió bien.", "*Alla fine* = al final. *È andata* quiere decir «la cosa fue», por eso va en femenino. Es nuestro «salió bien», y se arma con *essere*.", "n"],
         ["Roba da matti!", "¡Cosa de locos!", "*Roba* = cosas (coloquial). *Da* + sustantivo = propio de: *roba da matti* = cosa de locos. Patrón: *roba da ricchi*.", "c"],
         ["Se l'avessi saputo, sarei rimasto a casa.", "Si lo hubiera sabido, me habría quedado en casa.", "Periodo hipotético del pasado: congiuntivo trapassato (*avessi saputo*) + condizionale passato (*sarei rimasto*), como «si lo hubiera sabido, me habría quedado». *Rimanere* va con *essere*.", "n"],
         ["Ci siamo fatti una risata.", "Nos reímos un rato.", "*Farsi una risata* = reírse un rato: «nos hicimos una risa». Va con *essere*: *ci siamo fatti*. Patrón: *facciamoci un caffè*.", "c"],

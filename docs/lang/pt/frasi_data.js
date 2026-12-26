@@ -22,7 +22,7 @@
     { id: "oi", week: 1, emoji: "👋", name: "Primeiros passos",
       blurb: "Saludar, presentarte y despedirte como un carioca.",
       phrases: [
-        ["Oi, tudo bem?", "Hola, ¿todo bien?", "*Tudo bem?* es literalmente «¿todo bien?», sin verbo: el *está* se cae. Se contesta con el mismo bloque: *tudo bem, e você?* Mismo molde con otro adjetivo: *tudo certo?*, *tudo tranquilo?* Ojo: *tudo* (todo, solo), no «todo»."],
+        ["Oi, tudo bem?", "Hola, ¿todo bien?", "*Tudo bem?* es literalmente «¿todo bien?», sin verbo: el *está* se cae. Se contesta con el mismo bloque: *tudo bem, e você?* Mismo molde con otro adjetivo: *tudo certo?*, *tudo tranquilo?* Ojo: cuando «todo» va solo es *tudo*. *Todo* va delante de otra palabra: *todo dia*."],
         ["Tudo bem, e você?", "Todo bien, ¿y vos?", "Repetís el saludo como respuesta y lo devolvés con *e você?* (¿y vos?), sin verbo. El *você* brasileño es tu «vos», pero conjuga como «usted»: *você está*, *você é*. Molde: *bem, e você?*, *tudo ótimo, e você?*"],
         ["Tudo ótimo!", "¡Todo genial!", "*Tudo* + adjetivo, sin verbo: la versión entusiasta de *tudo bem*. *Ótimo* viene del latín *optimus*: buenísimo, más fuerte que *bom*. Molde: *tudo certo*, *tudo tranquilo*, *tudo joia* (coloquial). *Tudo*, nunca «todo», cuando va solo."],
         ["Bom dia!", "¡Buen día!", "*Bom* (bueno) + *dia* (masculino), en singular: «buen día», igual que en el Río de la Plata. Con sustantivo femenino cambia: *boa tarde*, *boa noite*, y nunca van en plural. La *m* final no suena como m: nasaliza la *o*."],

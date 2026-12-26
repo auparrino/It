@@ -188,7 +188,7 @@ PAROLE_PONTE = {
         ["destra", "derecha", "La farmacia è a destra.",
          "*A destra* = a la derecha; *sulla destra* = a mano derecha. En política también: *la destra*, *di destra*."],
         ["sinistra", "izquierda", "Il bagno è in fondo a sinistra.",
-         "*A sinistra*, *sulla sinistra*. No tiene nada de «siniestro»: es la mano izquierda. *In fondo a sinistra* = al fondo a la izquierda."],
+         "*A sinistra*, *sulla sinistra*. Acá no tiene nada de «siniestro»: es la mano izquierda. *In fondo a sinistra* = al fondo a la izquierda."],
         ["dritto", "derecho (sin doblar)", "Vai sempre dritto e arrivi in piazza.",
          "*Sempre dritto* = todo derecho. También se escribe *diritto*. «Derecho» (ley) es *il diritto*; la mano derecha es *destra*."],
         ["angolo", "esquina; rincón", "Il bar è all'angolo.",

@@ -1402,7 +1402,7 @@ LESSONS = {
    "importância **àquilo***. Con *este* y *esse* no: *fui **a este** bar*."),
   "ex": [["Fui *àquele* boteco da Lapa.", "Fui a aquel bar de Lapa."],
    ["Refiro-me *àquela* reunião.", "Me refiero a aquella reunión."],
-   ["Não dei importância *àquilo*.", "No le di importancia a eso."],
+   ["Não dei importância *àquilo*.", "No le di importancia a aquello."],
    ["Fui *a* esta praia uma vez.", "Fui a esta playa una vez (sin crase)."]]},
 
  {"h": "À noite, às vezes, à vontade",

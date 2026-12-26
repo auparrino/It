@@ -9134,7 +9134,7 @@
         "wirklichkeit": "realidad",
         "übersehen": "pasado por alto",
         "befehlen": "damos órdenes",
-        "fluchen": "puteamos, maldecimos",
+        "fluchen": "insultamos, decimos malas palabras",
         "witze": "chistes",
         "untersuchungen": "investigaciones",
         "erschienen": "se publicaron",

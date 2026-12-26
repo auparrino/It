@@ -194,7 +194,7 @@ WEEK = {
                     ["*Αν έπαιρνα* το δάνειο, *θα άνοιγα* ένα κατάστημα. Αλλά η τράπεζα λέει όχι.", "Si sacara el préstamo, abriría un negocio. Pero el banco dice que no."],
                     ["*Αν είχα πάρει* το δάνειο, *θα είχα ανοίξει* ένα κατάστημα.", "Si hubiera sacado el préstamo, habría abierto un negocio."],
                 ],
-                "warn": "Las dos mitades van del mismo tipo. *Αν κέρδιζα, θα αγοράσω* las mezcla.",
+                "warn": "*Αν κέρδιζα, θα αγοράσω* está mal: algo que solo imaginás no puede terminar en un «voy a comprar».",
                 "q": [
                     q("«Si ganara, compraría» es…", "αν κέρδιζα, θα αγόραζα", ["αν κέρδιζα, θα αγόραζα", "αν κερδίσω, θα αγοράσω", "αν κέρδιζα, θα αγοράσω"],
                       why="Lo imaginado va con dos imperfectos, y *θα* solo en la segunda mitad."),

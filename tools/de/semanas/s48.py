@@ -64,7 +64,7 @@ WEEK = {
                 ],
             },
             {
-                "h": "Adjetivos con von, mit, für, zu y um",
+                "h": "Adjetivos con von, mit, für, zu, um y auf",
                 "r": ("Cada adjetivo trae su palabra. «Conforme con» es *zufrieden **mit*** y «dependiente de» "
     "es *abhängig **von***. «Responsable de» es *verantwortlich **für*** y «preocupado por», "
     "*besorgt **um***."),
@@ -91,7 +91,7 @@ WEEK = {
                       why="*zufrieden* va con *mit* y dativo. *von* sería el calco de otra preposición."),
                     q("Completá: *Er ist ___ seinen Eltern abhängig.*", "von", ["von", "an", "auf"],
                       why="*abhängig von* + dativo: *von seinen Eltern*. Acá «de» sí es *von*."),
-                    q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "über"],
+                    q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "von"],
                       why="*besorgt um* + acusativo: preocupado por alguien. Tienta *für*, por nuestro «por»."),
                 ],
             },

@@ -70,7 +70,7 @@
     { lang: "diagnosi.js" }, { core: "corrector.js" }, { lang: "scrivi.js" },
     { core: "banca.js" }, { lang: "freq_data.js" }, { core: "frequenza.js" },
     { lang: "ascolto_data.js" }, { lang: "dictogloss_data.js" }, { lang: "esame_data.js" }, { lang: "voci_cv_data.js" }, { lang: "audio_data.js" },
-    { core: "suoni.js" },
+    { core: "suoni.js" }, { lang: "escucha_data.js" }, { core: "escucha.js" },
     { core: "ubicacion.js" },
     { lang: "duelli_data.js" }, { core: "duelli.js" },
     { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { lang: "eligiendo_data.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js" }, { core: "verbos.js" }, { lang: "enredos_data.js" }, { core: "vinetas.js" }, { core: "vinetas_dic.js" }, { lang: "contrastes_data.js" }, { core: "contrastes.js" }, { core: "enredos.js" }, { lang: "claves_data.js" }, { core: "claves.js" },

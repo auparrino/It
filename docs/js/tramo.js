@@ -456,7 +456,7 @@
         (tts ? '<div class="row" style="margin-top:10px"><button class="btn" id="trplay">🔊 Escuchar de nuevo con el texto</button><button class="tab" id="trstop">⏹</button></div>' : "") +
         glossHtml(a.gloss) + "</div>" +
         // «Tu amiga no entendió»: contarlo en castellano (mediacion.js, opcional)
-        (rad && root.Mediacion ? root.Mediacion.html(H.state(), "radio:" + cur.week) : "") +
+        // (no summary of what was heard: nobody wanted to write it)
         '<div class="row" style="margin-top:12px"><button class="btn" id="trdone">Listo</button>' +
         (rad ? '<button class="tab" id="trredo">🔁 Responder otra vez</button>' : '<button class="tab" id="trwrite">🖋️ Ir a la tarea</button>') + "</div>";
     }

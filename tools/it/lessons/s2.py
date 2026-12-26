@@ -1425,10 +1425,9 @@ LESSONS = {
     "stem": "Sei pronto ___ partire?",
     "answer": "a",
     "options": ["a", "di", "da"],
-    "why": "*Pronto* pide *a*: *pronto a partire*. «Para» es calco."}],
-  "r": ("Cómo te sentís va con *di*: *sono contento **di** vederti*, *sono stanca **di** "
-   "aspettare*. Para qué estás listo o acostumbrado, con *a*: *siamo pronti **a** partire*, "
-   "*sono abituata **a** alzarmi presto*."),
+    "why": "Delante de un verbo, *pronto* va con *a*: *pronto a partire*. También se dice *pronto per partire*, pero *di* y *da* no van."}],
+  "r": ("Dos se apartan del castellano. «Listo para salir» se dice *pronto **a** partire* "
+    "(también existe *pronto **per** partire*). Y «interesado en» es *interessato **a***."),
   "table": {"head": ["Adjetivo", "Ejemplo", "Castellano"],
    "rows": [["contento di", "Sono contento di vederti.", "Me alegra verte."],
     ["stanco di", "Sono stanca di aspettare.", "Estoy cansada de esperar."],
@@ -1980,8 +1979,7 @@ LESSONS = {
 
  {"h": "Tres errores con los verbos",
   "r": ("Tres cosas para revisar. Es *mi **sono** lavato*, nunca con *ho*. *Parleremo* es "
-   "«hablaremos» y *parleremmo*, «hablaríamos». Y después de *quando* va futuro: *quando "
-   "arriverai*."),
+   "«hablaremos» y *parleremmo*, «hablaríamos». Y si hablás de algo que todavía no pasó, después de *quando* va futuro: *quando arriverai*."),
   "ex": [["Stamattina *mi sono alzato* tardi.", "Hoy a la mañana me levanté tarde."],
    ["Domani *parleremo* con lui.", "Mañana vamos a hablar con él."],
    ["*Parleremmo* volentieri con lui.", "Hablaríamos con gusto con él."],

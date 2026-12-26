@@ -1,5 +1,5 @@
 /* Sons, dictogloss, voces y capa de frecuencia: datos íntegros, sesiones que
-   se arman, puntuación del dictogloss, voces de Lingua Libre (portugués),
+   se arman, voces de Lingua Libre (portugués),
    Common Voice vacío pero funcional, cobertura y verificador léxico.
    Run: node tools/pt/test_suoni.js  */
 var fs = require("fs"), path = require("path");
@@ -143,20 +143,12 @@ Dg.TESTI.forEach(function (t) {
   ok(n >= 50 && n <= 110, "entre 50 y 110 palabras: semana " + t.week + " (" + n + ")");
   ok(t.title && t.es && t.level && t.keywords.length >= 6, "título, resumen, nivel y palabras clave: " + t.week);
   ok(t.chunks.length === 6 && new Set(t.chunks).size === 6, "seis bloques: semana " + t.week);
-  t.chunks.forEach(function (c) {
-    ok(S.chunkFound(c, t.text), "bloque en el texto: " + t.week + " / " + c);
-  });
   t.keywords.forEach(function (k) {
     ok(S.norm(t.text).indexOf(S.norm(k)) >= 0, "palabra clave en el texto: " + t.week + " / " + k);
   });
-  ok(S.dgScore(t, t.text).pct === 100, "el texto entero recupera todo: " + t.week);
-  ok(S.dgScore(t, "olá").found.length === 0, "nada no recupera nada: " + t.week);
   ok(!/\b(idéia|vôo|lingüiça|pára|pêlo|heróico|assembléia|européia|jóia)\b/i.test(t.text), "ortografía del Acuerdo de 1990: " + t.week);
 });
 ok(S.dgFor(13) === null && S.dgFor(26) === null && S.dgFor(39) === null && S.dgFor(11), "semanas de jefe sin texto");
-ok(S.chunkFound("a gente se vê amanhã", "a gente se vê logo amanhã") && S.chunkMatch("a gente se vê amanhã", "amanhã a gente se vê") === "variant" && !S.chunkFound("a gente se vê amanhã", "olá, tudo bem"), "orden y ventana: en otro orden cuenta, con el bloque original a la vista");
-ok(S.chunkFound("caça", "caca") && S.chunkFound("pau-brasil", "pau brasil") && S.chunkFound("não sei, não", "Não sei não"), "sin tildes, ç, guiones ni comas");
-ok(S.chunkFound("tinha percebido", "tinha percebdo"), "un error de tipeo perdonado en palabras largas");
 
 /* ------------------------------------------------ frecuencia (opcional) */
 optional("frequenza", function () {

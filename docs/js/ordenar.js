@@ -1,6 +1,6 @@
 /*
  * «Ordená el texto»: los párrafos (o las oraciones) de un texto que ya
- * leíste o que reconstruiste en el dictogloss, desordenados, para volver a
+ * leíste o escuchaste, desordenados, para volver a
  * armarlo.  Es la tarea de cohesión de los exámenes (Celpe-Bras, CELI):
  * lo que ordena un texto son los conectores (después, pero, así que), el
  * tiempo (a la mañana, a la noche, al día siguiente) y lo que remite a algo

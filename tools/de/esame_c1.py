@@ -142,7 +142,7 @@ EXAMEN = [
 
     # ------------------------------------------------------------ versión C
     c("C", T3, "Kaum jemand faltet heute noch eine Karte auf, ___ das Handy den Weg kennt.", "weil",
-      "El verbo está al final (*kennt*): *weil* o *da*.", "da"),
+      "El verbo está al final (*kennt*). Va *weil* o *da* (porque), y también *seit* (desde que) o *wenn* (cuando).", "da"),
     c("C", T3, "Das Handy irrt sich selten, und wir verlassen uns ___. (en eso)", "darauf",
       "*Sich verlassen auf*. Como se habla de una cosa y no de una persona, *auf* + *es* es *darauf*."),
     c("C", T3, "In einem Versuch ___ Autofahrer gebeten, den Weg aus dem Kopf zu zeichnen.", "wurden",

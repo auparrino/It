@@ -729,7 +729,7 @@
     registro: {
       f: "**Formal**: con usted, en una oficina o con desconocidos.",
       n: "**Neutro**: sirve con cualquiera.",
-      c: "**Coloquial**: con amigos y conocidos. En una oficina o en una carta, no.",
+      c: "**De vos**: con la gente a la que tratás de vos. A un desconocido grande o en una carta formal, no.",
       e: "**Solo por escrito**: cartas, mails formales y trámites. Hablando suena raro."
     },
     // Cloze: palabras demasiado comunes para ser la que hay que recordar.

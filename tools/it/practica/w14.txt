@@ -9,7 +9,7 @@ T | ¿Te gustan los perros? | Ti piacciono i cani? ~ A te piacciono i cani? | So
 P | ¿Quién le gusta a quién? | Piaci a Luca. | vos le gustás a Luca / Luca te gusta a vos / a Luca le gusta algo | *Piaci* es «vos gustás».
 # 1
 E | A me piace, a ___ no. (a él) | lui / gli / lo | Para comparar, después de *a*: *lui*.
-X | {Mi non=Non mi} piace la pioggia. (lluvia) | El *non* va primero de todo: *non mi piace*.
+X | {Mi non=Non mi} piace la pioggia. (lluvia) | El *non* va antes del *mi*: *non mi piace*.
 T | A mí me gusta, a ella no. | A me piace, a lei no. | Al comparar, *a me* y *a lei*.
 T | A Marco no le gusta bailar. | A Marco non piace ballare. ~ Non piace ballare a Marco. | Con *a Marco* ya está: no se repite *gli*.
 # 2

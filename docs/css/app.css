@@ -1395,3 +1395,17 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 .an-caja > b, .hi-caja > b { display: block; font-size: 1.08rem; margin: 2px 0 6px; }
 .hi-caja .fila { width: 100%; }
 .el-falta { display: inline-block; min-width: 3.2em; text-align: center; border-bottom: 2px solid currentColor; opacity: .45; }
+
+/* La escucha de la semana (escucha.js) */
+.es-t { font-size: 1.12rem; line-height: 1.95; margin: 14px 0; }
+.es-o { margin: 0 0 8px; }
+.es-say { border: 0; background: color-mix(in srgb, var(--prim, #0f5aa8) 12%, transparent); color: inherit; border-radius: 50%; width: 34px; height: 34px; padding: 0; vertical-align: middle; cursor: pointer; }
+.es-w { border: 0; background: transparent; color: inherit; font: inherit; padding: 2px 1px; border-radius: 6px; cursor: pointer; }
+.es-w.on { background: var(--sol, #f7d774); color: #1b2436; padding: 2px 5px; font-weight: 700; }
+.es-c { border-radius: 6px; padding: 1px 5px; }
+.es-c.si { background: color-mix(in srgb, #1e8a4c 18%, transparent); }
+.es-c.no { background: color-mix(in srgb, #c94a1f 18%, transparent); }
+.es-c.demas { text-decoration: underline wavy #c94a1f; }
+.es-pie { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); background: var(--hoja, var(--k-card)); padding: 8px 0; }
+.es-n { margin: 0 0 6px; font-weight: 700; text-align: center; }
+.es-f small { display: block; }

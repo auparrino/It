@@ -2340,6 +2340,12 @@
   ],
   "s:r12-05:d": [
    "Una marca qualsiasi."
+  ],
+  "s:r15-02b:f": [
+   "i"
+  ],
+  "pi09-004": [
+   "un po' di"
   ]
  },
  "quitar": {
@@ -2847,5 +2853,6 @@
   "s:r11-01b:g": {
    "stem": "Vieni con noi domani? – ___ (¡Ni loco! / ¡Qué va!), domani c'è l'esame! – ___ (¡Ay, Dios!), l'avevo dimenticato!"
   }
- }
+ },
+ "porque": {}
 }

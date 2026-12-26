@@ -55,7 +55,7 @@ WEEK = {
             },
             {
                 "h": "Η μείωση, αναμένονται, χίλιες: la prensa y las cifras",
-                "r": "El diario prefiere las cosas a los verbos, ***η μείωση των** γεννήσεων*. «Se esperan» sigue a la cosa, ***αναμένονται** βροχές*. Un rumor va con ***φέρεται να***. Y mil cambia: ***χίλιες** φορές*.",
+                "r": "El diario prefiere nombrar la cosa antes que usar un verbo. En vez de «nacieron menos» pone ***η μείωση των** γεννήσεων*, la baja de los nacimientos.\nSi lo que se espera es más de uno, el verbo va en plural: ***αναμένονται** βροχές*, se esperan lluvias. Un rumor se cuenta con ***φέρεται να***, como nuestro «habría».\nY «mil» cambia según la palabra: ***χίλιες** φορές*, mil veces.",
                 "table": {"head": ["Cómo se cuenta", "Cómo lo dice la prensa"], "rows": [
                     ["Οι γεννήσεις μειώθηκαν.", "Μείωση των γεννήσεων"],
                     ["Πιστεύουν ότι ήρθαν δύο χιλιάδες άνθρωποι.", "Εκτιμάται ότι ήρθαν δύο χιλιάδες άνθρωποι."],

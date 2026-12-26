@@ -241,7 +241,7 @@ Wer Deutsch lernt, darf sich über diese Philosophie freuen. Eine Redewendung le
 """,
             "gloss": {
                 "käfer": "escarabajo", "wirklichkeit": "realidad", "übersehen": "pasado por alto", "befehlen": "damos órdenes",
-                "fluchen": "puteamos, maldecimos", "witze": "chistes", "untersuchungen": "investigaciones", "erschienen": "se publicaron",
+                "fluchen": "insultamos, decimos malas palabras", "witze": "chistes", "untersuchungen": "investigaciones", "erschienen": "se publicaron",
                 "gebrauch": "uso", "geheimen": "secreto", "inhalt": "contenido", "sprachspiel": "juego de lenguaje",
                 "schachtel": "caja", "hineinsehen": "miramos adentro de", "trösten": "consolamos",
                 "indem": "(indem man …:) por el solo hecho de", "wundert": "se extraña", "bedeutung": "significado",

@@ -23,7 +23,7 @@
     { id: "mezclar", n: 10, name: "Mezclar", para: "esta semana junto con las anteriores" }
   ];
   var PASA = 60;
-  var WRITE = { cloze: 1, translate: 1, conjugate: 1, plural: 1, numbers: 1, qa: 1, typed: 1, fixerr: 1, combina: 1, dictation: 1 };
+  var WRITE = { cloze: 1, translate: 1, conjugate: 1, plural: 1, numbers: 1, qa: 1, typed: 1, fixerr: 1, combina: 1 };
   var CHOOSE = { choice: 1, scopri: 1, garden: 1, listen: 1 };
 
   function byId(id) { return LISTA.filter(function (r) { return r.id === id; })[0] || null; }
