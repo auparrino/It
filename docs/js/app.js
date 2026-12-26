@@ -1359,6 +1359,15 @@
       if (state.silent && x[0] === "oido" || !x[1].some(function (y) { return y.week === wk; }) || x[1].filter(function (y) { return y.week <= wk; }).length < 6) return;
       out.push({ kind: x[0], arg: "", done: !!b && b.pct >= 80, opt: true, ico: x[2], title: x[3], sub: b ? "Tu mejor: " + b.pct + " %" : "Opcional · " + x[4] });
     });
+    // what costs most in this language, with another task than choosing a word (taller.js)
+    if (window.Taller && Taller.propios(wk) && Taller.hay(wk) >= 6) {
+      var tb = (state.taller || {})["s" + wk];
+      out.push({ kind: "taller", arg: "", done: !!tb && tb.pct >= 80, half: !!tb && tb.pct < 80, opt: true, ico: "🧰", title: "Taller: dónde va y dónde suena", sub: tb ? "Tu mejor: " + tb.pct + " %" : "Opcional · tocás el lugar de la palabra en la oración, o la sílaba más fuerte" });
+    }
+    if (window.Taller) Taller.escaleras(wk).forEach(function (x) {
+      var cb = (state.crece || {})[x.id];
+      out.push({ kind: "crece", arg: x.id, done: !!cb && cb.pct >= 60, half: !!cb && cb.pct < 60, opt: true, ico: "🪜", title: "La frase que crece: " + esc(x.t), sub: cb ? "Tu mejor: " + cb.pct + " %" : "Opcional · " + x.pasos.length + " vueltas a la misma oración: " + esc(x.es) });
+    });
     if (window.Debate) Object.keys(Debate.DATA).forEach(function (id) {
       var d = !!(state.debate || {})[id], ep = window.Puntate ? Puntate.byId(id) : null;
       if (!ep || !(state.puntate || {})[id] || !(seen[id] || (cur && !d))) return;
@@ -3595,7 +3604,7 @@
     else if (kind === "repleer") startRepLeer(arg);
     else if (kind === "sentido") startRound("sentido");
     else if (kind === "verbos") startRound("verbos", arg);
-    else if (kind === "oido" || kind === "calcos") startRound(kind, arg);
+    else if (kind === "oido" || kind === "calcos" || kind === "taller" || kind === "crece") startRound(kind, arg);
     else if (kind === "expediente" || kind === "enigma" || kind === "enredo" || kind === "cadena") { view.ep = arg; showScreen(kind); }
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
     else if (kind === "crase") showScreen("crase");
@@ -3873,6 +3882,8 @@
     else if (kind === "sentido") items = Sentido.sesion(state.unlocked || 1, state.cards);
     else if (kind === "prep") items = Prep.items(arg, state.unlocked || 1);
     else if (kind === "verbos") items = arg ? Verbos.items(arg, state.unlocked || 1) : Verbos.semana(state.unlocked || 1, state.cards);
+    else if (kind === "taller") items = Taller.semana(Math.min(view.week || 1, state.unlocked || 1), state.cards);
+    else if (kind === "crece") items = Taller.sube(arg);
     else if (kind === "oido") items = Finos.oido(state.unlocked || 1, state.cards);
     else if (kind === "calcos") items = Finos.calcos(state.unlocked || 1, state.cards);
     else if (kind === "fusion") items = Prep.fusion(state.unlocked || 1);
@@ -4173,7 +4184,10 @@
     if (it.type === "scopri" && it.data) {
       lead = '<div class="lead-ex data"><ol class="exs">' + it.data.map(function (d) { return "<li>" + glossifyAny(d) + "</li>"; }).join("") + "</ol></div>";
     }
-    if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
+    // «Taller»: the places between the words, or the syllables (taller.js)
+    if (it.crece) lead = '<p class="tl-paso">Paso ' + (it.crece.k + 1) + " de " + it.crece.n + (it.crece.k ? " · desde lo que quedó" : "") + '</p><p class="tl-es">' + esc(it.es) + "</p>";
+    if (it.lugar || it.fuerza) { body = Taller.html(it); stem = ""; }
+    else if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
       body = '<div class="options' + (it.type === "scopri" ? " rules" : "") + '">' + it.options.map(function (o, k) {
         return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas && String(it.vin[o] || "").charAt(0) !== "=" ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
       }).join("") + "</div>";
@@ -4252,7 +4266,7 @@
         '<button class="btn" id="send">' + UI.check + "</button></div>";
     }
 
-    var sayBtn = it.stemEs || it.fusion || it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" || !/\p{L}{2,}/u.test(String(it.stem || "").replace(/\([^)]*\)|_+/g, "")) ? "" :
+    var sayBtn = it.stemEs || it.fusion || it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" || it.lugar || it.fuerza || !/\p{L}{2,}/u.test(String(it.stem || "").replace(/\([^)]*\)|_+/g, "")) ? "" :
       ' <button class="tab" id="say" title="escuchar">🔊</button>';
 
     return hud() + fatigue +
@@ -4367,7 +4381,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
-    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido" || it.src === "caso" || it.src === "enredo") return false;   // the note says which use or which meaning it was
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido" || it.src === "caso" || it.src === "enredo" || it.src === "taller") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -4705,7 +4719,7 @@
   }
   // What was chosen and the right one, over the sheet and not under it.
   function aLaVista(cual) {
-    var hoja = $(cual || "#fb .feedback:not(.prompt)"), l = document.querySelectorAll(".opt.right, .opt.wrong");
+    var hoja = $(cual || "#fb .feedback:not(.prompt)"), l = document.querySelectorAll(".opt.right, .opt.wrong, [data-op].bien, [data-op].mal");
     if (!hoja || !l.length || getComputedStyle(hoja).position !== "fixed") return;
     // where it will be: it is still coming up
     var izq = hoja.getBoundingClientRect().left, top = window.innerHeight - hoja.offsetHeight, b = 0, a = 1e4;
@@ -5489,6 +5503,7 @@
         optEls[i].classList.add("wrong");
       } else if (optEls.length > 2) optEls[i].classList.add("fuera");     // the sheet needs the room: yours and the right one stay in sight
     }
+    if ((it.lugar || it.fuerza) && window.Taller) Taller.marca(it, given, app());
     var input = $("#ans");
     if (input) input.disabled = true;
     ["#tcheck", "#tclear", "#wsend", "#wans", "#easier", "#reveal", "#hcheck", "#send", "#fxsend", "#fxdel", "#fxin"].forEach(function (s) {
@@ -5739,7 +5754,7 @@
       return p;
     } catch (e) { return null; }
   }
-  var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", mas: "Más ejercicios", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
+  var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", mas: "Más ejercicios", taller: "Taller", crece: "La frase que crece", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
                     scene: "Frases", vocab: "Palabras de la semana", vocab2: "Más palabras", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
@@ -5944,7 +5959,7 @@
       duelExtra = pct >= 80 ? "🧶 Desenredados. Volvé en unos días: repartido es como queda." : "🧶 Vuelve en unos días, empezando por los que confundiste.";
     }
     // the card of a preposition and the pairs with another meaning: the best round is kept
-    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos" || round.kind === "oido" || round.kind === "calcos") {
+    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos" || round.kind === "oido" || round.kind === "calcos" || round.kind === "taller" || round.kind === "crece") {
       var box = state[round.kind] = state[round.kind] || {}, bk = round.arg || "s" + view.week, was = box[bk];
       box[bk] = { pct: Math.max(pct, was ? was.pct : 0), last: pct, at: Date.now() };
     }
@@ -9387,6 +9402,7 @@
     document.querySelectorAll("[data-opt]").forEach(function (b) {
       b.onclick = function () { answer(b.textContent); };
     });
+    document.querySelectorAll("[data-op]").forEach(function (b) { b.onclick = function () { answer(b.getAttribute("data-op")); }; });
 
     var send = $("#send"), input = $("#ans");
     // A beginner often copies the whole sentence into the blank: say what
