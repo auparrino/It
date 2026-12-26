@@ -132,7 +132,11 @@ WEEK = {
             {
                 "h": "-heit, -keit, -schaft",
                 "r": "*-heit* y *-keit* son nuestro «-dad»: *frei*, *die Frei**heit***, la libertad; *möglich*, *die Möglich**keit***, la posibilidad. *-schaft* junta personas o las une: *Freund*, *die Freund**schaft***, la amistad.",
-                "p": ["*-keit* va detrás de *-ig*, *-lich* y *-bar*. En casi todas las demás, *-heit*. Las tres son siempre femeninas."],
+                "p": [("*-keit* va detrás de *-ig*, *-lich* y *-bar*. En casi todas las demás, *-heit*. Las "
+     "tres son siempre femeninas."),
+    ("Dos finales sirven para decir que algo falta. *-los* es «sin»: *arbeitslos*, sin "
+     "trabajo; *kostenlos*, gratis. *-frei* es «libre de», y suena a ventaja: *zuckerfrei*, "
+     "sin azúcar; *autofrei*, sin autos.")],
                 "table": {"head": ["Sufijo", "Ejemplos"], "rows": [
                     ["-heit", "frei → Freiheit, krank → Krankheit, gesund → Gesundheit, sicher → Sicherheit"],
                     ["-keit", "möglich → Möglichkeit, schwierig → Schwierigkeit, dankbar → Dankbarkeit, einsam → Einsamkeit"],

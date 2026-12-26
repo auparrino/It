@@ -723,6 +723,9 @@ LESSONS = {
     "why": "*Pós-*, con acento, va siempre con guion: *pós-graduação*, *pós-guerra*."}],
   "r": ("Adelante van los mismos que en castellano: ***des**ligar*, apagar; ***re**ler*, releer. "
    "*Pré-*, *pós-* y *ex-* llevan guion: ***pós-**graduação*, ***ex-**namorado*."),
+  "p": [("*Bem-* y *mal-* dicen si algo está bien o mal hecho: *bem-educado*, *mal-educado*. "
+     "*Bem-* lleva casi siempre guion. *Mal* lo lleva solo delante de vocal, *h* o *l*: "
+     "*mal-humorado*, pero *malcriado*.")],
   "table": {"head": ["Prefijo", "Ejemplos", "Sentido"],
    "rows": [["des-", "desligar, desfazer, desconfiar", "negación, lo inverso"],
     ["re-", "refazer, reler, reabrir", "de nuevo"],
@@ -1074,6 +1077,9 @@ LESSONS = {
   "r": ("*Comprimento* es el largo, y *cumprimento*, el saludo. *Senão* es «si no, de lo "
    "contrario»: *corre, **senão** perde o ônibus*. *Se não*, separado, es «si no pasa algo»:"
    " ***se não** chover*."),
+  "p": [("Otro par: *sobre* es nuestro «sobre», y ***sob*** es «bajo». *Sob* casi siempre va con "
+     "algo que no se toca: ***sob** pressão*, bajo presión; ***sob** controle*, bajo control. "
+     "Si está abajo de la mesa, *embaixo da mesa*.")],
   "table": {"head": ["Portugués", "Castellano"],
    "rows": [["o comprimento", "el largo"],
     ["o cumprimento", "el saludo"],

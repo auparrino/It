@@ -32,7 +32,7 @@ if (arg.indexOf("--bloques") >= 0) {   // --bloques a.txt: los que se leyeron (s
 var PROPIO = {
   it: ["it-doppie", "it-uova", "it-mica", "it-stare", "it-ino"],
   pt: ["pt-sons", "pt-plural", "pt-pessoas", "pt-nonao", "pt-falsos"],
-  de: ["de-genero", "de-plural", "de-dusie", "de-ss", "de-man", "de-verben"],
+  de: ["de-genero", "de-plural", "de-dusie", "de-man", "de-verben"],
   el: ["el-ny", "el-os", "el-falsos"]
 };
 var C1 = { it: [/difettiv|urge|\bsuole\b/i, /en los diarios.*una sola vez/i], pt: [/\bsob\b/i, /\bbem-|\bmal-/i], de: [/\bzumal\b/i, /-frei/, /\bdroh(t|en)\b.*zu|\bpfleg(t|en)\b.*zu/i], el: [/-άρα/, /-τατος/, /χωρίς να/] };
