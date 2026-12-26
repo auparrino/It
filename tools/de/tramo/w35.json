@@ -221,21 +221,21 @@
   ],
   "gloss": {
    "eröffnet": "(eröffnen) inaugurado",
-   "schlange": "(die Schlange) cola, fila",
+   "Schlange": "(die Schlange) cola, fila",
    "lohnt": "(sich lohnen) vale la pena, rinde",
    "heißt": "(heißt es immer) eso dicen siempre",
-   "ortsvorsteherin": "(die Ortsvorsteherin) la que está al frente del pueblo",
+   "Ortsvorsteherin": "(die Ortsvorsteherin) la que está al frente del pueblo",
    "halt": "(dann machen wir es halt selbst) entonces lo hacemos nosotros y listo",
-   "genossenschaft": "(die Genossenschaft) cooperativa",
+   "Genossenschaft": "(die Genossenschaft) cooperativa",
    "klauen": "robar, afanar",
    "angestellt": "(fest angestellt) con contrato fijo",
    "freiwillig": "como voluntarios",
    "räumt": "(die Regale einräumen) acomoda la mercadería en los estantes",
-   "rente": "(die Rente) jubilación",
+   "Rente": "(die Rente) jubilación",
    "wisse": "(sie wisse nicht) que no sabe: lo dice ella, no la periodista",
    "nämlich": "¿a saber?, ¿qué cosa?",
-   "matsch": "(der Matsch) barro",
-   "gummistiefel": "(der Gummistiefel) botas de goma"
+   "Matsch": "(der Matsch) barro",
+   "Gummistiefel": "(der Gummistiefel) botas de goma"
   },
   "questions": [
    [
@@ -453,7 +453,7 @@
   "gloss": {
    "nun doch nicht": "al final no, contra lo que se decía",
    "ehemaliger": "ex, antiguo",
-   "strecke": "(die Strecke) tramo, recorrido",
+   "Strecke": "(die Strecke) tramo, recorrido",
    "allerdings": "eso sí",
    "zugenommen": "(zunehmen) engordado"
   },

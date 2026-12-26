@@ -9,7 +9,8 @@
  * Sin IA se corrige con las claves de cada tarea: lo que tiene que estar
  * dicho (en castellano, con sinónimos y comienzos de palabra), más tres
  * controles que no se engañan con relleno: un mínimo de palabras, que esté
- * en castellano (no copiado de la lengua meta: MEDIACION_DATA.notEs) y,
+ * en castellano (no copiado de la lengua meta: MEDIACION_DATA.notEs y, si
+ * se escribe con otro alfabeto, MEDIACION_DATA.letras) y,
  * como consejo, que sea corto (dos o tres frases).  Con clave, la IA lo lee
  * además como lo leería la amiga: si se entiende qué pasó.
  *
@@ -42,6 +43,11 @@
       .replace(/[^a-z0-9]+/g, " ").trim();
   }
   function words(s) { return plain(s).split(" ").filter(function (w) { return /[a-z]/.test(w); }); }
+  // The words left in the other alphabet (letras: its range), as they were written
+  function otras(s) {
+    var l = (D() || {}).letras;
+    return l ? String(s || "").match(new RegExp("[" + l + "]+", "g")) || [] : [];
+  }
   function sentences(s) {
     return String(s || "").split(/[.!?…]+/).filter(function (x) { return /[A-Za-zÀ-ÿ]/.test(x); }).length;
   }
@@ -65,7 +71,7 @@
     var p = plain(text), w = words(text);
     var claves = t.claves.map(function (c) { return { label: c[0], ok: c[1].some(function (a) { return has(p, a); }) }; });
     var hit = claves.filter(function (c) { return c.ok; }).length, notEs = (D() || {}).notEs || [];
-    var foreign = w.filter(function (x) { return notEs.indexOf(x) >= 0; });
+    var foreign = w.filter(function (x) { return notEs.indexOf(x) >= 0; }).concat(otras(text));
     var n = sentences(text);
     var r = { claves: claves, hit: hit, need: need(t), words: w.length, sentences: n, foreign: foreign,
               long: w.length > LONG_WORDS || n > LONG_SENT };
@@ -124,7 +130,7 @@
     var notes = [];
     if (r.words < MIN_WORDS) notes.push("Muy corto: con " + MIN_WORDS + " palabras o más se entiende qué pasó.");
     if (r.foreign.length >= FOREIGN) notes.push("Parece que quedó en el otro idioma (" + r.foreign.slice(0, 4).map(esc).join(", ") +
-      "): tu amiga habla castellano.");
+      "): tu amiga " + (otras(r.foreign.join(" ")).length ? "no conoce esas letras." : "habla castellano."));
     if (r.long) notes.push("Está bien, pero es largo: la idea es lo esencial, en dos o tres frases.");
     out += r.ok
       ? '<p class="note">✅ Se entiende: ' + r.hit + " de " + r.claves.length + " cosas importantes." + (r.hit < r.claves.length ? " Lo que falta no es imprescindible." : "") + "</p>"

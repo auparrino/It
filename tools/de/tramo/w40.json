@@ -128,6 +128,236 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Vierzehn Pakete und ein Nachbar",
+  "genre": "Gespräch im Treppenhaus",
+  "es": "Una vecina nueva baja a buscar su paquete a lo de un jubilado que recibe los envíos de todo el edificio. Buscan el de ella y, de paso, una solución.",
+  "speakers": [
+   "Karla, neu im Haus",
+   "Herr Dombrowski, Rentner"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Guten Abend, Herr Dombrowski. Karla Weiss, dritter Stock. Ich glaube, Sie haben ein Paket für mich."
+   ],
+   [
+    "B",
+    "Na endlich holt mal einer was ab! Kommen Sie rein, aber vorsichtig. Die Tür lässt sich nur noch halb öffnen."
+   ],
+   [
+    "A",
+    "Um Gottes willen. Sind das alles Pakete?"
+   ],
+   [
+    "B",
+    "Vierzehn Stück. Seit Montag. Ich bin halt der Einzige, der tagsüber zu Hause ist, und das wissen die Fahrer inzwischen. Die klingeln gar nicht mehr woanders."
+   ],
+   [
+    "A",
+    "Und das lassen Sie sich gefallen?"
+   ],
+   [
+    "B",
+    "Na ja, was soll ich machen? Am Anfang war es ja ganz nett, man kommt ins Gespräch. Aber die vom Dachgeschoss bestellen dauernd Schuhe, probieren sie an und schicken sie zurück. Und wer trägt die wieder runter? Raten Sie mal."
+   ],
+   [
+    "A",
+    "Doch nicht etwa Sie?"
+   ],
+   [
+    "B",
+    "Doch. Zweimal die Woche. Mein Knie ist seitdem nicht mehr belastbar, sagt der Arzt."
+   ],
+   [
+    "A",
+    "Das geht wirklich nicht. Haben Sie mal mit denen geredet?"
+   ],
+   [
+    "B",
+    "Geredet nicht. Ich habe einen Zettel an die Tür gehängt: «Pakete sind bis zwanzig Uhr abzuholen.» Am nächsten Tag stand darunter: «Geht es auch um halb elf?» Mit einem Smiley."
+   ],
+   [
+    "A",
+    "Ach, du meine Güte."
+   ],
+   [
+    "B",
+    "Und um halb elf stand dann wirklich jemand da. Im Schlafanzug. Wegen einer Pfanne."
+   ],
+   [
+    "A",
+    "Und welches Paket ist jetzt meins?"
+   ],
+   [
+    "B",
+    "Tja, das ist so eine Sache. Der Name ist unleserlich, der Karton hat im Regen gestanden. Man sieht nur noch ein W und ein E, und dann kommt ein Fleck. Das könnte Weiss sein, aber auch Weber aus dem Erdgeschoss."
+   ],
+   [
+    "A",
+    "Das lässt sich doch leicht klären. Ich habe eine Kaffeemühle bestellt. Schütteln Sie mal."
+   ],
+   [
+    "B",
+    "Ich schüttle doch keine fremden Pakete!"
+   ],
+   [
+    "A",
+    "Dann schüttle ich. Hm. Also, das klingt eher nach Büchern."
+   ],
+   [
+    "B",
+    "Dann ist es für Weber, der liest. Moment, hier unten liegt noch eins. Ganz schön schwer."
+   ],
+   [
+    "A",
+    "Das ist es! Da, sehen Sie, der Absender. Vielen Dank, ehrlich. Und wissen Sie was? So kann das nicht weitergehen. Wir haben doch unten diesen Raum, in dem früher die Kinderwagen standen. Der ist abschließbar, und er steht leer."
+   ],
+   [
+    "B",
+    "Der gehört der Hausverwaltung."
+   ],
+   [
+    "A",
+    "Dann ist eben die Hausverwaltung zu fragen. Ein Regal rein, ein Schloss mit Zahlencode, fertig."
+   ],
+   [
+    "B",
+    "Das ist machbar, da haben Sie recht. Wobei…"
+   ],
+   [
+    "A",
+    "Wobei was?"
+   ],
+   [
+    "B",
+    "Na ja. Dann klingelt ja keiner mehr bei mir."
+   ],
+   [
+    "A",
+    "Ach so. Herr Dombrowski, ich habe jetzt eine Kaffeemühle und niemanden, der sie mit mir ausprobiert. Samstag um vier?"
+   ],
+   [
+    "B",
+    "Samstag ist machbar. Aber den Kuchen bringe ich mit. Und wenn Sie hochgehen, nehmen Sie doch bitte die Schuhe mit. Die sind für das Dachgeschoss."
+   ]
+  ],
+  "gloss": {
+   "gefallen": "(sich etwas gefallen lassen) aguantarse algo, dejar que le hagan algo",
+   "halt": "(partícula) y bueno, es así: presenta algo como que no tiene vuelta",
+   "Dachgeschoss": "último piso, bajo el techo",
+   "belastbar": "que aguanta peso o esfuerzo",
+   "Zettel": "papelito, nota",
+   "unleserlich": "ilegible",
+   "Fleck": "mancha",
+   "Erdgeschoss": "planta baja",
+   "Kaffeemühle": "molinillo de café",
+   "schütteln": "sacudir",
+   "Absender": "remitente",
+   "abschließbar": "que se puede cerrar con llave",
+   "Hausverwaltung": "administración del edificio",
+   "machbar": "factible, que se puede hacer",
+   "wobei": "(solo, al final de la frase) aunque…, ahora que lo pienso"
+  },
+  "questions": [
+   [
+    "Warum landen so viele Pakete bei Herrn Dombrowski?",
+    [
+     "Weil er selbst viel im Internet bestellt",
+     "Weil er am Tag als Einziger da ist",
+     "Weil er gleich neben der Haustür wohnt",
+     "Weil die Hausverwaltung ihn dafür bezahlt"
+    ],
+    "Weil er am Tag als Einziger da ist"
+   ],
+   [
+    "Was ist mit seinem Zettel an der Tür passiert?",
+    [
+     "Die Hausverwaltung hat ihn abnehmen lassen",
+     "Der Regen hat ihn unleserlich gemacht",
+     "Jemand hat eine Frage daruntergeschrieben",
+     "Alle haben sich an die Uhrzeit gehalten"
+    ],
+    "Jemand hat eine Frage daruntergeschrieben"
+   ],
+   [
+    "Warum ist nicht klar, welches Paket Karla gehört?",
+    [
+     "Der Name ist nicht mehr zu lesen",
+     "Alle Kartons sehen genau gleich aus",
+     "Karla weiß nicht mehr, was sie bestellt hat",
+     "Herr Dombrowski findet seine Brille nicht"
+    ],
+    "Der Name ist nicht mehr zu lesen"
+   ],
+   [
+    "Was schlägt Karla vor?",
+    [
+     "Die Pakete selbst nach oben zu tragen",
+     "Den Fahrern die Tür nicht mehr aufzumachen",
+     "Im ganzen Haus weniger zu bestellen",
+     "Einen leeren Raum im Haus zu benutzen"
+    ],
+    "Einen leeren Raum im Haus zu benutzen"
+   ],
+   [
+    "Was gefällt Herrn Dombrowski an der Idee nicht?",
+    [
+     "Dass er das Regal bezahlen soll",
+     "Dass dann niemand mehr bei ihm klingelt",
+     "Dass man sich einen Zahlencode merken muss",
+     "Dass der Raum viel zu klein ist"
+    ],
+    "Dass dann niemand mehr bei ihm klingelt"
+   ]
+  ],
+  "vf": [
+   [
+    "Karla hat eine Kaffeemühle bestellt.",
+    "richtig",
+    "Ich habe eine Kaffeemühle bestellt."
+   ],
+   [
+    "Herr Dombrowski schüttelt das Paket, um zu hören, was drin ist.",
+    "falsch",
+    "Ich schüttle doch keine fremden Pakete!"
+   ],
+   [
+    "Herr Dombrowski trägt manchmal Schuhe wieder nach unten.",
+    "richtig",
+    "Aber die vom Dachgeschoss bestellen dauernd Schuhe, probieren sie an und schicken sie zurück. Und wer trägt die wieder runter? Raten Sie mal."
+   ],
+   [
+    "Herr Weber wohnt seit vielen Jahren im Haus.",
+    "steht nicht im Text"
+   ],
+   [
+    "Den Raum im Erdgeschoss benutzt zurzeit niemand.",
+    "richtig",
+    "Der ist abschließbar, und er steht leer."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Ich bin halt der Einzige, der tagsüber zu Hause ist, und das wissen die Fahrer inzwischen.",
+    "Am nächsten Tag stand darunter: «Geht es auch um halb elf?»",
+    "Man sieht nur noch ein W und ein E, und dann kommt ein Fleck.",
+    "Wir haben doch unten diesen Raum, in dem früher die Kinderwagen standen. Der ist abschließbar, und er steht leer.",
+    "Dann klingelt ja keiner mehr bei mir."
+   ],
+   "vf": [
+    "Ich habe eine Kaffeemühle bestellt.",
+    "Ich schüttle doch keine fremden Pakete!",
+    "Aber die vom Dachgeschoss bestellen dauernd Schuhe, probieren sie an und schicken sie zurück. Und wer trägt die wieder runter? Raten Sie mal.",
+    "",
+    "Der ist abschließbar, und er steht leer."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -167,5 +397,105 @@
   "t": "Du hast vor drei Wochen in einem Online-Shop etwas bestellt, und das Paket ist nie angekommen. Der Händler hat dich an den Paketdienst verwiesen und dir einen Gutschein angeboten. Schreib eine formelle Mail: Schildere den Fall, weise beides mit Argumenten aus dem Text zurück, setz eine Frist und kündige an, was du sonst tun wirst.",
   "es": "Mail formal al negocio: el caso, por qué no te corresponde hablar con el correo ni aceptar un vale (con los argumentos del texto), un plazo con fecha y qué vas a hacer si no contestan. Usá *lässt sich* o *ist zu*.",
   "model": "Betreff: Bestellung 48-1207, Ware nicht erhalten\n\nSehr geehrte Damen und Herren,\n\nam 2. März habe ich bei Ihnen eine Schreibtischlampe zum Preis von 64 Euro bestellt und sofort bezahlt. Laut Sendungsnummer befindet sich das Paket seit dem 5. März «in der Zustellung». Bis heute ist es nicht angekommen.\n\nIn Ihrer Antwort vom 14. März verweisen Sie mich an den Paketdienst. Das ist nicht korrekt. Mein Vertragspartner sind Sie, und wenn die Ware auf dem Weg verloren geht, trägt der Verkäufer das Risiko. Ob das Paket gestohlen oder nur falsch abgegeben wurde, ist deshalb von Ihnen zu klären, nicht von mir.\n\nAußerdem bieten Sie mir einen Gutschein über 20 Euro an. Dieses Angebot nehme ich nicht an. Ich habe eine Lampe gekauft und keinen Gutschein.\n\nIch bitte Sie daher, mir die Ware bis zum 6. April zu liefern. Sollte sich das nicht machen lassen, trete ich nach Ablauf dieser Frist vom Vertrag zurück und erwarte, dass Sie mir den vollen Kaufpreis erstatten. Falls Sie auch darauf nicht reagieren, werde ich mich an die Verbraucherzentrale wenden und das Geld über meine Kreditkarte zurückfordern.\n\nIch hoffe jedoch, dass sich die Sache schneller klären lässt.\n\nMit freundlichen Grüßen\nCarolina Ferro"
+ },
+ "breve": {
+  "title": "Ihre Sendung liegt bereit",
+  "genre": "automatische Ansage",
+  "es": "El mensaje grabado de un local de envíos: hasta cuándo te guardan el paquete, qué tenés que llevar y en qué horario.",
+  "speaker": "Automatische Stimme",
+  "voice": 1,
+  "text": [
+   "Guten Tag. Hier ist der automatische Dienst Ihres Paketshops in der Lindenstraße. Wir konnten Sie heute leider nicht antreffen. Ihre Sendung mit der Endnummer vierhundertzweiundsiebzig liegt ab morgen Mittag zur Abholung bereit.",
+   "Sie ist innerhalb von sieben Werktagen abzuholen. Danach geht sie automatisch an den Absender zurück. Die Frist lässt sich einmal verlängern, und zwar um drei Tage. Drücken Sie dazu die Fünf.",
+   "Bitte bringen Sie einen gültigen Ausweis mit. Soll jemand anders das Paket abholen, so ist eine schriftliche Vollmacht nötig. Ein Foto auf dem Handy reicht nicht aus.",
+   "Der Shop ist montags bis freitags von neun bis achtzehn Uhr dreißig geöffnet, samstags nur bis dreizehn Uhr. Am Samstagvormittag ist mit längeren Wartezeiten zu rechnen. Vielen Dank und auf Wiederhören."
+  ],
+  "tabella": [
+   [
+    "Letzte drei Ziffern der Sendung",
+    "472",
+    [
+     "vierhundertzweiundsiebzig"
+    ]
+   ],
+   [
+    "Frist für die Abholung (Werktage)",
+    "7",
+    [
+     "sieben",
+     "sieben Werktage",
+     "7 Werktage"
+    ]
+   ],
+   [
+    "Taste zum Verlängern",
+    "5",
+    [
+     "fünf",
+     "die Fünf"
+    ]
+   ],
+   [
+    "Der Shop schließt freitags um",
+    "18:30",
+    [
+     "18.30",
+     "18 Uhr 30",
+     "achtzehn Uhr dreißig",
+     "halb sieben",
+     "6:30"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Die Frist kann man nur einmal verlängern.",
+    true
+   ],
+   [
+    "Ein Foto der Vollmacht auf dem Handy genügt.",
+    false
+   ],
+   [
+    "Samstags schließt der Shop früher als freitags.",
+    true
+   ],
+   [
+    "Das Paket kann man noch heute abholen.",
+    false
+   ],
+   [
+    "Nach der Frist geht das Paket an den Absender zurück.",
+    true
+   ],
+   [
+    "Wer das Paket abholt, muss drei Euro bezahlen.",
+    false
+   ]
+  ],
+  "gloss": {
+   "antreffen": "encontrar (en casa)",
+   "Werktagen": "(Werktage) días hábiles",
+   "Frist": "plazo",
+   "gültigen": "vigente, válido",
+   "Vollmacht": "autorización, poder",
+   "zu rechnen": "(es ist mit … zu rechnen) hay que contar con"
+  },
+  "citas": {
+   "tabella": [
+    "Ihre Sendung mit der Endnummer vierhundertzweiundsiebzig liegt ab morgen Mittag zur Abholung bereit.",
+    "Sie ist innerhalb von sieben Werktagen abzuholen.",
+    "Drücken Sie dazu die Fünf.",
+    "Der Shop ist montags bis freitags von neun bis achtzehn Uhr dreißig geöffnet, samstags nur bis dreizehn Uhr."
+   ],
+   "info": [
+    "Die Frist lässt sich einmal verlängern, und zwar um drei Tage.",
+    "Ein Foto auf dem Handy reicht nicht aus.",
+    "Der Shop ist montags bis freitags von neun bis achtzehn Uhr dreißig geöffnet, samstags nur bis dreizehn Uhr.",
+    "Ihre Sendung mit der Endnummer vierhundertzweiundsiebzig liegt ab morgen Mittag zur Abholung bereit.",
+    "Danach geht sie automatisch an den Absender zurück.",
+    ""
+   ]
+  }
  }
 }

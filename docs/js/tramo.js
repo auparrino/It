@@ -111,13 +111,14 @@
       cellStopOf = extra;
       var base = ["il", "lo", "la", "l", "i", "gli", "le", "un", "una", "alle", "alla", "al", "dalle", "dalla", "dal", "entro", "ogni",
                   "circa", "ore", "euro", "di", "del", "della", "a", "e"];
-      cellStopRe = new RegExp("\\b(" + base.concat(extra.map(plain)).join("|") + ")\\b", "g");
+      // spaces and not \b, which only knows the Latin letters (Greek: «στις», «το»)
+      cellStopRe = new RegExp("(^|\\s)(?:" + base.concat(extra.map(plain)).join("|").replace(/ς/g, "σ") + ")(?=\\s|$)", "g");
     }
     return cellStopRe;
   }
   function cellKey(s) {
-    return plain(s).replace(/(\d)\s*h\s*(\d\d)\b/g, "$1:$2").replace(/(\d)\s*h\b/g, "$1")
-      .replace(/(\d)[:.,](00)\b/g, "$1").replace(/(\d)[:.](\d)/g, "$1 $2").replace(/[^a-z0-9%\s]/g, " ")
+    return plain(s).replace(/ς/g, "σ").replace(/(\d)\s*h\s*(\d\d)\b/g, "$1:$2").replace(/(\d)\s*h\b/g, "$1")
+      .replace(/(\d)[:.,](00)\b/g, "$1").replace(/(\d)[:.](\d)/g, "$1 $2").replace(/[^a-z0-9α-ω%\s]/g, " ")
       .replace(cellStop(), " ")
       .replace(/\s+/g, " ").trim();
   }
@@ -485,7 +486,7 @@
     var k = Object.keys(g || {});
     if (!k.length) return "";
     return '<details class="trgloss"><summary>' + esc(title || "Palabras y expresiones") + "</summary><ul>" + k.map(function (w) {
-      return "<li><b" + langAttr() + ">" + esc(w) + "</b> — " + esc(g[w]) + "</li>";
+      return "<li><b" + langAttr() + ">" + esc(w) + "</b> — " + mk(g[w]) + "</li>";
     }).join("") + "</ul></details>";
   }
 

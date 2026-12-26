@@ -301,15 +301,14 @@ LESSONS = {
    ["o irm*ão* → os irm*ãos*", "el hermano → los hermanos"]]},
 
  {"h": "Animais, flores: plurales en -l, -r, -z",
-  "r": ("Si la palabra termina en *-l*, sacale la *l* y poné *-is*: *animal*, *animais*; "
-    "*jornal*, *jornais* (diarios). Si termina en *-r* o en *-z*, agregale *-es*, como en "
+  "r": ("Las que terminan en *-l* pierden la *l* y ponen *-is*: *animal*, *animais*; *jornal*, "
+    "*jornais* (diarios). Las que terminan en *-r* o en *-z* agregan *-es*, como en "
     "castellano: *flor*, *flores*; *mar*, *mares*; *luz*, *luzes*."),
-  "p": [("Cuando la palabra termina en *-el* o en *-ol* y la fuerza cae ahí, el plural lleva "
-     "además una tilde: *papel*, *papéis*; *lençol*, *lençóis* (sábanas). Si termina en *-il* "
-     "y la fuerza cae ahí, alcanza con cambiar la *l* por una *s*: *barril*, *barris*."),
-    ("Si la palabra termina en *-s*, fijate dónde cae la fuerza. Si cae al final, se agrega "
-     "*-es*: *mês*, *meses*. Si cae antes, la palabra no cambia: *o ônibus*, *os ônibus* "
-     "(colectivos).")],
+  "p": [("Con *-el* y con *-ol*, si la fuerza cae ahí, aparece además una tilde: *papel*, "
+     "*papéis*; *lençol*, *lençóis* (sábanas). Con *-il*, si la fuerza cae ahí, alcanza con "
+     "cambiar la *l* por una *s*: *barril*, *barris*."),
+    ("Con *-s*, fijate dónde cae la fuerza. Si cae al final, hacen lo mismo que *flor*: "
+     "*mês*, *meses*. Si cae antes, no cambia nada: *o ônibus*, *os ônibus* (colectivos).")],
   "table": {"head": ["Termina en", "Plural", "Ejemplo"],
    "rows": [["-al, -ul", "-ais, -uis", "jornal → jornais, azul → azuis"],
     ["-el, -ol, con la fuerza ahí", "-éis, -óis", "papel → papéis, lençol → lençóis (sin la fuerza: nível → níveis)"],
@@ -1309,8 +1308,8 @@ LESSONS = {
   "r": ("Para preguntar se escribe separado: *por que você está aqui?*, ¿por qué estás acá? Para "
     "contestar se escribe junto: *porque moro aqui*, porque vivo acá. Es igual que en "
     "castellano, pero la pregunta va sin tilde."),
-  "warn": ("Nuestro «pero» no existe en portugués: se dice *mas*. *Moro no Rio, mas trabalho em "
-    "Niterói* es «vivo en Río, pero trabajo en Niterói»."),
+  "warn": ("*Pero* no existe en portugués: se dice *mas*. *Moro no Rio, mas trabalho em Niterói* es "
+    "«vivo en Río, pero trabajo en Niterói»."),
   "p": [("Hay dos casos con sombrerito, *ê*. Uno es cuando la pregunta termina ahí: *você não "
      "vem? Por quê?*, ¿no venís? ¿Por qué? El otro es cuando hablás del motivo, «el porqué», "
      "que se escribe junto: *o porquê*.")],
@@ -1324,8 +1323,7 @@ LESSONS = {
    ["Você não vem? *Por quê*?", "¿No venís? ¿Por qué?"],
    ["Não sei *o porquê* da demora.", "No sé el porqué de la demora."]],
   "tip": ("Para unir dos ideas tenés también *e* (y), *ou* (o), *então* (entonces) y *por isso* "
-    "(por eso). *Estou cansado, então vou dormir* es «estoy cansado, entonces me voy a "
-    "dormir».")},
+    "(por eso). *É tarde, então vou dormir* es «es tarde, entonces me voy a dormir».")},
 
  {"h": "Vou viajar: lo que vas a hacer",
   "q": [{"prompt": "«Voy a viajar mañana.»",
@@ -1360,8 +1358,8 @@ LESSONS = {
     "options": ["lendo", "lido", "leio"],
     "why": "El gerundio cambia *-er* por *-endo*: *ler → lendo*, sin la «y» de «leyendo»."}],
   "r": ("Para decir «hablando» o «comiendo» cambiás el final del verbo. El final *-ar* pasa a "
-    "*-ando*: *falar*, *falando* (hablando). El final *-er* pasa a *-endo*: *comer*, "
-    "*comendo* (comiendo). Y el final *-ir* pasa a *-indo*: *abrir*, *abrindo* (abriendo)."),
+    "*-ando*: *falando* es «hablando». El final *-er* pasa a *-endo*: *comendo* es "
+    "«comiendo». Y el final *-ir* pasa a *-indo*: *abrindo* es «abriendo»."),
   "p": [("Los que en castellano son raros acá son normales: *lendo* es «leyendo», *indo* es "
      "«yendo» y *dormindo*, «durmiendo». El único que se sale de la regla es *pôr* (poner), "
      "que hace *pondo*.")],
@@ -1940,8 +1938,8 @@ LESSONS = {
     "answer": "Olha isso.",
     "options": ["Olha isso.", "Olhas isso.", "Mira isso."],
     "why": "La orden del habla es igual a la forma de *ele*: *olha*; *mirar* en portugués es apuntar."}],
-  "r": ("Entre amigos casi nadie dice *fale*. Se usa la misma forma que con «él». *Ele fala* es "
-    "«él habla», y *fala!* es «¡hablá!». Pasa lo mismo con *olha!*, ¡mirá!, y con *come!*, "
+  "r": ("Entre amigos casi nadie dice *fale*. Se usa la misma forma que con «él». *Ele olha* es "
+    "«él mira», y *olha!* es «¡mirá!». Pasa lo mismo con *fala!*, ¡hablá!, y con *come!*, "
     "¡comé!"),
   "p": [("El *me* va adelante del verbo, y es lo que más extraña a un argentino. «Pasame la sal» "
      "es *me passa o sal* y «llamame mañana» es *me liga amanhã*."),

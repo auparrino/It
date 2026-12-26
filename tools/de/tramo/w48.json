@@ -133,6 +133,238 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Vier Monate, eine Hütte, eine Maus",
+  "genre": "Interview im Radio",
+  "es": "Lena Brandt cuidó sola, todo un invierno, un refugio de montaña. En la radio cuenta de qué tenía ganas, a qué se acostumbró y cuándo se sintió sola de verdad.",
+  "speakers": [
+   "Moderator",
+   "Lena Brandt, Hüttenwartin"
+  ],
+  "sexes": [
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Willkommen zurück. Bei mir im Studio sitzt Lena Brandt. Sie hat vier Monate auf einer Berghütte verbracht, im Winter, ganz allein. Frau Brandt, wie oft haben Sie sich nach einer Pizza gesehnt?"
+   ],
+   [
+    "B",
+    "Jeden Freitag. Ich hatte Nudeln, Linsen und vierzig Dosen Tomaten. Nach sechs Wochen wusste ich nicht mehr, worauf ich mich beim Essen freuen sollte."
+   ],
+   [
+    "A",
+    "Worin bestand denn Ihre Arbeit da oben?"
+   ],
+   [
+    "B",
+    "Ach, in nichts Besonderem. Schnee vom Dach schaufeln, den Ofen heizen, die Wetterstation ablesen. Dreimal am Tag musste ich die Zahlen über Funk ins Tal durchgeben. Das waren übrigens meine einzigen Gespräche: minus vierzehn, Wind aus Nordwest, Ende."
+   ],
+   [
+    "A",
+    "Das klingt, na ja, einsam."
+   ],
+   [
+    "B",
+    "Das haben alle gesagt. Meine Mutter war fest davon überzeugt, dass ich nach einer Woche zurückkomme. Und in der ersten Woche hätte ich ihr auch fast recht gegeben. Da habe ich ständig auf das Handy geschaut, obwohl es da oben gar keinen Empfang gab."
+   ],
+   [
+    "A",
+    "Und dann?"
+   ],
+   [
+    "B",
+    "Dann habe ich mich daran gewöhnt. Erst mal nicht an das Alleinsein, sondern an die Geräusche. So eine Hütte ist ja nicht still. Das Holz knackt, der Schnee rutscht vom Dach. Am Anfang hatte ich Angst davor. Später habe ich mich gewundert, wenn mal nichts zu hören war."
+   ],
+   [
+    "A",
+    "Haben Sie mit sich selbst geredet?"
+   ],
+   [
+    "B",
+    "Natürlich! Mit mir, mit dem Ofen, mit einer Maus. Die Maus war übrigens eine sehr gute Zuhörerin. Sie hat mich kein einziges Mal unterbrochen."
+   ],
+   [
+    "A",
+    "Gab es denn einen Moment, in dem Sie wirklich einsam waren?"
+   ],
+   [
+    "B",
+    "Ja. Aber der kam nicht da oben."
+   ],
+   [
+    "A",
+    "Sondern?"
+   ],
+   [
+    "B",
+    "Im April, als ich zurück war. Freunde hatten ein Fest für mich organisiert, vierzig Leute, laute Musik. Alle haben gefragt: Und, wie war es? Und bevor ich antworten konnte, hat schon der Nächste gefragt. Da stand ich mit meinem Glas und dachte: So allein war ich den ganzen Winter nicht."
+   ],
+   [
+    "A",
+    "Das müssen Sie mir erklären."
+   ],
+   [
+    "B",
+    "Na ja, auf der Hütte war außer der Maus niemand da, der mir zuhören konnte. Auf dem Fest waren vierzig Leute da, und zugehört hat auch keiner. Das ist viel schlimmer."
+   ],
+   [
+    "A",
+    "Raten Sie also allen Hörern, im Winter auf einen Berg zu ziehen?"
+   ],
+   [
+    "B",
+    "Um Gottes willen, nein! Ich war ja freiwillig dort, und ich wusste, wann es vorbei ist. Das ist der Unterschied. Meine Nachbarin ist dreiundachtzig und seit dem Tod ihres Mannes jeden Abend allein. Der erzähle ich doch nicht, wie gesund die Stille ist. Sie ist darauf angewiesen, dass mal jemand klingelt."
+   ],
+   [
+    "A",
+    "Und, klingeln Sie?"
+   ],
+   [
+    "B",
+    "Jeden Freitag. Wir essen Pizza."
+   ],
+   [
+    "A",
+    "Das passt ja wunderbar. Was ist Ihnen denn von diesem Winter geblieben?"
+   ],
+   [
+    "B",
+    "Eine halbe Stunde am Tag, ohne Handy, am Fenster. Mehr schaffe ich in der Stadt nicht. Und eine gewisse Abneigung gegen Linsen."
+   ],
+   [
+    "A",
+    "Würden Sie es noch einmal machen?"
+   ],
+   [
+    "B",
+    "Im Dezember fahre ich wieder hin. Meine Mutter hat sich schon damit abgefunden."
+   ],
+   [
+    "A",
+    "Und was machen Sie diesmal anders?"
+   ],
+   [
+    "B",
+    "Diesmal nehme ich Käse mit. Zwei Kilo. Eins davon ist für die Maus."
+   ],
+   [
+    "A",
+    "Lena Brandt, vielen Dank für das Gespräch. Und jetzt Musik, für alle, die uns gerade allein zuhören. Und für alle, die uns einsam zuhören, natürlich auch."
+   ]
+  ],
+  "gloss": {
+   "gesehnt": "(sich sehnen nach) extrañar, morirse de ganas de",
+   "Linsen": "lentejas",
+   "schaufeln": "palear",
+   "Funk": "(über Funk) por radio",
+   "Empfang": "señal (del teléfono)",
+   "knackt": "cruje",
+   "rutscht": "se desliza",
+   "gewundert": "(sich wundern) extrañarse, sorprenderse",
+   "unterbrochen": "interrumpido",
+   "freiwillig": "por propia voluntad",
+   "angewiesen": "(angewiesen sein auf) depender de, necesitar",
+   "Abneigung": "(Abneigung gegen) rechazo a",
+   "abgefunden": "(sich abfinden mit) resignarse a"
+  },
+  "questions": [
+   [
+    "Wie war das Essen auf der Hütte?",
+    [
+     "Ziemlich eintönig",
+     "Überraschend gut",
+     "Jeden Freitag frisch",
+     "Viel zu knapp"
+    ],
+    "Ziemlich eintönig"
+   ],
+   [
+    "Woran musste Lena sich zuerst gewöhnen?",
+    [
+     "An die schwere Arbeit im Schnee",
+     "An die Geräusche der Hütte",
+     "An die Gespräche über Funk",
+     "An die Kälte in der Nacht"
+    ],
+    "An die Geräusche der Hütte"
+   ],
+   [
+    "Wann hat sie sich wirklich einsam gefühlt?",
+    [
+     "In der ersten Woche auf der Hütte",
+     "An den Abenden, an denen der Ofen nicht heizte",
+     "Als die Maus nicht mehr kam",
+     "Auf einem Fest nach ihrer Rückkehr"
+    ],
+    "Auf einem Fest nach ihrer Rückkehr"
+   ],
+   [
+    "Was war auf dem Fest das Problem?",
+    [
+     "Sie kannte dort kaum noch jemanden",
+     "Die Freunde hatten ihre Rückkehr vergessen",
+     "Niemand hat ihre Antwort abgewartet",
+     "Es gab wieder nur Linsen zu essen"
+    ],
+    "Niemand hat ihre Antwort abgewartet"
+   ],
+   [
+    "Was unterscheidet Lena von ihrer Nachbarin?",
+    [
+     "Lena mag die Stille weniger als die Nachbarin",
+     "Lena hat sich das Alleinsein ausgesucht",
+     "Lena ist abends öfter allein als die Nachbarin",
+     "Lena bekommt nie Besuch"
+    ],
+    "Lena hat sich das Alleinsein ausgesucht"
+   ]
+  ],
+  "vf": [
+   [
+    "Lena musste jeden Tag Wetterdaten durchgeben.",
+    "richtig",
+    "Dreimal am Tag musste ich die Zahlen über Funk ins Tal durchgeben."
+   ],
+   [
+    "Lenas Mutter rechnete damit, dass sie den ganzen Winter bleibt.",
+    "falsch",
+    "Meine Mutter war fest davon überzeugt, dass ich nach einer Woche zurückkomme."
+   ],
+   [
+    "Lena hat auf der Hütte ein Buch geschrieben.",
+    "steht nicht im Text"
+   ],
+   [
+    "Lena besucht ihre Nachbarin nur selten.",
+    "falsch",
+    "Jeden Freitag. Wir essen Pizza."
+   ],
+   [
+    "Lena will im Dezember wieder auf die Hütte.",
+    "richtig",
+    "Im Dezember fahre ich wieder hin."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Ich hatte Nudeln, Linsen und vierzig Dosen Tomaten. Nach sechs Wochen wusste ich nicht mehr, worauf ich mich beim Essen freuen sollte.",
+    "Erst mal nicht an das Alleinsein, sondern an die Geräusche.",
+    "Da stand ich mit meinem Glas und dachte: So allein war ich den ganzen Winter nicht.",
+    "Und bevor ich antworten konnte, hat schon der Nächste gefragt.",
+    "Ich war ja freiwillig dort, und ich wusste, wann es vorbei ist."
+   ],
+   "vf": [
+    "Dreimal am Tag musste ich die Zahlen über Funk ins Tal durchgeben.",
+    "Meine Mutter war fest davon überzeugt, dass ich nach einer Woche zurückkomme.",
+    "",
+    "Jeden Freitag. Wir essen Pizza.",
+    "Im Dezember fahre ich wieder hin."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -175,5 +407,112 @@
   "t": "Eine Zeitung fragt ihre Leser: «Können wir noch allein sein?» Schreib einen Beitrag: Erklär den Unterschied zwischen «allein» und «einsam», sag, welchem Gedanken aus dem Essay du zustimmst und welchem nicht, erzähl eine eigene Erfahrung und schlag etwas vor.",
   "es": "Aporte a un diario: explicá la diferencia entre *allein* y *einsam*, con qué idea del ensayo coincidís y con cuál no, contá algo tuyo y proponé algo. Usá verbos y adjetivos con su preposición.",
   "model": "Können wir noch allein sein? Ich fürchte, viele von uns haben es verlernt, und ich nehme mich davon nicht aus.\n\nIm Spanischen gibt es für beide Zustände oft nur ein Wort, deshalb hat mich die Unterscheidung im Essay sofort überzeugt. Wer allein ist, hat gerade niemanden um sich. Wer einsam ist, leidet darunter. Als ich vor zwei Jahren nach Köln gezogen bin, war ich beides. Am Anfang habe ich jeden Abend telefoniert, um die Stille nicht zu hören. Irgendwann war der Akku leer, und ich saß einfach da. Es war unangenehm, aber nach einer Weile fing ich an, über Dinge nachzudenken, vor denen ich lange weggelaufen war. Seitdem gehe ich jeden Sonntag ohne Telefon spazieren.\n\nIn einem Punkt möchte ich dem Autor allerdings widersprechen. Er behauptet, wir hätten zu viele Kontakte. Das mag für Leute gelten, die in einer Großstadt arbeiten. Meine Nachbarin ist 83 und auf jeden Besuch angewiesen. Für sie ist das Telefon keine Flucht, sondern eine Rettung. Man sollte also nicht von sich auf alle schließen.\n\nMein Vorschlag wäre, beides ernst zu nehmen. Schulen könnten jeden Tag zehn Minuten Stille einführen, ohne Aufgabe und ohne Note. Und jeder von uns könnte sich um einen Menschen im eigenen Haus kümmern, der wenig Besuch bekommt. So würden die einen lernen, allein zu sein, und die anderen wären weniger einsam. Es kostet nichts, man muss nur klingeln."
+ },
+ "breve": {
+  "title": "Die Plauderbank",
+  "genre": "Mitteilung der Stadt",
+  "es": "La municipalidad presenta unos bancos de plaza para charlar con desconocidos y busca voluntarios.",
+  "speaker": "Sprecher der Stadt",
+  "voice": 0,
+  "text": [
+   "Kennen Sie die Plauderbank? Sie ist grün, sie steht im Stadtpark neben dem Brunnen, und sie hat eine einfache Regel: Wer sich dort hinsetzt, ist bereit, angesprochen zu werden.",
+   "Ab Mai bekommt die Stadt sechs weitere Bänke dieser Art. Außerdem sind jeden Donnerstag von fünfzehn bis siebzehn Uhr Freiwillige da, die gern zuhören. Sie sind weder Ärzte noch Berater. Sie haben einfach Zeit.",
+   "Dafür suchen wir noch Menschen, die sich für andere interessieren. Sie brauchen keine Ausbildung, nur Geduld und zwei Stunden im Monat. Ein Vorbereitungsabend findet am siebzehnten April in der Bibliothek statt.",
+   "Wer nicht mehr gut zu Fuß ist, kann sich auch anrufen lassen. Das Plaudertelefon ist täglich außer sonntags besetzt. Zurzeit nehmen sechsundneunzig Personen daran teil, die jüngste ist neunzehn, die älteste hunderteins. Anmelden können Sie sich im Rathaus, Zimmer zwölf."
+  ],
+  "tabella": [
+   [
+    "Zahl der neuen Bänke",
+    "6",
+    [
+     "sechs",
+     "sechs Bänke"
+    ]
+   ],
+   [
+    "Tag, an dem Freiwillige da sind",
+    "Donnerstag",
+    [
+     "donnerstags"
+    ]
+   ],
+   [
+    "Datum des Vorbereitungsabends",
+    "17. April",
+    [
+     "siebzehnter April",
+     "siebzehnten April",
+     "17.4."
+    ]
+   ],
+   [
+    "Teilnehmer am Plaudertelefon",
+    "96",
+    [
+     "sechsundneunzig"
+    ]
+   ],
+   [
+    "Zimmer im Rathaus",
+    "12",
+    [
+     "zwölf",
+     "Zimmer 12",
+     "Zimmer zwölf"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Wer auf der Bank sitzt, darf angesprochen werden.",
+    true
+   ],
+   [
+    "Die Freiwilligen sind Ärzte.",
+    false
+   ],
+   [
+    "Freiwillige brauchen keine besondere Ausbildung.",
+    true
+   ],
+   [
+    "Das Plaudertelefon ist nur für alte Leute.",
+    false
+   ],
+   [
+    "Der Vorbereitungsabend findet im Rathaus statt.",
+    false
+   ],
+   [
+    "Sonntags ist das Plaudertelefon nicht besetzt.",
+    true
+   ]
+  ],
+  "gloss": {
+   "Plauderbank": "banco de plaza para charlar (plaudern: charlar)",
+   "Brunnen": "fuente",
+   "bereit": "dispuesto",
+   "Freiwillige": "voluntarios",
+   "Berater": "consejeros, asesores",
+   "Ausbildung": "formación",
+   "besetzt": "atendido (en un teléfono); ocupado (en un asiento)"
+  },
+  "citas": {
+   "tabella": [
+    "Ab Mai bekommt die Stadt sechs weitere Bänke dieser Art.",
+    "Außerdem sind jeden Donnerstag von fünfzehn bis siebzehn Uhr Freiwillige da, die gern zuhören.",
+    "Ein Vorbereitungsabend findet am siebzehnten April in der Bibliothek statt.",
+    "Zurzeit nehmen sechsundneunzig Personen daran teil, die jüngste ist neunzehn, die älteste hunderteins.",
+    "Anmelden können Sie sich im Rathaus, Zimmer zwölf."
+   ],
+   "info": [
+    "Sie ist grün, sie steht im Stadtpark neben dem Brunnen, und sie hat eine einfache Regel: Wer sich dort hinsetzt, ist bereit, angesprochen zu werden.",
+    "Sie sind weder Ärzte noch Berater.",
+    "Sie brauchen keine Ausbildung, nur Geduld und zwei Stunden im Monat.",
+    "Zurzeit nehmen sechsundneunzig Personen daran teil, die jüngste ist neunzehn, die älteste hunderteins.",
+    "Ein Vorbereitungsabend findet am siebzehnten April in der Bibliothek statt.",
+    "Das Plaudertelefon ist täglich außer sonntags besetzt."
+   ]
+  }
  }
 }

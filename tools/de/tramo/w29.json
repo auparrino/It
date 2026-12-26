@@ -220,21 +220,21 @@
   ],
   "gloss": {
    "gibt's": "(das gibt's doch nicht!) ¡no lo puedo creer!",
-   "strafrecht": "(das Strafrecht) derecho penal",
-   "dachdecker": "(der Dachdecker) techista, el que hace techos",
+   "Strafrecht": "(das Strafrecht) derecho penal",
+   "Dachdecker": "(der Dachdecker) techista, el que hace techos",
    "oje": "uy",
    "spürst": "(spüren) sentís",
-   "feierabend": "(der Feierabend) la hora de salir del trabajo",
+   "Feierabend": "(der Feierabend) la hora de salir del trabajo",
    "halt": "(aber halt jeden Monat) pero eso sí, todos los meses",
    "kellnere": "(kellnern) trabajo de moza",
-   "aussicht": "(die Aussicht) vista",
+   "Aussicht": "(die Aussicht) vista",
    "doch": "(vermisst du die Uni nicht? — Doch) sí, la extraño: contesta que sí a una pregunta con «no»",
    "abstand": "(mit Abstand) por lejos",
    "decken": "(ein Dach decken) techar, poner las tejas",
    "winke": "(winken) saludo con la mano",
    "abgemacht": "¡trato hecho!",
    "fängst": "(auffangen) me atajás",
-   "lehrlinge": "(der Lehrling) aprendices"
+   "Lehrlinge": "(der Lehrling) aprendices"
   },
   "questions": [
    [
@@ -453,11 +453,11 @@
    ]
   ],
   "gloss": {
-   "tischlerei": "(die Tischlerei) carpintería",
-   "werkzeug": "(das Werkzeug) herramientas",
-   "handschuhe": "(der Handschuh) guantes",
-   "laune": "(die Laune) humor, ánimo",
-   "durchwahl": "(die Durchwahl) número de interno"
+   "Tischlerei": "(die Tischlerei) carpintería",
+   "Werkzeug": "(das Werkzeug) herramientas",
+   "Handschuhe": "(der Handschuh) guantes",
+   "Laune": "(die Laune) humor, ánimo",
+   "Durchwahl": "(die Durchwahl) número de interno"
   },
   "citas": {
    "tabella": [

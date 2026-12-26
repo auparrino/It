@@ -7,7 +7,7 @@
      lo trae, y el de una lectura sin tarea no;
    - sin errores de la página y sin desborde horizontal.
      NODE_PATH=/opt/node-tools/node_modules node tools/lib/smoke_mediacion.js
-     LANGS=it,pt,de   SHOTS=dir (capturas)   DARK=1 (modo oscuro) */
+     LANGS=it,pt,de,el   SHOTS=dir (capturas)   DARK=1 (modo oscuro) */
 "use strict";
 const { chromium } = require("playwright");
 const { spawn } = require("child_process");
@@ -23,7 +23,7 @@ function chromiumPath() {
 
 (async () => {
   const port = +(process.env.PORT || 8767), shots = process.env.SHOTS || "";
-  const langs = (process.env.LANGS || "it,pt,de").split(",");
+  const langs = (process.env.LANGS || "it,pt,de,el").split(",");
   if (shots) fs.mkdirSync(shots, { recursive: true });
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: path.join(__dirname, "..", "..", "docs"), stdio: "ignore" });
   await require("./esperar.js")(port);

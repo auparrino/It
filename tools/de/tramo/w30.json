@@ -97,17 +97,17 @@
    ]
   ],
   "gloss": {
-   "schiffskarte": "(die Schiffskarte) pasaje de barco",
-   "urgroßvater": "(der Urgroßvater) bisabuelo",
-   "uroma": "(die Uroma) bisabuela",
+   "Schiffskarte": "(die Schiffskarte) pasaje de barco",
+   "Urgroßvater": "(der Urgroßvater) bisabuelo",
+   "Uroma": "(die Uroma) bisabuela",
    "eben": "(eben nicht) justamente no",
    "was": "(ach was!) ¡qué va!",
    "verabschiedet": "(sich verabschieden) despedido",
-   "kette": "(die Kette) cadena",
+   "Kette": "(die Kette) cadena",
    "wohl": "(es waren wohl eher zwei Stunden) habrán sido más bien dos horas",
    "bereut": "(bereuen) lamentado, arrepentido",
    "kennengelernt": "(hätte ich ihn doch bloß kennengelernt!) ¡ojalá lo hubiera conocido!",
-   "rahmen": "(der Rahmen) marco",
+   "Rahmen": "(der Rahmen) marco",
    "unbedingt": "sin falta, obvio",
    "schließlich": "al fin y al cabo"
   },
@@ -324,11 +324,11 @@
   ],
   "gloss": {
    "beinahe": "casi",
-   "lottoschein": "(der Lottoschein) boleta de la lotería",
-   "gewinn": "(der Gewinn) premio",
-   "altpapier": "(das Altpapier) papel para reciclar",
-   "lesebrille": "(die Lesebrille) anteojos para leer",
-   "trompete": "(die Trompete) trompeta"
+   "Lottoschein": "(der Lottoschein) boleta de la lotería",
+   "Gewinn": "(der Gewinn) premio",
+   "Altpapier": "(das Altpapier) papel para reciclar",
+   "Lesebrille": "(die Lesebrille) anteojos para leer",
+   "Trompete": "(die Trompete) trompeta"
   },
   "citas": {
    "tabella": [

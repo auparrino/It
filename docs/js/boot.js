@@ -51,7 +51,7 @@
                     "idee_data.js", "diagnosi.js",
                     "freq_data.js", "ascolto_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json", "toque.json"] }
   };
@@ -74,7 +74,7 @@
     { core: "ubicacion.js" },
     { lang: "duelli_data.js" }, { core: "duelli.js" },
     { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { lang: "eligiendo_data.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js" }, { core: "verbos.js" }, { lang: "enredos_data.js" }, { core: "vinetas.js" }, { core: "vinetas_dic.js" }, { lang: "contrastes_data.js" }, { core: "contrastes.js" }, { core: "enredos.js" }, { lang: "claves_data.js" }, { core: "claves.js" },
-    { lang: "oido_data.js" }, { lang: "calcos_data.js", solo: ["it", "pt", "de"] }, { lang: "cadena_data.js", solo: ["de", "el"] }, { core: "finos.js" }, { lang: "taller_data.js" }, { core: "taller.js" },
+    { lang: "oido_data.js" }, { lang: "calcos_data.js" }, { lang: "cadena_data.js", solo: ["de", "el"] }, { core: "finos.js" }, { lang: "taller_data.js" }, { core: "taller.js" },
     { lang: "tropiezos_data.js", solo: ["de", "el"] }, { core: "tropiezos.js" }, { lang: "devolucion_data.js" }, { core: "devolucion.js" }, { core: "orden.js" }, { core: "juez.js" }, { core: "hoja.js" },
     { lang: "apoyo_data.js" }, { core: "apoyo.js" }, { lang: "citas_data.js" },
     { lang: "porque_data.js" }, { core: "porque.js" },

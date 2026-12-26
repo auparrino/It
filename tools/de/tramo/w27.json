@@ -232,17 +232,17 @@
   "gloss": {
    "halt": "(das ist halt Papa) y bueno, papá es así: «halt» dice que no hay nada que hacerle",
    "doch": "(die können doch weg, oder?) esas se pueden tirar, ¿no?: «doch» busca que el otro te dé la razón",
-   "haufen": "(der Haufen) montón, pila",
-   "sperrmüll": "(der Sperrmüll) muebles y cosas grandes que el camión se lleva de la vereda un día fijo",
-   "nähmaschine": "(die Nähmaschine) máquina de coser",
-   "karnevalskostüme": "(das Karnevalskostüm) disfraces de carnaval",
+   "Haufen": "(der Haufen) montón, pila",
+   "Sperrmüll": "(der Sperrmüll) muebles y cosas grandes que el camión se lleva de la vereda un día fijo",
+   "Nähmaschine": "(die Nähmaschine) máquina de coser",
+   "Karnevalskostüme": "(das Karnevalskostüm) disfraces de carnaval",
    "genäht": "(nähen) cosidos",
-   "quadratmetern": "(der Quadratmeter) metros cuadrados",
-   "kiste": "(die Kiste) caja, cajón",
+   "Quadratmetern": "(der Quadratmeter) metros cuadrados",
+   "Kiste": "(die Kiste) caja, cajón",
    "kaum": "(kaum ist das Kabel im Müll) apenas el cable está en la basura",
    "verschenkt": "(verschenken) regalado",
    "fliegt": "(fliegt raus) vuela, se va a la basura",
-   "puppenhaus": "(das Puppenhaus) casa de muñecas",
+   "Puppenhaus": "(das Puppenhaus) casa de muñecas",
    "finger": "(Finger weg!) ¡no se toca!"
   },
   "questions": [
@@ -457,12 +457,12 @@
    ]
   ],
   "gloss": {
-   "tauschtag": "(der Tauschtag) día de trueque",
+   "Tauschtag": "(der Tauschtag) día de trueque",
    "zu schade": "(zu schade für den Müll) demasiado bueno para la basura, una lástima tirarlo",
-   "geschirr": "(das Geschirr) vajilla",
+   "Geschirr": "(das Geschirr) vajilla",
    "höchstens": "como máximo",
    "übrig": "(übrig bleiben) sobrar",
-   "sozialkaufhaus": "(das Sozialkaufhaus) tienda solidaria que vende barato cosas usadas"
+   "Sozialkaufhaus": "(das Sozialkaufhaus) tienda solidaria que vende barato cosas usadas"
   },
   "citas": {
    "tabella": [

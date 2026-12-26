@@ -2,6 +2,267 @@
  "week": 51,
  "level": "C1",
  "fuente": "w-51",
+ "ascolto": {
+  "title": "Mama, das heißt Grüezi",
+  "genre": "Videoanruf in der Familie",
+  "es": "Anja se mudó con su hija de Hamburgo a Zúrich. Le cuenta por videollamada a su padre cómo es vivir en un país donde se habla alemán, pero no el de ella.",
+  "speakers": [
+   "Anja, in Zürich",
+   "Klaus, ihr Vater in Hamburg"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Hallo Papa! Kannst du mich hören?"
+   ],
+   [
+    "B",
+    "Ich höre dich, aber ich sehe nur deine Stirn. So, jetzt ist es besser. Na, wie geht es euch in Zürich? Und wo ist meine Enkelin?"
+   ],
+   [
+    "A",
+    "Im Kindergarten. Stell dir vor, Mia hat mich gestern korrigiert."
+   ],
+   [
+    "B",
+    "Mia? Die ist doch erst fünf!"
+   ],
+   [
+    "A",
+    "Eben. Wir standen beim Bäcker, ich sage «Guten Tag», und sie zieht mich am Ärmel und flüstert: Mama, das heißt Grüezi. Und zwar so, als ob ich sie blamiert hätte."
+   ],
+   [
+    "B",
+    "Nein! Und was hast du gemacht?"
+   ],
+   [
+    "A",
+    "Ich habe Grüezi gesagt. Die Verkäuferin hat gelächelt und gemeint, das sei sehr nett, aber ich müsse mir keine Mühe geben."
+   ],
+   [
+    "B",
+    "Na, das ist ja fast eine Beleidigung."
+   ],
+   [
+    "A",
+    "Das habe ich zuerst auch gedacht. Aber ich glaube, sie hat es freundlich gemeint. Weißt du, ich dachte ja, ich ziehe in ein Land, in dem man Deutsch spricht, also wird es leicht. Und dann saß ich beim ersten Elternabend und habe kein Wort verstanden."
+   ],
+   [
+    "B",
+    "Haben sie denn kein Hochdeutsch gesprochen?"
+   ],
+   [
+    "A",
+    "Doch, mit mir schon. Das war ja das Unangenehme. Alle reden, alle lachen, dann schauen sie mich an und wechseln die Sprache. Als ob jemand das Licht anmachte."
+   ],
+   [
+    "B",
+    "Na ja, das ist doch höflich."
+   ],
+   [
+    "A",
+    "Ist es auch. Aber man fühlt sich wie ein Gast, für den man extra das gute Geschirr holt. Irgendwann habe ich gesagt, sie sollten ruhig weiterreden, ich käme schon mit."
+   ],
+   [
+    "B",
+    "Und, kamst du mit?"
+   ],
+   [
+    "A",
+    "Nicht die Spur. Ich habe zwei Stunden lang genickt. Am Ende hatte ich versprochen, für das Sommerfest vierzig Würste zu grillen."
+   ],
+   [
+    "B",
+    "Vierzig? Kannst du denn grillen?"
+   ],
+   [
+    "A",
+    "Nein. Die Hälfte war schwarz. Aber seitdem kennen mich alle."
+   ],
+   [
+    "B",
+    "Und die Kleine? Redet die jetzt den ganzen Tag so? Nicht dass sie ihren Opa bald nicht mehr versteht."
+   ],
+   [
+    "A",
+    "Das ist das Verrückte. Im Kindergarten redet sie wie die anderen Kinder. Kaum sind wir zu Hause, redet sie wieder wie wir. Sie wechselt, ohne nachzudenken. Die Erzieherin meinte, das sei ganz normal, und wir sollten zu Hause einfach so sprechen wie immer."
+   ],
+   [
+    "B",
+    "Also, ich mache mir da schon Sorgen. Später in der Schule muss sie doch richtiges Deutsch schreiben."
+   ],
+   [
+    "A",
+    "Papa, jetzt klingst du aber wie ein Leserbrief. Was heißt denn richtiges Deutsch? Wenn Oma in der Küche Platt gesprochen hat, hast du da auch gesagt, das sei falsch?"
+   ],
+   [
+    "B",
+    "Das war etwas anderes."
+   ],
+   [
+    "A",
+    "Warum?"
+   ],
+   [
+    "B",
+    "Weil… na ja. Weil es deine Oma war."
+   ],
+   [
+    "A",
+    "Siehst du."
+   ],
+   [
+    "B",
+    "Weißt du, mit uns Kindern hat sie nie Platt gesprochen. Nur mit ihrer Schwester. Sie hat immer gesagt, das bringe uns nichts, in der Stadt lache man nur darüber. Heute ärgert mich das. Ich verstehe es noch, aber wenn ich es selbst versuche, klingt es, als ob ich Theater spielte."
+   ],
+   [
+    "A",
+    "Und genau das will ich bei Mia nicht. Die soll beides behalten."
+   ],
+   [
+    "B",
+    "Hm. Da hast du wohl recht. Aber dann bring ihr auch bei, dass man bei mir «Moin» sagt. Den ganzen Tag. Auch abends."
+   ],
+   [
+    "A",
+    "Das weiß sie längst. Letzte Woche hat sie es allen Kindern in ihrer Gruppe beigebracht. Jetzt begrüßen sich mitten in Zürich achtzehn Kinder mit «Moin»."
+   ],
+   [
+    "B",
+    "Achtzehn? Das ist ja fast eine Eroberung! Und was sagt die Erzieherin dazu?"
+   ],
+   [
+    "A",
+    "Sie finde das sehr charmant, hat sie gesagt. Sie mache sich nur ein bisschen Sorgen, was die Eltern davon halten."
+   ],
+   [
+    "B",
+    "Dann lade die Eltern doch mal nach Hamburg ein."
+   ],
+   [
+    "A",
+    "Alle?"
+   ],
+   [
+    "B",
+    "Natürlich alle. Und die Würste grille ich."
+   ]
+  ],
+  "gloss": {
+   "Stirn": "frente (de la cara)",
+   "Ärmel": "manga",
+   "blamiert": "(jemanden blamieren) hacerle pasar vergüenza a alguien",
+   "Mühe": "(sich Mühe geben) esforzarse",
+   "Beleidigung": "ofensa",
+   "Elternabend": "reunión de padres",
+   "Geschirr": "vajilla",
+   "käme": "(mitkommen) seguir el hilo; acá, lo que ella dijo que podía",
+   "Spur": "(nicht die Spur) ni ahí, para nada",
+   "kaum": "(kaum sind wir zu Hause) apenas llegamos a casa",
+   "Erzieherin": "maestra jardinera",
+   "Platt": "bajo alemán, la lengua del norte",
+   "beigebracht": "(jemandem etwas beibringen) enseñarle algo a alguien",
+   "Eroberung": "conquista",
+   "halten": "(halten von) pensar de, opinar de"
+  },
+  "questions": [
+   [
+    "Warum zieht Mia ihre Mutter am Ärmel?",
+    [
+     "Sie möchte unbedingt ein Brötchen haben",
+     "Der Gruß ihrer Mutter ist ihr peinlich",
+     "Sie versteht nicht, was die Verkäuferin sagt",
+     "Sie will schnell zurück in den Kindergarten"
+    ],
+    "Der Gruß ihrer Mutter ist ihr peinlich"
+   ],
+   [
+    "Wie hat sich Anja beim ersten Elternabend gefühlt?",
+    [
+     "Fremd, obwohl alle höflich waren",
+     "Stolz, weil sie besseres Hochdeutsch sprach",
+     "Willkommen, weil alle mit ihr lachten",
+     "Wütend, weil niemand mit ihr redete"
+    ],
+    "Fremd, obwohl alle höflich waren"
+   ],
+   [
+    "Wie kam es zu den vierzig Würsten?",
+    [
+     "Sie hatte mit der Erzieherin gewettet",
+     "Mia hatte sie den anderen Kindern versprochen",
+     "Sie wollte sich bei den Eltern entschuldigen",
+     "Sie hatte genickt, ohne etwas zu verstehen"
+    ],
+    "Sie hatte genickt, ohne etwas zu verstehen"
+   ],
+   [
+    "Was ärgert Klaus heute?",
+    [
+     "Dass Mia in Zürich nicht mehr so spricht wie er",
+     "Dass seine Mutter zu viel Platt gesprochen hat",
+     "Dass er Platt als Kind nicht gelernt hat",
+     "Dass Anja aus Hamburg weggezogen ist"
+    ],
+    "Dass er Platt als Kind nicht gelernt hat"
+   ],
+   [
+    "Wie geht Mia mit den beiden Sprachen um?",
+    [
+     "Sie mischt beide in jedem Satz",
+     "Sie wechselt je nach Ort",
+     "Sie spricht nur noch wie die anderen Kinder",
+     "Sie redet zu Hause kaum noch"
+    ],
+    "Sie wechselt je nach Ort"
+   ]
+  ],
+  "vf": [
+   [
+    "Die Erzieherin rät der Familie, zu Hause anders zu sprechen.",
+    "falsch",
+    "wir sollten zu Hause einfach so sprechen wie immer"
+   ],
+   [
+    "Mia hat den anderen Kindern einen Gruß aus Hamburg beigebracht.",
+    "richtig",
+    "Letzte Woche hat sie es allen Kindern in ihrer Gruppe beigebracht."
+   ],
+   [
+    "Anja arbeitet in Zürich in einer Bank.",
+    "steht nicht im Text"
+   ],
+   [
+    "Klaus' Mutter sprach mit ihrer Schwester Platt.",
+    "richtig",
+    "Nur mit ihrer Schwester."
+   ],
+   [
+    "Klaus hat Anja schon in Zürich besucht.",
+    "steht nicht im Text"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Und zwar so, als ob ich sie blamiert hätte.",
+    "Aber man fühlt sich wie ein Gast, für den man extra das gute Geschirr holt.",
+    "Ich habe zwei Stunden lang genickt. Am Ende hatte ich versprochen, für das Sommerfest vierzig Würste zu grillen.",
+    "Weißt du, mit uns Kindern hat sie nie Platt gesprochen. Nur mit ihrer Schwester. Sie hat immer gesagt, das bringe uns nichts, in der Stadt lache man nur darüber. Heute ärgert mich das.",
+    "Kaum sind wir zu Hause, redet sie wieder wie wir. Sie wechselt, ohne nachzudenken."
+   ],
+   "vf": [
+    "wir sollten zu Hause einfach so sprechen wie immer",
+    "Letzte Woche hat sie es allen Kindern in ihrer Gruppe beigebracht.",
+    "",
+    "Nur mit ihrer Schwester.",
+    ""
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -43,5 +304,118 @@
   "t": "Schreib für Leute, die nach Wien oder Zürich ziehen, eine Zusammenfassung des Textes «Erdäpfelsalat bleibt Erdäpfelsalat»: die Beispiele aus Österreich und aus der Schweiz, die Gründe, die der Text nennt, die Gegenargumente und die Schlussfolgerung. Sachlich und mit eigenen Worten.",
   "es": "Resumen para quien se muda a Viena o a Zúrich: los ejemplos de Austria y de Suiza, las razones, las objeciones y la conclusión. Con tus palabras, sin opinar.",
   "model": "Der Text beschäftigt sich mit der Frage, warum über einzelne Wörter der deutschen Sprache so heftig gestritten wird. Als Beispiele dienen Österreich und die Schweiz.\n\nVor der Volksabstimmung über den Beitritt zur Europäischen Union fürchteten 1994 viele Österreicher, ihre Eigenart zu verlieren. Aus diesem Grund wurde dem Vertrag ein Protokoll mit 23 Ausdrücken beigefügt, die in der EU den bundesdeutschen gleichgestellt sind. Kritiker bemängelten allerdings, dass es darin nur um Lebensmittel geht. Der Text erklärt das Bedürfnis nach eigenen Wörtern auch historisch: Nach 1945 wollte sich das Land von Deutschland abgrenzen, nicht zuletzt, um weniger über die eigene Beteiligung sprechen zu müssen.\n\nIn der Schweiz ist die Lage komplizierter, denn dort unterscheiden sich Schrift und gesprochene Sprache. 2011 entschied sich eine knappe Mehrheit im Kanton Zürich dafür, dass im Kindergarten Mundart gesprochen wird. Die Befürworter verwiesen auf Kultur und Identität. Die Gegner gaben zu bedenken, dass Kinder aus anderssprachigen Familien so später mit der Sprache der Schule in Kontakt kommen.\n\nDer Text kommt zu dem Schluss, dass die deutsche Sprache mehrere gleichberechtigte Zentren hat. Als Vergleich nennt er das Spanische in Argentinien, das ebenfalls keine Erlaubnis aus Europa brauche. Wer umzieht, wird mit dem Wortschatz aus Deutschland zwar verstanden, gewinnt aber Sympathie, wenn er die Wörter des Ortes benutzt."
+ },
+ "breve": {
+  "title": "Rezept der Woche: Erdäpfelsalat",
+  "genre": "Rezept im Radio",
+  "es": "Una cocinera de Viena da por radio la receta de la ensalada de papas de la abuela.",
+  "speaker": "Köchin aus Wien",
+  "voice": 1,
+  "text": [
+   "Willkommen zu unserem Rezept der Woche. Heute gibt es Erdäpfelsalat, und zwar ohne Mayonnaise. Meine Großmutter sagte immer, die gehöre aufs Brot und nicht in den Salat.",
+   "Sie brauchen ein Kilo kleine, feste Erdäpfel. Kochen Sie sie mit der Schale, etwa fünfundzwanzig Minuten lang. Dann schälen Sie sie, solange sie noch heiß sind. Das ist unangenehm, aber wichtig: Sind sie einmal kalt, nehmen sie die Soße nicht mehr auf.",
+   "Für die Soße erhitzen Sie einen Viertelliter Rindsuppe. Dazu kommen drei Esslöffel Essig, ein Löffel Senf, eine klein geschnittene Zwiebel, Salz, Pfeffer und ein bisschen Zucker. Das Öl geben Sie erst ganz am Schluss dazu.",
+   "Gießen Sie die Soße über die Scheiben und rühren Sie vorsichtig, als ob Sie ein Baby badeten. Danach muss der Salat mindestens eine halbe Stunde ziehen. Die Menge reicht für vier Personen. Bei uns zu Hause hat sie allerdings immer nur für zwei gereicht."
+  ],
+  "tabella": [
+   [
+    "Kochzeit (Minuten)",
+    "25",
+    [
+     "fünfundzwanzig"
+    ]
+   ],
+   [
+    "Esslöffel Essig",
+    "3",
+    [
+     "drei",
+     "drei Esslöffel",
+     "3 Esslöffel"
+    ]
+   ],
+   [
+    "Menge der Suppe",
+    "1/4 Liter",
+    [
+     "Viertelliter",
+     "ein Viertelliter",
+     "einen Viertelliter",
+     "ein viertel Liter",
+     "250 ml",
+     "250 Milliliter",
+     "0,25 Liter"
+    ]
+   ],
+   [
+    "Was zum Schluss dazukommt",
+    "Öl",
+    [
+     "das Öl"
+    ]
+   ],
+   [
+    "Der Salat muss ziehen (mindestens)",
+    "30 Minuten",
+    [
+     "halbe Stunde",
+     "eine halbe Stunde",
+     "dreißig Minuten"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Die Erdäpfel schält man, wenn sie noch heiß sind.",
+    true
+   ],
+   [
+    "In den Salat kommt Mayonnaise.",
+    false
+   ],
+   [
+    "In die Soße kommt auch etwas Zucker.",
+    true
+   ],
+   [
+    "Man schält die Erdäpfel vor dem Kochen.",
+    false
+   ],
+   [
+    "Das Rezept ist für vier Personen gedacht.",
+    true
+   ],
+   [
+    "Der Salat muss über Nacht im Kühlschrank stehen.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Erdäpfel": "papas (en Austria)",
+   "Schale": "cáscara",
+   "schälen": "pelar",
+   "Rindsuppe": "caldo de carne (en Austria)",
+   "Essig": "vinagre",
+   "Senf": "mostaza",
+   "Scheiben": "rodajas",
+   "ziehen": "(ziehen lassen) dejar reposar para que tome sabor"
+  },
+  "citas": {
+   "tabella": [
+    "Kochen Sie sie mit der Schale, etwa fünfundzwanzig Minuten lang.",
+    "Dazu kommen drei Esslöffel Essig, ein Löffel Senf, eine klein geschnittene Zwiebel, Salz, Pfeffer und ein bisschen Zucker.",
+    "Für die Soße erhitzen Sie einen Viertelliter Rindsuppe.",
+    "Das Öl geben Sie erst ganz am Schluss dazu.",
+    "Danach muss der Salat mindestens eine halbe Stunde ziehen."
+   ],
+   "info": [
+    "Dann schälen Sie sie, solange sie noch heiß sind.",
+    "Heute gibt es Erdäpfelsalat, und zwar ohne Mayonnaise.",
+    "Dazu kommen drei Esslöffel Essig, ein Löffel Senf, eine klein geschnittene Zwiebel, Salz, Pfeffer und ein bisschen Zucker.",
+    "Kochen Sie sie mit der Schale, etwa fünfundzwanzig Minuten lang.",
+    "Die Menge reicht für vier Personen.",
+    ""
+   ]
+  }
  }
 }

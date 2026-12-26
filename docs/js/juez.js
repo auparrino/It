@@ -162,10 +162,12 @@
     como(d.given, given); como(d.fixed, d.target);
     // Garden path (Tomasello & Herron 1988): led into the transfer error on purpose
     if (it.type === "garden" && it.trap && E.normalise(given) === E.normalise(it.trap)) { r.modo = "trampa"; return r; }
+    // a wrong option with its own why (written by hand): it is wrong, and it is never «too far» to explain
+    var suyo = it.type === "choice" && it.pq && it.pq[given] || "";
     var es = it.frase ? it.frase.es : it.type === "translate" ? it.stem : "";
     if (d.hint && es && copia(given, es, accept)) { d.inSpanish = true; r.modo = "copia"; }
     // Nothing like the answer («boh», another sentence): no rule to invent (Aljaafreh & Lantolf 1994)
-    if (dv && d.verdict !== V.RIGHT && d.cat !== "vuoto" && !d.inSpanish && !(it.type === "garden" && it.trap) && dv.far(given, accept, d)) { r.modo = "lejos"; return r; }
+    if (dv && !suyo && d.verdict !== V.RIGHT && d.cat !== "vuoto" && !d.inSpanish && !(it.type === "garden" && it.trap) && dv.far(given, accept, d)) { r.modo = "lejos"; return r; }
     // A rule error always wins over typo tolerance: a letter can be grammar (a il / al, em o / no).
     var v1 = it.frase && (it.type === "write" || it.type === "dictation") ? root.Frasi.gradeWritten(given, it.answer).verdict : E.grade(given, it);
     var v = v1 === V.RIGHT || d.verdict === V.RIGHT ? V.RIGHT : d.verdict === V.WRONG && d.cat ? V.WRONG : v1 === V.CLOSE || d.verdict === V.CLOSE ? V.CLOSE : V.WRONG;
@@ -188,6 +190,7 @@
     // …y a sentence with every accent missing is the same kind of slip as with one (never the crase, never tem / têm)
     var tg = dv ? dv.target(given, accept) : accept[0];
     if (v === V.WRONG && /\s/.test(String(tg)) && d.all && d.all.length && d.all.every(function (c) { return (grupos().tildes || {})[c]; }) && soloTildes(given, tg)) v = V.CLOSE;
+    if (suyo) v = V.WRONG;
     var no = v === V.CLOSE && !r.igual ? noEsDescuido(given, tg) : null;
     if (no) { v = V.WRONG; r.no = no; explica(r, given, tg, no, o); }
     if (!no && v === V.RIGHT && v1 !== V.RIGHT && !generoLibre(it, given, tg)) {
@@ -217,9 +220,9 @@
       if (tz) { var tp = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: tz.hint, explain: tz.exp, nuevo: true, label: tz.label, given: (tp && tp.given) || d.given || [], fixed: (tp && tp.fixed) || d.fixed || [], target: tg, all: [] }); r.tropiezo = tz; r.no = null; }
     }
     // written by hand for that option in that sentence: nothing says it better
-    if (v === V.WRONG && it.pq && it.pq[given]) {
+    if (suyo) {
       var tq = dv ? dv.pista(given, [tg], articulos()) : null;
-      r.d = d = Object.assign({}, d, { hint: "", explain: it.pq[given], nuevo: true, label: "", cat: "", given: (tq && tq.given) || d.given || [], fixed: (tq && tq.fixed) || d.fixed || [], target: tg, all: [] });
+      r.d = d = Object.assign({}, d, { hint: "", explain: suyo, nuevo: true, label: "", cat: "", given: (tq && tq.given) || d.given || [], fixed: (tq && tq.fixed) || d.fixed || [], target: tg, all: [] });
       r.tropiezo = null; r.enredo = null; r.no = null; r.porque = true;
     }
     if (v === V.WRONG && d.cat !== "vuoto") {

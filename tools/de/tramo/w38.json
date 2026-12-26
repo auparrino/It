@@ -145,25 +145,25 @@
    ]
   ],
   "gloss": {
-   "referat": "(das Referat) exposición oral",
+   "Referat": "(das Referat) exposición oral",
    "erfolgte": "(erfolgen) tuvo lugar, se hizo: verbo de oficina",
-   "benennung": "(die Benennung) el acto de ponerle nombre",
-   "behördendeutsch": "(das Behördendeutsch) alemán de trámite, de oficina pública",
+   "Benennung": "(die Benennung) el acto de ponerle nombre",
+   "Behördendeutsch": "(das Behördendeutsch) alemán de trámite, de oficina pública",
    "doch": "(geht doch!) ¡viste que se puede!",
    "theater": "(so viel Theater um etwas) tanto lío por algo",
-   "beschuss": "(der Beschuss) bombardeo",
-   "bismut": "(das Bismut) bismuto",
-   "tausendstelsekunden": "(die Tausendstelsekunde) milésimas de segundo",
+   "Beschuss": "(der Beschuss) bombardeo",
+   "Bismut": "(das Bismut) bismuto",
+   "Tausendstelsekunden": "(die Tausendstelsekunde) milésimas de segundo",
    "verteilst": "(verteilen) repartís",
    "vorhin": "hace un rato",
    "halt": "(du musst halt Geschichten erzählen) y, tenés que contar historias",
    "gemein": "malo, cruel",
    "rausgeflogen": "(rausfliegen) quedó afuera, voló",
    "wahnsinn": "¡qué locura!",
-   "scherz": "(der Scherz) chiste",
-   "gänsehaut": "(die Gänsehaut) piel de gallina",
+   "Scherz": "(der Scherz) chiste",
+   "Gänsehaut": "(die Gänsehaut) piel de gallina",
    "kriege": "(kriegen) recibo: hablado, por «bekommen»",
-   "verzehr": "(der Verzehr) consumo (de comida)"
+   "Verzehr": "(der Verzehr) consumo (de comida)"
   },
   "questions": [
    [
@@ -375,12 +375,12 @@
    ]
   ],
   "gloss": {
-   "hefte": "(das Heft) cuadernillos",
-   "benutzung": "(die Benutzung) uso",
-   "kugelschreiber": "(der Kugelschreiber) birome",
-   "strich": "(der Strich) raya, tachón",
-   "übertragung": "(die Übertragung) acá, pasar las respuestas a la hoja final",
-   "abgabe": "(die Abgabe) entrega"
+   "Hefte": "(das Heft) cuadernillos",
+   "Benutzung": "(die Benutzung) uso",
+   "Kugelschreiber": "(der Kugelschreiber) birome",
+   "Strich": "(der Strich) raya, tachón",
+   "Übertragung": "(die Übertragung) acá, pasar las respuestas a la hoja final",
+   "Abgabe": "(die Abgabe) entrega"
   },
   "citas": {
    "tabella": [

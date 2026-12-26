@@ -2,6 +2,282 @@
  "week": 49,
  "level": "C1",
  "fuente": "w-49",
+ "ascolto": {
+  "title": "Geweint vor einer Kopie",
+  "genre": "Gespräch im Museum",
+  "es": "Un visitante se emocionó media hora frente a un cuadro y después leyó el cartelito: era una reproducción. Va a quejarse a la mesa de informes, y se suma la curadora.",
+  "speakers": [
+   "Herr Vogt, Besucher",
+   "Frau Sommer, Information",
+   "Doktor Arndt, Kuratorin"
+  ],
+  "sexes": [
+   "m",
+   "f",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Entschuldigung, sind Sie hier für Beschwerden zuständig?"
+   ],
+   [
+    "B",
+    "Für Beschwerden, Regenschirme und verlorene Kinder. Worum geht es denn?"
+   ],
+   [
+    "A",
+    "Um den «Abend am Fluss», Saal vier. Ich habe eine halbe Stunde davor gesessen. Ich habe geweint. Und dann lese ich das Schild: «Reproduktion»."
+   ],
+   [
+    "B",
+    "Ach ja. Das Original ist zurzeit in der Werkstatt. Das steht aber auch am Eingang."
+   ],
+   [
+    "A",
+    "Am Eingang lese ich doch keine Schilder, da suche ich meine Brille! Ich möchte mein Geld zurück."
+   ],
+   [
+    "B",
+    "Das verstehe ich. Nur, na ja… Sie haben doch geweint."
+   ],
+   [
+    "A",
+    "Eben! Vor einem Stück aus dem Drucker!"
+   ],
+   [
+    "B",
+    "Möchten Sie vielleicht erst mal ein Glas Wasser?"
+   ],
+   [
+    "A",
+    "Ich möchte kein Wasser, ich möchte wissen, wovor ich geweint habe!"
+   ],
+   [
+    "B",
+    "Moment, da kommt gerade Frau Doktor Arndt. Frau Arndt, der Herr hier hat vor unserer Kopie geweint."
+   ],
+   [
+    "C",
+    "Tatsächlich? Das ist ja interessant. Darf ich fragen, an welcher Stelle?"
+   ],
+   [
+    "A",
+    "Bei dem kleinen Licht im Fenster, links. So ein Licht hatten wir zu Hause auch."
+   ],
+   [
+    "C",
+    "Das Licht, ja. Sehen Sie, auf dem Original ist das zurzeit kaum zu erkennen. Der Lack ist im Laufe der Zeit ganz braun geworden, deshalb ist das Bild ja in der Werkstatt. Es ist also davon auszugehen, dass Sie das Licht vor dem Original gar nicht bemerkt hätten."
+   ],
+   [
+    "A",
+    "Wollen Sie damit etwa sagen, die Kopie sei besser?"
+   ],
+   [
+    "C",
+    "Besser würde ich nicht sagen. Sie zeigt uns, wie das Bild früher ausgesehen haben könnte. Was ihr fehlt, ist etwas anderes: Der Maler stand nie davor."
+   ],
+   [
+    "A",
+    "Und warum hängen Sie dann überhaupt etwas auf? Lassen Sie die Wand doch leer!"
+   ],
+   [
+    "C",
+    "Das haben wir einmal versucht. Da haben sich noch mehr Leute beschwert. Und einer hat gefragt, was die Wand kostet."
+   ],
+   [
+    "A",
+    "Aber das mit dem Maler, genau das meine ich! Ich dachte die ganze Zeit: Hier hat einer gestanden, mit dem Pinsel in der Hand, vor hundertfünfzig Jahren. Dieses Gefühl haben Sie mir verkauft. Für vierzehn Euro."
+   ],
+   [
+    "B",
+    "Für zehn. Sie haben den Seniorenpreis bekommen."
+   ],
+   [
+    "C",
+    "Herr…"
+   ],
+   [
+    "A",
+    "Vogt."
+   ],
+   [
+    "C",
+    "Herr Vogt, darf ich Ihren Fall zur Diskussion stellen? Wir haben hier nächste Woche einen Abend zum Thema Original und Kopie. Da reden drei Professoren zwei Stunden lang über die Aura. Geweint hat von denen, soweit ich weiß, noch keiner."
+   ],
+   [
+    "A",
+    "Ich soll da reden? Ich bin doch nur Elektriker!"
+   ],
+   [
+    "C",
+    "Umso besser. Dann verstehen Sie wenigstens etwas von Licht."
+   ],
+   [
+    "B",
+    "Und Ihr Geld, Herr Vogt? Soll ich trotzdem das Formular holen?"
+   ],
+   [
+    "A",
+    "Warten Sie mal. Angenommen, das Original kommt zurück. Ist das Licht dann wieder da?"
+   ],
+   [
+    "C",
+    "Das ist zu hoffen. Im September wissen wir mehr."
+   ],
+   [
+    "A",
+    "Und wenn ich dann davorstehe und überhaupt nichts fühle?"
+   ],
+   [
+    "C",
+    "Dann hätten wir ein ernstes Problem. Aber ein sehr interessantes."
+   ],
+   [
+    "A",
+    "Hm. Wissen Sie, meine Frau hätte jetzt gesagt: Kopie hin oder her, die Tränen waren echt."
+   ],
+   [
+    "C",
+    "Das ist, mit Verlaub, der beste Satz, den ich zu diesem Thema seit Langem gehört habe. Den müssen Sie nächste Woche unbedingt wiederholen."
+   ],
+   [
+    "A",
+    "Na gut, ich überlege es mir. Und das Geld können Sie behalten. Aber im September möchte ich wiederkommen, und zwar umsonst."
+   ],
+   [
+    "B",
+    "Das lässt sich machen. Ich schreibe Ihnen eine Karte. Auf den Namen Vogt, ja?"
+   ],
+   [
+    "A",
+    "Mit V am Anfang. Und, äh… darf ich jetzt noch mal kurz in den Saal vier?"
+   ],
+   [
+    "B",
+    "Zur Kopie?"
+   ],
+   [
+    "A",
+    "Ja, ja. Ich habe dort mein Taschentuch liegen lassen."
+   ],
+   [
+    "B",
+    "Natürlich. Lassen Sie sich ruhig Zeit."
+   ]
+  ],
+  "gloss": {
+   "Beschwerden": "quejas",
+   "zuständig": "(zuständig sein für) ser el encargado de",
+   "Schild": "cartel, cartelito",
+   "Werkstatt": "taller",
+   "Lack": "barniz",
+   "auszugehen": "(es ist davon auszugehen, dass) es de suponer que",
+   "Pinsel": "pincel",
+   "Seniorenpreis": "precio para jubilados",
+   "stellen": "(zur Diskussion stellen) someter a discusión",
+   "umso": "(umso besser) tanto mejor",
+   "angenommen": "supongamos que",
+   "hin": "(Kopie hin oder her) sea copia o no, qué importa",
+   "Verlaub": "(mit Verlaub) con su permiso (formal)",
+   "umsonst": "gratis",
+   "Taschentuch": "pañuelo"
+  },
+  "questions": [
+   [
+    "Warum beschwert sich Herr Vogt?",
+    [
+     "Er musste am Eingang viel zu lange warten",
+     "Er merkte zu spät, dass es eine Kopie war",
+     "In Saal vier hing an diesem Tag überhaupt kein Bild",
+     "An der Kasse gab es keinen Seniorenpreis"
+    ],
+    "Er merkte zu spät, dass es eine Kopie war"
+   ],
+   [
+    "Was sagt die Kuratorin über das Licht im Fenster?",
+    [
+     "Der Maler hat es später selbst entfernt",
+     "Es ist ein Fehler aus dem Drucker",
+     "Auf dem Original sieht man es jetzt kaum",
+     "Man sieht es nur, wenn der Saal ganz dunkel ist"
+    ],
+    "Auf dem Original sieht man es jetzt kaum"
+   ],
+   [
+    "Was fehlt der Kopie laut der Kuratorin?",
+    [
+     "Dass der Maler selbst davorstand",
+     "Dass die Farben des Bildes stimmen",
+     "Dass sich das Publikum dafür interessiert",
+     "Dass sie in einem guten Rahmen hängt"
+    ],
+    "Dass der Maler selbst davorstand"
+   ],
+   [
+    "Warum möchte sie Herrn Vogt zu dem Abend einladen?",
+    [
+     "Weil einer der drei Professoren abgesagt hat",
+     "Weil er die Lampen im Saal reparieren kann",
+     "Weil er den Maler noch gekannt hat",
+     "Weil ihn das Bild wirklich berührt hat"
+    ],
+    "Weil ihn das Bild wirklich berührt hat"
+   ],
+   [
+    "Worauf einigt sich Herr Vogt mit dem Museum?",
+    [
+     "Er bekommt zehn Euro sofort zurück",
+     "Er darf im September gratis wiederkommen",
+     "Er bekommt eine Kopie des Bildes geschenkt",
+     "Er schreibt eine Beschwerde an die Kuratorin"
+    ],
+    "Er darf im September gratis wiederkommen"
+   ]
+  ],
+  "vf": [
+   [
+    "Herr Vogt hat den vollen Eintrittspreis bezahlt.",
+    "falsch",
+    "Sie haben den Seniorenpreis bekommen."
+   ],
+   [
+    "Das Licht im Fenster erinnert Herrn Vogt an sein Zuhause.",
+    "richtig",
+    "So ein Licht hatten wir zu Hause auch."
+   ],
+   [
+    "Das Museum hat das Original vor zehn Jahren gekauft.",
+    "steht nicht im Text"
+   ],
+   [
+    "Am Eingang steht ein Hinweis auf die Kopie.",
+    "richtig",
+    "Das steht aber auch am Eingang."
+   ],
+   [
+    "Herr Vogt hat beruflich mit Licht zu tun.",
+    "richtig",
+    "Ich bin doch nur Elektriker!"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Und dann lese ich das Schild: «Reproduktion».",
+    "Sehen Sie, auf dem Original ist das zurzeit kaum zu erkennen.",
+    "Was ihr fehlt, ist etwas anderes: Der Maler stand nie davor.",
+    "Geweint hat von denen, soweit ich weiß, noch keiner.",
+    "Aber im September möchte ich wiederkommen, und zwar umsonst."
+   ],
+   "vf": [
+    "Sie haben den Seniorenpreis bekommen.",
+    "So ein Licht hatten wir zu Hause auch.",
+    "",
+    "Das steht aber auch am Eingang.",
+    "Ich bin doch nur Elektriker!"
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -44,5 +320,113 @@
   "t": "Eine künstliche Intelligenz malt ein Bild, das wie von Rembrandt aussieht. Fehlt ihm etwas? Schreib eine Erörterung: Führ Benjamins Begriff der Aura ein, wende ihn auf den Fall an, nenn einen Einwand (zum Beispiel mit der «Mona Lisa») und formulier am Ende deine Position.",
   "es": "Texto argumentativo: presentá el concepto de aura, aplicalo a un cuadro hecho por una IA, una objeción y tu posición. Registro académico: *es ist davon auszugehen, es sei darauf hingewiesen, in Betracht ziehen*.",
   "model": "Ein Computerprogramm hat Tausende Gemälde verglichen und daraus ein neues Bild erzeugt, das selbst Kenner an Rembrandt erinnert. Fehlt diesem Bild etwas? Die Frage lässt sich mit einem Begriff von Walter Benjamin genauer stellen.\n\nBenjamin nannte «Aura» das, was einem Werk durch seine einmalige Existenz an einem bestimmten Ort zukommt. Eine Kopie besitzt sie nicht. Auf den ersten Blick scheint der Fall also klar zu sein. Es sei jedoch darauf hingewiesen, dass die Maschine gar nichts kopiert. Ein Original, das man danebenlegen könnte, existiert nicht. Man hat es mit etwas Neuem zu tun, das alt aussieht.\n\nDagegen lässt sich einwenden, dass die Aura offenbar nicht nur im Werk steckt, sondern auch in den Köpfen der Betrachter. Vor der «Mona Lisa» stehen die Menschen Schlange, weil sie berühmt ist. Ebenso ist in Betracht zu ziehen, dass eines Tages auch ein Bild der künstlichen Intelligenz im Museum hängt und bewundert wird.\n\nMeiner Ansicht nach fehlt dem Bild dennoch etwas Entscheidendes. Nicht die Schönheit, sondern der Anlass. Ein Mensch malt, weil er etwas gesehen, verloren oder gehofft hat. Danach kann man fragen, auch wenn man keine Antwort bekommt. Das Programm dagegen hatte keinen Grund.\n\nDaraus folgt nicht, dass solche Bilder wertlos wären. Es folgt nur, dass man sie anders betrachten sollte: nicht als Zeugnis eines Lebens, sondern als Spiegel unserer Gewohnheiten."
+ },
+ "breve": {
+  "title": "Audioguide: Dürers Feldhase",
+  "genre": "Audioguide",
+  "es": "La audioguía frente a la liebre más famosa del arte alemán. Los datos son reales: está en el museo Albertina, de Viena.",
+  "speaker": "Stimme des Audioguides",
+  "voice": 1,
+  "text": [
+   "Sie stehen vor einem der bekanntesten Tiere der Kunstgeschichte, dem «Feldhasen» von Albrecht Dürer. Gemalt wurde er im Jahr fünfzehnhundertzwei, mit feinem Pinsel, Haar für Haar. Das Blatt ist kleiner, als viele erwarten: Es ist nur etwa so groß wie ein großes Schulheft.",
+   "Es sei darauf hingewiesen, dass Sie hier vermutlich eine Kopie sehen. Das Original gehört zwar der Albertina in Wien, doch es verträgt nur sehr wenig Licht. Innerhalb von fünf Jahren darf es deshalb nur zweimal gezeigt werden.",
+   "Betrachten Sie nun das Auge des Tieres. Darin spiegelt sich ein Fenster. Es ist also davon auszugehen, dass der Hase nicht auf einer Wiese saß, sondern in einem Zimmer.",
+   "Kopiert wurde das Bild übrigens schon sehr früh. Um das Jahr sechzehnhundert gab es in Europa mindestens fünfundzwanzig falsche Hasen. Die Kopie ist demnach keine Erfindung unserer Zeit. Wenn Sie mehr über die Technik erfahren möchten, drücken Sie die Acht."
+  ],
+  "tabella": [
+   [
+    "Entstehungsjahr des Bildes",
+    "1502",
+    [
+     "fünfzehnhundertzwei"
+    ]
+   ],
+   [
+    "Museum, dem das Original gehört",
+    "Albertina",
+    [
+     "die Albertina",
+     "Albertina Wien",
+     "Albertina in Wien"
+    ]
+   ],
+   [
+    "So oft zeigt man es in fünf Jahren (höchstens)",
+    "2",
+    [
+     "zweimal",
+     "zwei",
+     "zwei Mal",
+     "2-mal",
+     "2x"
+    ]
+   ],
+   [
+    "Was sich im Auge spiegelt",
+    "Fenster",
+    [
+     "ein Fenster",
+     "das Fenster"
+    ]
+   ],
+   [
+    "Falsche Hasen um 1600 (mindestens)",
+    "25",
+    [
+     "fünfundzwanzig"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Das Bild ist kleiner, als viele Leute denken.",
+    true
+   ],
+   [
+    "Dürer hat die Kopien selbst gemacht.",
+    false
+   ],
+   [
+    "Licht schadet dem Original.",
+    true
+   ],
+   [
+    "Das Original hängt das ganze Jahr im Museum.",
+    false
+   ],
+   [
+    "Das Tier saß wohl in einem Zimmer.",
+    true
+   ],
+   [
+    "Mit der Acht hört man etwas über Dürers Leben.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Feldhasen": "(Feldhase) liebre",
+   "Es sei darauf hingewiesen": "cabe señalar",
+   "verträgt": "(vertragen) tolerar, aguantar",
+   "spiegelt sich": "se refleja",
+   "Wiese": "pradera, pasto",
+   "demnach": "por lo tanto"
+  },
+  "citas": {
+   "tabella": [
+    "Gemalt wurde er im Jahr fünfzehnhundertzwei, mit feinem Pinsel, Haar für Haar.",
+    "Das Original gehört zwar der Albertina in Wien, doch es verträgt nur sehr wenig Licht.",
+    "Innerhalb von fünf Jahren darf es deshalb nur zweimal gezeigt werden.",
+    "Darin spiegelt sich ein Fenster.",
+    "Um das Jahr sechzehnhundert gab es in Europa mindestens fünfundzwanzig falsche Hasen."
+   ],
+   "info": [
+    "Das Blatt ist kleiner, als viele erwarten: Es ist nur etwa so groß wie ein großes Schulheft.",
+    "",
+    "Das Original gehört zwar der Albertina in Wien, doch es verträgt nur sehr wenig Licht.",
+    "Innerhalb von fünf Jahren darf es deshalb nur zweimal gezeigt werden.",
+    "Es ist also davon auszugehen, dass der Hase nicht auf einer Wiese saß, sondern in einem Zimmer.",
+    "Wenn Sie mehr über die Technik erfahren möchten, drücken Sie die Acht."
+   ]
+  }
  }
 }

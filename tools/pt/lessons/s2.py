@@ -1830,13 +1830,14 @@ LESSONS = {
  {"h": "Gosto do samba, maior, tudo, de que",
   "r": ("Son cuatro cosas para revisar. *Gostar* lleva siempre *de*: *gosto **de** samba*. «Más "
     "grande» se dice *maior*. «Todo», cuando va solo, es *tudo*: *comi tudo*, me comí todo."),
-  "p": [("La cuarta es la palabra que pide el verbo. «Hablar de un bar» es *falar **de** um bar*. "
-     "Por eso «el bar del que te hablé» es *o bar **de que** te falei*, con ese *de* adelante.")],
+  "p": [("La cuarta es la palabra que pide el verbo. *Falar*, cuando es «hablar de algo», pide "
+     "*de*. Por eso «el bar del que te hablé» es *o bar **de que** te falei*, con ese *de* "
+     "adelante.")],
   "ex": [["Gosto *do* samba e *da* bossa nova.", "Me gustan el samba y la bossa nova."],
    ["O Rio é *maior* do que Niterói.", "Río es más grande que Niterói."],
    ["O bar *de que* te falei fica na Lapa.", "El bar del que te hablé queda en Lapa."],
    ["Comi *tudo*.", "Me comí todo."]],
-  "warn": ("Estos son los errores que más se repiten. En lugar de «me gosta» va *eu gosto de*. En "
+  "warn": ("Estos son los errores que más se repiten. En lugar de «me gosta» va *gosto de*. En "
     "lugar de «mais grande» va *maior*. En lugar de «todo» solo va *tudo*. Y «lo que» es *o "
     "que*.")},
 

@@ -114,20 +114,20 @@
   ],
   "gloss": {
    "goldrichtig": "justo donde tenía que venir",
-   "korb": "(der Korb) canasto",
+   "Korb": "(der Korb) canasto",
    "denn": "(was haben wir denn da?) a ver, ¿qué tenemos acá?",
-   "maronen": "(die Marone) un hongo marrón comestible, muy común",
-   "steinpilz": "(der Steinpilz) hongo porcini",
+   "Maronen": "(die Marone) un hongo marrón comestible, muy común",
+   "Steinpilz": "(der Steinpilz) hongo porcini",
    "restlichen": "(die restlichen acht Prozent) el ocho por ciento que falta",
-   "lamellen": "(die Lamelle) laminitas de abajo del sombrero",
-   "knolle": "(die Knolle) bulbo, bulto en la base",
-   "knollenblätterpilz": "(der Knollenblätterpilz) Amanita phalloides, el hongo más peligroso",
+   "Lamellen": "(die Lamelle) laminitas de abajo del sombrero",
+   "Knolle": "(die Knolle) bulbo, bulto en la base",
+   "Knollenblätterpilz": "(der Knollenblätterpilz) Amanita phalloides, el hongo más peligroso",
    "eben": "(eben nicht) justamente no",
    "soll": "(er soll gut schmecken) dicen que es rico (semana 37)",
    "schlecht": "(mir wird schlecht) me descompongo",
    "reicht": "(reichen) alcanza",
-   "gegenden": "(die Gegend) zonas",
-   "cäsium": "(das Cäsium) cesio",
+   "Gegenden": "(die Gegend) zonas",
+   "Cäsium": "(das Cäsium) cesio",
    "lösche": "(löschen) borro",
    "ruhig": "(behalten Sie sie ruhig) quédesela tranquilo"
   },
@@ -338,13 +338,13 @@
    ]
   ],
   "gloss": {
-   "gewitter": "(das Gewitter) tormenta",
-   "donau": "(die Donau) el Danubio",
+   "Gewitter": "(das Gewitter) tormenta",
+   "Donau": "(die Donau) el Danubio",
    "warnt": "(warnen vor) alerta por",
    "aufgeweichten": "(die vom Regen aufgeweichte Erde) la tierra que ablandó la lluvia",
    "gesperrt": "(sperren) cerrado, clausurado",
-   "hinweis": "(der Hinweis) aviso",
-   "badesee": "(der Badesee) lago para bañarse"
+   "Hinweis": "(der Hinweis) aviso",
+   "Badesee": "(der Badesee) lago para bañarse"
   },
   "citas": {
    "tabella": [

@@ -91,14 +91,14 @@
   "gloss": {
    "drüben": "del otro lado (así se decía de un lado y del otro de la frontera)",
    "rüber": "(wir durften rüber) para el otro lado: forma hablada de «hinüber»",
-   "stacheldraht": "(der Stacheldraht) alambre de púas",
+   "Stacheldraht": "(der Stacheldraht) alambre de púas",
    "gewinkt": "(winken) saludado con la mano",
    "halt": "(mehr ging halt nicht) más no se podía, y no había vuelta que darle",
-   "passierschein": "(der Passierschein) permiso para cruzar por el día",
-   "verwandte": "(der Verwandte) parientes",
+   "Passierschein": "(der Passierschein) permiso para cruzar por el día",
+   "Verwandte": "(der Verwandte) parientes",
    "eben": "exacto, por eso mismo",
-   "strümpfe": "(der Strumpf) medias",
-   "frisur": "(die Frisur) peinado",
+   "Strümpfe": "(der Strumpf) medias",
+   "Frisur": "(die Frisur) peinado",
    "ja": "(du hast ja eine neue Frisur) ¡pero si tenés…!: «ja» muestra sorpresa",
    "vor": "(stell dir das mal vor!) ¡imaginate!",
    "herrlich": "¡una maravilla!"
@@ -311,9 +311,9 @@
    "zugemauert": "(zumauern) tapiadas",
    "rollten": "(rollen) rodaban, pasaban despacio",
    "bewaffnete": "armados",
-   "posten": "(der Posten) guardias",
-   "geisterbahnhöfen": "(der Geisterbahnhof) estaciones fantasma",
-   "zwischengeschoss": "(das Zwischengeschoss) entrepiso"
+   "Posten": "(der Posten) guardias",
+   "Geisterbahnhöfen": "(der Geisterbahnhof) estaciones fantasma",
+   "Zwischengeschoss": "(das Zwischengeschoss) entrepiso"
   },
   "citas": {
    "tabella": [

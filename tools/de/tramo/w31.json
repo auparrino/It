@@ -231,18 +231,18 @@
   "gloss": {
    "gluckert": "(gluckern) hace glu glu",
    "raus": "(da muss nur Luft raus) solo hay que sacarle el aire: forma hablada de «heraus»",
-   "lappen": "(der Lappen) trapo",
+   "Lappen": "(der Lappen) trapo",
    "vorhin": "hace un rato",
-   "ventil": "(das Ventil) válvula",
+   "Ventil": "(das Ventil) válvula",
    "zischt": "(zischen) hace «pssss»",
    "tja": "y bueno…",
    "halt": "(das wird einem halt nicht gesagt) eso, claro, nadie te lo dice",
-   "skianzug": "(der Skianzug) traje de esquí",
-   "fachmann": "(der Fachmann) especialista, técnico",
-   "kessel": "(der Kessel) caldera",
+   "Skianzug": "(der Skianzug) traje de esquí",
+   "Fachmann": "(der Fachmann) especialista, técnico",
+   "Kessel": "(der Kessel) caldera",
    "gemeint": "(damit ist … gemeint) eso se refiere a…",
-   "heizkörper": "(der Heizkörper) radiador",
-   "wasserdruck": "(der Wasserdruck) presión del agua",
+   "Heizkörper": "(der Heizkörper) radiador",
+   "Wasserdruck": "(der Wasserdruck) presión del agua",
    "nämlich": "es que",
    "tropft": "(tropfen) gotea"
   },
@@ -450,9 +450,9 @@
    ]
   ],
   "gloss": {
-   "ziffern": "(die Ziffer) cifras, dígitos",
+   "Ziffern": "(die Ziffer) cifras, dígitos",
    "verschoben": "(verschieben) pasado para otro día",
-   "betrag": "(der Betrag) monto",
+   "Betrag": "(der Betrag) monto",
    "erteilen": "(den Auftrag erteilen) encargar el trabajo",
    "beträgt": "(betragen) es de",
    "apparat": "(am Apparat bleiben) no cortar, seguir en línea"

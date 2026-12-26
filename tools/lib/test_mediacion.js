@@ -9,6 +9,8 @@
  * - la corrección sin IA: vacío, corto, copiado de la lengua meta (la
  *   transcripción) o sin los datos no pasa; con los datos, sí; las formas
  *   cortas solo valen como palabra entera («mar» no es «Martín»);
+ * - con otro alfabeto (MEDIACION_DATA.letras), lo que quedó en esas letras
+ *   cuenta como lengua meta, y contestar con la pregunta tampoco pasa;
  * - la IA recibe la consigna, el texto original y lo escrito;
  * - lo que guarda: state.mediacion, que el guardado descarta si está roto;
  *   xp una sola vez;
@@ -38,7 +40,7 @@ ok(/rad && root\.Mediacion \? root\.Mediacion\.html\(H\.state\(\), "radio:" \+ c
 var ENGINE = fs.readFileSync(path.join(pack.DOCS, "js", "engine.js"), "utf8");
 ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
 
-["it", "pt", "de"].forEach(function (code) {
+["it", "pt", "de", "el"].forEach(function (code) {
   var L = code + " · ";
   ok(Boot.langFiles(code).indexOf("lang/" + code + "/mediacion_data.js") >= 0, L + "mediacion_data.js en los archivos del idioma");
   var ctx = pack(code, { upTo: "app.js" });
@@ -79,6 +81,7 @@ ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
     var copied = M.evaluate(t, src.slice(0, 600));
     ok(!copied.ok && copied.foreign.length >= M.FOREIGN, K + "el original copiado no pasa: está en la lengua meta");
     ok(!M.evaluate(t, "No sé, no entendí nada de lo que dijeron, perdón, la próxima te cuento bien.").ok, K + "sin los datos no pasa");
+    ok(!M.evaluate(t, t.pide + " " + t.pide).ok, K + "repetir la pregunta no pasa");
     var short = t.claves.map(function (c) { return c[1][0]; }).join(" ");
     ok(!M.evaluate(t, short).ok || short.split(" ").length >= M.MIN_WORDS, K + "solo las palabras clave, sueltas y cortas, no pasa");
   });
@@ -87,6 +90,11 @@ ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
   ok(M.has(M.plain("Fue al mar."), "mar") && !M.has(M.plain("Martín llamó."), "mar"), L + "«mar» es palabra entera, no «Martín»");
   ok(M.has(M.plain("Le dolía la garganta"), "garganta") && M.has(M.plain("los anteojos"), "anteojo"), L + "las formas largas son comienzos de palabra");
   ok(M.has(M.plain("Nápoles"), "napoles") && M.has(M.plain("PEQUEÑO"), "pequeno"), L + "sin tildes ni mayúsculas");
+
+  if (D.letras) {
+    var t0 = M.task(keys[0]), W = M.source(keys[0]).match(new RegExp("[" + D.letras + "]{3,}", "g")).slice(0, 3);
+    ok(!M.evaluate(t0, t0.modelo + " " + W.join(" ")).ok && M.evaluate(t0, t0.modelo + " " + W[0]).ok, L + "tres palabras en el otro alfabeto no pasan; una sola (un nombre), sí");
+  }
 
   // the AI's prompt
   var t1 = M.task(keys[0]);

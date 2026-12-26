@@ -2,6 +2,248 @@
  "week": 43,
  "level": "C1",
  "fuente": "w-43",
+ "ascolto": {
+  "title": "Bettina anrufen wegen Garage",
+  "genre": "Gespräch unter Geschwistern",
+  "es": "Una hermana hizo imprimir el cuaderno de poemas del padre, muerto hace un año. El hermano, que también leyó el cuaderno, encuentra frases que el padre nunca escribió.",
+  "speakers": [
+   "Bettina",
+   "Ralf, ihr Bruder"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "So, hier ist es. Vierzig Seiten, vorne drauf ein Foto von Papa. Zu seinem ersten Todestag bekommt jeder in der Familie eins."
+   ],
+   [
+    "B",
+    "Schön sieht das aus. Zeig mal. «Der Abend legt sich auf das Dach wie eine alte Katze.» Moment. Das ist von Papa?"
+   ],
+   [
+    "A",
+    "Natürlich ist das von Papa."
+   ],
+   [
+    "B",
+    "Bettina, ich habe das Heft auch gelesen. Da steht: Abend, Dach, Katze, Fragezeichen."
+   ],
+   [
+    "A",
+    "Na ja. Ich habe es halt ein bisschen fertig gemacht."
+   ],
+   [
+    "B",
+    "Ein bisschen? Du tust so, als hätte er das geschrieben!"
+   ],
+   [
+    "A",
+    "Er hätte es so geschrieben, wenn er noch Zeit gehabt hätte."
+   ],
+   [
+    "B",
+    "Das weißt du doch gar nicht. Vielleicht hätte er die Katze gestrichen. Papa hat Katzen gehasst."
+   ],
+   [
+    "A",
+    "Er hat sie nicht gehasst, er war allergisch. Das ist ein Unterschied."
+   ],
+   [
+    "B",
+    "Und hier, Seite zwölf: «Für meine Tochter, die mich immer verstand.» Also wirklich."
+   ],
+   [
+    "A",
+    "Was ist damit?"
+   ],
+   [
+    "B",
+    "Das gab es im Heft auch nicht. An der Stelle steht: «Bettina anrufen wegen Garage.»"
+   ],
+   [
+    "A",
+    "Ja, gut, das war vielleicht zu viel. Aber klingt es nicht so, als ob er es gesagt hätte?"
+   ],
+   [
+    "B",
+    "Es klingt so, als ob du es gern gehört hättest."
+   ],
+   [
+    "A",
+    "Das war jetzt gemein."
+   ],
+   [
+    "B",
+    "Tut mir leid. So war es nicht gemeint. Aber überleg mal: Tante Ilse liest das. Die kannte ihn siebzig Jahre. Die merkt das doch sofort."
+   ],
+   [
+    "A",
+    "Tante Ilse schaut sich doch nur die Fotos an."
+   ],
+   [
+    "B",
+    "Tante Ilse hat mir gestern am Telefon ein ganzes Gedicht von ihm aufgesagt. Auswendig. Da war übrigens keine Katze drin."
+   ],
+   [
+    "A",
+    "Ich hätte dich vorher fragen sollen, ich weiß. Ich hatte bloß Angst, dass niemand ein Heft mit lauter halben Sätzen lesen will. Das sieht ja aus, als wäre er nie fertig geworden."
+   ],
+   [
+    "B",
+    "Ist er ja auch nicht. Wer wird denn schon fertig? Weißt du, was ich an dem Heft am schönsten finde? Die Stelle, wo er dreimal ein Wort durchstreicht und am Ende doch wieder das erste nimmt."
+   ],
+   [
+    "A",
+    "«Regen.» Ja. Das war so typisch."
+   ],
+   [
+    "B",
+    "Eben. Und das steht bei dir nicht drin. In deiner Version regnet es einfach."
+   ],
+   [
+    "A",
+    "Und was machen wir jetzt? Ich habe schon dreißig Stück bestellt. Die kann ich nicht mehr zurückgeben, es sei denn, ich rufe heute noch in der Druckerei an."
+   ],
+   [
+    "B",
+    "Dann ruf doch an. Und dann machen wir es so: Links kommt die Seite aus dem Heft, als Foto, mit allen Fehlern. Und rechts kommt deine Version."
+   ],
+   [
+    "A",
+    "Mit meinem Namen?"
+   ],
+   [
+    "B",
+    "Mit deinem Namen. Dann sieht jeder, was von wem ist."
+   ],
+   [
+    "A",
+    "Hm. Das ist eigentlich gar nicht dumm. Und die Widmung?"
+   ],
+   [
+    "B",
+    "Die nimmst du raus. Dafür kommt die Garage rein."
+   ],
+   [
+    "A",
+    "Im Ernst?"
+   ],
+   [
+    "B",
+    "Na klar. «Bettina anrufen wegen Garage.» Das ist zu echt, als dass man es weglassen dürfte. Und außerdem: Wer dich anrufen will, der denkt doch an dich."
+   ]
+  ],
+  "gloss": {
+   "Todestag": "aniversario de la muerte",
+   "Heft": "cuaderno",
+   "gestrichen": "tachado, sacado",
+   "gemein": "cruel, mala onda",
+   "gemeint": "(so war es nicht gemeint) no lo dije con esa intención",
+   "bloß": "solo, nomás",
+   "lauter": "(lauter halbe Sätze) puras frases por la mitad",
+   "durchstreicht": "tacha",
+   "Druckerei": "imprenta",
+   "Widmung": "dedicatoria",
+   "tust": "(so tun, als …) hacer como si…"
+  },
+  "questions": [
+   [
+    "Was hat Bettina mit den Texten des Vaters gemacht?",
+    [
+     "Sie hat sie nach ihrem Gefühl ergänzt",
+     "Sie hat sie an eine Zeitung verkauft",
+     "Sie hat sie in eine andere Sprache übersetzt",
+     "Sie hat die schlechtesten weggeworfen"
+    ],
+    "Sie hat sie nach ihrem Gefühl ergänzt"
+   ],
+   [
+    "Was stand im Heft an der Stelle der Widmung?",
+    [
+     "Ein kurzes Gedicht über den Regen",
+     "Ein Gruß an Tante Ilse",
+     "Eine Notiz über einen Anruf",
+     "Ein Satz über eine Katze"
+    ],
+    "Eine Notiz über einen Anruf"
+   ],
+   [
+    "Was wirft Ralf seiner Schwester vor?",
+    [
+     "Sie hat das Heft versteckt und niemandem etwas gesagt",
+     "Sie lässt den Vater sagen, was sie hören möchte",
+     "Sie hat den Todestag des Vaters vergessen",
+     "Sie hat für das Buch zu viel Geld ausgegeben"
+    ],
+    "Sie lässt den Vater sagen, was sie hören möchte"
+   ],
+   [
+    "Warum hat Bettina die Texte verändert?",
+    [
+     "Tante Ilse hatte sie ausdrücklich darum gebeten",
+     "Sie konnte die Schrift nicht lesen",
+     "Sie hielt den Vater für einen schlechten Dichter",
+     "Sie fürchtete, dass sie sonst keiner liest"
+    ],
+    "Sie fürchtete, dass sie sonst keiner liest"
+   ],
+   [
+    "Wie soll das neue Buch aussehen?",
+    [
+     "Es enthält nur die Gedichte, die wirklich fertig waren",
+     "Es zeigt das Original neben Bettinas Version",
+     "Es bleibt so, aber ohne das Foto des Vaters",
+     "Es enthält nur noch die Widmung"
+    ],
+    "Es zeigt das Original neben Bettinas Version"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Vater war gegen Katzen allergisch.",
+    "richtig",
+    "Er hat sie nicht gehasst, er war allergisch."
+   ],
+   [
+    "Bettina hat Ralf vor der Bestellung um Rat gefragt.",
+    "falsch",
+    "Ich hätte dich vorher fragen sollen, ich weiß."
+   ],
+   [
+    "Bettina hat bereits dreißig Bücher bestellt.",
+    "richtig",
+    "Ich habe schon dreißig Stück bestellt."
+   ],
+   [
+    "Der Vater hat schon früher Gedichte veröffentlicht.",
+    "steht nicht im Text"
+   ],
+   [
+    "Die Notiz über die Garage soll im Buch fehlen.",
+    "falsch",
+    "Dafür kommt die Garage rein."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Ich habe es halt ein bisschen fertig gemacht.",
+    "An der Stelle steht: «Bettina anrufen wegen Garage.»",
+    "Es klingt so, als ob du es gern gehört hättest.",
+    "Ich hatte bloß Angst, dass niemand ein Heft mit lauter halben Sätzen lesen will.",
+    "Und dann machen wir es so: Links kommt die Seite aus dem Heft, als Foto, mit allen Fehlern. Und rechts kommt deine Version."
+   ],
+   "vf": [
+    "Er hat sie nicht gehasst, er war allergisch.",
+    "Ich hätte dich vorher fragen sollen, ich weiß.",
+    "Ich habe schon dreißig Stück bestellt.",
+    "",
+    "Dafür kommt die Garage rein."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -44,5 +286,117 @@
   "t": "Darf man ein Werk verändern oder für politische Zwecke benutzen, wenn der Autor sich nicht mehr wehren kann? Schreib eine Erörterung und geh dabei vom Fall Nietzsche aus: Was hat die Schwester getan, warum ist die einfache Version der Geschichte falsch, und welche Regeln sollten für Herausgeber gelten?",
   "es": "Texto argumentativo a partir del caso Nietzsche: qué hizo la hermana, por qué la versión simple no alcanza y qué reglas pondrías para quien edita a un muerto. Usá *als ob, als hätte, hätte … müssen, es sei denn*.",
   "model": "Ein toter Autor kann sich nicht verteidigen. Deshalb tragen diejenigen, die seine Schriften herausgeben, eine besondere Verantwortung. Wie sehr sie missbraucht werden kann, zeigt der Fall Nietzsche.\n\nSeine Schwester Elisabeth machte aus einzelnen Notizen ein dickes Buch und verkaufte es, als wäre es sein letztes großes Werk. Sogar Briefe hat sie gefälscht. Das hätte sie niemals tun dürfen, denn der Leser konnte nicht erkennen, was vom Bruder stammte und was von ihr.\n\nTrotzdem wäre es zu einfach, ihr allein die Schuld zu geben. Viele harte Sätze über das Mitleid und die Schwachen stehen in Büchern, die Nietzsche selbst veröffentlicht hat. Wer so tut, als ob er ohne seine Schwester harmlos wäre, verändert ihn ebenfalls, nur in die andere Richtung.\n\nWelche Regeln sollten also gelten? Erstens müssen Herausgeber zeigen, was im Manuskript steht und was sie ergänzt haben. Zweitens sollten sie Widersprüche nicht glätten. Drittens darf ein Zitat nicht allein stehen, wenn der Zusammenhang seinen Sinn verändert.\n\nAbschließend lässt sich sagen: Benutzen darf man jeden Autor, denn dafür sind Bücher da. Fälschen darf man keinen, es sei denn, man unterschreibt mit dem eigenen Namen."
+ },
+ "breve": {
+  "title": "Regeln für den Lesesaal",
+  "genre": "Hinweise im Archiv",
+  "es": "El audio que se escucha antes de entrar a la sala de manuscritos de un archivo: qué se puede, qué no y hasta qué hora.",
+  "speaker": "Stimme des Archivs",
+  "voice": 0,
+  "text": [
+   "Willkommen im Lesesaal für Handschriften. Sie sitzen gleich vor Papieren, die es nur einmal gibt. Behandeln Sie sie deshalb so, als wären sie aus Glas.",
+   "Taschen und Jacken bleiben draußen im Schrank. Auf den Tisch dürfen nur Papier, ein Laptop und ein Bleistift. Kugelschreiber sind verboten, es sei denn, Sie schreiben an den Tischen im Flur.",
+   "Sie bekommen höchstens vier Mappen am Tag, und zwar eine nach der anderen. Fotografieren dürfen Sie ohne Blitz. Wer ein Bild veröffentlichen möchte, braucht allerdings eine schriftliche Erlaubnis. Lassen Sie die Blätter in der Reihenfolge, in der Sie sie vorfinden, auch wenn es aussieht, als hätte jemand sie vertauscht.",
+   "Der Saal schließt um halb sechs. Die letzte Mappe geben wir um Viertel vor fünf aus. Bei Fragen hilft Ihnen Frau Nowak an der Theke."
+  ],
+  "tabella": [
+   [
+    "Womit man im Saal schreiben darf",
+    "Bleistift",
+    [
+     "ein Bleistift",
+     "mit Bleistift",
+     "Bleistifte"
+    ]
+   ],
+   [
+    "Mappen pro Tag (höchstens)",
+    "4",
+    [
+     "vier",
+     "vier Mappen"
+    ]
+   ],
+   [
+    "Der Saal schließt um",
+    "17:30",
+    [
+     "halb sechs",
+     "17.30",
+     "17 Uhr 30",
+     "5:30"
+    ]
+   ],
+   [
+    "Letzte Mappe um",
+    "16:45",
+    [
+     "Viertel vor fünf",
+     "16.45",
+     "16 Uhr 45",
+     "4:45"
+    ]
+   ],
+   [
+    "Name der Mitarbeiterin",
+    "Nowak",
+    [
+     "Frau Nowak"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Fotos ohne Blitz sind erlaubt.",
+    true
+   ],
+   [
+    "Vertauschte Blätter soll man selbst ordnen.",
+    false
+   ],
+   [
+    "Man bekommt immer nur eine Mappe auf einmal.",
+    true
+   ],
+   [
+    "Die Jacke darf man im Saal anbehalten.",
+    false
+   ],
+   [
+    "Der Saal ist auch samstags geöffnet.",
+    false
+   ],
+   [
+    "Für eine Veröffentlichung braucht man eine Erlaubnis.",
+    true
+   ]
+  ],
+  "gloss": {
+   "Handschriften": "manuscritos",
+   "Kugelschreiber": "birome, lapicera",
+   "Flur": "pasillo",
+   "Mappen": "carpetas",
+   "Blitz": "flash",
+   "Reihenfolge": "orden",
+   "vertauscht": "cambiado de lugar",
+   "Theke": "mostrador"
+  },
+  "citas": {
+   "tabella": [
+    "Auf den Tisch dürfen nur Papier, ein Laptop und ein Bleistift.",
+    "Sie bekommen höchstens vier Mappen am Tag, und zwar eine nach der anderen.",
+    "Der Saal schließt um halb sechs.",
+    "Die letzte Mappe geben wir um Viertel vor fünf aus.",
+    "Bei Fragen hilft Ihnen Frau Nowak an der Theke."
+   ],
+   "info": [
+    "Fotografieren dürfen Sie ohne Blitz.",
+    "Lassen Sie die Blätter in der Reihenfolge, in der Sie sie vorfinden, auch wenn es aussieht, als hätte jemand sie vertauscht.",
+    "Sie bekommen höchstens vier Mappen am Tag, und zwar eine nach der anderen.",
+    "Taschen und Jacken bleiben draußen im Schrank.",
+    "",
+    "Wer ein Bild veröffentlichen möchte, braucht allerdings eine schriftliche Erlaubnis."
+   ]
+  }
  }
 }

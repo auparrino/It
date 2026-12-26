@@ -100,12 +100,12 @@
    "band": "(ans Band) a la línea de montaje",
    "längst": "desde hacía rato",
    "doch": "¡sí!: contradice el «no» del otro",
-   "gardinen": "(die Gardine) cortinas",
+   "Gardinen": "(die Gardine) cortinas",
    "sowieso": "igual, de todos modos",
    "nö": "no, forma hablada",
    "halt": "(man dachte halt) y, se pensaba nomás que…",
    "nun": "(was war nun in dem Koffer?) entonces, ¿qué había?",
-   "zettel": "(der Zettel) papelito",
+   "Zettel": "(der Zettel) papelito",
    "berührt": "(berühren) me toca, me conmueve",
    "geschämt": "(sich schämen) tenido vergüenza",
    "puh": "uf"
@@ -320,9 +320,9 @@
    ]
   ],
   "gloss": {
-   "strecke": "(die Strecke) tramo, recorrido",
+   "Strecke": "(die Strecke) tramo, recorrido",
    "entlang": "(am Rhein entlang) a lo largo del Rin",
-   "anschlüssen": "(der Anschluss) combinaciones",
+   "Anschlüssen": "(der Anschluss) combinaciones",
    "gilt": "(gelten) sirve, vale",
    "und zwar": "y además, más precisamente"
   },

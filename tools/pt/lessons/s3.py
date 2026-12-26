@@ -1438,9 +1438,8 @@ LESSONS = {
     "answer": "À medida que",
     "options": ["À medida que", "A medida que", "Ao medida que"],
     "why": "*À medida que* lleva crase, porque *medida* es femenina, y va sin *em*."}],
-  "r": ("Hay frases hechas que unen ideas y también llevan la tilde. ***À medida que** a noite "
-    "cai* es «a medida que cae la noche». ***À procura de*** es «en busca de» y ***à frente "
-    "de*** es «al frente de»."),
+  "r": ("Hay frases hechas que unen ideas y también llevan la tilde. ***À medida que*** es «a "
+    "medida que». ***À procura de*** es «en busca de» y ***à frente de*** es «al frente de»."),
   "p": [("Acá el castellano no te avisa, porque no decimos «la». La pista está en la palabra que "
      "sigue: *medida*, *procura* y *frente* son femeninas en portugués.")],
   "table": {"head": ["Locución", "Significa", "Ejemplo"],
@@ -1689,7 +1688,7 @@ LESSONS = {
   "ex": [["Liga pra mim quando *cê* chegar.", "Llamame cuando llegues."]]},
 
  {"h": "Cuándo usarlo",
-  "r": ("Las formas cortas, como *tô* y *pra*, son para hablar con amigos, para los chats y para "
+  "r": ("Las formas cortas, como *tô* o *cê*, son para hablar con amigos, para los chats y para "
     "las redes. En un mail formal o en un examen se escribe la palabra entera: *estou*, "
     "*para*, *você*. Entenderlas te va a hacer falta siempre."),
   "ex": [["*Tô* chegando, *pera aí*!", "¡Estoy llegando, esperá!"],
