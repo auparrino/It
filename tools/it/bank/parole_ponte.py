@@ -168,7 +168,7 @@ PAROLE_PONTE = {
         ["aprile", "abril", "Ad aprile piove spesso.",
          "Delante de vocal, *a* puede volverse *ad*, sobre todo ante otra *a*: *ad aprile*, *ad agosto*. También *in aprile*."],
         ["maggio", "mayo", "Il primo maggio è festa.",
-         "Lleva doble *t*, y *gh* suena como la *g* de «gato». El día 1 es ordinal: *il primo maggio*; los demás, cardinal: *il due maggio*."],
+         "Lleva doble *g*. El día 1 es ordinal: *il primo maggio*; los demás, cardinal: *il due maggio*."],
         ["giugno", "junio", "A giugno finisce la scuola.",
          "*gn* suena como nuestra ñ: «yuño». En Italia, junio ya es verano: la escuela termina."],
         ["luglio", "julio", "In Italia, a luglio fa molto caldo.",

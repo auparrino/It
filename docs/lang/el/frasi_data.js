@@ -786,8 +786,10 @@
     SCENES: SCENES,
     // El cuarto campo de cada frase: con quién se puede decir.  Va al
     // principio de la nota (docs/js/frasi.js).
+    tuteo: /(?<![\p{L}\p{M}])(?:σου|εσύ|εσένα|είσαι|πάρε|περίμενε|σε (?:λένε|πάρω|ακούω|καταλαβαίνω|στενοχωρήσω)|έχεις|θέλεις|μένεις|κάνεις|γράφεις|εννοείς|μιλάς|νομίζεις|δίνεις|φταις|παίρνεις|καταλαβαίνεις|πλήγωσες|μείνεις|έρθεις|στενοχωριέσαι|φοβάσαι|εκατοστίσεις)(?![\p{L}\p{M}])/iu,
     registro: {
       f: "**Formal**: con desconocidos, en una oficina, tratando de usted.",
+      t: "**De vos**: con alguien a quien tuteás. A un desconocido, o a varios, se les habla con *εσείς*.",
       n: "**Para cualquiera**: sirve con un amigo y con un desconocido.",
       c: "**De confianza**: con amigos y conocidos, no en una oficina."
     },

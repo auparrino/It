@@ -45,6 +45,9 @@
   // p[3], optional: the register (f formal, n neutral, c colloquial, e
   // written only); DATA.registro says it in words, at the start of the note.
   var REGISTRO = DATA.registro || {};
+  // A phrase that speaks to a «tu» is not for anybody, neutral as it is: DATA.tuteo
+  // (the words of the language that give it away) and REGISTRO.t, what is said then.
+  function registro(p) { return p[3] === "n" && REGISTRO.t && DATA.tuteo && DATA.tuteo.test(p[0]) ? REGISTRO.t : REGISTRO[p[3]]; }
   var ALL = [];
   SCENES.concat(WORK).forEach(function (s) {
     s.phrases.forEach(function (p, i) {
@@ -59,7 +62,7 @@
         reg: p[3] || "",
         work: WORK.indexOf(s) >= 0 ? 1 : 0,
         bad: p[4] || null, // the wrong options of the «Adiviná», written by hand: [[phrase, why]…]
-        note: (REGISTRO[p[3]] ? REGISTRO[p[3]] + " " : "") + (p[2] || "")
+        note: (registro(p) ? registro(p) + " " : "") + (p[2] || "")
       });
     });
   });

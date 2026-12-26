@@ -726,9 +726,11 @@
     SCENES: SCENES,
     // El cuarto campo de cada frase: dónde se puede decir.  Va al principio
     // de la nota (docs/js/frasi.js).
+    tuteo: /(?<![\p{L}\p{M}])(?:du|dich|dir|dein\p{L}*)(?![\p{L}\p{M}])/iu,
     registro: {
       f: "**Formal**: con usted, en una oficina o con desconocidos.",
       n: "**Neutro**: sirve con cualquiera.",
+      t: "**De vos**: con la gente a la que tratás de vos. A un desconocido grande o en una carta formal, no.",
       c: "**De vos**: con la gente a la que tratás de vos. A un desconocido grande o en una carta formal, no.",
       e: "**Solo por escrito**: cartas, mails formales y trámites. Hablando suena raro."
     },

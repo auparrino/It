@@ -118,7 +118,7 @@
         ["Devo scendere alla prossima fermata.", "Me tengo que bajar en la próxima parada.", "*Dovere* + infinitivo, sin «que»: *devo scendere*. *Scendere* = bajarse, sin pronombre; subirse es *salire*. *Alla prossima* = en la próxima: *a* marca el punto.", "n"],
         ["Quanto ci vuole a piedi?", "¿Cuánto se tarda a pie?", "*Ci vuole* = hace falta, se tarda: impersonal, sin sujeto humano. *A piedi* = a pie. Patrón: *quanto ci vuole in treno?*. Si preguntás cuánto tarda alguien: *quanto ci metti?*", "n"],
         ["Ci vogliono dieci minuti.", "Se tarda diez minutos.", "*Volerci* concuerda con lo que se necesita: *ci vuole un'ora*, *ci vogliono dieci minuti*. Literal «ahí quieren diez minutos». Sirve también para recetas: *ci vogliono tre uova*.", "n"],
-        ["Mi sono perso.", "Me perdí.", "Donde decimos «me perdí», el italiano dice *mi sono perso*: los verbos con *mi, ti, si* arman el pasado con *essere* (*sono salito*), salvo si subís algo o por algo: *ho salito le scale*. Si habla una mujer, o si son varios, cambia el final: *mi sono persa*, *ci siamo persi*. Sin *si*, *perdere* es perder algo: *ho perso le chiavi*.", "n"],
+        ["Mi sono perso.", "Me perdí.", "Donde decimos «me perdí», el italiano dice *mi sono perso*: los verbos con *mi, ti, si* arman el pasado con *essere*. Si habla una mujer, o si son varios, cambia el final: *mi sono persa*, *ci siamo persi*. Sin *si*, *perdere* es perder algo: *ho perso le chiavi*.", "n"],
         ["Ho una prenotazione per tre notti.", "Tengo una reserva por tres noches.", "La duración va con *per*: *per tre notti*, *per una settimana*. *Prenotazione* = reserva, de *prenotare*. Patrón: *ho una prenotazione a nome* + apellido.", "n"],
         ["A che ora è il check-out?", "¿A qué hora es el check-out?", "*A che ora è* + evento = ¿a qué hora es…?. Las palabras inglesas no cambian en plural, y casi todas son masculinas: *il check-out*, *i check-out* (pero *la mail*). Patrón: *a che ora è la colazione?*", "n"],
         ["C'è una farmacia qui vicino?", "¿Hay una farmacia acá cerca?", "*C'è* = hay (singular); *ci sono* (plural): a diferencia de nuestro «hay» invariable, concuerda. *Qui vicino* = acá cerca. Patrón: *c'è un bancomat qui vicino?*", "n"],
@@ -486,9 +486,11 @@
     SCENES: SCENES,
     // El cuarto campo de cada frase: dónde se puede decir.  Va al principio
     // de la nota (docs/js/frasi.js).
+    tuteo: /(?<![\p{L}\p{M}])(?:(?<!del )tu|ti|te|tuo|tua|tuoi|tue|sei|hai|vuoi|puoi|stai|fai|vai|vieni|intendi|parli|passi|pensi|prendi|lavori|trovi|salutami|scusa|tienimi|guarda|lasciami|figurati|collegati|clicca|compila|ricordati|aspetta|indovina|vederti)(?![\p{L}\p{M}])/iu,
     registro: {
       f: "**Formal**: con usted, en una oficina o con desconocidos.",
-      n: "**De tú**: para alguien a quien tuteás. De usted: *Che lavoro fa?*",
+      n: "**Neutro**: sirve con cualquiera.",
+      t: "**De tú**: con alguien a quien tratás de *tu*. A un desconocido le hablás de *Lei*.",
       c: "**Coloquial**: con amigos y conocidos; no en una oficina ni por escrito.",
       e: "**Solo escrito o citado**: textos, mails, citas; en la charla de todos los días suena rebuscado."
     },

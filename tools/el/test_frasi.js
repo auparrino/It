@@ -31,7 +31,7 @@ F.SCENES.forEach(function (s) { s.phrases.forEach(function (p, i) {
   ok(nota.length >= 90 && nota.length <= 330 && ej.length >= 1 && /[.!?»*]$/.test(nota) && !/;/.test(nota.replace(/\*[^*]+\*/g, "")), "nota con frases enteras y un ejemplo: " + id);
   ok(!/átono|llana|acusativo|nominativo|genitivo|aoristo|subjuntivo|infinitivo|imperativo|clítico|enclítico|perfectivo|pasiva|participio/i.test(nota), "nota sin palabras de gramática: " + id);
   ok(/^[fnc]$/.test(p[3]) && ctx.FRASI_DATA.registro[p[3]], "registro: " + id);
-  ok(F.BY_ID["frase:" + s.id + ":" + i].note.indexOf(ctx.FRASI_DATA.registro[p[3]]) === 0, "el registro abre la nota: " + id);
+  ok(F.BY_ID["frase:" + s.id + ":" + i].note.indexOf(ctx.FRASI_DATA.registro[p[3] === "n" && ctx.FRASI_DATA.tuteo.test(p[0]) ? "t" : p[3]]) === 0, "el registro abre la nota: " + id);
 }); });
 
 /* nada antes de su teoría: las marcas de tools/el/sillabo.py */
