@@ -238,11 +238,14 @@ LESSONS = {
     "dicho nada), *era già partito*. Tiene bloque propio en la semana 16.")]},
 
  {"h": "Sapevo, ho saputo: sabía, me enteré",
-  "r": ("Algunos verbos cambian de sentido según el pasado, igual que en castellano. *Conoscevo "
-   "Marco* es «conocía a Marco», y *ho conosciuto Marco*, «lo conocí» ese día. *Sapevo* es "
-   "«sabía»; *ho saputo*, «me enteré»."),
-  "p": [("Con *potere*, *volere* y *dovere* también: *dovevo partire*, tenía que irme, y no se "
-    "sabe si te fuiste; *sono dovuto partire*, tuve que irme, y te fuiste.")],
+  "r": ("«Sabía» es *sapevo*. «Me enteré» es *ho saputo*, porque cuenta el momento en que lo "
+    "supiste. Con *conoscere* pasa igual que en castellano: *conoscevo Marco*, conocía a "
+    "Marco; *ho conosciuto Marco*, conocí a Marco, ese día."),
+  "p": [("Con *dovere*, *potere* y *volere* también cambia lo que se entiende. *Dovevo partire* "
+     "es «tenía que irme», y no se sabe si te fuiste. *Sono dovuto partire* es «tuve que "
+     "irme», y te fuiste."),
+    ("Para elegir, decilo en castellano. «Sabía», «conocía», «tenía que» van con *sapevo*, "
+     "*conoscevo*, *dovevo*. «Me enteré», «conocí», «tuve que» van con las dos piezas.")],
   "ex": [["*Sapevo* la verità. / *Ho saputo* la verità.", "Sabía la verdad. / Me enteré de la verdad."],
    ["*Conoscevo* Marco. / *Ho conosciuto* Marco.", "Conocía a Marco. / Conocí a Marco."],
    ["*Potevo* farlo. / *Ho potuto* farlo.", "Podía hacerlo. / Pude (y lo hice)."],
@@ -523,7 +526,8 @@ LESSONS = {
    ["Vado al lavoro *ogni giorno*.", "Voy al trabajo todos los días."],
    ["*Non* c'è *nessuno*.", "No hay nadie."],
    ["Vuoi *un altro* caffè?", "¿Querés otro café?"]],
-  "warn": "*Otro* no lleva «un» en castellano, pero *altro* sí: *vuoi **un** altro caffè?*",
+  "warn": ("En castellano decimos «otro café», sin «un». En italiano el *un* va: *vuoi **un** altro "
+    "caffè?*, ¿querés otro café?"),
   "more": [("«En algún lado» es *da qualche parte*; «en ningún lado», *da nessuna parte*: *ho "
     "lasciato l'agenda da qualche parte*, *non vado da nessuna parte*. Solos, sin sustantivo,"
     " *alcuni* y *molti* son pronombres: *alcuni non lavorano*, *molti pensano di sì*."),
@@ -675,10 +679,16 @@ LESSONS = {
     "answer": "No hace falta que pagues.",
     "options": ["No hace falta que pagues.", "Todavía no pagaste.", "Nunca pagás."],
     "why": "Con *offro io* al lado, *non devi* es «no hace falta»: el que habla invita."}],
-  "r": ("Estas son las que más vas a usar: *niente* (nada), *nessuno* (nadie), *mai* (nunca), "
-   "*più* (ya no), *ancora* (todavía no), *neanche* (ni siquiera, tampoco), *per niente* "
-   "(para nada)."),
-  "p": ["Van todas con *non* delante del verbo: *non mi piace per niente*, no me gusta para nada."],
+  "r": ("«Nada» es *niente*, «nadie» es *nessuno* y «nunca» es *mai*. Si van detrás del verbo, "
+    "delante va *non*, como en castellano: *non ho detto niente*, no dije nada; *non piove "
+    "mai*, no llueve nunca."),
+  "p": [("«Ya no» y «todavía no» se parten en dos, con el verbo en el medio: *non fumo più*, ya "
+     "no fumo; *non è ancora qui*, todavía no está acá."),
+    ("*Neanche* es «ni siquiera» o «tampoco»: *non ho neanche un euro*, no tengo ni un euro. "
+     "*Per niente* es «para nada»: *non mi piace per niente*, no me gusta para nada."),
+    ("*Non devi* tiene dos sentidos, igual que nuestro «no tenés que». Puede prohibir: *non "
+     "devi toccare*, no tenés que tocar. O puede decir que no hace falta: *non devi venire, "
+     "faccio io*, no hace falta que vengas, lo hago yo.")],
   "table": {"head": ["Forma", "Sentido", "Ejemplo"],
    "rows": [["non... niente / nulla", "nada", "Non ho detto niente. (No dije nada.)"],
     ["non... nessuno", "nadie / ningún", "Non c'è nessuno. (No hay nadie.)"],
@@ -720,10 +730,11 @@ LESSONS = {
     "answer": "Che peccato!",
     "options": ["Che peccato!", "Che un peccato!", "Come peccato!"],
     "why": "*Che* va directo con el sustantivo, sin *un*: *che peccato!*"}],
-  "r": ("«¡Qué!» es *che*, y va directo, sin artículo: *che peccato!*, ¡qué lástima!; *che bella "
-   "giornata!*, ¡qué lindo día!"),
-  "p": [("Con un verbo, *come* o *quanto*: *come sei elegante!*, ¡qué elegante estás!; *quanto mi "
-    "manchi!*, ¡cuánto te extraño!")],
+  "r": ("El «¡qué!» de «¡qué lástima!» es *che*, y va directo delante de la cosa, sin *un* ni "
+    "*una*: *che peccato!*, ¡qué lástima!; *che bella giornata!*, ¡qué lindo día!"),
+  "p": [("Si lo que sigue es un verbo, no va *che*. Para decir cómo es algo va *come*: *come sei "
+     "elegante!*, ¡qué elegante estás! Para decir cuánto, *quanto*: *quanto mi manchi!*, "
+     "¡cuánto te extraño!")],
   "ex": [["*Che* peccato!", "¡Qué lástima!"],
    ["*Che* bella giornata!", "¡Qué lindo día!"],
    ["*Come* sei elegante!", "¡Qué elegante estás!"],
@@ -963,8 +974,9 @@ LESSONS = {
    ["Ragazzi, *potreste* aspettare?", "Chicos, ¿podrían esperar?"],
    ["*Avrei bisogno di* un consiglio.", "Necesitaría un consejo."],
    ["Le *dispiacerebbe* chiudere la porta?", "¿Le molestaría cerrar la puerta?"]],
-  "tip": ("«Quisiera» y «querría» son *vorrei*; «me gustaría», *mi piacerebbe* + infinitivo. En un "
-   "pedido, casi siempre *vorrei*.")},
+  "tip": ("«Quisiera» y «querría» son los dos *vorrei*. «Me gustaría» es *mi piacerebbe*, y el "
+    "verbo que sigue no cambia: *mi piacerebbe restare*, me gustaría quedarme. Para pedir "
+    "algo, casi siempre va *vorrei*.")},
 
  {"h": "Signore, Lei è stanco? Usted, varón o mujer",
   "q": [{"prompt": "A un señor, de usted.",
@@ -988,10 +1000,12 @@ LESSONS = {
   "tip": "Con los verbos que llevan *a*, va *Le*: *Le telefono domani*."},
 
  {"h": "Vorrei, mi piacerebbe, dovresti",
-  "r": ("Para pedir, *vorrei*: *vorrei un caffè, per favore*. Para un deseo, *mi piacerebbe*: *mi"
-   " piacerebbe andare in Italia*. Para un consejo, *dovresti*."),
-  "p": [("Son las mismas tres que en castellano, «querría», «me gustaría», «deberías», y se usan "
-    "en las mismas situaciones. Las tres están en *condizionale*.")],
+  "r": ("Para pedir algo va *vorrei*: *vorrei un caffè*, quisiera un café. Para contar un deseo "
+    "va *mi piacerebbe*: *mi piacerebbe andare in Italia*, me gustaría ir a Italia. Para dar "
+    "un consejo va *dovresti*: *dovresti riposarti*, deberías descansar."),
+  "p": [("Se usan en las mismas situaciones que «querría», «me gustaría» y «deberías», así que "
+     "podés traducir derecho. Las tres son formas del *condizionale*, el que venís viendo en "
+     "esta semana.")],
   "ex": [["*Vorrei* un caffè, per favore.", "Quisiera un café, por favor."],
    ["*Potresti* aiutarmi?", "¿Podrías ayudarme?"],
    ["Mi *piacerebbe* andare in Italia.", "Me gustaría ir a Italia."],
@@ -1306,10 +1320,12 @@ LESSONS = {
     "pronombre lleva *ce*: *ce l'ho* (lo tengo), *ce le ho* (las tengo).")]},
 
  {"h": "Me l'ha data: con el pasado",
-  "r": ("En pasado, el final copia a *lo, la, li, le*, como viste en la semana 11: *la lettera? "
-   "Me l'ha dat**a** ieri*; *le chiavi? Gliele ho dat**e***."),
-  "p": [("*Me lo* y *me la* pierden la vocal delante de *ha*, y quedan iguales, *me l'ha*. El "
-    "final es lo único que dice cuál era.")],
+  "r": ("«La carta me la dio ayer» es *la lettera me l'ha dat**a** ieri*. En pasado, el final "
+    "copia a *lo, la, li, le*, como viste en la semana 11. Lo mismo con «se las di», "
+    "hablando de las llaves: *gliele ho dat**e***."),
+  "p": [("Delante de *ha*, *me lo* y *me la* pierden la vocal y quedan iguales: *me l'ha*. Por "
+     "eso el final es lo único que dice de qué hablás. Si es el libro, *me l'ha dat**o***. Si "
+     "es la carta, *me l'ha dat**a***.")],
   "ex": [["Il libro? *Me l'ha prestato* Marco.", "¿El libro? Me lo prestó Marco."],
    ["La lettera? *Me l'ha data* ieri.", "¿La carta? Me la dio ayer."],
    ["Le chiavi? *Gliele ho date* ieri.", "¿Las llaves? Se las di ayer."],
@@ -1379,9 +1395,10 @@ LESSONS = {
     "why": "*Riuscire a* + infinitivo, aunque el castellano no ponga nada: *riesco a capire*."}],
   "r": ("Entre dos verbos, el italiano pone a menudo una palabra que nosotros no ponemos: *ho "
    "deciso **di** partire*, decidí irme; *spero **di** vederti*, espero verte."),
-  "p": [("Con los de empezar, seguir y lograr va *a*, y ahí a veces ayuda el castellano: *comincio"
-    " **a** capire*, empiezo a entender; *riesco **a** dormire*, logro dormir."),
-   "Con *volere*, *potere* y *dovere* no va nada."],
+  "p": ["Va *di* con los verbos de decidir, esperar, terminar y dejar: *ho smesso **di** fumare*, dejé de fumar.",
+    ("Va *a* con los de empezar, seguir y lograr, y ahí a veces ayuda el castellano: "
+     "*comincio **a** capire*, empiezo a entender; *riesco **a** dormire*, logro dormir."),
+    "Con *volere*, *potere* y *dovere* no va nada, como en castellano: *voglio partire*, quiero irme."],
   "table": {"head": ["Con a", "Con di", "Sin preposición"],
    "rows": [["cominciare a (empezar a)", "finire di (terminar de)", "volere (querer)"],
     ["continuare a (seguir + -ndo)", "smettere di (dejar de)", "potere (poder)"],
@@ -1395,7 +1412,8 @@ LESSONS = {
    ["*Continua a* piovere.", "Sigue lloviendo."],
    ["*Spero di* vederti presto.", "Espero verte pronto."],
    ["*Voglio* partire domani.", "Quiero irme mañana."]],
-  "warn": "«Sigue lloviendo» no se arma con «-ando»: es *continua a piovere*."},
+  "warn": ("«Sigue lloviendo» no se traduce palabra por palabra. En italiano es *continua a "
+    "piovere*, como si dijéramos «continúa a llover».")},
 
  {"h": "Contento di vederti, pronto a partire",
   "q": [{"prompt": "«Estoy contento con el resultado.»",
@@ -1804,10 +1822,12 @@ LESSONS = {
     "answer": "faccia",
     "options": ["faccia", "fa", "fare"],
     "why": "*Benché* pide siempre congiuntivo: *faccia*. Con *anche se* iría *fa*."}],
-  "r": ("Algunas palabras para unir frases lo piden siempre: *prima che sia tardi*, antes de que "
-   "sea tarde; *senza che*, sin que; *a meno che*, a menos que; *purché*, con tal de que."),
-  "p": [("Con *benché* (aunque) no importa si es un hecho: *benché **sia** stanco, lavora*, aunque"
-    " está cansado, trabaja.")],
+  "r": ("Algunas palabras que unen dos frases piden siempre el congiuntivo. Son *prima che* "
+    "(antes de que), *senza che* (sin que), *a meno che* (a menos que) y *purché* (con tal "
+    "de que): *prima che **sia** tardi*, antes de que sea tarde."),
+  "p": ["En esas el castellano hace lo mismo: decís «antes de que **sea**», no «antes de que **es**».",
+    ("La que engaña es *benché*, «aunque». Pide el congiuntivo también cuando contás un "
+     "hecho: *benché **sia** stanco, lavora*, aunque **está** cansado, trabaja.")],
   "table": {"head": ["Conjunción", "Significa", "Ejemplo"],
    "rows": [["benché / sebbene", "aunque", "Esco, benché piova."],
     ["affinché", "para que", "Te lo dico affinché tu capisca."],
@@ -1820,8 +1840,8 @@ LESSONS = {
    ["Te lo ripeto *affinché tu capisca*.", "Te lo repito para que entiendas."],
    ["Ti presto l'auto *purché tu la usi* con cura.", "Te presto el auto con tal de que lo uses con cuidado."],
    ["Chiamami *prima che sia* tardi.", "Llamame antes de que sea tarde."]],
-  "warn": ("Hay otro «aunque», *anche se*, que hace lo contrario y nunca cambia el verbo: *anche se "
-   "**è** stanco, lavora*."),
+  "warn": ("*Anche se* también es «aunque», y hace lo contrario: si contás un hecho, el verbo queda "
+    "como siempre. *Anche se **è** stanco, lavora*."),
   "more": ["Tras *a meno che*, el *non* no niega: *a meno che non piova*.",
    ("*perché* tiene dos caras y el modo decide: *te lo ripeto perché non capisci* (porque no "
     "entendés: causa, indicativo) / *te lo ripeto perché tu capisca* (para que entiendas: "
@@ -1979,8 +1999,12 @@ LESSONS = {
    "lo llevan.")},
 
  {"h": "Las tres Italias: cómo suena cada región",
-  "r": "Italia tiene **tres grandes zonas** de habla: norte, centro y sur. El "
-       "italiano es el mismo; cambian el acento y algunos usos.",
+  "r": ("El italiano que estás aprendiendo se entiende en todo el país. Lo que cambia de un "
+    "lugar a otro es el acento y algunos usos, y se notan **tres grandes zonas**: el norte, "
+    "el centro y el sur."),
+  "p": [("No hace falta que imites ninguna. Alcanza con que no te sorprenda. En Florencia, *la "
+     "casa* suena parecido a «la hasa», con la *h* soplada del inglés. En Nápoles, alguien "
+     "cansado puede decir *sto stanco*.")],
   "table": {"head": ["Zona", "Qué se oye", "Ejemplo"],
             "rows": [["Norte (Milano, Torino, Venezia)", "e y o abiertas o cerradas distinto que en el estándar; s sonora entre vocales (casa); passato prossimo casi siempre", "Ieri sono andato: nunca «andai»"],
                      ["Centro (Firenze, Roma)", "la c aspirada en Toscana; si por noi", "la hasa; noi si va"],
@@ -1988,10 +2012,12 @@ LESSONS = {
   "ex": [["*Ho* fame.", "Tengo hambre. En el sur se oye «tengo fame»."],
          ["*Sono* stanco.", "Estoy cansado. En el sur se oye «sto stanco»."],
          ["Ieri *sono andato* al mare.", "Ayer fui al mar. En el sur también se oye «ieri andai»."]],
-  "warn": "*Tengo fame* te va a sonar natural, pero en estándar es *ho fame*. "
-          "Reconocelo al oírlo; no lo copies.",
-  "tip": "El *dialetto* es otra lengua (el napolitano, el véneto); el *italiano "
-         "regionale* es el italiano con acento y giros de la zona."},
+  "warn": ("*Tengo fame* te va a sonar natural, porque es igual a «tengo hambre». Se oye en el sur, "
+    "pero la forma que va bien en todos lados es *ho fame*. Reconocela al oírla y no la "
+    "copies."),
+  "tip": ("El *dialetto* no es italiano con acento. El napolitano o el véneto son lenguas aparte, "
+    "con sus propias palabras. Al italiano con el acento y los giros de una zona se lo llama "
+    "*italiano regionale*.")},
 ]},
 
 }

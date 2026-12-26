@@ -35,7 +35,7 @@ var PROPIO = {
   de: ["de-genero", "de-plural", "de-dusie", "de-ss", "de-man", "de-verben"],
   el: ["el-ny", "el-os", "el-falsos"]
 };
-var C1 = { it: [/difettiv|urge|\bsuole\b/i, /en imperfetto lo que pasó una sola vez/i], pt: [/\bsob\b/i, /\bbem-|\bmal-/i], de: [/\bzumal\b/i, /-frei/, /\bdroh(t|en)\b.*zu|\bpfleg(t|en)\b.*zu/i], el: [/-άρα/, /-τατος/, /χωρίς να/] };
+var C1 = { it: [/difettiv|urge|\bsuole\b/i, /en los diarios.*una sola vez/i], pt: [/\bsob\b/i, /\bbem-|\bmal-/i], de: [/\bzumal\b/i, /-frei/, /\bdroh(t|en)\b.*zu|\bpfleg(t|en)\b.*zu/i], el: [/-άρα/, /-τατος/, /χωρίς να/] };
 var PAR = { frasiBanca: 300, frasi: 20, ascolto: 20, mediacion: 20, calcos: 50, idee: 15, variaciones: 25, fuera: 40, dictogloss: 40 };
 function n(l, f, re) { var p = path.join(RAIZ, "docs/lang", l, f); return fs.existsSync(p) ? (fs.readFileSync(p, "utf8").match(re) || []).length : 0; }
 var pend = 0;

@@ -89,9 +89,11 @@ EXTRA_BLOCKS = {
    ["*Quanto* detto vale anche per voi.", "Lo dicho vale también para ustedes."],
    ["Ti ringrazio per *quanto* hai fatto.", "Te agradezco por todo lo que hiciste."]]},
         {"h": "Un bel niente, una buona mezz'ora",
-  "r": ("Delante de la palabra, *bello* y *buono* agrandan: *una **buona** mezz'ora*, media hora "
-   "larga; *un **bel** po'*, bastante; *un **bel** niente*, nada de nada. Es como nuestro "
-   "«una buena media hora»."),
+  "r": ("Decimos «una buena media hora» cuando fue más de media hora. En italiano *buono* y "
+    "*bello* agrandan igual, puestos delante: *una **buona** mezz'ora*, media hora larga; "
+    "*un **bel** po'*, un montón; *un **bel** niente*, nada de nada."),
+  "p": [("*Bell'e* delante de *pronto* o de *fatto* es «ya», «del todo»: *la cena è bell'e "
+     "pronta*, la cena ya está lista.")],
   "table": {"head": ["Expresión", "Castellano", "Ejemplo"],
    "rows": [["un bel niente", "nada de nada", "Non ho capito un bel niente."],
     ["un bel po' (di)", "un montón, bastante", "È un bel po' che non lo vedo."],
@@ -135,7 +137,7 @@ EXTRA_BLOCKS = {
     ],
     50: [
         {"h": "Formación y colocaciones: donde el calco falla",
-         "r": "Con las palabras que se parecen, el castellano ayuda… hasta que no. Estas son las que **no** salen calcando.",
+         "r": "Con las palabras que se parecen, el castellano ayuda casi siempre. Estas son las que no salen copiándolo, y conviene aprenderlas una por una.",
          "table": {"head": ["Italiano", "No es", "Castellano"],
                    "rows": [["difficile → difficoltà", "difficilità", "dificultad"],
                             ["efficace → efficacia", "efficacità", "eficacia"],

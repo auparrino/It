@@ -79,9 +79,12 @@ LESSONS = {
   "warn": "Tampoco lleva la «a»: *lascia parlare tuo fratello*, dejá hablar **a** tu hermano."},
 
  {"h": "Fammi vedere, ti faccio sapere",
-  "r": ("Se usan a toda hora y conviene aprenderlas enteras: *fammi vedere*, mostrame; *ti faccio"
-   " sapere*, te aviso; *fa finta di niente*, se hace el distraído; *non si fa vivo*, no da "
-   "señales de vida."),
+  "r": ("Hay frases hechas con *fare* que se usan a toda hora y conviene aprender enteras. "
+    "*Fammi vedere* es «mostrame». *Ti faccio sapere* es «te aviso». *Fa finta di niente* es "
+    "«se hace el distraído». *Non si fa vivo* es «no da señales de vida»."),
+  "p": [("Varias se entienden si las armás por partes. Mostrar algo es hacer que otro lo vea: "
+     "*far vedere*. Avisar es hacer que otro lo sepa: *far sapere*. Hacer pasar a alguien es "
+     "hacer que entre: *far entrare*.")],
   "table": {"head": ["Expresión", "Sentido", "Ejemplo"],
    "rows": [["far vedere", "mostrar", "Fammi vedere la foto."],
     ["far sapere", "avisar", "Ti faccio sapere domani."],
@@ -112,8 +115,12 @@ LESSONS = {
    ["Faccio pulire l'ufficio *da una ditta* esterna.", "Hago limpiar la oficina a una empresa externa."]]},
 
  {"h": "L'ho fatta riparare: en pasado",
-  "r": ("En pasado, el final copia a la palabrita de adelante, como siempre: *la macchina? L'ho "
-   "fatt**a** riparare*; *i bambini? Li ho lasciat**i** uscire*."),
+  "r": ("«Lo mandé a arreglar», hablando del auto, *la macchina*, es *l'ho fatt**a** riparare*. "
+    "En pasado, el final copia a la palabrita de adelante, como siempre: *li ho lasciat**i** "
+    "uscire*, los dejé salir."),
+  "p": ["El que copia es *fatto* o *lasciato*. El segundo verbo no se mueve: *riparare*, *uscire*.",
+    ("Si no hay palabrita adelante, no hay nada que copiar: *ho fatto riparare la macchina*, "
+     "mandé a arreglar el auto.")],
   "ex": [["*L'ho fatta* riparare ieri.", "La mandé a arreglar ayer."],
    ["*Li ho lasciati* uscire.", "Los dejé salir."],
    ["*Gliel'ho fatta* leggere.", "Se la hice leer."],
@@ -158,9 +165,12 @@ LESSONS = {
    ["*Si è visto rifiutare* la richiesta.", "Vio cómo le rechazaban el pedido."]]},
 
  {"h": "Senti! Oír, sentir, probar, enterarse",
-  "r": ("*Sentire* reúne varios de los nuestros: oír, *non ti sento*; probar o percibir, *senti "
-   "che buono!*; enterarse, *ho sentito che parti*; y sentirse, *come ti senti?*"),
-  "p": ["Al teléfono, *ci sentiamo!* es «¡hablamos!». Y *senti…* al empezar es nuestro «mirá…»."],
+  "r": ("*Sentire* hace el trabajo de varios verbos nuestros. Es «oír»: *non ti sento*, no te "
+    "escucho. Es «probar» u «oler»: *senti che buono!*, ¡probá qué rico! Y es «enterarse»: "
+    "*ho sentito che parti*, me enteré de que te vas."),
+  "p": ["También es «sentirse», como en castellano: *come ti senti?*, ¿cómo te sentís?",
+    ("Al teléfono, *ci sentiamo!* es «¡hablamos!». Y si alguien empieza una frase con "
+     "*senti…*, es como nuestro «mirá…».")],
   "table": {"head": ["Uso", "Ejemplo", "Castellano"],
    "rows": [["oír", "Non ti sento.", "No te escucho."],
     ["sentir físicamente", "Sento freddo.", "Tengo frío."],
@@ -214,8 +224,15 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Comincio a capire, riesco a dormire: con a",
-  "r": ("Con *a* van los de empezar y seguir, *comincio a*, *continuo a*; los de lograr y "
-   "aprender, *riesco a*, *imparo a*; y los de empujar a otro, *aiutare a*, *convincere a*."),
+  "r": ("Con los verbos de empezar, seguir y lograr, delante del segundo verbo va *a*: *comincio "
+    "**a** capire*, empiezo a entender; *continuo **a** studiare*, sigo estudiando; *riesco "
+    "**a** dormire*, logro dormir."),
+  "p": [("También va *a* con los de aprender y ayudar: *imparo a nuotare* es «aprendo a nadar» y "
+     "*ti aiuto a cucinare*, «te ayudo a cocinar». Y va *a* cuando empujás a otro a que haga "
+     "algo: *l'ho convinto a restare*, lo convencí de quedarse."),
+    ("En «empiezo a», «aprendo a» y «ayudo a», el castellano ya trae la «a». Las que hay que "
+     "aprender son las que no la traen: *riuscire a* (lograr), *provare a* (intentar) y "
+     "*continuare a* (seguir).")],
   "table": {"head": ["Idea", "Verbos", "Ejemplo"],
    "rows": [["empezar / seguir",
      "cominciare a (empezar a), continuare a (seguir + -ndo), mettersi a (ponerse a)",
@@ -238,10 +255,13 @@ LESSONS = {
   "warn": "«Me convenció **de** quedarme» es *mi ha convinto **a** restare*."},
 
  {"h": "Ho deciso di partire, smetto di fumare: con di",
-  "r": ("Con *di* van los de terminar, *finire di*, *smettere di*; los de pensar y decidir, "
-   "*pensare di*, *decidere di*; los de decir, *promettere di*, *dire di*; y *avere voglia "
-   "di*, *avere bisogno di*."),
-  "p": ["En muchos el castellano no pone nada, «decidí irme», «espero verte», y ahí es donde se olvida."],
+  "r": ("Con los verbos de terminar, decidir, pensar y prometer, delante del segundo verbo va "
+    "*di*: *ho smesso **di** fumare*, dejé de fumar; *ho deciso **di** partire*, decidí "
+    "irme. También con *avere voglia* y *avere bisogno*: *ho voglia **di** uscire*, tengo "
+    "ganas de salir."),
+  "p": [("En muchos el castellano no pone nada: decimos «decidí irme», «espero verte», «prometió "
+     "venir». Ahí es donde el *di* se olvida."),
+    "*Dire di* es decirle a otro que haga algo: *gli ho detto **di** venire*, le dije que viniera."],
   "table": {"head": ["Idea", "Verbos", "Ejemplo"],
    "rows": [["terminar / dejar",
      "finire di (terminar de), smettere di (dejar de); finire per = acabar haciendo",
@@ -284,9 +304,11 @@ LESSONS = {
    ["*Mi piace leggere*.", "Me gusta leer."]]},
 
  {"h": "Ho sposato Laura, le telefono",
-  "r": ("Algunos se arman distinto que los nuestros. Sin nada: *ho sposato Laura*, me casé "
-   "**con** Laura; *aspetto Marco*, espero **a** Marco. Con otra palabra: *penso **a** te*, "
-   "pienso **en** vos."),
+  "r": ("Algunos verbos no llevan la misma palabra que los nuestros. «Me casé **con** Laura» y "
+    "«espero **a** Marco» van sin nada en el medio: *ho sposato Laura*, *aspetto Marco*. Y "
+    "«pienso **en** vos» va con *a*: *penso **a** te*."),
+  "p": [("Acá no hay una prueba que los resuelva a todos. Aprendé cada verbo con su palabra, como "
+     "si fuera una sola pieza: *innamorarsi di*, enamorarse de; *contare su*, contar con.")],
   "table": {"head": ["Italiano", "Castellano"],
    "rows": [["pensare a qualcosa / pensare di fare", "pensar en algo / pensar hacer"],
     ["che pensi di...?", "¿qué opinás de...? (*di* = opinión)"],
@@ -311,7 +333,7 @@ LESSONS = {
    ["*Aspetto* Marco.", "Espero a Marco."],
    ["*Le telefono* stasera.", "La llamo esta noche."],
    ["*Penso a* te.", "Pienso en vos."]],
-  "warn": "*Telefonare* lleva *a*, y por eso «la llamo» es ***le** telefono*."},
+  "warn": "«La llamo» engaña. *Telefonare* lleva *a*, *telefono **a** Laura*, y por eso es ***le** telefono*."},
 
  {"h": "Cómo estudiar esto",
   "r": ("No estudies una lista. Guardá una frase tuya con cada uno, *non riesco a dormire*, *ho "
@@ -612,9 +634,13 @@ LESSONS = {
    ["*Hai un bel dire*, non ti crede nessuno.", "Por más que digas, nadie te cree."]]},
 
  {"h": "Sta a te, me ne infischio, prendersela comoda",
-  "r": ("Cuatro que se oyen charlando. *Sta a te decidere*, te toca a vos decidir; *me ne "
-   "infischio*, me importa un pepino; *se la prende comoda*, se lo toma con calma; *è finito"
-   " col dire di sì*, terminó diciendo que sí."),
+  "r": ("Son frases que se oyen charlando y se aprenden enteras. *Sta a te decidere* es «te toca "
+    "a vos decidir». *Me ne infischio* es «me importa un pepino». *Se la prende comoda* es "
+    "«se lo toma con calma»."),
+  "p": [("La cuarta es *finire con* y el verbo, «terminar haciendo algo»: *ha finito con "
+     "l'accettare*, terminó aceptando. Quiere decir lo mismo que *finire per*."),
+    ("Cuidado con dos que se parecen. *Prendersela comoda* es tomárselo con calma. "
+     "*Prendersela con qualcuno* es agarrársela con alguien.")],
   "table": {"head": ["Construcción", "Sentido", "Ejemplo"],
    "rows": [["stare a + persona (+ infinito)", "corresponderle, tocarle a alguien", "Sta a te scegliere."],
     ["finire con l' + infinito", "terminar + gerundio (= finire per)", "Finirai con l'ammetterlo."],
@@ -679,8 +705,11 @@ LESSONS = {
    ["Che *giornataccia*!", "¡Qué día de porquería!"]]},
 
  {"h": "Rifare, scontento, strapieno",
-  "r": ("Con un pedacito adelante también se arma mucho. *Ri-* repite, *rifare*, volver a hacer. "
-   "*S-* da vuelta, *scontento*, descontento. *Stra-* exagera, *strapieno*, repleto."),
+  "r": ("Un pedacito adelante también cambia la palabra. *Ri-* es «otra vez»: *rifare*, volver a "
+    "hacer. *S-* da vuelta el sentido: *scontento*, descontento. *Stra-* exagera: "
+    "*strapieno*, llenísimo."),
+  "p": [("Con un verbo, *s-* muchas veces es sacar o deshacer: *sbucciare*, pelar; *smontare*, "
+     "desarmar. Y *mal-* es «mal», como en castellano: *maleducato*, maleducado.")],
   "table": {"head": ["Prefijo", "Sentido", "Ejemplo"],
    "rows": [["ri-", "de nuevo", "rifare (rehacer), rivedere (volver a ver)"],
     ["s-", "negación o contrario", "scontento (descontento), sfortuna (mala suerte)"],
@@ -1033,9 +1062,14 @@ LESSONS = {
     "answer": "Hechos puntuales, contados como en una película.",
     "options": ["Hechos puntuales, contados como en una película.", "Algo que el tren hacía todos los días.", "Un pedido cortés."],
     "why": "Es el imperfetto de los diarios: cuenta lo que pasó una vez como si lo estuvieras viendo."}],
-  "r": ("En las biografías y en las crónicas, lo que pasó se cuenta en presente: *Dante **nasce**"
-   " a Firenze nel 1265*. En castellano también, y da la sensación de estar viéndolo."),
-  "p": ["Los diarios hacen algo más raro: cuentan en *imperfetto* lo que pasó una sola vez. *Il giorno dopo, il ministro **si dimetteva*** es «al día siguiente, el ministro renunció», no «renunciaba». Sirve para leer: al escribir, usá *si è dimesso*."],
+  "r": ("En las biografías y en las crónicas, lo que pasó se cuenta en presente: *Dante "
+    "**nasce** a Firenze nel 1265*, Dante nace en Florencia en 1265. En castellano también "
+    "se hace, para que parezca que lo estás viendo. Se llama presente histórico."),
+  "p": [("Al charlar hacemos lo mismo: «ayer estoy en la fila y de repente llega un tipo». En "
+     "italiano, *a un certo punto **arriva** un tizio*."),
+    ("En los diarios vas a leer otra manera. Algo que pasó una sola vez aparece con la forma "
+     "de «era» y «dormía»: *il giorno dopo, il ministro si **dimetteva***, al día siguiente "
+     "el ministro renunció. No es una costumbre: lo cuentan como si fuera una película.")],
   "ex": [["Dante *nasce* a Firenze nel 1265 e *muore* a Ravenna nel 1321.",
     "Dante nace en Florencia en 1265 y muere en Rávena en 1321."],
    ["Nel 1860 Garibaldi *parte* da Quarto con mille uomini.", "En 1860 Garibaldi parte de Quarto con mil hombres."],
@@ -1060,9 +1094,11 @@ LESSONS = {
     "answer": "pertanto",
     "options": ["pertanto", "altresì", "ovvero"],
     "why": "*Pertanto* es «por lo tanto». *Altresì* es «también», y *ovvero*, «o sea»."}],
-  "r": ("Para cada cosa hay una palabra más escrita. Para «pero», *tuttavia*; para «así que», "
-   "*pertanto*; para «además», *inoltre*; para «por otro lado», *d'altro canto*."),
-  "p": ["Con cuatro bien elegidas alcanza. Lo que se nota es no repetir la misma."],
+  "r": ("Al escribir algo formal, las palabras que unen las ideas también cambian. «Pero» pasa a "
+    "ser *tuttavia*. «Así que» pasa a ser *pertanto*. «Además» es *inoltre*, y «por otro "
+    "lado», *d'altro canto*."),
+  "p": [("No hace falta que uses todas las de la tabla. Con cuatro bien elegidas alcanza. Lo que "
+     "se nota al leer es que repitas siempre la misma.")],
   "table": {"head": ["Función", "Formas", "Ejemplo"],
    "rows": [["añadir",
      ("inoltre (además), per di più (encima), altresì (asimismo), nonché (así como, y además), "

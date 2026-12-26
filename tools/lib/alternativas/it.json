@@ -1,1636 +1,2851 @@
 {
-"sumar": {
-"d04-033": [
-"Sono le nove e un quarto della mattina.",
-"Sono le nove e quindici della mattina."
-],
-"d04-035": [
-"Manca un quarto alle otto.",
-"Sono le sette e tre quarti di mattina."
-],
-"d04-037": [
-"Attorno alle sei.",
-"Attorno alle sei di sera.",
-"Attorno alle sei del pomeriggio."
-],
-"d04-040": [
-"Sono le cinque e tre quarti del pomeriggio.",
-"Manca un quarto alle sei."
-],
-"d06-061": [
-"Paolo chiama Marisa al telefono e parlano."
-],
-"d06-063": [
-"Lei ascolta la radio e lui guarda la tele.",
-"Lei ascolta la radio, lui guarda la televisione."
-],
-"d06-066": [
-"Edo e Giulia dormono perché Rosa sta leggendo.",
-"Edo e Giulia stanno dormendo perché Rosa legge."
-],
-"d06-067": [
-"Conoscono Firenze ma Roma no."
-],
-"d06-070": [
-"Scii o pratichi qualche sport?",
-"Vai a sciare o fai qualche sport?"
-],
-"d07-070": [
-"È proprio in gamba.",
-"Lui è proprio in gamba.",
-"È un tipo in gamba."
-],
-"d12-032": [
-"o per amore o per forza",
-"o con le buone o con le cattive"
-],
-"d13-021": [
-"In pochi sono venuti oggi."
-],
-"d13-022": [
-"Non me ne piacciono così tanti."
-],
-"d13-025": [
-"Ognuno deve mangiar bene.",
-"Ciascuno deve mangiar bene."
-],
-"d13-030": [
-"Molta gente pensa di sì.",
-"Tanta gente pensa di sì.",
-"In molti pensano di sì."
-],
-"d13-033": [
-"la sua amata nonna"
-],
-"d15-023": [
-"Sono tanto nervosa quanto contenta.",
-"Sono tanto agitato quanto contento."
-],
-"d15-030": [
-"A noi quel libro è piaciuto pochissimo."
-],
-"d16-070": [
-"Stava preparando le valigie",
-"Preparava le valigie"
-],
-"d19-035": [
-"se per caso ti capita di incontrarlo"
-],
-"a2-neg-05": [
-"A Roma non ci sono mai stato",
-"A Roma non ci sono mai stata",
-"A Roma non sono mai stato",
-"A Roma non sono mai stata"
-],
-"c1-ord-04": [
-"Lo sapevo già, quello"
-],
-"c1-pass-06": [
-"Qui si vendono dei libri usati"
-],
-"cx-a-18-02": [
-"Lo so, ma non ci posso fare niente",
-"Lo so, ma non ci posso fare nulla",
-"Lo so, ma non posso farci niente"
-],
-"cx-a-12-01": [
-"Ieri sono stato al cinema con Luca",
-"Ieri sono stata al cinema con Luca"
-],
-"cx-a-12-02": [
-"Sabato ho mangiato dalla nonna",
-"Sabato ho pranzato dalla nonna",
-"Sabato ho mangiato a casa della nonna",
-"Sabato ho pranzato a casa della nonna"
-],
-"cx-a-16-02": [
-"Hai guardato il film ieri sera?",
-"Ieri sera hai guardato il film?"
-],
-"cx-a-38-01": [
-"Ieri sera al telefono ho parlato con mia sorella"
-],
-"cx-a-33-01": [
-"Se il tempo è bello, ci vado",
-"Se è bel tempo, ci vado",
-"Se è una bella giornata, ci vado"
-],
-"cx-a-21-01": [
-"Lascia fare a me, ci penso io",
-"Lascia fare, ci penso io"
-],
-"cx-a-21-02": [
-"Non riesco a crederci!"
-],
-"cx-a-21-07": [
-"Pensaci bene prima di prendere una decisione",
-"Prima di decidere pensaci bene"
-],
-"cx-a-21-09": [
-"Io invece sì, ci credo"
-],
-"cx-a-28-01": [
-"Ci ho provato parecchie volte, ma alla fine non ci sono riuscito",
-"Ci ho provato parecchie volte, ma alla fine non ci sono riuscita",
-"Ci ho provato parecchie volte, ma alla fine non ce l'ho fatta"
-],
-"cx-a-28-02": [
-"Pensaci bene, visto che poi non potrai cambiare idea",
-"Pensaci bene, perché poi non potrai cambiare idea",
-"Pensaci bene, dato che dopo non potrai cambiare idea"
-],
-"cx-a-42-01": [
-"Sì, ci ho pensato un sacco"
-],
-"cx-a-42-03": [
-"No, ormai non ci credo più"
-],
-"cx-a-48-03": [
-"Marco non l'ho più rivisto",
-"Non ho più rivisto Marco"
-],
-"cx-c-10-01": [
-"Stasera ceno dai miei vecchi.",
-"Stasera vado a cena dai miei.",
-"Stasera vado a cena dai miei genitori."
-],
-"cx-c-12-01": [
-"Sono dal dentista, poi ti chiamo.",
-"Sono dal dentista, dopo ti chiamo."
-],
-"cx-c-10-02": [
-"Ti va qualcosa da bere?",
-"Desideri qualcosa da bere?"
-],
-"cx-c-17-01": [
-"Oggi ho un sacco da fare.",
-"Oggi ho parecchio da fare."
-],
-"cx-c-17-02": [
-"Domani vado a casa di Giulia per studiare."
-],
-"cx-c-27-02": [
-"È un film da vedere tra amici."
-],
-"cx-c-25-02": [
-"Servono due foto per l'iscrizione.",
-"Ci vogliono due foto per l'iscrizione.",
-"Per l'iscrizione sono necessarie due foto."
-],
-"cx-c-26-02": [
-"Mi sono reso conto di aver dimenticato le chiavi.",
-"Mi sono resa conto di aver dimenticato le chiavi."
-],
-"cx-c-42-03": [
-"Credo ancora che tu abbia ragione."
-],
-"cx-c-44-06": [
-"Da stamattina continua a piovere.",
-"Da stamattina non smette di piovere."
-],
-"cx-c-22-01": [
-"Mi ci è voluta un'ora per trovarlo."
-],
-"cx-c-22-02": [
-"Per fare questa torta ci vogliono due uova.",
-"Occorrono due uova per questa torta."
-],
-"cx-c-27-04": [
-"Quanto ci impieghi ad arrivare all'università?",
-"Quanto tempo impieghi ad arrivare all'università?",
-"Quanto tempo impieghi per arrivare all'università?"
-],
-"cx-c-45-02": [
-"Per costruire il ponte ci hanno messo tre anni.",
-"Per costruire il ponte ci sono voluti tre anni.",
-"Per costruire il ponte hanno impiegato tre anni."
-],
-"gr0-8-03": [
-"Oggi non posso guidare perché non ho la macchina",
-"Oggi non posso guidare: sono senza macchina"
-],
-"gr0-26-07": [
-"Prenditi l'ombrello e non dimenticare le chiavi",
-"Prenditi l'ombrello e non dimenticarti le chiavi"
-],
-"gr0-26-08": [
-"Bambini, non fate rumore: dormite un po'",
-"Ragazzi, non fate chiasso: dormite un po'",
-"Ragazzi, non fate rumore: dormite un poco"
-],
-"gr0-39-04": [
-"Vai sempre dritto e al semaforo gira a sinistra",
-"Vai sempre dritto e al semaforo svolta a sinistra"
-],
-"gr0-22-05": [
-"Non andar via ancora",
-"Non partire ancora"
-],
-"gr0-26-16": [
-"Non parlarne con nessuno",
-"Non ne parlare con nessuno"
-],
-"gr1-48-04": [
-"Che aspetti: ho da fare"
-],
-"gr1-16-03": [
-"In italiano come si dice questo?",
-"Questo in italiano come si dice?"
-],
-"gr1-17-01": [
-"Si vendono biciclette di seconda mano"
-],
-"gr1-41-01": [
-"Si cercano camerieri esperti"
-],
-"gr1-47-04": [
-"Ha vissuto dieci anni a Parigi, poi è tornato in Italia nel 2015",
-"Ha vissuto dieci anni a Parigi, poi è tornata in Italia nel 2015",
-"È vissuto dieci anni a Parigi ed è tornato in Italia nel 2015"
-],
-"gr1-43-02": [
-"L'andirivieni della gente mi stanca"
-],
-"gr1-43-03": [
-"Con il passare del tempo si dimentica tutto",
-"Col passare del tempo si dimentica tutto",
-"Con l'andare del tempo si dimentica tutto"
-],
-"gr2-9-pa-05": [
-"Ci sono dei bambini nel parco",
-"Ci sono dei bambini al parco",
-"Nel parco ci sono dei bambini",
-"Al parco ci sono dei bambini"
-],
-"gr2-14-pa-02": [
-"Alla porta ci sono delle ragazze",
-"Alla porta ci sono alcune ragazze"
-],
-"gr2-17-po-01": [
-"I miei vivono a Cordova",
-"I miei genitori vivono a Cordova",
-"I miei vecchi vivono a Córdoba"
-],
-"gr2-17-po-06": [
-"Ti faccio conoscere un mio amico",
-"Ti faccio conoscere un amico mio"
-],
-"gr2-20-po-01": [
-"I miei non ne sanno niente",
-"I miei non ne sanno nulla",
-"I miei vecchi non sanno niente"
-],
-"gr2-22-po-02": [
-"Dormi a casa mia, se vuoi",
-"Dormi da me, se vuoi",
-"Se vuoi, resta a dormire da me",
-"Se vuoi, resta a dormire a casa mia"
-],
-"gr2-24-po-01": [
-"Voglio dire la mia anch'io"
-],
-"gr2-17-re-05": [
-"La ragazza con cui sto uscendo è di Verona",
-"La ragazza con la quale sto uscendo è di Verona"
-],
-"gr2-17-re-06": [
-"La ragione per cui vengo è semplice",
-"La ragione per la quale vengo è semplice"
-],
-"gr2-48-re-02": [
-"Il quartiere in cui sono cresciuto è molto cambiato",
-"Il quartiere dove sono cresciuto è molto cambiato",
-"Il quartiere in cui sono cresciuta è molto cambiato",
-"Il quartiere dove sono cresciuta è molto cambiato"
-],
-"gr2-34-ch-01": [
-"Chi non studia non viene promosso",
-"Quelli che non studiano non sono promossi",
-"Quelli che non studiano non vengono promossi"
-],
-"gr3-26-01": [
-"Non l'ho vista, Lucia"
-],
-"gr3-48-03": [
-"È che non ho tempo",
-"La questione è che non ho tempo"
-],
-"gr3-51-02": [
-"Quello che mi ci vuole è un caffè",
-"Ciò che mi ci vuole è un caffè",
-"Quello che mi occorre è un caffè"
-],
-"gr3-28-05": [
-"Fino a quando non finisci, non esci",
-"Fino a quando non hai finito, non esci",
-"Fino a che non finisci, non esci",
-"Non esci fino a quando non hai finito"
-],
-"gr3-49-01": [
-"Per quanto ci provi, non ce la faccio",
-"Per quanto mi sforzi, non ce la faccio"
-],
-"gr3-32-02": [
-"Sono andato via presto per non perdere il treno",
-"Sono andata via presto per non perdere il treno",
-"Sono uscito di casa presto per non perdere il treno",
-"Sono uscita di casa presto per non perdere il treno"
-],
-"gr3-32-03": [
-"Pioveva a dirotto, tanto che hanno sospeso la partita",
-"Pioveva a dirotto, tanto che la partita è stata sospesa"
-],
-"gr3-36-01": [
-"È la sola a sapere la verità",
-"È la sola che sa la verità",
-"È l'unica a conoscere la verità",
-"È l'unica che conosce la verità"
-],
-"gr3-39-06": [
-"Domani arriva mia sorella, che vive a Roma"
-],
-"gr3-51-07": [
-"Non te la prendere con lui: in fondo è solo un bambino",
-"Non prendertela con lui: dopotutto è solo un bambino",
-"Non ti arrabbiare con lui: dopotutto è solo un bambino",
-"Non ti arrabbiare con lui: in fondo è solo un bambino"
-],
-"gr4-9-ti-01": [
-"Devo finire entro venerdì al più tardi",
-"Entro venerdì devo finire",
-"Devo finire entro e non oltre venerdì"
-],
-"gr4-9-ti-05": [
-"È da tre anni che vivo a Roma",
-"È da tre anni che abito a Roma"
-],
-"gr4-11-ti-02": [
-"Marco l'ho conosciuto cinque anni fa"
-],
-"gr4-19-ti-02": [
-"Ti rispondo entro lunedì al più tardi",
-"Entro lunedì ti rispondo"
-],
-"gr4-22-re-07": [
-"Prova a dormire un pochino",
-"Tenta di dormire un po'"
-],
-"gr4-22-re-12": [
-"Ti penso ancora"
-],
-"gr4-22-re-18": [
-"Sono stufo di aspettare",
-"Sono stufa di aspettare"
-],
-"gr4-24-re-03": [
-"Mi sono dimenticato di prendere il pane",
-"Mi sono dimenticata di prendere il pane"
-],
-"gr4-25-re-01": [
-"Spero di riuscire a venire"
-],
-"gr4-26-re-02": [
-"Questa regola non riesco a capirla",
-"Non riesco a comprendere questa regola",
-"Questa regola non la riesco a capire"
-],
-"gr4-17-lu-06": [
-"Il bagno si trova in fondo al corridoio"
-],
-"gr4-19-lu-01": [
-"La fermata si trova vicino a casa mia",
-"La fermata dell'autobus è vicino a casa mia"
-],
-"gr4-21-lu-01": [
-"La posta? Si trova accanto alla banca",
-"L'ufficio postale? Si trova accanto alla banca",
-"La posta? È a fianco della banca"
-],
-"gr4-19-de-01": [
-"Domani vengo al tuo ufficio e ti porto i documenti"
-],
-"gr4-42-rg-03": [
-"Gentilissima Signora Ferri, Le scrivo per chiederLe un'informazione",
-"Gentile Signora Ferri, Le scrivo per richiederLe un'informazione"
-],
-"gr4-23-al-07": [
-"Mi puoi aspettare un attimino?",
-"Puoi aspettarmi un attimino?",
-"Mi aspetti un minutino?"
-],
-"gr4-25-al-02": [
-"Oggi è stata una giornataccia",
-"È stata una giornataccia oggi"
-],
-"gr4-48-pr-04": [
-"Ho mandato il mio curriculum a cinque aziende",
-"Ho inviato il mio curriculum a cinque aziende",
-"Ho mandato il CV a cinque aziende"
-],
-"g2-out-acc-10": [
-"Sono arrivate in ritardo"
-],
-"g2-out-acc-12": [
-"Sono rientrati stanchi"
-],
-"g2-out-tem-12": [
-"Prima uscivo con i miei amici tutti i sabati",
-"Prima uscivo tutti i sabati con gli amici",
-"Un tempo uscivo con gli amici tutti i sabati",
-"Prima uscivo con i miei amici ogni sabato"
-],
-"g2-out-cer-12": [
-"È ovvio che sono stanchi",
-"È evidente che sono stanche"
-],
-"g2-ct-01": [
-"È da tre anni che vivo a Roma",
-"È da tre anni che abito a Roma"
-],
-"g2-ct-03": [
-"Conosco Marco e lo vedo tutti i giorni",
-"Conosco Marco e lo vedo ogni giorno",
-"Marco lo conosco: lo vedo tutti i giorni"
-],
-"g2-ct-05": [
-"Ieri sono stato al cinema con un amico",
-"Ieri sono stata al cinema con un amico",
-"Ieri sono andato al cinema con un mio amico",
-"Ieri sono andata al cinema con un mio amico"
-],
-"g2-ct-07": [
-"Abbiamo mangiato benissimo e bevuto un bicchiere di vino",
-"Abbiamo mangiato benissimo e preso un bicchiere di vino"
-],
-"g2-ct-09": [
-"Per favore, chiamami domani",
-"Per favore, telefonami domani"
-],
-"g2-ct-10": [
-"Mi piacciono un sacco i film italiani"
-],
-"g2-ct-12": [
-"Da ragazzino vivevo a Milano"
-],
-"g2-ct-13": [
-"Mentre stavo studiando, ha suonato il telefono",
-"Mentre stavo studiando, è suonato il telefono",
-"Mentre stavo studiando, ha squillato il telefono"
-],
-"g2-ct-14": [
-"Ci siamo divertiti un sacco alla festa di ieri",
-"Ci siamo divertite un sacco alla festa di ieri",
-"Ieri alla festa ci siamo divertiti molto",
-"Ieri alla festa ci siamo divertite molto"
-],
-"g2-ct-25": [
-"Vai a Milano? — Sì, ci vado la settimana che viene"
-],
-"g2-ct-34": [
-"Occorre che studiate di più"
-],
-"g2-ct-35": [
-"Parla molto bene l'italiano, ma lo scrive male",
-"Parla benissimo l'italiano, ma lo scrive male"
-],
-"g2-ct-36": [
-"Non è ancora arrivato; fa sempre tardi",
-"Non è ancora arrivata; fa sempre tardi"
-],
-"g2-ct-38": [
-"Anche se sta piovendo, usciamo lo stesso",
-"Anche se sta piovendo, usciamo comunque"
-],
-"g2-ct-46": [
-"La ragazza con la quale stai parlando è mia cugina"
-],
-"g2-ct-47": [
-"Il libro di cui ti ho parlato si trova sul tavolo"
-],
-"g2-ct-49": [
-"Qui si mangia benissimo e si vive tranquillamente"
-],
-"g2-ct-53": [
-"Ho fatto sistemare la macchina",
-"Ho fatto sistemare l'auto"
-],
-"g2-ct-56": [
-"Ho smesso di fumare e mi sono messo a correre",
-"Ho smesso di fumare e mi sono messa a correre"
-],
-"g2-ct-57": [
-"Sto provando a imparare l'italiano",
-"Sto provando a imparare italiano"
-],
-"g2-ct-61": [
-"Sto per uscire, dopo ti chiamo",
-"Sto per uscire, poi ti chiamo"
-],
-"g2-ct-62": [
-"C'è bisogno di più tempo",
-"Ci vuole altro tempo",
-"Serve altro tempo"
-],
-"g2-ct-65": [
-"Quel libro l'ho letto già"
-],
-"l2-c-18": [
-"Ci prendiamo un caffè?"
-],
-"l2-c-22": [
-"Mi stanno prendendo in giro"
-],
-"l2-c-38": [
-"Facciamo un giro per il centro",
-"Facciamo due passi per il centro",
-"Facciamo un giro nel centro"
-],
-"l2-c-54": [
-"Ho sostenuto l'esame di matematica"
-],
-"l2-c-98": [
-"Per arrivare ci metto venti minuti"
-],
-"mj-04-10": [
-"Ana ha trent'anni",
-"Ana ha trenta anni",
-"Ana ha 30 anni"
-],
-"mj-12-04": [
-"Marco si sta lavando le mani e la faccia",
-"Marco si sta lavando le mani e il viso"
-],
-"mj-12-08": [
-"Prenditi una pastiglia e riposati",
-"Prenditi una compressa e riposati"
-],
-"mj-12-14": [
-"Mi dica pure, signora"
-],
-"mj-51-13": [
-"Queste regole si devono sempre rispettare"
-],
-"m3-28-01": [
-"Io resto a casa; mia sorella, invece, esce con le amiche",
-"Io rimango a casa; mia sorella, invece, esce con le amiche",
-"Io sto a casa, mentre mia sorella esce con le sue amiche"
-],
-"m3-28-02": [
-"Non ho né il tempo né la voglia di litigare"
-],
-"m3-28-03": [
-"Non è costoso, anzi costa pochissimo",
-"Non è caro, anzi costa molto poco"
-],
-"m3-28-04": [
-"Parlava talmente in fretta che nessuno lo capiva"
-],
-"m3-33-03": [
-"Se domani fa bello, andiamo al mare",
-"Se domani il tempo è bello, andiamo al mare",
-"Se domani è una bella giornata, andiamo al mare",
-"Se domani c'è bel tempo, andiamo in spiaggia"
-],
-"m3-38-03": [
-"Ci ha chiesto di non far rumore",
-"Ci ha chiesto di non fare chiasso",
-"Ci pregò di non fare rumore"
-],
-"m3-38-04": [
-"Ha detto che il giorno precedente era stato male",
-"Ha detto che il giorno precedente era stato malato",
-"Ha detto che era stato malato il giorno prima"
-],
-"m3-38-05": [
-"Mi ha chiesto se volevo andare con lei al cinema"
-],
-"m3-50-04": [
-"È stato licenziato perché arrivava tardi tutti i giorni",
-"È stato licenziato perché arrivava in ritardo tutti i giorni",
-"L'hanno licenziato perché faceva tardi tutti i giorni",
-"È stato licenziato perché arrivava in ritardo ogni giorno"
-],
-"mj-09-04": [
-"Vado in bici in ufficio",
-"Vado in bicicletta in ufficio",
-"Vado in ufficio con la bici"
-],
-"mj-09-13": [
-"È da tre anni che studio inglese",
-"Sono tre anni che studio l'inglese"
-],
-"mj-27-10": [
-"Sono arrivato proprio adesso",
-"Sono arrivata proprio adesso",
-"Sono arrivato proprio ora",
-"Sono arrivata proprio ora"
-],
-"mj-27-11": [
-"Per favore, parla più piano",
-"Per favore, parla più lentamente",
-"Parla più adagio, per favore"
-],
-"mj-35-11": [
-"I parchi vanno tutelati",
-"I parchi devono essere tutelati",
-"I parchi si devono proteggere"
-],
-"mj-45-05": [
-"Ci ho messo un'ora a trovare un parcheggio",
-"Ci ho messo un'ora per trovare un parcheggio",
-"Ho impiegato un'ora per trovare un parcheggio"
-],
-"mj-45-06": [
-"Per fare questa torta ci vogliono tre uova",
-"Per questa torta sono necessarie tre uova"
-],
-"rf-1-23": [
-"Dove si trova il cinema?"
-],
-"rf-4-23": [
-"Le ragazze argentine sono simpaticissime"
-],
-"rf-4-25": [
-"Che scarpe belle!"
-],
-"rf-16-23": [
-"Fa sempre tardi"
-],
-"rf-16-24": [
-"Vai piano, per favore",
-"Guida adagio, per favore"
-],
-"rf-22-25": [
-"È buonissimo questo caffè",
-"Questo caffè è delizioso"
-],
-"rf-24-24": [
-"Che carino questo cagnolino!"
-],
-"rf-35-23": [
-"Si cena tardi in Argentina"
-],
-"rf-35-24": [
-"Affittansi appartamenti"
-],
-"rf-38-22": [
-"La ragazza con cui sto uscendo è italiana",
-"La ragazza con la quale sto uscendo è italiana"
-],
-"rf-38-24": [
-"Non capisco quello che stai dicendo",
-"Non capisco cosa stai dicendo",
-"Non capisco che cosa stai dicendo"
-],
-"rf-46-23": [
-"Non avercela con me"
-],
-"rf-46-24": [
-"Ti stavo per chiamare",
-"Stava per chiamarti",
-"Ero sul punto di chiamarti"
-],
-"rf-46-25": [
-"Ci vogliono due ore per arrivarci",
-"Per arrivare ci vogliono due ore",
-"Per arrivarci ci vogliono due ore",
-"Servono due ore per arrivarci"
-],
-"rf-48-24": [
-"È Marta quella che ha ragione",
-"È Marta ad aver ragione"
-],
-"rf2-35-05": [
-"La finestra fu rotta dai bambini"
-],
-"rf2-44-11": [
-"Finita la riunione, ce ne siamo andate",
-"Conclusa la riunione, siamo andati via"
-],
-"t4it1-10-d02": [
-"Stai aspettando i tuoi amici? — Sì, li aspetto qui.",
-"Stai aspettando i tuoi amici? — Sì, li sto aspettando qui."
-],
-"t4it1-10-d03": [
-"Aiuti la mamma? — Sì, la aiuto.",
-"Aiuti la mamma? — Sì, l'aiuto."
-],
-"t4it1-10-i02": [
-"Domani gli faccio una telefonata.",
-"Domani lo chiamo al telefono."
-],
-"t4it1-10-i12": [
-"Domani li vedo e gli dico tutto.",
-"Li vedo domani e gli dico tutto.",
-"Li vedrò domani e gli racconterò tutto."
-],
-"t4it14-16-si04": [
-"In italiano come si dice «despertador»?",
-"«Despertador» come si dice in italiano?"
-],
-"t4it40-41-p04": [
-"Si è visto sorpassare da un ragazzo di quindici anni.",
-"Si vide superare da un ragazzo di quindici anni."
-],
-"t4it40-47-q03": [
-"Ti sono grato per tutto quello che hai fatto per me.",
-"Ti sono grata per tutto quello che hai fatto per me.",
-"Ti sono grato per quanto hai fatto per me.",
-"Ti sono grata per quanto hai fatto per me."
-],
-"t4it40-47-b01": [
-"Non ci ho capito un bel niente."
-],
-"t4it40-47-b05": [
-"È un sacco che non lo vedo.",
-"Non lo vedo da tanto.",
-"È un pezzo che non lo vedo.",
-"È un sacco di tempo che non lo vedo."
-],
-"s:r07-05b:a": [
-"Sì, la sento spesso.",
-"Sì, la ascolto di frequente."
-],
-"s:r07-05b:c": [
-"Lo sto aspettando da un'ora.",
-"È da un'ora che lo aspetto."
-],
-"s:r07-10:a": [
-"Gli ho chiesto di prendere il pane."
-],
-"s:r07-14:b": [
-"Dobbiamo convincerla a dare una mano."
-],
-"s:r07-08b:b": [
-"Signora, perché non se lo toglie?",
-"Perché non se lo leva, signora?"
-],
-"s:r08-01b:a": [
-"La madre di Leonardo sta male.",
-"La mamma di Leonardo sta male."
-],
-"s:r08-01b:d": [
-"Ho trovato le scarpe di Elisabetta e pure quelle di Antonio."
-],
-"s:r08-01b:e": [
-"Ho perso la lettera di Marta e pure quella di sua sorella.",
-"Ho perso la lettera di Marta e anche quella della sorella."
-],
-"s:r09-05:b": [
-"Questa è camera mia e quella lì è la tua.",
-"Questa è camera mia e quella là è la tua.",
-"Questa qui è camera mia e quella lì è la tua."
-],
-"s:r09-05:c": [
-"Quanto viene questa? E quella?"
-],
-"s:r09-05:d": [
-"Quanto vengono queste? E quelle?"
-],
-"s:r09-01:a": [
-"La cosa non mi interessa."
-],
-"s:r09-01:b": [
-"Questo non vuole dire che non venga.",
-"Ciò non vuole dire che non venga."
-],
-"s:r09-02:a": [
-"Che peccato, non potrà andare a sciare!",
-"Che peccato che non possa andare a sciare!"
-],
-"s:r09-02:e": [
-"Grazie, sei proprio gentile.",
-"Grazie, sei davvero gentile.",
-"Grazie mille, sei molto gentile."
-],
-"s:r09-04b:a": [
-"È per questo che arrivo tardi.",
-"Per questo arrivo tardi."
-],
-"s:r09-04b:b": [
-"Per questo la macchina non parte!",
-"Per questo l'auto non parte!"
-],
-"s:r09-04b:c": [
-"Guarda, è così che funziona.",
-"Guarda, funziona in questo modo."
-],
-"s:r09-04b:d": [
-"Mio fratello è amico di suo marito, l'ho saputo così.",
-"Mio fratello è amico del marito, l'ho saputo così.",
-"Mio fratello è amico di suo marito, è così che l'ho saputo.",
-"Mio fratello è amico del marito, è così che l'ho saputo."
-],
-"s:r09-05b:a": [
-"Per avere accesso a internet, ecco che cosa devi fare."
-],
-"s:r09-05b:b": [
-"Ecco che cosa mi ha detto."
-],
-"s:r09-05b:c": [
-"Sì, è questo che ho intenzione di fare."
-],
-"s:r09-05b:d": [
-"Non è questo che voglio dire.",
-"Non è questo quello che voglio dire.",
-"Non è questo che intendo dire.",
-"Non è questo che intendo."
-],
-"s:r10-03:a": [
-"La posta è arrivata, giusto?",
-"È arrivata la posta, giusto?"
-],
-"s:r10-03:b": [
-"Ti chiami Carla, giusto?",
-"Il tuo nome è Carla, vero?"
-],
-"s:r10-03:c": [
-"È una donna affascinante, no?",
-"È una donna affascinante, non è vero?"
-],
-"s:r10-03:d": [
-"Vanno via lunedì, vero?",
-"Vanno via lunedì, no?",
-"Partono lunedì, giusto?"
-],
-"s:r10-03:e": [
-"Non hai pagato, giusto?"
-],
-"s:r10-03:f": [
-"In realtà non vogliono venire, vero?",
-"In realtà non vogliono venire, no?"
-],
-"s:r10-03b:d": [
-"Dove stanno andando i bambini?",
-"Dove stanno andando i ragazzi?"
-],
-"s:r10-03b:f": [
-"Perché stanno ridendo le ragazze?",
-"Perché le ragazze stanno ridendo?",
-"Come mai ridono le ragazze?"
-],
-"s:r10-05:b": [
-"Come si fa ad arrivare in centro?",
-"Come si fa per arrivare in centro?",
-"Come posso arrivare in centro?",
-"Come faccio per andare in centro?"
-],
-"s:r10-05:c": [
-"Com'è il nuovo lavoro?",
-"Come va il lavoro nuovo?",
-"Come va con il nuovo lavoro?",
-"Com'è il tuo lavoro nuovo?"
-],
-"s:r10-06:b": [
-"A che ora parte di preciso l'aereo?",
-"A che ora parte l'aereo di preciso?",
-"Di preciso a che ora parte l'aereo?"
-],
-"s:r10-06:d": [
-"Dove lavora di preciso tuo padre?",
-"Dove lavora tuo padre di preciso?",
-"Tuo padre dove lavora esattamente?"
-],
-"s:r10-08:a": [
-"Quell'uomo chi è?"
-],
-"s:r10-08:b": [
-"Quel libro di chi è?"
-],
-"s:r10-08:e": [
-"Quest'ombrello di chi è?",
-"Questo ombrello di chi è?"
-],
-"s:r10-08:f": [
-"Cos'avete fatto?"
-],
-"s:r10-08:h": [
-"Di che state parlando?"
-],
-"s:r10-13:d": [
-"Non so quante uova siano rimaste.",
-"Non so quante uova rimangano.",
-"Non so quante uova restino.",
-"Non so quante uova ci sono ancora."
-],
-"s:r10-14:d": [
-"Quanto è larga la cucina?",
-"Che larghezza ha?"
-],
-"s:r10-14:e": [
-"Fra quanto tempo possiamo vederci?",
-"Tra quanto tempo possiamo vederci?",
-"Fra quanto tempo ci possiamo vedere?",
-"Tra quanto tempo ci possiamo vedere?"
-],
-"s:r11-03:c": [
-"Che distratto che sei!",
-"Che distratta che sei!",
-"Quanto sei distratto!",
-"Quanto sei distratta!"
-],
-"s:r12-02:d": [
-"Non mi occorre niente."
-],
-"s:r12-02:e": [
-"Alla porta c'è qualcuno?"
-],
-"s:r12-02:f": [
-"C'è qualcuno che ha visto i miei occhiali?",
-"I miei occhiali, qualcuno li ha visti?"
-],
-"s:r12-09:a": [
-"Chiunque ha bisogno di affetto."
-],
-"s:r12-09:d": [
-"Voi tutti dovete fare uno sforzo.",
-"Tutti quanti dovete fare uno sforzo.",
-"Ciascuno di voi deve fare uno sforzo."
-],
-"s:r12-09:e": [
-"Ognuno di voi si merita un premio.",
-"Ciascuno di voi si merita un premio."
-],
-"s:r12-09:f": [
-"I gigli sono costosi. Costano 10 euro l'uno.",
-"I gigli sono costosi. Costano 10 euro ciascuno."
-],
-"s:r12-05:b": [
-"Mi va bene qualsiasi colore.",
-"Va bene un colore qualsiasi.",
-"Un colore qualsiasi va bene.",
-"Qualsiasi colore mi va bene."
-],
-"s:r12-05:c": [
-"Quello che vuoi tu.",
-"Il vino che vuoi."
-],
-"s:r12-01e:b": [
-"Andiamo in un altro luogo.",
-"Andiamo in qualche altro posto."
-],
-"s:r12-01e:c": [
-"Non vado in nessun posto.",
-"Non sto andando da nessuna parte."
-],
-"s:r12-01e:d": [
-"Non lo si vende da nessun'altra parte?",
-"Non lo vendono da nessun'altra parte?"
-],
-"s:r12-01e:f": [
-"Hanno cercato in tutti gli altri luoghi."
-],
-"s:r12-02b:a": [
-"Lo hai visto da qualche parte?",
-"L'hai visto in qualche posto?"
-],
-"s:r12-02b:b": [
-"Ti ho conosciuto da qualche parte.",
-"Ti ho conosciuta da qualche parte.",
-"Ci siamo conosciuti da qualche parte.",
-"Ci siamo conosciute da qualche parte."
-],
-"s:r12-02b:c": [
-"Andiamo in qualche altro posto?",
-"Andiamo in un altro luogo?"
-],
-"s:r12-02b:d": [
-"Non voglio andare in nessun posto."
-],
-"s:r12-03c:a": [
-"Con il nuovo software puoi trovare un taxi in qualunque momento.",
-"Col nuovo software puoi trovare un taxi in qualsiasi momento.",
-"Con il nuovo software puoi trovare un taxi a qualsiasi ora."
-],
-"s:r12-04:a": [
-"Mangio quando voglio, a qualunque ora della giornata.",
-"Mangio quando mi va, a qualsiasi ora del giorno.",
-"Mangio quando mi va, a qualunque ora del giorno."
-],
-"s:r12-04:b": [
-"Quando ti va, vieni a trovarmi.",
-"Vieni a trovarmi quando ti va.",
-"Quando hai voglia, vieni a trovarmi.",
-"Quando vuoi, vienimi a trovare."
-],
-"s:r12-04:c": [
-"Devo essere reperibile in qualunque momento.",
-"Ho bisogno di essere reperibile in qualunque momento."
-],
-"s:r13-02:a": [
-"L'appartamento che ho affittato si trova al primo piano."
-],
-"s:r13-02:b": [
-"L'uomo che hai conosciuto è il marito della padrona, che se ne va oggi.",
-"L'uomo che hai conosciuto è il marito della padrona, che va via oggi."
-],
-"s:r13-02:c": [
-"Hanno aumentato l'affitto, e questo non è giusto.",
-"Hanno alzato l'affitto, cosa che non è giusta."
-],
-"s:r13-04:a": [
-"È assurdo quello che stai facendo.",
-"È assurdo quello che fai."
-],
-"s:r13-04:b": [
-"Puoi fare quello che preferisci.",
-"Puoi fare tutto quello che vuoi."
-],
-"s:r13-04:e": [
-"Che colore brutto!",
-"Che orribile colore!"
-],
-"s:r13-04b:a": [
-"Il 1905 è l'anno nel quale mio nonno è nato."
-],
-"s:r13-04b:b": [
-"Non sono chiari i motivi per cui è emigrato.",
-"I motivi per cui emigrò non sono chiari."
-],
-"s:r13-04b:c": [
-"La casa di Londra in cui abitavo è stata bombardata durante la guerra.",
-"La casa di Londra dove abitavo è stata bombardata durante la guerra.",
-"La casa di Londra in cui vivevo è stata bombardata durante la guerra.",
-"La casa di Londra dove vivevo è stata bombardata durante la guerra."
-],
-"s:r13-01c:a": [
-"Quello che preferisci tu.",
-"Quello che vuoi."
-],
-"s:r13-01c:b": [
-"Quelle che vuoi tu.",
-"Quelle che preferisci."
-],
-"s:r13-01c:c": [
-"Quella che sta studiando medicina."
-],
-"s:r13-01c:d": [
-"Certo, prenditi quelli che vuoi.",
-"Certo, prendi quelli che preferisci.",
-"Certo, porta via quelli che vuoi.",
-"Certo, portati via quelli che vuoi."
-],
-"s:r14-01:e": [
-"No, mi spiace, niente vino oggi.",
-"No, mi spiace, oggi niente vino.",
-"No, scusami, oggi niente vino.",
-"No, scusami, niente vino oggi.",
-"No, perdonami, oggi niente vino"
-],
-"s:r14-01c:b": [
-"Il Monte Bianco non l'ha mai visto."
-],
-"s:r14-01c:e": [
-"Non vuole mai dare una mano.",
-"Lei non vuole mai dare una mano."
-],
-"s:r14-02:a": [
-"Non mi piace proprio per niente.",
-"Non mi piace proprio."
-],
-"s:r14-02:b": [
-"Non lo conosco proprio."
-],
-"s:r14-03:c": [
-"Non è rimasto altro."
-],
-"s:r14-03:e": [
-"Non ho trovato un bel niente."
-],
-"s:r15-01:b": [
-"Il ristorante si trova all'angolo, a destra.",
-"Il ristorante si trova all'angolo, sulla destra."
-],
-"s:r15-01:c": [
-"La libreria si trova a 200 metri da casa mia.",
-"La libreria si trova a duecento metri da casa mia."
-],
-"s:r15-01:d": [
-"Vivo in una città a sudovest di Londra.",
-"Abito in una città a sudovest di Londra."
-],
-"s:r15-01:e": [
-"C'è un film interessante alla tele.",
-"Danno un film interessante alla tele."
-],
-"s:r15-01:f": [
-"Al telefono c'è tua madre.",
-"Al telefono c'è tua mamma."
-],
-"s:r15-01:h": [
-"Ida, a che ora vieni?",
-"Ida, a che ora arrivi?"
-],
-"s:r15-02:b": [
-"Devo fare una telefonata in Italia."
-],
-"s:r15-02:f": [
-"Si trova nel cassetto.",
-"È dentro il cassetto."
-],
-"s:r15-03:b": [
-"No, lo si può imparare in pochi mesi.",
-"No, si può imparare in qualche mese.",
-"No, lo si impara in pochi mesi."
-],
-"s:r15-09:b": [
-"la moglie del premier",
-"la moglie del presidente del Consiglio"
-],
-"s:r15-09:d": [
-"una bimba di dieci anni"
-],
-"s:r15-13:c": [
-"Sono qui per imparare l'italiano. È per il lavoro."
-],
-"s:r15-13:e": [
-"Mi spiace, ho molti appuntamenti per domani.",
-"Mi dispiace, per domani ho molti appuntamenti."
-],
-"s:r15-02c:c": [
-"Sono felice di conoscerti.",
-"Felice di conoscerti.",
-"Molto piacere di conoscerti."
-],
-"s:r15-02c:e": [
-"Con me è gentile."
-],
-"s:r15-01d:a": [
-"Non è chiara la causa dell'incidente."
-],
-"s:r15-01d:c": [
-"Il suo amore per gli animali è noto a tutti.",
-"È ben noto il suo amore per gli animali."
-],
-"s:r16-01b:b": [
-"possiamo rimanere qui o andare al cinema",
-"possiamo stare qui o andare al cinema",
-"possiamo o stare qui o andare al cinema"
-],
-"s:r16-01b:d": [
-"piuttosto che mandare un'email",
-"invece di inviare un'email",
-"invece di inviargli un'email",
-"piuttosto che mandargli un'email"
-],
-"s:r17-01b:a": [
-"il primo di ottobre"
-],
-"s:r18-01b:c": [
-"Bevete caffè al mattino?"
-],
-"s:r18-01b:d": [
-"Tu che lavoro fai?"
-],
-"s:r18-01b:f": [
-"Cosa dice? Non la sento.",
-"Che cosa dice? Non la sento.",
-"Cosa sta dicendo? Non lo sento.",
-"Che cosa sta dicendo? Non lo sento."
-],
-"s:r18-03c:a": [
-"È da due anni che imparo l'italiano.",
-"È da due anni che studio l'italiano."
-],
-"s:r18-03c:b": [
-"È un paio di mesi che abito qui.",
-"È da un paio di mesi che abito qui.",
-"È un paio di mesi che vivo qui."
-],
-"s:r18-03c:c": [
-"È da gennaio che usciamo insieme."
-],
-"s:r18-03c:d": [
-"È da tre mesi che ci conosciamo."
-],
-"s:r18-03c:e": [
-"È dall'anno scorso che non ci sentiamo."
-],
-"s:r18-03c:f": [
-"È da settembre che sono in Italia."
-],
-"s:r18-03c:g": [
-"Lo sto aspettando dalle nove.",
-"È dalle nove che lo aspetto."
-],
-"s:r18-03c:h": [
-"È da quando ci siamo laureati che non ci vediamo!",
-"Non ci vediamo da quando ci siamo diplomati!",
-"Non ci vediamo da quando ci siamo diplomate!"
-],
-"s:r18-02b:a": [
-"Dice che domani arriva Mario, ma che non sta bene."
-],
-"s:r18-02b:b": [
-"So che Susanna ha perso di nuovo le chiavi: è sempre così sbadata!"
-],
-"s:r18-02b:c": [
-"Mia sorella dice che nostro zio prima mangiava sempre troppo ma che ora non mangia quasi niente.",
-"Mia sorella dice che prima nostro zio mangiava sempre troppo ma che adesso non mangia quasi niente.",
-"Mia sorella dice che una volta nostro zio mangiava sempre troppo ma che adesso non mangia quasi niente."
-],
-"s:r18-02b:d": [
-"So che devono arrivare verso le undici, ma di solito arrivano tardi.",
-"So che devono arrivare verso le undici, ma di solito arrivano in ritardo."
-],
-"s:r19-04:b": [
-"Prendiamo il treno delle cinque."
-],
-"s:r19-04:c": [
-"Mando dei fiori a mamma.",
-"Manderò dei fiori a mamma."
-],
-"s:r19-05b:a": [
-"Vieni a trovarmi quando avrai finito.",
-"Vieni a trovarmi appena hai finito."
-],
-"s:r19-05b:b": [
-"Mandagli il libro una volta che avrà pagato.",
-"Una volta che ha pagato, mandagli il libro.",
-"Inviagli il libro una volta che ha pagato.",
-"Mandagli il libro quando avrà pagato."
-],
-"s:r19-05b:c": [
-"Appena divorzierà si risposerà subito."
-],
-"s:r20-01b:a": [
-"c'erano poche auto"
-],
-"s:r20-01b:d": [
-"ci andavano tutti",
-"tutti ci andavano"
-],
-"s:r20-02b:b": [
-"Non lo so, stavo facendo la cena in cucina.",
-"Non lo so, ero in cucina a preparare la cena.",
-"Non so, stavo facendo la cena in cucina."
-],
-"s:r20-05:a": [
-"Era da dicembre che non la vedevo.",
-"Era da dicembre che non la vedeva."
-],
-"s:r20-05:b": [
-"La conoscevo fin da quando avevo tre anni."
-],
-"s:r20-05:c": [
-"Era un'ora che aspettavo.",
-"Era un'ora che aspettava.",
-"Stavo aspettando da un'ora.",
-"Stava aspettando da un'ora."
-],
-"s:r20-01c:a": [
-"Martedì, mentre Anna stava ascoltando la radio, Pietro ha preparato la cena."
-],
-"s:r20-01c:b": [
-"Mercoledì Anna ha pulito casa mentre Pietro preparava una lezione.",
-"Mercoledì Anna ha pulito la casa mentre Pietro stava preparando una lezione."
-],
-"s:r20-01c:c": [
-"Ieri siamo stati a una festa. È stata una serata meravigliosa.",
-"Ieri siamo state a una festa. È stata una serata meravigliosa."
-],
-"s:r20-01c:d": [
-"Ieri siamo andati a passeggiare perché era una bella serata.",
-"Ieri siamo usciti a passeggiare perché era una bella serata.",
-"Ieri siamo andati a passeggio perché era una bella serata.",
-"Ieri siamo usciti a fare due passi perché era una bella serata."
-],
-"s:r20-01c:e": [
-"L'anno scorso sono stato in Corsica. Mi è piaciuta molto.",
-"L'anno scorso sono stata in Corsica. Mi è piaciuta molto.",
-"L'anno scorso sono stato in Corsica. Mi è piaciuto molto.",
-"L'anno scorso sono stata in Corsica. Mi è piaciuto molto."
-],
-"s:r20-01c:f": [
-"Quando abitavo a Londra mi piaceva visitare musei.",
-"Quando vivevo a Londra mi piaceva visitare musei."
-],
-"s:r20-03b:c": [
-"Ero già partito quando sono arrivate.",
-"Me ne ero già andato quando sono arrivati"
-],
-"s:r21-08:e": [
-"Dicesti che potevi venire alle due."
-],
-"s:r22-01b:c": [
-"Mi dia un poco di pane"
-],
-"s:r23-01:d": [
-"prima di andar via"
-],
-"s:r23-02:a": [
-"Mi piace viaggiare col treno."
-],
-"s:r23-03:a": [
-"Paolo crede di stare male.",
-"Paolo pensa di stare male."
-],
-"s:r23-03:b": [
-"Manuela non crede di riuscire a venire."
-],
-"s:r23-03:c": [
-"È un peccato dover partire.",
-"È un peccato dover andare via.",
-"È un peccato dovermene andare."
-],
-"s:r23-08:c": [
-"a sistemare la macchina",
-"a sistemare l'auto"
-],
-"s:r23-04:a": [
-"aver ritrovato le chiavi"
-],
-"s:r23-05:a": [
-"Sono uscito di casa senza fare colazione.",
-"Sono uscita di casa senza fare colazione.",
-"Sono andato via senza fare colazione.",
-"Sono andata via senza fare colazione."
-],
-"s:r23-05:b": [
-"Sono andati via senza pagare.",
-"Se ne sono andate senza pagare.",
-"Sono andate via senza pagare."
-],
-"s:r23-05:c": [
-"Grazie per averci dato una mano.",
-"Grazie di averci dato una mano."
-],
-"s:r23-06:b": [
-"Penso di essere partito lunedì scorso.",
-"Penso di essere partita lunedì scorso.",
-"Credo di essere andato via lunedì scorso.",
-"Credo di essere andata via lunedì scorso."
-],
-"s:r23-07:d": [
-"Le è dispiaciuto di non aver dato una mano.",
-"Le è dispiaciuto non aver dato una mano."
-],
-"s:r23-01d:a": [
-"Una volta fatta la spesa"
-],
-"s:r23-01d:b": [
-"Una volta finite le lezioni"
-],
-"s:r23-01d:c": [
-"Una volta arrivati in albergo",
-"Una volta arrivate in albergo"
-],
-"s:r23-01d:d": [
-"Una volta passati il ponte e la farmacia",
-"Superati il ponte e la farmacia"
-],
-"s:r23-03b:b": [
-"Una volta partita la barca",
-"Una volta partita la nave"
-],
-"s:r23-03b:c": [
-"Una volta ricevuta la brutta notizia",
-"Una volta ricevuta la cattiva notizia"
-],
-"s:r24-04:a": [
-"È fondamentale che tu lo paghi al più presto."
-],
-"s:r24-04:b": [
-"È importante che lo inviino domani."
-],
-"s:r24-04:c": [
-"Però bisogna che io lo sappia oggi."
-],
-"s:r24-02c:d": [
-"non erano disposti a dare una mano"
-],
-"s:r25-01:g": [
-"Mi sono sentito poco bene.",
-"Mi sono sentita poco bene."
-],
-"s:r25-03:a": [
-"mi piace un sacco"
-],
-"s:r25-03:b": [
-"mi piacciono un sacco"
-],
-"s:r25-03:c": [
-"ci piace un sacco"
-],
-"s:r26-01:a": [
-"La città viene inquinata dalle macchine."
-],
-"s:r26-01:c": [
-"A giugno gli esami venivano sempre corretti dagli insegnanti."
-],
-"s:r26-01:e": [
-"Non è giusto che gli insegnanti vengano criticati dal governo."
-],
-"s:r26-02:a": [
-"Volle essere pagata subito."
-],
-"s:r27-07b:a": [
-"non siamo riusciti a partire",
-"non siamo potute partire",
-"non siamo riuscite a partire"
-],
-"s:r27-09:c": [
-"Mi sono fatto prestare un po' di soldi.",
-"Mi sono fatta prestare un po' di soldi."
-],
-"s:r27-09:e": [
-"L'ho fatto conoscere ai miei."
-],
-"s:r27-01b:e": [
-"lo vedo salire in auto e andarsene"
-],
-"s:r27-02b:a": [
-"veder giocare la mia squadra",
-"guardare la mia squadra giocare"
-],
-"s:r27-02b:b": [
-"veder fumare Giulia"
-],
-"s:r27-02b:c": [
-"sentir cantare l'usignolo"
-],
-"s:r27-02b:d": [
-"veder arrivare il Primo Ministro",
-"vedere arrivare il premier"
-],
-"s:r27-04c:b": [
-"Ha visto gli uomini andare via?",
-"Ha visto gli uomini andarsene?"
-],
-"s:r27-04c:d": [
-"Ha sentito i vicini chiedere aiuto?",
-"Ha sentito i vicini che urlavano aiuto?",
-"Ha sentito i vicini urlare aiuto?"
-],
-"s:r27-05b:b": [
-"Ieri hai sentito la nonna cantare in cucina?",
-"Ieri hai ascoltato la nonna che cantava in cucina?"
-],
-"s:r27-06c:a": [
-"Eccoli lì, stanno arrivando adesso",
-"Eccoli, arrivano adesso",
-"Eccoli lì, stanno arrivando",
-"Eccoli che stanno arrivando"
-],
-"s:r27-06c:b": [
-"Eccola lì, sta parlando con Nina",
-"Eccola che sta parlando con Nina",
-"Eccola là, sta parlando con Nina"
-],
-"s:r27-06c:d": [
-"le ho viste arrivare un attimo fa",
-"le ho viste arrivare qualche minuto fa"
-],
-"s:r27-03b:a": [
-"Vedo Livia all'angolo che ti aspetta."
-],
-"s:r27-03b:c": [
-"Ho appena visto Mario che stava aspettando fuori.",
-"Ho appena visto Mario che aspettava qui fuori."
-],
-"s:r27-03b:d": [
-"Abbiamo visto Daniele in piazza che aspettava l'autobus.",
-"Abbiamo visto Daniele che aspettava il bus in piazza.",
-"Abbiamo visto Daniele che stava aspettando l'autobus in piazza."
-],
-"s:r27-03b:e": [
-"Avevo visto Marta e Lucia alla stazione che aspettavano il treno.",
-"Avevo visto Marta e Lucia che stavano aspettando il treno alla stazione."
-],
-"s:r28-01:b": [
-"Lo devo vedere perché è indispensabile prendere una decisione."
-],
-"s:r28-01:d": [
-"Sembra un peccato stare a casa ma Marco detesta viaggiare.",
-"Sembra un peccato rimanere a casa ma Marco detesta viaggiare.",
-"Sembra un peccato restare a casa ma Marco detesta viaggiare."
-],
-"s:r28-01:e": [
-"ti dispiace chiamarmi più tardi?",
-"ti dispiace richiamarmi più tardi?",
-"ti dispiacerebbe richiamare più tardi?",
-"ti spiace chiamare più tardi?"
-],
-"s:r28-01:g": [
-"Sembra necessario chiedere un consiglio perché nessuno sa come farlo.",
-"Sembra necessario chiedere consiglio perché nessuno sa come si fa."
-],
-"s:r28-02:b": [
-"Ho cominciato a comprenderli."
-],
-"s:r28-02:d": [
-"Non riesco a prendere sonno."
-],
-"s:r28-03:c": [
-"Non hai vergogna di imbrogliare la gente?"
-],
-"s:r28-01d:d": [
-"Sto guardando le fotografie.",
-"Guardo le fotografie."
-],
-"s:r28-02b:c": [
-"Per Maria pago io."
-],
-"s:r28-02b:d": [
-"A Luca ho pagato 200 euro."
-],
-"s:r28-02b:e": [
-"A Sandra ho pagato il viaggio."
-],
-"s:r28-03c:a": [
-"A Simona ho detto di venire più tardi."
-],
-"s:r28-01f:a": [
-"Sono preoccupato per la salute di papà.",
-"Sono preoccupata per la salute di papà."
-],
-"s:r28-01f:b": [
-"Mi sono informato sul suo conto.",
-"Mi sono informata sul suo conto."
-],
-"s:r28-01f:c": [
-"Le ho ringraziate dei fiori.",
-"Vi ho ringraziati per i fiori.",
-"Vi ho ringraziato per i fiori."
-],
-"s:r28-01f:d": [
-"Non preoccuparti dei particolari.",
-"Non ti preoccupare dei particolari."
-],
-"s:r28-01f:f": [
-"Ti devi scusare con Lino per il tuo comportamento.",
-"Devi chiedere scusa a Lino per come ti sei comportato.",
-"Devi chiedere scusa a Lino per come ti sei comportata.",
-"Devi chiedere perdono a Lino per il tuo comportamento."
-],
-"s:r28-01f:h": [
-"Passa tutto il giorno a navigare in rete.",
-"Passa l'intera giornata a navigare su internet."
-],
-"s:r28-02d:f": [
-"Mi ha raccontato del suo lavoro."
-],
-"cx-a-30-02": [
-"È la miglior pizza che abbia mai mangiato"
-],
-"m3-48-05": [
-"Di questa storia non voglio più parlare con nessuno"
-],
-"s:r27-03:f": [
-"Dovresti far scegliere agli altri i colori"
-],
-"s:r28-03b:a": [
-"Bere alcol fa male al fegato"
-]
-},
-"quitar": {
-"s:r15-02:e": [
-"Abita in",
-"Vive in"
-],
-"g2-out-pro-10": [
-"stanotte"
-],
-"gr2-12-pa-02": [
-"più pane",
-"Non c'è pane"
-],
-"s:r14-03:c": [
-"Non rimane più niente",
-"più nient'altro"
-],
-"s:r27-09:f": [
-"fatto ricordare"
-],
-"m3-38-04": [
-"stava male"
-],
-"s:r13-01c:d": [
-"prendi quello che"
-],
-"gr3-26-01": [
-"la ho",
-"lo ho"
-],
-"g2-ct-65": [
-"la ho",
-"lo ho"
-],
-"rf-48-23": [
-"la ho",
-"lo ho"
-],
-"t4it40-41-p01": [
-"Ho sentito chiamarmi"
-],
-"d15-023": [
-"così nervos"
-],
-"g2-ct-33": [
-"verrai"
-],
-"cx-a-34-01": [
-"conosciuta"
-]
-}
+ "sumar": {
+  "d04-033": [
+   "Sono le nove e un quarto della mattina.",
+   "Sono le nove e quindici della mattina."
+  ],
+  "d04-035": [
+   "Manca un quarto alle otto.",
+   "Sono le sette e tre quarti di mattina."
+  ],
+  "d04-037": [
+   "Attorno alle sei.",
+   "Attorno alle sei di sera.",
+   "Attorno alle sei del pomeriggio."
+  ],
+  "d04-040": [
+   "Sono le cinque e tre quarti del pomeriggio.",
+   "Manca un quarto alle sei.",
+   "Sono le sei meno un quarto di pomeriggio."
+  ],
+  "d06-061": [
+   "Paolo chiama Marisa al telefono e parlano."
+  ],
+  "d06-063": [
+   "Lei ascolta la radio e lui guarda la tele."
+  ],
+  "d06-066": [
+   "Edo e Giulia dormono perché Rosa sta leggendo.",
+   "Edo e Giulia stanno dormendo perché Rosa legge."
+  ],
+  "d06-067": [
+   "Conoscono Firenze ma Roma no."
+  ],
+  "d06-070": [
+   "Scii o pratichi qualche sport?",
+   "Vai a sciare o fai qualche sport?"
+  ],
+  "d07-070": [
+   "È proprio in gamba.",
+   "Lui è proprio in gamba.",
+   "È un tipo in gamba."
+  ],
+  "d12-032": [
+   "o per amore o per forza",
+   "o con le buone o con le cattive"
+  ],
+  "d13-021": [
+   "In pochi sono venuti oggi."
+  ],
+  "d13-022": [
+   "Non me ne piacciono così tanti."
+  ],
+  "d13-025": [
+   "Ognuno deve mangiar bene.",
+   "Ciascuno deve mangiar bene."
+  ],
+  "d13-030": [
+   "In molti pensano di sì."
+  ],
+  "d13-033": [
+   "la sua amata nonna"
+  ],
+  "d15-023": [
+   "Sono tanto nervosa quanto contenta.",
+   "Sono tanto agitato quanto contento."
+  ],
+  "d15-030": [
+   "A noi quel libro è piaciuto pochissimo."
+  ],
+  "d16-070": [
+   "Stava preparando le valigie",
+   "Preparava le valigie"
+  ],
+  "d19-035": [
+   "se per caso ti capita di incontrarlo"
+  ],
+  "a2-neg-05": [
+   "A Roma non ci sono mai stato",
+   "A Roma non ci sono mai stata",
+   "A Roma non sono mai stato",
+   "A Roma non sono mai stata"
+  ],
+  "c1-ord-04": [
+   "Lo sapevo già, quello"
+  ],
+  "c1-pass-06": [
+   "Qui si vendono dei libri usati"
+  ],
+  "cx-a-18-02": [
+   "Lo so, ma non ci posso fare niente",
+   "Lo so, ma non ci posso fare nulla",
+   "Lo so, ma non posso farci niente"
+  ],
+  "cx-a-12-01": [
+   "Ieri sono stato al cinema con Luca",
+   "Ieri sono stata al cinema con Luca"
+  ],
+  "cx-a-12-02": [
+   "Sabato ho mangiato dalla nonna",
+   "Sabato ho pranzato dalla nonna",
+   "Sabato ho mangiato a casa della nonna",
+   "Sabato ho pranzato a casa della nonna"
+  ],
+  "cx-a-16-02": [
+   "Hai guardato il film ieri sera?",
+   "Ieri sera hai guardato il film?"
+  ],
+  "cx-a-38-01": [
+   "Ieri sera al telefono ho parlato con mia sorella"
+  ],
+  "cx-a-33-01": [
+   "Se il tempo è bello, ci vado",
+   "Se è bel tempo, ci vado",
+   "Se è una bella giornata, ci vado"
+  ],
+  "cx-a-21-01": [
+   "Lascia fare a me, ci penso io",
+   "Lascia fare, ci penso io",
+   "Lascia, me ne occupo io",
+   "Lascia stare, me ne occupo io"
+  ],
+  "cx-a-21-02": [
+   "Non riesco a crederci!"
+  ],
+  "cx-a-21-07": [
+   "Pensaci bene prima di prendere una decisione",
+   "Prima di decidere pensaci bene"
+  ],
+  "cx-a-21-09": [
+   "Io invece sì, ci credo"
+  ],
+  "cx-a-28-01": [
+   "Ci ho provato parecchie volte, ma alla fine non ci sono riuscito",
+   "Ci ho provato parecchie volte, ma alla fine non ci sono riuscita",
+   "Ci ho provato parecchie volte, ma alla fine non ce l'ho fatta"
+  ],
+  "cx-a-28-02": [
+   "Pensaci bene, visto che poi non potrai cambiare idea",
+   "Pensaci bene, perché poi non potrai cambiare idea",
+   "Pensaci bene, dato che dopo non potrai cambiare idea",
+   "Pensaci bene, perché dopo non potrai cambiare idea",
+   "Pensaci bene, visto che dopo non potrai cambiare idea",
+   "Pensaci bene, dato che poi non potrai cambiare idea"
+  ],
+  "cx-a-42-01": [
+   "Sì, ci ho pensato un sacco"
+  ],
+  "cx-a-42-03": [
+   "No, ormai non ci credo più"
+  ],
+  "cx-a-48-03": [
+   "Marco non l'ho più rivisto",
+   "Non ho più rivisto Marco"
+  ],
+  "cx-c-10-01": [
+   "Stasera ceno dai miei vecchi.",
+   "Stasera vado a cena dai miei.",
+   "Stasera vado a cena dai miei genitori."
+  ],
+  "cx-c-12-01": [
+   "Sono dal dentista, poi ti chiamo.",
+   "Sono dal dentista, dopo ti chiamo."
+  ],
+  "cx-c-10-02": [
+   "Ti va qualcosa da bere?",
+   "Desideri qualcosa da bere?"
+  ],
+  "cx-c-17-01": [
+   "Oggi ho un sacco da fare.",
+   "Oggi ho parecchio da fare."
+  ],
+  "cx-c-17-02": [
+   "Domani vado a casa di Giulia per studiare."
+  ],
+  "cx-c-27-02": [
+   "È un film da vedere tra amici."
+  ],
+  "cx-c-25-02": [
+   "Servono due foto per l'iscrizione.",
+   "Ci vogliono due foto per l'iscrizione.",
+   "Per l'iscrizione sono necessarie due foto."
+  ],
+  "cx-c-26-02": [
+   "Mi sono reso conto di aver dimenticato le chiavi.",
+   "Mi sono resa conto di aver dimenticato le chiavi."
+  ],
+  "cx-c-42-03": [
+   "Credo ancora che tu abbia ragione."
+  ],
+  "cx-c-44-06": [
+   "Da stamattina continua a piovere.",
+   "Da stamattina non smette di piovere."
+  ],
+  "cx-c-22-01": [
+   "Mi ci è voluta un'ora per trovarlo."
+  ],
+  "cx-c-22-02": [
+   "Per fare questa torta ci vogliono due uova.",
+   "Occorrono due uova per questa torta."
+  ],
+  "cx-c-27-04": [
+   "Quanto ci impieghi ad arrivare all'università?",
+   "Quanto tempo impieghi ad arrivare all'università?",
+   "Quanto tempo impieghi per arrivare all'università?"
+  ],
+  "cx-c-45-02": [
+   "Per costruire il ponte ci hanno messo tre anni.",
+   "Per costruire il ponte ci sono voluti tre anni.",
+   "Per costruire il ponte hanno impiegato tre anni."
+  ],
+  "gr0-8-03": [
+   "Oggi non posso guidare perché non ho la macchina",
+   "Oggi non posso guidare: sono senza macchina"
+  ],
+  "gr0-26-07": [
+   "Prenditi l'ombrello e non dimenticare le chiavi",
+   "Prenditi l'ombrello e non dimenticarti le chiavi"
+  ],
+  "gr0-26-08": [
+   "Bambini, non fate rumore: dormite un po'",
+   "Ragazzi, non fate chiasso: dormite un po'",
+   "Ragazzi, non fate rumore: dormite un poco"
+  ],
+  "gr0-39-04": [
+   "Vai sempre dritto e al semaforo gira a sinistra",
+   "Vai sempre dritto e al semaforo svolta a sinistra"
+  ],
+  "gr0-22-05": [
+   "Non andar via ancora",
+   "Non partire ancora"
+  ],
+  "gr0-26-16": [
+   "Non parlarne con nessuno",
+   "Non ne parlare con nessuno"
+  ],
+  "gr1-48-04": [
+   "Che aspetti: ho da fare"
+  ],
+  "gr1-16-03": [
+   "In italiano come si dice questo?",
+   "Questo in italiano come si dice?"
+  ],
+  "gr1-17-01": [
+   "Si vendono biciclette di seconda mano"
+  ],
+  "gr1-41-01": [
+   "Si cercano camerieri esperti"
+  ],
+  "gr1-47-04": [
+   "Ha vissuto dieci anni a Parigi, poi è tornato in Italia nel 2015",
+   "Ha vissuto dieci anni a Parigi, poi è tornata in Italia nel 2015",
+   "È vissuto dieci anni a Parigi ed è tornato in Italia nel 2015",
+   "È vissuta dieci anni a Parigi ed è tornata in Italia nel 2015"
+  ],
+  "gr1-43-02": [
+   "L'andirivieni della gente mi stanca"
+  ],
+  "gr1-43-03": [
+   "Con il passare del tempo si dimentica tutto",
+   "Col passare del tempo si dimentica tutto",
+   "Con l'andare del tempo si dimentica tutto"
+  ],
+  "gr2-9-pa-05": [
+   "Ci sono dei bambini nel parco",
+   "Ci sono dei bambini al parco",
+   "Nel parco ci sono dei bambini",
+   "Al parco ci sono dei bambini",
+   "Ci sono alcuni bambini nel parco",
+   "Ci sono alcuni bambini al parco"
+  ],
+  "gr2-14-pa-02": [
+   "Alla porta ci sono delle ragazze",
+   "Alla porta ci sono alcune ragazze"
+  ],
+  "gr2-17-po-01": [
+   "I miei vivono a Cordova",
+   "I miei genitori vivono a Cordova",
+   "I miei vecchi vivono a Córdoba",
+   "I miei abitano a Cordova",
+   "I miei genitori abitano a Cordova"
+  ],
+  "gr2-17-po-06": [
+   "Ti faccio conoscere un mio amico",
+   "Ti faccio conoscere un amico mio"
+  ],
+  "gr2-20-po-01": [
+   "I miei non ne sanno niente",
+   "I miei non ne sanno nulla",
+   "I miei vecchi non sanno niente"
+  ],
+  "gr2-22-po-02": [
+   "Dormi a casa mia, se vuoi",
+   "Dormi da me, se vuoi",
+   "Se vuoi, resta a dormire da me",
+   "Se vuoi, resta a dormire a casa mia"
+  ],
+  "gr2-24-po-01": [
+   "Voglio dire la mia anch'io"
+  ],
+  "gr2-17-re-05": [
+   "La ragazza con cui sto uscendo è di Verona",
+   "La ragazza con la quale sto uscendo è di Verona"
+  ],
+  "gr2-17-re-06": [
+   "La ragione per cui vengo è semplice",
+   "La ragione per la quale vengo è semplice"
+  ],
+  "gr2-48-re-02": [
+   "Il quartiere in cui sono cresciuto è molto cambiato",
+   "Il quartiere dove sono cresciuto è molto cambiato",
+   "Il quartiere in cui sono cresciuta è molto cambiato",
+   "Il quartiere dove sono cresciuta è molto cambiato",
+   "Il quartiere dove sono cresciuto è cambiato tanto",
+   "Il quartiere dove sono cresciuta è cambiato tanto",
+   "Il quartiere in cui sono cresciuto è cambiato tanto",
+   "Il quartiere in cui sono cresciuta è cambiato tanto"
+  ],
+  "gr2-34-ch-01": [
+   "Chi non studia non viene promosso",
+   "Quelli che non studiano non sono promossi",
+   "Quelli che non studiano non vengono promossi",
+   "Chi non studia non supera l'esame",
+   "Chi non studia non passa l'esame"
+  ],
+  "gr3-26-01": [
+   "Non l'ho vista, Lucia"
+  ],
+  "gr3-48-03": [
+   "È che non ho tempo",
+   "La questione è che non ho tempo"
+  ],
+  "gr3-51-02": [
+   "Quello che mi ci vuole è un caffè",
+   "Ciò che mi ci vuole è un caffè",
+   "Quello che mi occorre è un caffè"
+  ],
+  "gr3-28-05": [
+   "Fino a quando non finisci, non esci",
+   "Fino a quando non hai finito, non esci",
+   "Fino a che non finisci, non esci",
+   "Non esci fino a quando non hai finito",
+   "Finché non termini, non esci",
+   "Non esci finché non termini",
+   "Non esci fino a quando non finisci",
+   "Non esci fino a che non finisci"
+  ],
+  "gr3-49-01": [
+   "Per quanto ci provi, non ce la faccio",
+   "Per quanto mi sforzi, non ce la faccio",
+   "Per quanto ci provi, non mi viene"
+  ],
+  "gr3-32-02": [
+   "Sono andato via presto per non perdere il treno",
+   "Sono andata via presto per non perdere il treno",
+   "Sono uscito di casa presto per non perdere il treno",
+   "Sono uscita di casa presto per non perdere il treno"
+  ],
+  "gr3-32-03": [
+   "Pioveva a dirotto, tanto che hanno sospeso la partita",
+   "Pioveva a dirotto, tanto che la partita è stata sospesa"
+  ],
+  "gr3-36-01": [
+   "È la sola a sapere la verità",
+   "È la sola che sa la verità",
+   "È l'unica a conoscere la verità",
+   "È l'unica che conosce la verità",
+   "È la sola che sappia la verità",
+   "È l'unica che conosca la verità"
+  ],
+  "gr3-39-06": [
+   "Domani arriva mia sorella, che vive a Roma"
+  ],
+  "gr3-51-07": [
+   "Non te la prendere con lui: in fondo è solo un bambino",
+   "Non prendertela con lui: dopotutto è solo un bambino",
+   "Non ti arrabbiare con lui: dopotutto è solo un bambino",
+   "Non ti arrabbiare con lui: in fondo è solo un bambino",
+   "Non arrabbiarti con lui: dopo tutto, è solo un bambino",
+   "Non arrabbiarti con lui: in fin dei conti, è solo un bambino"
+  ],
+  "gr4-9-ti-01": [
+   "Devo finire entro venerdì al più tardi",
+   "Entro venerdì devo finire",
+   "Devo finire entro e non oltre venerdì",
+   "Devo finire per venerdì al più tardi"
+  ],
+  "gr4-9-ti-05": [
+   "È da tre anni che vivo a Roma",
+   "È da tre anni che abito a Roma"
+  ],
+  "gr4-11-ti-02": [
+   "Marco l'ho conosciuto cinque anni fa"
+  ],
+  "gr4-19-ti-02": [
+   "Ti rispondo entro lunedì al più tardi",
+   "Entro lunedì ti rispondo",
+   "Ti rispondo per lunedì al più tardi"
+  ],
+  "gr4-22-re-07": [
+   "Prova a dormire un pochino",
+   "Tenta di dormire un po'"
+  ],
+  "gr4-22-re-12": [
+   "Ti penso ancora"
+  ],
+  "gr4-22-re-18": [
+   "Sono stufo di aspettare",
+   "Sono stufa di aspettare"
+  ],
+  "gr4-24-re-03": [
+   "Mi sono dimenticato di prendere il pane",
+   "Mi sono dimenticata di prendere il pane"
+  ],
+  "gr4-25-re-01": [
+   "Spero di riuscire a venire"
+  ],
+  "gr4-26-re-02": [
+   "Questa regola non riesco a capirla",
+   "Non riesco a comprendere questa regola",
+   "Questa regola non la riesco a capire"
+  ],
+  "gr4-17-lu-06": [
+   "Il bagno si trova in fondo al corridoio"
+  ],
+  "gr4-19-lu-01": [
+   "La fermata si trova vicino a casa mia",
+   "La fermata dell'autobus è vicino a casa mia"
+  ],
+  "gr4-21-lu-01": [
+   "La posta? Si trova accanto alla banca",
+   "L'ufficio postale? Si trova accanto alla banca",
+   "La posta? È a fianco della banca"
+  ],
+  "gr4-19-de-01": [
+   "Domani vengo al tuo ufficio e ti porto i documenti"
+  ],
+  "gr4-42-rg-03": [
+   "Gentilissima Signora Ferri, Le scrivo per chiederLe un'informazione",
+   "Gentile Signora Ferri, Le scrivo per richiederLe un'informazione"
+  ],
+  "gr4-23-al-07": [
+   "Mi puoi aspettare un attimino?",
+   "Puoi aspettarmi un attimino?",
+   "Mi aspetti un minutino?"
+  ],
+  "gr4-25-al-02": [
+   "Oggi è stata una giornataccia",
+   "È stata una giornataccia oggi"
+  ],
+  "gr4-48-pr-04": [
+   "Ho mandato il mio curriculum a cinque aziende",
+   "Ho inviato il mio curriculum a cinque aziende",
+   "Ho mandato il CV a cinque aziende",
+   "Ho mandato il curriculum a cinque imprese",
+   "Ho mandato il curriculum a cinque ditte",
+   "Ho inviato il CV a cinque aziende"
+  ],
+  "g2-out-acc-10": [
+   "Sono arrivate in ritardo"
+  ],
+  "g2-out-acc-12": [
+   "Sono rientrati stanchi"
+  ],
+  "g2-out-tem-12": [
+   "Prima uscivo con i miei amici tutti i sabati",
+   "Prima uscivo tutti i sabati con gli amici",
+   "Un tempo uscivo con gli amici tutti i sabati",
+   "Prima uscivo con i miei amici ogni sabato"
+  ],
+  "g2-out-cer-12": [
+   "È ovvio che sono stanchi",
+   "È evidente che sono stanche"
+  ],
+  "g2-ct-01": [
+   "È da tre anni che vivo a Roma",
+   "È da tre anni che abito a Roma"
+  ],
+  "g2-ct-03": [
+   "Conosco Marco e lo vedo tutti i giorni",
+   "Conosco Marco e lo vedo ogni giorno",
+   "Marco lo conosco: lo vedo tutti i giorni"
+  ],
+  "g2-ct-05": [
+   "Ieri sono stato al cinema con un amico",
+   "Ieri sono stata al cinema con un amico",
+   "Ieri sono andato al cinema con un mio amico",
+   "Ieri sono andata al cinema con un mio amico"
+  ],
+  "g2-ct-07": [
+   "Abbiamo mangiato benissimo e bevuto un bicchiere di vino",
+   "Abbiamo mangiato benissimo e preso un bicchiere di vino"
+  ],
+  "g2-ct-09": [
+   "Per favore, chiamami domani",
+   "Per favore, telefonami domani"
+  ],
+  "g2-ct-10": [
+   "Mi piacciono un sacco i film italiani"
+  ],
+  "g2-ct-12": [
+   "Da ragazzino vivevo a Milano"
+  ],
+  "g2-ct-13": [
+   "Mentre stavo studiando, ha suonato il telefono",
+   "Mentre stavo studiando, è suonato il telefono",
+   "Mentre stavo studiando, ha squillato il telefono",
+   "Mentre studiavo, il telefono è suonato",
+   "Mentre stavo studiando, il telefono ha suonato"
+  ],
+  "g2-ct-14": [
+   "Ci siamo divertiti un sacco alla festa di ieri",
+   "Ci siamo divertite un sacco alla festa di ieri",
+   "Ieri alla festa ci siamo divertiti molto",
+   "Ieri alla festa ci siamo divertite molto"
+  ],
+  "g2-ct-25": [
+   "Vai a Milano? — Sì, ci vado la settimana che viene"
+  ],
+  "g2-ct-34": [
+   "Occorre che studiate di più"
+  ],
+  "g2-ct-35": [
+   "Parla molto bene l'italiano, ma lo scrive male",
+   "Parla benissimo l'italiano, ma lo scrive male"
+  ],
+  "g2-ct-36": [
+   "Non è ancora arrivato; fa sempre tardi",
+   "Non è ancora arrivata; fa sempre tardi"
+  ],
+  "g2-ct-38": [
+   "Anche se sta piovendo, usciamo lo stesso",
+   "Anche se sta piovendo, usciamo comunque"
+  ],
+  "g2-ct-46": [
+   "La ragazza con la quale stai parlando è mia cugina"
+  ],
+  "g2-ct-47": [
+   "Il libro di cui ti ho parlato si trova sul tavolo"
+  ],
+  "g2-ct-49": [
+   "Qui si mangia benissimo e si vive tranquillamente"
+  ],
+  "g2-ct-53": [
+   "Ho fatto sistemare la macchina",
+   "Ho fatto sistemare l'auto"
+  ],
+  "g2-ct-56": [
+   "Ho smesso di fumare e mi sono messo a correre",
+   "Ho smesso di fumare e mi sono messa a correre"
+  ],
+  "g2-ct-57": [
+   "Sto provando a imparare l'italiano",
+   "Sto provando a imparare italiano"
+  ],
+  "g2-ct-61": [
+   "Sto per uscire, dopo ti chiamo",
+   "Sto per uscire, poi ti chiamo"
+  ],
+  "g2-ct-62": [
+   "C'è bisogno di più tempo",
+   "Ci vuole altro tempo",
+   "Serve altro tempo"
+  ],
+  "g2-ct-65": [
+   "Quel libro l'ho letto già"
+  ],
+  "l2-c-18": [
+   "Ci prendiamo un caffè?",
+   "Beviamo un caffè?"
+  ],
+  "l2-c-22": [
+   "Mi stanno prendendo in giro"
+  ],
+  "l2-c-38": [
+   "Facciamo un giro per il centro",
+   "Facciamo due passi per il centro",
+   "Facciamo un giro nel centro"
+  ],
+  "l2-c-54": [
+   "Ho sostenuto l'esame di matematica"
+  ],
+  "l2-c-98": [
+   "Per arrivare ci metto venti minuti"
+  ],
+  "mj-04-10": [
+   "Ana ha trent'anni",
+   "Ana ha trenta anni",
+   "Ana ha 30 anni"
+  ],
+  "mj-12-04": [
+   "Marco si sta lavando le mani e la faccia",
+   "Marco si sta lavando le mani e il viso"
+  ],
+  "mj-12-08": [
+   "Prenditi una pastiglia e riposati",
+   "Prenditi una compressa e riposati",
+   "Prendi una pastiglia e riposa"
+  ],
+  "mj-12-14": [
+   "Mi dica pure, signora",
+   "Dica, signora",
+   "Dica pure, signora"
+  ],
+  "mj-51-13": [
+   "Queste regole si devono sempre rispettare"
+  ],
+  "m3-28-01": [
+   "Io resto a casa; mia sorella, invece, esce con le amiche",
+   "Io rimango a casa; mia sorella, invece, esce con le amiche",
+   "Io sto a casa, mentre mia sorella esce con le sue amiche"
+  ],
+  "m3-28-02": [
+   "Non ho né il tempo né la voglia di litigare",
+   "Non ho tempo né voglia di discutere"
+  ],
+  "m3-28-03": [
+   "Non è costoso, anzi costa pochissimo",
+   "Non è caro, anzi costa molto poco"
+  ],
+  "m3-28-04": [
+   "Parlava talmente in fretta che nessuno lo capiva",
+   "Parlava talmente velocemente che nessuno lo capiva",
+   "Parlava tanto velocemente che nessuno lo capiva",
+   "Parlava così rapidamente che nessuno lo capiva"
+  ],
+  "m3-33-03": [
+   "Se domani fa bello, andiamo al mare",
+   "Se domani il tempo è bello, andiamo al mare",
+   "Se domani è una bella giornata, andiamo al mare",
+   "Se domani c'è bel tempo, andiamo in spiaggia",
+   "Se domani fa bel tempo, andremo in spiaggia"
+  ],
+  "m3-38-03": [
+   "Ci ha chiesto di non far rumore",
+   "Ci ha chiesto di non fare chiasso",
+   "Ci pregò di non fare rumore"
+  ],
+  "m3-38-04": [
+   "Ha detto che il giorno precedente era stato male",
+   "Ha detto che il giorno precedente era stato malato",
+   "Ha detto che era stato malato il giorno prima"
+  ],
+  "m3-38-05": [
+   "Mi ha chiesto se volevo andare con lei al cinema"
+  ],
+  "m3-50-04": [
+   "È stato licenziato perché arrivava tardi tutti i giorni",
+   "È stato licenziato perché arrivava in ritardo tutti i giorni",
+   "L'hanno licenziato perché faceva tardi tutti i giorni",
+   "È stato licenziato perché arrivava in ritardo ogni giorno",
+   "È stato licenziato perché arrivava tardi ogni giorno"
+  ],
+  "mj-09-04": [
+   "Vado in bici in ufficio",
+   "Vado in bicicletta in ufficio",
+   "Vado in ufficio con la bici"
+  ],
+  "mj-09-13": [
+   "È da tre anni che studio inglese",
+   "Sono tre anni che studio l'inglese"
+  ],
+  "mj-27-10": [
+   "Sono arrivato proprio adesso",
+   "Sono arrivata proprio adesso",
+   "Sono arrivato proprio ora",
+   "Sono arrivata proprio ora"
+  ],
+  "mj-27-11": [
+   "Per favore, parla più piano",
+   "Per favore, parla più lentamente",
+   "Parla più adagio, per favore"
+  ],
+  "mj-35-11": [
+   "I parchi vanno tutelati",
+   "I parchi devono essere tutelati",
+   "I parchi si devono proteggere"
+  ],
+  "mj-45-05": [
+   "Ci ho messo un'ora a trovare un parcheggio",
+   "Ci ho messo un'ora per trovare un parcheggio",
+   "Ho impiegato un'ora per trovare un parcheggio"
+  ],
+  "mj-45-06": [
+   "Per fare questa torta ci vogliono tre uova",
+   "Per questa torta sono necessarie tre uova"
+  ],
+  "rf-1-23": [
+   "Dove si trova il cinema?"
+  ],
+  "rf-4-23": [
+   "Le ragazze argentine sono simpaticissime"
+  ],
+  "rf-4-25": [
+   "Che scarpe belle!"
+  ],
+  "rf-16-23": [
+   "Fa sempre tardi"
+  ],
+  "rf-16-24": [
+   "Vai piano, per favore",
+   "Guida adagio, per favore"
+  ],
+  "rf-22-25": [
+   "È buonissimo questo caffè",
+   "Questo caffè è delizioso"
+  ],
+  "rf-24-24": [
+   "Che carino questo cagnolino!"
+  ],
+  "rf-35-23": [
+   "Si cena tardi in Argentina"
+  ],
+  "rf-35-24": [
+   "Affittansi appartamenti"
+  ],
+  "rf-38-22": [
+   "La ragazza con cui sto uscendo è italiana",
+   "La ragazza con la quale sto uscendo è italiana"
+  ],
+  "rf-38-24": [
+   "Non capisco quello che stai dicendo",
+   "Non capisco cosa stai dicendo",
+   "Non capisco che cosa stai dicendo",
+   "Non capisco quel che dici"
+  ],
+  "rf-46-23": [
+   "Non avercela con me"
+  ],
+  "rf-46-24": [
+   "Ti stavo per chiamare",
+   "Stava per chiamarti",
+   "Ero sul punto di chiamarti"
+  ],
+  "rf-46-25": [
+   "Ci vogliono due ore per arrivarci",
+   "Per arrivare ci vogliono due ore",
+   "Per arrivarci ci vogliono due ore",
+   "Servono due ore per arrivarci"
+  ],
+  "rf-48-24": [
+   "È Marta quella che ha ragione",
+   "È Marta ad aver ragione"
+  ],
+  "rf2-35-05": [
+   "La finestra fu rotta dai bambini"
+  ],
+  "rf2-44-11": [
+   "Finita la riunione, ce ne siamo andate",
+   "Conclusa la riunione, siamo andati via"
+  ],
+  "t4it1-10-d02": [
+   "Stai aspettando i tuoi amici? — Sì, li aspetto qui.",
+   "Stai aspettando i tuoi amici? — Sì, li sto aspettando qui."
+  ],
+  "t4it1-10-d03": [
+   "Aiuti la mamma? — Sì, la aiuto.",
+   "Aiuti la mamma? — Sì, l'aiuto."
+  ],
+  "t4it1-10-i02": [
+   "Domani gli faccio una telefonata.",
+   "Domani lo chiamo al telefono."
+  ],
+  "t4it1-10-i12": [
+   "Domani li vedo e gli dico tutto.",
+   "Li vedo domani e gli dico tutto.",
+   "Li vedrò domani e gli racconterò tutto."
+  ],
+  "t4it14-16-si04": [
+   "In italiano come si dice «despertador»?",
+   "«Despertador» come si dice in italiano?"
+  ],
+  "t4it40-41-p04": [
+   "Si è visto sorpassare da un ragazzo di quindici anni.",
+   "Si vide superare da un ragazzo di quindici anni."
+  ],
+  "t4it40-47-q03": [
+   "Ti sono grato per tutto quello che hai fatto per me.",
+   "Ti sono grata per tutto quello che hai fatto per me.",
+   "Ti sono grato per quanto hai fatto per me.",
+   "Ti sono grata per quanto hai fatto per me."
+  ],
+  "t4it40-47-b01": [
+   "Non ci ho capito un bel niente.",
+   "Non ho capito proprio nulla.",
+   "Non ho capito assolutamente nulla."
+  ],
+  "t4it40-47-b05": [
+   "È un sacco che non lo vedo.",
+   "Non lo vedo da tanto.",
+   "È un pezzo che non lo vedo.",
+   "È un sacco di tempo che non lo vedo.",
+   "Non lo vedo da molto tempo.",
+   "È molto tempo che non lo vedo.",
+   "È tanto tempo che non lo vedo."
+  ],
+  "s:r07-05b:a": [
+   "Sì, la sento spesso.",
+   "Sì, la ascolto di frequente."
+  ],
+  "s:r07-05b:c": [
+   "Lo sto aspettando da un'ora.",
+   "È da un'ora che lo aspetto."
+  ],
+  "s:r07-10:a": [
+   "Gli ho chiesto di prendere il pane."
+  ],
+  "s:r07-14:b": [
+   "Dobbiamo convincerla a dare una mano."
+  ],
+  "s:r07-08b:b": [
+   "Signora, perché non se lo toglie?",
+   "Perché non se lo leva, signora?"
+  ],
+  "s:r08-01b:a": [
+   "La madre di Leonardo sta male.",
+   "La mamma di Leonardo sta male."
+  ],
+  "s:r08-01b:d": [
+   "Ho trovato le scarpe di Elisabetta e pure quelle di Antonio."
+  ],
+  "s:r08-01b:e": [
+   "Ho perso la lettera di Marta e pure quella di sua sorella.",
+   "Ho perso la lettera di Marta e anche quella della sorella."
+  ],
+  "s:r09-05:b": [
+   "Questa è camera mia e quella lì è la tua.",
+   "Questa è camera mia e quella là è la tua.",
+   "Questa qui è camera mia e quella lì è la tua.",
+   "Questa è la mia stanza e quella là è la tua.",
+   "Questa qua è la mia stanza e quella là è la tua."
+  ],
+  "s:r09-05:c": [
+   "Quanto viene questa? E quella?"
+  ],
+  "s:r09-05:d": [
+   "Quanto vengono queste? E quelle?"
+  ],
+  "s:r09-01:b": [
+   "Questo non vuole dire che non venga.",
+   "Ciò non vuole dire che non venga."
+  ],
+  "s:r09-02:a": [
+   "Che peccato, non potrà andare a sciare!",
+   "Che peccato che non possa andare a sciare!"
+  ],
+  "s:r09-02:e": [
+   "Grazie, sei proprio gentile.",
+   "Grazie, sei davvero gentile.",
+   "Grazie mille, sei molto gentile."
+  ],
+  "s:r09-04b:a": [
+   "È per questo che arrivo tardi.",
+   "Per questo arrivo tardi."
+  ],
+  "s:r09-04b:b": [
+   "Per questo la macchina non parte!",
+   "Per questo l'auto non parte!"
+  ],
+  "s:r09-04b:c": [
+   "Guarda, è così che funziona.",
+   "Guarda, funziona in questo modo."
+  ],
+  "s:r09-04b:d": [
+   "Mio fratello è amico di suo marito, l'ho saputo così.",
+   "Mio fratello è amico del marito, l'ho saputo così.",
+   "Mio fratello è amico di suo marito, è così che l'ho saputo.",
+   "Mio fratello è amico del marito, è così che l'ho saputo."
+  ],
+  "s:r09-05b:a": [
+   "Per avere accesso a internet, ecco che cosa devi fare.",
+   "Per accedere a internet, ecco quello che devi fare.",
+   "Per accedere a internet, ecco cosa devi fare."
+  ],
+  "s:r09-05b:b": [
+   "Ecco che cosa mi ha detto."
+  ],
+  "s:r09-05b:c": [
+   "Sì, è questo che ho intenzione di fare.",
+   "Sì, è quello che penso di fare."
+  ],
+  "s:r09-05b:d": [
+   "Non è questo che voglio dire.",
+   "Non è questo quello che voglio dire.",
+   "Non è questo che intendo dire.",
+   "Non è questo che intendo."
+  ],
+  "s:r10-03:a": [
+   "La posta è arrivata, giusto?",
+   "È arrivata la posta, giusto?"
+  ],
+  "s:r10-03:b": [
+   "Ti chiami Carla, giusto?",
+   "Il tuo nome è Carla, vero?"
+  ],
+  "s:r10-03:c": [
+   "È una donna affascinante, no?",
+   "È una donna affascinante, non è vero?"
+  ],
+  "s:r10-03:d": [
+   "Vanno via lunedì, vero?",
+   "Vanno via lunedì, no?",
+   "Partono lunedì, giusto?",
+   "Partite lunedì, vero?",
+   "Partite lunedì, no?"
+  ],
+  "s:r10-03:e": [
+   "Non hai pagato, giusto?"
+  ],
+  "s:r10-03:f": [
+   "In realtà non vogliono venire, vero?",
+   "In realtà non vogliono venire, no?"
+  ],
+  "s:r10-03b:d": [
+   "Dove stanno andando i bambini?",
+   "Dove stanno andando i ragazzi?"
+  ],
+  "s:r10-03b:f": [
+   "Perché stanno ridendo le ragazze?",
+   "Perché le ragazze stanno ridendo?"
+  ],
+  "s:r10-05:b": [
+   "Come si fa ad arrivare in centro?",
+   "Come si fa per arrivare in centro?",
+   "Come posso arrivare in centro?",
+   "Come faccio per andare in centro?"
+  ],
+  "s:r10-05:c": [
+   "Com'è il nuovo lavoro?",
+   "Come va il lavoro nuovo?",
+   "Come va con il nuovo lavoro?",
+   "Com'è il tuo lavoro nuovo?"
+  ],
+  "s:r10-06:b": [
+   "A che ora parte di preciso l'aereo?",
+   "A che ora parte l'aereo di preciso?",
+   "Di preciso a che ora parte l'aereo?",
+   "A che ora esattamente parte l'aereo?"
+  ],
+  "s:r10-06:d": [
+   "Dove lavora di preciso tuo padre?",
+   "Dove lavora tuo padre di preciso?",
+   "Tuo padre dove lavora esattamente?"
+  ],
+  "s:r10-08:a": [
+   "Quell'uomo chi è?"
+  ],
+  "s:r10-08:b": [
+   "Quel libro di chi è?"
+  ],
+  "s:r10-08:e": [
+   "Quest'ombrello di chi è?",
+   "Questo ombrello di chi è?"
+  ],
+  "s:r10-08:f": [
+   "Cos'avete fatto?"
+  ],
+  "s:r10-08:h": [
+   "Di che state parlando?"
+  ],
+  "s:r10-13:d": [
+   "Non so quante uova siano rimaste.",
+   "Non so quante uova rimangano.",
+   "Non so quante uova restino.",
+   "Non so quante uova ci sono ancora."
+  ],
+  "s:r10-14:d": [
+   "Quanto è larga la cucina?"
+  ],
+  "s:r10-14:e": [
+   "Fra quanto tempo possiamo vederci?",
+   "Tra quanto tempo possiamo vederci?",
+   "Fra quanto tempo ci possiamo vedere?",
+   "Tra quanto tempo ci possiamo vedere?"
+  ],
+  "s:r11-03:c": [
+   "Quanto sei distratto!",
+   "Quanto sei distratta!"
+  ],
+  "s:r12-02:d": [
+   "Non mi occorre niente."
+  ],
+  "s:r12-02:e": [
+   "Alla porta c'è qualcuno?"
+  ],
+  "s:r12-02:f": [
+   "C'è qualcuno che ha visto i miei occhiali?",
+   "I miei occhiali, qualcuno li ha visti?"
+  ],
+  "s:r12-09:a": [
+   "Chiunque ha bisogno di affetto."
+  ],
+  "s:r12-09:d": [
+   "Voi tutti dovete fare uno sforzo.",
+   "Tutti quanti dovete fare uno sforzo.",
+   "Ciascuno di voi deve fare uno sforzo."
+  ],
+  "s:r12-09:e": [
+   "Ognuno di voi si merita un premio.",
+   "Ciascuno di voi si merita un premio."
+  ],
+  "s:r12-09:f": [
+   "I gigli sono costosi. Costano 10 euro l'uno.",
+   "I gigli sono costosi. Costano 10 euro ciascuno."
+  ],
+  "s:r12-05:b": [
+   "Mi va bene qualsiasi colore.",
+   "Va bene un colore qualsiasi.",
+   "Un colore qualsiasi va bene.",
+   "Qualsiasi colore mi va bene."
+  ],
+  "s:r12-05:c": [
+   "Quello che vuoi tu.",
+   "Il vino che vuoi."
+  ],
+  "s:r12-01e:b": [
+   "Andiamo in un altro luogo.",
+   "Andiamo in qualche altro posto."
+  ],
+  "s:r12-01e:c": [
+   "Non vado in nessun posto.",
+   "Non sto andando da nessuna parte."
+  ],
+  "s:r12-01e:d": [
+   "Non lo si vende da nessun'altra parte?",
+   "Non lo vendono da nessun'altra parte?",
+   "Non si vende altrove?"
+  ],
+  "s:r12-01e:f": [
+   "Hanno cercato in tutti gli altri luoghi."
+  ],
+  "s:r12-02b:a": [
+   "Lo hai visto da qualche parte?",
+   "L'hai visto in qualche posto?"
+  ],
+  "s:r12-02b:b": [
+   "Ti ho conosciuto da qualche parte.",
+   "Ti ho conosciuta da qualche parte.",
+   "Ci siamo conosciuti da qualche parte.",
+   "Ci siamo conosciute da qualche parte."
+  ],
+  "s:r12-02b:c": [
+   "Andiamo in qualche altro posto?",
+   "Andiamo in un altro luogo?"
+  ],
+  "s:r12-02b:d": [
+   "Non voglio andare in nessun posto."
+  ],
+  "s:r12-03c:a": [
+   "Con il nuovo software puoi trovare un taxi in qualunque momento.",
+   "Col nuovo software puoi trovare un taxi in qualsiasi momento.",
+   "Con il nuovo software puoi trovare un taxi a qualsiasi ora.",
+   "Col nuovo software puoi trovare un taxi in ogni momento."
+  ],
+  "s:r12-04:a": [
+   "Mangio quando voglio, a qualunque ora della giornata.",
+   "Mangio quando mi va, a qualsiasi ora del giorno.",
+   "Mangio quando mi va, a qualunque ora del giorno."
+  ],
+  "s:r12-04:b": [
+   "Quando ti va, vieni a trovarmi.",
+   "Vieni a trovarmi quando ti va.",
+   "Quando hai voglia, vieni a trovarmi.",
+   "Quando vuoi, vienimi a trovare.",
+   "Vieni a trovarmi quando hai voglia.",
+   "Quando avrai voglia, vieni a trovarmi.",
+   "Quando ne avrai voglia, vieni a trovarmi."
+  ],
+  "s:r12-04:c": [
+   "Devo essere reperibile in qualunque momento.",
+   "Ho bisogno di essere reperibile in qualunque momento."
+  ],
+  "s:r13-02:a": [
+   "L'appartamento che ho affittato si trova al primo piano."
+  ],
+  "s:r13-02:b": [
+   "L'uomo che hai conosciuto è il marito della padrona, che se ne va oggi.",
+   "L'uomo che hai conosciuto è il marito della padrona, che va via oggi."
+  ],
+  "s:r13-02:c": [
+   "Hanno alzato l'affitto, cosa che non è giusta."
+  ],
+  "s:r13-04:a": [
+   "È assurdo quello che stai facendo.",
+   "È assurdo quello che fai."
+  ],
+  "s:r13-04:b": [
+   "Puoi fare quello che preferisci.",
+   "Puoi fare tutto quello che vuoi."
+  ],
+  "s:r13-04:e": [
+   "Che colore brutto!",
+   "Che orribile colore!"
+  ],
+  "s:r13-04b:a": [
+   "Il 1905 è l'anno nel quale mio nonno è nato."
+  ],
+  "s:r13-04b:b": [
+   "Non sono chiari i motivi per cui è emigrato.",
+   "I motivi per cui emigrò non sono chiari.",
+   "I motivi per cui è emigrata non sono chiari."
+  ],
+  "s:r13-04b:c": [
+   "La casa di Londra in cui abitavo è stata bombardata durante la guerra.",
+   "La casa di Londra dove abitavo è stata bombardata durante la guerra.",
+   "La casa di Londra in cui vivevo è stata bombardata durante la guerra.",
+   "La casa di Londra dove vivevo è stata bombardata durante la guerra."
+  ],
+  "s:r13-01c:a": [
+   "Quello che preferisci tu.",
+   "Quello che vuoi."
+  ],
+  "s:r13-01c:b": [
+   "Quelle che vuoi tu.",
+   "Quelle che preferisci."
+  ],
+  "s:r13-01c:c": [
+   "Quella che sta studiando medicina."
+  ],
+  "s:r13-01c:d": [
+   "Certo, prenditi quelli che vuoi.",
+   "Certo, prendi quelli che preferisci.",
+   "Certo, porta via quelli che vuoi.",
+   "Certo, portati via quelli che vuoi."
+  ],
+  "s:r14-01:e": [
+   "No, mi spiace, niente vino oggi.",
+   "No, mi spiace, oggi niente vino.",
+   "No, scusami, oggi niente vino.",
+   "No, scusami, niente vino oggi.",
+   "No, perdonami, oggi niente vino"
+  ],
+  "s:r14-01c:b": [
+   "Il Monte Bianco non l'ha mai visto."
+  ],
+  "s:r14-01c:e": [
+   "Non vuole mai dare una mano.",
+   "Lei non vuole mai dare una mano."
+  ],
+  "s:r14-02:a": [
+   "Non mi piace proprio per niente.",
+   "Non mi piace assolutamente."
+  ],
+  "s:r14-03:c": [
+   "Non è rimasto altro."
+  ],
+  "s:r14-03:e": [
+   "Non ho trovato un bel niente."
+  ],
+  "s:r15-01:b": [
+   "Il ristorante si trova all'angolo, a destra.",
+   "Il ristorante si trova all'angolo, sulla destra."
+  ],
+  "s:r15-01:c": [
+   "La libreria si trova a 200 metri da casa mia.",
+   "La libreria si trova a duecento metri da casa mia."
+  ],
+  "s:r15-01:d": [
+   "Vivo in una città a sudovest di Londra.",
+   "Abito in una città a sudovest di Londra."
+  ],
+  "s:r15-01:e": [
+   "C'è un film interessante alla tele.",
+   "Danno un film interessante alla tele.",
+   "Danno un film interessante alla tv."
+  ],
+  "s:r15-01:f": [
+   "Al telefono c'è tua madre.",
+   "Al telefono c'è tua mamma.",
+   "C'è tua mamma al telefono."
+  ],
+  "s:r15-01:h": [
+   "Ida, a che ora vieni?",
+   "Ida, a che ora arrivi?"
+  ],
+  "s:r15-02:b": [
+   "Devo fare una telefonata in Italia."
+  ],
+  "s:r15-02:f": [
+   "Si trova nel cassetto.",
+   "È dentro il cassetto."
+  ],
+  "s:r15-03:b": [
+   "No, lo si può imparare in pochi mesi.",
+   "No, si può imparare in qualche mese.",
+   "No, lo si impara in pochi mesi."
+  ],
+  "s:r15-09:b": [
+   "la moglie del premier",
+   "la moglie del presidente del Consiglio"
+  ],
+  "s:r15-09:d": [
+   "una bimba di dieci anni"
+  ],
+  "s:r15-13:c": [
+   "Sono qui per imparare l'italiano. È per il lavoro."
+  ],
+  "s:r15-13:e": [
+   "Mi spiace, ho molti appuntamenti per domani.",
+   "Mi dispiace, per domani ho molti appuntamenti.",
+   "Mi dispiace, ho tanti impegni per domani."
+  ],
+  "s:r15-02c:c": [
+   "Sono felice di conoscerti.",
+   "Felice di conoscerti.",
+   "Molto piacere di conoscerti.",
+   "Molto lieto di conoscerti."
+  ],
+  "s:r15-02c:e": [
+   "Con me è gentile."
+  ],
+  "s:r15-01d:a": [
+   "Non è chiara la causa dell'incidente."
+  ],
+  "s:r15-01d:c": [
+   "Il suo amore per gli animali è noto a tutti.",
+   "È ben noto il suo amore per gli animali."
+  ],
+  "s:r16-01b:b": [
+   "possiamo rimanere qui o andare al cinema",
+   "possiamo stare qui o andare al cinema",
+   "possiamo o stare qui o andare al cinema"
+  ],
+  "s:r16-01b:d": [
+   "piuttosto che mandare un'email",
+   "invece di inviare un'email",
+   "invece di inviargli un'email",
+   "piuttosto che mandargli un'email"
+  ],
+  "s:r17-01b:a": [
+   "il primo di ottobre"
+  ],
+  "s:r18-01b:c": [
+   "Bevete caffè al mattino?"
+  ],
+  "s:r18-01b:d": [
+   "Tu che lavoro fai?"
+  ],
+  "s:r18-01b:f": [
+   "Cosa dice? Non la sento.",
+   "Che cosa dice? Non la sento.",
+   "Cosa sta dicendo? Non lo sento.",
+   "Che cosa sta dicendo? Non lo sento."
+  ],
+  "s:r18-03c:a": [
+   "È da due anni che imparo l'italiano.",
+   "È da due anni che studio l'italiano."
+  ],
+  "s:r18-03c:b": [
+   "È un paio di mesi che abito qui.",
+   "È da un paio di mesi che abito qui.",
+   "È un paio di mesi che vivo qui.",
+   "È da un paio di mesi che vivo qui."
+  ],
+  "s:r18-03c:c": [
+   "È da gennaio che usciamo insieme."
+  ],
+  "s:r18-03c:d": [
+   "È da tre mesi che ci conosciamo."
+  ],
+  "s:r18-03c:e": [
+   "È dall'anno scorso che non ci sentiamo.",
+   "Non ci parliamo dall'anno scorso."
+  ],
+  "s:r18-03c:f": [
+   "È da settembre che sono in Italia."
+  ],
+  "s:r18-03c:g": [
+   "Lo sto aspettando dalle nove.",
+   "È dalle nove che lo aspetto.",
+   "L'aspetto dalle nove."
+  ],
+  "s:r18-03c:h": [
+   "È da quando ci siamo laureati che non ci vediamo!",
+   "Non ci vediamo da quando ci siamo diplomati!",
+   "Non ci vediamo da quando ci siamo diplomate!"
+  ],
+  "s:r18-02b:a": [
+   "Dice che domani arriva Mario, ma che non sta bene.",
+   "Dice che Mario arriverà domani ma che non sta bene."
+  ],
+  "s:r18-02b:b": [
+   "So che Susanna ha perso di nuovo le chiavi: è sempre così sbadata!"
+  ],
+  "s:r18-02b:c": [
+   "Mia sorella dice che nostro zio prima mangiava sempre troppo ma che ora non mangia quasi niente.",
+   "Mia sorella dice che prima nostro zio mangiava sempre troppo ma che adesso non mangia quasi niente.",
+   "Mia sorella dice che una volta nostro zio mangiava sempre troppo ma che adesso non mangia quasi niente."
+  ],
+  "s:r18-02b:d": [
+   "So che devono arrivare verso le undici, ma di solito arrivano tardi.",
+   "So che devono arrivare verso le undici, ma di solito arrivano in ritardo."
+  ],
+  "s:r19-04:b": [
+   "Prendiamo il treno delle cinque."
+  ],
+  "s:r19-04:c": [
+   "Mando dei fiori a mamma.",
+   "Manderò dei fiori a mamma."
+  ],
+  "s:r19-05b:a": [
+   "Vieni a trovarmi appena hai finito.",
+   "Vieni a trovarmi quando finisci.",
+   "Vienimi a trovare quando finisci."
+  ],
+  "s:r19-05b:b": [
+   "Una volta che ha pagato, mandagli il libro.",
+   "Inviagli il libro una volta che ha pagato."
+  ],
+  "s:r20-01b:a": [
+   "c'erano poche auto"
+  ],
+  "s:r20-01b:d": [
+   "ci andavano tutti",
+   "tutti ci andavano"
+  ],
+  "s:r20-02b:b": [
+   "Non lo so, stavo facendo la cena in cucina.",
+   "Non lo so, ero in cucina a preparare la cena.",
+   "Non so, stavo facendo la cena in cucina."
+  ],
+  "s:r20-05:a": [
+   "Era da dicembre che non la vedevo.",
+   "Era da dicembre che non la vedeva."
+  ],
+  "s:r20-05:b": [
+   "La conoscevo fin da quando avevo tre anni."
+  ],
+  "s:r20-05:c": [
+   "Era un'ora che aspettavo.",
+   "Era un'ora che aspettava.",
+   "Stavo aspettando da un'ora.",
+   "Stava aspettando da un'ora."
+  ],
+  "s:r20-01c:a": [
+   "Martedì, mentre Anna stava ascoltando la radio, Pietro ha preparato la cena."
+  ],
+  "s:r20-01c:b": [
+   "Mercoledì Anna ha pulito casa mentre Pietro preparava una lezione.",
+   "Mercoledì Anna ha pulito la casa mentre Pietro stava preparando una lezione."
+  ],
+  "s:r20-01c:c": [
+   "Ieri siamo stati a una festa. È stata una serata meravigliosa.",
+   "Ieri siamo state a una festa. È stata una serata meravigliosa."
+  ],
+  "s:r20-01c:d": [
+   "Ieri siamo andati a passeggiare perché era una bella serata.",
+   "Ieri siamo usciti a passeggiare perché era una bella serata.",
+   "Ieri siamo andati a passeggio perché era una bella serata.",
+   "Ieri siamo usciti a fare due passi perché era una bella serata.",
+   "Ieri siamo andati a fare una passeggiata perché era una bellissima serata.",
+   "Ieri siamo usciti a camminare perché era una bellissima serata."
+  ],
+  "s:r20-01c:e": [
+   "L'anno scorso sono stato in Corsica. Mi è piaciuta molto.",
+   "L'anno scorso sono stata in Corsica. Mi è piaciuta molto.",
+   "L'anno scorso sono stato in Corsica. Mi è piaciuto molto.",
+   "L'anno scorso sono stata in Corsica. Mi è piaciuto molto."
+  ],
+  "s:r20-01c:f": [
+   "Quando abitavo a Londra mi piaceva visitare musei.",
+   "Quando vivevo a Londra mi piaceva visitare musei."
+  ],
+  "s:r20-03b:c": [
+   "Ero già partito quando sono arrivate.",
+   "Me ne ero già andato quando sono arrivati",
+   "Me ne ero già andata quando sono arrivati"
+  ],
+  "s:r21-08:e": [
+   "Dicesti che potevi venire alle due."
+  ],
+  "s:r22-01b:c": [
+   "Mi dia un poco di pane",
+   "Mi dia del pane"
+  ],
+  "s:r23-01:d": [
+   "prima di andar via"
+  ],
+  "s:r23-02:a": [
+   "Mi piace viaggiare col treno."
+  ],
+  "s:r23-03:a": [
+   "Paolo crede di stare male.",
+   "Paolo pensa di stare male."
+  ],
+  "s:r23-03:b": [
+   "Manuela non crede di riuscire a venire."
+  ],
+  "s:r23-03:c": [
+   "È un peccato dover partire.",
+   "È un peccato dover andare via.",
+   "È un peccato dovermene andare."
+  ],
+  "s:r23-08:c": [
+   "a sistemare la macchina",
+   "a sistemare l'auto"
+  ],
+  "s:r23-04:a": [
+   "aver ritrovato le chiavi"
+  ],
+  "s:r23-05:a": [
+   "Sono uscito di casa senza fare colazione.",
+   "Sono uscita di casa senza fare colazione.",
+   "Sono andato via senza fare colazione.",
+   "Sono andata via senza fare colazione."
+  ],
+  "s:r23-05:b": [
+   "Sono andati via senza pagare.",
+   "Se ne sono andate senza pagare.",
+   "Sono andate via senza pagare."
+  ],
+  "s:r23-05:c": [
+   "Grazie per averci dato una mano.",
+   "Grazie di averci dato una mano."
+  ],
+  "s:r23-06:b": [
+   "Penso di essere partito lunedì scorso.",
+   "Penso di essere partita lunedì scorso.",
+   "Credo di essere andato via lunedì scorso.",
+   "Credo di essere andata via lunedì scorso.",
+   "Credo di essermene andato lunedì scorso.",
+   "Credo di essermene andata lunedì scorso."
+  ],
+  "s:r23-07:d": [
+   "Le è dispiaciuto di non aver dato una mano.",
+   "Le è dispiaciuto non aver dato una mano."
+  ],
+  "s:r23-01d:a": [
+   "Una volta fatta la spesa"
+  ],
+  "s:r23-01d:b": [
+   "Una volta finite le lezioni"
+  ],
+  "s:r23-01d:c": [
+   "Una volta arrivati in albergo",
+   "Una volta arrivate in albergo"
+  ],
+  "s:r23-01d:d": [
+   "Una volta passati il ponte e la farmacia",
+   "Superati il ponte e la farmacia"
+  ],
+  "s:r23-03b:b": [
+   "Una volta partita la barca",
+   "Una volta partita la nave"
+  ],
+  "s:r23-03b:c": [
+   "Una volta ricevuta la brutta notizia",
+   "Una volta ricevuta la cattiva notizia"
+  ],
+  "s:r24-04:a": [
+   "È fondamentale che tu lo paghi al più presto."
+  ],
+  "s:r24-04:b": [
+   "È importante che lo inviino domani."
+  ],
+  "s:r24-04:c": [
+   "Però bisogna che io lo sappia oggi."
+  ],
+  "s:r24-02c:d": [
+   "non erano disposti a dare una mano"
+  ],
+  "s:r25-01:g": [
+   "Mi sono sentito poco bene.",
+   "Mi sono sentita poco bene."
+  ],
+  "s:r25-03:a": [
+   "mi piace un sacco"
+  ],
+  "s:r25-03:b": [
+   "mi piacciono un sacco"
+  ],
+  "s:r25-03:c": [
+   "ci piace un sacco"
+  ],
+  "s:r26-02:a": [
+   "Volle essere pagata subito."
+  ],
+  "s:r27-07b:a": [
+   "non siamo riusciti a partire",
+   "non siamo potute partire",
+   "non siamo riuscite a partire"
+  ],
+  "s:r27-09:c": [
+   "Mi sono fatto prestare un po' di soldi.",
+   "Mi sono fatta prestare un po' di soldi."
+  ],
+  "s:r27-09:e": [
+   "L'ho fatto conoscere ai miei."
+  ],
+  "s:r27-01b:e": [
+   "lo vedo salire in auto e andarsene"
+  ],
+  "s:r27-02b:a": [
+   "veder giocare la mia squadra",
+   "guardare la mia squadra giocare"
+  ],
+  "s:r27-02b:b": [
+   "veder fumare Giulia"
+  ],
+  "s:r27-02b:c": [
+   "sentir cantare l'usignolo"
+  ],
+  "s:r27-02b:d": [
+   "veder arrivare il Primo Ministro",
+   "vedere arrivare il premier"
+  ],
+  "s:r27-04c:b": [
+   "Ha visto gli uomini andare via?",
+   "Ha visto gli uomini andarsene?"
+  ],
+  "s:r27-04c:d": [
+   "Ha sentito i vicini chiedere aiuto?",
+   "Ha sentito i vicini che urlavano aiuto?",
+   "Ha sentito i vicini urlare aiuto?"
+  ],
+  "s:r27-05b:b": [
+   "Ieri hai ascoltato la nonna che cantava in cucina?"
+  ],
+  "s:r27-06c:a": [
+   "Eccoli lì, stanno arrivando adesso",
+   "Eccoli, arrivano adesso",
+   "Eccoli lì, stanno arrivando",
+   "Eccoli che stanno arrivando"
+  ],
+  "s:r27-06c:b": [
+   "Eccola lì, sta parlando con Nina",
+   "Eccola che sta parlando con Nina",
+   "Eccola là, sta parlando con Nina"
+  ],
+  "s:r27-06c:d": [
+   "le ho viste arrivare un attimo fa",
+   "le ho viste arrivare qualche minuto fa"
+  ],
+  "s:r27-03b:a": [
+   "Vedo Livia all'angolo che ti aspetta."
+  ],
+  "s:r27-03b:c": [
+   "Ho appena visto Mario che stava aspettando fuori.",
+   "Ho appena visto Mario che aspettava qui fuori."
+  ],
+  "s:r27-03b:d": [
+   "Abbiamo visto Daniele in piazza che aspettava l'autobus.",
+   "Abbiamo visto Daniele che aspettava il bus in piazza.",
+   "Abbiamo visto Daniele che stava aspettando l'autobus in piazza."
+  ],
+  "s:r27-03b:e": [
+   "Avevo visto Marta e Lucia alla stazione che aspettavano il treno.",
+   "Avevo visto Marta e Lucia che stavano aspettando il treno alla stazione."
+  ],
+  "s:r28-01:b": [
+   "Lo devo vedere perché è indispensabile prendere una decisione."
+  ],
+  "s:r28-01:d": [
+   "Sembra un peccato stare a casa ma Marco detesta viaggiare.",
+   "Sembra un peccato rimanere a casa ma Marco detesta viaggiare.",
+   "Sembra un peccato restare a casa ma Marco detesta viaggiare."
+  ],
+  "s:r28-01:e": [
+   "ti dispiace chiamarmi più tardi?",
+   "ti dispiace richiamarmi più tardi?",
+   "ti dispiacerebbe richiamare più tardi?",
+   "ti spiace chiamare più tardi?"
+  ],
+  "s:r28-01:g": [
+   "Sembra necessario chiedere un consiglio perché nessuno sa come farlo.",
+   "Sembra necessario chiedere consiglio perché nessuno sa come si fa."
+  ],
+  "s:r28-02:b": [
+   "Ho cominciato a comprenderli."
+  ],
+  "s:r28-02:d": [
+   "Non riesco a prendere sonno."
+  ],
+  "s:r28-03:c": [
+   "Non hai vergogna di imbrogliare la gente?"
+  ],
+  "s:r28-01d:d": [
+   "Sto guardando le fotografie.",
+   "Guardo le fotografie."
+  ],
+  "s:r28-02b:c": [
+   "Per Maria pago io."
+  ],
+  "s:r28-02b:d": [
+   "A Luca ho pagato 200 euro."
+  ],
+  "s:r28-02b:e": [
+   "A Sandra ho pagato il viaggio."
+  ],
+  "s:r28-03c:a": [
+   "A Simona ho detto di venire più tardi."
+  ],
+  "s:r28-01f:a": [
+   "Sono preoccupato per la salute di papà.",
+   "Sono preoccupata per la salute di papà.",
+   "Sono preoccupato per la salute di mio papà.",
+   "Sono preoccupata per la salute di mio papà."
+  ],
+  "s:r28-01f:b": [
+   "Mi sono informato sul suo conto.",
+   "Mi sono informata sul suo conto."
+  ],
+  "s:r28-01f:c": [
+   "Le ho ringraziate dei fiori.",
+   "Vi ho ringraziati per i fiori.",
+   "Vi ho ringraziato per i fiori."
+  ],
+  "s:r28-01f:d": [
+   "Non preoccuparti dei particolari.",
+   "Non ti preoccupare dei particolari."
+  ],
+  "s:r28-01f:f": [
+   "Ti devi scusare con Lino per il tuo comportamento.",
+   "Devi chiedere scusa a Lino per come ti sei comportato.",
+   "Devi chiedere scusa a Lino per come ti sei comportata.",
+   "Devi chiedere perdono a Lino per il tuo comportamento."
+  ],
+  "s:r28-01f:h": [
+   "Passa tutto il giorno a navigare in rete.",
+   "Passa l'intera giornata a navigare su internet."
+  ],
+  "s:r28-02d:f": [
+   "Mi ha raccontato del suo lavoro."
+  ],
+  "cx-a-30-02": [
+   "È la miglior pizza che abbia mai mangiato",
+   "È la pizza più buona che abbia mangiato nella mia vita",
+   "È la pizza più buona che abbia mai mangiato nella mia vita",
+   "È la pizza più buona che io abbia mai mangiato nella mia vita",
+   "È la pizza migliore che abbia mai mangiato nella mia vita",
+   "È la miglior pizza che io abbia mai mangiato",
+   "È la miglior pizza che abbia mangiato in vita mia",
+   "È la miglior pizza che abbia mai mangiato in vita mia"
+  ],
+  "m3-48-05": [
+   "Di questa storia non voglio più parlare con nessuno",
+   "Di questa questione non voglio più parlare con nessuno",
+   "Di questa faccenda non voglio più parlare con nessuno",
+   "Di questa cosa non voglio più parlare con nessuno",
+   "Di questo argomento non voglio più parlare con nessuno"
+  ],
+  "s:r27-03:f": [
+   "Dovresti far scegliere agli altri i colori"
+  ],
+  "s:r28-03b:a": [
+   "Bere alcol fa male al fegato"
+  ],
+  "cx-c-28-01": [
+   "Mica hai una penna?"
+  ],
+  "cx-c-28-02": [
+   "Non sono mica uno stupido, eh!",
+   "Non sono mica uno stupido!",
+   "Mica sono scemo!",
+   "Mica sono stupido, eh!"
+  ],
+  "gr3-28-07": [
+   "Appena finito il corso, cercherò lavoro."
+  ],
+  "g2-ct-37": [
+   "Non sono andato a lavorare perché ero ammalato",
+   "Non sono andato al lavoro perché ero ammalato",
+   "Non sono andata a lavorare perché ero ammalata",
+   "Non sono andata al lavoro perché ero ammalata"
+  ],
+  "g2-cb-02": [
+   "Siccome pioveva, non sono uscita."
+  ],
+  "g2-cb-05": [
+   "Marco ama il mare, Anna preferisce invece la montagna."
+  ],
+  "g2-cb-06": [
+   "Lui guardava la tv mentre io cucinavo.",
+   "Cucinavo mentre lui guardava la tv."
+  ],
+  "m3-28-12": [
+   "Per quello che so, il negozio apre alle nove",
+   "Per quel che so, il negozio apre alle nove",
+   "Per quanto ne sappia, il negozio apre alle nove"
+  ],
+  "mj-28-04": [
+   "Non appena arriverò, ti chiamerò"
+  ],
+  "mj-28-06": [
+   "Per prima cosa"
+  ],
+  "mj-28-08": [
+   "Dato che non avevo soldi, non ho comprato nulla",
+   "Visto che non avevo soldi, non ho comprato nulla",
+   "Poiché non avevo soldi, non ho comprato nulla"
+  ],
+  "cx-c-29-01": [
+   "Quando siamo arrivati in stazione, il treno era già partito.",
+   "Quando siamo arrivate in stazione, il treno era già partito."
+  ],
+  "m3-29-05": [
+   "È il film più bello che abbia visto quest'anno",
+   "È il miglior film che abbia visto quest'anno",
+   "È il film migliore che abbia visto quest'anno"
+  ],
+  "m3-29-12": [
+   "Può essere che abbiano chiuso la strada per la neve",
+   "Può essere che abbiano chiuso la strada a causa della neve"
+  ],
+  "s:r24-02b:b": [
+   "Può darsi che sia già andato via.",
+   "Può darsi che sia già andata via."
+  ],
+  "s:r24-02b:d": [
+   "Credi che lui abbia avuto un incidente?"
+  ],
+  "d20-037": [
+   "Credeva che noi dormissimo.",
+   "Credeva che noi stessimo dormendo."
+  ],
+  "cx-a-30-01": [
+   "Sì, lo so già: te l'ho detto io"
+  ],
+  "cx-c-30-03": [
+   "Mi dispiace, sarà per la prossima volta!",
+   "Mi dispiace, facciamo un'altra volta!"
+  ],
+  "d21-026": [
+   "Avrebbe dovuto andare via"
+  ],
+  "d21-029": [
+   "Avrebbe potuto andare via"
+  ],
+  "c1-co-31-02": [
+   "rompesse"
+  ],
+  "gr3-31-02": [
+   "Sembra caro; ma costa pochissimo."
+  ],
+  "g2-ct-43": [
+   "Disse che sarebbe arrivato alle cinque",
+   "Disse che sarebbe arrivata alle cinque",
+   "Ha detto che arrivava alle cinque"
+  ],
+  "mj-31-09": [
+   "Te l'avrei dovuto dire"
+  ],
+  "mj-31-10": [
+   "Dovevo alzarmi prima"
+  ],
+  "s:r21-02c:a": [
+   "Ero convinto che lei avrebbe chiamato.",
+   "Ero convinto che lei avrebbe telefonato.",
+   "Ero convinta che lei avrebbe chiamato.",
+   "Ero convinto che chiamava.",
+   "Ero convinta che chiamava."
+  ],
+  "s:r21-02c:b": [
+   "Sapevano che lei sarebbe partita.",
+   "Sapevano che lei se ne sarebbe andata.",
+   "Sapevano che lei sarebbe andata via."
+  ],
+  "c1-co-32-05": [
+   "stato",
+   "stata"
+  ],
+  "cx-a-32-01": [
+   "Ha detto che veniva alle otto"
+  ],
+  "g2-cb-16": [
+   "Affinché tu non faccia errori, ti spiego tutto."
+  ],
+  "m3-32-02": [
+   "Ero sicuro che lei sarebbe arrivata in ritardo",
+   "Ero sicura che sarebbe arrivata in ritardo",
+   "Ero sicura che lei sarebbe arrivata in ritardo"
+  ],
+  "m3-32-05": [
+   "Non sapevo che avessero cambiato casa"
+  ],
+  "g2-ct-45": [
+   "Se me lo avessi detto, sarei partito prima",
+   "Se me lo avessi detto, sarei partita prima",
+   "Se tu me l'avessi detto, sarei uscito prima"
+  ],
+  "lg-33-06": [
+   "Se avessi il tempo, ti aiuterei"
+  ],
+  "m3-33-04": [
+   "Se avessi studiato medicina, adesso faresti il medico",
+   "Se tu avessi studiato medicina, adesso saresti medico"
+  ],
+  "m3-33-08": [
+   "Se mi avessi avvisata, sarei venuta"
+  ],
+  "lx-33-06": [
+   "Ho impiegato due ore",
+   "Ci sono volute due ore"
+  ],
+  "c1-co-34-05": [
+   "posticipiamo"
+  ],
+  "cx-a-34-01": [
+   "La ragazza che ho conosciuto a Roma è medica"
+  ],
+  "gr3-34-01": [
+   "È stata l'ultima ad uscire",
+   "Fu l'ultima ad andarsene"
+  ],
+  "g2-sc-19-c": [
+   "alla quale"
+  ],
+  "g2-cb-19": [
+   "Ho comprato un libro che Anna mi ha consigliato e che parla di Napoli."
+  ],
+  "s:r13-04:c": [
+   "Farò ciò che potrò.",
+   "Faccio quello che posso."
+  ],
+  "mj-35-10": [
+   "La spazzatura viene raccolta ogni giorno",
+   "La spazzatura viene raccolta tutti i giorni"
+  ],
+  "pi35-015": [
+   "Si dice che pioverà."
+  ],
+  "m3-37-04": [
+   "Quella notte non dormì nessuno"
+  ],
+  "m3-37-05": [
+   "Appena lo seppe, chiamò la madre"
+  ],
+  "cx-a-38-04": [
+   "Mi promise di chiamarmi il giorno dopo",
+   "Mi ha promesso che mi avrebbe chiamato l'indomani"
+  ],
+  "gr3-38-01": [
+   "Mi chiedo dove l'ha messo"
+  ],
+  "g2-ct-52": [
+   "Mi ha detto che era stanca e che sarebbe venuta il giorno dopo",
+   "Mi ha detto che era stanca e che sarebbe venuta il giorno seguente",
+   "Mi disse che era stanca e che sarebbe venuta il giorno dopo"
+  ],
+  "m3-38-02": [
+   "Chiesi a Pablo dove abitava",
+   "Chiesi a Pablo dove viveva"
+  ],
+  "lx-38-06": [
+   "A quanto sembra oggi è chiuso",
+   "Pare che oggi sia chiuso"
+  ],
+  "gr0-39-03": [
+   "Taglia la cipolla, mettila nella pentola e non lasciare che bruci",
+   "Taglia la cipolla, mettila in pentola e non lasciare che bruci"
+  ],
+  "gr3-39-04": [
+   "Pur essendo stanco, ha finito il lavoro"
+  ],
+  "t4it27-39-x07": [
+   "dev'essere compilato"
+  ],
+  "c1-co-41-02": [
+   "estinto"
+  ],
+  "s:r27-03:a": [
+   "Faccio innaffiare il giardino.",
+   "Faccio annaffiare il giardino."
+  ],
+  "s:r27-06c:c": [
+   "Non lo vedi andarsene con Gina?"
+  ],
+  "s:r27-03b:b": [
+   "Vedrete Aldo che vi sta aspettando dal benzinaio."
+  ],
+  "s:r27-03b:f": [
+   "Vedevamo Piero e Gina che ci stavano aspettando al bar."
+  ],
+  "gr2-42-re-01": [
+   "È un argomento su cui non so niente."
+  ],
+  "lx-42-06": [
+   "Devo andare"
+  ],
+  "s:r28-01:c": [
+   "Faresti meglio ad andare via adesso perché non gli piace aspettare."
+  ],
+  "c1-rs-43-02": [
+   "molto tempo"
+  ],
+  "pi43-044": [
+   "Anziché parlare, ascolta."
+  ],
+  "cx-c-44-01": [
+   "Certo, apri pure!"
+  ],
+  "cx-c-44-03": [
+   "Ho ricevuto una scatola che conteneva libri."
+  ],
+  "g2-ct-59": [
+   "Avendo finito il lavoro, se n'è andata",
+   "Terminato il lavoro, se n'è andato"
+  ],
+  "m3-44-02": [
+   "Pur conoscendo i rischi, gli scienziati hanno portato avanti il progetto.",
+   "Pur conoscendo i rischi, gli scienziati hanno continuato con il progetto."
+  ],
+  "mj-45-13": [
+   "Si è offesa per quello che ho detto e ora ce l'ha ancora con me."
+  ],
+  "mj-45-14": [
+   "Non fa nient'altro che lamentarsi."
+  ],
+  "t4it40-45-f02": [
+   "Arriva in ritardo: avrà perso il treno.",
+   "Arriva in ritardo: deve aver perso il treno.",
+   "Arriva in ritardo, avrà perso il treno."
+  ],
+  "m3-46-02": [
+   "Hai fatto un bel lavoretto! Adesso bisogna rifare tutto.",
+   "Hai fatto un bel lavoretto! Ora bisogna rifare tutto."
+  ],
+  "mj-46-12": [
+   "È brontolone, ma è una brava persona."
+  ],
+  "c1-tf-47-07": [
+   "ventesimo secolo",
+   "XX secolo"
+  ],
+  "s:r16-02:a": [
+   "Tanto | quanto"
+  ],
+  "s:r08-06:c": [
+   "sue | sue | le mie"
+  ],
+  "gr1-47-02": [
+   "Secondo la stampa, l'impresa avrebbe chiuso due fabbriche",
+   "Secondo i giornali, l'impresa avrebbe chiuso due fabbriche"
+  ],
+  "gr1-47-03": [
+   "Sono stati venduti oltre mille libri",
+   "Si sono venduti oltre mille libri"
+  ],
+  "mj-47-12": [
+   "La disoccupazione è passata dal 9 al 7%.",
+   "La disoccupazione è scesa dal 9 al 7%."
+  ],
+  "s:r17-04:c": [
+   "Quarantacinque diviso per nove e moltiplicato per sei è uguale a trenta.",
+   "Quarantacinque diviso nove moltiplicato per sei è uguale a trenta."
+  ],
+  "cx-b-48-02": [
+   "Alla fine si sono arrangiati da soli"
+  ],
+  "g2-cb-40": [
+   "Marco non solo parla italiano, ma parla anche tedesco."
+  ],
+  "gr3-49-06": [
+   "La strada è chiusa a seguito dell'incidente"
+  ],
+  "gr3-49-07": [
+   "Il governo promette tutto in vista delle elezioni"
+  ],
+  "g2-cb-41": [
+   "Qualora avessi tempo, vieni domani.",
+   "Vieni domani, qualora tu avessi tempo."
+  ],
+  "mj-49-13": [
+   "Malgrado il progetto sia costoso, conviene approvarlo."
+  ],
+  "m3-49-01": [
+   "Va segnalato che i dati disponibili non sono ancora completi.",
+   "Occorre segnalare che i dati disponibili non sono ancora completi.",
+   "Occorre sottolineare che i dati disponibili non sono ancora completi."
+  ],
+  "m3-49-04": [
+   "Qualora dovessero sorgere problemi, La preghiamo di contattarci."
+  ],
+  "m3-49-06": [
+   "È bene ricordare che l'iscrizione è gratuita per tutti gli studenti."
+  ],
+  "t4it40-49-p10": [
+   "Per quanto sia"
+  ],
+  "s:r16-02:b": [
+   "così come"
+  ],
+  "s:r16-01c:f": [
+   "d'altronde"
+  ],
+  "s:r16-01d:c": [
+   "Dal momento che avevo"
+  ],
+  "s:r16-01g:a": [
+   "Beh",
+   "Be'"
+  ],
+  "m3-50-01": [
+   "Mi vergogno a dirlo, ma non mi ricordo del suo nome.",
+   "Mi vergogno di dirlo, ma non mi ricordo del suo nome.",
+   "Mi imbarazza dirlo, ma non mi ricordo del suo nome.",
+   "Mi fa vergogna dirlo, ma non mi ricordo del suo nome."
+  ],
+  "m3-50-06": [
+   "Quando sono uscito dall'ufficio, ho preso l'autobus sbagliato.",
+   "Quando sono uscita dall'ufficio, ho preso l'autobus sbagliato.",
+   "Quando sono uscito dall'ufficio, sono salito sull'autobus sbagliato.",
+   "Quando sono uscita dall'ufficio, sono salita sull'autobus sbagliato."
+  ],
+  "pi50-014": [
+   "sensibilmente",
+   "significativamente"
+  ],
+  "d19-032": [
+   "se mi andasse"
+  ],
+  "c1-rs-51-01": [
+   "stringere"
+  ],
+  "gr3-51-03": [
+   "Ha taciuto pur sapendo la verità"
+  ],
+  "gr3-51-09": [
+   "I negozi restano chiusi in occasione della festa del paese"
+  ],
+  "g2-cb-44": [
+   "Siamo andati al mare malgrado il freddo."
+  ],
+  "mj-51-14": [
+   "Se avesse studiato di più, ora sarebbe più tranquillo.",
+   "Se avesse studiato di più, adesso sarebbe più tranquillo."
+  ],
+  "rf-48-23": [
+   "Quel film l'ho visto già"
+  ],
+  "t4it40-51-p07": [
+   "Senza",
+   "A meno di"
+  ],
+  "t4it40-51-p18": [
+   "eccetto"
+  ],
+  "t4it40-51-p19": [
+   "A quanto"
+  ],
+  "s:r24-03c:b": [
+   "È il posto più bello che abbia mai visto in vita mia.",
+   "È il posto più bello che abbia visto in vita mia."
+  ],
+  "s:r27-05b:c": [
+   "Ieri sera avete sentito i tifosi che incitavano l'Inter?"
+  ],
+  "s:r28-02b:a": [
+   "Pagherò le bevande e poi pagherò l'hotel.",
+   "Pagherò le bibite e poi pagherò l'hotel.",
+   "Pago le bevande e poi pago l'hotel."
+  ],
+  "s:r28-03b:b": [
+   "Voglio tanto bene ai miei nonni."
+  ],
+  "s:r28-01f:e": [
+   "Ha finito per essere presidente."
+  ],
+  "gr3-52-05": [
+   "Dopo l'incidente, hanno bloccato la strada",
+   "In seguito all'incidente, hanno bloccato la strada"
+  ],
+  "s:r20-03b:a": [
+   "Appena uscito da casa mi sono sentito male.",
+   "Appena uscita da casa mi sono sentita male.",
+   "Uscita di casa, mi sono sentita male."
+  ],
+  "s:r20-03b:b": [
+   "Dopo aver finito gli esami ho trovato lavoro."
+  ],
+  "ex-cl-38": [
+   "per quanto"
+  ],
+  "ex-tr-11": [
+   "si deve compilare",
+   "è da compilare"
+  ],
+  "g2-ct-73": [
+   "Puedo yo solo"
+  ],
+  "g2-cb-39": [
+   "Nel caso in cui avessi bisogno di aiuto, chiamami.",
+   "Chiamami nel caso in cui tu avessi bisogno di aiuto."
+  ],
+  "l2-d-08": [
+   "Infatti"
+  ],
+  "mj-04-13": [
+   "Sono uno studente e ho vent'anni",
+   "Sono una studentessa e ho vent'anni",
+   "Sono uno studente e ho venti anni",
+   "Sono una studentessa e ho venti anni"
+  ],
+  "mj-42-12": [
+   "In allegato troverà il modulo compilato; rimango a disposizione per qualsiasi chiarimento.",
+   "In allegato troverà il modulo completo; rimango a disposizione per qualsiasi chiarimento.",
+   "In allegato trova il modulo compilato; rimango a disposizione per qualsiasi chiarimento."
+  ],
+  "rf-16-15": [
+   "a voce bassa"
+  ],
+  "rf-22-24": [
+   "Oggi è meno freddo di ieri"
+  ],
+  "s:r09-02:b": [
+   "Che situazione imbarazzante! Cosa facciamo?",
+   "Che situazione imbarazzante! Che cosa facciamo?",
+   "Che situazione imbarazzante! Che facciamo?"
+  ],
+  "s:r10-02b:c": [
+   "da quanto tempo aspetti",
+   "da quanto aspetti"
+  ],
+  "s:r10-14:a": [
+   "Quanto è lontana la tua casa?"
+  ],
+  "s:r10-14:b": [
+   "Quanto tempo ci mette per arrivare?",
+   "Quanto tempo ci mette per arrivarci?"
+  ],
+  "s:r11-01b:c": [
+   "Fantastica"
+  ],
+  "s:r11-01b:e": [
+   "Mio Dio",
+   "Dio mio",
+   "Oh mio Dio"
+  ],
+  "s:r12-11:a": [
+   "Non è nulla: chiunque l'avrebbe fatto.",
+   "Non è niente: lo avrebbe fatto chiunque."
+  ],
+  "s:r12-11:c": [
+   "Chiunque chiami, digli che non sono a casa.",
+   "Chiunque chiami, di' che non ci sono."
+  ],
+  "s:r12-11:d": [
+   "Chiunque di voi dovrà essere pronto a dare una mano."
+  ],
+  "s:r12-03c:c": [
+   "Si può mangiare in qualsiasi momento del giorno se si ha un'alimentazione sana.",
+   "Si può mangiare in qualunque momento del giorno se si ha un'alimentazione sana.",
+   "Si può mangiare in ogni momento del giorno se si ha un'alimentazione sana."
+  ],
+  "s:r14-01d:a": [
+   "Non ti sei mica dimenticato di mandare la lettera?",
+   "Non ti sei mica dimenticata di mandare la lettera?",
+   "Non hai mica dimenticato di mandare la lettera?",
+   "Non ti sarai mica dimenticata di imbucare la lettera?"
+  ],
+  "s:r14-03:f": [
+   "Non dico nulla a nessuno."
+  ],
+  "s:r15-15:b": [
+   "sul pavimento"
+  ],
+  "s:r15-02c:d": [
+   "Mi piacerebbe tanto aiutare.",
+   "Mi farebbe piacere aiutare."
+  ],
+  "s:r15-01d:d": [
+   "La sua avversione verso i gatti era straordinaria."
+  ],
+  "s:r17-02b:c": [
+   "il secolo XV"
+  ],
+  "s:r17-02b:d": [
+   "il secolo XIX"
+  ],
+  "s:r19-04b:d": [
+   "appena faccio la spesa"
+  ],
+  "s:r20-07:c": [
+   "se tutto fosse andato bene ci saremmo visti lì alle sei"
+  ],
+  "s:r20-07b:a": [
+   "venissero così presto",
+   "arrivassero così presto"
+  ],
+  "s:r20-07b:c": [
+   "avrebbe portato a cena venti invitati",
+   "portava a cena venti invitati"
+  ],
+  "s:r20-02d:a": [
+   "se ero stanco dovevo riposarmi, altrimenti non sarei potuto uscire quella sera",
+   "se ero stanca dovevo riposarmi, altrimenti non sarei potuta uscire quella sera"
+  ],
+  "s:r21-03b:a": [
+   "mi sarebbe piaciuto andarci. Mi piacerebbe andare domani",
+   "mi sarebbe piaciuto andare. Mi piacerebbe andarci domani"
+  ],
+  "s:r21-04b:c": [
+   "Non avreste dovuto assumerla.",
+   "Non dovevate impiegarla.",
+   "Non la dovevate impiegare."
+  ],
+  "s:r21-04c:a": [
+   "A quanto sembra, il ministro non sarebbe disposto a dimettersi."
+  ],
+  "s:r21-04c:b": [
+   "Secondo le fonti, l'aereo sarebbe precipitato dieci minuti dopo il decollo."
+  ],
+  "s:r23-04:d": [
+   "essere dovuto partire"
+  ],
+  "s:r23-06:c": [
+   "Sono contenta di vederlo domani."
+  ],
+  "s:r23-06:e": [
+   "Non posso sposarmi prima di terminare gli studi.",
+   "Non mi posso sposare prima di terminare gli studi."
+  ],
+  "s:r23-06:f": [
+   "Non posso sposarmi prima di aver terminato gli studi.",
+   "Non mi posso sposare prima di aver terminato gli studi."
+  ],
+  "s:r23-07:a": [
+   "Dice di aver terminato."
+  ],
+  "s:r27-06b:d": [
+   "Fai loro"
+  ],
+  "s:r11-01b:g": [
+   "Figurati | Oh mio Dio",
+   "Figurati | Dio mio",
+   "Ma figurati | Oh mio Dio",
+   "Ma figurati | Dio mio",
+   "Ma scherzi | Oh mio Dio",
+   "Ma scherzi | Dio mio",
+   "Scherzi | Oh mio Dio",
+   "Scherzi | Dio mio",
+   "Macché | Oh mio Dio",
+   "Macché | Dio mio",
+   "Ma va' | Oh mio Dio",
+   "Ma va' | Dio mio",
+   "Ma no | Oh mio Dio",
+   "Ma no | Dio mio"
+  ],
+  "d04-032": [
+   "Sono le tre e mezza di pomeriggio."
+  ],
+  "d04-034": [
+   "È l'una e venticinque di pomeriggio."
+  ],
+  "d04-036": [
+   "Alle due e venti di pomeriggio."
+  ],
+  "s:r17-02b:b": [
+   "il '300"
+  ],
+  "d11-032": [
+   "Sì, nella mensa universitaria mangiano molti studenti."
+  ],
+  "cx-c-8-02": [
+   "Ecco le tue chiavi!"
+  ],
+  "s:r10-03b:a": [
+   "Quando andate via?"
+  ],
+  "s:r10-05:e": [
+   "Mi dà un bicchiere d'acqua? – Ma come no!",
+   "Mi dà un bicchiere d'acqua? – Come no!"
+  ],
+  "s:r10-05:f": [
+   "Non so come funziona: come faccio?",
+   "Non so come funziona questo: come faccio?",
+   "Non so come funziona questo: che cosa faccio?",
+   "Non so come funziona questo: che faccio?"
+  ],
+  "cx-c-10-03": [
+   "Sono qui!",
+   "Sono qua!"
+  ],
+  "cx-c-12-03": [
+   "Prego, siediti pure!",
+   "Prego, accomodati!"
+  ],
+  "lg-12-02": [
+   "Riposo un po'"
+  ],
+  "pi12-005": [
+   "Oggi riposo."
+  ],
+  "g2-ct-69": [
+   "Me pone contenta verte"
+  ],
+  "pi15-019": [
+   "Ero stanco e me ne sono andato a casa."
+  ],
+  "pi15-034": [
+   "Che stavi facendo?"
+  ],
+  "cx-c-17-05": [
+   "Sono qui!"
+  ],
+  "cx-c-17-07": [
+   "Non c'è di che, signora!"
+  ],
+  "pi18-028": [
+   "Su"
+  ],
+  "d18-035": [
+   "Se avranno un momento libero, ci verranno a trovare."
+  ],
+  "gr4-19-ti-04": [
+   "Sono arrivato due mesi fa e vado via tra un anno",
+   "Sono arrivata due mesi fa e vado via tra un anno"
+  ],
+  "lx-19-05": [
+   "Domani ti ridarò il libro"
+  ],
+  "s:r19-05:c": [
+   "Sarà sposato, immagino."
+  ],
+  "g2-out-tem-08": [
+   "siamo andati",
+   "siamo andate"
+  ],
+  "g2-out-tem-11": [
+   "Domani uscirò con i miei amici"
+  ],
+  "s:r21-08:c": [
+   "A quest'ora dovrebbero già essere a casa.",
+   "A quest'ora dovrebbero essere già a casa."
+  ],
+  "s:r07-07b:a": [
+   "Se non potete venire, ci avvertite?"
+  ],
+  "d15-022": [
+   "Il professore è più intelligente di quanto io credessi.",
+   "Il professore è più intelligente di quello che pensavo."
+  ],
+  "pi23-018": [
+   "È la più piccola della famiglia."
+  ],
+  "mj-25-14": [
+   "Nonostante piova, esco"
+  ],
+  "s:r21-03:c": [
+   "mi servirebbe una crema più leggera"
+  ],
+  "s:r12-05:d": [
+   "Una marca qualsiasi."
+  ]
+ },
+ "quitar": {
+  "s:r15-02:e": [
+   "Abita in",
+   "Vive in"
+  ],
+  "g2-out-pro-10": [
+   "stanotte"
+  ],
+  "gr2-12-pa-02": [
+   "più pane",
+   "Non c'è pane"
+  ],
+  "s:r14-03:c": [
+   "Non rimane più niente",
+   "più nient'altro"
+  ],
+  "s:r27-09:f": [
+   "fatto ricordare"
+  ],
+  "m3-38-04": [
+   "stava male"
+  ],
+  "s:r13-01c:d": [
+   "prendi quello che"
+  ],
+  "gr3-26-01": [
+   "la ho",
+   "lo ho"
+  ],
+  "g2-ct-65": [
+   "la ho",
+   "lo ho"
+  ],
+  "rf-48-23": [
+   "la ho",
+   "lo ho"
+  ],
+  "t4it40-41-p01": [
+   "Ho sentito chiamarmi"
+  ],
+  "d15-023": [
+   "così nervos"
+  ],
+  "g2-ct-33": [
+   "verrai"
+  ],
+  "cx-a-34-01": [
+   "conosciuta"
+  ]
+ },
+ "sacar": {
+  "cx-b-28-03": [
+   "Ho letto una ventina di pagine"
+  ],
+  "cx-b-33-02": [
+   "Vorrei avere due figli"
+  ],
+  "cx-b-40-02": [
+   "Hanno bevuto tre bottiglie"
+  ],
+  "s:r24-05b:c": [
+   "avevi capito"
+  ],
+  "gr1-33-03": [
+   "finiamo"
+  ],
+  "m3-33-07": [
+   "Se avessi soldi, viaggerei di più"
+  ],
+  "t4it27-32-c02": [
+   "abbiano vissuto"
+  ],
+  "g2-cb-20": [
+   "Questa è la casa dove sono nato.",
+   "Questa è la casa nella quale sono nato."
+  ],
+  "g2-cb-21": [
+   "Ti presento Luca, del quale ti ho parlato."
+  ],
+  "g2-cb-22": [
+   "Ho telefonato al direttore, che non c'era."
+  ],
+  "g2-cb-23": [
+   "Ho conosciuto la sorella di Marco, che vive a Torino."
+  ],
+  "g2-cb-24": [
+   "Ho un amico il padre del quale è medico."
+  ],
+  "g2-cb-27": [
+   "Ero così stanco che mi sono addormentato sul divano."
+  ],
+  "gr2-38-re-01": [
+   "per il quale"
+  ],
+  "s:r13-02:c": [
+   "Hanno aumentato l'affitto, e ciò non è giusto.",
+   "Hanno aumentato l'affitto, e questo non è giusto."
+  ],
+  "s:r13-04b:b": [
+   "Il motivo per cui è emigrato non è chiaro."
+  ],
+  "rf2-35-06": [
+   "sono venduti"
+  ],
+  "pi35-015": [
+   "Dicono che piove."
+  ],
+  "s:r26-01:a": [
+   "La città viene inquinata dalle macchine."
+  ],
+  "s:r26-01:c": [
+   "A giugno gli esami venivano sempre corretti dagli insegnanti."
+  ],
+  "s:r26-01:e": [
+   "Non è giusto che gli insegnanti vengano criticati dal governo."
+  ],
+  "t4it27-37-n10": [
+   "finì"
+  ],
+  "s:r27-05b:b": [
+   "Ieri hai sentito la nonna cantare in cucina?"
+  ],
+  "s:r27-03b:a": [
+   "Vedo Livia aspettarti all'angolo."
+  ],
+  "s:r27-03b:b": [
+   "Vedrete Aldo aspettarvi dal benzinaio."
+  ],
+  "s:r27-03b:c": [
+   "Ho appena visto Mario aspettare fuori."
+  ],
+  "s:r27-03b:d": [
+   "Abbiamo visto Daniele aspettare l'autobus in piazza."
+  ],
+  "s:r27-03b:f": [
+   "Vedevamo Piero e Gina aspettarci al bar.",
+   "Vedevamo Piero e Gina aspettarci nel bar."
+  ],
+  "c1-tf-44-02": [
+   "Avendo finito",
+   "Dopo aver finito",
+   "Dopo avere finito"
+  ],
+  "s:r23-03b:c": [
+   "Dopo aver ricevuto la brutta notizia",
+   "Dopo aver ricevuto la cattiva notizia"
+  ],
+  "gr1-45-02": [
+   "Fumare"
+  ],
+  "t4it40-44-g04": [
+   "Uscendo dal cinema, abbiamo visto Marta.",
+   "Mentre uscivamo dal cinema, abbiamo visto Marta.",
+   "All'uscita dal cinema, abbiamo visto Marta.",
+   "All'uscita del cinema, abbiamo visto Marta.",
+   "Quando siamo usciti dal cinema, abbiamo visto Marta.",
+   "Usciti dal cinema, abbiamo visto Marta."
+  ],
+  "gr4-46-co-08": [
+   "bisogna smontare il letto",
+   "dobbiamo smontare il letto",
+   "devo smontare il letto",
+   "si deve smontare il letto"
+  ],
+  "mj-46-12": [
+   "È un brontolone, ma è brava gente."
+  ],
+  "s:r16-01g:e": [
+   "in genere",
+   "in generale",
+   "generalmente"
+  ],
+  "gr1-47-05": [
+   "fare"
+  ],
+  "cx-b-48-02": [
+   "Se la sono cavata da soli"
+  ],
+  "c1-co-49-05": [
+   "concedere",
+   "dare"
+  ],
+  "gr3-49-03": [
+   "Tale riforma entrerà in vigore a gennaio"
+  ],
+  "t4it40-49-p12": [
+   "Pur essendo"
+  ],
+  "s:r16-01c:f": [
+   "però",
+   "tuttavia"
+  ],
+  "s:r16-01g:d": [
+   "in pratica"
+  ],
+  "c1-co-50-01": [
+   "ha messo"
+  ],
+  "d19-040": [
+   "se non è vero?"
+  ],
+  "mj-51-12": [
+   "I documenti? Glieli ho fatti firmare."
+  ],
+  "s:r24-02c:c": [
+   "Che io sappia"
+  ],
+  "s:r28-01g:f": [
+   "di"
+  ],
+  "ex-fp-06": [
+   "prodotto"
+  ],
+  "s:r09-01:a": [
+   "La cosa non mi interessa."
+  ],
+  "s:r10-03b:f": [
+   "Come mai ridono le ragazze?"
+  ],
+  "s:r10-15:b": [
+   "Di cioccolatini quanti ne rimangono"
+  ],
+  "s:r10-15:d": [
+   "Di pesche quante ne volete"
+  ],
+  "s:r11-01b:e": [
+   "Povero",
+   "Poveretto"
+  ],
+  "s:r12-02b:b": [
+   "Ti ho già visto da qualche parte.",
+   "Ti ho già vista da qualche parte."
+  ],
+  "s:r15-21:h": [
+   "in autobus",
+   "nell'autobus"
+  ],
+  "s:r17-02c:a": [
+   "C'erano circa cento invitati."
+  ],
+  "s:r17-02c:b": [
+   "C'erano circa venti studenti."
+  ],
+  "s:r17-02c:c": [
+   "Ci sono circa mille manifestanti."
+  ],
+  "s:r18-03c:a": [
+   "Da due anni."
+  ],
+  "s:r18-03c:b": [
+   "Da un paio di mesi."
+  ],
+  "s:r18-03c:c": [
+   "Da gennaio."
+  ],
+  "s:r18-03c:d": [
+   "Da tre mesi."
+  ],
+  "s:r18-03c:e": [
+   "Dall'anno scorso."
+  ],
+  "s:r18-03c:f": [
+   "Da settembre."
+  ],
+  "s:r18-03c:g": [
+   "Dalle nove."
+  ],
+  "s:r18-03c:h": [
+   "Da quando ci siamo laureati!",
+   "Da quando ci siamo laureate!"
+  ],
+  "s:r19-04b:d": [
+   "appena avrò fatto la spesa"
+  ],
+  "s:r19-05b:a": [
+   "Vieni a trovarmi quando avrai finito."
+  ],
+  "s:r19-05b:b": [
+   "Mandagli il libro una volta che avrà pagato.",
+   "Mandagli il libro quando avrà pagato."
+  ],
+  "s:r19-05b:c": [
+   "Appena divorzierà si risposerà subito."
+  ],
+  "s:r21-02b:b": [
+   "Sarei stato arrabbiato",
+   "Sarei stata arrabbiata"
+  ],
+  "s:r21-03b:d": [
+   "avrei voluto finire il lavoro. Mi piacerebbe finirlo presto"
+  ],
+  "s:r21-04b:c": [
+   "Non l'avreste dovuto impiegare."
+  ],
+  "s:r17-01b:f": [
+   "Elisabetta II"
+  ],
+  "s:r19-01c:c": [
+   "Giovanni sarà tornato",
+   "Giovanni sarà rientrato"
+  ],
+  "d06-063": [
+   "Lei ascolta la radio, lui guarda la televisione."
+  ],
+  "g2-out-per-11": [
+   "Noi lavoriamo molto"
+  ],
+  "g2-out-per-12": [
+   "Voi parlate bene"
+  ],
+  "mj-06-14": [
+   "resto"
+  ],
+  "d04-021": [
+   "giovedì il quindici"
+  ],
+  "s:r17-01b:a": [
+   "il 1° ottobre"
+  ],
+  "s:r17-01b:g": [
+   "l'VIII secolo d.C.",
+   "l'VIII secolo dopo Cristo"
+  ],
+  "s:r10-14:d": [
+   "Che larghezza ha?"
+  ],
+  "d12-003": [
+   "in"
+  ],
+  "d12-008": [
+   "in"
+  ],
+  "g2-ct-67": [
+   "¿Damos unos pasos?"
+  ],
+  "d16-041": [
+   "è stato chiuso"
+  ],
+  "gr4-14-de-06": [
+   "Mi porti"
+  ],
+  "d13-011": [
+   "dei libri"
+  ],
+  "d13-030": [
+   "Molta gente pensa di sì.",
+   "Tanta gente pensa di sì."
+  ],
+  "d13-033": [
+   "la sua dolce nonna"
+  ],
+  "cx-a-18-03": [
+   "Chi hai invitato alla festa?"
+  ],
+  "s:r11-03:a": [
+   "Che stupido che sono!",
+   "Che stupida che sono!"
+  ],
+  "s:r11-03:c": [
+   "Che sbadato che sei!",
+   "Che sbadata che sei!",
+   "Che distratto che sei!",
+   "Che distratta che sei!"
+  ],
+  "s:r14-02:a": [
+   "Non mi piace proprio."
+  ],
+  "s:r14-02:b": [
+   "Non lo conosco proprio."
+  ],
+  "gr0-19-01": [
+   "Deve aver perso il treno",
+   "Deve avere perso il treno"
+  ],
+  "s:r19-03b:b": [
+   "Allora prenderemo la statale."
+  ],
+  "s:r19-03b:c": [
+   "Allora gli manderò un biglietto di auguri."
+  ],
+  "s:r19-03c:d": [
+   "dopo aver fatto la spesa",
+   "dopo avere fatto la spesa"
+  ],
+  "s:r19-04b:a": [
+   "appena avrò finito i compiti",
+   "non appena avrò finito i compiti"
+  ],
+  "s:r19-04b:b": [
+   "appena l'avrò letto",
+   "appena lo avrò letto"
+  ],
+  "s:r19-04b:c": [
+   "appena avrò sistemato l'appartamento"
+  ],
+  "cx-b-21-07": [
+   "Parlo tre lingue"
+  ],
+  "cx-b-22-01": [
+   "Ho comprato sei mele"
+  ],
+  "cx-b-24-02": [
+   "Ho preso quattro biglietti"
+  ],
+  "cx-a-22-01": [
+   "Ho due fratelli"
+  ],
+  "s:r07-03d:c": [
+   "lo"
+  ],
+  "s:r07-03d:d": [
+   "le"
+  ],
+  "g2-ct-27": [
+   "Glielo dò domani"
+  ],
+  "mj-22-14": [
+   "Me li ha prestati Marco"
+  ],
+  "gr2-23-re-01": [
+   "della quale"
+  ],
+  "t4it14-26-d01": [
+   "Glielo ho detto ieri."
+  ],
+  "cx-c-27-01": [
+   "Sono stato da Marta tutto il pomeriggio.",
+   "Sono stata da Marta tutto il pomeriggio."
+  ],
+  "t4it27-27-e04": [
+   "deve aver perso",
+   "deve avere perso"
+  ],
+  "t4it27-27-e07": [
+   "A quest'ora Marco avrà già finito.",
+   "Marco a quest'ora avrà già finito."
+  ]
+ },
+ "cambiar": {
+  "s:r16-01g:e": {
+   "stem": "Appartengono a famiglie ___ forse più ricche delle nostre. (a fin de cuentas)",
+   "note": "*Tutto sommato* es «a fin de cuentas»: pusiste todo en la balanza. También va *nel complesso*."
+  },
+  "s:r27-05b:c": {
+   "answer": "Ieri sera avete sentito i tifosi che tifavano per l'Inter?",
+   "note": "Lo que estaba pasando va con *che* e imperfetto: *che tifavano*. El hincha es *il tifoso*; *il fan* es más de un cantante."
+  },
+  "ex-cl-10": {
+   "stem": "___ risparmiando tempo, chi lavora da casa rischia di isolarsi."
+  },
+  "s:r07-02f:d": {
+   "prompt": "Reemplazá los sustantivos por pronombres y ubicalos correctamente (con *stare* y el gerundio van delante de *stare*, o pegados al final)."
+  },
+  "s:r21-04c:a": {
+   "answer": "A quanto pare, il ministro non sarebbe disposto a dimettersi."
+  },
+  "s:r21-04c:b": {
+   "answer": "Secondo le fonti, l'aereo sarebbe caduto dieci minuti dopo il decollo."
+  },
+  "s:r21-04c:c": {
+   "answer": "A quanto pare, il rapinatore avrebbe sparato due volte."
+  },
+  "t4it40-42-x04": {
+   "prompt": "Traducí al italiano, con la expresión latina que se usa para eso."
+  },
+  "m3-46-03": {
+   "prompt": "Traducí al italiano. «Cena enorme» es una sola palabra."
+  },
+  "ex-cl-03": {
+   "prompt": "Completá con una o dos palabras."
+  },
+  "ex-cl-15": {
+   "prompt": "Completá con una o dos palabras."
+  },
+  "ex-cl-29": {
+   "prompt": "Completá con una o dos palabras."
+  },
+  "ex-cl-71": {
+   "prompt": "Completá con una o dos palabras."
+  },
+  "l2-d-02": {
+   "prompt": "Contestá con la palabra que quiere decir «¡ojalá!».",
+   "stem": "— Forse domani non piove. — ___!",
+   "note": "*Magari!*, solo, es «¡ojalá!». Con un verbo atrás cambia: *magari domani non piove* es «quizás mañana no llueva»."
+  },
+  "d13-022": {
+   "answer": "Non me ne piacciono tanti.",
+   "note": "Decís cuántos sin nombrar qué: hace falta *ne*, «de esos». Y son varios: *piacciono*."
+  },
+  "s:r17-01b:f": {
+   "answer": "Elisabetta seconda"
+  },
+  "s:r10-05:e": {
+   "stem": "Te piden un vaso de agua. Contestá: «¡Pero claro!». (con «come»)",
+   "note": "*Come no!* es «¡claro que sí!»: como decir «¿cómo no?»."
+  },
+  "d13-045": {
+   "answer": "il suo"
+  },
+  "s:r19-01c:c": {
+   "answer": "Giovanni sarà già tornato"
+  },
+  "s:r11-01b:g": {
+   "stem": "Vieni con noi domani? – ___ (¡Ni loco! / ¡Qué va!), domani c'è l'esame! – ___ (¡Ay, Dios!), l'avevo dimenticato!"
+  }
+ }
 }

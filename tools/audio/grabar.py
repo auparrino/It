@@ -77,7 +77,7 @@ VOICES = {
 }
 # Los idiomas en los que se graba todo lo que la app lee del curso, no solo
 # la escucha: los que el teléfono no suele tener instalados.
-TODO_EL_CURSO = ("de", "el")
+TODO_EL_CURSO = ("it", "pt", "de", "el")
 
 CREDITS = {
     "it_IT-paola-medium": "Paola (Piper, datos CC0)",

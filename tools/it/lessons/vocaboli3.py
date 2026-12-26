@@ -12,10 +12,11 @@ EXTRA_BLOCKS = {
     "answer": "Lo rileggo.",
     "options": ["Lo rileggo.", "Torno e leggo.", "Divento a leggere."],
     "why": "Volver **a** + verbo: *ri-* pegado adelante, o *di nuovo*."}],
-  "r": ("Nuestro «volver» se reparte. A un lugar, *tornare*: *torno a casa*. A hacer algo, *di "
-   "nuovo* o *ri-* pegado al verbo: *rileggo la mail*, vuelvo a leer el mail."),
-  "p": [("«Volverse» algo es *diventare*: *è diventato famoso*, se volvió famoso. Y «devolver», "
-    "*restituire*.")],
+  "r": ("Nuestro «volver» se reparte. Si volvés a un lugar, es *tornare*: *torno a casa*, vuelvo "
+    "a casa. Si volvés a hacer algo, le pegás *ri-* adelante al verbo, o ponés *di nuovo* "
+    "detrás: *rileggo la mail* o *leggo di nuovo la mail*, vuelvo a leer el mail."),
+  "p": ["«Volverse» famoso, viejo o sordo es *diventare*: *è diventato famoso*, se volvió famoso.",
+    "«Devolver» es *restituire*: *domani restituisco il libro*, mañana devuelvo el libro."],
   "table": {"head": ["Castellano", "Italiano", "Ejemplo"],
    "rows": [["volver a casa", "tornare", "Torno alle otto."],
     ["volver a leer", "rileggere, leggere di nuovo", "Rileggo la mail."],
@@ -25,7 +26,7 @@ EXTRA_BLOCKS = {
    ["Devo *rifare* tutto.", "Tengo que volver a hacer todo."],
    ["Mio nonno *diventa* sordo.", "Mi abuelo se está volviendo sordo."],
    ["Domani *restituisco* il libro.", "Mañana devuelvo el libro."]],
-  "warn": "«Volvió a llover» no se arma con *tornare*: es *piove di nuovo*."},
+  "warn": "«Vuelve a llover» es *piove di nuovo*. También está bien *torna a piovere*, que se arma como en castellano."},
     ],
     29: [
         {"h": "Rimanere, stare bene, mettersi d'accordo: quedar",

@@ -36,7 +36,7 @@ _B = ["Base", "Derivado", "Castellano"]
 EXTRA_BLOCKS = {
     27: [
         _fam("Formación: -ezza, la cualidad",
-             "Adjetivo + *-ezza* = la cualidad: *amaro* → *amarezza*, *certo* → *certezza*. Es femenino.",
+             "De cómo es algo sale el nombre de esa cualidad, con *-ezza*: *amaro*, amargo, da *amarezza*, amargura; *certo* da *certezza*, certeza. Siempre es femenino.",
              _B, [["amaro", "amarezza", "amargura"], ["certo", "certezza", "certeza"],
                   ["lento", "lentezza", "lentitud"], ["triste", "tristezza", "tristeza"],
                   ["gentile", "gentilezza", "amabilidad"], ["debole", "debolezza", "debilidad"],
@@ -54,7 +54,7 @@ EXTRA_BLOCKS = {
     ],
     28: [
         _fam("Formación: -mento, la acción",
-             "Verbo + *-mento* = la acción o su resultado: *investire* → *investimento*. Es masculino, como «-miento».",
+             "De un verbo sale el nombre de la acción, con *-mento*: *investire*, invertir, da *investimento*, inversión. Es como nuestro «-miento», y siempre es masculino.",
              _B, [["investire", "investimento", "inversión"], ["fallire", "fallimento", "fracaso; quiebra"],
                   ["cambiare", "cambiamento", "cambio"], ["trasferire", "trasferimento", "traslado, mudanza"],
                   ["spopolare", "spopolamento", "despoblación"], ["collegare", "collegamento", "conexión"],
@@ -72,7 +72,7 @@ EXTRA_BLOCKS = {
     ],
     29: [
         _fam("Formación: -are → -azione",
-             "Verbo en *-are* → sustantivo en *-azione*: *amministrare* → *amministrazione*. Femenino, como «-ación».",
+             "De los verbos en *-are* sale el nombre de la acción con *-azione*: *amministrare* da *amministrazione*. Es nuestro «-ación», y también es femenino.",
              _B, [["amministrare", "amministrazione", "administración"], ["circolare", "circolazione", "circulación, tránsito"],
                   ["pedonalizzare", "pedonalizzazione", "peatonalización"], ["limitare", "limitazione", "limitación"],
                   ["organizzare", "organizzazione", "organización"], ["applicare", "applicazione", "aplicación"],
@@ -90,14 +90,14 @@ EXTRA_BLOCKS = {
     ],
     30: [
         _fam("Formación: -ità, la cualidad",
-             "Adjetivo + *-ità* (o *-tà*) = la cualidad: *sincero* → *sincerità*. Femenino, invariable y con tilde.",
+             "De cómo es algo sale el nombre de la cualidad con *-ità*, que es nuestro «-idad»: de *sincero*, *sincerità*, sinceridad. Siempre es femenino y lleva tilde al final. Si la palabra termina en *-io*, queda *-ietà*: *serio*, *serietà*.",
              _B, [["sincero", "sincerità", "sinceridad"], ["credibile", "credibilità", "credibilidad"],
                   ["curioso", "curiosità", "curiosidad"], ["serio", "serietà", "seriedad"],
                   ["falso", "falsità", "falsedad"], ["vero", "verità", "verdad"],
                   ["rapido", "rapidità", "rapidez"], ["originale", "originalità", "originalidad"]],
              [["Ammette, con una *sincerità* rara, di aver sbagliato.", "Admite, con una sinceridad poco común, que se equivocó."],
               ["Una bugia fa perdere *credibilità*.", "Una mentira hace perder credibilidad."]],
-             "No cambia en plural: *una verità*, *due verità*. Y *rapidità* es «rapidez», no «rapididad»."),
+             "En plural no cambian: *una verità*, *due verità*. Y no todas calzan con «-idad»: *rapidità* es «rapidez»."),
         _co([["sentirsi in colpa", "sentirse culpable"], ["prendere sul serio", "tomar en serio"],
              ["ricevere insulti", "recibir insultos"], ["andare in stampa", "entrar en imprenta, publicarse"],
              ["cercare un colpevole", "buscar un culpable"], ["condividere un articolo", "compartir una nota"],
@@ -108,7 +108,7 @@ EXTRA_BLOCKS = {
     ],
     31: [
         _fam("Formación: -tore / -trice, quién lo hace",
-             "Verbo + *-tore* (masculino) o *-trice* (femenino) = la persona que hace algo: *dirigere* → *direttore*, *direttrice*.",
+             "El que hace algo termina en *-tore* si es varón y en *-trice* si es mujer: de *dirigere*, *il direttore* y *la direttrice*, el director y la directora.",
              ["Verbo", "Masculino", "Femenino"],
              [["dirigere", "direttore", "direttrice"], ["amministrare", "amministratore", "amministratrice"],
               ["lavorare", "lavoratore", "lavoratrice"], ["produrre", "produttore", "produttrice"],
@@ -127,7 +127,7 @@ EXTRA_BLOCKS = {
     ],
     32: [
         _fam("Formación: -anza / -enza",
-             "*-anza* (de verbos en *-are*) y *-enza* (de *-ere*, *-ire*) forman sustantivos: *somigliare* → *somiglianza*.",
+             "Con *-anza* y *-enza* también se arman nombres a partir de un verbo. Si termina en *-are*, *-anza*: *somigliare*, parecerse, da *somiglianza*, parecido. Con los demás, *-enza*: *conoscere* da *conoscenza*.",
              _B, [["somigliare", "somiglianza", "parecido"], ["cittadino", "cittadinanza", "ciudadanía"],
                   ["tendere", "tendenza", "tendencia"], ["esistere", "esistenza", "existencia"],
                   ["appartenere", "appartenenza", "pertenencia"], ["conoscere", "conoscenza", "conocimiento"],
@@ -144,7 +144,7 @@ EXTRA_BLOCKS = {
     ],
     33: [
         _fam("Formación: -abile / -ibile, «que se puede»",
-             "Verbo + *-abile* (de *-are*) o *-ibile* (de *-ere*, *-ire*) = «que se puede…»: *accettare* → *accettabile*.",
+             "Para decir «que se puede hacer», el verbo termina en *-abile* si era en *-are*, y en *-ibile* si no: *accettare* da *accettabile*, aceptable; *leggere* da *leggibile*, que se puede leer.",
              _B, [["accettare", "accettabile", "aceptable"], ["prevedere", "prevedibile", "previsible"],
                   ["sostenere", "sostenibile", "sostenible; soportable"], ["comprendere", "comprensibile", "comprensible"],
                   ["raggiungere", "raggiungibile", "alcanzable, accesible"], ["affidare", "affidabile", "confiable"],
@@ -161,7 +161,7 @@ EXTRA_BLOCKS = {
     ],
     34: [
         _fam("Formación: -oso, «lleno de»",
-             "Sustantivo + *-oso* = adjetivo «que tiene, lleno de»: *affetto* → *affettuoso*, *noia* → *noioso*.",
+             "Para decir que algo está lleno de una cosa, va *-oso*: *affetto*, cariño, da *affettuoso*, cariñoso; *noia*, aburrimiento, da *noioso*, aburrido.",
              _B, [["affetto", "affettuoso", "cariñoso"], ["noia", "noioso", "aburrido"],
                   ["rispetto", "rispettoso", "respetuoso"], ["orgoglio", "orgoglioso", "orgulloso"],
                   ["gelosia", "geloso", "celoso"], ["silenzio", "silenzioso", "silencioso"],
@@ -179,7 +179,7 @@ EXTRA_BLOCKS = {
     ],
     35: [
         _fam("Formación: los nombres del ambiente",
-             "Los problemas y los remedios del ambiente se nombran con *-mento* y *-zione*: *inquinare* → *inquinamento*.",
+             "Los problemas del ambiente, y lo que se hace para arreglarlos, terminan casi todos en *-mento* o en *-zione*: de *inquinare*, contaminar, sale *l'inquinamento*, la contaminación.",
              _B, [["inquinare", "inquinamento", "contaminación"], ["smaltire", "smaltimento", "eliminación (de residuos)"],
                   ["riscaldare", "riscaldamento", "calentamiento; calefacción"], ["trattare", "trattamento", "tratamiento"],
                   ["depurare", "depurazione", "depuración"], ["proteggere", "protezione", "protección"],
@@ -197,7 +197,7 @@ EXTRA_BLOCKS = {
     ],
     36: [
         _fam("Formación: s- y dis-, lo contrario",
-             "*s-* y *dis-* delante de un adjetivo, sustantivo o verbo dan el contrario: *comodo* → *scomodo*, *abitato* → *disabitato*.",
+             "Una *s-* o un *dis-* adelante dan vuelta el sentido: *comodo* es cómodo y *scomodo*, incómodo; *abitato* es habitado y *disabitato*, deshabitado.",
              _B, [["comodo", "scomodo", "incómodo"], ["conosciuto", "sconosciuto", "desconocido"],
                   ["fiducia", "sfiducia", "desconfianza"], ["abitato", "disabitato", "deshabitado"],
                   ["occupato", "disoccupato", "desocupado, desempleado"], ["ordine", "disordine", "desorden"],
@@ -215,7 +215,7 @@ EXTRA_BLOCKS = {
     ],
     37: [
         _fam("Formación: -ismo e -ista",
-             "*-ismo* nombra la idea o el movimiento; *-ista*, a la persona: *femminismo* → *femminista*.",
+             "Igual que en castellano, *-ismo* nombra la idea y *-ista*, a la persona: *il femminismo*, el feminismo; *una femminista*, una feminista.",
              ["Idea", "Persona", "Castellano"],
              [["femminismo", "femminista", "feminismo / feminista"], ["ottimismo", "ottimista", "optimismo / optimista"],
               ["pessimismo", "pessimista", "pesimismo / pesimista"], ["turismo", "turista", "turismo / turista"],
@@ -233,7 +233,7 @@ EXTRA_BLOCKS = {
     ],
     38: [
         _fam("Formación: ri-, otra vez",
-             "*ri-* delante de un verbo = otra vez, de vuelta: *aprire* → *riaprire*, *popolare* → *ripopolare*.",
+             "Un *ri-* pegado adelante del verbo quiere decir «otra vez»: *aprire* es abrir y *riaprire*, volver a abrir; *popolare* es poblar y *ripopolare*, volver a poblar.",
              _B, [["aprire", "riaprire", "volver a abrir"], ["popolare", "ripopolare", "repoblar"],
                   ["portare", "riportare", "traer de vuelta"], ["fare", "rifare", "rehacer"],
                   ["costruire", "ricostruire", "reconstruir"], ["pensare", "ripensare", "repensar"],
@@ -250,7 +250,7 @@ EXTRA_BLOCKS = {
     ],
     40: [
         _fam("Formación: in-, im-, il-, ir-",
-             "*in-* niega el adjetivo; ante *p*, *b*, *m* es *im-*, ante *l* es *il-*, ante *r* es *ir-*: *soddisfatto* → *insoddisfatto*.",
+             "Para decir lo contrario va *in-* adelante: *soddisfatto*, satisfecho, da *insoddisfatto*. La *n* se acomoda a la letra que sigue: *impossibile* delante de *p*, *illeggibile* delante de *l*, *irragionevole* delante de *r*.",
              ["Adjetivo", "Contrario", "Castellano"],
              [["soddisfatto", "insoddisfatto", "insatisfecho"], ["sufficiente", "insufficiente", "insuficiente"],
               ["capace", "incapace", "incapaz"], ["giusto", "ingiusto", "injusto"],
@@ -269,7 +269,7 @@ EXTRA_BLOCKS = {
     ],
     41: [
         _fam("Formación: nombres de acción sin sufijo",
-             "Muchos sustantivos salen del verbo **sin sufijo**: *soccorrere* → *il soccorso*, *respirare* → *il respiro*. Otros llevan *-mento*, *-zione* o *-aggio*: *accertamento*, *evacuazione*, *salvataggio*.",
+             "Muchos nombres salen del verbo sin agregarle nada: de *soccorrere*, socorrer, *il soccorso*; de *respirare*, *il respiro*. Otros sí llevan un final: *l'accertamento*, la comprobación; *il salvataggio*, el rescate.",
              _B, [["soccorrere", "soccorso", "auxilio"], ["intervenire", "intervento", "intervención"],
                   ["respirare", "respiro", "respiración"], ["ricoverare", "ricovero", "internación"],
                   ["salvare", "salvataggio", "rescate"], ["evacuare", "evacuazione", "evacuación"],
@@ -287,7 +287,7 @@ EXTRA_BLOCKS = {
     ],
     42: [
         _fam("Formación: el sustantivo del burocratese",
-             "El *burocratese* prefiere el sustantivo al verbo: *provvedere* → *provvedimento*. Para entender una carta, volvé al verbo.",
+             "Las cartas de una oficina usan un nombre donde vos usarías un verbo. No dicen *abbiamo provveduto*, nos ocupamos, sino *il provvedimento*, la medida. Para entenderlas, buscá qué verbo hay adentro.",
              _B, [["provvedere", "provvedimento", "medida, disposición"], ["versare", "versamento", "depósito, pago"],
                   ["ricevere", "ricevimento", "atención (al público)"], ["interrompere", "interruzione", "interrupción, corte"],
                   ["comunicare", "comunicazione", "comunicación, aviso"], ["richiedere", "richiesta", "solicitud, pedido"],
@@ -305,7 +305,7 @@ EXTRA_BLOCKS = {
     ],
     43: [
         _fam("Formación: el sustantivo del participio",
-             "Muchos sustantivos femeninos salen del participio (*scoprire* → *scoperta*) o del verbo sin terminación (*verificare* → *verifica*).",
+             "Muchos nombres femeninos salen del verbo en pasado: *scoprire* tiene *scoperto*, y de ahí *la scoperta*, el descubrimiento. Otros son el verbo sin el final: *verificare* da *la verifica*, el control.",
              _B, [["scoprire", "scoperta", "descubrimiento"], ["rispondere", "risposta", "respuesta"],
                   ["proporre", "proposta", "propuesta"], ["offrire", "offerta", "oferta"],
                   ["verificare", "verifica", "verificación, control"], ["confermare", "conferma", "confirmación"],
@@ -323,7 +323,7 @@ EXTRA_BLOCKS = {
     ],
     44: [
         _fam("Formación: -ità en la ciencia",
-             "*-ità* también nombra las propiedades de la ciencia: *profondo* → *profondità*, *sensibile* → *sensibilità*.",
+             "En la ciencia, *-ità* nombra lo que se puede medir: *profondo* da *profondità*, profundidad; *denso* da *densità*, densidad.",
              _B, [["profondo", "profondità", "profundidad"], ["sensibile", "sensibilità", "sensibilidad"],
                   ["stabile", "stabilità", "estabilidad"], ["intenso", "intensità", "intensidad"],
                   ["radioattivo", "radioattività", "radiactividad"], ["complesso", "complessità", "complejidad"],
@@ -341,7 +341,7 @@ EXTRA_BLOCKS = {
     ],
     45: [
         _fam("Formación: -evole",
-             "*-evole* forma adjetivos «que produce, que merece»: *piacere* → *piacevole*, *amico* → *amichevole*.",
+             "Con *-evole* se dice cómo es algo por lo que produce: *piacere* da *piacevole*, agradable; *amico* da *amichevole*, amistoso.",
              _B, [["piacere", "piacevole", "agradable"], ["spiacere", "spiacevole", "desagradable"],
                   ["amico", "amichevole", "amistoso"], ["ragione", "ragionevole", "razonable"],
                   ["colpa", "colpevole", "culpable"], ["favore", "favorevole", "favorable, a favor"],
@@ -361,7 +361,7 @@ EXTRA_BLOCKS = {
         # Los falsos alterados ya están en s4.py, semana 46, bloque 2: este
         # lugar es para la composición, que no tenía bloque.
         dict(_fam("Formación: palabras compuestas",
-                  "Verbo + sustantivo = **el objeto que lo hace**: *porta + chiavi* → *il portachiavi*. Casi siempre masculino.",
+                  "Para nombrar un objeto por lo que hace, el italiano pega un verbo y una cosa: *porta* y *chiavi* dan *il portachiavi*, el llavero. Es lo que hacemos con «abrebotellas» y «rascacielos». Casi todos son masculinos.",
                   ["Compuesto", "Se arma", "Castellano"],
                   [["il portachiavi", "porta + chiavi", "el llavero"], ["l'apribottiglie", "apri + bottiglie", "el destapador"],
                    ["il cavatappi", "cava + tappi", "el sacacorchos"], ["l'asciugacapelli", "asciuga + capelli", "el secador de pelo"],
@@ -370,7 +370,7 @@ EXTRA_BLOCKS = {
                   [["Ho perso il *portachiavi*.", "Perdí el llavero."],
                    ["Hai visto l'*apribottiglie*?", "¿Viste el destapador?"],
                    ["A Milano ci sono nuovi *grattacieli*.", "En Milán hay rascacielos nuevos."]],
-                  "Plural: con sustantivo plural no cambia (*i portachiavi*); si el compuesto termina en *-o*, cambia (*i grattacieli*, *gli asciugamani*). Los demás, invariables: *i portacenere*."),
+                  "En plural, mirá cómo termina. Si termina en *-o*, pasa a *-i*: *il grattacielo*, *i grattacieli*. Los demás no cambian: *i portachiavi*, *i portacenere* (los ceniceros)."),
              tip="*La lavastoviglie* es femenino porque se sobreentiende *la macchina*. El castellano arma igual: abrebotellas, sacacorchos, rascacielos."),
         _co([["mettere in difficoltà", "poner en aprietos"], ["attenuare una richiesta", "suavizar un pedido"],
              ["rubare tempo", "robar tiempo"], ["esprimere disprezzo", "expresar desprecio"],
@@ -381,7 +381,7 @@ EXTRA_BLOCKS = {
     ],
     47: [
         _fam("Formación: el vocabulario de la plata",
-             "La economía nombra procesos con *-mento* (*pagare* → *pagamento*) o con el verbo sin terminación (*aumentare* → *aumento*).",
+             "Para hablar de plata, muchos nombres terminan en *-mento*: *pagare*, *il pagamento*, el pago. Otros son el verbo sin el final: *aumentare*, *l'aumento*, el aumento.",
              _B, [["pagare", "pagamento", "pago"], ["finanziare", "finanziamento", "financiamiento"],
                   ["spostare", "spostamento", "traslado, viaje"], ["rallentare", "rallentamento", "desaceleración"],
                   ["aumentare", "aumento", "aumento"], ["sfrattare", "sfratto", "desalojo"],
@@ -399,7 +399,7 @@ EXTRA_BLOCKS = {
     ],
     48: [
         _fam("Formación: -ale, -ano, -ese",
-             "Los adjetivos de relación y los gentilicios usan *-ale*, *-ano*, *-ese*: *regione* → *regionale*, *Milano* → *milanese*.",
+             "Para decir de dónde es algo o con qué tiene que ver, van *-ale*, *-ano* y *-ese*: *regione* da *regionale*, regional; *Napoli*, *napoletano*; *Milano*, *milanese*.",
              _B, [["regione", "regionale", "regional"], ["dialetto", "dialettale", "dialectal"],
                   ["nazione", "nazionale", "nacional"], ["Napoli", "napoletano", "napolitano"],
                   ["Palermo", "palermitano", "palermitano"], ["Milano", "milanese", "milanés"],
@@ -417,7 +417,7 @@ EXTRA_BLOCKS = {
     ],
     49: [
         _fam("Formación: el sustantivo abstracto del registro alto",
-             "El registro alto piensa con sustantivos abstractos: *coerente* → *coerenza*, *maturo* → *maturità*, *consapevole* → *consapevolezza*.",
+             "Un texto formal usa el nombre de la cualidad donde al hablar diríamos cómo es alguien. En vez de *è coerente*, *la sua coerenza*, su coherencia. De *maturo* sale *maturità* y de *consapevole*, consciente, *consapevolezza*.",
              _B, [["coerente", "coerenza", "coherencia"], ["maturo", "maturità", "madurez"],
                   ["consapevole", "consapevolezza", "conciencia"], ["rappresentare", "rappresentanza", "representación (política)"],
                   ["responsabile", "responsabilità", "responsabilidad"], ["astenersi", "astensione", "abstención"],
@@ -435,7 +435,7 @@ EXTRA_BLOCKS = {
     ],
     50: [
         _fam("Formación: -tore / -trice en el mundo del libro",
-             "*-tore* / *-trice* también nombra los oficios del libro: *tradurre* → *traduttore*, *traduttrice*.",
+             "Los oficios del libro también terminan en *-tore* y *-trice*: el que traduce es *il traduttore* y la que traduce, *la traduttrice*.",
              ["Verbo", "Masculino", "Femenino"],
              [["tradurre", "traduttore", "traduttrice"], ["scrivere", "scrittore", "scrittrice"],
               ["leggere", "lettore", "lettrice"], ["narrare", "narratore", "narratrice"],
@@ -454,7 +454,7 @@ EXTRA_BLOCKS = {
     ],
     51: [
         _fam("Formación: repaso con el mundo del trabajo",
-             "Repaso: el trabajo se piensa en sustantivos con *-ità* (*produttività*), *-enza* (*efficienza*) y *-zione* / *-ione* (*motivazione*, *gestione*).",
+             "Un repaso con palabras del trabajo. Terminan en *-ità*, como *produttività*; en *-enza*, como *efficienza*, y en *-zione*, como *motivazione*. Casi todas se parecen a las nuestras.",
              _B, [["produttivo", "produttività", "productividad"], ["flessibile", "flessibilità", "flexibilidad"],
                   ["efficiente", "efficienza", "eficiencia"], ["reperibile", "reperibilità", "guardia pasiva, estar localizable"],
                   ["motivare", "motivazione", "motivación"], ["concentrarsi", "concentrazione", "concentración"],
