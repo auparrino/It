@@ -1,0 +1,45 @@
+# 0
+E | Vou falar devagar ___ você entenda. | para que / para / porque | Son dos personas, y el verbo cambió: *para que*.
+E | Vim ao Rio ___ conhecer o Cristo. | para / para que / por | La misma persona, y el verbo sin cambiar: *para*.
+Q | Uní las dos con «para que». | Deixo a chave. Ela pode entrar. | Deixo a chave para que ela possa entrar. | *Pode* pasa a *possa*.
+T | Te lo explico para que entiendas. | Eu te explico para que você entenda. ~ Te explico para que você entenda. ~ Vou te explicar para que você entenda. | *Para que você entenda*, y el «lo» no se dice.
+# 1
+Q | Uní las dos con «até que». | Espero aqui. Você volta. | Espero aqui até que você volte. | *Volta* pasa a *volte*.
+X | Ele sai sem que ninguém {percebe=perceba}. | *Sem que* pide el verbo cambiado: *perceba*, «se dé cuenta».
+T | Vamos antes de que empiece. | Vamos antes que comece. | *Começar* → *comece*, sin cedilla.
+# 2
+E | Embora ___ cansado, vou sair. | esteja / estou / estava | *Embora* cambia el verbo siempre: *esteja*.
+E | ___ do calor, a festa foi ótima. | Apesar / Embora / Mesmo | Sigue una cosa, sin verbo: *apesar de*.
+Q | Uní las dos con «embora», al principio. | Está chovendo. Vamos à praia. | Embora esteja chovendo, vamos à praia. | *Está* pasa a *esteja*, aunque llueva de verdad.
+X | Embora ele {é=seja} rico, trabalha muito. | *Embora* pide *seja*, aunque sea un hecho.
+T | Aunque es caro, vale la pena. (con «embora») | Embora seja caro, vale a pena. | *Embora* + *seja*: acá el castellano dice «es».
+# 3
+E | Pode sair, desde que ___ cedo. | volte / volta / voltar | «Con tal de que vuelvas»: *volte*.
+Q | Empezá con «Caso». | Se chover, fico em casa. | Caso chova, fico em casa. ~ Caso chova, eu fico em casa. | *Caso* pide *chova*, y no lleva *que*.
+P | *Desde que você pague, tudo bem.* ¿Qué quiere decir *desde que*? | Desde que você pague, tudo bem. | con tal de que / desde el momento en que / ya que | Con el verbo cambiado, *desde que* pone una condición.
+X | Caso {que chova=chova}, vamos ao cinema. | *Caso* va solo, sin *que*.
+# 4
+Q | Decilo como en un cartel. | (não fumar aqui) | Não fume aqui. ~ Não fume aqui! | *Fumar* → *fume*.
+Q | Decilo como en un cartel. | (apertar o cinto) | Aperte o cinto. ~ Aperte o cinto! | *Apertar* → *aperte*: «ajuste el cinturón».
+E | ___ bem-vindo! | Seja / Sê / É | *Ser* → *seja*: «sea bienvenido».
+# 5
+E | Já que você ___ aqui, me ajuda. | está / esteja / estar | Es un hecho: *já que* no cambia el verbo.
+E | ___ chovia, ficamos em casa. | Como / Embora / Caso | Da la razón: «como llovía».
+E | Não fui ___ estava cansado. | porque / para que / embora | Un motivo, un hecho: *porque estava*.
+# 6
+P | *Leva o casaco, vai que esfria.* ¿Por qué? | Leva o casaco, vai que esfria. | por si refresca / porque ya hace frío / para que no refresque | *Vai que* es «mirá si…», «por si».
+# 7
+P | ¿Cuál es para un favor grande? | (querés el auto prestado) | Será que você poderia me emprestar o carro? / Me empresta o carro. / Quero o seu carro. | *Será que você poderia* le deja lugar al «no».
+D | Embora esteja frio, vou à praia. | *Embora esteja*: con *embora* el verbo cambia siempre.
+D | Me liga antes que ela chegue. | *Antes que* + *chegue*, con *gu*.
+# 1
+E | Fique aqui até que eu ___. | volte / volto / voltar | *Até que* pide el verbo cambiado: *volte*.
+# 2
+T | A pesar de la lluvia, fuimos a la playa. | Apesar da chuva, fomos à praia. ~ Apesar da chuva, a gente foi à praia. ~ Apesar da chuva, nós fomos à praia. | *Apesar de* + *a chuva* = *apesar da chuva*, sin verbo.
+Q | Cambiá «apesar de» por «embora». | Apesar do frio, saímos. → Embora ___ frio, saímos. | esteja ~ estivesse ~ fizesse ~ faça | *Embora* necesita un verbo, y cambiado.
+# 3
+T | Si llueve… (en caso de que llueva; con «caso») | Caso chova… ~ Caso chova | *Caso* + *chova*, sin *que*.
+# 4
+X | Não {faz=faça} isso, por favor, senhor. | A un señor, la forma cruzada: *não faça*.
+# 5
+T | Como estaba cansado, me quedé en casa. | Como eu estava cansado, fiquei em casa. ~ Como estava cansado, fiquei em casa. ~ Como eu estava cansada, fiquei em casa. ~ Como estava cansada, fiquei em casa. | *Como* da el motivo, un hecho: *estava*.

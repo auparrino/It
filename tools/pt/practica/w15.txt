@@ -1,0 +1,51 @@
+# 0
+E | Eu ___ em Botafogo quando era criança. | morava / morei / moro | Una costumbre de entonces: *morava*, vivía.
+E | A gente ___ na rua todo dia. | brincava / brincou / brincávamos | *A gente* va como «él»: *brincava*.
+H | Eles ___ cedo. (acordar) | acordavam | *-avam*, con *v* y con *m*.
+H | O meu avô ___ jornais. (vender) | vendia | *Vender*: *-ia*, *vendia*.
+Q | Pasalo a «antes». | Eu trabalho num banco. | Antes eu trabalhava num banco. ~ Eu trabalhava num banco. | *Trabalho* → *trabalhava*.
+Q | Pasalo a «antes». | Nós comemos na casa da avó. | Antes nós comíamos na casa da avó. ~ Nós comíamos na casa da avó. | Con *nós* lleva tilde: *comíamos*.
+X | Eu {jugaba=brincava} na rua. | Jugar, de chico, es *brincar*. Y «-aba» se escribe con *v*.
+T | Antes yo fumaba. | Antes eu fumava. ~ Eu fumava antes. ~ Antigamente eu fumava. | *Fumava*, con *v*.
+T | Mis abuelos vivían en Córdoba. | Os meus avós moravam em Córdoba. ~ Meus avós moravam em Córdoba. | *Moravam*, y los abuelos son *avós*.
+# 1
+E | Quando eu ___ criança, gostava de futebol. | era / fui / estava | «Cuando era chico»: *era*.
+E | A casa ___ um quintal grande. | tinha / tinham / teve | «Tenía»: *ter* hace *tinha*.
+H | Todo domingo eles ___ almoçar com a gente. (vir) | vinham | *Vir* hace *vinha, vinham*: «venían».
+H | Eu ___ os livros na mochila. (pôr) | punha | *Pôr* hace *punha*: «ponía».
+X | Eu {tenía=tinha} medo do mar. | *Ter*: *eu tinha*, con *nh*.
+T | Cuando era chica, tenía un gato. | Quando eu era criança, tinha um gato. ~ Quando eu era criança, eu tinha um gato. ~ Quando eu era pequena, tinha um gato. ~ Quando eu era pequena, eu tinha um gato. ~ Quando era criança, tinha um gato. | *Era* y *tinha*: los dos pintan el fondo.
+# 2
+E | ___ três da tarde e fazia sol. | Eram / Era / Foram | La hora, en el pasado: *eram três*.
+E | Eu ___ oito anos. | tinha / era / estava com | La edad se «tiene»: *tinha oito anos*.
+P | *Todo sábado a gente ia ao cinema*. ¿Cuántas veces? | Todo sábado a gente ia ao cinema. | muchas: era una costumbre / una sola / no se sabe si fueron | *Ia* es «íbamos»: algo que se repetía.
+T | Hacía mucho calor. | Fazia muito calor. ~ Estava muito calor. ~ Fazia um calor danado. | *Fazia*: el clima de fondo.
+T | Yo iba a la playa todos los sábados. | Eu ia à praia todo sábado. ~ Eu ia à praia todos os sábados. ~ Todo sábado eu ia à praia. ~ Todos os sábados eu ia à praia. | *Ia*, de *ir*: una costumbre.
+# 3
+E | Chovia muito, mas nós ___ à praia. | fomos / íamos / vamos | Pasó y hace avanzar la historia: *fomos*.
+E | Eu ___ em Niterói dez anos. (ya terminó) | morei / morava / moro | Con un tiempo cerrado, diez años, va *morei*.
+Q | Contalo: un verbo es el fondo y el otro, lo que pasó. | (fazer) frio, mas a gente (nadar). → ___ frio, mas a gente ___. | Fazia || nadou | El frío es el fondo; nadar es lo que pasó.
+Q | Contalo: un verbo es el fondo y el otro, lo que pasó. | Eu (ter) vinte anos quando (conhecer) a Ana. → Eu ___ vinte anos quando ___ a Ana. | tinha || conheci | La edad es el fondo; conocerla pasó una vez.
+T | Llovía, pero fuimos a la playa. (con «a gente») | Chovia, mas a gente foi à praia. ~ Estava chovendo, mas a gente foi à praia. | *Chovia*, el fondo; *foi*, lo que pasó.
+# 4
+E | Eu estava ___ quando você ligou. | dormindo / dormir / dormido | *Estava* + *-ndo*: lo que estaba pasando.
+E | A gente estava jantando quando a luz ___. | acabou / acabava / acaba | Lo que corta la escena: *acabou*.
+Q | Uní las dos con «quando». | Eu estava cozinhando. O telefone tocou. | Eu estava cozinhando quando o telefone tocou. ~ Quando o telefone tocou, eu estava cozinhando. | *Estava cozinhando* es el fondo; *tocou*, lo que lo corta.
+T | Estaba leyendo cuando llegaste. | Eu estava lendo quando você chegou. ~ Estava lendo quando você chegou. | *Estava lendo*, y *você chegou*.
+X | Enquanto ela {cozinhou=cozinhava}, eu punha a mesa. | Las dos cosas pasaban a la vez: *cozinhava*.
+# 5
+P | *Eu soube ontem*. ¿Qué quiere decir? | Eu soube ontem. | me enteré ayer / lo sabía desde antes / ayer lo sabía todo | *Soube* es el momento en que te enterás. *Sabia* es saberlo.
+E | Eu ___ o Rafa na festa do sábado. (nos presentaron) | conheci / conhecia / conheço | Pasó ese día: *conheci*.
+E | Eu já ___ o Rafa antes da festa. | conhecia / conheci / conheceria | Lo tenías conocido de antes: *conhecia*.
+# 6
+E | Ela ___ vermelha de vergonha. | ficou / virou / esteve | «Se puso colorada»: *ficou*.
+E | Quando soube, eu ___ muito triste. | fiquei / virei / estive | «Me puse triste» es *fiquei triste*.
+X | Ele {se pôs=ficou} nervoso. | «Ponerse» de un ánimo es *ficar*.
+T | Me puse muy contento. | Fiquei muito feliz. ~ Eu fiquei muito feliz. ~ Fiquei muito contente. ~ Eu fiquei muito contente. | *Ficar* + ánimo, sin *me*.
+# 7
+E | Começou ___ chover. | a / de / em | Empezar **a**: igual que en castellano.
+E | Parei ___ fumar no ano passado. | de / a / em | «Dejar de» es *parar de*.
+E | Ela voltou ___ estudar. | a / de / para | «Volvió **a** estudiar»: *voltou a*.
+X | {Deixei a=Deixei de} comer carne. | *Deixar de*, como «dejar de».
+T | De repente empezó a llover. | De repente começou a chover. | *Começou a*, con *ç*.
+D | Eu estava dormindo quando você ligou. | *Estava dormindo* y *ligou*: el fondo y lo que lo corta.

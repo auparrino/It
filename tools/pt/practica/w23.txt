@@ -1,0 +1,49 @@
+# 0
+Q | Escribí la forma que va después de «quero que você». | fazer → ___ | faça | Sale de *eu faço*: *faça*.
+Q | Escribí la forma que va después de «quero que você». | falar → ___ | fale | Los en *-ar* cruzan a *-e*: *fale*.
+Q | Escribí la forma que va después de «quero que você». | vir → ___ | venha | Sale de *venho*: *venha*.
+Q | Escribí la forma que va después de «quero que você». | trazer → ___ | traga | Sale de *trago*: *traga*, no «traiga».
+Q | Escribí la forma que va después de «quero que você». | ver → ___ | veja | Sale de *vejo*: *veja*.
+H | Quero que você me ___ a verdade. (dizer) | diga | Sale de *digo*: *diga*.
+H | Espero que vocês ___ bem. (dormir) | durmam | Sale de *durmo*: *durmam*.
+X | Quero que ela {haga=faça} o jantar. | *Fazer*: *faço*, *faça*.
+# 1
+E | Tomara que ___ verdade! | seja / é / esteja | «Ojalá sea verdad»: *ser* → *seja*.
+H | Quero que você ___ comigo. (ir) | vá | *Ir* → *vá*, con tilde.
+H | É bom que eles ___ a verdade. (saber) | saibam | *Saber* → *saiba, saibam*.
+X | Tomara que {sea=seja} fácil. | *Ser* → *seja*.
+# 2
+H | Espero que você ___ mais um pouco. (ficar) | fique | La *c* pasa a *qu* para sonar igual: *fique*.
+H | Tomara que o ônibus ___ logo. (chegar) | chegue | La *g* pasa a *gu*: *chegue*.
+H | Quero que a aula ___ agora. (começar) | comece | La cedilla se cae delante de *e*: *comece*.
+# 3
+E | Espero que você ___ do Rio. | goste / gosta / gostar | Detrás de *espero que*, el verbo cambia: *goste*.
+E | ___ que não chova! | Tomara / Duvido / Acho | «Ojalá que no llueva»: *tomara que*.
+Q | Uní las dos con «quero que». | Você conhece o Rio. → Quero que você ___ o Rio. | conheça | *Conheço* → *conheça*, con *ç*.
+Q | Decilo como deseo, empezando por «Tomara que». | Não chove no domingo. | Tomara que não chova no domingo. | *Chove* pasa a *chova*.
+Q | Decí lo que querés que haga otro. | (Ela vem à festa.) Quero que ela ___ à festa. | venha | *Venho* → *venha*.
+T | Espero que te guste. (el regalo) | Espero que você goste. ~ Espero que goste. | El que gusta sos vos: *você goste*.
+T | Ojalá que ella venga. | Tomara que ela venha. | «Ojalá» es *tomara que*, y siempre cambia el verbo.
+T | Quiero que vengas conmigo. | Quero que você venha comigo. ~ Eu quero que você venha comigo. | *Venha*, y «conmigo», *comigo*.
+X | Quero que você {vem=venha} amanhã. | Detrás de *quero que*, *venha*.
+# 4
+E | É importante que você ___ água. | beba / bebe / beber | Detrás de *é importante que*: *beba*.
+E | É bom ___ oito horas. (en general) | dormir / durma / dorme | No hay *que* ni nadie en particular: el verbo sin cambiar.
+Q | Decíselo a alguien, con «É melhor que você». | ir de metrô | É melhor que você vá de metrô. | *Ir* → *vá*, con tilde: «que vayas».
+T | El médico recomienda que descanse. (yo) | O médico recomenda que eu descanse. | *Descansar* → *descanse*.
+# 5
+E | Talvez ela ___ hoje. | venha / vem / virá | Con *talvez* adelante, siempre: *venha*.
+E | Duvido que ele ___. | saiba / sabe / saber | Dudás: *saiba*.
+Q | Empezá con «Talvez». | Eles estão em casa. | Talvez eles estejam em casa. ~ Talvez estejam em casa. | *Estão* pasa a *estejam*.
+T | Quizás llueva. | Talvez chova. | *Talvez* + *chova*.
+X | Talvez eu {vou=vá} ao cinema. | *Talvez* pide *vá*.
+# 6
+E | Acho que ela ___ em casa. | está / esteja / estar | Opinás que sí: queda como siempre, *está*.
+E | Não acho que ___ uma boa ideia. | seja / é / será | Opinás que no: *seja*.
+Q | Negá la opinión, con «Não acho que». | Acho que ele tem razão. | Não acho que ele tenha razão. | *Tem* pasa a *tenha*, como «no creo que tenga».
+T | Creo que viene. (él) | Acho que ele vem. ~ Eu acho que ele vem. | *Acho que* + el verbo de siempre.
+T | No creo que venga. (él) | Não acho que ele venha. ~ Eu não acho que ele venha. ~ Acho que ele não vem. ~ Não acredito que ele venha. | Con el «no» adelante: *venha*.
+D | Tomara que não chova no sábado. | *Chova*, con *o* abierta: es el deseo.
+D | Espero que você goste do presente. | *Goste*, y no *gosta*: lo pide *espero que*.
+# 3
+E | A minha mãe quer que eu ___ em casa. | fique / fico / ficar | *Quer que* pide *fique*, con *qu*.

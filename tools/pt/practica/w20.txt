@@ -1,0 +1,31 @@
+# 0
+E | Comi ___! | tudo / todo / todos | Solo, sin cosa detrás: *tudo*.
+E | ___ a família veio. | Toda / Tudo / Todo | Con la cosa detrás concuerda: *toda a família*.
+E | Você entendeu ___? | tudo / todo / toda | No acompaña a nada: *tudo*.
+X | Eu trabalho {tudo=todo} dia. | «Todos los días» es *todo dia*. *Tudo* va siempre solo.
+X | {Todo=Tudo} está pronto. | Solo, como «todo está listo»: *tudo*.
+T | Todos mis amigos vinieron. | Todos os meus amigos vieram. ~ Todos meus amigos vieram. | *Todos os meus amigos*, con el artículo.
+# 1
+E | ___ ligou? – Não, ninguém. | Alguém / Algum / Algo | Preguntás por una persona: *alguém*.
+E | Você quer ___? – Não, nada. | alguma coisa / alguém / algum | «Algo»: *alguma coisa*.
+X | Não conheço {nadie=ninguém} aqui. | «Nadie» es *ninguém*.
+T | ¿Hay alguien en casa? | Tem alguém em casa? ~ Há alguém em casa? | «Hay» es *tem*, y «alguien», *alguém*.
+# 2
+E | ___ vi ninguém na festa. | Não / Nem / Nada | Con *ninguém* detrás del verbo hace falta *não* adelante.
+T | No comí nada. | Não comi nada. ~ Eu não comi nada. | Igual que en castellano: *não… nada*.
+# 3
+E | — Não gosto de frio. — Eu também ___. | não / nem / nada | «Yo tampoco»: *eu também não*.
+T | Yo tampoco. (con «também») | Eu também não. | «Yo también no», palabra por palabra.
+X | — Não vou. — Eu {tampouco não=também não}. | Lo que se dice es *eu também não* o *nem eu*.
+# 5
+E | Comi ___, estou cheio. | demais / muita / muitos | «Demasiado» es *demais*, y va detrás.
+E | Tem ___ pessoas aqui. | muitas / muito / muita | Con la cosa detrás concuerda: *muitas pessoas*.
+P | *Esse show foi bom demais!* ¿Le gustó? | Esse show foi bom demais! | sí, muchísimo / no, fue demasiado largo / más o menos | *Bom demais* es un gran elogio.
+# 9
+E | ___ um paga o seu. | Cada / Qualquer / Todo | «Cada uno»: *cada um*.
+E | Pode vir a ___ hora. | qualquer / cada / alguma | «A cualquier hora»: *qualquer hora*.
+X | Quero {um outro=outro} café, por favor. | «Otro» va solo: *outro café*. *Um outro* es «uno distinto».
+# 10
+E | Ela está ___ cansada. | meio / meia / metade | «Medio cansada»: delante de un adjetivo, *meio* no cambia.
+E | Espero há ___ hora. | meia / meio / metade | Con la cosa concuerda: *meia hora*.
+D | Eu também não vi ninguém. | *Também não* es «tampoco», y *ninguém* termina por la nariz.
