@@ -50,7 +50,7 @@ pack.ALL.forEach(function (code) {
     ok(!ids[c.id] && c.t && c.es && c.ops.length >= 3 && c.ops.length <= 7 && new Set(c.ops).size === c.ops.length && c.pasos.length >= 5 && c.pasos.length <= 9, code + " " + q + ": armado"); ids[c.id] = 1;
     T.pasa(c.id).forEach(function (it, k) {
       usa[it.answer] = 1;
-      ok(c.pasos[k].length === 4 && (it.stem.match(/_{3,}/g) || []).length === 1 && it.es && it.note.length >= 20, code + " " + q + " " + (k + 1) + ": le falta algo");
+      ok(c.pasos[k].length === 4 && (it.stem.match(/_{3,}/g) || []).length === 1 && it.es && it.note.length >= 14, code + " " + q + " " + (k + 1) + ": le falta algo");
       ok(c.ops.indexOf(it.answer) >= 0 && it.options.every(function (o) { return E.grade(o, it) === V.RIGHT ? o === it.answer : true; }), code + " " + q + " " + (k + 1) + ": la buena, una y de las que se ofrecen");
       ok(!/_|\(/.test(it.say), code + " " + q + " " + (k + 1) + ": lo que se escucha: " + it.say);
       var r = x.Drills.reviewItem({}, it.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");

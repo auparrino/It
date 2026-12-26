@@ -164,7 +164,57 @@
         ["Mi ___ mia sorella.", "manca", "Extraño a mi hermana.", "Falta ella: *manca*."],
         ["Mi ___ i miei amici.", "mancano", "Extraño a mis amigos.", "Faltan ellos: *mancano*."],
         ["Ci ___ Buenos Aires.", "manca", "Extrañamos Buenos Aires.", "Falta una ciudad: *manca*, aunque la extrañemos varios."],
-        ["Ti ___ due euro?", "mancano", "¿Te faltan dos euros?", "Son dos: *mancano*. Acá sí es «faltar»."]] }
+        ["Ti ___ due euro?", "mancano", "¿Te faltan dos euros?", "Son dos: *mancano*. Acá sí es «faltar»."]] },
+      { id: "it-roma", week: 9, b: 1, t: "A Roma, in Italia, da Marco, al mare", q: "«A»: ¿cuál va con este lugar?", es: "a, in, da, al, dal", ops: ["a", "in", "da", "al", "dal"],
+        dice: { "a": "*A* sola va con ciudades y con *casa*.", "in": "*In* va con países y regiones, y con *ufficio* o *banca*.", "da": "*Da* va con una persona, por su nombre.", "al": "*Al* va con lugares de *il*: *al mare, al cinema*.", "dal": "*Dal* va con una persona de *il*: *dal medico*." }, pasos: [
+        ["Domani vado ___ Roma.", "a", "Mañana voy a Roma.", "Una ciudad: *a*."],
+        ["Domani vado ___ Italia.", "in", "Mañana voy a Italia.", "Un país: *in*, aunque sea «ir»."],
+        ["Domani vado ___ Marco.", "da", "Mañana voy a lo de Marco.", "Una persona: *da*, nuestro «a lo de»."],
+        ["Domani vado ___ mare.", "al", "Mañana voy al mar.", "*Il mare*: *al*."],
+        ["Domani vado ___ medico.", "dal", "Mañana voy al médico.", "Es una persona, aunque en castellano digamos «al»: *dal*."],
+        ["Vivo ___ Milano da due anni.", "a", "Vivo en Milán hace dos años.", "Una ciudad: *a*, también si ya estás ahí."],
+        ["Lavoro ___ Francia.", "in", "Trabajo en Francia.", "Un país: *in*."]] },
+      { id: "it-tempo", week: 9, b: 7, t: "Cuánto dura, desde cuándo, dentro de cuánto", q: "¿Dura, ya empezó, o todavía falta?", es: "per, da, tra", ops: ["per", "da", "tra"],
+        dice: { "per": "*Per* dice cuánto dura.", "da": "*Da* dice que empezó antes y sigue.", "tra": "*Tra* dice cuánto falta." }, pasos: [
+        ["Resto a Roma ___ una settimana.", "per", "Me quedo en Roma una semana.", "Cuánto dura: *per*. En castellano no va nada."],
+        ["Vivo qui ___ tre anni.", "da", "Vivo acá hace tres años.", "Empezó antes y sigue: *da*, con el verbo en presente."],
+        ["Il treno parte ___ dieci minuti.", "tra", "El tren sale en diez minutos.", "Todavía falta: *tra*, no *in*."],
+        ["Studio italiano ___ un mese.", "da", "Estudio italiano hace un mes.", "Empezaste antes y seguís: *da*."],
+        ["Torno ___ due giorni.", "tra", "Vuelvo en dos días.", "Todavía falta: *tra*."],
+        ["Ieri ho aspettato ___ un'ora.", "per", "Ayer esperé una hora.", "Duró una hora y terminó: *per*."]] },
+      { id: "it-mio", week: 17, b: 2, t: "Mi papá, mis hermanos, mi amigo", q: "Con la familia, ¿va el artículo?", es: "mio, il mio, i miei, mia, la mia", ops: ["mio", "il mio", "i miei", "mia", "la mia"],
+        dice: { "mio": "*Mio* solo va con uno de la familia: *mio padre*.", "il mio": "*Il mio* va con todo lo demás, y con la familia si le agregás algo.", "i miei": "*I miei* va con varios, también de la familia.", "mia": "*Mia* sola va con una de la familia: *mia sorella*.", "la mia": "*La mia* va con una cosa, o con la familia si le agregás algo." }, pasos: [
+        ["___ padre è medico.", "mio", "Mi papá es médico.", "Uno solo de la familia: sin artículo."],
+        ["___ amico è medico.", "il mio", "Mi amigo es médico.", "No es de la familia: con artículo."],
+        ["___ fratelli sono a Roma.", "i miei", "Mis hermanos están en Roma.", "Son varios: el artículo vuelve."],
+        ["___ sorella è a Roma.", "mia", "Mi hermana está en Roma.", "Una sola de la familia: sin artículo."],
+        ["___ macchina è rossa.", "la mia", "Mi auto es rojo.", "Una cosa: con artículo, y *macchina* es femenina."],
+        ["___ vecchio zio vive a Napoli.", "il mio", "Mi viejo tío vive en Nápoles.", "Le agregaste *vecchio*: el artículo vuelve."],
+        ["___ zio vive a Napoli.", "mio", "Mi tío vive en Nápoles.", "Uno solo de la familia, sin nada más: sin artículo."]] },
+      { id: "it-che-di", week: 23, b: 0, t: "Más que: di o che", q: "«Que»: ¿cuál va acá?", es: "di, della, che", ops: ["di", "della", "che"],
+        dice: { "di": "*Di* compara dos personas o dos cosas distintas, o va con un número.", "della": "*Della* es *di* pegado a *la*.", "che": "*Che* compara dos cualidades, dos acciones o dos cosas de lo mismo." }, pasos: [
+        ["Marco è più alto ___ Luca.", "di", "Marco es más alto que Luca.", "Dos personas: *di*."],
+        ["Marco è più simpatico ___ bello.", "che", "Marco es más simpático que lindo.", "Dos cualidades de Marco: *che*."],
+        ["Ho più ___ venti libri.", "di", "Tengo más de veinte libros.", "Con un número, *di*."],
+        ["Mi piace più leggere ___ scrivere.", "che", "Me gusta más leer que escribir.", "Dos acciones: *che*."],
+        ["Anna è più giovane ___ sorella.", "della", "Anna es más joven que su hermana.", "Dos personas, y *la sorella* lleva artículo: *della*."],
+        ["Vado più al mare ___ in montagna.", "che", "Voy más al mar que a la montaña.", "Delante de *in*, *che*."]] },
+      { id: "it-potere", week: 24, b: 7, t: "No puedo: no me dejan, no sé, no me sale", q: "«Puedo»: ¿cuál es acá?", es: "posso, so, riesco a", ops: ["posso", "so", "riesco a"],
+        dice: { "posso": "*Posso*: te dejan, o tenés tiempo.", "so": "*So*: lo aprendiste.", "riesco a": "*Riesco a*: lo intentás y te sale." }, pasos: [
+        ["Stasera non ___ uscire: lavoro.", "posso", "Esta noche no puedo salir: trabajo.", "Hay algo que te lo impide: *posso*."],
+        ["Non ___ dormire con questo caldo.", "riesco a", "No puedo dormir con este calor.", "Lo intentás y no te sale: *riesco a*."],
+        ["Non ___ nuotare: non ho mai imparato.", "so", "No sé nadar: nunca aprendí.", "Es algo que se aprende: *so*."],
+        ["La porta è bloccata, non ___ aprirla.", "riesco a", "La puerta está trabada, no puedo abrirla.", "Hacés fuerza y no te sale: *riesco a*."],
+        ["___ fare una domanda?", "posso", "¿Puedo hacer una pregunta?", "Pedís permiso: *posso*."],
+        ["___ cucinare solo la pasta.", "so", "Solo sé cocinar fideos.", "Lo que aprendiste a hacer: *so*."]] },
+      { id: "it-ci-vuole", week: 45, b: 2, t: "Tarda una hora, tardo una hora", q: "¿Hace falta, o tarda alguien?", es: "ci vuole, ci vogliono, ci metto, ci mette", ops: ["ci vuole", "ci vogliono", "ci metto", "ci mette"],
+        dice: { "ci vuole": "*Ci vuole*: hace falta, y es una sola cosa.", "ci vogliono": "*Ci vogliono*: hacen falta varias.", "ci metto": "*Ci metto*: tardo yo.", "ci mette": "*Ci mette*: tarda él, ella o el tren." }, pasos: [
+        ["Per arrivare al mare ___ un'ora.", "ci vuole", "Para llegar al mar hace falta una hora.", "Para cualquiera, y una sola: *ci vuole*."],
+        ["Per arrivare al mare ___ due ore.", "ci vogliono", "Para llegar al mar hacen falta dos horas.", "Son dos: *ci vogliono*."],
+        ["Io ___ dieci minuti a piedi.", "ci metto", "Yo tardo diez minutos caminando.", "Tardás vos: *ci metto*, aunque sean diez."],
+        ["Marco ___ sempre due ore a prepararsi.", "ci mette", "Marco tarda siempre dos horas en prepararse.", "Tarda él: *ci mette*."],
+        ["Per questa torta ___ tre uova.", "ci vogliono", "Para esta torta hacen falta tres huevos.", "También sirve para cosas: son tres."],
+        ["Per fare questo lavoro ___ pazienza.", "ci vuole", "Para este trabajo hace falta paciencia.", "Una sola cosa: *ci vuole*."]] }
     ],
     crece: [
       { id: "it-dipane", week: 21, b: 0, t: "El pan, un poco, nada, un kilo", de: "Compro il pane.", es: "il, del, nada, ne", pasos: [

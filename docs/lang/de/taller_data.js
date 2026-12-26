@@ -155,7 +155,50 @@
         ["Ich weiß nicht, ___ du wartest: auf den Bus oder auf die Bahn?", "worauf", "No sé qué esperás: ¿el colectivo o el tren?", "Preguntás por una cosa: *worauf*."],
         ["Ich weiß nicht, ___ du wartest: auf Paul oder auf Anna?", "auf wen", "No sé a quién esperás: ¿a Paul o a Anna?", "Preguntás por una persona: *auf wen*."],
         ["Bald ist Urlaub! Ich freue mich ___.", "darauf", "¡Pronto son las vacaciones! Las espero con ganas.", "*Sich freuen auf*, y es una cosa: *darauf*."],
-        ["Mein Bruder kommt morgen. Ich freue mich ___.", "auf ihn", "Mi hermano viene mañana. Tengo ganas de verlo.", "Es una persona: *auf ihn*."]] }
+        ["Mein Bruder kommt morgen. Ich freue mich ___.", "auf ihn", "Mi hermano viene mañana. Tengo ganas de verlo.", "Es una persona: *auf ihn*."]] },
+      { id: "de-kein", week: 4, b: 6, t: "No tengo, no vivo, no es", q: "¿Con cuál se niega acá?", es: "nicht, kein, keine, keinen", ops: ["nicht", "kein", "keine", "keinen"],
+        dice: { "nicht": "*Nicht* niega lo que haría falta decir sin *ein*: un verbo, un lugar, cómo es algo.", "kein": "*Kein* niega una cosa de *das*, o una de *der* que no cambió.", "keine": "*Keine* niega una cosa de *die*, o varias.", "keinen": "*Keinen* niega una cosa de *der* que tenés o buscás." }, pasos: [
+        ["Ich habe ___ Hund.", "keinen", "No tengo perro.", "*Der Hund*, y es lo que tenés: *keinen*."],
+        ["Ich habe ___ Zeit.", "keine", "No tengo tiempo.", "*Die Zeit*: *keine*."],
+        ["Ich habe ___ Auto.", "kein", "No tengo auto.", "*Das Auto*: *kein*."],
+        ["Ich wohne ___ in Berlin.", "nicht", "No vivo en Berlín.", "Negás dónde: *nicht*."],
+        ["Das Haus ist ___ groß.", "nicht", "La casa no es grande.", "Negás cómo es: *nicht*."],
+        ["Das ist ___ Problem.", "kein", "No es un problema.", "Sería *ein Problem*: *kein*."],
+        ["Ich habe ___ Geschwister.", "keine", "No tengo hermanos.", "Son varios: *keine*."]] },
+      { id: "de-zu", week: 20, b: 3, t: "A casa, al banco, en lo del panadero", q: "¿Vas, venís o estás? ¿Y adónde?", es: "zum, zur, beim, vom, nach", ops: ["zum", "zur", "beim", "vom", "nach"],
+        dice: { "zum": "*Zum*: vas hacia uno de *der* o *das*.", "zur": "*Zur*: vas hacia una de *die*.", "beim": "*Beim*: ya estás en lo de alguien.", "vom": "*Vom*: venís de ahí.", "nach": "*Nach*: vas a una ciudad, a un país sin artículo, o a casa." }, pasos: [
+        ["Ich gehe ___ Bank.", "zur", "Voy al banco.", "*Die Bank*: *zu der* se junta en *zur*."],
+        ["Ich gehe ___ Bahnhof.", "zum", "Voy a la estación.", "*Der Bahnhof*: *zu dem* se junta en *zum*."],
+        ["Ich fahre ___ Berlin.", "nach", "Voy a Berlín.", "Una ciudad: *nach*, sin artículo."],
+        ["Ich bin gerade ___ Bäcker.", "beim", "Ahora estoy en la panadería.", "Estás en lo de alguien: *beim*."],
+        ["Ich komme gerade ___ Zahnarzt.", "vom", "Vengo del dentista.", "Venís de ahí: *vom*."],
+        ["Um sechs gehe ich ___ Hause.", "nach", "A las seis me voy a casa.", "Hacia casa, siempre *nach Hause*."],
+        ["Kommst du heute ___ Party?", "zur", "¿Venís hoy a la fiesta?", "*Die Party*: *zur*."]] },
+      { id: "de-schon", week: 21, b: 9, t: "Ya, todavía, recién, ya no", q: "¿Cuál va acá?", es: "schon, noch, erst, nicht mehr", ops: ["schon", "noch", "erst", "nicht mehr"],
+        dice: { "schon": "*Schon* es «ya».", "noch": "*Noch* es «todavía».", "erst": "*Erst* es «recién»: más tarde o menos de lo que esperabas.", "nicht mehr": "*Nicht mehr* es «ya no»." }, pasos: [
+        ["Es ist ___ zwölf Uhr, wir müssen gehen!", "schon", "¡Ya son las doce, tenemos que irnos!", "Es más tarde de lo que querías: *schon*."],
+        ["Bleib ruhig, es ist ___ acht Uhr.", "erst", "Tranquilo, son recién las ocho.", "Es más temprano de lo que pensabas: *erst*."],
+        ["Sie ist umgezogen, sie wohnt ___ hier.", "nicht mehr", "Se mudó, ya no vive acá.", "Antes sí, ahora no: *nicht mehr*."],
+        ["Er schläft ___, sei bitte leise.", "noch", "Todavía duerme, no hagas ruido.", "Sigue igual que antes: *noch*."],
+        ["Der Bus kommt ___ in einer Stunde.", "erst", "El colectivo viene recién dentro de una hora.", "Más tarde de lo que querías: *erst*."],
+        ["Bist du ___ fertig? Das war schnell!", "schon", "¿Ya terminaste? ¡Qué rápido!", "Antes de lo que esperabas: *schon*."]] },
+      { id: "de-als-wenn", week: 26, b: 6, t: "Cuando, si, si… o no", q: "¿Una vez, cada vez, o una duda?", es: "als, wenn, ob", ops: ["als", "wenn", "ob"],
+        dice: { "als": "*Als*: «cuando», una sola vez o una época, y ya pasó.", "wenn": "*Wenn*: «si», o «cuando» de cada vez o de lo que viene.", "ob": "*Ob*: «si» de duda, el que se contesta con sí o no." }, pasos: [
+        ["___ ich klein war, wohnten wir in Rosario.", "als", "Cuando era chico, vivíamos en Rosario.", "Una época que ya pasó: *als*."],
+        ["___ ich Zeit habe, koche ich gern.", "wenn", "Cuando tengo tiempo, me gusta cocinar.", "Cada vez que pasa: *wenn*."],
+        ["Ich weiß nicht, ___ er heute kommt.", "ob", "No sé si viene hoy.", "Una duda de sí o no: *ob*."],
+        ["___ es morgen regnet, bleiben wir zu Hause.", "wenn", "Si mañana llueve, nos quedamos en casa.", "Es una condición, no una duda: *wenn*."],
+        ["Ich war so froh, ___ du gestern angerufen hast!", "als", "¡Me puse tan contento cuando llamaste ayer!", "Una sola vez, ayer: *als*."],
+        ["Frag sie, ___ sie mitkommen will.", "ob", "Preguntale si quiere venir.", "Se contesta con sí o no: *ob*."],
+        ["Immer ___ wir Oma besuchten, gab es Kuchen.", "wenn", "Siempre que visitábamos a la abuela, había torta.", "Pasó muchas veces: *wenn*, aunque sea pasado."]] },
+      { id: "de-deshalb", week: 34, b: 3, t: "Porque, por eso, aunque, igual", q: "¿Causa, consecuencia o al revés de lo que esperabas? Y mirá el verbo.", es: "weil, deshalb, obwohl, trotzdem", ops: ["weil", "deshalb", "obwohl", "trotzdem"],
+        dice: { "weil": "*Weil* da la causa, y manda el verbo al final.", "deshalb": "*Deshalb* es «por eso», con el verbo en seguida.", "obwohl": "*Obwohl* es «aunque», y manda el verbo al final.", "trotzdem": "*Trotzdem* es «igual», con el verbo en seguida." }, pasos: [
+        ["Er bleibt zu Hause, ___ er krank ist.", "weil", "Se queda en casa porque está enfermo.", "Es la causa, y *ist* está al final: *weil*."],
+        ["Er ist krank, ___ bleibt er zu Hause.", "deshalb", "Está enfermo, por eso se queda en casa.", "Es lo que sale de ahí, con *bleibt* en seguida: *deshalb*."],
+        ["Er geht zur Arbeit, ___ er krank ist.", "obwohl", "Va a trabajar aunque está enfermo.", "No es lo que esperabas, y *ist* está al final: *obwohl*."],
+        ["Er ist krank, ___ geht er zur Arbeit.", "trotzdem", "Está enfermo, e igual va a trabajar.", "No es lo que esperabas, con *geht* en seguida: *trotzdem*."],
+        ["Ich lerne Deutsch, ___ ich in Wien arbeiten will.", "weil", "Estudio alemán porque quiero trabajar en Viena.", "Es la causa, y *will* está al final."],
+        ["Ich habe wenig Geld, ___ reise ich viel.", "trotzdem", "Tengo poca plata, e igual viajo mucho.", "Con poca plata no lo esperabas: *trotzdem*."]] }
     ],
     crece: [
       { id: "de-guter", week: 19, b: 3, t: "Un buen trabajo", de: "Der Job ist gut.", es: "el mismo adjetivo, cuatro finales", pasos: [

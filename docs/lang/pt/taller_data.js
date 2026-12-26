@@ -100,7 +100,47 @@
         ["Conheço ___ a cidade.", "toda", "Conozco toda la ciudad.", "Acompaña a *a cidade*: *toda*."],
         ["___ os meus amigos vieram.", "todos", "Todos mis amigos vinieron.", "Acompaña a varios: *todos*."],
         ["Está ___ bem com você?", "tudo", "¿Está todo bien con vos?", "«Todo», sin ninguna cosa al lado: *tudo*."],
-        ["A família ___ veio à festa.", "toda", "Toda la familia vino a la fiesta.", "Detrás de *família*, y la copia: *toda*."]] }
+        ["A família ___ veio à festa.", "toda", "Toda la familia vino a la fiesta.", "Detrás de *família*, y la copia: *toda*."]] },
+      { id: "pt-no", week: 3, b: 3, t: "Pegar: en la, en el, del, de la", q: "¿Qué palabra pegada va acá?", es: "no, na, do, da", ops: ["no", "na", "do", "da"],
+        dice: { "no": "*No* es «en el»: *em* más *o*.", "na": "*Na* es «en la»: *em* más *a*.", "do": "*Do* es «del»: *de* más *o*.", "da": "*Da* es «de la»: *de* más *a*." }, pasos: [
+        ["Moro ___ Rio.", "no", "Vivo en Río.", "Río lleva artículo, *o Rio*: *em* más *o*, *no*."],
+        ["A casa ___ Bia é grande.", "da", "La casa de Bia es grande.", "*A Bia* lleva artículo: *de* más *a*, *da*."],
+        ["O livro está ___ mesa.", "na", "El libro está en la mesa.", "*A mesa*: *em* más *a*, *na*."],
+        ["O carro ___ Pedro é azul.", "do", "El auto de Pedro es azul.", "*O Pedro*: *de* más *o*, *do*."],
+        ["Estou ___ praia.", "na", "Estoy en la playa.", "*A praia*: *na*."],
+        ["Gosto ___ praia.", "da", "Me gusta la playa.", "*Gostar de*: *de* más *a*, *da*."]] },
+      { id: "pt-porque", week: 8, b: 1, t: "Los cuatro «por qué»", q: "Suenan casi igual. ¿Cuál se escribe acá?", es: "por que, porque, por quê, porquê", ops: ["por que", "porque", "por quê", "porquê"],
+        dice: { "por que": "*Por que*, separado, pregunta, al principio o en el medio.", "porque": "*Porque*, junto, contesta.", "por quê": "*Por quê*, con sombrerito, cierra la pregunta.", "porquê": "*Porquê*, junto y con sombrerito, es una cosa: «el porqué»." }, pasos: [
+        ["___ você está triste?", "por que", "¿Por qué estás triste?", "Pregunta, y sigue la frase: separado."],
+        ["Estou triste ___ choveu.", "porque", "Estoy triste porque llovió.", "Contesta: junto."],
+        ["Você está triste ___?", "por quê", "¿Estás triste por qué?", "La pregunta termina ahí: separado y con sombrerito."],
+        ["Não sei o ___ da demora.", "porquê", "No sé el porqué de la demora.", "Lleva *o* adelante: es una cosa."],
+        ["Não sei ___ ele não veio.", "por que", "No sé por qué no vino.", "Es una pregunta adentro de otra frase: separado."],
+        ["Não fui ___ estava cansado.", "porque", "No fui porque estaba cansado.", "Da la razón: junto."]] },
+      { id: "pt-dele", week: 10, b: 2, t: "Tu casa, la casa de él, de ella, de ellos", q: "«Su»: ¿de quién es?", es: "seu, dele, dela, deles", ops: ["seu", "dele", "dela", "deles"],
+        dice: { "seu": "*Seu* se entiende como «tu»: del que te escucha.", "dele": "*Dele* es de él.", "dela": "*Dela* es de ella.", "deles": "*Deles* es de ellos." }, pasos: [
+        ["Qual é o ___ telefone?", "seu", "¿Cuál es tu teléfono?", "Le hablás a la persona: *seu*."],
+        ["O Rafa veio com a irmã ___.", "dele", "Rafa vino con su hermana.", "La hermana de él: *dele*, aunque *irmã* sea femenina."],
+        ["A Bia veio com o irmão ___.", "dela", "Bia vino con su hermano.", "El hermano de ella: *dela*. Mira al dueño, no a la cosa."],
+        ["Os meninos perderam o cachorro ___.", "deles", "Los chicos perdieron su perro.", "El perro de ellos: *deles*."],
+        ["Você trouxe o ___ livro?", "seu", "¿Trajiste tu libro?", "Le hablás a la persona: *seu*."],
+        ["O Pedro mora com a mãe ___.", "dele", "Pedro vive con su mamá.", "La mamá de él: *dele*."]] },
+      { id: "pt-for", week: 27, b: 3, t: "Cuando vaya, cuando venga, si ve", q: "¿De qué verbo es esta forma?", es: "for, vier, vir, tiver", ops: ["for", "vier", "vir", "tiver"],
+        dice: { "for": "*For* es de *ir* y de *ser*.", "vier": "*Vier* es de *vir*, venir.", "vir": "*Vir* acá es de *ver*. Se cruza con el verbo «venir».", "tiver": "*Tiver* es de *ter*, tener." }, pasos: [
+        ["Quando eu ___ ao Rio, te ligo.", "for", "Cuando vaya a Río, te llamo.", "Ir: *for*."],
+        ["Quando você ___ aqui, me avisa.", "vier", "Cuando vengas acá, avisame.", "Venir: *vier*."],
+        ["Se você ___ o Rafa, fala com ele.", "vir", "Si ves a Rafa, hablá con él.", "Ver: *vir*. Es la que se cruza."],
+        ["Se eu ___ tempo, passo aí.", "tiver", "Si tengo tiempo, paso por ahí.", "Tener: *tiver*, no *tenho*."],
+        ["Quando eu ___ velho, vou morar na praia.", "for", "Cuando sea viejo, voy a vivir en la playa.", "Ser también da *for*."],
+        ["Se a Ana ___ à festa, traz o bolo.", "vier", "Si Ana viene a la fiesta, trae la torta.", "Venir hacia acá: *vier*."]] },
+      { id: "pt-ha", week: 36, b: 9, t: "Hace dos años, dentro de dos años", q: "¿Mirás para atrás, para adelante, o es una distancia?", es: "há, a, daqui a", ops: ["há", "a", "daqui a"],
+        dice: { "há": "*Há* es «hace»: mira para atrás.", "a": "*A* mide una distancia.", "daqui a": "*Daqui a* es «dentro de»: mira para adelante." }, pasos: [
+        ["Moro aqui ___ dez anos.", "há", "Vivo acá hace diez años.", "Para atrás: *há*."],
+        ["A obra termina ___ dois meses.", "daqui a", "La obra termina dentro de dos meses.", "Para adelante: *daqui a*."],
+        ["O metrô fica ___ dois quarteirões.", "a", "El subte queda a dos cuadras.", "Es una distancia: *a*, sin *h*."],
+        ["Conheci a Bia ___ muito tempo.", "há", "Conocí a Bia hace mucho tiempo.", "Para atrás: *há*."],
+        ["___ uma semana começam as férias.", "daqui a", "Dentro de una semana empiezan las vacaciones.", "Para adelante: *daqui a*."],
+        ["O Rio fica ___ quatrocentos quilômetros de São Paulo.", "a", "Río queda a cuatrocientos kilómetros de San Pablo.", "Una distancia: *a*."]] }
     ],
     crece: [
       { id: "pt-vou", week: 8, b: 2, t: "Voy a viajar", de: "Eu viajo amanhã.", es: "vou, sin «a»", pasos: [

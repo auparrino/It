@@ -122,7 +122,40 @@
         ["Αύριο το πρωί ___ στη Μαρία.", "θα γράψω", "Mañana a la mañana le voy a escribir a María.", "Mañana, una vez: *θα γράψω*."],
         ["Από αύριο ___ στη Μαρία κάθε μέρα.", "θα γράφω", "Desde mañana le voy a escribir a María todos los días.", "Va a ser costumbre: *θα γράφω*."],
         ["Το 2010 ___ ένα βιβλίο.", "έγραψα", "En 2010 escribí un libro.", "Llevó mucho, pero se cuenta como una sola cosa, terminada."],
-        ["___ ένα μήνυμα όταν χτύπησε το τηλέφωνο.", "έγραφα", "Estaba escribiendo un mensaje cuando sonó el teléfono.", "Era lo que estaba pasando de fondo: *έγραφα*."]] }
+        ["___ ένα μήνυμα όταν χτύπησε το τηλέφωνο.", "έγραφα", "Estaba escribiendo un mensaje cuando sonó el teléfono.", "Era lo que estaba pasando de fondo: *έγραφα*."]] },
+      { id: "el-ston", week: 6, b: 0, t: "En el, en la, al, a la", q: "¿Con qué artículo se pega acá?", es: "στον, στην, στο", ops: ["στον", "στην", "στο"],
+        dice: { "στον": "*Στον* va con las de *ο*.", "στην": "*Στην* va con las de *η*.", "στο": "*Στο* va con las de *το*." }, pasos: [
+        ["Ο Νίκος είναι ___ σπίτι.", "στο", "Nikos está en casa.", "*Το σπίτι*: *στο*."],
+        ["Η Μαρία δουλεύει ___ τράπεζα.", "στην", "María trabaja en el banco.", "*Η τράπεζα*: *στην*, aunque «banco» sea masculina."],
+        ["Πάω ___ σταθμό.", "στον", "Voy a la estación.", "*Ο σταθμός*: *στον*. «En» y «a» son lo mismo."],
+        ["Μένω ___ Αθήνα.", "στην", "Vivo en Atenas.", "*Η Αθήνα*: las ciudades también llevan artículo."],
+        ["Το πλοίο είναι ___ λιμάνι.", "στο", "El barco está en el puerto.", "*Το λιμάνι*: *στο*."],
+        ["Τρώμε ___ ταβέρνα.", "στην", "Comemos en la taberna.", "*Η ταβέρνα*: *στην*."]] },
+      { id: "el-den", week: 17, b: 4, t: "Los dos «no»", q: "«No»: ¿cuál va acá?", es: "δεν, μην, όχι", ops: ["δεν", "μην", "όχι"],
+        dice: { "δεν": "*Δεν* niega un verbo: lo que no pasa.", "μην": "*Μην* prohíbe, o va detrás de *να*.", "όχι": "*Όχι* es el «no» que contesta solo." }, pasos: [
+        ["___ ξέρω τον Νίκο.", "δεν", "No conozco a Nikos.", "Niega lo que pasa: *δεν*."],
+        ["___ ανοίξεις την πόρτα!", "μην", "¡No abras la puerta!", "Prohíbe: *μην*."],
+        ["Θέλεις καφέ; – ___, ευχαριστώ.", "όχι", "¿Querés café? — No, gracias.", "Contesta solo: *όχι*."],
+        ["Μπορείς να ___ έρθεις αύριο.", "μην", "Podés no venir mañana.", "Detrás de *να*: *μην*."],
+        ["Αύριο ___ θα έρθω.", "δεν", "Mañana no voy a venir.", "Con *θα*, *δεν*, y va antes."],
+        ["Παιδιά, ___ φύγετε ακόμα!", "μην", "¡Chicos, no se vayan todavía!", "Prohíbe, aunque sean varios: *μην*."]] },
+      { id: "el-treis", week: 18, b: 4, t: "Tres y tres, cuatro y cuatro", q: "El número copia a la cosa: ¿cuál va?", es: "τρεις, τρία, τέσσερις, τέσσερα", ops: ["τρεις", "τρία", "τέσσερις", "τέσσερα"],
+        dice: { "τρεις": "*Τρεις* va con masculinas y femeninas.", "τρία": "*Τρία* va con las de *το*.", "τέσσερις": "*Τέσσερις* va con masculinas y femeninas.", "τέσσερα": "*Τέσσερα* va con las de *το*." }, pasos: [
+        ["Έχω ___ παιδιά. (3)", "τρία", "Tengo tres hijos.", "*Το παιδί*: *τρία*."],
+        ["Περίμενα ___ ώρες. (3)", "τρεις", "Esperé tres horas.", "*Η ώρα*: *τρεις*."],
+        ["Έχω ___ βιβλία. (4)", "τέσσερα", "Tengo cuatro libros.", "*Το βιβλίο*: *τέσσερα*."],
+        ["Έχω ___ φίλους. (4)", "τέσσερις", "Tengo cuatro amigos.", "*Ο φίλος*: *τέσσερις*."],
+        ["Θέλω ___ εισιτήρια. (3)", "τρία", "Quiero tres entradas.", "*Το εισιτήριο*: *τρία*, aunque «entrada» sea femenina."],
+        ["Ήρθαν ___ γυναίκες. (4)", "τέσσερις", "Vinieron cuatro mujeres.", "*Η γυναίκα*: *τέσσερις*."]] },
+      { id: "el-que", week: 24, b: 3, t: "Los «que» y el «si» del griego", q: "«Que» o «si»: ¿cuál va acá?", es: "που, ότι, να, αν", ops: ["που", "ότι", "να", "αν"],
+        dice: { "που": "*Που* describe a la persona o la cosa de antes.", "ότι": "*Ότι* va detrás de lo que se cree, se dice o se sabe.", "να": "*Να* va detrás de lo que se quiere o se pide.", "αν": "*Αν* es el «si» de la duda." }, pasos: [
+        ["Νομίζω ___ ο Νίκος έχει δίκιο.", "ότι", "Creo que Nikos tiene razón.", "Lo que creés: *ότι*."],
+        ["Θέλω ___ έρθει ο Νίκος.", "να", "Quiero que venga Nikos.", "Lo que querés: *να*."],
+        ["Ο άνθρωπος ___ μένει δίπλα είναι γιατρός.", "που", "El hombre que vive al lado es médico.", "Describe a ese hombre: *που*."],
+        ["Δεν ξέρω ___ θα έρθει.", "αν", "No sé si va a venir.", "Una duda de sí o no: *αν*."],
+        ["Ο γιατρός μού είπε ___ πίνω πολύ νερό.", "να", "El médico me dijo que tomara mucha agua.", "No te contó algo: te lo pidió. *Να*."],
+        ["Η Άννα λέει ___ είναι κουρασμένη.", "ότι", "Anna dice que está cansada.", "Lo que cuenta: *ότι*."],
+        ["Το βιβλίο ___ διαβάζω είναι καλό.", "που", "El libro que leo es bueno.", "Dice qué libro: *που*."]] }
     ],
     crece: [
       { id: "el-na", week: 11, b: 0, t: "Quiero comprar, tengo que comprar", de: "Αγοράζω ψωμί.", es: "να, y la otra forma del verbo", pasos: [
