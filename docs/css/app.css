@@ -1329,7 +1329,11 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 .lesdone.sobres .sum-next, .lesdone.sobres .sum-pct { text-align: center; }
 
 /* the end of a round: one way on, and the misses to look at again */
-.sigue { margin-top: 16px; display: grid; gap: 10px; }
+.sigue { margin-top: 20px; padding-top: 16px; border-top: 1.5px solid var(--fil, var(--k-line)); display: grid; gap: 10px; }
+.sigue h2 { margin: 0; }
+.sigue > p { margin: 0; }
+.sigue .btn.wide { text-align: left; }
+.sigue .cnt { font-weight: 500; opacity: .8; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sigue .btn.wide small { display: block; font-weight: 500; opacity: .85; font-size: .78rem; }
 /* «Taller» (taller.js): the places between the words, and the syllables */
 .tl-es { margin: 0 0 12px; color: var(--k-muted); }

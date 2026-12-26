@@ -2722,7 +2722,7 @@
      [
       "Secondo Anna, i genitori di Giorgia hanno già bisogno di assistenza quotidiana.",
       "falso",
-      "se avessero davvero bisogno di assistenza quotidiana, la situazione sarebbe diversa. Da quello che racconti, però, non mi sembra ancora il caso"
+      "se avessero davvero bisogno di assistenza quotidiana, la situazione sarebbe diversa"
      ]
     ],
     "hunt": {
@@ -4611,7 +4611,7 @@
      [
       "Il marito di Teresa sapeva per chi aveva votato la moglie.",
       "falso",
-      "quando il marito le chiese, un po' per scherzo, per chi avesse votato, lei rispose che era una cosa sua."
+      "lei rispose che era una cosa sua"
      ],
      [
       "Rosa votò per la monarchia.",
@@ -7404,7 +7404,7 @@
      [
       "Chiara lavora alla ricerca della materia oscura.",
       "falso",
-      "Chiara studia i neutrini … Altri gruppi, lavorando nelle sale accanto, danno la caccia alla materia oscura"
+      "Altri gruppi, lavorando nelle sale accanto, danno la caccia alla materia oscura"
      ],
      [
       "Davide vorrebbe lasciare il laboratorio dopo il dottorato.",
@@ -9253,7 +9253,7 @@
      [
       "Giorgia parla il dialetto in modo fluente.",
       "falso",
-      "sua nipote Giorgia, diciannove anni, il dialetto lo usa nelle storie su Instagram, per far ridere gli amici. «Non lo parlo bene», ammette"
+      "Non lo parlo bene"
      ],
      [
       "Marta Colonna insegna in un'università del Nord.",

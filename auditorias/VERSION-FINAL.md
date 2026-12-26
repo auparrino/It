@@ -5,6 +5,9 @@ sola, la final. **Lista cerrada:** lo que no está acá no entra, y después de
 publicarla solo se corrigen errores. Lo de la 5.7 (ya hecho, en la rama) sale
 con ella.
 
+**Estado:** cómo va cada punto está en `PLAN-FINAL.md` (bitácora). Las tablas de
+abajo son la medición de la mañana del 26/12, antes de empezar.
+
 Medido sobre lo que ve el alumno (`docs/lang/`), con `tools/audit/` y conteos
 propios; lo que no se pudo medir está dicho.
 

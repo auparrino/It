@@ -77,19 +77,19 @@
     if (!va(round)) return "";
     var c = cuenta(round.week, only), pedido = round.kind === "mas" && round.arg !== "" && round.arg != null ? +round.arg : null;
     var i = pedido != null ? pedido : round.kind === "mas" ? null : de((round.items || []).slice(0, round.n || 99), round.week);
-    var b = c.list.filter(function (x) { return x.i === i; })[0], frase = "Seguir con este bloque", lang = esc(H.lang());
+    var b = c.list.filter(function (x) { return x.i === i; })[0], frase = "Lo mismo · más de este tema", lang = esc(H.lang());
     // that block is all done: the next one with something left
     if (b && !b.left) {
       var sig = c.list.filter(function (x) { return x.left && x.i > b.i; })[0] || c.list.filter(function (x) { return x.left; })[0];
-      if (sig) { b = sig; frase = "✓ Ese bloque está. El que sigue"; }
+      if (sig) { b = sig; frase = "✓ Ese tema está. Más del que sigue"; }
     }
     var otros = c.list.filter(function (x) { return x !== b; });
     var nombre = function (x) { return '<span lang="' + lang + '">' + esc(x.h) + "</span>"; };
     if (!c.of) return "";
-    return '<div class="masbl"><h3>Más ejercicios de esta semana</h3>' +
+    return '<div class="masbl">' +
       (b ? '<button class="btn wide' + (round.kind === "mas" ? "" : " ghost") + '" data-mas="' + b.i + '"><small>' + frase + " · " + quedan(b) + "</small> " + nombre(b) + " →</button>" : "") +
-      '<button class="btn wide' + (b || round.kind !== "mas" ? " ghost" : "") + '" data-mas=""><small>De toda la semana · ' + quedan(c) + "</small> Diez más, mezclados →</button>" +
-      (otros.length ? '<details class="masotros"><summary>Elegir otro bloque</summary><div class="masbl-l">' + otros.map(function (x) {
+      (otros.length || b ? '<details class="masotros"><summary>Otro tema de esta semana, o mezclados</summary><div class="masbl-l">' +
+      '<button class="btn wide' + (b || round.kind !== "mas" ? " ghost" : "") + '" data-mas=""><small>De toda la semana · ' + quedan(c) + "</small> Diez más, mezclados →</button>" + otros.map(function (x) {
         return '<button class="btn ghost wide" data-mas="' + x.i + '"><small>' + quedan(x) + "</small> " + nombre(x) + "</button>";
       }).join("") + "</div></details>" : "") + "</div>";
   }

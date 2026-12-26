@@ -112,6 +112,10 @@ jobs:
         run: node tools/lib/smoke_bloques.js
       - name: El Taller en cada idioma (tools/lib/smoke_taller.js)
         run: node tools/lib/smoke_taller.js
+      - name: Cuánto de cuántos en cada ejercicio (tools/lib/smoke_cuenta.js)
+        run: node tools/lib/smoke_cuenta.js
+      - name: Qué sigue al terminar, y volver a la semana de donde se vino (tools/lib/smoke_sigue.js)
+        run: node tools/lib/smoke_sigue.js
       - name: El alemán en Chromium (tools/lib/smoke_aleman.js)
         run: node tools/lib/smoke_aleman.js
       - name: El griego en Chromium (tools/lib/smoke_griego.js)

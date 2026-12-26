@@ -694,7 +694,33 @@
     if (lampo && !lampo.done) { lampo.done = true; clearInterval(lampo.timer); }
   }
 
+  /* The mission that was opened from the path of a week, and the week: what ends
+     goes back there, not to the week one is in («me voy a la 5 y me devuelve a la 10»). */
+  var origen = null, recien = null;
+  function laMision(o) {
+    var w = course.weeks[o.week - 1];
+    return w ? weekPlan(w).concat(caminoExtra(w, isCurrent(w))).filter(function (x) { return x.kind === o.kind && (x.kind === "play" || String(x.arg == null ? "" : x.arg) === o.arg); })[0] : null;
+  }
+  /* Back on the path from what has no result screen of its own (a case, a listening,
+     a text): what was done, and what follows, said there too. */
+  function recienHtml(w, ps) {
+    var o = origen || recien, x = o && o.week === w.week && !o.ya && !o.visto ? laMision(o) : null;
+    if (!x || !x.done) return "";
+    var i = tocaAhora(w, ps), nx = i >= 0 ? ps[i].next : null;
+    return '<div class="card aviso recien"><p class="muted small">✓ Terminaste: ' + plainText(x.title) + "</p>" +
+      (nx ? '<button class="btn wide" id="siguepaso" data-mk="' + esc(nx.kind) + '" data-ma="' + esc(nx.arg == null ? "" : nx.arg) + '" data-mw="' + w.week + '"><small>Lo que sigue · ' + (nx.kind === x.kind ? "más de lo mismo" : "otra cosa") + "</small> " + plainText(nx.title) + ' → <span class="cnt">' + (nx.cuanto || "") + "</span></button>"
+        : "<p>Lo de esta semana está completo: lo demás es opcional.</p>") + "</div>";
+  }
+  function aLaSemana() {
+    var wk = origen ? origen.week : view.week, w = course.weeks[wk - 1];
+    recien = origen;
+    if (w && isCurrent(w)) { var o = origen; go("oggi"); if (o) { recien = o; render(); } return; }
+    origen = null; stopLampo();
+    view.week = wk; view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0);
+  }
+
   function go(tab) {
+    origen = recien = null;
     stopLampo();
     if (tab === "biblio" && window.Buscador) Buscador.reset();       // the shelves, not the last search
     if (tab === "percorso") trailW = 0;
@@ -1568,7 +1594,7 @@
     });
     return '<div class="cam">' +
       '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night(), week: w.week }) +
-        (o.top ? '<div class="over">' + o.top + "</div>" : "") +
+        (o.top || recien || origen ? '<div class="over">' + (recienHtml(w, ps) || "") + (o.top || "") + "</div>" : "") +
         Camino.sendero(nodes, { w: trailWidth(), night: night() }) + "</div>" +
       '<div class="cam-side">' + todoHtml(w, o) + (o.side || "") + "</div></div>";
   }
@@ -3146,7 +3172,7 @@
         '<p class="muted">' + (pct === 100 ? "" :
           pct >= 70 ? "Bien. Lo que fallaste vuelve mañana en el repaso, con su regla." :
           "Lo que fallaste vuelve mañana en el repaso, con su regla. La práctica de la semana la vuelve a pedir.") + "</p>" +
-        (nextStepHtml(w.week, '<button class="tab" id="lesback">Volver a la semana</button>') ||
+        (nextStepHtml(w.week, null) ||
         '<div class="row centerrow" style="margin-top:14px">' +
         (nextS != null && !partDone ? '<button class="btn" id="lesnextpart" data-part="' + nextS + '">📘 Lección ' + (nextS + 1) + " →</button>" :
           '<button class="btn" id="lesplay">🎯 A entrenar' + (psd ? " esta parte" : "") + "</button>" +
@@ -3268,13 +3294,6 @@
     var m = alterna(weekPlan(w).filter(function (x) { return !x.done && !x.opt; })), i = -1;
     if (m) ps.forEach(function (p, k) { if (i < 0 && !p.done && p.next && p.next.kind === m.kind && p.next.arg === m.arg) i = k; });
     return i >= 0 ? i : ac;
-  }
-  function aire() {
-    var x = Expediente.now(state, state.unlocked || 1), p = window.Puntate ? Puntate.now(state, Math.min(state.unlocked || 1, 52)) : null, e;
-    if (x) return { kind: "expediente", id: x.c.id, t: x.c.emoji + " " + x.c.title };
-    if (p && p.ep && p.st === "open") return { kind: "puntata", id: p.ep.id, t: p.ep.emoji + " " + p.ep.title };
-    e = unreadReading();
-    return e ? { kind: "ep", id: e.id, t: (e.emoji || "📖") + " " + e.title } : null;
   }
   function cutNote() {
     return largo() ? '<p class="note cutnote">☕ Llevás ' + runScreens + " pantallas seguidas: buen punto para cortar. Lo que sigue te espera en la pantalla de inicio.</p>" : "";
@@ -3670,6 +3689,9 @@
     var pd = loadPending();
     if (pd && pd.type === "round" && pd.week === view.week && ((kind === "play" && pd.round.kind === "practica") || (pd.round.kind === kind && String(pd.round.arg || "") === String(arg || "")))) return resumePending();
     var w = course.weeks[view.week - 1];
+    origen = { kind: kind, arg: arg == null ? "" : String(arg), week: view.week };
+    recien = null;
+    origen.ya = !!(laMision(origen) || {}).done;
     if (kind === "lez") startLezione(arg != null ? +arg : undefined);
     else if (kind === "vocab" || kind === "vocab2" || kind === "vocab3") startRound(kind);
     else if (kind === "play") {
@@ -4032,7 +4054,7 @@
       arg: arg,
       // A round that starts from the week (its briefing, its challenges, its
       // lesson's «A entrenar», a reading opened from it) goes back to the week.
-      from: view.screen === "briefing" || view.screen === "sfide" || view.screen === "lezione" ||
+      from: origen && origen.week === view.week || view.screen === "briefing" || view.screen === "sfide" || view.screen === "lezione" ||
             (view.screen === "lettura" && view.epFrom === "briefing") ? "briefing" :
             view.screen === "lettura" && view.epFrom === "hoy" ? "hoy" : null,
       items: items,
@@ -6175,25 +6197,45 @@
       (why ? "<small>" + mk(why) + "</small>" : "") + "</li>";
   }
 
-  /* The end of a lesson or of a round of the week: one button, the step the
-     path marks (there were three «what follows»: tomorrow's lesson, a reading
-     and the next round), and the way out. */
-  // extra: a small button of the last row; under: what goes right below the main one
-  function nextStepHtml(week, extra, under) {
-    var w = course.weeks[week - 1], left = w && !w.boss ? weekPlan(w).filter(function (x) { return !x.done && !x.opt; }) : [];
+  /* The end of a lesson or of an exercise of the week: always the same three
+     ways, in the same order, and each one says what it is: what follows (and
+     whether it is more of the same or something else), the same again, and back
+     to the week one came from (the week is said: it may not be the current one).
+     igual: { id, t, sub, ya } the same again (ya: it is what is advised);
+     under: more of a block of the lesson (bloques.js). */
+  function nextStepHtml(week, igual, under) {
+    var w = course.weeks[week - 1];
     if (!w || w.boss) return "";
-    var nm = alterna(left), air = largo() && (round || {}).kind !== "lettura" ? aire() : null, P = nm && nm.kind === "play" && window.Rondas ? Rondas.plan(state, w.week) : null;
-    var name = !nm ? "" : P && P.next ? "Ronda " + (P.list.indexOf(P.next) + 1) + ": " + P.next.name.toLowerCase() + ", " + P.next.n + " ejercicios" : String(nm.title).replace(/<[^>]+>/g, "");
-    if (P && P.next && round && round.kind === "practica" && P.next.id === round.arg && view.screen === "risultato") name = "Repetir la ronda, con otros ejercicios";
-    return '<div class="sigue">' + (nm
-      ? '<button class="btn wide" id="siguepaso" data-mk="' + esc(nm.kind) + '" data-ma="' + esc(nm.arg == null ? "" : nm.arg) + '" data-mw="' + w.week + '"><small>Sigue</small> ' + esc(name) + " →</button>"
-      : '<p class="note">✓ La semana ' + w.week + ' está completa.</p><button class="btn wide" id="backweek">Ver el camino →</button>') + (under || "") +
-      (largo() ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar" + (air ? " o para cambiar de aire" : "") + ". Queda todo guardado.</p>" : "") +
-      (air ? '<button class="btn ghost wide" id="aire" data-ak="' + air.kind + '" data-ai="' + esc(air.id) + '"><small>Cambiar de aire</small> <span lang="' + LG.tts + '">' + esc(air.t) + "</span></button>" : "") +
-      // who already knows it does not have to go through everything
-      (nm && nm.kind !== "play2" && w.week >= DOMINA_GATE && lessonRead(w.week) && !weekStat(w.week).dominated && runKinds.length
-        ? '<p class="muted small">¿Ya lo sabés? <button class="linkish" id="saltar" data-mw="' + w.week + '">Dominala: 20 preguntas y se abre la semana ' + Math.min(NW(), w.week + 1) + "</button></p>" : "") +
-      '<div class="row centerrow"><button class="btn ghost" id="cutstop">Listo por hoy</button>' + (extra || "") + "</div></div>";
+    var cur = isCurrent(w), plan = conCuenta(weekPlan(w), w), req = plan.filter(function (x) { return !x.opt; }), left = req.filter(function (x) { return !x.done; });
+    var K = view.screen === "risultato" && round ? round.kind : view.screen === "lezione" ? "lez" : origen ? origen.kind : "", KM = K === "practica" ? "play" : K === "domina" ? "play2" : K;
+    var nm = alterna(left), P = nm && nm.kind === "play" && window.Rondas ? Rondas.plan(state, w.week) : null, name = "", sub = "", cap = "", mismo = false;
+    // nothing required left: something optional of the same step, then any other
+    var opc = !nm;
+    if (opc) {
+      var ex = plan.concat(conCuenta(caminoExtra(w, cur), w)).filter(function (x) { return !x.done && x.opt && !(x.kind === KM && round && String(x.arg || "") === String(round.arg || "")); });
+      nm = ex.filter(function (x) { return x.kind === KM; })[0] || ex.filter(function (x) { return Camino.paso(x) === Camino.paso({ kind: KM }); })[0] || ex[0] || null;
+    }
+    if (nm) {
+      name = P && P.next ? "Ronda " + (P.list.indexOf(P.next) + 1) + " de " + P.list.length + ": " + P.next.name.toLowerCase() : plainText(nm.title);
+      sub = nm.cuanto || "";
+      mismo = nm.kind === KM;
+      cap = "Lo que sigue · " + (mismo ? (KM === "lez" ? "otra lección" : KM === "play" ? "la misma práctica" : "más de lo mismo") : "otra cosa") + (opc ? " · opcional" : "");
+    }
+    if (P && P.next && K === "practica" && P.next.id === round.arg) { igual = { id: "again", t: "Repetir esta ronda, con otros ejercicios", sub: "", ya: true }; nm = null; }
+    // the words and the phrases go on where they were: «lo mismo» is what follows
+    if (igual && nm && mismo && /^(vocab|vocab2|vocab3|scene)$/.test(KM) && String(nm.arg || "") === String(round && round.arg || "")) igual = null;
+    // the same again is called by its name, the one it had on the path
+    if (igual && !igual.ya && round) { var yo = plan.concat(caminoExtra(w, cur)).filter(function (x) { return x.kind === KM && String(x.arg || "") === String(round.arg || ""); })[0]; if (yo && !/^(play2|ep)$/.test(KM)) igual.t = plainText(yo.title); }
+    var b = function (cls, attr, c, t, u) { return '<button class="btn wide' + cls + '" ' + attr + "><small>" + esc(c) + "</small> " + esc(t) + (u ? ' <span class="cnt">' + esc(u) + "</span>" : "") + "</button>"; };
+    var bn = nm ? b(igual && igual.ya ? " ghost" : "", 'id="siguepaso" data-mk="' + esc(nm.kind) + '" data-ma="' + esc(nm.arg == null ? "" : nm.arg) + '" data-mw="' + w.week + '"', cap, name + " →", sub) : "";
+    var bi = igual ? b(igual.ya || !nm ? "" : " ghost", 'id="' + igual.id + '"', "Lo mismo otra vez", igual.t, igual.sub) : "";
+    var falta = left.length ? "Te " + (left.length === 1 ? "queda 1 cosa" : "quedan " + left.length + " cosas") + " de esta semana." : "✓ Lo de esta semana está completo" + (nm ? ": lo que sigue es opcional." : ".");
+    return '<section class="sigue" aria-labelledby="sigue-t"><h2 id="sigue-t">¿Cómo seguís?</h2><p class="muted small">Semana ' + w.week + (cur ? "" : w.week < (state.unlocked || 1) ? ", una anterior" : "") + ". " + falta + "</p>" +
+      (igual && igual.ya ? bi + bn : bn + bi) + (under || "") +
+      '<button class="btn ghost wide" id="backweek"><small>Volver</small> ← Semana ' + w.week + ": todo lo que tiene</button>" +
+      (!cur && state.phase !== "mantenimiento" ? '<button class="linkish" id="amisemana">Ir a tu semana, la ' + Math.min(state.unlocked || 1, NW()) + "</button>" : "") +
+      (largo() ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar. Queda todo guardado. " + '<button class="linkish" id="cutstop">Listo por hoy</button></p>' : "") +
+      "</section>";
   }
 
   function bossTitle(r) {
@@ -6203,6 +6245,7 @@
 
   function renderRisultato() {
     var r = view.result;
+    if (origen) origen.visto = true;            // its own «¿Cómo seguís?» says it
     var title = round.kind === "boss"
       ? bossTitle(r)
       : r.pct >= 90 ? UI.great : r.pct >= 70 ? UI.good : "💪 Sesión terminada";
@@ -6300,9 +6343,9 @@
 
     // a round of the week: one way on, the step the path marks
     var mas = window.Bloques ? Bloques.html(round, partItems(course.weeks[round.week - 1])) : "";
-    var sigue = (round.from === "briefing" || round.kind === "practica" || round.kind === "mas") && round.kind !== "boss" ? nextStepHtml(round.week || view.week, mas ? "" : '<button class="tab" id="again">Otra ronda igual</button>', round.kind === "mas" ? "" : mas) : "";
-    // who asked for more of a block goes on with it; the others, with the path
-    if (sigue && round.kind === "mas") return html + mas + sigue.replace('class="btn wide"', 'class="btn ghost wide"') + "</div>";
+    var KN = { crece: "la misma frase", pieza: "la misma pieza", lettura: "las preguntas de la lectura", domina: "otras " + Drills.dominaSize(weekStat(round.week)) + " preguntas" };
+    var otra = round.kind === "mas" ? null : round.kind === "practica" ? null : { id: "again", t: "Otra ronda de " + (KN[round.kind] || "«" + (KIND_NAME[round.kind] || "lo mismo") + "»"), sub: round.n + " preguntas", ya: r.pct < 60 && round.kind !== "lettura" };
+    var sigue = (round.from === "briefing" || round.kind === "practica" || round.kind === "mas") && round.kind !== "boss" ? nextStepHtml(round.week || view.week, otra, mas) : "";
     if (sigue) return html + sigue + "</div>";
     html += mas;
     var rowH = cutNote() + '<div class="row" style="margin-top:16px">' +
@@ -7592,13 +7635,6 @@
     on("#gym", function () { startRound("gym"); });
     on("#vocab", function () { startRound("vocab"); });
     on("#lez", function () { startLezione(); });
-    on("#saltar", function () { view.week = +$("#saltar").dataset.mw; view.tab = "percorso"; goMission("play2"); });
-    on("#aire", function () {
-      var b = $("#aire"), k = b.dataset.ak;
-      runScreens = 0; runKinds = []; runT0 = Date.now();
-      view.ep = b.dataset.ai; view.epFrom = "hoy";
-      showScreen(k === "ep" ? "lettura" : k);
-    });
     on("#lesnextpart", function () { var b = $("#lesnextpart"); startLezione(+b.dataset.part); });
     on("#play2", function () { goMission("play"); });
     document.querySelectorAll("[data-m]").forEach(function (b) {
@@ -7642,7 +7678,8 @@
     });
     on("#topercorso", function () { go("percorso"); });
     on("#backweek", function () {
-      view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0);
+      if (!origen && round && view.screen === "risultato") view.week = round.week;
+      aLaSemana();
       // land on the step that follows
       var nextM = app().querySelector(".paso.ac");
       if (nextM && nextM.scrollIntoView) nextM.scrollIntoView({ block: "center" });
@@ -7650,6 +7687,7 @@
     on("#lesnext", lesNext);
     on("#lesgo", function () { les.pause = false; render(); window.scrollTo(0, 0); });
     on("#cutstop", function () { go("oggi"); });
+    on("#amisemana", function () { go("oggi"); });
     on("#lescut", function () { les.pause = false; savePending(); go("oggi"); toast("Guardado: la seguís desde «Dejaste algo a medias».", 3000); });
     on("#lesquit", function () { if (les && les.i > 0 && les.i < les.steps.length) savePending(); else clearPending(); view.screen = "briefing"; render(); });
     on("#resume", resumePending);
@@ -7725,7 +7763,7 @@
       if (round.kind === "trampas" && window.Capas) { Capas.openSub("trampas"); return; }   // back to the lists (trampas.js)
       if (round.kind === "cual" && window.Capas) { Capas.openSub("cual"); return; }           // back to the index (cual.js)
       if (round.kind === "flojo" && window.Referencia) { Referencia.openGram(); return; }     // back to the map (referencia.js)
-      if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
+      if (round.from === "briefing") { view.week = round.week; aLaSemana(); }
       else if (round.from === "hoy") go("oggi");
       // begun on the path (or taken up again from it): back to the path, not to a shelf never opened
       else if ((view.tab === "oggi" || view.tab === "percorso") && round.kind !== "sfida" && round.kind !== "esame") go("oggi");
@@ -10262,8 +10300,8 @@
   });
   // Las capas (capas.js): «Consultar» y las misiones de la Biblioteca y de Tres vueltas.
   // the cards of the prepositions, and reading while choosing (4.0)
-  var backTo = function () { return view.tab === "percorso" ? "a la semana" : view.tab === "oggi" ? UI.today : TABS[1][2]; };
-  var leave = function () { if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
+  var backTo = function () { return origen ? "a la semana " + origen.week : view.tab === "percorso" ? "a la semana" : view.tab === "oggi" ? UI.today : TABS[1][2]; };
+  var leave = function () { if (origen) return aLaSemana(); if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
   Prep.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
     open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); }, crase: function () { showScreen("crase"); } });
   Verbos.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
