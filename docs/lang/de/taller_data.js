@@ -102,7 +102,7 @@
       [20, 3, "Beim *essen* sprechen wir viel.", "Mientras comemos, hablamos mucho.", "*Beim* es *bei dem*: hay un artículo adentro, así que *Essen* es una cosa."],
       [25, null, "Das *leben* ist schön.", "La vida es linda.", "*Das Leben* es la vida. Lo que hacés, *leben*, va con minúscula."],
       [27, 6, "Das *rauchen* ist hier verboten.", "Está prohibido fumar acá.", "Es un verbo, pero con *das* adelante pasa a ser una cosa: *das Rauchen*."],
-      [33, 5, "Wir haben über das *wichtigste* gesprochen.", "Hablamos de lo más importante.", "Con *das* y sin nada detrás, «lo más importante» es una cosa: *das Wichtigste*."]
+      [33, 5, "Wir haben über das *wichtigste* gesprochen.", "Hablamos de lo más importante.", "Con *das* y sin decir qué cosa, «lo más importante» ya es una cosa: *das Wichtigste*."]
     ],
     corte: [
       [3, 7, "Haus|schlüs·sel", "la llave de la casa", "*Schlüssel* es la llave, y *Haus* dice de dónde. *Der Schlüssel*: *der Hausschlüssel*."],

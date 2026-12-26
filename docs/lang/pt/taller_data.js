@@ -60,7 +60,7 @@
     ],
     cartel: [
       [6, null, "BANHEIRO", "baño", ["bañadera", "bañero"], "*Banheiro* es el baño, y el bañero es *salva-vidas*."],
-      [16, null, "LIQUIDAÇÃO", "ofertas: está todo rebajado", ["cierre definitivo", "líquidos y bebidas"], "*Liquidação* es una venta con rebajas."],
+      [16, null, "LIQUIDAÇÃO", "ofertas: está todo rebajado", ["cerrado por balance", "líquidos y bebidas"], "*Liquidação* es una venta con rebajas."],
       [22, 4, "FECHADO", "cerrado", ["con fecha", "abierto"], "*Fechado* viene de *fechar*, cerrar. La fecha es *data*."],
       [32, 0, "VENDE-SE", "se vende", ["se alquila", "vendido"], "*Se* va atrás, con guion: así van los carteles."],
       [32, 2, "ALUGA-SE", "se alquila", ["se vende", "alójese"], "*Alugar* es alquilar."],
@@ -152,7 +152,7 @@
         ["___ uma semana começam as férias.", "daqui a", "Dentro de una semana empiezan las vacaciones.", "Para adelante: *daqui a*."],
         ["O Rio fica ___ quatrocentos quilômetros de São Paulo.", "a", "Río queda a cuatrocientos kilómetros de San Pablo.", "Una distancia: *a*."]] },
       { id: "pt-muito", week: 4, b: 4, t: "Muy alta, mucha gente", q: "¿Es «muy» o es «mucho»?", es: "muy no cambia; mucho, sí", ops: ["muito", "muita", "muitos", "muitas"],
-        dice: { "muito": "*Muito* es «muy», siempre, y «mucho» con algo masculino.", "muita": "*Muita* es «mucha»: solo con una palabra femenina.", "muitos": "*Muitos* es «muchos»: con varias cosas masculinas.", "muitas": "*Muitas* es «muchas»: con varias cosas femeninas." }, pasos: [
+        dice: { "muito": "*Muito* es «muy», siempre, y «mucho» con un verbo o con algo masculino.", "muita": "*Muita* es «mucha»: solo con una palabra femenina.", "muitos": "*Muitos* es «muchos»: con varias cosas masculinas.", "muitas": "*Muitas* es «muchas»: con varias cosas femeninas." }, pasos: [
         ["Ela é ___ simpática.", "muito", "Ella es muy simpática.", "Es «muy»: no cambia, aunque hables de ella."],
         ["Tem ___ gente na praia.", "muita", "Hay mucha gente en la playa.", "Es «mucha», y *gente* es femenina."],
         ["Tenho ___ amigos no Rio.", "muitos", "Tengo muchos amigos en Río.", "Es «muchos», y copia a *amigos*."],
@@ -176,11 +176,11 @@
         ["Ela vai ___ escola de manhã.", "à", "Ella va a la escuela a la mañana.", "*A escola*: *à*."],
         ["Vou ___ São Paulo.", "a", "Voy a San Pablo.", "Casi ninguna ciudad lleva artículo. *O Rio* sí."]] },
       { id: "pt-gosto", week: 14, b: 1, t: "Gosto do mar, da praia, de dançar", q: "¿Con qué se junta el «de»?", es: "do, da, dos, das, de", ops: ["do", "da", "dos", "das", "de"],
-        dice: { "do": "*Do* es *de* más *o*.", "da": "*Da* es *de* más *a*.", "dos": "*Dos* es *de* más *os*.", "das": "*Das* es *de* más *as*.", "de": "*De* solo va sin artículo: con un verbo, o con *você*." }, pasos: [
-        ["Eu gosto ___ mar.", "do", "Me gusta el mar.", "*O mar*: *do*."],
-        ["Ela não gosta ___ chuva.", "da", "No le gusta la lluvia.", "*A chuva*: *da*."],
+        dice: { "do": "*Do* es *de* más *o*.", "da": "*Da* es *de* más *a*.", "dos": "*Dos* es *de* más *os*.", "das": "*Das* es *de* más *as*.", "de": "*De* solo va con un verbo, con *você*, o si hablás en general: *gosto de café*." }, pasos: [
+        ["Eu gosto ___ mar daqui.", "do", "Me gusta el mar de acá.", "Es éste, el de acá: *o mar daqui*, *do*."],
+        ["Ela gosta ___ praia de Ipanema.", "da", "Le gusta la playa de Ipanema.", "Es una playa que los dos conocemos, *a praia de Ipanema*: *da*."],
         ["Eu gosto ___ dançar.", "de", "Me gusta bailar.", "Con un verbo no hay artículo: *de*. En castellano no va nada."],
-        ["Gosto muito ___ músicas do Tom Jobim.", "das", "Me gustan mucho las canciones de Tom Jobim.", "*As músicas*: *das*. Y *gosto* no cambia, aunque sean varias."],
+        ["Gosto muito ___ músicas deste disco.", "das", "Me gustan mucho las canciones de este disco.", "*As músicas*: *das*. Y *gosto* no cambia, aunque sean varias."],
         ["Você gosta ___ shows dele?", "dos", "¿Te gustan sus recitales?", "*Os shows*: *dos*."],
         ["Eu gosto ___ você.", "de", "Me gustás.", "*Você* va sin artículo: *de você*."]] },
       { id: "pt-levar", week: 21, b: 7, t: "Llevar, traer, buscar y buscar", q: "¿Cuál va?", es: "los dos «buscar» del portugués", ops: ["levar", "trazer", "buscar", "procurar"],
@@ -189,7 +189,7 @@
         ["Vou ___ a Bia na rodoviária às seis.", "buscar", "Voy a buscar a Bia a la terminal a las seis.", "Sabés dónde está: *buscar*."],
         ["Preciso ___ os meus óculos: não sei onde estão.", "procurar", "Tengo que buscar mis anteojos: no sé dónde están.", "No sabés dónde están: *procurar*."],
         ["Você pode me ___ um copo de água?", "trazer", "¿Me podés traer un vaso de agua?", "Viene hacia vos: *trazer*."],
-        ["Vou ___ trabalho em outra cidade.", "procurar", "Voy a buscar trabajo en otra ciudad.", "Todavía no lo encontraste: *procurar*."],
+        ["Vou ___ o gato: ele sumiu.", "procurar", "Voy a buscar al gato: desapareció.", "No sabés dónde está: *procurar*."],
         ["Vou ___ as crianças na escola às cinco.", "buscar", "Voy a buscar a los chicos a la escuela a las cinco.", "Sabés que están ahí: *buscar*."]] }
     ],
     crece: [

@@ -108,7 +108,7 @@ ITEMS += [
        "Perfeito de vocês: gostaram. «¿Les gustó?» = vocês gostaram?"),
     cl(W, 0, "Não gosto ___ acordar cedo no domingo.", "de",
        "Ante infinitivo va de solo, sin artículo: gosto de acordar, não gosto de correr."),
-    tr(W, 0, "Me gusta el mar.", "Eu gosto do mar", ["Gosto do mar"],
+    tr(W, 0, "Me gusta el mar.", "Eu gosto do mar", ["Gosto do mar", "Eu gosto de mar", "Gosto de mar"],
        "«Me gusta el mar» se da vuelta: *eu gosto do mar*. La persona es sujeto y lo que gusta va con *de* (*de + o* da *do*)."),
     tr(W, 0, "A mi hermana le gustan los gatos.", "A minha irmã gosta de gatos",
        ["Minha irmã gosta de gatos", "A minha irmã gosta dos gatos", "Minha irmã gosta dos gatos"],
