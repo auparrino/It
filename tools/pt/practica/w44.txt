@@ -1,0 +1,52 @@
+# 0
+Q | Escreva o nome: como se chama ser assim? | triste → a ___ | tristeza | *-eza* es nuestro «-eza».
+Q | Escreva o nome: como se chama ser assim? | velho → a ___ | velhice | «Vejez» es *velhice*, con *-ice*.
+Q | Escreva o nome: como se chama ser assim? | rápido → a ___ | rapidez | *-ez* es nuestro «-ez», sin tilde.
+Q | Escreva o nome: como se chama ser assim? | alto → a ___ | altura | *-ura*, igual que en castellano.
+Q | Escreva o nome: como se chama ser assim? | mau → a ___ | maldade | *-dade* es «-dad»: *maldade*.
+P | Quando se diz «Que chatice!»? | Que chatice esse trânsito! | cuando algo es un plomo / cuando algo es barato / cuando algo es lindo | *Chato*, pesado; *chatice*, pesadez.
+# 1
+Q | Escreva o nome do que se faz. | tratar → o ___ | tratamento | *-mento*, y en masculino.
+Q | Escreva o nome do que se faz. | criar → a ___ | criação | *-ção*, y en femenino.
+Q | Escreva o nome do que se faz. | aprender → a ___ | aprendizagem | *-agem*, que es femenino.
+E | ___ lavagem do carro custa vinte reais. | A / O / Os | Las palabras en *-agem* son femeninas.
+X | {O aprendizagem=A aprendizagem} leva tempo. | *-agem* es femenino, aunque en castellano sea «el».
+E | Foi ___ casamento lindo. | um / uma / o | *-mento* es masculino.
+# 2
+Q | Escreva a pessoa que trabalha com isso. | pão → o ___ | padeiro | *-eiro* es «-ero»: *padeiro*.
+Q | Escreva a pessoa que trabalha com isso. | carta → o ___ | carteiro | *Carta* + *-eiro*.
+P | O que faz um borracheiro? | O borracheiro atendeu na hora. | arregla gomas de auto / vende útiles de escuela / toma de más | *Borracha* es goma: *borracheiro*, gomero.
+P | O que faz um pedreiro? | Chamei o pedreiro. | levanta paredes / pide en la calle / vende piedras | *Pedreiro* es albañil.
+Q | Escreva a árvore. | coco → o ___ | coqueiro | Los árboles también van con *-eiro*.
+Q | Escreva a árvore. | laranja → a ___ | laranjeira | Con la fruta en *-a*, *-eira*, femenino.
+# 3
+T | Echá un vistazo a esto. (con «nisso») | Dá uma olhada nisso. ~ Dá uma olhada nisso! ~ Dê uma olhada nisso. | *Dar uma olhada em*: *em + isso* = *nisso*.
+P | Quem é «a garotada»? | A garotada jogava bola na praia. | los chicos, todos juntos / una nena muy grandota / una macana tremenda | *-ada* arma grupos: *a garotada*.
+E | Ele levou uma ___ na cabeça. (un pelotazo) | bolada / feijoada / garotada | *Bola* + *-ada*: el golpe con la pelota.
+# 4
+Q | Escreva o contrário. | ligar → ___ | desligar | *Des-* da lo contrario: «apagar».
+Q | Escreva o contrário. | fazer → ___ | desfazer | *Des-* + *fazer*: deshacer.
+Q | Escreva «ler de novo» numa palavra. | ler de novo → ___ | reler | *Re-* es «de nuevo».
+E | Meu ___ mora em Niterói. (ya no salimos) | ex-namorado / namorado / pré-namorado | *Ex-*, con guion: el que ya no es.
+T | Apagá la luz, por favor. | Desliga a luz, por favor. ~ Apaga a luz, por favor. ~ Desligue a luz, por favor. ~ Apague a luz, por favor. | *Desligar* es lo contrario de *ligar*, prender.
+# 5
+Q | Escreva o diminutivo. | café → ___ | cafezinho | Termina con fuerza: *-zinho*, y pierde la tilde.
+Q | Escreva o diminutivo. | casa → ___ | casinha | Se cae la *-a*: *cas-inha*.
+Q | Escreva o diminutivo. | pão → ___ | pãozinho | Termina por la nariz: *-zinho*.
+Q | Escreva o diminutivo no plural. | pães → ___ | pãezinhos | El plural se arma adentro: *pãe-zinhos*.
+X | Volto {rapidito=rapidinho}! | «-ito» es *-inho*: *rapidinho*.
+T | Vivo cerquita de la playa. (cerca: perto) | Moro pertinho da praia. ~ Eu moro pertinho da praia. | También con *perto*: *pertinho*.
+# 6
+P | Que quer dizer «casarão»? | Moram num casarão antigo. | una casona / un casamiento / un casado | *-ão* agranda: *casa*, *casarão*, que pasa a masculino.
+E | Que ___ do Pelé! (un gol impresionante) | golaço / golzinho / gols | *-aço* es para lo que impresiona.
+# 8
+Q | Escreva numa palavra: «que se pode lavar». | Esta camisa é ___. | lavável | *-ável*, con tilde.
+Q | Escreva o contrário. | útil → ___ | inútil | *In-* da lo contrario.
+Q | Escreva o contrário. | paciente → ___ | impaciente | Delante de *p*, *im-*.
+E | O ___ escreveu a matéria. | jornalista / jornaleiro / jornal | *-ista*: el que trabaja en el diario. *Jornaleiro* lo vende.
+# 9
+P | Como se escreve? | (el horno de la cocina que calienta rápido) | micro-ondas / microondas / micro ondas | Se juntan dos *o* iguales: guion.
+P | Como se escreve? | (el que no quiere ver gente) | antissocial / anti-social / antisocial | Sigue una *s*: todo junto y se escribe doble.
+P | Como se escreve? | (donde aprendés a manejar) | autoescola / auto-escola / auto escola | Vocales distintas, *o* y *e*: todo junto.
+D | Volto rapidinho! | *Rapidinho*, con la fuerza en *-di-*: «enseguidita».
+D | Vamos tomar um cafezinho? | *Cafezinho*: así invita todo Brasil a charlar.

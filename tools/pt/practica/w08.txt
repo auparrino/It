@@ -40,8 +40,8 @@ E | O que vocês ___ fazendo? | estão / são / estão a | *Estar* + *-ndo*, com
 Q | Decí que está pasando ahora. | Eu como uma maçã. | Eu estou comendo uma maçã. ~ Estou comendo uma maçã. | *Estou* + *comendo*.
 Q | Decí que está pasando ahora. | A gente espera o ônibus. | A gente está esperando o ônibus. | *A gente está*, en singular.
 # 6
-P | *Tá calor hoje, né?* ¿Qué hace *né*? | Tá calor hoje, né? | busca que estés de acuerdo / niega lo que dijo / llama tu atención | *Né* sale de *não é?*: «¿no?», «¿viste?».
-P | *Então, vamos?* ¿Qué hace *então*? | Então, vamos? | da por hecho y arranca / dice en qué momento / da una razón | «Bueno, ¿vamos?»: *então* pone la charla en marcha.
+P | *Tá calor hoje, né?* ¿Qué hace *né*? | Tá calor hoje, né? | busca que estés de acuerdo / niega todo lo que acaba de decir / llama tu atención | *Né* sale de *não é?*: «¿no?», «¿viste?».
+P | *Então, vamos?* ¿Qué hace *então*? | Então, vamos? | da por hecho y arranca / dice en qué momento fue / explica por qué motivo | «Bueno, ¿vamos?»: *então* pone la charla en marcha.
 P | *Tá bom!* ¿Qué te contestan? | — Te ligo amanhã. — Tá bom! | que sí, dale / que está rico / que hace buen tiempo | *Tá bom* acepta, como «dale».
 # 8
 P | ¿Cómo pregunta un brasileño si venís? | (¿Venís mañana?) | Você vem amanhã? / Vem você amanhã? / Vem amanhã você? | *Você* queda adelante y la voz sube al final.

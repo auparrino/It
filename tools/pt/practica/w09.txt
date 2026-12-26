@@ -14,7 +14,7 @@ E | Vou ___ cinema hoje. | ao / à / a | *A + o cinema* = *ao cinema*.
 E | Ela vai morar no Chile: vai ___ Santiago. | para / em / de | Se va a vivir: *para*, que dice que te quedás.
 H | A gente vai ___ mercado. (a + o) | ao | *A + o* = *ao*.
 X | Vou {a la=à} praia. | «A la» es una sola letra: *à*.
-P | *Vou para o Brasil* o *vou ao Brasil*: ¿cuál suena a mudanza? | (te vas a vivir) | Vou para o Brasil. / Vou ao Brasil. / Vou no Brasil. | *Para* dice que te quedás; *a*, que vas y volvés.
+P | *Vou para o Brasil* o *vou ao Brasil*: ¿cuál suena a mudanza? | (te vas a vivir) | Vou para o Brasil. / Vou ao Brasil. / las dos por igual | *Para* dice que te quedás; *a*, que vas y volvés.
 T | Hoy voy al cine. | Hoje vou ao cinema. ~ Hoje eu vou ao cinema. ~ Vou ao cinema hoje. ~ Eu vou ao cinema hoje. | *A* y *o* se juntan: «al» es *ao*, que suena «au».
 T | Voy a casa. | Vou para casa. ~ Vou pra casa. ~ Eu vou para casa. ~ Eu vou pra casa. | «A casa» es *para casa*, sin artículo.
 # 2
@@ -39,7 +39,7 @@ T | Camino hasta la plaza. (caminar: andar) | Eu ando até a praça. ~ Ando até
 # 6
 E | Vire à ___. (izquierda) | esquerda / direita / frente | *Esquerda* es izquierda; *direita*, derecha.
 P | Te dicen «Segue em frente». ¿Qué hacés? | Segue em frente. | sigo derecho / doblo a la derecha / me quedo enfrente | *Em frente* es para adelante: derecho.
-P | *Vira à direita*. ¿Qué hacés? | Vira à direita. | doblo a la derecha / sigo derecho / doy la vuelta | *Direita* es derecha. «Derecho» es *em frente*.
+P | *Vira à direita*. ¿Qué hacés? | Vira à direita. | doblo a la derecha / sigo siempre derecho / doy la vuelta | *Direita* es derecha. «Derecho» es *em frente*.
 Q | Preguntá cómo llegar. | (al Maracaná) Como eu ___ ao Maracanã? | chego | *Como eu chego ao…?*: «¿cómo llego a…?».
 T | ¿Dónde queda la terminal de micros? | Onde fica a rodoviária? | La terminal es *a rodoviária*, y dónde queda, *onde fica*.
 # 7

@@ -38,7 +38,7 @@ X | Ela {prefiere=prefere} o Rio. | La vocal no se parte: *prefere*.
 T | Prefiero el mate. | Eu prefiro o mate. ~ Prefiro o mate. ~ Eu prefiro mate. ~ Prefiro mate. | *Prefiro*, sin «ie».
 # 6
 P | Te invitan a la playa y te prendés. | ¿Qué decís? | Bora! / Fica para a próxima! / Não posso! | *Bora* sale de *vamos embora*: «¡dale, vamos!».
-P | Te invitan y no podés. | ¿Qué es lo más amable? | Não posso, fica para a próxima! / Não quero ir. / Topo! | *Fica para a próxima*: «queda para la próxima».
+P | Te invitan y no podés. | ¿Qué es lo más amable? | Fica para a próxima! / Não quero ir. / Topo! | *Fica para a próxima*: «queda para la próxima».
 E | Eu tenho ___ trabalhar amanhã. | que / de que / a | «Tengo que» es *tenho que*, igual que acá.
 # 7
 E | Eu gosto ___ samba. | de / o / a | El que gusta sos vos, y la cosa va con *de*.

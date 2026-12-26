@@ -29,7 +29,7 @@ E | Não fui ___ estava cansado. | porque / para que / embora | Un motivo, un he
 # 6
 P | *Leva o casaco, vai que esfria.* ¿Por qué? | Leva o casaco, vai que esfria. | por si refresca / porque ya hace frío / para que no refresque | *Vai que* es «mirá si…», «por si».
 # 7
-P | ¿Cuál es para un favor grande? | (querés el auto prestado) | Será que você poderia me emprestar o carro? / Me empresta o carro. / Quero o seu carro. | *Será que você poderia* le deja lugar al «no».
+P | ¿Cuál es para un favor grande? | (querés el auto prestado) | Será que você me empresta o carro? / Me empresta o carro hoje, vai. / Preciso do seu carro agora mesmo. | *Será que você…* le deja lugar al «no».
 D | Embora esteja frio, vou à praia. | *Embora esteja*: con *embora* el verbo cambia siempre.
 D | Me liga antes que ela chegue. | *Antes que* + *chegue*, con *gu*.
 # 1

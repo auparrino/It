@@ -1,0 +1,54 @@
+# 0
+E | Hoje eu dormi ___. | mal / mau / má | Lo contrario sería *bem*: entonces *mal*.
+E | Ele não é um homem ___. | mau / mal / má | Lo contrario sería *bom*: entonces *mau*.
+E | Foi um ___ negócio. | mau / mal / má | «Un buen negocio» sería *bom*: *mau*.
+E | Ela canta ___, mas adora cantar. | mal / mau / má | Lo contrario sería *bem*: *mal*.
+E | Hoje estou de ___ humor. | mau / mal / má | De *bom* humor, de *mau* humor.
+E | O garçom ___ a conta. | traz / trás / atrás | Es el verbo *trazer*: con *z*.
+E | Não olhe para ___! | trás / traz / trazer | «Para atrás»: *trás*, con *s* y tilde.
+E | Boa ___! | viagem / viajem / viajam | «¡Buen viaje!» es la cosa: con *g*.
+E | Espero que vocês ___ bem. | viajem / viagem / viajam | «Que viajen» es el verbo: con *j*, como *viajar*.
+E | O ___ do carro ficou caro. | conserto / concerto / assento | «El arreglo»: *conserto*, con *s*.
+E | Fomos a um ___ de piano. | concerto / conserto / acento | De música: *concerto*, con *c*.
+E | A última ___ do cinema é às dez. | sessão / seção / seções | «La función»: *sessão*.
+E | Leia a ___ de esportes do jornal. | seção / sessão / sessões | «La sección»: *seção*, con *ç*.
+E | Este ___ está ocupado? | assento / acento / conserto | Donde te sentás: *assento*, con dos *s*.
+E | «Café» leva ___ no «e». | acento / assento / conserto | La tilde: *acento*, con *c*.
+X | Eu falo inglês {mau=mal}. | Lo contrario sería *bem*: *mal*.
+X | Era um dia {mal=mau} para viajar. | Lo contrario sería *bom*: *mau*.
+X | A {viajem=viagem} foi longa. | La cosa va con *g*: *a viagem*.
+X | Tomara que eles {viagem=viajem} cedo. | Es el verbo: con *j*.
+X | Ela sempre {trás=traz} pão. | De *trazer*, con *z*.
+X | Levei o rádio para o {concerto=conserto}. | Está roto: *conserto*, el arreglo.
+Q | Complete: «mau» ou «mal»? | O filme é ___ e os atores trabalham ___. | mau || mal | Sería *bom* y *bem*: *mau* y *mal*.
+Q | Complete com a palavra certa. | (el viaje; viajen) Boa ___! Espero que ___ bem. | viagem || viajem | La cosa, con *g*; el verbo, con *j*.
+T | Dormí mal. | Dormi mal. ~ Eu dormi mal. | *Mal*, porque lo contrario es *bem*.
+T | El lobo es malo. (lobo: lobo) | O lobo é mau. | Lo contrario sería *bom*: *mau*, como el lobo del cuento.
+T | El arreglo salió caro. | O conserto saiu caro. ~ O conserto ficou caro. ~ O conserto foi caro. | *Conserto*, con *s*: el arreglo.
+# 1
+E | Qual é o ___ da mesa? | comprimento / cumprimento / cumprimentos | El largo: *comprimento*, con *o*.
+E | Ela me deu um ___ de longe. | cumprimento / comprimento / compromisso | El saludo: *cumprimento*, con *u*.
+E | A testemunha fez a ___ do ladrão. | descrição / discrição / decisão | Dijo cómo era: *descrição*.
+E | Ele é de confiança: tem muita ___. | discrição / descrição / descrições | No cuenta nada: *discrição*.
+E | O ___ na ponte está parado. | tráfego / tráfico / comprimento | El de los autos: *tráfego*.
+E | A polícia combate o ___ de animais. | tráfico / tráfego / trânsito | El ilegal: *tráfico*.
+E | Corre, ___ a gente perde o trem! | senão / se não / se | «De lo contrario»: *senão*, todo junto.
+E | ___ chover, a praia vai estar cheia. (con sol) | Se não / Senão / Se | «Si no llueve»: separado, *se não*.
+E | O carro foi ___ muro. (chocó) | de encontro ao / ao encontro do / no encontro do | «Contra»: *de encontro a*.
+E | Ela correu ___ filho para abraçá-lo. | ao encontro do / de encontro ao / contra o | «Hacia»: *ao encontro de*.
+E | ___, eu não gostava dele. Hoje gosto. | A princípio / Em princípio / No fim | «Al principio», y después cambió: *a princípio*.
+E | ___, concordo; falta ver os detalhes. | Em princípio / A princípio / No fim | «En principio», en general: *em princípio*.
+X | Come, {se não=senão} esfria. | «De lo contrario»: todo junto.
+X | {Senão=Se não} der certo, a gente tenta de novo. | «Si no sale bien»: separado.
+X | A ponte tem dois quilômetros de {cumprimento=comprimento}. | El largo, con *o*: *comprimento*.
+P | «A ideia veio de encontro ao que eu queria.» Gostou? | A ideia veio de encontro ao que eu queria. | no: choca con lo que quería / sí: es justo lo que quería / no se sabe: falta información | *De encontro a* es «contra». A favor sería *ao encontro de*.
+Q | Complete: «senão» ou «se não»? | ___ chover, a gente sai. Corre, ___ a gente se atrasa! | Se não || senão | «Si no llueve», separado; «de lo contrario», junto.
+T | Apurate, si no perdemos el tren. (apurarse: correr; con «a gente») | Corre, senão a gente perde o trem. ~ Corre, senão a gente perde o trem! ~ Corra, senão a gente perde o trem. | *Senão*, todo junto: «de lo contrario».
+T | Si no llueve, vamos a la playa. (con «a gente») | Se não chover, a gente vai à praia. ~ Se não chover, a gente vai para a praia. ~ Se não chover, a gente vai pra praia. | *Se não*, separado, y *chover*, que mira para adelante.
+# 2
+Q | Escreva como hoje, sem o acento que perdeu. | idéia → ___ | ideia | Desde el último acuerdo va sin tilde: *ideia*.
+Q | Escreva como hoje, sem o acento que perdeu. | vôo → ___ | voo | Perdió el sombrerito: *voo*.
+T | El hecho es que nadie sabía. | O fato é que ninguém sabia. | «El hecho» es *o fato*. *Feito* es «hecho» del verbo.
+D | O filme é mau, mas o ator não trabalha mal. | *Mau* y *mal* suenan casi igual: se distinguen por el sentido.
+D | Boa viagem! | *Viagem* termina por la nariz: «viáyeñ».
+D | Se não chover, vamos à praia. | «Si no llueve»: separado, *se não*.

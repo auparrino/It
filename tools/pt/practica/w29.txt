@@ -31,7 +31,7 @@ Q | Passe para a fala, com «pra gente». | Fala mais alto para que nós possamo
 T | Llamé para que supieras. | Liguei para você saber. ~ Eu liguei para você saber. ~ Liguei pra você saber. ~ Eu liguei pra você saber. ~ Liguei para que você soubesse. | *Para você saber*: así se dice.
 # 6
 P | Como se fecha uma carta formal? | (a despedida) | Atenciosamente, / Beijos, / Até mais, | *Atenciosamente* es el «atentamente».
-P | Como se abre uma carta formal? | (para uma diretora) | Prezada Sra. Andrade, / Oi, Andrade! / Querida Andrade, | *Prezada* es el «estimada» de los mails formales.
+P | Como se abre uma carta formal? | (para uma diretora) | Prezada Sra. Andrade, / Oi, tudo bem, Andrade? / Querida Andrade, | *Prezada* es el «estimada» de los mails formales.
 # 7
 E | ___ eu ver! | Deixa / Manda / Faz | «¡Dejame ver!»: *deixa eu ver*.
 E | Mandei ___ o celular. | consertar / consertado / consertando | «Mandé **a** arreglar», pero sin la «a»: *mandei consertar*.

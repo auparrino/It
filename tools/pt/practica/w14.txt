@@ -45,6 +45,6 @@ T | Pienso mucho en mi familia. | Penso muito na minha família. ~ Eu penso muit
 E | ___ que vai chover. | Acho / Gosto / Lembro | «Creo que»: *acho que*.
 P | *Achei as chaves!* ¿Qué pasó? | Achei as chaves! | las encontró / las perdió / cree que son esas | *Achar* también es encontrar.
 P | *O que você acha?* ¿Qué te preguntan? | O que você acha? | tu opinión / qué encontraste en la calle / qué buscás | *Achar* es opinar, creer.
-T | Creo que no. | Acho que não. ~ Eu acho que não. | *Achar que*: «me parece que».
+T | Creo que ella no viene. | Acho que ela não vem. ~ Eu acho que ela não vem. ~ Acho que ela não vai vir. | *Achar que*: «me parece que».
 T | Creo que ella es brasileña. | Acho que ela é brasileira. ~ Eu acho que ela é brasileira. | *Acho que* + el verbo de siempre: *é*.
 D | Eu gosto muito dele. | *Dele*: «de él», y acá quiere decir que te cae bien.

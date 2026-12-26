@@ -21,7 +21,7 @@ Q | Reformule sem dizer quem foi. | Alguém ligou para você. | Ligaram para voc
 Q | Reformule sem dizer quem foi. | Alguém abriu um bar na esquina. | Abriram um bar na esquina. | *Abriram*: «abrieron un bar».
 X | {Eles roubaram=Roubaram} a minha bicicleta, e ninguém sabe quem foi. | Con *eles* señalarías a alguien. Sin saber quién, *roubaram* solo.
 T | Me robaron la billetera. | Roubaram a minha carteira. ~ Roubaram minha carteira. ~ Me roubaram a carteira. | *Roubaram*, y la billetera es *a carteira*.
-T | Dicen que va a llover. | Dizem que vai chover. ~ Estão dizendo que vai chover. ~ Tão dizendo que vai chover. ~ Falam que vai chover. | *Dizem que*, sin *eles*.
+T | Dicen que el subte va a cerrar. | Dizem que o metrô vai fechar. ~ Estão dizendo que o metrô vai fechar. ~ Tão dizendo que o metrô vai fechar. ~ Falam que o metrô vai fechar. | *Dizem que*, sin *eles*.
 # 4
 E | Aqui você ___ na entrada. (em geral) | paga / pagas / pagam | *Você* es cualquiera, como nuestro «acá pagás».
 P | «No Rio, você pega o metrô e chega rápido.» Quem é «você»? | No Rio, você pega o metrô e chega rápido. | cualquiera / solo el que escucha / el que habla | *Você* en general: como «tomás el subte y llegás».
@@ -44,7 +44,7 @@ E | É o prédio que ___ da praia. | se vê / vê-se / se veem | *Que* llama al 
 Q | Coloque «nunca» no começo. | Sabe-se a verdade. | Nunca se sabe a verdade. | *Nunca*, como *não*, lo llama adelante.
 X | Aqui {aluga-se=se aluga} quarto. | *Aqui* al principio lo llama adelante.
 D | Alugam-se apartamentos. | *Alugam-se*: el *se* suena pegado, «alúgãussi».
-D | Dizem que o metrô vai fechar. | *Dizem*, sin decir quién.
+D | Roubaram o meu celular na praia. | *Roubaram*, sin decir quién.
 # 3
 E | ___ que o dono se mudou. (no se sabe quién) | Contam / Contamos / Contei | «Cuentan que»: *contam que*, sin nadie.
 # 4

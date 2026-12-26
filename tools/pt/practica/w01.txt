@@ -28,7 +28,7 @@ P | ¿Con qué boca se dice *você*? | você | cerrada / abierta / por la nariz 
 H | O pai do meu pai é o meu ___. (abuelo) | avô | El abuelo, con el sombrerito: *avô*. *Avó* es la abuela.
 # 4
 P | ¿Cuál se dice por la nariz? | (mirá la tilde y la letra final) | pão / pau / pé | *ão* sale por la nariz: *pão*, pan. *Pau* es «palo».
-P | ¿Qué pasa con la «m» de *bom* y *sim*? | bom, sim | no se cierran los labios / suena como nuestra n / no se oye nada | La *m* final avisa que la vocal va por la nariz; los labios no se juntan.
+P | ¿Qué pasa con la «m» de *bom* y *sim*? | bom, sim | no se cierran los labios / suena como nuestra «n» / no se pronuncia, es muda | La *m* final avisa que la vocal va por la nariz; los labios no se juntan.
 H | Eu ___ sou brasileiro. (no) | não | *Não* lleva la tilde sobre la *a*: suena por la nariz.
 # 5
 H | Eu gosto do meu trabal___o. (trabajo) | h | *Trabalho*: la *lh* está donde nosotros tenemos «j».

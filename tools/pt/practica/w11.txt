@@ -45,7 +45,7 @@ T | Nunca comí feijoada. | Nunca comi feijoada. ~ Eu nunca comi feijoada. | *Nu
 E | Você já ___ ao Brasil? | foi / foste / tem ido | «¿Alguna vez fuiste?»: *você já foi*.
 # 6
 Q | Ordená el relato: decilo con «primeiro» y «depois». | Fomos à praia. Almoçamos. | Primeiro fomos à praia e depois almoçamos. ~ Primeiro fomos à praia, depois almoçamos. ~ Primeiro nós fomos à praia e depois almoçamos. | *Primeiro*, y *depois* es «después».
-P | *Aí começou a chover*. ¿Qué hace *aí*? | Aí começou a chover. | dice qué pasó después / dice en qué lugar / muestra sorpresa | «Y ahí empezó a llover»: *aí* hace avanzar el cuento.
+P | *Aí começou a chover*. ¿Qué hace *aí*? | Aí começou a chover. | dice qué pasó después / dice en qué lugar fue / muestra sorpresa | «Y ahí empezó a llover»: *aí* hace avanzar el cuento.
 X | A viagem {fue=foi} ótima. | *Ser* en pasado: *foi*, con *o*.
 D | Eu vim de ônibus e ela veio de carro. | *Vim* y *veio*: yo vine, ella vino.
 # 0

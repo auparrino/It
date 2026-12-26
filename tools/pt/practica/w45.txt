@@ -1,0 +1,52 @@
+# 0
+P | Que quer dizer? | Que comida esquisita! | qué comida rara / qué comida exquisita / qué comida escasa | *Esquisito* es raro. Para «exquisito», *uma delícia*.
+P | O que a pessoa comeu? | Comi polvo com batata. | pulpo / polvo de hornear / pollo | *Polvo* es pulpo. «Polvo» es *pó*.
+E | Qual é o seu ___? — Silva. (apellido) | sobrenome / apelido / nome | «Apellido» es *sobrenome*. *Apelido* es apodo.
+E | Tinha muito ___ embaixo da cama. (polvo, tierra) | pó / polvo / pão | «Polvo» es *pó*, o *poeira*.
+X | A minha irmã está {embaraçada=grávida} de três meses. | *Embaraçada* es avergonzada. «Embarazada» es *grávida*.
+T | ¿Cuál es tu apellido? | Qual é o seu sobrenome? ~ Qual é seu sobrenome? ~ Qual é o teu sobrenome? | *Sobrenome*, porque *apelido* es apodo.
+# 1
+E | A rua é ___: tem dois quilômetros. | comprida / larga / roxa | «Larga» es *comprida*. *Larga* es ancha.
+E | O vestido é ___. (rojo) | vermelho / roxo / ruivo | «Rojo» es *vermelho*. *Roxo* es violeta.
+P | Como é o cabelo? | O Rafa é ruivo. | pelirrojo / muy rubio / con rulos | *Ruivo* es pelirrojo.
+P | Que quer dizer? | A avenida é larga. | es ancha / es larga / es lenta | *Largo* es ancho.
+T | La calle es larga y ancha. | A rua é comprida e larga. | «Larga» es *comprida* y «ancha», *larga*.
+# 2
+P | A porta diz «PUXE». O que você faz? | PUXE | tirás hacia vos / empujás / tocás timbre | *Puxar* es tirar hacia uno.
+E | O cachorro ___ a noite toda. | latiu / bateu / contestou | *Latir* es ladrar.
+E | As crianças estão ___ no parque. (jugando) | brincando / latindo / puxando | «Jugar», los chicos, es *brincar*.
+Q | Complete com o verbo certo. | (llamé y no contestó) Liguei, mas ela não ___. | respondeu ~ atendeu | «Contestar» es *responder*, y el teléfono, *atender*.
+X | O advogado {respondeu=contestou} a multa: disse que era injusta. | Discutir algo por injusto es *contestar*.
+P | Que quer dizer? | Você reparou no vestido dela? | si te fijaste / si lo arreglaste / si lo compraste | *Reparar em* es fijarse.
+T | Me despierto a las siete. | Acordo às sete. ~ Eu acordo às sete. | *Acordar* es despertarse, sin *me*.
+# 3
+E | Um ___ de água, por favor. | copo / vaso / balcão | «Vaso» es *copo*.
+E | Um ___ com flores. (una maceta) | vaso / copo / taça | *O vaso* es la maceta.
+E | Uma ___ de café. | xícara / taça / copo | «Taza» es *xícara*. *Taça* es copa.
+X | Quero um {vaso=copo} d'água. | Un *vaso* es una maceta, o el inodoro.
+T | Una taza de té, por favor. | Uma xícara de chá, por favor. | *Xícara*, no *taça*.
+# 4
+E | Deixei o carro na ___. | oficina / escritório / delegacia | *Oficina* es el taller.
+E | Trabalho num ___ no centro. (oficina) | escritório / oficina / balcão | «Oficina» es *escritório*.
+E | O ___ está na mesa! (la cena) | jantar / cena / almoço | «La cena» es *o jantar*.
+P | Onde você pede? | Pede no balcão. | en el mostrador / en el balcón / en la vereda | *Balcão* es el mostrador o la barra.
+E | Que ___ linda nesse filme! | cena / janta / oficina | *Cena* es la escena. Acá no se come.
+T | Trabajo en una oficina. | Trabalho num escritório. ~ Trabalho em um escritório. ~ Eu trabalho num escritório. ~ Eu trabalho em um escritório. | *Escritório*: la *oficina* es el taller.
+# 5
+E | ___ leite acabou. | O / A / Uma | *O leite*: masculino.
+E | ___ ponte está fechada. | A / O / Um | *A ponte*: femenina.
+X | Estou com {um dor=uma dor} de cabeça. | *A dor* es femenina: *uma dor*.
+X | {A sal=O sal} está na mesa. | *O sal*: masculino en portugués.
+Q | Complete com «o» ou «a». | ___ viagem foi longa, mas ___ mel que trouxemos é ótimo. | A || o | *A viagem*, femenina; *o mel*, masculino.
+T | La leche está caliente. | O leite está quente. | *O leite*, y *quente*.
+# 6
+P | Onde cai a força? | Vou à academia todo dia. | aca-de-MI-a / aca-DE-mia / a-CA-demia | La fuerza cae en la *i*: *academía*.
+P | Onde cai a força? | A polícia chegou. | po-LÍ-cia / poli-CÍ-a / PO-licia | La tilde te lo dice: *polícia*.
+# 7
+P | Como é ele? | Ele é esperto: sempre acha uma saída. | vivo, despierto / experto, sabe mucho / distraído | *Esperto* es vivo. «Experto» es *especialista*.
+E | Deixei dez por cento de ___ para o garçom. | gorjeta / propina / multa | «Propina» es *gorjeta*. *Propina* es una coima.
+P | Que quer dizer? | Ela largou o emprego. | lo dejó / lo alargó / lo consiguió | *Largar* es dejar.
+E | Falta a sua ___ no contrato. | assinatura / firma / competência | «Firma» es *assinatura*. *Firma* es una empresa.
+D | O leite e o sal estão na mesa. | Los dos en masculino: *o leite*, *o sal*.
+# 8
+P | Onde cai a força? | A entrada é gratuita. | gra-TUI-ta / gratu-Í-ta / GRA-tuita | Se dice *gra-tui-ta*, sin separar la *i*.

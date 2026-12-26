@@ -18,7 +18,7 @@ T | Cuando era chica, tenía un gato. | Quando eu era criança, tinha um gato. ~
 # 2
 E | ___ três da tarde e fazia sol. | Eram / Era / Foram | La hora, en el pasado: *eram três*.
 E | Eu ___ oito anos. | tinha / era / estava com | La edad se «tiene»: *tinha oito anos*.
-P | *Todo sábado a gente ia ao cinema*. ¿Cuántas veces? | Todo sábado a gente ia ao cinema. | muchas: era una costumbre / una sola / no se sabe si fueron | *Ia* es «íbamos»: algo que se repetía.
+P | *Todo sábado a gente ia ao cinema*. ¿Cuántas veces? | Todo sábado a gente ia ao cinema. | muchas veces / una sola vez / casi ninguna vez | *Ia* es «íbamos»: algo que se repetía.
 T | Hacía mucho calor. | Fazia muito calor. ~ Estava muito calor. ~ Fazia um calor danado. | *Fazia*: el clima de fondo.
 T | Yo iba a la playa todos los sábados. | Eu ia à praia todo sábado. ~ Eu ia à praia todos os sábados. ~ Todo sábado eu ia à praia. ~ Todos os sábados eu ia à praia. | *Ia*, de *ir*: una costumbre.
 # 3

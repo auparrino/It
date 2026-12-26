@@ -46,3 +46,4 @@ D | Ele disse que ia chegar tarde. | *Ia*: el *vou* dado un paso atrás.
 D | Ela pediu para eu não sair. | *Para eu não sair*: la orden, contada como se habla.
 # 1
 X | Ele disse que {he viajado=tinha viajado}. | *Viajei* contado después: *tinha viajado*.
+E | Ela disse que ___ o filme na véspera. | tinha visto / tem visto / verá | *Vi* contado después: *tinha visto*.

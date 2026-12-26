@@ -29,7 +29,7 @@ T | Se puso colorado. | Ele ficou vermelho. ~ Ficou vermelho. | *Ficar* + cómo 
 # 7
 E | A cidade ___ muito nos últimos anos. | mudou / trocou / virou | Quedó distinta: *mudar*.
 E | Quero ___ esta camisa por outra maior. | trocar / mudar / virar | Una por otra: *trocar*.
-T | Cambié de idea. | Mudei de ideia. ~ Eu mudei de ideia. | *Mudar de*: de idea, de casa, de tema.
+T | Nos mudamos en mayo. (con «casa»; ya pasó) | Mudamos de casa em maio. ~ Nós mudamos de casa em maio. ~ A gente mudou de casa em maio. ~ Nos mudamos de casa em maio. | *Mudar de*: de casa, de idea, de tema.
 D | A casa foi construída em 1950. | *Construída* tiene la fuerza en la *í*.
 # 3
 E | As provas foram corrigidas ___ professor. | pelo / por / do | Quién lo hizo: *por + o* = *pelo*.

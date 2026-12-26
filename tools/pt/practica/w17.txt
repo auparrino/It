@@ -63,4 +63,4 @@ T | Está nublado, pero no va a llover. | Está nublado, mas não vai chover. | 
 P | *Está abafado*. ¿Cómo está el día? | Está abafado. | pesado, sofocante / fresco / con viento | *Abafado* es ese calor que ahoga.
 # 1
 P | *Verão* puede ser dos cosas. ¿Cuáles? | verão | el verano y «verán» / el verano y «vendrán» / «verán» y «vendrán» | *Ver* da *verão*, igual que la estación. «Vendrán» es *virão*.
-D | O que você vai fazer amanhã? | Con *vai* + infinitivo: así suena el futuro de todos los días.
+D | A gente vai viajar no domingo. | Con *vai* + infinitivo: así suena el futuro de todos los días.

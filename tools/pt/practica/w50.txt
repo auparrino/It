@@ -1,0 +1,49 @@
+# 0
+E | Faço questão ___ pagar. | de / em / a | *Fazer questão de*: insistir en.
+E | Tomara que ___ certo! | dê / faça / seja | «Que salga bien»: *dar certo*, *dê certo*.
+E | Ninguém me ___ a sério. | leva / toma / dá | «Tomar en serio» es *levar a sério*.
+Q | Complete a expressão: «salió mal». | O plano ___. (ayer; con «dar») | deu errado | Lo contrario de *dar certo*: *dar errado*.
+P | Que quer dizer? | Vou tomar banho e já desço. | me ducho y bajo / tomo algo en el baño / me meto al mar | *Tomar banho* es bañarse.
+X | Preciso {tomar=levar} isso a sério. | *Levar a sério*: «tomarse en serio».
+T | Salió todo bien. (con «dar») | Deu tudo certo. ~ Tudo deu certo. | *Dar certo*, y *tudo* suele ir en el medio.
+T | Insisto en pagar. (con «fazer questão») | Faço questão de pagar. ~ Eu faço questão de pagar. | *Fazer questão de* + infinitivo.
+# 1
+E | Ela ___ trinta anos no sábado. | fez / cumpriu / tirou | Los años se *hacen*: *fazer anos*.
+E | Posso ___ uma foto? | tirar / puxar / pagar | «Sacar una foto» es *tirar uma foto*.
+E | ___ reservar antes. (hace falta) | É preciso / Faz falta / Falta | «Hace falta» es *é preciso*.
+P | «Você me faz falta.» O que a pessoa sente? | Você me faz falta. | te extraña / le debés algo / te necesita para un trámite | *Fazer falta* con alguien es extrañarlo.
+X | Meu filho {cumpriu=fez} dez anos ontem. | Los años se hacen: *fez dez anos*.
+X | Ele {se leva=se dá} bem com a sogra. | «Llevarse bien» es *dar-se bem com*.
+T | Mi hermana cumplió veinte años. | A minha irmã fez vinte anos. ~ Minha irmã fez vinte anos. ~ A minha irmã completou vinte anos. ~ Minha irmã completou vinte anos. | *Fazer anos*: *fez vinte anos*.
+T | ¿Me sacás una foto? | Você tira uma foto minha? ~ Tira uma foto minha? ~ Você pode tirar uma foto minha? ~ Pode tirar uma foto minha? ~ Você tira uma foto de mim? ~ Tira uma foto de mim? ~ Você me tira uma foto? | *Tirar foto*: con *tirar*, que es sacar.
+# 2
+P | Que aconteceu? | Esqueci o aniversário dela. Pisei na bola. | metió la pata / jugó al fútbol / pisó algo | *Pisar na bola* es quedar mal, meter la pata.
+P | Que quer dizer? | A gente dá um jeito. | algo vamos a inventar / esto no tiene arreglo / que lo haga algún otro | *Dar um jeito* es arreglárselas.
+E | Ela me deu um ___: esperei uma hora e não veio. | bolo / jeito / mico | *Dar um bolo*: dejar plantado.
+E | Caí na frente de todo mundo. Que ___! | mico / galho / pato | *Pagar mico*: pasar vergüenza.
+Q | Complete a expressão: «me quedo tranqui». | Hoje vou ___ em casa. | ficar de boa ~ ficar de boas | *Ficar de boa*: no hacer nada, tranquilo.
+E | Me empresta cinquenta? Você ___ um galho! | quebra / paga / pisa | *Quebrar um galho*: dar una mano.
+T | Metí la pata. (con «bola») | Pisei na bola. ~ Eu pisei na bola. | *Pisar na bola*: con *em* + *a*, *na*.
+# 3
+E | Só depois ___ a ficha. | caiu / deu / pagou | «Me cayó la ficha»: *caiu a ficha*.
+E | O apartamento custa ___ da cara. | os olhos / um olho / o olho | En Brasil son los dos: *os olhos da cara*.
+E | Fiquei com ___ atrás da orelha. | a pulga / a mosca / o pato | Acá es *a pulga*, no la mosca.
+P | Que quer dizer? | Pode tirar o cavalo da chuva: ela não vem. | no te ilusiones / llevate el caballo / traé paraguas | *Tirar o cavalo da chuva* es olvidarse de algo.
+E | Ele errou, e eu paguei o ___. | pato / mico / bolo | *Pagar o pato*: cargar con la culpa de otro.
+X | Isso custa {um olho=os olhos} da cara. | En la frase brasileña van los dos ojos.
+# 4
+P | Quando se diz isto? | De grão em grão, a galinha enche o papo. | cuando juntás de a poco / cuando comés de más / cuando llegás tarde | De a poquito se llega.
+P | Quando se diz isto? | Quem não tem cão caça com gato. | cuando te arreglás con lo que hay / cuando perdiste algo que querías / cuando alguien no dice la verdad | Uno se arregla con lo que tiene.
+# 5
+E | A empresa vai ___ providências. | tomar / fazer / levar | *Tomar providências*: tomar medidas.
+E | É preciso ___ em conta o preço. | levar / ter / tomar | «Tener en cuenta» es *levar em conta*.
+E | As partes chegaram ___ um acordo. | a / em / para | *Chegar a um acordo*, igual que en castellano.
+X | É bom {ter=levar} em conta o prazo. | *Levar em conta*, con *levar*.
+T | Hay que tener en cuenta el costo. (con «é preciso») | É preciso levar em conta o custo. ~ É preciso levar o custo em conta. | *Levar em conta*: «tener en cuenta».
+# 6
+E | Custe o que ___, vou terminar. | custar / custe / custa | La segunda vez mira para adelante: *custar*.
+E | Venha o que ___! | vier / venha / vir | «Venga lo que venga»: *venha o que vier*.
+H | Aconteça o que ___, estou aqui. (acontecer) | acontecer | «Pase lo que pase»: la segunda vez, *acontecer*.
+H | Seja como ___, eu vou. (ser) | for | «Sea como sea»: *seja como for*.
+T | Que yo sepa, no hay reunión. | Que eu saiba, não tem reunião. ~ Que eu saiba, não há reunião. | *Que eu saiba*: «que yo sepa».
+D | Tomara que dê tudo certo! | *Dê certo*, con el *tudo* en el medio.

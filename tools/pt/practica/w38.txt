@@ -3,7 +3,7 @@ Q | Escreva por extenso, como num e-mail formal. | Tô cansado. | Estou cansado.
 Q | Escreva por extenso, como num e-mail formal. | Cê vai pro Rio? | Você vai para o Rio? ~ Você vai ao Rio? | *Cê* es *você*, y *pro*, *para o*.
 Q | Passe para um chat. | Estou em casa. | Tô em casa. | *Estou* se acorta a *tô*.
 # 1
-P | O que faz «aí» aqui? | Fui no bar, aí encontrei o Rafa. | hace avanzar el cuento / señala un lugar / da la razón | «Y ahí me encontré a Rafa»: es lo que sigue.
+P | O que faz «aí» aqui? | Fui no bar, aí encontrei o Rafa. | hace avanzar el cuento / señala en qué lugar fue / explica el porqué | «Y ahí me encontré a Rafa»: es lo que sigue.
 # 3
 Q | Pergunte como na fala, com «cadê». | Onde estão as chaves? | Cadê as chaves? | *Cadê* va sin verbo, para uno y para varios.
 X | Cadê {está o=o} meu celular? | *Cadê* ya quiere decir «dónde está».

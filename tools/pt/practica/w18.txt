@@ -18,7 +18,7 @@ T | ¿Qué harías vos? | O que você faria? | *O que você faria?*: *você* va 
 Q | Pedilo con cortesía, con «Você poderia». | Repita, por favor. | Você poderia repetir, por favor? ~ Você poderia repetir? | *Poderia* + infinitivo.
 Q | Pedilo con cortesía, con «Eu gostaria de». | (reservar una mesa: reservar uma mesa) | Eu gostaria de reservar uma mesa. ~ Eu gostaria de reservar uma mesa, por favor. | *Gostaria de* + infinitivo.
 E | Eu gostaria ___ falar com o gerente. | de / a / com | *Gostar* no pierde nunca su *de*.
-P | ¿Cuál es más formal? | (querés una habitación) | Eu gostaria de um quarto, por favor. / Eu queria um quarto. / Me vê um quarto? | *Gostaria* para un hotel; *queria*, para la charla.
+P | ¿Cuál es más formal? | (querés una habitación) | Eu gostaria de um quarto. / Eu queria um quarto. / Me vê um quarto, por favor? | *Gostaria* para un hotel; *queria*, para la charla.
 # 3
 E | Eu ___ um café. (en el bar, sin tanta formalidad) | queria / quis / quererei | «Quería un café»: el mismo truco que en castellano.
 Q | Pedilo como se habla, con «Você podia». | Você poderia me passar o sal? | Você podia me passar o sal? | *Podia* por *poderia*: igual de amable, menos formal.
@@ -35,7 +35,7 @@ Q | Contalo: empezá con «Eles disseram que». | «Vamos ajudar.» | Eles disse
 E | Ele prometeu que ___ no sábado. | ligaria / ligou / ligava | Desde el pasado, el futuro es *ligaria*, o *ia ligar*.
 T | Dijo que vendría. (él) | Ele disse que viria. ~ Ele disse que ia vir. ~ Ele falou que viria. ~ Ele falou que ia vir. ~ Ele disse que vinha. | *Vir* + *-ia* = *viria*, sin «d».
 # 6
-P | Te invitan y no podés. | ¿Cuál suena bien brasileño? | Poxa, adoraria, mas já tenho compromisso. / Não posso, obrigado. / Não quero, estou cansado. | Lamentás, das una razón y dejás la puerta abierta.
+P | Te invitan y no podés. | ¿Cuál suena bien brasileño? | Poxa, adoraria, mas não vai dar. / Não posso, obrigado, tchau. / Não quero, estou cansado. | Lamentás, das una razón y dejás la puerta abierta.
 P | *Não vai dar*. ¿Qué te dicen? | — Vamos ao cinema? — Não vai dar. | que no puede / que no te lo presta / que no pasa nada | *Não dá* es «no se puede».
 T | ¡Queda para la próxima! | Fica para a próxima! ~ Fica pra próxima! | *Ficar* es «quedar».
 D | Eu gostaria de fazer uma reserva. | *Gostaria de*: el *de* se pega, casi «gostariadí».
