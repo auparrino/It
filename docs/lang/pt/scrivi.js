@@ -449,6 +449,7 @@
 
   /* ------------------------------------------------ estructuras (features) */
 
+  var PROPIO = /^(levantar|deitar|vestir|arrumar|preparar|divertir|sentar|mudar|casar|esquecer|lembrar|sentir|acostumar|preocupar|cuidar|barbear|pentear|maquiar|inscrever|matricular|formar|atrasar|perder|despedir|apaixonar|adaptar|acalmar)$/;
   function features(text) {
     var tk = toks(text), ws = words(tk);
     var f = {};
@@ -471,7 +472,7 @@
       var core = sp ? sp.v : w, cv = sp ? V(core) : fv;
       var tense = function (x) { return cv.some(function (v) { return v.tense === x; }); };
       if (/^(sou|és|é|somos|são|era|eras|éramos|eram|fui|foi|fomos|foram)$/.test(w)) add("ser");
-      if (/^(estou|estás|está|estamos|estão|estava|estavam|estive|esteve|estivemos|estiveram)$/.test(w)) add("estar");
+      if (/^(estou|estás|está|estamos|estão|estava|estavam|estive|esteve|estivemos|estiveram|tô|tá|tão|tava|tavam)$/.test(w)) add("estar");
       if (/^(tenho|tens|tem|temos|têm|tinha|tinham|tive|teve)$/.test(w)) add("ter");
       if (/^(há|tem|têm|havia|tinha)$/.test(w) && !(PP(n) && /^(tem|têm|tinha|havia)$/.test(w))) add("haTem");
       var npl = DATA.nounsByPlural[w] && DATA.nounsByPlural[w].s !== w;
@@ -489,7 +490,10 @@
       if (POSS.test(w)) add("possessivos");
       if (DEM.test(w)) add("demonstrativos");
       if (tense("perfeito") && !/^(foi|foram|fui|fomos)$/.test(w) || (/^(fui|foi|fomos|foram)$/.test(w) && !PP(n))) add("perfeito");
-      if ((CLIT.test(w) && finite(n) && /^(me|te|se|nos)$/.test(w)) || (sp && /^(me|te|se|nos)$/.test(sp.c) && cv.length)) add("reflexivos");
+      // «me levanto» does it to oneself; «me ajudou» is done by another
+      var suya = function (c, x) { var q = { me: [0], te: [1, 2], se: [2, 5], nos: [3] }[c]; return V(x).some(function (v) { return q.indexOf(v.p) >= 0; }); };
+      var refl = (/^(me|te|se|nos)$/.test(w) && (finite(n) && suya(w, n) || isInf(n) && (w === "se" || PROPIO.test(n)))) || (sp && /^(me|te|se|nos)$/.test(sp.c) && cv.length);
+      if (refl) add("reflexivos");
       if (t.clause || /^(e|ou|mas)$/.test(p)) {
         var imp = cv.some(function (v) { return v.tense === "subjPresente" && v.p === 2; }) && !/^(que|talvez|tomara|embora|caso)$/.test(p) ||
           (w === "não" && V(n).some(function (v) { return v.tense === "subjPresente" && v.p === 2; }));
@@ -497,7 +501,7 @@
       }
       if (hasLem(w, /^gostar$/) && /^(de|do|da|dos|das|disso|disto|deste|desta|dele|dela)$/.test(n) || (hasLem(w, /^gostar$/) && /^(muito|mais|bastante|tanto)$/.test(n) && /^(de|do|da|dos|das)$/.test(n2))) add("gostar");
       if (tense("imperfeito") && !/^(era|eram|tinha|tinham|havia|estava|estavam)$/.test(w) || /^(era|eram|tinha|tinham|estava|estavam)$/.test(w) && !PP(n)) add("imperfeito");
-      if ((/^(o|a|os|as)$/.test(w) && finite(n) && !isNoun(n) && !ART.test(p) && !(tk[i + 1] && tk[i + 1].cap)) || /^(lhe|lhes)$/.test(w) ||
+      if ((/^(me|te|nos)$/.test(w) && !refl && (finite(n) || isInf(n))) || (/^(o|a|os|as)$/.test(w) && finite(n) && (!isNoun(n) || /^(eu|ele|ela|nós|eles|elas|você|vocês|não|já|também|sempre)$/.test(p)) && !ART.test(p) && !(tk[i + 1] && tk[i + 1].cap)) || /^(lhe|lhes)$/.test(w) ||
           (sp && /^(o|a|os|as|lhe|lhes)$/.test(sp.c))) add("pronomes");
       var nounSlot = /^(o|a|os|as|um|uma|no|na|do|da|ao|pelo|pela|neste|nesse|este|esse|todo|cada|seu|meu|nosso|próximo|último)$/.test(p);
       if (tense("futuro") && !isInf(w) && !nounSlot) add("futuro");

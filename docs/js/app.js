@@ -1871,7 +1871,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v6.0";
+  var APP_VERSION = "v6.0.1";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -9005,7 +9005,7 @@
   function reqsHtml(r) {
     return r.reqs.map(function (q) {
       return '<li class="' + (q.ok ? "ok" : "") + '">' + (q.ok ? "✓" : "○") + " " + esc(q.label) +
-        ' <small class="muted">' + Math.min(q.n, 999) + " / " + q.need + "</small></li>";
+        ' <small class="muted">' + Math.min(q.n, 999) + "&nbsp;/&nbsp;" + q.need + "</small></li>";
     }).join("");
   }
 
