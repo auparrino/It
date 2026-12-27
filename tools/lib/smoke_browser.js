@@ -26,6 +26,8 @@
      PORT=8765   puerto del servidor local */
 const { chromium } = require("playwright");
 const { spawn } = require("child_process");
+// What another site answers (Wikimedia, 429: too many requests) is not an error of the app.
+const ajeno = (m) => /Failed to load resource|has been blocked by CORS/.test(m.text()) && !/^https?:\/\/localhost/.test((m.location() || {}).url || "http://localhost") || /^Access to \w+ at 'https:\/\/(?!localhost)/.test(m.text());
 const fs = require("fs");
 const path = require("path");
 
@@ -192,7 +194,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     page.on("pageerror", e => errors.push("pageerror: " + e.message));
     // a network failure towards an outside host (Commons, without internet) is
     // not a bug: the app falls back to the phone's voice
-    page.on("console", m => { if (m.type() === "error" && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
+    page.on("console", m => { if (m.type() === "error" && !ajeno(m) && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
     page.on("response", r => { if (r.url().startsWith(base) && r.status() >= 400) errors.push("HTTP " + r.status() + " " + r.url().slice(base.length)); });
     return page;
   }

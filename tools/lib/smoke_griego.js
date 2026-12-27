@@ -11,6 +11,8 @@
 "use strict";
 const { chromium } = require("playwright");
 const { spawn } = require("child_process");
+// What another site answers (Wikimedia, 429: too many requests) is not an error of the app.
+const ajeno = (m) => /Failed to load resource|has been blocked by CORS/.test(m.text()) && !/^https?:\/\/localhost/.test((m.location() || {}).url || "http://localhost") || /^Access to \w+ at 'https:\/\/(?!localhost)/.test(m.text());
 const fs = require("fs"), path = require("path");
 
 function chromiumPath() {
@@ -32,7 +34,7 @@ function chromiumPath() {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
   const page = await ctx.newPage();
   page.on("pageerror", e => errors.push("pageerror: " + e.message + " @ " + String(e.stack || "").split("\n").slice(1, 3).join(" ")));
-  page.on("console", m => { if (m.type() === "error" && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
+  page.on("console", m => { if (m.type() === "error" && !ajeno(m) && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
   page.on("response", r => { if (r.url().startsWith(base) && r.status() >= 400) errors.push("HTTP " + r.status() + " " + r.url().slice(base.length)); });
   const snap = async (name, full) => { if (!shots) return; await page.waitForTimeout(400); await page.screenshot({ path: path.join(shots, "el-" + name + ".png"), fullPage: !!full }); };
   const text = async () => (await page.textContent("#app")).replace(/\s+/g, " ");
