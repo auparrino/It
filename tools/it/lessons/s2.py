@@ -1931,11 +1931,11 @@ LESSONS = {
    " va en trapassato: *era già cominciato*.")},
 
  {"h": "Ho o sono: repaso",
-  "r": ("Va *sono* si la persona terminó en otro lugar o en otro estado, *sono uscito*, *sono "
-    "diventato papà*. También con lo que es estar o quedarse, *sono stato*, *sono rimasto*, "
-    "y con lo que pasa, *è successo*. Va *sono* si el verbo lleva *mi*, *ti*, *si*, y con "
-    "*piacere* y su familia. Para casi todo lo demás, *ho*."),
-  "p": ["*Camminare*, *viaggiare* y *nuotare* son de moverse, pero cuentan la actividad y van con *ho*."],
+  "r": ("Va *sono* si la persona terminó en otro lugar o en otro estado: *sono uscito*, *sono "
+    "diventato papà*. También si el verbo lleva *mi*, *ti*, *si*, y con *piacere* y su familia. "
+    "Para casi todo lo demás, *ho*."),
+  "p": ["También va *sono* con estar o quedarse, *sono stato*, *sono rimasto*, y con lo que pasa solo: *è successo*.",
+        "*Camminare*, *viaggiare* y *nuotare* son de moverse, pero cuentan la actividad y van con *ho*."],
   "ex": [["Anna *è uscita* presto.", "Ana salió temprano."],
    ["*Sono diventato* papà.", "Me convertí en papá."],
    ["*Ho camminato* tanto.", "Caminé mucho."],
