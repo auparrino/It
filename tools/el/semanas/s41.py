@@ -82,7 +82,11 @@ WEEK = {
             },
             {
                 "h": "Ωστόσο, εντούτοις, παρ' όλα αυτά, αντίθετα: oponer",
-                "r": "Al escribir, «sin embargo» es *ωστόσο*, y más formal, *εντούτοις*. «Aun así», *παρ' όλα αυτά*: *βρέχει. **Παρ' όλα αυτά**, θα βγω*. Y «en cambio», para comparar dos, *αντίθετα*.",
+                "r": ("Al escribir, «sin embargo» es *ωστόσο*. *Εντούτοις* dice lo mismo y es más formal. «Aun "
+    "así» es *παρ' όλα αυτά*: *βρέχει. **Παρ' όλα αυτά**, θα βγω*, llueve y, aun así, voy a "
+    "salir."),
+  "p": [("Para comparar dos cosas opuestas va *αντίθετα*, «en cambio»: *η Αθήνα είναι ακριβή· "
+     "**αντίθετα**, το χωριό είναι φτηνό*, Atenas es cara y el pueblo, en cambio, es barato.")],
                 "table": {"head": ["Griego", "Castellano", "Cómo va"], "rows": [
                     ["ωστόσο", "sin embargo", "Έβρεχε. Ωστόσο, βγήκαμε."],
                     ["εντούτοις", "no obstante (formal)", "Η κυβέρνηση υποσχέθηκε αλλαγές. Εντούτοις, τίποτα δεν άλλαξε."],
@@ -96,7 +100,8 @@ WEEK = {
                     ["Ήταν άρρωστος. *Παρ' όλα αυτά*, πήγε στη δουλειά.", "Estaba enfermo. Aun así, fue al trabajo."],
                     ["Ο Νίκος είναι συντηρητικός· *αντίθετα*, η αδερφή του είναι φιλελεύθερη.", "Nikos es conservador; por el contrario, su hermana es liberal."],
                 ],
-                "warn": "*Παρ' όλα αυτά* va solo, con una coma. «Aunque llueve», con el verbo detrás, es *παρόλο που*.",
+                "warn": ("*Παρ' όλα αυτά* va solo, con una coma detrás. *Παρόλο που* es «aunque» y necesita su "
+    "verbo: ***παρόλο που** βρέχει, θα βγω*, aunque llueve, voy a salir."),
                 "q": [
                     q("«Estaba cansada. Aun así, salió.» *Ήταν κουρασμένη. ___, βγήκε.*", "Παρ' όλα αυτά", ["Παρ' όλα αυτά", "Παρόλο που", "Επιπλέον"],
                       why="*Παρ' όλα αυτά* va solo, después del punto. *Παρόλο που* necesita su verbo: «aunque»."),
@@ -108,7 +113,8 @@ WEEK = {
             },
             {
                 "h": "Αφενός… αφετέρου: «por un lado… por el otro»",
-                "r": "«Por un lado, por el otro»: ***αφενός** είναι φτηνό, **αφετέρου** είναι κοντά στο κέντρο*. En griego suma dos razones para el mismo lado.",
+                "r": ("«Por un lado, por el otro»: ***αφενός** είναι φτηνό, **αφετέρου** είναι κοντά στο "
+    "κέντρο*. Se usa sobre todo para juntar dos razones para el mismo lado."),
                 "p": ["Si una va en contra de la otra, agregá *όμως*: ***αφετέρου όμως** είναι μακριά*."],
                 "table": {"head": ["Para qué", "Griego", "Ejemplo"], "rows": [
                     ["dos razones que se suman", "αφενός… αφετέρου", "Το μέτρο αφενός είναι φτηνό, αφετέρου είναι γρήγορο."],
@@ -156,7 +162,12 @@ WEEK = {
             },
             {
                 "h": "Το επιχείρημα, η άποψη: las palabras del debate",
-                "r": "*Η άποψη*, el punto de vista; *το επιχείρημα*, el argumento; *η αντίρρηση*, la objeción; *το πλεονέκτημα* y *το μειονέκτημα*, la ventaja y la desventaja. Para opinar, ***κατά την άποψή μου***.",
+                "r": ("Lo que pensás de un tema es *η άποψη*, el punto de vista. La razón que das es *το "
+    "επιχείρημα*, el argumento. El que no está de acuerdo pone *μια αντίρρηση*, una "
+    "objeción. «En mi opinión» es ***κατά την άποψή μου***."),
+  "p": [("*Το πλεονέκτημα* es la ventaja y *το μειονέκτημα*, la desventaja. Para no mezclarlas, "
+     "mirá el principio: *πλέον* es «más» y *μείον*, «menos»."),
+    "Rechazar es *απορρίπτω*. En pasado la *έ-* va adentro: *απ**έ**ρριψε την πρόταση*, rechazó la propuesta."],
                 "table": {"head": ["Verbo", "Aoristo", "Ejemplo"], "rows": [
                     ["τονίζω (recalcar)", "τόνισα", "Ο υπουργός τόνισε ότι η κατάσταση είναι δύσκολη."],
                     ["επισημαίνω (señalar)", "επισήμανα", "Η δασκάλα επισήμανε τα λάθη μας."],
@@ -172,7 +183,8 @@ WEEK = {
                     ["Η Βουλή *απέρριψε* την πρόταση της αντιπολίτευσης.", "El parlamento rechazó la propuesta de la oposición."],
                     ["Αν δεν έχετε *αντίρρηση*, ξεκινάμε.", "Si no tienen objeción, empezamos."],
                 ],
-                "warn": "*Το επιχείρημα* es el argumento, y *η επιχείρηση*, la empresa.",
+                "warn": ("*Το επιχείρημα* y *η επιχείρηση* empiezan igual. Con *το* es el argumento, lo que decís "
+    "para convencer. Con *η* es la empresa."),
                 "q": [
                     q("«el argumento» es…", "το επιχείρημα", ["το επιχείρημα", "η επιχείρηση", "η αντίρρηση"],
                       why="*Το επιχείρημα* es la razón que das. *Η επιχείρηση* es la empresa, y *η αντίρρηση*, la objeción."),
@@ -222,10 +234,11 @@ WEEK = {
                     ["*Χωρίς αμφιβολία*, αυτό είναι το καλύτερο επιχείρημα.", "Sin duda, ese es el mejor argumento."],
                     ["*Προφανώς* δεν διάβασες το μήνυμά μου.", "Evidentemente no leíste mi mensaje."],
                 ],
-                "warn": "Nuestro «que venga» tienta con *να*. Acá va *αν*, como una pregunta.",
+                "warn": ("Nuestro «que venga» tienta con *να*. Acá lo más común es *αν*, como en una pregunta. "
+    "También se oye *αμφιβάλλω **ότι** θα έρθει*."),
                 "q": [
-                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
-                      why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. En castellano va un subjuntivo."),
+                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω που θα έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
+                      why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. Ni *που*, aunque digamos «que», ni *γιατί*, que es «porque»."),
                     q("«No dudo que tiene razón»:", "Δεν αμφιβάλλω ότι έχει δίκιο.", ["Δεν αμφιβάλλω ότι έχει δίκιο.", "Δεν αμφιβάλλω να έχει δίκιο.", "Δεν αμφιβάλλω γιατί έχει δίκιο."],
                       why="Si no dudás, lo das por cierto: *ότι*."),
                 ],
@@ -280,7 +293,7 @@ WEEK = {
                "El hecho de que no contestó dice mucho."
               ]
              ],
-             "warn": "«Vivir» no existe sin persona. Va con el final de «vos», que ahí quiere decir cualquiera: *ζ**εις***.",
+             "warn": "«Vivir» no existe sin persona. Cuando hablás de cualquiera, suele ir con el final de «vos»: *ζ**εις***.",
              "q": [
               {
                "prompt": "«Encontrar casa es difícil» es…",

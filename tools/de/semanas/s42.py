@@ -153,7 +153,9 @@ WEEK = {
             },
             {
                 "h": "Dar tu opinión con registro",
-                "r": "Para opinar en serio, ***meiner Meinung nach** ist das falsch*, en mi opinión; ***ich bin der Ansicht, dass**…*; o *ich **halte** das **für** einen Fehler*, lo considero un error.",
+                "r": ("Para opinar en serio tenés tres maneras. «En mi opinión» es ***meiner Meinung nach***: "
+    "*meiner Meinung nach ist das falsch*. «Soy de la opinión de que» es ***ich bin der "
+    "Ansicht, dass**…* «Lo considero un error» es *ich **halte** das **für** einen Fehler*."),
                 "table": {"head": ["Fórmula", "Orden", "Ejemplo"], "rows": [
                     ["Meiner Meinung / Ansicht nach", "posición 1 + verbo", "Meiner Meinung nach ist das Gesetz zu streng."],
                     ["Meines Erachtens (formal)", "posición 1 + verbo", "Meines Erachtens fehlt eine klare Strategie."],
@@ -162,7 +164,9 @@ WEEK = {
                     ["etwas für + Akk. halten", "opinar que algo es…", "Ich halte den Vorschlag für unrealistisch."],
                     ["Was halten Sie von …? (+ Dat.)", "pregunta", "Was halten Sie von diesem Vorschlag?"],
                 ]},
-                "warn": "*Halten* va siempre con *für*, no con *als* ni con *dass*.",
+                "warn": ("«Lo considero **como** un error» tienta a poner *als*. Cuando *halten* es «considerar», "
+    "va con *für*: *ich halte das **für** einen Fehler*. No se dice *ich halte das als "
+    "Fehler*."),
                 "q": [
                     q("Completá: *Ich halte das ___ einen Fehler.*", "für", ["für", "von", "als"],
                       why="*halten* + acusativo + *für*: considerar. «Como» tienta a poner *als*, que va con otros verbos."),

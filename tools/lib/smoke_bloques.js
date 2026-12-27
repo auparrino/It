@@ -45,7 +45,7 @@ const W = +(process.env.WEEK || 10);
       const antes = quedan((await botones()).filter(b => b.i === uno.i)[0].t);
       await page.evaluate((i) => document.querySelector('[data-mas="' + i + '"]').click(), uno.i);
       await page.waitForTimeout(60);
-      const r = await page.evaluate((w) => { const R = window.__test.round(); return { kind: R.kind, arg: R.arg, n: R.n, ids: R.items.map(x => x.id), rule: R.items.map(x => window.Reglas.ruleOf(x)) }; }, W);
+      const r = await page.evaluate((w) => { const R = window.__test.round(); return { kind: R.kind, arg: R.arg, n: R.n, ids: R.items.map(x => x.id), rule: R.items.map(x => x.src === "taller" ? "r:" + x.bl.replace(".", ":") : window.Reglas.ruleOf(x)), taller: R.items.filter(x => x.src === "taller").length }; }, W);
       if (r.kind !== "mas" || r.arg !== uno.i) errors.push(code + ": el botón abrió otra ronda (" + r.kind + " " + r.arg + ")");
       if (r.rule.some(x => x && x !== "r:" + W + ":" + uno.i)) errors.push(code + ": entraron ejercicios de otro bloque");
       const rep = r.ids.filter(x => vistos[x]).length; r.ids.forEach(x => { vistos[x] = 1; });
@@ -55,7 +55,7 @@ const W = +(process.env.WEEK || 10);
       if (!ahora) errors.push(code + ": al terminar «más», el bloque ya no se ofrece");
       else if (antes && quedan(ahora.t) >= antes) errors.push(code + ": quedaban " + antes + " y siguen quedando " + quedan(ahora.t));
       if (shots) await page.screenshot({ path: path.join(shots, code + "-mas" + vez + ".png"), fullPage: true });
-      console.log("· " + code + " · bloque " + uno.i + ": " + r.n + " ejercicios · " + antes + " → " + (ahora ? quedan(ahora.t) : "?") + " sin hacer");
+      console.log("· " + code + " · bloque " + uno.i + ": " + r.n + " ejercicios, " + r.taller + " del Taller · " + antes + " → " + (ahora ? quedan(ahora.t) : "?") + " sin hacer");
     }
     // and the whole week
     await page.evaluate(() => document.querySelector('[data-mas=""]').click()); await page.waitForTimeout(60);

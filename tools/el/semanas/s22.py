@@ -92,8 +92,12 @@ WEEK = {
             },
             {
                 "h": "Να γράφω o να γράψω",
-                "r": "Con *να* es igual. *Θέλω να **γυμναστώ** σήμερα*, hacer ejercicio hoy. *Θέλω να **γυμνάζομαι** κάθε μέρα*, hacer ejercicio todos los días.",
-                "p": ["Tres verbos piden siempre la de seguido, porque hablan de algo que dura: *αρχίζω να*, empezar a; *συνεχίζω να*, seguir; *σταματάω να*, dejar de. *Άρχισα να **μαθαίνω***, empecé a aprender."],
+                "r": ("Con *να* elegís igual que con *θα*. Si es una vez, *θέλω να **γυμναστώ** σήμερα*, "
+    "quiero hacer ejercicio hoy. Si es una costumbre, *θέλω να **γυμνάζομαι** κάθε μέρα*, "
+    "quiero hacer ejercicio todos los días."),
+                "p": [("Tres verbos piden siempre la forma del presente, porque hablan de algo que dura. "
+     "*Αρχίζω να* es «empezar a», *συνεχίζω να* es «seguir» y *σταματάω να* es «dejar de». "
+     "*Άρχισα να **μαθαίνω*** es «empecé a aprender».")],
                 "table": {"head": ["", "Una vez", "Seguido"], "rows": [
                     ["θέλω να", "Θέλω να φάω κάτι.", "Θέλω να τρώω υγιεινά."],
                     ["πρέπει να", "Πρέπει να πάω στον γιατρό.", "Πρέπει να πηγαίνω στον γιατρό κάθε μήνα."],
@@ -121,7 +125,10 @@ WEEK = {
             },
             {
                 "h": "Γράφε o γράψε",
-                "r": "Las órdenes de la semana 17 hacen la misma elección: ***γράψε** μου αύριο*, una vez; ***γράφε** μου συχνά*, seguido. Y para prohibir, *μην **φας** το γλυκό*, este; *μην **τρως** γλυκά*, nunca.",
+                "r": ("Las órdenes de la semana 17 también eligen. Una vez es ***γράψε** μου αύριο*, escribime "
+    "mañana. Seguido es ***γράφε** μου συχνά*, escribime seguido."),
+  "p": [("Al prohibir pasa lo mismo. *Μην **φας** το γλυκό* es «no te comas el dulce», una sola "
+     "vez. *Μην **τρως** γλυκά* es «no comas dulces», nunca.")],
                 "table": {"head": ["Verbo", "Seguido, en general", "Una vez, ahora"], "rows": [
                     ["γράφω", "γράφε", "γράψε"],
                     ["διαβάζω", "διάβαζε", "διάβασε"],
@@ -138,7 +145,8 @@ WEEK = {
                     ["*Πιες* ένα ποτήρι νερό.", "Tomate un vaso de agua."],
                     ["*Μην τρως* γλυκά κάθε βράδυ.", "No comas dulces todas las noches."],
                 ],
-                "warn": "Un consejo para siempre va con la de seguido: ***πίνε** πολύ νερό*. Con *πιες* parece que hablás de ahora.",
+                "warn": ("Un consejo para siempre va con la forma de seguido: ***πίνε** πολύ νερό*, tomá mucha "
+    "agua. Con *πιες* parece que hablás de ahora."),
                 "more": ["Los verbos en -μαι casi no usan un imperativo de costumbre: se dice con *να* y el presente. *Να γυμνάζεσαι τακτικά* (hacé ejercicio regularmente), *να σηκώνεσαι νωρίς* (levantate temprano, como costumbre)."],
                 "q": [
                     q("A un amigo que se muda lejos: «¡Escribime seguido!»", "Γράφε μου συχνά!", ["Γράφε μου συχνά!", "Γράψε μου συχνά!", "Γράφω μου συχνά!"],
@@ -152,7 +160,8 @@ WEEK = {
             {
                 "h": "Όταν φτάσω: «cuando llegue»",
                 "r": "«Cuando llegue, te llamo» es ***όταν φτάσω**, θα σου τηλεφωνήσω*. Detrás de *όταν* va el verbo solo, sin *θα* y sin *να*.",
-                "p": ["Igual con *μόλις*, apenas, y *αφού*, después de que: ***μόλις φτάσω***, apenas llegue. En la otra mitad va el futuro."],
+                "p": [("Igual con *μόλις*, apenas, y *αφού*, después de que: ***μόλις φτάσω***, apenas llegue. "
+     "En la otra mitad va el futuro o una orden.")],
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["όταν", "Όταν φτάσω, θα σου τηλεφωνήσω.", "Cuando llegue, te llamo."],
                     ["όταν", "Όταν γυρίσεις, θα φάμε μαζί.", "Cuando vuelvas, comemos juntos."],
@@ -205,8 +214,9 @@ WEEK = {
             },
             {
                 "h": "Propósitos y promesas",
-                "r": "Un propósito tiene pasos: *αποφασίζω να*, decidir; *υπόσχομαι να*, prometer; *ξεκινάω*, arrancar; *συνεχίζω*, seguir; *σταματάω*, parar.",
-                "p": ["*Προλαβαίνω* es llegar a tiempo: *δεν **πρόλαβα** το λεωφορείο*, perdí el colectivo."],
+                "r": ("Con estos verbos contás un propósito. *Αποφασίζω να* es «decidir» y *υπόσχομαι να* es "
+    "«prometer». *Ξεκινάω* es «arrancar», *συνεχίζω* es «seguir» y *σταματάω* es «parar»."),
+                "p": ["*Προλαβαίνω* es llegar a tiempo. Si no llegaste a tomar el colectivo, decís *δεν **πρόλαβα** το λεωφορείο*."],
                 "table": {"head": ["Presente", "Aoristo", "Con να / θα", "Castellano"], "rows": [
                     ["αποφασίζω", "αποφάσισα", "να αποφασίσω", "decidir"],
                     ["υπόσχομαι", "υποσχέθηκα", "να υποσχεθώ", "prometer"],
@@ -225,7 +235,8 @@ WEEK = {
                     ["Δεν *πρόλαβα* το λεωφορείο.", "No llegué a tomar el colectivo."],
                     ["Πρέπει να *οργανώσω* το πρόγραμμα της εβδομάδας.", "Tengo que organizar el horario de la semana."],
                 ],
-                "warn": "«Yo solo» copia a la persona: *μόν**ος** μου*, *μόν**η** μου*. *Μόνο*, con *-ο*, es «solamente».",
+                "warn": ("«Yo solo» cambia con la persona. Un hombre dice *μόν**ος** μου* y una mujer dice "
+    "*μόν**η** μου*. *Μόνο*, con *-ο*, es «solamente»."),
                 "q": [
                     q("¿Qué significa *δεν πρόλαβα το λεωφορείο*?", "no llegué a tomar el colectivo", ["no llegué a tomar el colectivo", "no esperé el colectivo", "no me gustó el colectivo"],
                       why="*προλαβαίνω* es llegar a tiempo: el colectivo ya se había ido."),

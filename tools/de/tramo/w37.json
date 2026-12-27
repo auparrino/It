@@ -122,6 +122,221 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Der Neue im dritten Stock",
+  "genre": "Gespräch im Treppenhaus",
+  "es": "Dos vecinos hablan en la escalera del que se mudó anoche al tercer piso. La señora Stern vio y oyó cosas muy raras, y ya tiene su teoría.",
+  "speakers": [
+   "Frau Stern",
+   "Herr Wagner",
+   "Herr Novak"
+  ],
+  "sexes": [
+   "f",
+   "m",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Herr Wagner, psst! Haben Sie den Neuen schon gesehen? Den aus dem dritten Stock?"
+   ],
+   [
+    "B",
+    "Nur von hinten. Er muss gestern Nacht eingezogen sein. Um elf war im Treppenhaus noch ein Riesenlärm."
+   ],
+   [
+    "A",
+    "Eben! Wer zieht denn nachts ein? Da stimmt doch was nicht."
+   ],
+   [
+    "B",
+    "Na ja, vielleicht arbeitet er tagsüber."
+   ],
+   [
+    "A",
+    "Frau Klein hat gesagt, er soll aus Prag kommen. Und zwölf Kisten soll er gehabt haben. Zwölf! Und wissen Sie, was draufstand? «Vorsicht, Köpfe»!"
+   ],
+   [
+    "B",
+    "Köpfe? Das kann nicht sein. Sie müssen sich verlesen haben."
+   ],
+   [
+    "A",
+    "Ich hatte meine Brille auf! Und dann diese Stimmen. Gestern hat da oben eine Frau geweint, ein König hat geschimpft, und danach hat ein Hund gebellt. Dabei will er allein wohnen! Das hat er jedenfalls der Vermieterin erzählt."
+   ],
+   [
+    "B",
+    "Moment mal, ein König? Woher wissen Sie denn, dass das ein König war?"
+   ],
+   [
+    "A",
+    "Er hat gerufen: «Ich bin der König!» Das Fenster war ja offen."
+   ],
+   [
+    "B",
+    "Dann dürfte es der Fernseher gewesen sein, Frau Stern."
+   ],
+   [
+    "A",
+    "Er hat keinen Fernseher. Den hätte ich gesehen."
+   ],
+   [
+    "B",
+    "Sie haben also die halbe Nacht am Fenster gestanden?"
+   ],
+   [
+    "A",
+    "Ich kann halt schlecht schlafen. Und ich sage Ihnen: Der Mann könnte ein Verbrecher sein. Oder ein Zauberer!"
+   ],
+   [
+    "B",
+    "Oder einfach Schauspieler. Psst, da kommt jemand die Treppe runter. Guten Morgen!"
+   ],
+   [
+    "C",
+    "Guten Morgen! Sie müssen die Nachbarn sein. Novak, dritter Stock. Entschuldigen Sie bitte den Lärm gestern. Mein Wagen hatte eine Panne, und so bin ich erst nachts angekommen."
+   ],
+   [
+    "A",
+    "Ach, das haben wir kaum gehört. Nicht wahr, Herr Wagner?"
+   ],
+   [
+    "B",
+    "Kaum. Sagen Sie mal, Herr Novak, meine Nachbarin interessiert sich sehr für Ihre, äh, Kisten."
+   ],
+   [
+    "C",
+    "Ach so, die Köpfe! Die sind aus Holz. Ich bin Puppenspieler. Am Samstag spiele ich im Stadtpark «Der König und der Hund», und da habe ich gestern noch ein bisschen geübt. Ich mache alle Stimmen selbst."
+   ],
+   [
+    "A",
+    "Puppenspieler! Das habe ich mir ja gleich gedacht."
+   ],
+   [
+    "B",
+    "So, so. Das haben Sie sich gleich gedacht."
+   ],
+   [
+    "C",
+    "Kommen Sie doch beide! Ich lege Ihnen zwei Karten in den Briefkasten. Und wenn ich abends zu laut bin, dann klopfen Sie einfach."
+   ],
+   [
+    "A",
+    "Das ist aber nett! Haben Sie gehört, Herr Wagner? Ein reizender Mensch. Ich habe es ja immer gesagt."
+   ],
+   [
+    "B",
+    "Ja, ja, Frau Stern. Und der Herr aus dem zweiten Stock, der mit den vielen Blumen?"
+   ],
+   [
+    "A",
+    "Der? Der soll heimlich geheiratet haben!"
+   ]
+  ],
+  "gloss": {
+   "eingezogen": "(einziehen) mudado acá",
+   "Riesenlärm": "(der Riesenlärm) un ruido bárbaro",
+   "stimmt": "(da stimmt doch was nicht) acá hay algo raro",
+   "verlesen": "(sich verlesen) leído mal",
+   "gebellt": "(bellen) ladrado",
+   "dabei": "y eso que, y sin embargo",
+   "will": "(dabei will er allein wohnen) y él dice que vive solo",
+   "dürfte": "(es dürfte der Fernseher gewesen sein) habrá sido la tele",
+   "Verbrecher": "(der Verbrecher) delincuente",
+   "Zauberer": "(der Zauberer) mago",
+   "Panne": "(die Panne) desperfecto: se le quedó el auto",
+   "Puppenspieler": "(der Puppenspieler) titiritero",
+   "ja": "(das habe ich mir ja gleich gedacht) si yo ya me lo imaginaba",
+   "reizender": "encantador",
+   "heimlich": "en secreto"
+  },
+  "questions": [
+   [
+    "Was findet Frau Stern zuerst verdächtig?",
+    [
+     "Der neue Nachbar grüßt nicht",
+     "Der neue Nachbar kam mitten in der Nacht",
+     "Die Vermieterin hat alle Mieter vor ihm gewarnt",
+     "Die Polizei hat nach ihm gefragt"
+    ],
+    "Der neue Nachbar kam mitten in der Nacht"
+   ],
+   [
+    "Wie reagiert Herr Wagner auf ihre Geschichten?",
+    [
+     "Er bekommt Angst vor dem Mann",
+     "Er glaubt ihr jedes Wort",
+     "Er sucht eine einfache Erklärung",
+     "Er will gleich die Polizei ins Haus rufen"
+    ],
+    "Er sucht eine einfache Erklärung"
+   ],
+   [
+    "Woher kamen die Stimmen in der Wohnung?",
+    [
+     "Herr Novak übte für seine Vorstellung",
+     "Herr Novak hatte Besuch von Freunden aus Prag",
+     "Der Fernseher lief die ganze Nacht",
+     "Ein Paar stritt oben im Treppenhaus"
+    ],
+    "Herr Novak übte für seine Vorstellung"
+   ],
+   [
+    "Warum sagt Frau Stern «Das habe ich mir ja gleich gedacht»?",
+    [
+     "Sie kennt Herrn Novak schon lange",
+     "Sie hat das Plakat für Samstag im Park gesehen",
+     "Herr Wagner hatte es ihr verraten",
+     "Sie will ihren Irrtum nicht zugeben"
+    ],
+    "Sie will ihren Irrtum nicht zugeben"
+   ],
+   [
+    "Was zeigt ihr letzter Satz?",
+    [
+     "Sie erzählt schon das nächste Gerücht",
+     "Sie freut sich auf eine Hochzeit",
+     "Sie will sich bei allen entschuldigen",
+     "Sie hat Blumen bekommen"
+    ],
+    "Sie erzählt schon das nächste Gerücht"
+   ]
+  ],
+  "vf": [
+   [
+    "Herr Novak ist wegen eines Problems mit dem Auto so spät gekommen.",
+    "richtig"
+   ],
+   [
+    "In den Kisten waren Köpfe aus Holz.",
+    "richtig"
+   ],
+   [
+    "Frau Stern hat in dieser Nacht gut geschlafen.",
+    "falsch"
+   ],
+   [
+    "Herr Novak hat schon in vielen Ländern gespielt.",
+    "steht nicht im Text"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Wer zieht denn nachts ein? Da stimmt doch was nicht.",
+    "Na ja, vielleicht arbeitet er tagsüber. […] Dann dürfte es der Fernseher gewesen sein, Frau Stern.",
+    "da habe ich gestern noch ein bisschen geübt. Ich mache alle Stimmen selbst.",
+    "Der Mann könnte ein Verbrecher sein. Oder ein Zauberer! […] Puppenspieler! Das habe ich mir ja gleich gedacht.",
+    "Der soll heimlich geheiratet haben!"
+   ],
+   "vf": [
+    "Mein Wagen hatte eine Panne, und so bin ich erst nachts angekommen.",
+    "Ach so, die Köpfe! Die sind aus Holz.",
+    "Ich kann halt schlecht schlafen.",
+    ""
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -162,5 +377,115 @@
   "t": "Du bist Kommissarin Adler (oder ein Kollege, eine Kollegin von ihr) und schreibst einer Freundin von dem Fall: Was war verschwunden, wen hast du zuerst verdächtigt, wie bist du auf die Lösung gekommen, und was hast du der Familie gesagt? Sag am Ende, was dich berührt hat.",
   "es": "Mail a una amiga: qué faltaba, de quién sospechaste primero, cómo te diste cuenta, qué le dijiste a la familia y qué te conmovió. Usá *soll, will, dürfte, muss … haben*. Registro informal.",
   "model": "Liebe Jana,\n\ndu glaubst nicht, was ich heute erlebt habe! In einer Villa war eine alte Geige verschwunden. Sie soll achtzigtausend Euro wert sein. Im Kasten lag statt der Geige ein Kochbuch.\n\nZuerst habe ich an den Sohn gedacht. Moritz soll Schulden haben, und er will bis Mitternacht telefoniert haben, aber er wusste nicht mehr, mit wem. Komisch, oder? Dann habe ich das Kochbuch in die Hand genommen und gemerkt, dass es so schwer ist wie eine Geige. Wer hebt denn einen Kasten hoch, ohne ihn aufzumachen? Doch nur jemand, der Staub wischt. Es musste also die Haushälterin gewesen sein.\n\nUnd jetzt kommt das Schöne: Sie hat die Geige gar nicht gestohlen, sie hat sie reparieren lassen, und zwar mit ihrem eigenen Geld! Der alte Herr hatte den Kasten seit dem Tod seiner Frau nie geöffnet. Ich habe der Familie nichts verraten. Ich habe nur gesagt, dass die Geige am Freitag wieder da sein dürfte.\n\nAm meisten hat mich berührt, dass die Frau früher jeden Abend in der Küche gespielt hat, beim Abwasch. Seitdem denke ich an die Geige meiner Oma. Wo ist die eigentlich?\n\nRuf mich an, ja?\nDeine Vera"
+ },
+ "breve": {
+  "title": "Wo ist die goldene Uhr?",
+  "genre": "Suchmeldung der Polizei",
+  "es": "La policía pide ayuda por radio: desapareció un reloj de un museo chico.",
+  "speaker": "Radiosprecherin",
+  "voice": 1,
+  "text": [
+   "Die Polizei bittet um Ihre Hilfe. In der Nacht zum Sonntag ist aus dem kleinen Uhrenmuseum in Altenried eine goldene Taschenuhr verschwunden. Sie soll einem bayerischen König gehört haben und dürfte rund 50 000 Euro wert sein.",
+   "Der Täter muss gegen drei Uhr morgens durch ein Fenster im Erdgeschoss gekommen sein. Eine Nachbarin will um diese Zeit einen großen Mann mit einem roten Rucksack gesehen haben. Er soll zu Fuß in Richtung Bahnhof gegangen sein.",
+   "Aus den anderen Räumen fehlt nichts. Der Täter könnte sich also im Museum gut ausgekannt haben. Die Alarmanlage war in dieser Nacht ausgeschaltet. Ob das ein Zufall war, weiß die Polizei noch nicht.",
+   "Haben Sie etwas gesehen oder gehört? Dann melden Sie sich bitte bei der Polizei in Altenried. Für den entscheidenden Hinweis zahlt das Museum 2 000 Euro. Ihr Name wird nicht veröffentlicht."
+  ],
+  "tabella": [
+   [
+    "Wert der Uhr (Euro, ungefähr)",
+    "50 000",
+    [
+     "50000",
+     "50.000",
+     "fünfzigtausend",
+     "50 000 Euro",
+     "50.000 Euro",
+     "50000 Euro",
+     "rund 50 000 Euro"
+    ]
+   ],
+   [
+    "Uhrzeit, zu der der Täter kam (ungefähr)",
+    "3",
+    [
+     "drei",
+     "3 Uhr",
+     "drei Uhr",
+     "gegen drei Uhr",
+     "gegen 3 Uhr"
+    ]
+   ],
+   [
+    "Farbe des Rucksacks",
+    "rot",
+    [
+     "roten",
+     "roter",
+     "rote"
+    ]
+   ],
+   [
+    "Geld für den entscheidenden Hinweis (Euro)",
+    "2 000",
+    [
+     "2000",
+     "2.000",
+     "zweitausend",
+     "2 000 Euro",
+     "2000 Euro",
+     "2.000 Euro"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Es ist sicher, dass die Uhr einem König gehörte.",
+    false
+   ],
+   [
+    "Eine Nachbarin sagt, sie habe einen Mann gesehen.",
+    true
+   ],
+   [
+    "Der Mann soll mit einem Auto geflohen sein.",
+    false
+   ],
+   [
+    "Aus den anderen Räumen ist nichts verschwunden.",
+    true
+   ],
+   [
+    "Die Alarmanlage hat die Polizei gerufen.",
+    false
+   ],
+   [
+    "Wer hilft, bleibt für die Öffentlichkeit unbekannt.",
+    true
+   ]
+  ],
+  "gloss": {
+   "Taschenuhr": "(die Taschenuhr) reloj de bolsillo",
+   "Rucksack": "(der Rucksack) mochila",
+   "ausgekannt": "(sich auskennen) conocido bien el lugar",
+   "Alarmanlage": "(die Alarmanlage) alarma",
+   "Hinweis": "(der Hinweis) dato, pista",
+   "entscheidenden": "decisivo"
+  },
+  "citas": {
+   "tabella": [
+    "dürfte rund 50 000 Euro wert sein",
+    "Der Täter muss gegen drei Uhr morgens durch ein Fenster im Erdgeschoss gekommen sein.",
+    "mit einem roten Rucksack",
+    "Für den entscheidenden Hinweis zahlt das Museum 2 000 Euro."
+   ],
+   "info": [
+    "Sie soll einem bayerischen König gehört haben",
+    "Eine Nachbarin will um diese Zeit einen großen Mann mit einem roten Rucksack gesehen haben.",
+    "Er soll zu Fuß in Richtung Bahnhof gegangen sein.",
+    "Aus den anderen Räumen fehlt nichts.",
+    "Die Alarmanlage war in dieser Nacht ausgeschaltet.",
+    "Ihr Name wird nicht veröffentlicht."
+   ]
+  }
  }
 }

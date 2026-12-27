@@ -1679,7 +1679,7 @@ ITEMS += [
     dict(id="g2-va-19", type="fixerr", topic="valico", level="A2", w=11, prompt=_VA, cat="parola_spagnola",
          stem="Volevo venire, pero non ho potuto.", bad="pero", good="ma", goodAlt=["però"],
          answer="Volevo venire, ma non ho potuto.",
-         note="«Pero» no es italiano: ma o però (con acento en la o)."),
+         note="«Pero» en italiano es el peral. Para decir «pero» va *ma*, o *però* con acento en la o."),
     dict(id="g2-va-20", type="fixerr", topic="valico", level="A1", w=4, prompt=_VA, cat="parola_spagnola",
          stem="Questa pizza è muy buona.", bad="muy", good="molto",
          answer="Questa pizza è molto buona.",

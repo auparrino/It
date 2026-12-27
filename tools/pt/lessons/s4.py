@@ -74,8 +74,8 @@ LESSONS = {
    ["Decidiram ampliar o BRT. → *A decisão de ampliar o BRT*.", "Decidieron ampliar el BRT. → La decisión de ampliar el BRT."],
    ["A Constituição foi promulgada em 1988. → *A promulgação da Constituição*, em 1988...",
     "La Constitución se promulgó en 1988. → La promulgación de la Constitución, en 1988..."]],
-  "more": [("Con *de* va el que lo hace; el que lo recibe, con *a*: *a crítica do jornal* (el diario "
-    "critica a alguien), *a crítica ao jornal* (alguien critica al diario).")]},
+  "more": [("Con palabras como *crítica*, mirá la palabrita que sigue. *A crítica **do** jornal* es "
+     "la que hace el diario. *A crítica **ao** jornal* es la que recibe el diario.")]},
 
  {"h": "Há, havia, houve: hay, al escribir",
   "q": [{"prompt": "Elegí la forma de la norma culta.",
@@ -276,23 +276,31 @@ LESSONS = {
     "answer": "estivesse",
     "options": ["estivesse", "esteja", "estiver"],
     "why": "Es un deseo contra la realidad: *quem me dera que* + *-sse*, *estivesse*."}],
-  "r": ("Tres quedaron en la calle como frases hechas. ***Quem me dera** morar em Ipanema!*, "
-   "¡quién pudiera! ***Tomara que** não chova*, ojalá. ***Pudera!***, ¡con razón!"),
+  "r": ("Esta forma casi no se habla, pero quedó viva en tres frases que se dicen en la calle. "
+    "***Quem me dera** morar em Ipanema!* es «¡quién pudiera vivir en Ipanema!»."),
+  "p": [("***Tomara que** não chova* es «ojalá no llueva». Y ***pudera!*** se dice cuando algo no "
+     "te sorprende: «¡con razón!»."),
+    ("Si deseás algo que no es así, el verbo va como nuestro «fuera»: *quem me dera que "
+     "**fosse** verdade!*, ¡ojalá fuera verdad!")],
   "ex": [["*Quem me dera* morar em Ipanema!", "¡Quién pudiera vivir en Ipanema!"],
    ["*Tomara que* não chova no desfile.", "Ojalá no llueva en el desfile."],
    ["Ele está cansado. — *Pudera!* Trabalhou o dia todo.", "Está cansado. — ¡Con razón! Trabajó todo el día."],
    ["*Quem me dera* ter tempo!", "¡Ojalá tuviera tiempo!"],
    ["*Quem me dera que fosse* verdade! / *Quem me dera que* ele *viesse*!",
     "¡Ojalá fuera verdad! / ¡Ojalá viniera!"]],
-  "warn": "*Tomara que* cambia el verbo: *tomara que **chova***.",
+  "warn": ("*Tomara que* cambia el verbo, igual que «ojalá». «Llueve» es *chove*, pero «ojalá "
+    "llueva» es *tomara que **chova***."),
   "more": [("Deseo posible: presente do subjuntivo (*tomara que seja verdade*, ojalá sea). Deseo "
     "difícil o irreal: imperfeito do subjuntivo (*quem me dera que fosse verdade*, ojalá "
     "fuera; con *tomara que fosse* también se oye). Es la misma diferencia que «ojalá venga» "
     "/ «ojalá viniera».")]},
 
  {"h": "Era noite, abriu a janela, ninguém dormira",
-  "r": ("Un relato junta tres. El fondo, ***era** uma noite quente*. Lo que pasa, *Joana "
-   "**abriu** a janela*. Lo que había pasado antes, *ninguém **dormira** naquela casa*."),
+  "r": ("Un relato junta tres pasados. El fondo dice cómo era todo: ***era** uma noite quente*, "
+    "era una noche calurosa. Después está lo que pasa y hace avanzar la historia: *Joana "
+    "**abriu** a janela*, Joana abrió la ventana."),
+  "p": [("El tercero cuenta lo que había pasado antes, y ahí va la forma de esta semana: *ninguém "
+     "**dormira** naquela casa*, nadie había dormido en esa casa.")],
   "ex": [["*Era* uma noite quente em Santa Teresa.", "Era una noche calurosa en Santa Teresa (fondo)."],
    ["Joana *abriu* a janela.", "Joana abrió la ventana (avanza)."],
    ["Ninguém *dormira* naquela casa havia anos.", "Nadie había dormido en esa casa desde hacía años (antes)."],
@@ -318,8 +326,9 @@ LESSONS = {
     "answer": "Chegando",
     "options": ["Chegando", "Chegado", "Chega"],
     "why": "El gerundio reemplaza a «cuando llegué»: *chegando*; el participio, *chegado*, acá no va solo."}],
-  "r": ("El verbo en *-ndo* solo puede decir cuándo, ***chegando** em casa, liguei*, cuando "
-   "llegué, o por qué, ***estando** cansada, foi embora*, como estaba cansada."),
+  "r": ("Con el verbo en *-ndo*, sin otra palabra delante, podés decir cuándo pasó algo: "
+    "***chegando** em casa, liguei*, cuando llegué. También podés decir por qué: "
+    "***estando** cansada, foi embora*, como estaba cansada."),
   "ex": [["*Chegando* ao Leblon, pegue a primeira à direita.", "Al llegar a Leblon, tomá la primera a la derecha."],
    ["*Estando* cansada, ela foi embora cedo.", "Como estaba cansada, se fue temprano."],
    ["*Lendo* Os Sertões, a gente entende Canudos.", "Si uno lee Os Sertões, entiende Canudos."],
@@ -340,8 +349,9 @@ LESSONS = {
    ["*Depois de almoçar*, fomos ao Pão de Açúcar.", "Después de almorzar, fuimos al Pan de Azúcar."],
    ["*Antes de sair*, feche a janela.", "Antes de salir, cerrá la ventana."],
    ["*Após votar*, o eleitor recebe o comprovante.", "Después de votar, el votante recibe el comprobante."]],
-  "more": [("Con *ao*, el sujeto es el de la principal: *vi a Bia ao sair do banco*, salía yo. El "
-    "gerundio se pega a lo que tiene al lado: *vi a Bia saindo do banco*, salía ella.")]},
+  "more": [("Con *ao* sin terminación, se suele entender que es la misma persona de la otra parte de "
+     "la frase: *vi a Bia ao sair do banco*, salía yo. El gerundio se pega a lo que tiene al "
+     "lado: *vi a Bia saindo do banco*, salía ella.")]},
 
  {"h": "Ao chegarmos, por serem baratas",
   "r": ("Si son varios, el verbo lleva la persona: ***ao chegarmos** à Lapa*, al llegar nosotros;"
@@ -529,8 +539,9 @@ LESSONS = {
     "answer": "Seguem",
     "options": ["Seguem", "Segue", "Seguindo"],
     "why": "Siguen *as duas faturas*, plural: *seguem em anexo*."}],
-  "r": ("Tres que sirven casi siempre: ***segue em anexo** o comprovante*, te adjunto; "
-   "***conforme combinado***, según lo acordado; ***fico no aguardo***, quedo a la espera."),
+  "r": ("Estas tres frases sirven en casi cualquier mail formal. ***Segue em anexo** o "
+    "comprovante* es «le adjunto el comprobante». ***Conforme combinado*** es «según lo "
+    "acordado». ***Fico no aguardo*** es «quedo a la espera»."),
   "table": {"head": ["Fórmula", "Sentido"],
    "rows": [["Venho, por meio desta, solicitar...", "Por la presente, solicito..."],
     ["Segue em anexo o currículo.", "Adjunto el CV."],
@@ -540,7 +551,8 @@ LESSONS = {
   "ex": [["*Segue em anexo* o comprovante.", "Adjunto el comprobante."],
    ["*Seguem em anexo* os documentos.", "Adjunto los documentos."],
    ["*Fico no aguardo* de um retorno.", "Quedo a la espera de una respuesta."]],
-  "warn": "Si adjuntás varias cosas, ***seguem** em anexo os documentos*."},
+  "warn": ("Lo que «sigue» es lo que adjuntás, y el verbo lo acompaña. Si es una sola cosa, va "
+    "*segue*. Si son varias, va ***seguem***: *seguem em anexo os documentos*.")},
 
  {"h": "Gostaria de solicitar, agradeceria se",
   "q": [{"prompt": "Completá.",
@@ -591,7 +603,8 @@ LESSONS = {
     "Usted recibirá la boleta."],
    ["Amanhã às dez *vou estar viajando*.",
     "Mañana a las diez voy a estar viajando (en curso: está bien)."]],
-  "warn": "Está bien solo si vas a estar en eso a una hora: *amanhã às dez vou estar viajando*."},
+  "warn": ("Está bien si de verdad vas a estar haciéndolo en un momento o durante un rato: *amanhã "
+    "às dez vou estar viajando*.")},
 
  {"h": "E-mail de reclamação: firme y cortés",
   "q": [{"prompt": "Para abrir una reclamação formal:",
@@ -653,7 +666,8 @@ LESSONS = {
     "why": "De *chato* sale *a chatice*, la pesadez; *chateado* es el que está molesto."}],
   "r": ("De cómo es algo sale el nombre: *feliz*, *felici**dade***; *belo*, *bel**eza***; "
    "*louco*, *louc**ura***. Son los nuestros, «-dad», «-eza», «-ura»."),
-  "p": ["*-ice* es muy brasileño, para lo que molesta: *chato*, *chat**ice***, qué pesadez."],
+  "p": [("*-ice* se usa mucho para lo que molesta: de *chato* sale *chat**ice***, qué pesadez. "
+     "También está en *velhice*, la vejez.")],
   "table": {"head": ["Sufijo", "Ejemplos", "Español"],
    "rows": [["-dade", "felicidade, bondade, maldade", "-dad: felicidad, bondad, maldad"],
     ["-eza", "beleza, tristeza, certeza", "-eza: belleza, tristeza, certeza"],
@@ -691,8 +705,11 @@ LESSONS = {
   "warn": "Nuestras palabras en «-aje» acá son femeninas: ***a** aprendizagem*, ***a** viagem*."},
 
  {"h": "Padeiro, coqueiro, cinzeiro",
-  "r": ("*-eiro* es nuestro «-ero»: oficios, *pad**eiro***; árboles, *coqu**eiro***; y para "
-   "guardar cosas, *cinz**eiro***, cenicero."),
+  "r": ("*-eiro* es nuestro «-ero», y sirve para tres cosas. Nombra al que trabaja en algo: "
+    "*pad**eiro***, panadero. Nombra árboles: *coqu**eiro***, cocotero. Y nombra algo donde "
+    "se guardan cosas: *cinz**eiro***, cenicero."),
+  "p": [("Muchos árboles son femeninos y terminan en *-eira*: de *laranja* sale *laranjeira*, "
+     "naranjo, y de *manga* sale *mangueira*, el árbol de mango.")],
   "table": {"head": ["Base", "Derivado", "Español"],
    "rows": [["pão", "padeiro", "panadero"],
     ["pedra", "pedreiro", "albañil"],
@@ -708,9 +725,10 @@ LESSONS = {
    ["A *Mangueira* é uma escola de samba famosa.", "Mangueira es una escuela de samba famosa."]]},
 
  {"h": "Feijoada, garotada, dá uma olhada",
-  "r": ("*-ada* arma comidas, *feijo**ada***; grupos, *a garot**ada***, los chicos; y golpes, "
-   "*bol**ada***, pelotazo."),
-  "p": ["Con *dar uma* se dice hacer algo rápido: ***dá uma olhada***, echá un vistazo."],
+  "r": ("El final *-ada* sirve para tres cosas. Nombra comidas, como *feijo**ada***. Nombra "
+    "grupos, como *a garot**ada***, que son los chicos. Y nombra golpes, como *bol**ada***, "
+    "que es un pelotazo."),
+  "p": ["Con *dar uma* adelante, quiere decir hacer algo rápido: ***dá uma olhada*** es «echá un vistazo»."],
   "ex": [["*Dá uma olhada* nessa foto!", "¡Echale un vistazo a esta foto!"],
    ["A *garotada* jogava bola no Aterro.", "Los chicos jugaban a la pelota en el Aterro."],
    ["Sábado tem *feijoada* no boteco.", "El sábado hay feijoada en el bar."],
@@ -723,6 +741,9 @@ LESSONS = {
     "why": "*Pós-*, con acento, va siempre con guion: *pós-graduação*, *pós-guerra*."}],
   "r": ("Adelante van los mismos que en castellano: ***des**ligar*, apagar; ***re**ler*, releer. "
    "*Pré-*, *pós-* y *ex-* llevan guion: ***pós-**graduação*, ***ex-**namorado*."),
+  "p": [("*Bem-* y *mal-* dicen si algo está bien o mal hecho: *bem-educado*, *mal-educado*. "
+     "*Bem-* lleva casi siempre guion. *Mal* lo lleva solo delante de vocal, *h* o *l*: "
+     "*mal-humorado*, pero *malcriado*.")],
   "table": {"head": ["Prefijo", "Ejemplos", "Sentido"],
    "rows": [["des-", "desligar, desfazer, desconfiar", "negación, lo inverso"],
     ["re-", "refazer, reler, reabrir", "de nuevo"],
@@ -788,9 +809,12 @@ LESSONS = {
     "answer": "lavável",
     "options": ["lavável", "lavada", "lavadora"],
     "why": "Lo que se puede lavar es *lavável*, con *-vel*, que es «-ble»; *lavada* ya se lavó."}],
-  "r": ("Para armar vos: lo que se puede hacer, *-vel*, *lava**vel***, con tilde, *lavável*; el "
-   "que trabaja en algo, *-ista*, *tax**ista***; lo contrario, *in-* o *des-*, ***in**útil*,"
-   " ***des**conhecido*."),
+  "r": ("Con estas piezas armás palabras vos. *-vel* es nuestro «-ble», lo que se puede hacer: "
+    "de *lavar* sale *lavá**vel***, con tilde. *-ista* nombra al que trabaja en algo: de "
+    "*táxi* sale *tax**ista***, taxista."),
+  "p": [("Para decir lo contrario, poné *in-* o *des-* adelante: ***in**útil*, inútil; "
+     "***des**conhecido*, desconocido. Delante de una *p* o de una *b* no va *in-*, va *im-*: "
+     "***im**paciente*, impaciente.")],
   "table": {"head": ["Base", "Derivado", "Cómo"],
    "rows": [["lavar", "lavável", "-ar → -ável"],
     ["preferir", "preferível", "-er / -ir → -ível"],
@@ -819,12 +843,13 @@ LESSONS = {
     "options": ["autoescola", "auto-escola", "auto escola"],
     "why": "*Auto* termina en *o* y *escola* empieza con *e*: vocales distintas, todo junto."}],
   "r": ("Mirá dónde se juntan las dos partes. Si es la misma vocal, guion: *micr**o-o**ndas*. Si "
-   "son distintas, todo junto: *aut**oe**scola*. Si sigue una *s* o una *r*, se escribe "
-   "doble: *anti**ss**ocial*."),
+    "son distintas, todo junto: *aut**oe**scola*. Si la primera parte termina en vocal y "
+    "sigue una *s* o una *r*, se escribe doble: *anti**ss**ocial*. Con *pré-*, *pós-* y "
+    "*ex-* va siempre guion."),
   "table": {"head": ["Si la palabra empieza con…", "Resultado", "Ejemplos"],
    "rows": [["la misma vocal del prefijo", "guion", "micro-ondas, anti-inflamatório, contra-ataque"],
     ["otra vocal", "junto", "autoescola, infraestrutura, extraoficial"],
-    ["r o s", "junto y se duplica", "antissocial, ultrassom, contrarregra, minissaia"],
+    ["vocal + r o s", "junto y se duplica", "antissocial, ultrassom, contrarregra, minissaia"],
     ["h", "guion", "super-homem, anti-higiênico, pré-história"],
     ["consonante (no r, s, h)", "junto", "antivírus, autopeça, semifinal"]]},
   "ex": [["Esquenta no *micro-ondas*.", "Calentalo en el microondas."],
@@ -962,7 +987,7 @@ LESSONS = {
     ["o sal (la sal)", "a viagem (el viaje)"],
     ["o nariz (la nariz)", "a origem (el origen)"],
     ["o costume (la costumbre)", "a cor (el color)"],
-    ["o legume (la legumbre)", "a análise (el análisis)"]]},
+    ["o legume (la verdura, como la zanahoria)", "a análise (el análisis)"]]},
   "ex": [["*O leite* está *quente*.", "La leche está caliente."],
    ["Estou com *uma dor* de cabeça *forte*.", "Tengo un dolor de cabeza fuerte."],
    ["*A ponte* Rio-Niterói é *comprida*.", "El puente Río-Niterói es largo."],
@@ -991,8 +1016,9 @@ LESSONS = {
     "answer": "Es muy vivo.",
     "options": ["Es muy vivo.", "Es muy experto.", "Es muy despierto (no duerme)."],
     "why": "*Esperto* es vivo, astuto; «experto» es *especialista*, y «despierto», *acordado*."}],
-  "r": ("Estos engañan más porque la frase casi tiene sentido. *Esperto* es vivo; *propina*, una "
-   "coima; *pretender*, tener pensado; *largar*, dejar."),
+  "r": ("Estos engañan más que otros, porque la frase entendida a la castellana casi tiene "
+    "sentido. *Esperto* no es «experto», es «vivo». *Propina* no es la del mozo, es una "
+    "coima. *Pretender* es «tener pensado» y *largar* es «dejar»."),
   "table": {"head": ["Portugués", "Quiere decir", "Para el sentido español"],
    "rows": [["esperto", "vivo, astuto", "experto → especialista, perito"],
     ["pretender", "tener pensado", "pretender (aspirar a) → almejar"],
@@ -1074,6 +1100,9 @@ LESSONS = {
   "r": ("*Comprimento* es el largo, y *cumprimento*, el saludo. *Senão* es «si no, de lo "
    "contrario»: *corre, **senão** perde o ônibus*. *Se não*, separado, es «si no pasa algo»:"
    " ***se não** chover*."),
+  "p": [("Otro par: *sobre* es nuestro «sobre», y ***sob*** es «bajo». *Sob* casi siempre va con "
+     "algo que no se toca: ***sob** pressão*, bajo presión; ***sob** controle*, bajo control. "
+     "Si está abajo de la mesa, *embaixo da mesa*.")],
   "table": {"head": ["Portugués", "Castellano"],
    "rows": [["o comprimento", "el largo"],
     ["o cumprimento", "el saludo"],
@@ -1095,13 +1124,12 @@ LESSONS = {
   "warn": ("La peor: ***ao encontro de*** es a favor, y ***de encontro a***, en contra. *O carro foi"
    " **de encontro ao** muro*.")},
 
- {"h": "Ideia, voo, linguiça: sin tilde",
+ {"h": "Ideia, voo, linguiça: lo que ya no se marca",
   "q": [{"prompt": "¿Cuál es la grafía brasileña actual?",
     "answer": "ideia",
-    "options": ["ideia", "idéia", "idea"],
+    "options": ["ideia", "idéia"],
     "why": "Desde el Acuerdo, *ideia* se escribe sin tilde, y la *i* de *-eia* no se cae."}],
-  "r": ("Desde el último acuerdo, varias palabras perdieron la tilde: *ideia*, *voo*, *linguiça*."
-   " Si ves *idéia*, es un texto viejo."),
+  "r": ("Desde el último acuerdo, varias palabras se escriben más simples. *Ideia* y *voo* perdieron la tilde. *Linguiça* perdió los dos puntitos: antes era *lingüiça*. Si ves *idéia*, es un texto viejo."),
   "table": {"head": ["Brasil", "Portugal", "Español"],
    "rows": [["econômico", "económico", "económico"],
     ["gênero", "género", "género"],
@@ -1277,8 +1305,8 @@ LESSONS = {
   "q": [{"prompt": "Elegí el conector para sumar un argumento.",
     "stem": "O projeto é caro. ___, não resolve o problema.",
     "answer": "Além disso",
-    "options": ["Além disso", "Demais", "Aliás de"],
-    "why": "*Além disso* suma otro argumento; *demais* es «demasiado», y *aliás* va sin *de*."}],
+    "options": ["Além disso", "Demais", "No entanto"],
+    "why": "*Além disso* suma otro argumento; *demais* es «demasiado», y *no entanto* se opone."}],
   "r": ("Marcá el camino: ***em primeiro lugar***, ***além disso***, ***por outro lado***. Para "
    "sumar dos cosas, ***não só** os moradores **como também** os turistas*."),
   "table": {"head": ["Función", "Marcadores", "Español"],
@@ -1336,9 +1364,10 @@ LESSONS = {
     "options": ["Poxa, que pena! Acho que não vai dar…", "Não posso, não.", "Lamento informar que não poderei comparecer."],
     "why": ("Lamentar y dejarlo flotando, *acho que não vai dar*: es un «no» amable. *Lamento "
      "informar* es de carta, no de charla.")}],
-  "r": ("Un «no» seco suena mal. Lamentate y dejalo flotando: ***poxa, que pena! Acho que não vai"
-   " dar***. Para corregir a alguien, preguntá: ***será que não valeria a pena** rever esse "
-   "ponto?*"),
+  "r": ("Un «no» seco suena mal. Primero lamentate y después dejalo flotando. ***Poxa, que pena! "
+    "Acho que não vai dar*** es «uh, qué lástima, me parece que no voy a poder»."),
+  "p": [("Para corregir a alguien, no le digas que está mal: preguntale. ***Será que não valeria "
+     "a pena** rever esse ponto?* es «¿no valdría la pena revisar ese punto?».")],
   "ex": [["Não posso. → *Poxa, que pena! Acho que não vai dar…*", "No puedo."],
    ["Isso está errado. → *Será que não valeria a pena rever esse ponto?*",
     "Eso está mal."],
@@ -1382,8 +1411,9 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Afirma, defende, alega, ressalta",
-  "r": ("Elegí el que cuenta cómo lo dijo: *afirma*, afirma; *defende*, defiende una idea; "
-   "*ressalta*, destaca; *sustenta*, sostiene."),
+  "r": ("Elegí el verbo que cuenta cómo lo dijo. *Afirma* es «afirma» y no toma partido. "
+    "*Defende* es «defiende» una idea. *Ressalta* es «destaca» algo importante. *Sustenta* "
+    "es «sostiene», con argumentos."),
   "table": {"head": ["Verbo", "Matiz", "Ejemplo"],
    "rows": [["afirmar", "neutro", "O autor afirma que..."],
     ["defender", "toma partido", "defende que... / defende a ideia de que..."],
@@ -1400,7 +1430,7 @@ LESSONS = {
    ["O motorista *alegou* que não viu o sinal.", "El conductor alegó que no vio el semáforo."],
    ["DaMatta *ressalta* o peso do «você sabe com quem está falando?».",
     "DaMatta destaca el peso del «¿usted sabe con quién está hablando?»."]],
-  "warn": "*Alega* deja ver que no le creés del todo."},
+  "warn": "*Alega* no es neutro: muchas veces deja ver que no le creés del todo."},
 
  {"h": "Concordo com, discordo de, se refere a",
   "q": [{"prompt": "Completá.",
@@ -1432,8 +1462,8 @@ LESSONS = {
   "q": [{"prompt": "«O sea, nadie vino.»",
     "stem": "___, ninguém veio.",
     "answer": "Ou seja",
-    "options": ["Ou seja", "O seja", "Ou é"],
-    "why": "«O sea» es *ou seja*: *ou*, «o», y *seja*, «sea»."}],
+    "options": ["Ou seja", "Ou melhor", "Aliás"],
+    "why": "«O sea» es *ou seja*. *Ou melhor* es «mejor dicho», para corregirte, y *aliás* es «por cierto»."}],
   "r": ("Para decirlo de nuevo más claro, ***ou seja***, o sea, o ***em outras palavras***. Para "
    "corregirte, ***ou melhor***, mejor dicho."),
   "ex": [["A taxa caiu 2%, *ou seja*, quase nada.", "La tasa cayó un 2%, o sea, casi nada."],
@@ -1619,7 +1649,7 @@ LESSONS = {
    ["*Curti* a palestra. → *Gostei* da palestra.", "Me gustó la charla."]]},
 
  {"h": "Haverá reunião, vai ter reunião: la vuelta",
-  "q": [{"prompt": "Versión coloquial carioca.",
+  "q": [{"prompt": "Versión coloquial.",
     "stem": "Haverá muitas pessoas no bloco. → ___ muita gente no bloco.",
     "answer": "Vai ter",
     "options": ["Vai ter", "Vão ter", "Haverão"],
@@ -1685,14 +1715,15 @@ LESSONS = {
    ["*Tira uma foto* nossa no Pão de Açúcar?", "¿Nos sacás una foto en el Pan de Azúcar?"],
    ["*É preciso* reservar antes.", "Hace falta reservar antes."],
    ["O Rio me *faz falta*.", "Extraño Río."]],
-  "warn": "*Me **faz falta*** es «extraño»: *o Rio me faz falta*.",
+  "warn": "«Me *faz falta*» en portugués sirve para decir que extrañás algo: *o Rio me faz falta*, extraño Río.",
   "more": [("Con *dar*: *dar carona* (llevar en auto), *dar um susto*, *dar uma volta*, *dar o que "
     "falar*. Con *fazer*: *fazer as malas*, *fazer compras*, *fazer fila*, y *tanto faz* (da "
     "lo mismo).")]},
 
  {"h": "Pisar na bola, dar um jeito, pagar mico",
-  "r": ("***Pisar na bola***, meter la pata. ***Dar um jeito***, arreglárselas. ***Ficar de "
-   "boa***, quedarse tranqui. ***Pagar mico***, pasar vergüenza."),
+  "r": ("Son frases hechas, y no se entienden palabra por palabra. ***Pisar na bola*** es «meter "
+    "la pata» y ***dar um jeito*** es «arreglárselas». ***Ficar de boa*** es «quedarse "
+    "tranqui» y ***pagar mico***, «pasar vergüenza»."),
   "table": {"head": ["Expresión", "Español", "Registro"],
    "rows": [["pisar na bola", "meter la pata", "coloquial"],
     ["dar um jeito", "arreglárselas, buscarle la vuelta", "neutro"],
@@ -1707,7 +1738,7 @@ LESSONS = {
    ["Não tem ingresso, mas a gente *dá um jeito*.", "No hay entradas, pero nos las arreglamos."],
    ["Hoje vou *ficar de boa* em casa.", "Hoy me quedo tranqui en casa."],
    ["Para de *encher o saco*!", "¡Dejá de hinchar!"]],
-  "warn": "*Encher o saco*, hinchar, es para amigos. En el trabajo, *incomodar*.",
+  "warn": "*Encher o saco* es «hinchar», y se dice solo con amigos. En el trabajo se dice *incomodar*, molestar.",
   "more": [("De *dar um jeito* sale el *jeitinho brasileiro*: la forma de sortear una regla con "
     "simpatía o contactos. Roberto DaMatta lo analizó en *O que faz o brasil, Brasil?* (1984)"
     " como mediación entre la ley impersonal y las relaciones personales.")]},
@@ -1718,8 +1749,9 @@ LESSONS = {
     "answer": "pulga",
     "options": ["pulga", "mosca", "barata"],
     "why": "En portugués, detrás de la oreja no hay una mosca: hay una pulga."}],
-  "r": ("Son las nuestras con un detalle cambiado. ***Caiu a ficha***, me cayó la ficha. *Custa "
-   "**os olhos** da cara*, los dos ojos. *Com **a pulga** atrás da orelha*, y no la mosca."),
+  "r": ("Son frases nuestras con un detalle cambiado. ***Caiu a ficha*** es «me cayó la ficha». "
+    "Algo muy caro *custa **os olhos** da cara*: son los dos ojos, no uno. Y el que "
+    "desconfía está *com **a pulga** atrás da orelha*: tiene una pulga, no una mosca."),
   "table": {"head": ["Portugués", "Español"],
    "rows": [["caiu a ficha", "cayó la ficha"],
     ["custar os olhos da cara", "costar un ojo de la cara"],
@@ -1845,8 +1877,9 @@ LESSONS = {
     "answer": "à / às",
     "options": ["à / às", "a / as", "à / as"],
     "why": "*Rocinha* y *duas* llevan artículo femenino, y la *a* de *chegar* y la de la hora se le juntan."}],
-  "r": ("Con el artículo se juntan siempre, *na*, *do*, *pelo*. Y donde en castellano decís «a "
-   "la» o «a las», *à* y *às*: *vou **à** feira **às** oito*."),
+  "r": ("Cuando en castellano decís «en», «de» o «por» y después viene «el» o «la», en portugués "
+    "las dos palabras se pegan: *na*, *do*, *pelo*. Y donde decís «a la» o «a las», escribís "
+    "*à* y *às*: *vou **à** feira **às** oito*."),
   "ex": [["Moro *na* Tijuca, perto *do* Maracanã.", "Vivo en Tijuca, cerca del Maracanã."],
    ["Passei *pela* orla.", "Pasé por la costanera."],
    ["Vou *à* feira *às* oito.", "Voy a la feria a las ocho."],

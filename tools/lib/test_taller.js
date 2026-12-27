@@ -44,6 +44,39 @@ pack.ALL.forEach(function (code) {
       var r = x.Drills.reviewItem({}, it.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
     });
   });
+  // one piece at a time: each form used, and «nothing» only where it can be
+  T.PIEZA.forEach(function (c) {
+    var q = c.id, usa = {}; bloque(c.week, c.b, q);
+    ok(!ids[c.id] && c.t && c.es && c.ops.length >= 2 && c.ops.length <= 7 && new Set(c.ops).size === c.ops.length && c.pasos.length >= 5 && c.pasos.length <= 9, code + " " + q + ": armado"); ids[c.id] = 1;
+    T.pasa(c.id).forEach(function (it, k) {
+      usa[it.answer] = 1;
+      ok(c.pasos[k].length === 4 && (it.stem.match(/_{3,}/g) || []).length === 1 && it.es && it.note.length >= 14, code + " " + q + " " + (k + 1) + ": le falta algo");
+      ok(c.ops.indexOf(it.answer) >= 0 && it.options.every(function (o) { return E.grade(o, it) === V.RIGHT ? o === it.answer : true; }), code + " " + q + " " + (k + 1) + ": la buena, una y de las que se ofrecen");
+      ok(!/_|\(/.test(it.say), code + " " + q + " " + (k + 1) + ": lo que se escucha: " + it.say);
+      var r = x.Drills.reviewItem({}, it.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
+    });
+    ok(c.ops.every(function (o) { return usa[o]; }), code + " " + q + ": hay una opción que nunca es la buena (" + c.ops.filter(function (o) { return !usa[o]; }).join(", ") + ")");
+    ok(T.pasa(c.id).every(function (it, k, l) { return k < 2 || it.answer !== l[k - 1].answer || it.answer !== l[k - 2].answer; }), code + " " + q + ": tres veces seguidas la misma");
+  });
+  // the short answers: each of them graded right, and none of them the question again
+  ok(T.CONTESTA.length >= 8, code + ": contestar tiene material");
+  T.CONTESTA.forEach(function (y) {
+    var it = T.item(y), q = y.id + " «" + y.s + "»"; bloque(y.week, y.b, q);
+    ok(/[?;]$/.test(y.s) && y.q.length > 6 && y.es && y.why.length >= 20, code + " " + q + ": le falta algo");
+    ok(it.accept.every(function (a) { return E.grade(a, it) === V.RIGHT; }) && E.grade(y.s, it) !== V.RIGHT, code + " " + q + ": corrige mal");
+    var r = x.Drills.reviewItem({}, y.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
+  });
+  ok(new Set(T.contesta(52, {}).map(function (i) { return i.id; })).size === Math.min(8, T.CONTESTA.length), code + ": la ronda de contestar");
+  // the long words, cut in one place; the signs, in capitals and never with an accent
+  T.CORTE.concat(T.CARTEL, T.MAYUS).forEach(function (y) {
+    var it = T.item(y), q = y.id + " «" + y.s + "»"; if (y.b != null) bloque(y.week, y.b, q);
+    ok(it.options.length >= 2 && new Set(it.options).size === it.options.length && it.options.indexOf(it.answer) >= 0 && y.es && y.why.length >= 20, code + " " + q + ": armado");
+    if (y.t === "corte") ok(it.corte.n === 1, code + " " + q + ": un solo corte");
+    else if (y.t === "mayus") ok((y.s.match(/\*[a-zäöü]+\*/g) || []).length === 1 && /^[A-ZÄÖÜ]/.test(y.s) && !/ [A-ZÄÖÜ]/.test(y.s), code + " " + q + ": falta una sola mayúscula");
+    else ok(y.s === y.s.toUpperCase() && y.mal.length === 2 && (code !== "el" || !/[ΆΈΉΊΌΎΏ]/.test(y.s)), code + " " + q + ": el cartel va en mayúsculas");
+    it.options.forEach(function (o) { if (o !== it.answer) ok(E.grade(o, it) !== V.RIGHT, code + " " + q + ": da por buena «" + o + "»"); });
+    var r = x.Drills.reviewItem({}, y.id, { state: {} }); ok(r && r.answer === it.answer, code + " " + q + ": no vuelve en el repaso");
+  });
   // the rounds: ten, none twice, nothing of a week to come
   [T.LUGAR[0].week + 8, 26, 50].forEach(function (w) {
     var l = T.semana(w, {});

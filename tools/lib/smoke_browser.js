@@ -3,7 +3,7 @@
    el selector inicial, las tres pantallas del primer arranque, Oggi/Hoje con
    una sola tarjeta y después con el plan del día (5 / 15 / 30 minutos,
    la semana arriba de Oggi), una pausa, Suoni/Sons, una lectura con
-   karaoke, el camino y la semana 1, una lección, el dictogloss, Io/Eu, el
+   karaoke, el camino y la semana 1, una lección, la escucha de la semana, Io/Eu, el
    examen C1 (smokeEsame: cada prueba de la primera versión, el resultado,
    el intento siguiente y un simulacro), «Tu progreso», el modo mantenimiento después del examen,
    «Parola o no? / Palavra ou não?», la copia en un GitHub Gist con la API
@@ -26,6 +26,8 @@
      PORT=8765   puerto del servidor local */
 const { chromium } = require("playwright");
 const { spawn } = require("child_process");
+// What another site answers (Wikimedia, 429: too many requests) is not an error of the app.
+const ajeno = (m) => /Failed to load resource|has been blocked by CORS/.test(m.text()) && !/^https?:\/\/localhost/.test((m.location() || {}).url || "http://localhost") || /^Access to \w+ at 'https:\/\/(?!localhost)/.test(m.text());
 const fs = require("fs");
 const path = require("path");
 
@@ -192,7 +194,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     page.on("pageerror", e => errors.push("pageerror: " + e.message));
     // a network failure towards an outside host (Commons, without internet) is
     // not a bug: the app falls back to the phone's voice
-    page.on("console", m => { if (m.type() === "error" && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
+    page.on("console", m => { if (m.type() === "error" && !ajeno(m) && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
     page.on("response", r => { if (r.url().startsWith(base) && r.status() >= 400) errors.push("HTTP " + r.status() + " " + r.url().slice(base.length)); });
     return page;
   }
@@ -441,10 +443,10 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     } else errors.push(code + ": la semana 1 no tiene lección");
     // from here on the strategy sheet would cover the missions (smoke_estrategia.js covers it)
     await page.evaluate(() => { const s = window.__test.state(); s.strat = Object.assign(s.strat || {}, { off: true }); });
-    // the dictogloss of week 2
+    // the listening of week 2
     await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 2; });
     await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]"); await page.click("[data-week='2']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
-    if (await page.$("[data-m='dictogloss']")) { await page.click("[data-m='dictogloss']"); await page.waitForSelector("#dgplay"); note(code + " · dictogloss ok"); }
+    if (await page.$("[data-m='dictogloss']")) { await page.click("[data-m='dictogloss']"); await page.waitForSelector("#esplay"); note(code + " · escucha de la semana ok"); }
 
     // Io / Eu, with the button to the other language
     await page.click("[data-tab='io']");

@@ -108,10 +108,10 @@ WEEK = {
                 ],
                 "warn": "Con *θα* y *να* no va nunca: *θα γράψω*.",
                 "tip": "Otros que la llevan: *έπαιξα* (jugué), *έκανα* (hice), *έμεινα* (me quedé), *έκλεισα* (cerré) y *έφυγα* (me fui).",
-                "more": [
-                    "Los verbos que empiezan con vocal tampoco llevan aumento: *ανοίγω* → *άνοιξα*, *αγοράζω* → *αγόρασα*.",
-                    "Los verbos en -μαι (*σηκώνομαι, κοιμάμαι*) hacen el aoristo de otra manera, que se ve en la temporada que viene. Por ahora, para contar tu día usá los demás.",
-                ],
+                "more": [("Los verbos regulares que empiezan con vocal tampoco llevan aumento: *ανοίγω* → "
+     "*άνοιξα*, *αγοράζω* → *αγόρασα*."),
+    ("Los verbos en -μαι (*σηκώνομαι, κοιμάμαι*) hacen el aoristo de otra manera, que se ve "
+     "en la temporada que viene. Por ahora, para contar tu día usá los demás.")],
                 "q": [
                     q("¿Cuál es el aoristo de *παίζω* (yo)?", "έπαιξα", ["έπαιξα", "παίξω", "έπαιξε"],
                       why="*παίξ-* más *-α* da dos sílabas: falta una para el acento y se agrega *έ-*."),
@@ -123,9 +123,12 @@ WEEK = {
             },
             {
                 "h": "Los irregulares",
-                "r": "Los verbos más usados tienen un pasado propio: *πήγα*, fui; *έφαγα*, comí; *ήπια*, tomé; *είδα*, vi; *είπα*, dije; *ήρθα*, vine; *πήρα*, agarré.",
-                "p": ["Los finales son los de siempre: *πήγ**α**, πήγ**ες**, πήγ**ε***.",
-                 "Varios se reconocen por la forma de *θα*: *θα **φά**ω*, *έ**φα**γα*; *θα **έρθ**ω*, ***ήρθ**α*."],
+                "r": ("Los verbos más usados tienen un pasado propio, que va de memoria. *Πήγα* es «fui», "
+    "*έφαγα* es «comí», *ήπια* es «tomé» y *είδα* es «vi». *Είπα* es «dije», *ήρθα* es "
+    "«vine» y *πήρα* es «agarré»."),
+                "p": ["Los finales son los de siempre. *Πήγ**α*** es «fui», *πήγ**ες*** es «fuiste» y *πήγ**ε*** es «fue».",
+    ("Varios se reconocen por la forma que va con *θα*. En *έ**φα**γα*, comí, está el *φα* de "
+     "*θα φάω*. En *ή**ρθ**α*, vine, está el *ρθ* de *θα έρθω*.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["πάω", "πήγα", "πήγε", "πήγαμε", "fui"],
                     ["τρώω", "έφαγα", "έφαγε", "φάγαμε", "comí"],
@@ -144,7 +147,8 @@ WEEK = {
                     ["Η Μαρία *ήρθε* με το λεωφορείο.", "María vino en colectivo."],
                     ["*Ήπιαμε* έναν καφέ στο λιμάνι.", "Tomamos un café en el puerto."],
                 ],
-                "warn": "Tres pares se cruzan por una letra. *Πήγα* es fui y *πήρα*, agarré. *Είδα* es vi y *είπα*, dije. Y *ήπια*, tomé, suena casi como *είπα*.",
+                "warn": ("Hay tres pares que se confunden. *Πήγα* es fui y *πήρα*, agarré. *Είδα* es vi y *είπα*, "
+    "dije. Y *ήπια*, tomé, suena casi como *είπα*, dije."),
                 "q": [
                     q("¿Cómo se dice «fui»?", "πήγα", ["πήγα", "πήρα", "ήρθα"],
                       why="*Πήγα* es fui. *Πήρα*, con ρ, es tomé, y *ήρθα*, vine."),
@@ -247,9 +251,14 @@ WEEK = {
             },
             {
                 "h": "Los verbos de esta semana y cómo contar tu día",
-                "r": "Para contar un día te sirven estos seis: *άρχισε*, empezó; *τελείωσε*, terminó; *έφτασα*, llegué; *έχασα*, perdí; *άκουσα*, escuché; *βρήκα*, encontré.",
-                "p": ["Cinco son regulares: salen de *αρχίζω*, *τελειώνω*, *φτάνω*, *χάνω* y *ακούω*. El sexto, *βρήκα*, no se parece a su presente, *βρίσκω*, y va de memoria.",
-                 "Para ordenar lo que contás, *το πρωί*, *μετά*, *το βράδυ*. «Salí a pasear» es *πήγα βόλτα*, y «fui de excursión», *πήγα εκδρομή*, sin artículo."],
+                "r": ("Para contar un día te sirven estos seis pasados. *Άρχισε* es «empezó», *τελείωσε* es "
+    "«terminó» y *έφτασα* es «llegué». *Έχασα* es «perdí», *άκουσα* es «escuché» y *βρήκα* "
+    "es «encontré»."),
+                "p": [("Cinco son regulares y salen de *αρχίζω*, *τελειώνω*, *φτάνω*, *χάνω* y *ακούω*. El "
+     "sexto, *βρήκα*, no se parece a su presente, *βρίσκω*, y va de memoria."),
+    "Para ordenar lo que contás tenés *το πρωί*, a la mañana, *μετά*, después, y *το βράδυ*, a la noche.",
+    ("Hay dos salidas que van sin artículo. *Πήγα βόλτα* es «salí a pasear» y *πήγα εκδρομή* "
+     "es «fui de excursión».")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["ακούω", "άκουσα", "άκουσε", "ακούσαμε", "escuché, oí"],
                     ["αρχίζω", "άρχισα", "άρχισε", "αρχίσαμε", "empecé"],
@@ -265,7 +274,8 @@ WEEK = {
                     ["*Άκουσες* το τηλέφωνο;", "¿Oíste el teléfono?"],
                     ["Κάναμε μια *βόλτα* στο λιμάνι και μετά φάγαμε σε ένα *εστιατόριο*.", "Dimos una vuelta por el puerto y después comimos en un restaurante."],
                 ],
-                "warn": "Nosotros mezclamos «llegué» y «vine». *Έφτασα* es llegar a un lugar, y *ήρθα*, venir hasta acá.",
+                "warn": ("Nosotros a veces mezclamos «llegué» y «vine». En griego se separan. *Έφτασα* es llegar "
+    "a un lugar y *ήρθα* es venir hasta acá."),
                 "q": [
                     q("«Llegamos» (ayer) es…", "φτάσαμε", ["φτάσαμε", "έφτασαν", "φτάνουμε"],
                       why="*-αμε* es «nosotros»; *έφτασαν* es «llegaron» y *φτάνουμε* es presente."),
@@ -295,7 +305,9 @@ WEEK = {
                     ["Αύριο *θα πιω* τσάι.", "Mañana voy a tomar té."],
                     ["Χθες *ήπια* έναν χυμό.", "Ayer tomé un jugo."],
                 ],
-                "tip": "Cuando aprendas un verbo nuevo, aprendé dos formas juntas: *αγοράζω, αγοράσω*. Con esas dos armás el resto.",
+                "tip": ("Cuando aprendas un verbo nuevo, aprendé dos formas juntas: *αγοράζω, αγοράσω*. Con esas "
+    "dos armás el resto en los verbos regulares. En los irregulares, aprendé también el "
+    "pasado."),
                 "q": [
                     q("«Quiero ver» es…", "θέλω να δω", ["θέλω να δω", "θέλω θα δω", "θέλω είδα"],
                       why="Después de «quiero» va *να* y el tema de *θα*: *να δω*."),

@@ -29,9 +29,13 @@ WEEK = {
         "blocks": [
             {
                 "h": "El verbo termina en -ω",
-                "r": "En el diccionario griego los verbos están en la forma de «yo»: *μέν**ω*** es «vivo». Para «vos» el final es *-εις*, *μέν**εις***; para él o ella, *-ει*, *μέν**ει***.",
-                "p": ["No hay una forma como «vivir». Cuando busques un verbo, buscalo como si dijeras «yo vivo».",
-                 "El «yo» termina en «o», como en castellano: viv**o**, trabaj**o**; *μένω*, *δουλεύω*."],
+                "r": ("El verbo griego se nombra por la forma de «yo», que casi siempre termina en *-ω*: "
+    "*μέν**ω*** es «vivo». Para «vos» el final pasa a *-εις*: *μέν**εις***, vivís. Para él o "
+    "ella pasa a *-ει*: *μέν**ει***, vive."),
+                "p": [("No hay una forma como «vivir». Cuando busques un verbo en el diccionario, buscalo como "
+     "si dijeras «yo vivo»."),
+    ("El «yo» termina en «o», igual que en castellano. Compará «viv**o**» con *μένω* y "
+     "«trabaj**o**» con *δουλεύω*.")],
                 "table": {"head": ["Persona", "μένω (vivir)", "Suena", "Terminación"], "rows": [
                     ["εγώ", "μένω", "«méno»", "-ω"],
                     ["εσύ", "μένεις", "«ménis»", "-εις"],
@@ -84,8 +88,12 @@ WEEK = {
             },
             {
                 "h": "Sin pronombre, salvo para remarcar",
-                "r": "El final ya dice quién, así que *διαβάζω* solo es «leo». *Εγώ* se agrega para comparar: *εγώ μένω εδώ, εσύ πού μένεις;*",
-                "p": ["Con lo que ya sabés podés usar siete verbos más: *μαθαίνω* (aprendo), *καταλαβαίνω* (entiendo), *ξέρω* (sé), *θέλω* (quiero), *κάνω* (hago), *διαβάζω* (leo) y *γράφω* (escribo)."],
+                "r": ("El final del verbo ya dice quién habla, así que *διαβάζω* solo es «leo». *Εγώ* se "
+    "agrega para comparar: *εγώ μένω εδώ, εσύ πού μένεις;* es «yo vivo acá, ¿y vos dónde "
+    "vivís?»."),
+                "p": [("Con los mismos finales podés usar siete verbos más. *Μαθαίνω* es «aprendo», "
+     "*καταλαβαίνω* es «entiendo», *ξέρω* es «sé» y *θέλω* es «quiero». *Κάνω* es «hago», "
+     "*διαβάζω* es «leo» y *γράφω* es «escribo».")],
                 "ex": [
                     ["*Διαβάζω* ένα βιβλίο.", "Leo un libro: «diavázo»"],
                     ["*Θέλουμε* νερό.", "Queremos agua: «thélume»"],
@@ -93,8 +101,10 @@ WEEK = {
                     ["*Εγώ* μαθαίνω ελληνικά και *αυτή* μαθαίνει ισπανικά.", "Yo aprendo griego y ella aprende español: «mathéno», «mathéni»"],
                     ["Το παιδί *καταλαβαίνει*.", "El chico entiende: «katalavéni»"],
                 ],
-                "warn": "El presente griego vale por dos del castellano: *Διαβάζω* es «leo» y también «estoy leyendo». No hay que buscar otra forma para «estoy + -ando».",
-                "tip": "*μαθαίνω* y *καταλαβαίνω* terminan igual, en *-αίνω* («-éno»): si sabés conjugar uno, sabés el otro. Y *γράφω* es la raíz de «grafía», «autógrafo», «bolígrafo».",
+                "warn": ("*Διαβάζω* es «leo» y también «estoy leyendo». No busques otra forma para «estoy "
+    "leyendo», porque con esta alcanza."),
+                "tip": ("*Μαθαίνω* y *καταλαβαίνω* terminan igual, en *-αίνω*, que se lee «-éno». Si sabés uno, "
+    "sabés el otro. Y *γράφω* está en palabras nuestras, como «autógrafo» y «ortografía»."),
                 "more": ["*Τι κάνεις;* ya lo conocías como «¿cómo andás?». Palabra por palabra es «¿qué hacés?», y también se usa así: *Τι κάνεις τώρα;* – *Διαβάζω.*"],
                 "q": [
                     q("¿Cómo decís «estoy leyendo»?", "Διαβάζω.", ["Διαβάζω.", "Είμαι διαβάζω.", "Διαβάζει."],
@@ -151,7 +161,9 @@ WEEK = {
             },
             {
                 "h": "Preguntar",
-                "r": "Para preguntar sí o no, la frase queda igual y sube la voz: *έχεις δουλειά;*, ¿tenés trabajo? Si querés un dato, la palabra que pregunta va primero y enseguida el verbo: *πού μένεις;*, ¿dónde vivís?",
+                "r": ("Si la pregunta se contesta con sí o no, la frase queda igual y sube la voz: *έχεις "
+    "δουλειά;*, ¿tenés trabajo? Si querés un dato, empezás por lo que preguntás y enseguida "
+    "va el verbo: *πού μένεις;*, ¿dónde vivís?; *τι δουλειά κάνεις;*, ¿de qué trabajás?"),
                 "table": {"head": ["Pregunta", "Suena", "Quiere decir"], "rows": [
                     ["Πού μένεις;", "«pu ménis»", "¿Dónde vivís?"],
                     ["Πού δουλεύετε;", "«pu dulévete»", "¿Dónde trabaja (usted)? / ¿Dónde trabajan?"],
@@ -166,8 +178,9 @@ WEEK = {
                     ["Καταλαβαίνεις*;* – Ναι, καταλαβαίνω.", "¿Entendés? – Sí, entiendo."],
                     ["Τι δουλειά κάνεις*;*", "¿De qué trabajás? (palabra por palabra: «¿qué trabajo hacés?»)"],
                 ],
-                "warn": "*πού* (dónde) lleva acento aunque tenga una sola sílaba: es la manera de distinguirlo de *που* («que»), que vas a ver más adelante. Lo mismo *πώς* (cómo).",
-                "tip": "Para devolver la pregunta alcanza con el pronombre: *Μένω στην Αθήνα. Εσύ;* (¿Y vos?)",
+                "warn": ("*Πού*, dónde, y *πώς*, cómo, llevan acento aunque tengan una sola sílaba. Sin el acento "
+    "son otras palabras, que vas a ver más adelante."),
+                "tip": "Para devolver la pregunta alcanza con *εσύ;*, que es «¿y vos?»: *Μένω στην Αθήνα. Εσύ;*",
                 "q": [
                     q("¿Cómo preguntás «¿Tenés trabajo?»?", "Έχεις δουλειά;", ["Έχεις δουλειά;", "Κάνεις έχεις δουλειά;", "Τι έχεις δουλειά;"],
                       why="La pregunta de sí o no no agrega nada: el verbo, la cosa y el *;* al final."),
@@ -212,8 +225,10 @@ WEEK = {
             },
             {
                 "h": "Los idiomas: ελληνικά, ισπανικά, αγγλικά",
-                "r": "Los idiomas van en plural y con minúscula: *ελληνικά* (griego), *ισπανικά* (español), *αγγλικά* (inglés). *Μαθαίνω ελληνικά*, aprendo griego.",
-                "p": ["Para decir cuánto sabés: *λίγο* (un poco), *καλά* (bien), *πολύ καλά* (muy bien)."],
+                "r": ("Los idiomas se dicen en plural y se escriben con minúscula. El griego es *ελληνικά*, el "
+    "español es *ισπανικά* y el inglés es *αγγλικά*. *Μαθαίνω ελληνικά* es «aprendo griego»."),
+                "p": [("Detrás del verbo podés decir cuánto sabés. *Λίγο* es «un poco», *καλά* es «bien» y "
+     "*πολύ καλά* es «muy bien»: *ξέρω ισπανικά πολύ καλά*, sé español muy bien.")],
                 "ex": [
                     ["Μαθαίνω *ελληνικά*.", "Aprendo griego: «mathéno eliniká»"],
                     ["Ξέρεις *αγγλικά*;", "¿Sabés inglés?: «xéris angliká»"],
@@ -222,7 +237,8 @@ WEEK = {
                     ["Δεν ξέρω ελληνικά, αλλά μαθαίνω *τώρα*.", "No sé griego, pero estoy aprendiendo ahora."],
                 ],
                 "warn": "El país y el idioma se parecen: *η Ελλάδα* es Grecia y *τα ελληνικά*, el griego.",
-                "tip": "En *αγγλικά*, el par *γγ* suena «ng», como en *Αγγλία* (Inglaterra): «angliká». Y los tres idiomas llevan el acento en la última: «eliniká, ispaniká, angliká».",
+                "tip": ("Los tres idiomas llevan la fuerza en la última sílaba: «eliniká», «ispaniká», "
+    "«angliká». En *αγγλικά*, el par *γγ* suena «ng», como en *Αγγλία*, Inglaterra."),
                 "more": ["«Un poco de griego» se dice de dos maneras: *Ξέρω λίγο ελληνικά* o *Ξέρω λίγα ελληνικά* (con *λίγα*, que concuerda con el plural). Las dos se usan."],
                 "q": [
                     q("¿Cómo decís «Aprendo griego»?", "Μαθαίνω ελληνικά.", ["Μαθαίνω ελληνικά.", "Μαθαίνω Ελλάδα.", "Μαθαίνω ελληνικός."],

@@ -127,7 +127,9 @@ WEEK = {
             },
             {
                 "h": "Partizip II con verbos de sein: activo y terminado",
-                "r": "Con los verbos que hacen el pasado con *sein*, dice lo que la cosa ya hizo: *der **angekommene** Zug*, el tren que llegó; *die **gefallenen** Blätter*, las hojas que cayeron.",
+                "r": ("Con los verbos que hacen el pasado con *sein* y cuentan una llegada o un cambio, dice "
+    "lo que la cosa ya hizo: *der **angekommene** Zug*, el tren que llegó; *die "
+    "**gefallenen** Blätter*, las hojas que cayeron."),
                 "table": {"head": ["Infinitiv", "Perfekt", "Como adjetivo"], "rows": [
                     ["ankommen", "ist angekommen", "der angekommene Zug"],
                     ["einschlafen", "ist eingeschlafen", "das eingeschlafene Baby"],
@@ -159,7 +161,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["Vorsicht, *kochendes* Wasser!", "¡Cuidado, agua hirviendo!"],
-                    ["Zum Frühstück esse ich ein *gekochtes* Ei.", "En el desayuno como un huevo duro (cocido)."],
+                    ["Zum Frühstück esse ich ein *gekochtes* Ei.", "En el desayuno como un huevo hervido."],
                 ],
                 "warn": "Mirá también quién lo hace. El libro no lee, así que no es *das lesende Buch*: es *das **gelesene** Buch*.",
                 "q": [
@@ -197,8 +199,9 @@ WEEK = {
             },
             {
                 "h": "El participio que dice cómo",
-                "r": "Suelto y sin terminación, dice cómo se hace algo: *sie kam **lachend** herein*, entró riéndose.",
-                "p": ["Muchos ya son adjetivos comunes: *spannend*, atrapante; *überraschend*, sorprendente; *überzeugend*, convincente."],
+                "r": "Si va solo y sin terminación, dice cómo se hace algo: *sie kam **lachend** herein*, entró riéndose.",
+                "p": [("Muchos ya son adjetivos comunes. *Spannend* es «atrapante», *überraschend* es "
+     "«sorprendente» y *überzeugend*, «convincente».")],
                 "ex": [
                     ["Das Kind lief *weinend* zu seiner Mutter.", "El chico corrió llorando hacia su mamá."],
                     ["*Lachend* sagte er: „Natürlich!“", "Riéndose, dijo: «¡Claro!»."],
@@ -206,7 +209,8 @@ WEEK = {
                     ["Der Film war *spannend*.", "La película fue atrapante."],
                     ["Ich bin *gespannt*, wie der Film endet.", "Tengo intriga por saber cómo termina la película."],
                 ],
-                "warn": "*Der Film ist **spannend***, la película atrapa. *Ich bin **gespannt***, estoy intrigado. El que lo causa y el que lo siente.",
+                "warn": ("*Spannend* es lo que causa la intriga, y *gespannt*, el que la siente. *Der Film ist "
+    "**spannend*** es «la película atrapa». *Ich bin **gespannt*** es «estoy intrigado»."),
                 "q": [
                     q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"],
                       why="El que siente la intriga está *gespannt*. *spannend* es lo que la causa: una película, un partido."),

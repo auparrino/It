@@ -130,6 +130,239 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Vier Tage backen, drei Tage leben",
+  "genre": "Gespräch in der Backstube",
+  "es": "De madrugada, en la cuadra de una panadería (die Backstube), la dueña y su panadero discuten si se puede cerrar dos días por semana sin perder ni plata ni clientes.",
+  "speakers": [
+   "Monika, Bäckermeisterin",
+   "Emre, Bäcker"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Emre, leg mal das Brot weg und setz dich. Ich habe deinen Zettel gelesen."
+   ],
+   [
+    "B",
+    "Welchen? Den mit der Hefe oder den anderen?"
+   ],
+   [
+    "A",
+    "Den anderen. «Vier Tage backen, drei Tage leben.» Das klingt ja wie Werbung."
+   ],
+   [
+    "B",
+    "Daran habe ich auch lange gearbeitet. Und? Was sagst du?"
+   ],
+   [
+    "A",
+    "Einerseits, dass du spinnst. Andererseits habe ich die halbe Nacht gerechnet."
+   ],
+   [
+    "B",
+    "Echt? Du hast das ernst genommen?"
+   ],
+   [
+    "A",
+    "Na ja, ich bin einundsechzig und stehe seit vierzig Jahren um zwei Uhr nachts auf. Da nimmt man so einen Zettel schon ernst. Also, pass auf. Montags verkaufen wir am wenigsten, dienstags ist es nicht viel besser. Der Samstag hingegen bringt so viel wie beide Tage zusammen."
+   ],
+   [
+    "B",
+    "Siehst du! Das sage ich doch die ganze Zeit. Montags heizen wir den Ofen für zwölf Brote."
+   ],
+   [
+    "A",
+    "Langsam. Da ist auch noch Frau Albers. Die kommt jeden Montag um sieben, kauft ein Brötchen und bleibt eine halbe Stunde. Wo soll die denn hin?"
+   ],
+   [
+    "B",
+    "Die kann doch am Mittwoch kommen."
+   ],
+   [
+    "A",
+    "Das ist zwar logisch, aber am Montag hat sie sonst niemanden. Außerdem bekommt das Altenheim sein Brot montags. Die haben auch Hunger, wenn du an der Ostsee liegst und angelst."
+   ],
+   [
+    "B",
+    "Ich will gar nicht angeln. Ich will meine Tochter in den Kindergarten bringen. Bei Tageslicht. Letzte Woche hat sie mich gefragt, ob ich nachts bei anderen Leuten wohne."
+   ],
+   [
+    "A",
+    "Oh. Das hast du mir nie erzählt."
+   ],
+   [
+    "B",
+    "Du hast ja auch nie gefragt. Und noch was: Seit zwei Jahren suchen wir einen Lehrling. Wie viele haben sich gemeldet?"
+   ],
+   [
+    "A",
+    "Einer. Und der ist nach drei Nächten nicht mehr gekommen."
+   ],
+   [
+    "B",
+    "Eben. Mit vier Tagen hätten wir endlich etwas anzubieten."
+   ],
+   [
+    "A",
+    "Moment mal. Vier Tage mit genauso viel Arbeit? Dann stehst du jeden Tag elf Stunden am Ofen. Wer behauptet, das sei gesünder, der übersieht seinen eigenen Rücken."
+   ],
+   [
+    "B",
+    "Stimmt. Daran habe ich nicht gedacht. Und wenn wir weniger Sorten machen? Brauchen wir wirklich achtzehn verschiedene Brötchen?"
+   ],
+   [
+    "A",
+    "Das mit den Kürbiskernen bleibt."
+   ],
+   [
+    "B",
+    "Das mit den Kürbiskernen bleibt. Aber das mit den getrockneten Tomaten isst doch wirklich nur dein Bruder."
+   ],
+   [
+    "A",
+    "Und der bezahlt es nicht einmal."
+   ],
+   [
+    "B",
+    "Was sagt denn dein Mann zu der Idee?"
+   ],
+   [
+    "A",
+    "Der hat gefragt, was er mit mir anfangen soll, wenn ich plötzlich zu Hause bin. Also gut, ich mache dir einen Vorschlag. Drei Monate auf Probe, von Januar bis März. Montag und Dienstag zu, am Lohn ändert sich nichts. Und das Altenheim bekommt am Samstag eben mehr, das lässt sich einfrieren."
+   ],
+   [
+    "B",
+    "Und Frau Albers?"
+   ],
+   [
+    "A",
+    "Der schließe ich montags trotzdem auf. Kaffee kann ich auch ohne Ofen kochen."
+   ],
+   [
+    "B",
+    "Dann hast du aber keinen freien Tag."
+   ],
+   [
+    "A",
+    "Nein, dann habe ich Besuch. Das ist etwas anderes. Und jetzt los, die Brezeln warten nicht, bis wir fertig diskutiert haben."
+   ]
+  ],
+  "gloss": {
+   "Hefe": "levadura",
+   "spinnst": "(du spinnst) estás loco (coloquial)",
+   "Altenheim": "geriátrico, hogar de ancianos",
+   "angelst": "pescás (con caña)",
+   "Lehrling": "aprendiz",
+   "gemeldet": "(sich melden) presentarse, responder a un aviso",
+   "eben": "(solo) justamente, a eso voy",
+   "übersieht": "pasa por alto",
+   "Sorten": "variedades",
+   "Kürbiskernen": "semillas de zapallo",
+   "Probe": "(auf Probe) a prueba",
+   "einfrieren": "congelar",
+   "schließe": "(jemandem aufschließen) abrirle la puerta a alguien",
+   "Brezeln": "pretzels"
+  },
+  "questions": [
+   [
+    "Was hat Monika in der Nacht gemacht?",
+    [
+     "Die Verkäufe der einzelnen Tage verglichen",
+     "Ein neues Brötchen mit Tomaten ausprobiert",
+     "Einen Brief an das Altenheim geschrieben",
+     "Lange mit Emres Familie telefoniert"
+    ],
+    "Die Verkäufe der einzelnen Tage verglichen"
+   ],
+   [
+    "Wofür möchte Emre mehr freie Zeit?",
+    [
+     "Für das Angeln an der Ostsee",
+     "Für eine zweite Arbeit am Tag",
+     "Für die Pflege seines Rückens",
+     "Für seine kleine Tochter"
+    ],
+    "Für seine kleine Tochter"
+   ],
+   [
+    "Welchen Nachteil sieht Monika bei vier Tagen?",
+    [
+     "Der Lohn müsste deutlich sinken",
+     "Die einzelnen Tage würden zu lang",
+     "Am Samstag käme niemand mehr",
+     "Der Ofen würde nicht mehr richtig heiß"
+    ],
+    "Die einzelnen Tage würden zu lang"
+   ],
+   [
+    "Wie wird das Problem mit dem Altenheim gelöst?",
+    [
+     "Es sucht sich eine andere Bäckerei im Ort",
+     "Es bekommt sein Brot weiterhin am Montag",
+     "Es bekommt am Samstag eine größere Menge",
+     "Es backt in Zukunft selbst"
+    ],
+    "Es bekommt am Samstag eine größere Menge"
+   ],
+   [
+    "Was macht Monika in Zukunft am Montag?",
+    [
+     "Sie kocht Kaffee für eine Kundin",
+     "Sie bleibt endlich lange im Bett",
+     "Sie backt allein im kleinen Ofen",
+     "Sie fährt zu ihrem Bruder"
+    ],
+    "Sie kocht Kaffee für eine Kundin"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Lehrling hat die Arbeit schon nach wenigen Nächten aufgegeben.",
+    "richtig",
+    "Und der ist nach drei Nächten nicht mehr gekommen."
+   ],
+   [
+    "In den drei Monaten auf Probe verdient Emre weniger.",
+    "falsch",
+    "am Lohn ändert sich nichts"
+   ],
+   [
+    "Frau Albers hat früher selbst in der Bäckerei gearbeitet.",
+    "steht nicht im Text"
+   ],
+   [
+    "Monika will das Brötchen mit Kürbiskernen nicht mehr anbieten.",
+    "falsch",
+    "Das mit den Kürbiskernen bleibt."
+   ],
+   [
+    "Montags verkauft die Bäckerei am wenigsten.",
+    "richtig",
+    "Montags verkaufen wir am wenigsten, dienstags ist es nicht viel besser."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Andererseits habe ich die halbe Nacht gerechnet.",
+    "Ich will meine Tochter in den Kindergarten bringen.",
+    "Dann stehst du jeden Tag elf Stunden am Ofen.",
+    "Und das Altenheim bekommt am Samstag eben mehr, das lässt sich einfrieren.",
+    "Der schließe ich montags trotzdem auf. Kaffee kann ich auch ohne Ofen kochen."
+   ],
+   "vf": [
+    "Und der ist nach drei Nächten nicht mehr gekommen.",
+    "am Lohn ändert sich nichts",
+    "",
+    "Das mit den Kürbiskernen bleibt.",
+    "Montags verkaufen wir am wenigsten, dienstags ist es nicht viel besser."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -172,5 +405,116 @@
   "t": "Schreib eine Erörterung zu der Frage: Sollte die Vier-Tage-Woche bei vollem Lohn eingeführt werden? Nenn eine klare These, mindestens zwei Argumente mit Beispielen, einen Einwand mit deiner Antwort darauf und einen Schluss. Bezieh dich auf den Essay, aber mit eigenen Worten.",
   "es": "Texto argumentativo: tesis, dos argumentos con ejemplos, una objeción y tu respuesta, y un cierre. Podés apoyarte en el ensayo, con tus palabras. Usá *zwar … jedoch, hingegen, dagegen lässt sich einwenden*.",
   "model": "Kaum ein Vorschlag wird in den Betrieben so heftig diskutiert wie die Vier-Tage-Woche. Meiner Ansicht nach sollte sie eingeführt werden, allerdings Schritt für Schritt und nicht überall auf dieselbe Weise.\n\nErstens spricht die Gesundheit dafür. Wer drei Tage Zeit hat, sich zu erholen, wird seltener krank. Eine Freundin von mir arbeitet seit einem Jahr in einer Agentur mit diesem Modell. Früher kam sie jeden Montag müde ins Büro, heute kommt sie gern. Zweitens zwingt die kürzere Zeit dazu, unnötige Aufgaben zu streichen. In vielen Firmen verbringt man Stunden in Besprechungen, nach denen niemand weiß, was entschieden wurde.\n\nDagegen lässt sich einwenden, dass man in der Pflege oder in der Schule nicht einfach schneller arbeiten kann. Das stimmt zwar, beweist jedoch nur, dass dort mehr Personal nötig ist. Dieses findet man leichter, wenn die Bedingungen besser werden. Außerdem hat man auch vor dem freien Samstag gewarnt, und heute möchte ihn niemand mehr abgeben.\n\nZusammenfassend lässt sich sagen: Die Frage ist nicht, ob wir uns den freien Tag leisten können, sondern wem die Zeit gehört, die uns die Technik schenkt. Bisher haben wir sie fast immer in mehr Arbeit verwandelt. Es wäre an der Zeit, es einmal anders zu versuchen, und zwar zuerst bei denen, die für andere sorgen."
+ },
+ "breve": {
+  "title": "Nachrichten aus der Region",
+  "genre": "Radionachrichten",
+  "es": "El noticiero local de las ocho: un hospital prueba la semana de cuatro días, la pileta y el tiempo.",
+  "speaker": "Nachrichtensprecherin",
+  "voice": 1,
+  "text": [
+   "Es ist acht Uhr. Die Nachrichten aus der Region.",
+   "Das Kreiskrankenhaus testet ab dem ersten April die Vier-Tage-Woche. An dem Versuch nehmen zwei Stationen mit insgesamt vierundachtzig Pflegekräften teil. Der Lohn bleibt gleich, die Schichten hingegen werden eine Stunde länger. Die Gewerkschaft begrüßt den Plan, warnt jedoch vor zu langen Nächten. Nach sechs Monaten will man entscheiden, ob auch die anderen Stationen folgen.",
+   "Das Freibad bleibt zwar länger geschlossen als geplant, dafür wird es im Sommer billiger. Eine Tageskarte kostet dann drei Euro fünfzig statt fünf Euro.",
+   "Und noch das Wetter: Am Vormittag ist es neblig, am Nachmittag hingegen sonnig, bei höchstens siebzehn Grad. In der Nacht kühlt es auf vier Grad ab. Die nächsten Nachrichten hören Sie um neun."
+  ],
+  "tabella": [
+   [
+    "Der Versuch beginnt am",
+    "1. April",
+    [
+     "erster April",
+     "ersten April",
+     "1.4."
+    ]
+   ],
+   [
+    "Zahl der Pflegekräfte",
+    "84",
+    [
+     "vierundachtzig"
+    ]
+   ],
+   [
+    "Dauer des Versuchs (Monate)",
+    "6",
+    [
+     "sechs",
+     "sechs Monate",
+     "6 Monate"
+    ]
+   ],
+   [
+    "Neuer Preis der Tageskarte (Euro)",
+    "3,50",
+    [
+     "drei Euro fünfzig",
+     "3 Euro 50",
+     "3,5"
+    ]
+   ],
+   [
+    "Höchste Temperatur heute (Grad)",
+    "17",
+    [
+     "siebzehn",
+     "17 Grad",
+     "siebzehn Grad"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Alle Stationen des Krankenhauses machen sofort mit.",
+    false
+   ],
+   [
+    "Die Schichten dauern während des Versuchs länger.",
+    true
+   ],
+   [
+    "Die Gewerkschaft findet den Plan im Prinzip gut.",
+    true
+   ],
+   [
+    "Das Freibad öffnet früher als geplant.",
+    false
+   ],
+   [
+    "Am Nachmittag scheint die Sonne.",
+    true
+   ],
+   [
+    "Die Pflegekräfte bekommen weniger Geld.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Versuch": "prueba, experimento",
+   "Stationen": "salas (de un hospital)",
+   "Pflegekräften": "(Pflegekräfte) enfermeros, personal de cuidado",
+   "Schichten": "turnos",
+   "Gewerkschaft": "sindicato",
+   "begrüßt": "celebra, ve con buenos ojos",
+   "Freibad": "pileta al aire libre",
+   "neblig": "con niebla"
+  },
+  "citas": {
+   "tabella": [
+    "Das Kreiskrankenhaus testet ab dem ersten April die Vier-Tage-Woche.",
+    "An dem Versuch nehmen zwei Stationen mit insgesamt vierundachtzig Pflegekräften teil.",
+    "Nach sechs Monaten will man entscheiden, ob auch die anderen Stationen folgen.",
+    "Eine Tageskarte kostet dann drei Euro fünfzig statt fünf Euro.",
+    "Und noch das Wetter: Am Vormittag ist es neblig, am Nachmittag hingegen sonnig, bei höchstens siebzehn Grad."
+   ],
+   "info": [
+    "Nach sechs Monaten will man entscheiden, ob auch die anderen Stationen folgen.",
+    "Der Lohn bleibt gleich, die Schichten hingegen werden eine Stunde länger.",
+    "Die Gewerkschaft begrüßt den Plan, warnt jedoch vor zu langen Nächten.",
+    "Das Freibad bleibt zwar länger geschlossen als geplant, dafür wird es im Sommer billiger.",
+    "Und noch das Wetter: Am Vormittag ist es neblig, am Nachmittag hingegen sonnig, bei höchstens siebzehn Grad.",
+    "Der Lohn bleibt gleich, die Schichten hingegen werden eine Stunde länger."
+   ]
+  }
  }
 }

@@ -81,7 +81,11 @@ WEEK = {
             },
             {
                 "h": "Si no…: αλλιώς y οπωσδήποτε",
-                "r": "Para el «si no» de una advertencia, *αλλιώς*: *φύγε τώρα, **αλλιώς** θα χάσεις το πλοίο*. Para «sí o sí», *οπωσδήποτε*.",
+                "r": ("«Andate ahora; si no, vas a perder el barco». Ese «si no», el que avisa qué pasa en el "
+    "otro caso, es *αλλιώς*: *φύγε τώρα, **αλλιώς** θα χάσεις το πλοίο*."),
+  "p": [("Es lo mismo que decir *αν δεν φύγεις τώρα, θα χάσεις το πλοίο*. Con *αλλιώς* va primero "
+     "la orden y después lo que puede pasar."),
+    "«Sí o sí», «sin falta», es *οπωσδήποτε*: *θα έρθω **οπωσδήποτε***, voy a ir sí o sí."],
                 "table": {"head": ["Con αν δεν", "Con αλλιώς"], "rows": [
                     ["Αν δεν φύγεις τώρα, θα χάσεις το πλοίο.", "Φύγε τώρα, αλλιώς θα χάσεις το πλοίο."],
                     ["Αν δεν πληρώσεις το δάνειο, θα έχεις πρόβλημα.", "Πλήρωσε το δάνειο, αλλιώς θα έχεις πρόβλημα."],
@@ -93,7 +97,8 @@ WEEK = {
                     ["Θα έρθω *οπωσδήποτε*.", "Voy a ir sí o sí."],
                     ["Δεν είναι *πιθανό* να βρέξει σήμερα.", "No es probable que llueva hoy."],
                 ],
-                "warn": "Se parecen tres. *Αλλά* es «pero»; *άλλος*, «otro»; y *αλλιώς*, «si no».",
+                "warn": ("Tres palabras se parecen. *Αλλά* es «pero». *Άλλος* es «otro». *Αλλιώς* es «de otro "
+    "modo». Hacé la prueba en castellano: si podés decir «de otro modo», va *αλλιώς*."),
                 "q": [
                     q("«Si no» (= de otro modo) es…", "αλλιώς", ["αλλιώς", "αλλά", "άλλος"],
                       why="*Αλλιώς* es «de otro modo». *Αλλά* es «pero», y *άλλος*, «otro»."),
@@ -189,7 +194,7 @@ WEEK = {
                     ["*Αν έπαιρνα* το δάνειο, *θα άνοιγα* ένα κατάστημα. Αλλά η τράπεζα λέει όχι.", "Si sacara el préstamo, abriría un negocio. Pero el banco dice que no."],
                     ["*Αν είχα πάρει* το δάνειο, *θα είχα ανοίξει* ένα κατάστημα.", "Si hubiera sacado el préstamo, habría abierto un negocio."],
                 ],
-                "warn": "Las dos mitades van del mismo tipo. *Αν κέρδιζα, θα αγοράσω* las mezcla.",
+                "warn": "*Αν κέρδιζα, θα αγοράσω* está mal: algo que solo imaginás no puede terminar en un «voy a comprar».",
                 "q": [
                     q("«Si ganara, compraría» es…", "αν κέρδιζα, θα αγόραζα", ["αν κέρδιζα, θα αγόραζα", "αν κερδίσω, θα αγοράσω", "αν κέρδιζα, θα αγοράσω"],
                       why="Lo imaginado va con dos imperfectos, y *θα* solo en la segunda mitad."),
@@ -199,7 +204,13 @@ WEEK = {
             },
             {
                 "h": "Las palabras de la plata y del poder",
-                "r": "De plata: *το λαχείο*, la lotería; *το δάνειο*, el préstamo; *η επένδυση*, la inversión; *το κέρδος*, la ganancia. De poder: *ισχυρός*, poderoso; *αδύναμος*, débil; *η απειλή*, la amenaza; *η συμμαχία*, la alianza.",
+                "r": ("Cuatro palabras son de plata. *Το λαχείο* es la lotería y *το δάνειο*, el préstamo. *Η "
+    "επένδυση* es la inversión, la plata que ponés para ganar más. Lo que ganás es *το "
+    "κέρδος*, la ganancia."),
+  "p": [("Otras cuatro son de poder. El que tiene fuerza es *ισχυρός*, poderoso, y el que no la "
+     "tiene, *αδύναμος*, débil. *Η απειλή* es la amenaza y *η συμμαχία*, la alianza."),
+    ("De los verbos de la tabla, mirá *αρνούμαι*, negarse. Termina en *-μαι*, y por eso su "
+     "pasado es *αρν**ήθηκα***, me negué.")],
                 "table": {"head": ["Presente", "Tema (να, θα, αν)", "Aoristo", "Castellano"], "rows": [
                     ["ξοδεύω", "ξοδέψω", "ξόδεψα", "gastar"],
                     ["διαλέγω", "διαλέξω", "διάλεξα", "elegir"],
@@ -216,7 +227,8 @@ WEEK = {
                     ["Οι Μήλιοι *αρνήθηκαν* να *παραδοθούν*: ήθελαν να μείνουν *ουδέτεροι*.", "Los melios se negaron a rendirse: querían quedarse neutrales."],
                     ["*Ξόδεψα* όλο το ποσό σε μία μέρα.", "Gasté todo el monto en un día."],
                 ],
-                "warn": "«Tengo razón» es *έχω **δίκιο***. La justicia es *η δικαιοσύνη*.",
+                "warn": ("«Tener razón» se arma como en castellano: *έχω **δίκιο***, tengo razón. No la confundas "
+    "con *η δικαιοσύνη*, que es la justicia."),
                 "more": ["*ο φόβος* está escondido en todas las «fobias»: *claustrofobia* es el miedo al lugar cerrado. Y *ο ιστορικός* es el que escribe *ιστορία*: el historiador."],
                 "q": [
                     q("«Tenés razón» es…", "έχεις δίκιο", ["έχεις δίκιο", "έχεις δικαιοσύνη", "είσαι δίκιο"],
@@ -442,7 +454,7 @@ WEEK = {
             ],
             "vf": [
                 ["Οι Μήλιοι αρνήθηκαν να παραδοθούν.", "σωστό"],
-                ["Ο Θουκυδίδης ήταν στη Μήλο το 416 π.Χ.", "λάθος", "Δεν ήταν εκεί"],
+                ["Ο Θουκυδίδης ήταν στη Μήλο το 416 π.Χ.", "λάθος", "Τη συζήτηση την περιγράφει ο ιστορικός Θουκυδίδης στο πέμπτο βιβλίο της Ιστορίας του. Δεν ήταν εκεί"],
                 ["Οι πρέσβεις των Αθηναίων ήταν τρεις.", "δεν αναφέρεται"],
                 ["Οι Αθηναίοι θέλουν να μιλήσουν για το δίκιο.", "λάθος", "Δεν θα μιλήσουμε για το δίκιο"],
                 ["Η εκστρατεία στη Σικελία έγινε πριν από τη Μήλο.", "λάθος", "Λίγους μήνες μετά, όμως, η Αθήνα ξεκίνησε τη μεγάλη εκστρατεία στη Σικελία"],

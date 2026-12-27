@@ -39,7 +39,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "werden + participio",
-                "r": "Cuando importa lo que se hace y no quién lo hace, va *werden* con el verbo en *ge-*: *der Müll **wird getrennt***, la basura se separa. Se llama voz pasiva.",
+                "r": ("Cuando importa lo que se hace y no quién lo hace, va *werden* con la misma forma del "
+    "verbo que usás en *ich habe getrennt*: *der Müll **wird getrennt***, la basura se "
+    "separa. Se llama voz pasiva."),
                 "p": ["*Werden* ya tenía otro trabajo, el futuro, y se distinguen por lo que cierra la frase. *Ich werde **fragen***, voy a preguntar. *Ich werde **gefragt***, me preguntan."],
                 "table": {"head": ["Persona", "werden", "Ejemplo"], "rows": [
                     ["ich", "werde", "Ich werde oft gefragt."],
@@ -73,7 +75,7 @@ WEEK = {
                 ]},
                 "warn": "***Den** Müll wird getrennt* deja la basura como estaba. Ahora es ella la que manda: ***der** Müll*.",
                 "more": [
-                    "Solo el acusativo se vuelve sujeto. Un dativo sigue siendo dativo y *werden* queda en singular: *Man hilft mir* → *Mir wird geholfen* (me ayudan).",
+                    "Solo el acusativo se vuelve sujeto. Un dativo sigue siendo dativo y, si no queda nada que mande, *werden* va en singular: *Man hilft mir* → *Mir wird geholfen* (me ayudan).",
                     "*man* + activa y la pasiva dicen casi lo mismo: *Man trennt den Müll* = *Der Müll wird getrennt*. La pasiva suena más a texto escrito.",
                 ],
                 "q": [
@@ -154,8 +156,8 @@ WEEK = {
                 "warn": "Cada una con su caso: *durch **den** Sturm*, *von **dem** Nachbarn*.",
                 "more": ["Con fuerzas de la naturaleza también vas a oír *von*: *vom Sturm zerstört*. Con un medio o una causa, *durch* es la opción segura."],
                 "q": [
-                    q("Completá: *Das Meer wird ___ Plastik verschmutzt.*", "durch", ["durch", "von", "für"],
-                      why="El plástico no decide nada, es la causa: *durch*. *von* es para el que lo hace a propósito."),
+                    q("Completá: *Das Meer wird ___ Plastik verschmutzt.*", "durch", ["durch", "bei", "für"],
+                      why="El plástico no decide nada, es lo que provoca la suciedad: *durch*. *für* es «para», y *bei*, «en lo de» o «cerca de»."),
                     q("Completá: *Die Stadt wurde durch ___ Hochwasser zerstört.*", "das", ["das", "dem", "des"],
                       why="*durch* pide siempre acusativo, y *Hochwasser* es neutro: *das*."),
                 ],

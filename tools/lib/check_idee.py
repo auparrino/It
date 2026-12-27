@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Controla «Idee» / «Ideias» (docs/lang/it/idee_data.js y
-docs/lang/pt/idee_data.js: historia, filosofía y política) contra el curso.
+"""Controla «Idee» / «Ideias» / «Ideen» / «Ιδέες» (docs/lang/<código>/idee_data.js:
+historia, filosofía, política y sociología) contra el curso.
 
-    python3 tools/lib/check_idee.py            los dos idiomas
+    python3 tools/lib/check_idee.py            los idiomas que lo tienen
     python3 tools/lib/check_idee.py it         uno solo
     python3 tools/lib/check_idee.py pt -v      con el detalle de cada texto
 
@@ -16,12 +16,15 @@ Para cada texto:
     claves de la glosa y las formas de la caza son formas exactas del texto,
     en minúsculas, leídas como las lee la app (docs/js/letture.js);
   · largo: semanas 1-13, 80-160 palabras; 14-26, 120-240; 27-39, 180-350;
-    40-52, 250-500;
+    40-52, 250-500 (el alemán, el largo de sus lecturas: LARGO de
+    tools/de/build_lecturas.py);
   · gramática: nada posterior a su semana (tools/it/sillabo.py; la tabla de
-    tools/pt/check_letture.py);
+    tools/pt/check_letture.py; tools/<código>/sillabo.py);
   · vocabulario: a lo sumo MAX palabras desconocidas sin glosa, sin contar
     los nombres propios (tools/it/lessico.py; el léxico de
-    tools/pt/check_letture.py).
+    tools/pt/check_letture.py; el del alemán y el griego, el de sus
+    lecturas: tools/lib/lecturas.py, con los nombres propios de
+    window.IDEE_NOMBRES).
 """
 import importlib.util
 import json
@@ -41,6 +44,16 @@ LETTER = "a-zà-öø-ÿ"
 LEAD = re.compile("^[^" + LETTER + "]+")
 TRAIL = re.compile("[^" + LETTER + "']+$")
 HAS = re.compile("[" + LETTER + "]", re.I)
+LANGS = ("it", "pt", "de", "el")
+FOLD = lambda w: w                       # letters that are the same one (Greek ς = σ)
+
+
+def letters(cfg):
+    """German and Greek: the letters of their own readings (and, in German, the lengths)."""
+    global LEAD, TRAIL, HAS, FOLD, LARGO
+    LEAD, TRAIL, HAS, FOLD = cfg.LEAD, cfg.TRAIL, cfg.HAS_LETTER, cfg.fold
+    if cfg.code == "de":
+        LARGO = list(cfg.largo)
 
 
 def bare(tok):
@@ -56,9 +69,9 @@ def load(code):
     """The texts as the file gives them, and what the core knows around them."""
     js = ("var path = require('path'), pack = require(%r);"
           "var raw = JSON.parse(JSON.stringify((function () { var g = {}; "
-          "  new Function('window', require('fs').readFileSync(path.join(pack.langDir(%r), 'idee_data.js'), 'utf8'))(g); return g.IDEE_DATA; })()));"
+          "  new Function('window', require('fs').readFileSync(path.join(pack.langDir(%r), 'idee_data.js'), 'utf8'))(g); return [g.IDEE_DATA, g.IDEE_NOMBRES || '']; })()));"
           "var ctx = pack(%r, { upTo: 'letture.js', includeStop: true });"
-          "console.log(JSON.stringify({ idee: raw, vf: ctx.LETTURE_DATA.vf.options,"
+          "console.log(JSON.stringify({ idee: raw[0], nombres: raw[1], vf: ctx.LETTURE_DATA.vf.options,"
           "  series: ctx.Letture.SERIES.map(function (s) { return s.id; }), today: ctx.Letture.TODAY,"
           "  merged: ctx.Letture.ofSeries('idee').map(function (e) { return e.id; }),"
           "  others: ctx.Letture.EPISODI.filter(function (e) { return e.series !== 'idee'; }).map(function (e) { return e.id; }),"
@@ -133,6 +146,26 @@ def content_pt(data):
     return check
 
 
+def content_py(code, data):
+    """German and Greek: the words of build_lecturas.py and the syllabus."""
+    bl, sil = module(code, "build_lecturas"), module(code, "sillabo")
+    import lecturas
+    letters(bl.CFG)
+    lecturas.sources(bl.CFG)                       # the names of the other readings
+    bl.CFG.names += data["nombres"].split()
+    lex = lecturas.lexicon(bl.CFG)
+
+    def check(ep):
+        late, errs, warns = {}, [], []
+        for s in re.split(r"(?<=[.!?;…])\s+", ep["text"]):
+            late.update({k: v for k, v in sil.features(s, ep["week"]).items() if v > ep["week"]})
+        r = {k: ep[k] for k in ("emoji", "title", "tema", "grammar", "text", "gloss", "questions", "vf", "hunt")}
+        lecturas.check(bl.CFG, lecturas.nfc(r), ep["id"], ep["week"], lex, errs, warns)
+        said = [m.split("palabras sin enseñar ni glosar: ", 1)[1].split(" (más de")[0] for m in errs + warns if "palabras sin enseñar" in m]
+        return late, said[0].split(", ") if said else []
+    return check
+
+
 def check_lang(code, verbose):
     data = load(code)
     idee = data["idee"]
@@ -144,7 +177,7 @@ def check_lang(code, verbose):
         glob.append("letture_data.js: falta la serie «idee» en SERIES")
     if not data["today"]:
         glob.append("letture_data.js: falta «today» (Para leer hoy)")
-    content = (content_it if code == "it" else content_pt)(data)
+    content = content_it(data) if code == "it" else content_pt(data) if code == "pt" else content_py(code, data)
     bad, ids, titles = 0, set(), set()
     for k, ep in enumerate(idee):
         probs = []
@@ -190,7 +223,7 @@ def check_lang(code, verbose):
                 probs.append("text: párrafos separados por \\n\\n, sin espacios dobles")
             toks = text.split()
             words = [t for t in toks if HAS.search(t)]
-            in_text = {bare(t) for t in toks} | {core(t) for t in toks}
+            in_text = {FOLD(bare(t)) for t in toks} | {FOLD(core(t)) for t in toks}
             lo, hi = next((mn, mx) for a, b, mn, mx in LARGO if a <= week <= b)
             if not lo <= len(words) <= hi:
                 probs.append("%d palabras: en la semana %d van de %d a %d" % (len(words), week, lo, hi))
@@ -203,7 +236,7 @@ def check_lang(code, verbose):
                     probs.append("glosa «%s»: sin significado" % g)
                 if g != g.lower() or bare(g) != g:
                     probs.append("glosa «%s»: va la forma exacta del texto, en minúsculas, una sola palabra" % g)
-                elif g not in in_text:
+                elif FOLD(g) not in in_text:
                     probs.append("glosa «%s»: esa forma no está en el texto" % g)
             qs = ep["questions"]
             if not isinstance(qs, list) or len(qs) != 3:
@@ -227,7 +260,7 @@ def check_lang(code, verbose):
                 for t in hunt["targets"]:
                     if t != t.lower() or bare(t) != t:
                         probs.append("caza «%s»: va la forma exacta del texto, en minúsculas, una sola palabra" % t)
-                    elif t not in in_text:
+                    elif FOLD(t) not in in_text:
                         probs.append("caza «%s»: esa forma no está en el texto" % t)
             if isinstance(ep["gloss"], dict):
                 late, unknown = content(ep)
@@ -252,14 +285,16 @@ def check_lang(code, verbose):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     verbose = "-v" in sys.argv
-    if len(args) == 1 and args[0] in ("it", "pt"):
+    if len(args) == 1 and args[0] in LANGS:
         return check_lang(args[0], verbose)
     if args:
-        print("uso: python3 tools/lib/check_idee.py [it|pt] [-v]")
+        print("uso: python3 tools/lib/check_idee.py [it|pt|de|el] [-v]")
         return 2
-    # one process per language: tools/it and tools/pt have modules of the same name
+    # one process per language: tools/<code> have modules of the same name
     rc = 0
-    for code in ("it", "pt"):
+    for code in LANGS:
+        if not os.path.exists(os.path.join(ROOT, "docs/lang", code, "idee_data.js")):
+            continue
         rc |= subprocess.call([sys.executable, os.path.abspath(__file__), code] + (["-v"] if verbose else []))
     return rc
 

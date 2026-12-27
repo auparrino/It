@@ -64,8 +64,10 @@ WEEK = {
                 ],
             },
             {
-                "h": "Adjetivos con von, mit, für, zu y um",
-                "r": "*Zufrieden **mit***, conforme con; *abhängig **von***, dependiente de; *verantwortlich **für***, responsable de; *besorgt **um***, preocupado por.",
+                "h": "Adjetivos con von, mit, für, zu, um y auf",
+                "r": ("Cada adjetivo trae su palabra. «Conforme con» es *zufrieden **mit*** y «dependiente de» "
+    "es *abhängig **von***. «Responsable de» es *verantwortlich **für*** y «preocupado por», "
+    "*besorgt **um***."),
                 "table": {"head": ["Adjetivo", "Preposición + caso", "Ejemplo"], "rows": [
                     ["abhängig", "von + Dat.", "Er ist finanziell abhängig von seinen Eltern."],
                     ["überzeugt", "von + Dat.", "Sie ist von ihrer Idee überzeugt."],
@@ -83,13 +85,13 @@ WEEK = {
                     ["Ich bin dir sehr *dankbar für* deine Hilfe.", "Te estoy muy agradecido por tu ayuda."],
                     ["Wir sind *auf* deine Unterstützung *angewiesen*.", "Dependemos de tu apoyo."],
                 ],
-                "tip": "El adjetivo va al final: *ich bin mit dem Ergebnis **zufrieden***.",
+                "tip": "El adjetivo suele ir al final: *ich bin mit dem Ergebnis **zufrieden***, estoy conforme con el resultado.",
                 "q": [
                     q("Completá: *Ich bin ___ dem Ergebnis zufrieden.*", "mit", ["mit", "von", "über"],
                       why="*zufrieden* va con *mit* y dativo. *von* sería el calco de otra preposición."),
                     q("Completá: *Er ist ___ seinen Eltern abhängig.*", "von", ["von", "an", "auf"],
                       why="*abhängig von* + dativo: *von seinen Eltern*. Acá «de» sí es *von*."),
-                    q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "über"],
+                    q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "von"],
                       why="*besorgt um* + acusativo: preocupado por alguien. Tienta *für*, por nuestro «por»."),
                 ],
             },
@@ -113,7 +115,8 @@ WEEK = {
             },
             {
                 "h": "Sustantivos con preposición",
-                "r": "También estos traen su palabra: *Angst **vor***, miedo a; *Lust **auf***, ganas de; *Sehnsucht **nach***, nostalgia de.",
+                "r": ("Las cosas también traen su palabra. «Miedo a» es *Angst **vor***, «ganas de» es *Lust "
+    "**auf*** y «nostalgia de», *Sehnsucht **nach***."),
                 "table": {"head": ["Sustantivo", "Preposición + caso", "Ejemplo"], "rows": [
                     ["das Interesse", "an + Dat.", "Sie hat großes Interesse an Kunst."],
                     ["die Angst / der Respekt", "vor + Dat.", "Er hat Angst vor der Prüfung."],
@@ -130,7 +133,8 @@ WEEK = {
                     ["Die *Angst vor* dem Scheitern lähmt viele Menschen.", "El miedo al fracaso paraliza a mucha gente."],
                     ["Sie hat eine enge *Beziehung zu* ihrer Großmutter.", "Tiene una relación muy estrecha con su abuela."],
                 ],
-                "tip": "Si las ganas son de hacer algo, va *zu*: *ich habe Lust, ins Kino **zu gehen***.",
+                "tip": ("Si las ganas son de hacer algo, va *zu* con el verbo: *ich habe Lust, ins Kino **zu "
+    "gehen***, tengo ganas de ir al cine."),
                 "q": [
                     q("Completá: *Hast du Lust ___ einen Kaffee?*", "auf", ["auf", "nach", "für"],
                       why="«Ganas de» es *Lust auf*, con acusativo."),
@@ -161,13 +165,15 @@ WEEK = {
                 "q": [
                     q("*kritisieren* → *die Kritik ___*", "an", ["an", "über", "gegen"],
                       why="El verbo lleva acusativo directo, pero el sustantivo pide *an* + dativo: *Kritik an der Regierung*."),
-                    q("*lieben* → *die Liebe ___*", "zu", ["zu", "für", "an"],
-                      why="*die Liebe zu* + dativo: *zur Musik*. *für* es nuestro «por»."),
+                    q("*lieben* → *die Liebe ___*", "zu", ["zu", "auf", "an"],
+                      why="*die Liebe zu* + dativo: *zur Musik*. "),
                 ],
             },
             {
                 "h": "Verbos con genitivo",
-                "r": "Unos pocos verbos muy formales llevan el «del» directo: *wir **gedenken der Toten***, recordamos a los muertos; *das **bedarf einer** Klärung*, eso requiere una aclaración. Reconocelos al leer.",
+                "r": ("Unos pocos verbos muy formales llevan el «del» directo, sin otra palabra. «Recordamos a "
+    "los muertos» es *wir **gedenken der Toten***. «Eso requiere una aclaración» es *das "
+    "**bedarf einer** Klärung*. Alcanza con que los reconozcas al leer."),
                 "table": {"head": ["Verbo", "Ejemplo", "Equivalente corriente"], "rows": [
                     ["gedenken", "Wir gedenken der Opfer.", "Wir erinnern an die Opfer."],
                     ["bedürfen", "Das bedarf einer Erklärung.", "Das braucht eine Erklärung."],
@@ -182,7 +188,8 @@ WEEK = {
                     ["Dieser Vorschlag *bedarf einer* gründlichen Prüfung.", "Esta propuesta requiere un análisis a fondo."],
                     ["Der Manager wurde *des Betrugs* angeklagt.", "El gerente fue acusado de fraude."],
                 ],
-                "warn": "Acusar a alguien de algo también: *jemanden **des** Mordes anklagen*.",
+                "warn": ("Con «acusar a alguien **de** algo» pasa lo mismo: *jemanden **des** Mordes anklagen*, "
+    "acusar a alguien de asesinato."),
                 "q": [
                     q("Completá: *Wir gedenken ___.*", "der Toten", ["der Toten", "den Toten", "an die Toten"],
                       why="*gedenken* pide genitivo, sin preposición: *der Toten*. *an die Toten* va con *denken*."),

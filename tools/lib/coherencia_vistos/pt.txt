@@ -72,3 +72,5 @@ pr49-023 | O show foi demais. | pide la versión formal; *demais* es de charla
 pr24-012 | Apesar de ser caro, vale a pena. | la consigna pide *embora*
 pr43-013 | Envio em anexo o currículo. | la consigna pide *segue*
 pr43-013 | Eu envio em anexo o currículo. | la consigna pide *segue*
+s3-33-31 | Eu o vi na praia. | la consigna pide cómo se habla; esa es la forma escrita
+pr12-007 | Não te preocupes. | la consigna pide «você»; esa es la de «tu»

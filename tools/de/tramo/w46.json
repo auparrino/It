@@ -129,6 +129,299 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Noch mal, aber mit «doch»",
+  "genre": "Aufnahme im Synchronstudio",
+  "es": "En un estudio de doblaje, la directora y un actor graban una pelea de pareja. Prueban la misma frase con distintas palabritas, y cada una cambia la escena.",
+  "speakers": [
+   "Britta, Regisseurin",
+   "Jonas, Schauspieler"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "So, Jonas, wir nehmen auf. Szene acht, Küche. Du kommst rein, sie sitzt am Tisch und weint. Und bitte!"
+   ],
+   [
+    "B",
+    "«Was ist los?»"
+   ],
+   [
+    "A",
+    "Danke. Das war… na ja. Du klingst wie ein Polizist."
+   ],
+   [
+    "B",
+    "Das steht aber so im Text: Was ist los, Fragezeichen."
+   ],
+   [
+    "A",
+    "Ich weiß, was im Text steht. Versuch mal: Was ist denn los?"
+   ],
+   [
+    "B",
+    "«Was ist denn los?» Stimmt, das ist sofort wärmer. Komisch. Eine einzige Silbe."
+   ],
+   [
+    "A",
+    "Eben. Mit «denn» interessierst du dich für sie. Ohne «denn» willst du ihren Ausweis sehen. Weiter. Sie sagt: Nichts. Und du?"
+   ],
+   [
+    "B",
+    "«Du weinst.»"
+   ],
+   [
+    "A",
+    "Das weiß sie doch selbst, Jonas."
+   ],
+   [
+    "B",
+    "Also dann: «Du weinst ja!»"
+   ],
+   [
+    "A",
+    "Genau. Jetzt hast du es gerade erst gemerkt. Schön. Nächster Satz."
+   ],
+   [
+    "B",
+    "«Setz dich.» Moment, sie sitzt ja schon."
+   ],
+   [
+    "A",
+    "Oh. Da hat wohl jemand beim Übersetzen geschlafen. Im Bild setzt du dich hin. Sag doch einfach: Ich setz mich mal zu dir."
+   ],
+   [
+    "B",
+    "«Ich setz mich mal zu dir.» Gefällt mir. Das klingt so leicht, als wäre gar nichts passiert."
+   ],
+   [
+    "A",
+    "Dafür ist «mal» ja da. So, und jetzt wird es schwierig. Sie sagt: Du hast mir nie etwas davon erzählt. Und du antwortest."
+   ],
+   [
+    "B",
+    "«Das habe ich dir gesagt.»"
+   ],
+   [
+    "A",
+    "Wann hat er es ihr denn gesagt?"
+   ],
+   [
+    "B",
+    "In Szene drei, am Bahnhof. Sie hat nicht zugehört."
+   ],
+   [
+    "A",
+    "Dann fehlt da etwas. Er ist verletzt, aber er schreit nicht."
+   ],
+   [
+    "B",
+    "«Das habe ich dir doch gesagt.»"
+   ],
+   [
+    "A",
+    "Oh. Jetzt bekomme ich Gänsehaut. Da ist ja die ganze Ehe drin."
+   ],
+   [
+    "B",
+    "Könnte ich auch sagen: «Das habe ich dir eben gesagt»?"
+   ],
+   [
+    "A",
+    "Nein, bloß nicht. Dann denken alle, er hat es ihr vor zwei Minuten gesagt."
+   ],
+   [
+    "B",
+    "Stimmt. Und «halt»?"
+   ],
+   [
+    "A",
+    "«Das habe ich dir halt gesagt»? Da zuckt er mit den Schultern. Das ist ein anderer Mann, und der Film ist nach zehn Minuten zu Ende."
+   ],
+   [
+    "B",
+    "Okay, okay, «doch». Und wie viele davon darf ich nehmen? «Das habe ich dir ja doch wohl schon mal gesagt»?"
+   ],
+   [
+    "A",
+    "Jetzt spinnst du. Eins pro Satz, höchstens zwei. Außerdem haben wir ein Problem: Der Schauspieler im Bild macht nach anderthalb Sekunden den Mund zu. Mehr als sieben Silben passen da nicht rein."
+   ],
+   [
+    "B",
+    "«Das hab ich dir doch gesagt.» Sieben."
+   ],
+   [
+    "A",
+    "Perfekt. Das nehmen wir."
+   ],
+   [
+    "B",
+    "Komisch. Diesen Satz höre ich zu Hause mindestens einmal am Tag."
+   ],
+   [
+    "A",
+    "Und wie klingt er da?"
+   ],
+   [
+    "B",
+    "Länger. Da reichen sieben Silben nicht."
+   ],
+   [
+    "A",
+    "Siehst du, dann hast du ja genug Übung."
+   ],
+   [
+    "B",
+    "Und was antwortet sie darauf?"
+   ],
+   [
+    "A",
+    "Gar nichts. Sie steht auf und geht zur Tür, und du rufst: Bleib hier."
+   ],
+   [
+    "B",
+    "Lass mich raten: «Bleib hier» ist ein Befehl, da fehlt auch etwas."
+   ],
+   [
+    "A",
+    "Du lernst ja schnell."
+   ],
+   [
+    "B",
+    "«Bleib doch hier.» Nein. «Bleib halt hier.» Auch nicht, das klingt ja, als wäre es ihm egal. Weißt du was? Ich glaube, hier würde er gar nichts einsetzen. Er hat Angst."
+   ],
+   [
+    "A",
+    "Mach mal."
+   ],
+   [
+    "B",
+    "«Bleib hier.»"
+   ],
+   [
+    "A",
+    "Gekauft. Siehst du, manchmal ist das beste kleine Wort eben keins. Zehn Minuten Pause, und dann machen wir den Streit mit der Schwiegermutter."
+   ],
+   [
+    "B",
+    "Oh. Da brauche ich ja alle auf einmal."
+   ]
+  ],
+  "gloss": {
+   "Silbe": "sílaba",
+   "Gänsehaut": "piel de gallina",
+   "Ehe": "matrimonio",
+   "bloß": "(bloß nicht) ni se te ocurra, por nada del mundo",
+   "zuckt": "(mit den Schultern zucken) encogerse de hombros",
+   "anderthalb": "uno y medio",
+   "Befehl": "orden",
+   "einsetzen": "poner, meter (una palabra)",
+   "gekauft": "(¡gekauft!) ¡comprado!, me convenciste",
+   "Schwiegermutter": "suegra",
+   "denn": "(en una pregunta) muestra interés: ¿y qué pasó?",
+   "ja": "(en medio de la frase) recién me doy cuenta, o: los dos lo sabemos",
+   "doch": "(en medio de la frase) pero si… : le recuerda al otro algo que ya sabe",
+   "halt": "y bueno, qué se le va a hacer"
+  },
+  "questions": [
+   [
+    "Was stört Britta am ersten «Was ist los?»?",
+    [
+     "Es klingt zu streng",
+     "Es klingt zu traurig",
+     "Es steht so nicht im Text",
+     "Es hat eine Silbe zu viel"
+    ],
+    "Es klingt zu streng"
+   ],
+   [
+    "Was zeigt der Mann mit «Du weinst ja!»?",
+    [
+     "Dass er es schon den ganzen Tag weiß",
+     "Dass er ihr nicht glaubt",
+     "Dass er es gerade erst bemerkt",
+     "Dass er sich über sie ärgert"
+    ],
+    "Dass er es gerade erst bemerkt"
+   ],
+   [
+    "Warum will Britta hier kein «eben»?",
+    [
+     "Es ist für diese Szene viel zu unhöflich",
+     "Man würde an einen Moment kurz davor denken",
+     "Das Wort hat eine Silbe mehr, als der Film erlaubt",
+     "Jonas spricht es nicht deutlich genug aus"
+    ],
+    "Man würde an einen Moment kurz davor denken"
+   ],
+   [
+    "Warum dürfen es nur sieben Silben sein?",
+    [
+     "Lange Sätze versteht das Publikum im Kino schlecht",
+     "Die Aufnahme wird sonst zu teuer",
+     "Jonas kann nicht so schnell sprechen",
+     "Der Satz muss zum Mund im Bild passen"
+    ],
+    "Der Satz muss zum Mund im Bild passen"
+   ],
+   [
+    "Warum bleibt «Bleib hier» am Ende ohne kleines Wort?",
+    [
+     "Weil dem Mann die Trennung egal ist",
+     "Weil der Mann in diesem Moment Angst hat",
+     "Weil kein kleines Wort mehr in die Zeit passt",
+     "Weil es Britta von Anfang an so wollte"
+    ],
+    "Weil der Mann in diesem Moment Angst hat"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Mann hat es der Frau am Bahnhof gesagt.",
+    "richtig",
+    "In Szene drei, am Bahnhof."
+   ],
+   [
+    "Britta möchte in jedem Satz möglichst viele kleine Wörter.",
+    "falsch",
+    "Eins pro Satz, höchstens zwei."
+   ],
+   [
+    "Jonas hat schon in vielen Filmen gesprochen.",
+    "steht nicht im Text"
+   ],
+   [
+    "In der Übersetzung gibt es einen Fehler.",
+    "richtig",
+    "Da hat wohl jemand beim Übersetzen geschlafen."
+   ],
+   [
+    "Am Ende der Szene bleibt die Frau am Tisch sitzen.",
+    "falsch",
+    "Sie steht auf und geht zur Tür"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Du klingst wie ein Polizist.",
+    "Jetzt hast du es gerade erst gemerkt.",
+    "Dann denken alle, er hat es ihr vor zwei Minuten gesagt.",
+    "Außerdem haben wir ein Problem: Der Schauspieler im Bild macht nach anderthalb Sekunden den Mund zu. Mehr als sieben Silben passen da nicht rein.",
+    "Ich glaube, hier würde er gar nichts einsetzen. Er hat Angst."
+   ],
+   "vf": [
+    "In Szene drei, am Bahnhof.",
+    "Eins pro Satz, höchstens zwei.",
+    "",
+    "Da hat wohl jemand beim Übersetzen geschlafen.",
+    "Sie steht auf und geht zur Tür"
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -169,5 +462,116 @@
   "t": "Schreib eine Zusammenfassung der Glosse für Leute, die sie nicht gelesen haben: die These, wie der Autor sie begründet (mit zwei seiner Beispiele), welche Einschränkung er macht und welchen Rat er gibt. Keine eigene Meinung, eigene Worte.",
   "es": "Resumen de la glosa: la tesis, cómo la justifica (dos de sus ejemplos), la salvedad que hace y el consejo. Sin opinar y con tus palabras. Usá verbos como *meint, zeigt, betont, weist darauf hin*.",
   "model": "In seiner Glosse beschäftigt sich der Autor mit den deutschen Modalpartikeln, also mit kleinen Wörtern wie «doch», «ja» oder «halt». Lange Zeit galten sie als überflüssig, und in der Schule wurde vor ihnen gewarnt. Der Autor ist dagegen der Ansicht, dass sie eine wichtige Aufgabe haben: Sie beschreiben nicht die Wirklichkeit, sondern regeln die Beziehung zwischen den Gesprächspartnern.\n\nUm das zu zeigen, vergleicht er verschiedene Versionen derselben Aufforderung. Je nachdem, welche Partikel man einsetzt, wird aus einem Befehl eine Bitte, eine Einladung oder ein Zeichen von Ungeduld. Ein weiteres Beispiel ist das Wort «ja», mit dem man etwas als allgemein bekannt darstellen kann. Der Autor weist darauf hin, dass dies auch in politischen Reden genutzt wird, um Zustimmung zu gewinnen.\n\nAnschließend geht er auf Menschen ein, die Deutsch lernen. Ihre Sätze seien oft richtig, wirkten aber kühl, weil ihnen diese Wörter fehlen. Als Beleg dient die Geschichte einer Frau aus Uruguay, deren Fragen erst mit «denn» freundlich klangen.\n\nAllerdings warnt der Text davor, zu übertreiben: Wer zu viele Partikeln verwendet, wirkt künstlich. Der Autor empfiehlt deshalb, zuerst genau zuzuhören und dann mit einem einzigen Wort zu beginnen, am besten mit «mal». Abschließend ermuntert er die Leser, der Behauptung zu widersprechen, es handle sich um bloße Füllwörter."
+ },
+ "breve": {
+  "title": "Durchsage: Wir stehen hier halt noch",
+  "genre": "Durchsage im Zug",
+  "es": "El guarda de un tren parado en medio del campo habla por el altoparlante: por qué no avanzan y qué pasa con las conexiones.",
+  "speaker": "Zugbegleiter",
+  "voice": 0,
+  "text": [
+   "Ja, meine Damen und Herren, hier ist noch mal Ihr Zugbegleiter. Sie haben es ja schon gemerkt: Wir stehen. Vor uns ist wohl eine Kuh auf dem Gleis, und die hat es leider nicht eilig.",
+   "Im Moment haben wir fünfunddreißig Minuten Verspätung. Den Anschluss nach Erfurt erreichen wir also nicht mehr. Nehmen Sie doch einfach den nächsten Zug, der fährt um neunzehn Uhr zwanzig von Gleis sechs. Der Zug nach Leipzig wartet dagegen auf uns, da müssen Sie also nicht rennen.",
+   "Und weil Sie so geduldig sind: Im Bistro, das ist Wagen elf, gibt es den Kaffee jetzt umsonst. Gehen Sie ruhig hin, aber bitte nicht alle auf einmal.",
+   "In Wagen vier ist übrigens die Heizung ausgefallen. Wer dort friert, setzt sich eben woanders hin. In Wagen sieben ist noch viel Platz. Ich melde mich dann wieder, sobald die Kuh es sich anders überlegt."
+  ],
+  "tabella": [
+   [
+    "Verspätung (Minuten)",
+    "35",
+    [
+     "fünfunddreißig"
+    ]
+   ],
+   [
+    "Nächster Zug nach Erfurt um",
+    "19:20",
+    [
+     "19.20",
+     "neunzehn Uhr zwanzig",
+     "19 Uhr 20"
+    ]
+   ],
+   [
+    "Gleis des Zuges nach Erfurt",
+    "6",
+    [
+     "sechs",
+     "Gleis 6",
+     "Gleis sechs"
+    ]
+   ],
+   [
+    "Wagen mit dem Bistro",
+    "11",
+    [
+     "elf",
+     "Wagen 11",
+     "Wagen elf"
+    ]
+   ],
+   [
+    "Wagen ohne Heizung",
+    "4",
+    [
+     "vier",
+     "Wagen 4",
+     "Wagen vier"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Der Zug steht wegen eines Tieres.",
+    true
+   ],
+   [
+    "Auch der Zug nach Erfurt wartet.",
+    false
+   ],
+   [
+    "Der Kaffee kostet im Moment nichts.",
+    true
+   ],
+   [
+    "In Wagen sieben ist alles besetzt.",
+    false
+   ],
+   [
+    "Der Zug nach Leipzig wartet.",
+    true
+   ],
+   [
+    "In zehn Minuten fährt der Zug weiter.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Zugbegleiter": "guarda del tren",
+   "eilig": "(es eilig haben) estar apurado",
+   "Verspätung": "demora",
+   "Anschluss": "conexión, combinación",
+   "umsonst": "gratis",
+   "ausgefallen": "(ausfallen) dejar de funcionar",
+   "ruhig": "(partícula) tranquilos, con confianza",
+   "überlegt": "(es sich anders überlegen) cambiar de idea"
+  },
+  "citas": {
+   "tabella": [
+    "Im Moment haben wir fünfunddreißig Minuten Verspätung.",
+    "Nehmen Sie doch einfach den nächsten Zug, der fährt um neunzehn Uhr zwanzig von Gleis sechs.",
+    "Nehmen Sie doch einfach den nächsten Zug, der fährt um neunzehn Uhr zwanzig von Gleis sechs.",
+    "Und weil Sie so geduldig sind: Im Bistro, das ist Wagen elf, gibt es den Kaffee jetzt umsonst.",
+    "In Wagen vier ist übrigens die Heizung ausgefallen."
+   ],
+   "info": [
+    "Vor uns ist wohl eine Kuh auf dem Gleis, und die hat es leider nicht eilig.",
+    "Den Anschluss nach Erfurt erreichen wir also nicht mehr.",
+    "Und weil Sie so geduldig sind: Im Bistro, das ist Wagen elf, gibt es den Kaffee jetzt umsonst.",
+    "In Wagen sieben ist noch viel Platz.",
+    "Der Zug nach Leipzig wartet dagegen auf uns, da müssen Sie also nicht rennen.",
+    ""
+   ]
+  }
  }
 }

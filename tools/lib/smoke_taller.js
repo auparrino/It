@@ -41,6 +41,14 @@ const fs = require("fs"), path = require("path");
       if (!bien && !/Explicame/.test(v.t)) errors.push(code + " " + tipo + ": falta «Explicame este error»");
       if (!bien) await snap(tipo.toLowerCase() + "-mal");
     }
+    // the sign and the long word
+    for (const t of ["CARTEL", "CORTE", "MAYUS"]) {
+      if (!(await page.evaluate((k) => { const x = window.Taller[k][2]; if (x) window.__test.play([window.Taller.item(x)], x.week); return !!x; }, t))) continue;
+      await page.waitForTimeout(80); await snap(t.toLowerCase());
+      await page.evaluate(() => { const it = window.__test.item(); const l = [...document.querySelectorAll("[data-op], [data-opt]")]; l.filter(b => (b.dataset.op || b.textContent) !== it.answer)[0].click(); });
+      await page.waitForTimeout(150); await snap(t.toLowerCase() + "-mal");
+      if (!/Explicame/.test(await page.textContent("#fb"))) errors.push(code + " " + t + ": al fallar falta «Explicame»");
+    }
     // a sentence that grows, written to the end
     const id = await page.evaluate(() => { const x = window.Taller.CRECE[3]; window.__test.start("crece", x.id, x.week); return x.id; });
     let pasos = 0;
@@ -53,6 +61,21 @@ const fs = require("fs"), path = require("path");
     }
     const st = await page.evaluate((i) => (window.__test.state().crece || {})[i], id);
     if (!st || st.pct !== 100) errors.push(code + " " + id + ": no queda hecha (" + JSON.stringify(st) + ")");
+    // one piece at a time: answered wrong once, and then to the end
+    const pz = await page.evaluate(() => { const x = window.Taller.PIEZA[0]; if (x) window.__test.start("pieza", x.id, x.week); return x ? x.id : ""; });
+    if (pz) {
+      await page.waitForSelector("[data-opt]"); await snap("pieza");
+      await page.evaluate(() => { const it = window.__test.item(); [...document.querySelectorAll("[data-opt]")].filter(b => b.textContent !== it.answer)[0].click(); });
+      await page.waitForTimeout(150); await snap("pieza-mal");
+      if (!/Explicame/.test(await page.textContent("#fb"))) errors.push(code + " " + pz + ": al fallar falta «Explicame»");
+      for (let k = 0; k < 60; k++) { if ((await page.evaluate(() => window.__test.solve())) === "none") break; await page.waitForTimeout(12); }
+      if (!(await page.evaluate((i) => (window.__test.state().pieza || {})[i], pz))) errors.push(code + " " + pz + ": no queda hecha");
+    }
+    // the short answers, written: the first one wrong on purpose
+    await page.evaluate(() => window.__test.start("contesta", "", 27)); await page.waitForSelector("#ans"); await snap("contesta");
+    await page.fill("#ans", "xx"); await page.click("#send"); await page.waitForTimeout(200); await snap("contesta-mal");
+    for (let k = 0; k < 80; k++) { if ((await page.evaluate(() => window.__test.solve())) === "none") break; await page.waitForTimeout(12); }
+    if (!(await page.evaluate(() => (window.__test.state().contesta || {}).s27))) errors.push(code + ": contestar no queda hecha");
     const n = await page.evaluate(() => { window.__test.start("practica", "elegir", 20); return window.__test.round().items.filter(x => x.src === "taller").length; });
     if (n !== 2) errors.push(code + ": la ronda de elegir trae " + n + " del taller");
     console.log("· " + code + ": lugar y sílaba, bien y mal · " + id + " en " + pasos + " pasos · " + n + " en la ronda de elegir");

@@ -194,7 +194,7 @@ def main():
             if got != want:
                 fails += 1
                 print("%s: semanas %s" % (name, got))
-        if len(dgs) != 20 or [d["week"] for d in dgs] != sorted({d["week"] for d in dgs}):
+        if len(dgs) != 47 or [d["week"] for d in dgs] != sorted({d["week"] for d in dgs}):
             fails += 1
             print("dictogloss: %d textos, semanas %s" % (len(dgs), [d["week"] for d in dgs]))
         titles = [x["title"] for x in eps + dgs]

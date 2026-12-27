@@ -20,12 +20,12 @@ PAIRS = [
     ("sono", ["sonno"], "*sono* (soy/son) con n simple; *sonno* (sueño) la sostiene. La doble consonante es la única diferencia entre las dos palabras."),
     ("cappello", ["capello"], "*cappello* (sombrero) con p doble, *capello* (un pelo) con una sola: en italiano duplicar la consonante cambia el significado."),
     ("anno", ["ano"], "anno = año (con doble n; sin la doble, «ano» es otra palabra). Ojo: la ñ del español se escribe gn en italiano (bagno)."),
-    ("chiesa", ["ciesa", "cesa"], "ch + i suena como k (como «quie» en español): chiesa = iglesia."),
-    ("cena", ["chena", "scena"], "c + e suena como la ch española: cena = cena. Para el sonido k se escribe ch."),
-    ("figlio", ["filio", "fillo"], "gl + i: un sonido como la ll bien pronunciada; figlio = hijo."),
-    ("bagno", ["banio", "bañio"], "gn suena como la ñ: bagno = baño."),
-    ("pesce", ["pese", "pesche"], "sc + e suena como sh: pesce = pez, pescado."),
-    ("gatto", ["gato", "ghatto"], "gatto = gato: doble t, y g dura ante a."),
+    ("chiesa", ["chiusa", "scesa"], "ch + i suena como k (como «quie» en español): chiesa = iglesia. *Chiusa* es cerrada y *scesa*, bajada."),
+    ("cena", ["scena", "schiena"], "c + e suena como la ch española: cena = cena. *Scena* (escena) empieza con el sonido de «sh», y *schiena* (espalda) lleva una k: por eso tiene h."),
+    ("figlio", ["filo", "foglio"], "gl + i: un sonido como la ll bien pronunciada; figlio = hijo. *Filo* (hilo) tiene una l común y *foglio* (hoja) empieza con «fo»."),
+    ("bagno", ["banco", "ballo"], "gn suena como la ñ: bagno = baño. *Banco* es el pupitre o el mostrador y *ballo*, el baile."),
+    ("pesce", ["pesche", "pesi"], "sc + e suena como sh: pesce = pez, pescado. Con h suena k: *pesche* son duraznos."),
+    ("gatto", ["getto", "ghetto"], "gatto = gato: doble t, y g dura ante a. *Getto* (chorro) empieza como «ye» y *ghetto*, con g dura y e."),
 ]
 
 ITEMS = []

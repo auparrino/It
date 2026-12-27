@@ -166,6 +166,8 @@ def build():
                 raise SystemExit("semana %d: el ejemplo de «%s» (mehr.py) usa gramática de la semana %d: %s" % (w["week"], v[0], late, v[2]))
         if w["week"] in MEHR:
             w["mas"] = [list(v) for v in MEHR[w["week"]]]
+    import palabras_leer
+    palabras_leer.poner(weeks, "de", lambda s, w: sillabo.min_week({"type": "cloze", "stem": "", "answer": s}, w)[0])
     early(weeks, items)
     items += examen(weeks)
     course = {"title": "La Via — alemán", "lang": "de", "seasons": curso.SEASONS,

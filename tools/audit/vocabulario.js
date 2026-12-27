@@ -24,7 +24,7 @@ function put(s, w) {
   });
 }
 course.weeks.forEach(function (w) {
-  (w.vocab || []).concat(w.mas || []).forEach(function (v) { put(v[0], w.week); });
+  (w.vocab || []).concat(w.mas || [], w.leer || []).forEach(function (v) { put(v[0], w.week); });
   ((w.lesson || {}).blocks || []).forEach(function (b) {
     (b.ex || []).forEach(function (e) { put(e[0], w.week); });
     if (b.table) b.table.rows.forEach(function (r) { r.forEach(function (c) { put(c, w.week); }); });

@@ -114,7 +114,11 @@ WEEK = {
             },
             {
                 "h": "Το ένα τρίτο: las fracciones",
-                "r": "Un tercio es ***ένα τρίτο***; dos tercios, ***δύο τρίτα***; un cuarto, ***ένα τέταρτο***. Va con artículo, y lo que se divide, con «de»: ***το ένα τρίτο των** εργαζομένων*, un tercio de los trabajadores.",
+                "r": ("Un tercio es ***ένα τρίτο*** y un cuarto, ***ένα τέταρτο***. Si son dos, todo va en "
+    "plural: ***δύο τρίτα***, dos tercios. En una frase lleva artículo: ***το ένα τρίτο "
+    "των** εργαζομένων*, un tercio de los trabajadores."),
+  "p": [("Lo que se divide va detrás, con la forma de «del» o «de los». «La mitad» funciona "
+     "igual: *το μισό **του** μισθού*, la mitad del sueldo.")],
                 "table": {"head": ["Fracción", "Griego", "Ejemplo"], "rows": [
                     ["1/2", "το μισό", "το μισό του μισθού"],
                     ["1/3", "το ένα τρίτο", "το ένα τρίτο των κατοίκων"],
@@ -130,7 +134,8 @@ WEEK = {
                     ["Δίνω *το μισό* του μισθού μου για το νοίκι.", "Doy la mitad de mi sueldo para el alquiler."],
                     ["*Το ένα δέκατο* του προϋπολογισμού πάει στην εκπαίδευση.", "Un décimo del presupuesto va a la educación."],
                 ],
-                "warn": "La fracción es siempre de *το*, aunque lo que dividas no lo sea.",
+                "warn": ("La parte es siempre de *το*, aunque lo que dividas sea de *ο* o de *η*: ***το** ένα "
+    "τέταρτο **της** παραγωγής*, un cuarto de la producción."),
                 "q": [
                     q("«Un tercio de los trabajadores» es…", "το ένα τρίτο των εργαζομένων", ["το ένα τρίτο των εργαζομένων", "ο ένας τρίτος των εργαζομένων", "το ένα τρίτο στους εργαζόμενους"],
                       why="La fracción es neutra, *το τρίτο*, y el todo va en genitivo: *των εργαζομένων*."),

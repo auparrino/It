@@ -88,8 +88,10 @@ WEEK = {
             },
             {
                 "h": "Las letras nuevas",
-                "r": "Estas letras no se parecen a ninguna nuestra, pero varias las viste en matemática: *π* es «p», *λ* es «l», *Σ* es «s», *φ* es «f».",
-                "p": ["Tres suenan de una manera que ya usás sin darte cuenta. *Δ* es la «d» suave de «nada»; *γ*, la «g» suave de «lago»; *θ*, la «z» como la dicen en Madrid."],
+                "r": ("Estas letras no se parecen a ninguna nuestra, pero varias las viste en matemática. La "
+    "*π* suena «p», la *λ* suena «l», la *Σ* suena «s» y la *φ* suena «f»."),
+                "p": [("Hay tres que suenan de una manera que ya usás sin darte cuenta. La *δ* es la «d» suave "
+     "de «nada». La *γ* es la «g» suave de «lago». La *θ* es la «z» como la dicen en Madrid.")],
                 "table": {"head": ["Letra", "Nombre", "Suena", "Ejemplo"], "rows": [
                     ["Γ γ", "γάμα", "g suave; «y» delante de e, i", "γάλα «gála», leche"],
                     ["Δ δ", "δέλτα", "d suave, la de «nada»", "δέκα «déka», diez"],
@@ -108,7 +110,8 @@ WEEK = {
                     ["*θέμα*", "tema: «théma»"],
                     ["*ψάρι*", "pescado: «psári»"],
                 ],
-                "warn": "La *δ* no es la d dura de «dame» y la *γ* no es la g dura de «gato»: son las suaves, las que hacés sin darte cuenta entre vocales («nada», «lago»).",
+                "warn": ("No las digas duras. La *δ* no es la «d» de «dame» y la *γ* no es la «g» de «gato». Son "
+    "las que te salen entre vocales, en «nada» y en «lago»."),
                 "tip": "Castellano y griego comparten cientos de palabras: *πρόβλημα, θέατρο, μουσική, τηλέφωνο, ιδέα, φωτογραφία*. Si lográs leerlas, ya sabés qué significan.",
                 "more": ["Delante de los sonidos e, i, la *γ* suena como una «y»: *γεια* es «ya» (el *ει* se lee «i»; lo ves en esta misma lección)."],
                 "q": [
@@ -179,7 +182,9 @@ WEEK = {
                     ["*σ*εισμό*ς*", "terremoto: las dos en una palabra"],
                 ],
                 "warn": "La *ς* se parece a nuestra s, y dan ganas de usarla en todos lados. Va solo al final.",
-                "tip": "En la computadora podés usar tu teclado de siempre: la a da α, la d da δ, la w da ς. Para el acento, tocá *;* o la tilde, y después la vocal.",
+                "tip": ("En la computadora podés usar tu teclado de siempre. La *a* da α, la *d* da δ y la *w* "
+    "da ς. Para poner el acento, tocá la tecla del punto y coma o la de la tilde, y después "
+    "la vocal."),
                 "more": ["Las mayúsculas van como en castellano: al empezar la oración y en los nombres propios (*Ελλάδα, Μαρία*). Una palabra escrita toda en mayúsculas no lleva acento: *ΕΛΛΑΔΑ*."],
                 "q": [
                     q("¿Cuál está bien escrita?", "φίλος", ["φίλος", "φίλοσ", "ςίλοσ"],
@@ -241,14 +246,16 @@ WEEK = {
             {
                 "h": "¿Cómo andás? – Τι κάνεις;",
                 "r": "*Τι κάνεις;* es «¿cómo andás?». Palabra por palabra quiere decir «¿qué hacés?», como cuando nosotros saludamos así. Se contesta *καλά*, bien, y se devuelve con *εσύ;*, ¿y vos?",
-                "p": ["De usted, o a varios, es *τι κάνετε;*, y se devuelve con *εσείς;*"],
+                "p": [("Si tratás a alguien de usted, o si son varios, preguntás *τι κάνετε;*. Para devolver la "
+     "pregunta decís *εσείς;*, que es «¿y usted?» y también «¿y ustedes?».")],
                 "ex": [
                     ["*Τι κάνεις;* – Καλά, ευχαριστώ. Εσύ;", "¿Cómo andás? – Bien, gracias. ¿Y vos?: «ti kánis»"],
                     ["*Τι κάνετε;* – Πολύ καλά. Εσείς;", "¿Cómo está? – Muy bien. ¿Y usted?: «ti kánete»"],
                     ["*Έτσι κι έτσι.*", "Más o menos.: «étsi ki étsi»"],
                 ],
-                "warn": "El signo de pregunta griego es nuestro punto y coma: *;* Va solo al final.",
-                "tip": "La respuesta para salir del paso: *Καλά, ευχαριστώ. Εσύ;*",
+                "warn": ("La pregunta griega se cierra con lo que para nosotros es un punto y coma: *;* Va solo "
+    "al final, y al principio no se pone nada."),
+                "tip": "Si no sabés qué contestar, esta sirve siempre: *Καλά, ευχαριστώ. Εσύ;* Es «bien, gracias, ¿y vos?».",
                 "q": [
                     q("¿Qué signo cierra una pregunta en griego?", ";", [";", "?", "¿"],
                       why="El punto y coma es el signo de pregunta griego, y va solo al final: ninguno abre."),

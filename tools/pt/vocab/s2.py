@@ -139,7 +139,7 @@ VOCAB = {
     ["imagina", "¡de nada!, ¡para nada!", "— Obrigada pela ajuda! — Imagina!", "Imperativo de *imaginar*: respuesta amable a *obrigado* o a una disculpa, como «¡por favor, nada que ver!»."],
     ["sei lá", "qué sé yo", "— Onde ele está? — Sei lá, ninguém sabe.", "*Sei* (de *saber*, irregular: *eu sei*) + *lá*. También muletilla de duda: *sei lá, acho que sim*."],
     ["bater papo", "charlar", "A gente ficou batendo papo no calçadão até meia-noite.", "*Papo* = charla: *um bate-papo* = una charla; *papo furado* = pavadas. Se conjuga *bater*: *batemos papo*."],
-    ["bacana", "bárbaro, piola", "Seu apartamento é muito bacana!", "Coloquial e invariable en género: *um cara bacana*, *uma festa bacana*. Parecido a *legal*."],
+    ["bacana", "bárbaro, piola", "Seu apartamento é muito bacana!", "Coloquial. Es igual para masculino y femenino: *um cara bacana*, *uma festa bacana*. Parecido a *legal*."],
     ["combinado", "trato hecho, quedamos así", "— Às oito no Arpoador? — Combinado!", "Participio de *combinar* que sella un acuerdo. Refrán: *o combinado não sai caro* = lo pactado evita problemas."],
     ["tanto faz", "da igual", "— Praia ou piscina? — Tanto faz, as duas são ótimas.", "Fórmula fija: me da igual. Con pronombre: *para mim tanto faz*."],
     ["fala sério!", "¡no te puedo creer!, ¡hablá en serio!", "— Ninguém veio à festa. — Fala sério!", "Imperativo de *falar*: incredulidad o fastidio. Coloquial; parecido: *tá de brincadeira!* = ¡me estás cargando!"],
@@ -148,7 +148,7 @@ VOCAB = {
     ["nem a pau", "ni loco", "— Você vai de ônibus? — Nem a pau, vou de metrô.", "Negación enfática, muy coloquial. Más suave: *de jeito nenhum*."],
     ["o jeito", "la manera; la maña", "Não tem jeito: vou ter que ir.", "*Não tem jeito* = no hay caso; *de qualquer jeito* = de cualquier manera; *dar um jeito* = arreglárselas."],
     ["papo furado", "charla vacía, verso", "Isso é papo furado: ninguém vai fazer nada.", "Lo que se dice sin intención de cumplir: *é só papo furado*."],
-    ["a bagunça", "el desorden, el quilombo", "Desculpa a bagunça, a casa está uma zona.", "*Bagunçar* = desordenar; *bagunceiro* = desordenado."],
+    ["a bagunça", "el desorden, el lío", "Desculpa a bagunça, a casa está de pernas para o ar.", "*Bagunçar* = desordenar; *bagunceiro* = desordenado."],
 ],
 
 21: [
@@ -194,7 +194,7 @@ VOCAB = {
 ],
 
 23: [
-    ["namorar", "ser novio de, salir con (sin preposición)", "Tomara que ela namore alguém bacana.", "Sin preposición: *namorar alguém*, nunca «con». *Eles namoram* = están de novios. *O namoro* = el noviazgo."],
+    ["namorar", "ser novio de, salir con (sin preposición)", "Tomara que ela namore alguém bacana.", "En un texto va sin preposición: *namorar alguém*. Al hablar, *namorar com* es muy común. *Eles namoram* = están de novios. *O namoro* = el noviazgo."],
     ["brigar", "pelearse, discutir", "Espero que vocês não briguem por isso.", "Pelearse sin *se*: *eles brigaram*; con alguien: *brigar com*. Subjuntivo con *gu*: *que vocês não briguem*."],
     ["ciúme", "celos", "Ele tem ciúme de todo mundo.", "*Ter ciúme de alguém* = tener celos; también en plural, *ciúmes*. Celoso = *ciumento*."],
     ["cafuné", "caricia en el pelo", "Não tem nada melhor do que um cafuné antes de dormir.", "Sin equivalente en español; de origen africano. Va con *fazer*: *fazer cafuné em alguém*."],
@@ -237,7 +237,7 @@ VOCAB = {
 
 25: [
     ["sujeito", "tipo, sujeto", "O sujeito que mora no terceiro andar toca violão.", "Tipo, fulano, algo coloquial: *um sujeito estranho*. También adjetivo: *sujeito a mudanças* = sujeto a cambios."],
-    ["gente boa", "buena gente, buena onda", "O dono do quiosque é gente boa.", "Invariable, aunque sea uno solo: *ele é gente boa*, *ela é gente boa*."],
+    ["gente boa", "buena gente, buena onda", "O dono do quiosque é gente boa.", "No cambia, hables de un hombre o de una mujer: *ele é gente boa*, *ela é gente boa*."],
     ["metido", "creído, agrandado", "Ele é bonito, mas é muito metido.", "Creído, agrandado; en el habla, *metido a besta*. El entrometido es *intrometido*."],
     ["fofo", "tierno, adorable", "O cachorro que a gente adotou é muito fofo.", "Tierno, adorable; también blando: *travesseiro fofo*. Muy usado con bebés y mascotas."],
     ["treco", "cosa, chirimbolo (coloquial)", "Que treco é esse que você comprou na feira?", "Coloquial y masculino: *esse treco* = esa cosa. Sinónimos: *troço*, *negócio*."],

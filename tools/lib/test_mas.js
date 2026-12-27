@@ -38,6 +38,18 @@ function ok(c, m) { n++; if (!c) { bad++; if (bad < 40) console.log("  ✗ " + m
     st.cards[id] = { reps: 1 }; ok(D.reviewItem({}, id, { state: st }).type === "choice", L + "el repaso pregunta qué quiere decir");
     st.cards[id] = { reps: 5 }; ok(D.reviewItem({}, id, { state: st }).type !== "choice", L + "después, se escribe");
   });
+  // «Palabras para leer» (week.leer): the same words never twice, and all of them seen, eight at a time
+  co.weeks.forEach(function (w) {
+    if (!w.leer) return;
+    var L = code + " semana " + w.week + ", para leer: ", st = { cards: {}, unlocked: w.week }, v = 0;
+    ok(!w.boss && w.leer.length >= 8 && w.leer.length <= 26, L + "de 8 a 26: " + w.leer.length);
+    w.leer.forEach(function (e) { tot++; ok(!seen[e[0].toLowerCase()], L + "«" + e[0] + "» ya está en la " + seen[e[0].toLowerCase()]); seen[e[0].toLowerCase()] = w.week; });
+    while (D.masLeft(w, st, "leer").length && v++ < 8) D.withWordIntros(D.masSession(co, w, st, "leer"), st).forEach(function (it) {
+      if (it.type === "choice") ok(it.options.length === 4 && new Set(it.options).size === 4 && it.options.indexOf(it.answer) >= 0, L + "cuatro opciones distintas: " + it.id);
+      if (it.type !== "word") st.cards[it.id] = { reps: 1, due: 0 };
+    });
+    ok(!D.masLeft(w, st, "leer").length && v <= 4, L + "se ven todas en cuatro tandas (" + v + ")");
+  });
   console.log(code + ": " + tot + " palabras en el segundo juego");
 });
 console.log("más palabras   controles: " + n + "   errores: " + bad);

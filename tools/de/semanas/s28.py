@@ -84,7 +84,10 @@ WEEK = {
             },
             {
                 "h": "nachdem: después de que",
-                "r": "*Nachdem* es «después de que», con el verbo al final. Lo que cuenta pasó antes, así que va con *hatte* o *war*: ***nachdem** er gegessen **hatte**, ging er spazieren*.",
+                "r": ("*Nachdem* es «después de que», con el verbo al final. Lo que cuenta pasó antes, así que "
+    "va un paso más atrás que lo otro. Si contás algo pasado, con *hatte* o *war*: "
+    "***nachdem** er gegessen **hatte**, ging er spazieren*. Si es algo de ahora, con *habe* "
+    "o *bin*: *nachdem er gegessen **hat**, geht er spazieren*."),
                 "table": {"head": ["Subordinada con nachdem", "Principal"], "rows": [
                     ["Plusquamperfekt: *Nachdem er gegessen hatte,*", "Präteritum: *ging er spazieren.*"],
                     ["Perfekt: *Nachdem er gegessen hat,*", "Präsens: *geht er spazieren.*"],
@@ -111,7 +114,8 @@ WEEK = {
                     ["*Bevor* er Schriftsteller *wurde*, arbeitete er als Lehrer.", "Antes de ser escritor, trabajó de profesor."],
                 ],
                 "warn": "Con una cosa sola va *vor*: ***vor** dem Frühstück*.",
-                "more": ["*bevor* (conjunción) no es *vorher* (adverbio, «antes»): *Ich esse. Vorher wasche ich mir die Hände.*"],
+                "more": [("*Bevor* no es lo mismo que *vorher*. *Bevor* une dos partes, y *vorher* es «antes» a "
+     "secas: *Ich esse. Vorher wasche ich mir die Hände.*")],
                 "q": [
                     q("«Antes de irse, cerró la ventana.»", "Bevor er ging, schloss er das Fenster.", ["Bevor er ging, schloss er das Fenster.", "Bevor zu gehen, schloss er das Fenster.", "Bevor er ging, er schloss das Fenster."],
                       why="*bevor* no lleva infinitivo: va con sujeto y verbo al final, *bevor er ging*. Y después de la coma sigue el otro verbo."),
@@ -155,7 +159,9 @@ WEEK = {
             },
             {
                 "h": "seitdem y bis: desde que, hasta que",
-                "r": "*Seitdem* es «desde que»: ***seitdem** ich Deutsch **lerne**, verstehe ich viele Lieder*. *Bis* es «hasta que»: *warte hier, **bis** ich **zurückkomme***. Las dos con el verbo al final y en presente.",
+                "r": ("*Seitdem* es «desde que»: ***seitdem** ich Deutsch **lerne**, verstehe ich viele "
+    "Lieder*. *Bis* es «hasta que»: *warte hier, **bis** ich **zurückkomme***. Las dos con "
+    "el verbo al final. Para lo que sigue hoy o todavía no pasó, ese verbo va en presente."),
                 "ex": [
                     ["*Seitdem* ich in Berlin *wohne*, fahre ich viel Fahrrad.", "Desde que vivo en Berlín, ando mucho en bici."],
                     ["*Seit* er *ausgewandert ist*, hat er Heimweh.", "Desde que emigró, extraña su tierra."],
@@ -197,7 +203,10 @@ WEEK = {
             },
             {
              "h": "Cambiar: ändern, wechseln, tauschen",
-             "r": "Si la cosa es la misma pero queda distinta, *ändern*: *den Plan **ändern***. Si sacás una y ponés otra, *wechseln*: *den Arzt **wechseln***. Si te doy y me das, *tauschen*: *die Plätze **tauschen***.",
+             "r": ("«Cambiar» son tres verbos. Si la cosa es la misma pero queda distinta, es *ändern*: "
+    "*den Plan **ändern***. Si sacás una y ponés otra, es *wechseln*: *den Arzt "
+    "**wechseln***. Si vos me das y yo te doy, es *tauschen*: *die Plätze **tauschen***, "
+    "cambiar los asientos."),
              "table": {
               "head": [
                "Verbo",
@@ -255,8 +264,11 @@ WEEK = {
                "Quisiera cambiar este pantalón."
               ]
              ],
-             "warn": "Cambiarse de ropa es ***sich** umziehen*. Sin *sich*, *umziehen* es mudarse.",
-             "tip": "El «de» del castellano te avisa: cambiar **el** plan, *den Plan ändern*; cambiar **de** médico, *den Arzt wechseln*.",
+             "warn": "«Cambiarse de ropa» es ***sich** umziehen*. Sin *sich*, *umziehen* es «mudarse».",
+             "tip": ("Preguntate si al final hay otra cosa o la misma. «Cambié el plan»: es el mismo, con "
+    "arreglos, y va *ändern*. «Cambié de médico» o «cambié la lamparita»: ahora hay otro, y "
+    "va *wechseln*. El «de» solo no alcanza, porque «cambiar de opinión» es *seine Meinung "
+    "**ändern***."),
              "q": [
               {
                "prompt": "Dejaste a tu médico y ahora vas a otro.",

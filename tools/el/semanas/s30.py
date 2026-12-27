@@ -58,8 +58,14 @@ WEEK = {
             },
             {
                 "h": "Cómo se arma: desde el aoristo pasivo",
-                "r": "Sale del pasado de la semana 29, cambiando el final: *δέ**θηκε***, *δε**μένος***, atado; *κλεί**στηκε***, *κλει**σμένος***, cerrado; *γρά**φτηκε***, *γρα**μμένος***, escrito; *ανοί**χτηκε***, *ανοι**γμένος***, abierto.",
-                "p": ["La fuerza va siempre en *-μέ-*."],
+                "r": ("«Cerrado», «escrito» o «atado» salen del pasado de la semana 29. Sacás el final y ponés "
+    "*-μένος*: de *δέ**θηκε***, lo ataron, sale *δε**μένος***, atado. La fuerza va siempre "
+    "en *-μέ-*."),
+                "p": [("Lo que queda delante se acomoda a la *μ*. Si era *-στηκε*, queda una *σ*: "
+     "*κλεί**στηκε***, *κλει**σμένος***, cerrado. Si era *-χτηκε*, queda una *γ*: "
+     "*ανοί**χτηκε***, *ανοι**γμένος***, abierto."),
+    ("Si era *-φτηκε*, quedan dos *μ*: *γρά**φτηκε***, *γρα**μμένος***, escrito. Igual "
+     "*κρύ**φτηκε***, *κρυ**μμένος***, escondido, y *ανά**φτηκε***, *ανα**μμένος***, prendido.")],
                 "table": {"head": ["Verbo", "Aoristo pasivo", "Participio", "Castellano"], "rows": [
                     ["χαλάω", "χαλάστηκε", "χαλασμένος", "descompuesto, echado a perder"],
                     ["κλείνω", "κλείστηκε", "κλεισμένος", "cerrado"],
@@ -84,7 +90,8 @@ WEEK = {
                     ["Ο λογαριασμός είναι *πληρωμένος*.", "La cuenta está pagada."],
                     ["Η σαλάτα είναι *φτιαγμένη* με φρέσκες ντομάτες.", "La ensalada está hecha con tomates frescos."],
                 ],
-                "warn": "Los de *-εύτηκε* pierden la *υ*: *παντρεύτηκε*, *παντρ**εμένος***.",
+                "warn": ("Varios de los que terminan en *-εύτηκε* pierden la *υ*: *παντρεύτηκε* da "
+    "*παντρ**εμένος***, casado. Otros la guardan, como *ερωτ**ευμένος***, enamorado."),
                 "q": [
                     q("El participio de *ανάβω* (ανάφτηκε) es…", "αναμμένος", ["αναμμένος", "ανάψει", "ανάβει"],
                       why="Los verbos en *-βω* llevan doble *μ*: *αναμμένος*."),
@@ -121,7 +128,12 @@ WEEK = {
             },
             {
                 "h": "Κλειστός, ανοιχτός, γεμάτος, άδειος",
-                "r": "Para lo de todos los días hay palabras más cortas, las de los carteles: ***ανοιχτό***, abierto; ***κλειστό***, cerrado; ***γεμάτο***, lleno; ***άδειο***, vacío; ***σβηστό***, apagado.",
+                "r": ("Para decir cómo está algo, todos los días se usan palabras más cortas, las de los "
+    "carteles. ***Ανοιχτό*** es «abierto» y ***κλειστό***, «cerrado». ***Γεμάτο*** es "
+    "«lleno» y ***άδειο***, «vacío». ***Σβηστό*** es «apagado»."),
+  "p": [("Las de *-μένος* también existen, y cuentan que alguien lo hizo. *Ένα γράμμα "
+     "**ανοιγμένο*** es una carta que alguien ya abrió. Si solo querés decir cómo está, usá "
+     "la corta.")],
                 "table": {"head": ["Adjetivo", "Participio", "La diferencia"], "rows": [
                     ["ανοιχτός", "ανοιγμένος", "abierto / que alguien ya abrió"],
                     ["κλειστός", "κλεισμένος", "cerrado / que alguien cerró, encerrado"],
@@ -137,8 +149,10 @@ WEEK = {
                     ["Το ποτήρι είναι *σπασμένο* και το κινητό είναι *χαλασμένο*.", "El vaso está roto y el celular no anda."],
                     ["Το λεωφορείο ήταν *γεμάτο* κόσμο.", "El colectivo estaba lleno de gente."],
                 ],
-                "warn": "Nuestro «roto» son dos. Un vaso que se cayó está ***σπασμένο***. Un lavarropas que no anda, ***χαλασμένο***.",
-                "tip": "«Lleno **de**» va sin «de»: *γεμάτο κόσμο*, lleno de gente.",
+                "warn": ("Nuestro «roto» se reparte en dos. Un vaso que se cayó quedó en pedazos: está "
+    "***σπασμένο***. Un lavarropas que no anda está ***χαλασμένο***, y también la comida que "
+    "se echó a perder."),
+                "tip": "«Lleno **de** gente» pierde el «de»: *γεμάτο κόσμο*. Lo que llena va pegado, sin nada en el medio.",
                 "q": [
                     q("El cartel de un negocio que hoy no atiende dice…", "κλειστό", ["κλειστό", "κλεισμένος", "χαλασμένο"],
                       why="El negocio cerrado es *κλειστό*, un adjetivo; *κλεισμένος* dice que alguien lo cerró."),
@@ -167,7 +181,7 @@ WEEK = {
                 "warn": "*Έχω **πληρώσει** τον λογαριασμό* es otra cosa, «ya pagué la cuenta», y ahí *πληρώσει* no cambia nunca.",
                 "q": [
                     q("«Tengo la cuenta pagada»: *Έχω τον λογαριασμό…*", "πληρωμένο", ["πληρωμένο", "πληρωμένος", "πληρώσει"],
-                      why="La cuenta es masculina y es lo que tenés, acusativo: *πληρωμένο*, sin *-ς*."),
+                      why="*Λογαριασμός* es masculino y es lo que tenés, acusativo: *πληρωμένο*, sin *-ς*."),
                     q("*Έχω τα κλειδιά κρυμμένα* quiere decir…", "tengo las llaves escondidas", ["tengo las llaves escondidas", "escondí las llaves ayer", "se perdieron las llaves"],
                       why="*έχω* con participio dice cómo están ahora; «las escondí» es *τα έκρυψα*."),
                     q("«Tenés la luz prendida»: *Έχεις το φως…*", "αναμμένο", ["αναμμένο", "αναμμένη", "ανάψει"],
@@ -516,7 +530,7 @@ WEEK = {
             ],
             "vf": [
                 ["Η Κατερίνα έχει την απόδειξη.", "σωστό"],
-                ["Ο τεχνικός επισκεύασε το πλυντήριο.", "λάθος", "Κοίταξε το πλυντήριο για πέντε λεπτά και, φεύγοντας, μου είπε ότι ο σωλήνας είναι σπασμένος"],
+                ["Ο τεχνικός επισκεύασε το πλυντήριο.", "λάθος", "Δεν επισκεύασε τίποτα, αλλά πήρε σαράντα ευρώ για την επίσκεψη."],
                 ["Το πλυντήριο κόστισε πεντακόσια ευρώ.", "δεν αναφέρεται"],
                 ["Για τον γείτονα, ο σωλήνας δεν έχει πρόβλημα.", "σωστό"],
                 ["Ο γείτονας πήρε λεφτά για τη βοήθεια.", "δεν αναφέρεται"],

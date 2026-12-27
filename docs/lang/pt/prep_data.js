@@ -34,7 +34,7 @@
           ex: [["Sou *de* Rosário.", "Soy de Rosario."], ["Venho *do* trabalho.", "Vengo del trabajo."], ["Saio *de* casa às sete.", "Salgo de casa a las siete."]] },
         { t: "Qué hay adentro, de qué está hecho, de qué trata", con: "un sustantivo sin artículo", cuando: "Para decir qué clase de cosa es.", week: 3,
           ex: [["um copo *de* água", "un vaso de agua"], ["uma mesa *de* madeira", "una mesa de madera"], ["um livro *de* história", "un libro de historia"]] },
-        { t: "En qué viajás", con: "un transporte, sin artículo", cuando: "Siempre *de*, donde el castellano dice «en».", week: 9,
+        { t: "En qué viajás", con: "un transporte, sin artículo", cuando: "Con los vehículos va *de*, donde el castellano dice «en». A pie y a caballo van con *a*: *a pé*, *a cavalo*.", week: 9,
           ex: [["Vou *de* metrô.", "Voy en subte."], ["Ela vem *de* bicicleta.", "Viene en bici."]] },
         { t: "Desde cuándo y en qué parte del día", con: "días, horas, partes del día", cuando: "Para el comienzo (*de… a…*) y para ubicar una hora (*da manhã*).", week: 7,
           ex: [["Trabalho *de* segunda a sexta.", "Trabajo de lunes a viernes."], ["São sete *da* manhã.", "Son las siete de la mañana."], ["*De* manhã eu corro na praia.", "A la mañana corro en la playa."]] },
@@ -139,7 +139,7 @@
         { s: "Estudo português ___ trabalhar no Brasil.", a: "para", o: ["para", "por", "a"], u: 1, why: "La meta: *para* + verbo." },
         { s: "Estas flores são ___ minha mãe.", a: "para", o: ["para", "a", "em"], u: 2, why: "Quién las recibe: *para minha mãe*." },
         { s: "Preciso do texto ___ sexta-feira, sem falta.", a: "para", o: ["para", "por", "a"], u: 3, why: "El plazo: *para sexta-feira*." },
-        { s: "São dez ___ as oito: corre!", a: "para", o: ["para", "a", "em"], u: 3, why: "Las ocho menos diez: *dez para as oito*." },
+        { s: "São dez ___ oito: corre!", a: "para as", o: ["para as", "às", "nas"], u: 3, why: "Las ocho menos diez: *dez para as oito*." },
         { s: "___ mim, esse é o melhor bar da Lapa.", a: "Para", o: ["Para", "A", "Em"], u: 4, why: "Tu opinión: *para mim*." }
       ] },
 
@@ -198,7 +198,7 @@
         { s: "Vou à praia. Quer ir ___?", a: "comigo", o: ["comigo", "com mim", "com eu"], u: 0, why: "«Conmigo» es una sola palabra: *comigo*." },
         { s: "Vamos comer? Estou ___ muita fome.", a: "com", o: ["com", "de", "em"], u: 1, why: "«Tener hambre» = *estar com fome*." },
         { s: "Um café ___ leite, por favor.", a: "com", o: ["com", "em", "por"], u: 2, why: "Lo que lleva: *café com leite*." },
-        { s: "Eu abro a porta ___ a chave da Ana.", a: "com", o: ["com", "em", "para"], u: 3, why: "El instrumento: *com a chave*." },
+        { s: "Eu abro a porta ___ chave da Ana.", a: "com a", o: ["com a", "na", "para a"], u: 3, why: "El instrumento: *com a chave*." },
         { s: "Ontem eu sonhei ___ você.", a: "com", o: ["com", "de", "em"], u: 4, why: "*sonhar com*, como «soñar con»." }
       ] },
 
@@ -242,12 +242,12 @@
       fijas: [["até logo", "hasta luego"], ["até agora", "hasta ahora"], ["até que", "hasta que (con subjuntivo si es futuro)"], ["até mesmo", "incluso"]],
       ojo: "En Brasil va directo: *até o centro*, *até a praia*; *até ao centro* es de Portugal. Ante femenino también se acepta la crase: *até à praia*, *até às dez*.",
       q: [
-        { s: "Não tem ônibus: vou a pé ___ a praia.", a: "até", o: ["até", "em", "por"], u: 0, why: "El final del recorrido: *até a praia*." },
-        { s: "O metrô vai de Botafogo ___ a Tijuca.", a: "até", o: ["até", "em", "desde"], u: 0, why: "De un lugar hasta otro: *de… até…*." },
+        { s: "Não tem ônibus: vou a pé ___ praia.", a: "até a", o: ["até a", "da", "com a"], u: 0, why: "El final del recorrido: *até a praia*." },
+        { s: "O metrô vai de Botafogo ___ Tijuca.", a: "até a", o: ["até a", "na", "desde a"], u: 0, why: "De un lugar hasta otro: *de… até…*." },
         { s: "Tchau, ___ amanhã!", a: "até", o: ["até", "a", "em"], u: 1, why: "Despedida: *até amanhã*." },
         { s: "Hoje a livraria fica aberta ___ meia-noite e depois fecha.", a: "até", o: ["até", "em", "por"], u: 1, why: "El final del horario: *até meia-noite*." },
         { s: "Foi muito engraçado: ___ o juiz riu.", a: "até", o: ["até", "desde", "para"], u: 2, why: "Incluso el juez, que no se ríe nunca: *até*." },
-        { s: "Todo mundo dançou, ___ o meu avô, que nunca dança!", a: "até", o: ["até", "desde", "por"], u: 2, why: "Lo inesperado: *até o meu avô*." }
+        { s: "Todo mundo dançou, ___ meu avô, que nunca dança!", a: "até o", o: ["até o", "desde o", "pelo"], u: 2, why: "Lo inesperado: *até o meu avô*." }
       ] },
 
     { p: "sobre", vin: "p-sobre", week: 15, es: "sobre, acerca de",
@@ -264,14 +264,14 @@
       ],
       verbos: [["falar sobre", "hablar de, sobre", "Falamos *sobre* futebol."], ["escrever sobre", "escribir sobre", "Ela escreve *sobre* política."], ["refletir sobre", "reflexionar sobre", "O texto reflete *sobre* a cidade."]],
       fijas: [["sobre isso", "sobre eso"], ["sobretudo", "sobre todo"]],
-      ojo: "«A eso de las ocho» es *por volta das oito*, no «sobre as oito», y «llamar la atención sobre algo», *chamar a atenção para*. Nunca se junta: *sobre o*, *sobre a*.",
+      ojo: "«A eso de las ocho» es *por volta das oito*, no «sobre as oito», y «llamar la atención sobre algo» se dice más *chamar a atenção para*. Nunca se junta: *sobre o*, *sobre a*.",
       q: [
-        { s: "Estou lendo um livro ___ a escravidão no Brasil.", a: "sobre", o: ["sobre", "em", "para"], u: 0, why: "El tema del libro: *sobre*." },
-        { s: "Na reunião, vamos falar ___ o projeto novo.", a: "sobre", o: ["sobre", "em", "a"], u: 0, why: "El tema de la charla: *falar sobre*." },
+        { s: "Estou lendo um livro ___ escravidão no Brasil.", a: "sobre a", o: ["sobre a", "na", "para a"], u: 0, why: "El tema del libro: *sobre*." },
+        { s: "Na reunião, vamos falar ___ projeto novo.", a: "sobre o", o: ["sobre o", "no", "ao"], u: 0, why: "El tema de la charla: *falar sobre*." },
         { s: "O avião voa ___ a cidade antes de descer.", a: "sobre", o: ["sobre", "contra", "sem"], u: 1, why: "Por encima, sin tocarla: *sobre a cidade*." },
-        { s: "Os papéis estão ___ a mesa do diretor.", a: "sobre", o: ["sobre", "de", "por"], u: 1, why: "Apoyados encima: *sobre a mesa*." },
-        { s: "As novelas têm muita influência ___ o jeito de falar.", a: "sobre", o: ["sobre", "de", "por"], u: 2, why: "Sobre qué influyen: *influência sobre*." },
-        { s: "O governo aumentou o imposto ___ os carros importados.", a: "sobre", o: ["sobre", "contra", "por"], u: 2, why: "A qué se aplica: *imposto sobre*." }
+        { s: "Os papéis estão ___ mesa do diretor.", a: "sobre a", o: ["sobre a", "da", "pela"], u: 1, why: "Apoyados encima: *sobre a mesa*." },
+        { s: "As novelas têm muita influência ___ jeito de falar.", a: "sobre o", o: ["sobre o", "do", "pelo"], u: 2, why: "Sobre qué influyen: *influência sobre*." },
+        { s: "O governo aumentou o imposto ___ carros importados.", a: "sobre os", o: ["sobre os", "contra os", "pelos"], u: 2, why: "A qué se aplica: *imposto sobre*." }
       ] },
 
     { p: "entre", vin: "p-entre", week: 7, es: "entre",
@@ -290,12 +290,12 @@
       fijas: [["entre outros", "entre otros"], ["entre aspas", "entre comillas"], ["entre amigos", "entre amigos"]],
       ojo: "La norma pide *mim*: *entre mim e você*; al hablar se oye *entre eu e você*. Y *entretanto* no es «mientras tanto»: es «sin embargo».",
       q: [
-        { s: "O bar fica ___ o banco e a farmácia.", a: "entre", o: ["entre", "em", "com"], u: 0, why: "En medio de dos lugares: *entre… e…*." },
-        { s: "Eu almoço ___ o meio-dia e a uma.", a: "entre", o: ["entre", "em", "de"], u: 0, why: "Entre dos horas: *entre… e…*." },
+        { s: "O bar fica ___ banco e a farmácia.", a: "entre o", o: ["entre o", "no", "com o"], u: 0, why: "En medio de dos lugares: *entre… e…*." },
+        { s: "Eu almoço ___ meio-dia e a uma.", a: "entre o", o: ["entre o", "no", "do"], u: 0, why: "Entre dos horas: *entre… e…*." },
         { s: "Não conte para ninguém: é um segredo ___ nós dois.", a: "entre", o: ["entre", "em", "por"], u: 1, why: "Lo comparten dos: *entre nós*." },
-        { s: "Qual é a diferença ___ o Rio e São Paulo?", a: "entre", o: ["entre", "por", "com"], u: 1, why: "Se comparan dos: *diferença entre… e…*." },
-        { s: "Essa cantora é muito famosa ___ os jovens.", a: "entre", o: ["entre", "em", "a"], u: 2, why: "Dentro de un grupo: *entre os jovens*." },
-        { s: "___ as praias do Rio, qual você prefere?", a: "Entre", o: ["Entre", "Com", "A"], u: 2, why: "Una dentro de un conjunto: *entre as praias*." }
+        { s: "Qual é a diferença ___ Rio e São Paulo?", a: "entre o", o: ["entre o", "pelo", "com o"], u: 1, why: "Se comparan dos: *diferença entre… e…*." },
+        { s: "Essa cantora é muito famosa ___ jovens.", a: "entre os", o: ["entre os", "nos", "aos"], u: 2, why: "Dentro de un grupo: *entre os jovens*." },
+        { s: "___ praias do Rio, qual você prefere?", a: "Entre as", o: ["Entre as", "Com as", "Às"], u: 2, why: "Una dentro de un conjunto: *entre as praias*." }
       ] },
 
     { p: "desde", week: 9, es: "desde (un momento)",

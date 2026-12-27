@@ -59,3 +59,6 @@ X | {Έχω=Είμαι} είκοσι χρονών. | En griego uno *es* de tanto
 T | Mi hijo tiene cinco años. | Ο γιος μου είναι πέντε χρονών. ~ Ο γιος μου είναι πέντε χρόνων. ~ Ο γιος μου είναι πέντε. | *Είναι… χρονών*: «es de cinco años».
 D | Το όνομά μου είναι Μαρτίν. | *Όνομά* lleva dos acentos por el *μου*.
 D | Οι φίλοι μου μένουν εδώ. | *Οι* y *-οι* suenan las dos «i».
+# 4
+H | Οι φίλ___ μου είναι εδώ. (amigos: falta el final, se oye «i») | οι | Varios masculinos: *-οι*, como el artículo.
+P | ¿Una o varios? Se oyen igual. | Οι φίλοι μου είναι εδώ. | varios amigos / una amiga / un amigo | *Οι* y *-οι* van juntos: son varios.

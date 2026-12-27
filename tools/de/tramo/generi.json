@@ -2,6 +2,7 @@
  "series": { "id": "lunga", "name": "Lange Texte", "emoji": "📰",
   "blurb": "De la semana 27 en adelante, textos largos de géneros reales (reportaje, comentario, ensayo, cuento, artículo), con las preguntas en alemán como en el examen de C1." },
  "names": { "ascolto": "Lange Hörtexte", "breve": "Kurze Hörtexte" },
+ "cellStop": ["um", "uhr", "am", "im", "in", "der", "die", "das", "den", "dem", "ab", "bis", "gegen", "seit", "etwa", "rund", "ungefähr", "knapp", "cent", "prozent", "grad", "minuten", "stunden", "jahr", "jahre", "wochen", "kilo", "gleis", "zimmer", "wagen", "nummer"],
  "GENRES": {
   "formeller_brief": { "name": "Formeller Brief", "paragraphs": 3, "registro": "formal",
    "open": ["sehr geehrte"], "close": ["mit freundlichen grüßen"],

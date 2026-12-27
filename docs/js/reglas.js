@@ -41,7 +41,7 @@
  *   Reglas.coldest(state, n, known)          las fichas con menos chance de recuerdo
  *   Reglas.scriviExtra(state, week)          la estructura del mes anterior
  *   Reglas.adaptNext(round, item, q, fast)   la escalera dentro de la ronda
- *   Reglas.fromLesson / fromReading / fromDictogloss / fromCtest
+ *   Reglas.fromLesson / fromReading / fromCtest
  *   Reglas.ownItem(state, id) · ownRecent(state, n) · clinicIntro(state)
  */
 (function (root) {
@@ -420,29 +420,6 @@
     for (var i = 0; i < ss.length; i++) if (norm(ss[i]).indexOf(norm(piece)) >= 0) return ss[i].trim();
     return "";
   }
-  function gapIn(sent, piece) {
-    var at = sent.toLowerCase().indexOf(String(piece).toLowerCase());
-    return at < 0 ? "" : sent.slice(0, at) + "___" + sent.slice(at + piece.length);
-  }
-  /* The blocks of the dictogloss not recovered: each one as a gap in its
-     sentence.  No longer called (3.20): a block of a text heard days ago
-     could only be remembered, not worked out, so it does not come back;
-     ownItem drops the ones already saved. */
-  function fromDictogloss(state, t, r, week, now) {
-    if (!state || !t || !r) return 0;
-    var n = 0;
-    (r.missed || []).slice(0, 3).forEach(function (chunk) {
-      var sent = sentenceWith(t.text, chunk);
-      var stem = sent && gapIn(sent, chunk);
-      if (!stem) return;
-      enqueue(state, "own:dg:" + (week || t.week) + ":" + hash(chunk), {
-        src: "dictogloss", type: "cloze", prompt: "El bloque que no salió en el dictogloss «" + (t.title || "") + "»",
-        stem: stem, answer: chunk, accept: [chunk], note: t.es || "", say: sent, week: week || t.week,
-        from: "Dictogloss" }, { src: "dictogloss", week: week || t.week, now: now });
-      n++;
-    });
-    return n;
-  }
   /* The gaps of the C-test missed at the first try: each one in its
      sentence (the half word shown is the clue).  The whole-word gaps of
      the rational cloze do not come back (3.21): out of their text, one
@@ -516,7 +493,7 @@
     reviewItem: reviewItem, isOld: isOld, afterAnswer: afterAnswer, touch: touch, feed: feed,
     coldest: coldest, coldRules: coldRules, dailyItems: dailyItems, oldItems: oldItems,
     scriviExtra: scriviExtra, adaptNext: adaptNext,
-    fromLesson: fromLesson, fromReading: fromReading, fromDictogloss: fromDictogloss, fromCtest: fromCtest,
+    fromLesson: fromLesson, fromReading: fromReading, fromCtest: fromCtest,
     ownItem: ownItem, ownRecent: ownRecent, clinicIntro: clinicIntro, hash: hash
   };
   if (typeof module === "object" && module.exports) module.exports = api;

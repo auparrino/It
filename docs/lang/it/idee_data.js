@@ -94,7 +94,7 @@
         ["Dante è con i Neri.", "falso", "Dante è con i Bianchi"],
         ["Nell'Inferno di Dante ci sono persone di Firenze.", "vero"],
         ["A Roma Dante è con un amico.", "non si dice"],
-        ["Oggi le ossa di Dante sono a Firenze.", "falso", "Da secoli Firenze chiede le ossa del suo poeta, ma Ravenna dice di no"],
+        ["Oggi le ossa di Dante sono a Firenze.", "falso", "Dante muore a Ravenna nel 1321. Le ossa del poeta sono ancora lì."],
         ["A Verona Dante ha molti amici.", "non si dice"]
       ],
       hunt: { label: "Tocá los artículos lo, l' y gli, y las preposiciones articuladas", targets: ["lo", "l'esilio", "gli", "nell'inferno", "nel", "della", "dal", "del", "l'ospite", "l'uomo", "nell'esilio", "dei", "alla", "all'altra"] } },
@@ -237,7 +237,7 @@
         ["Garibaldi è di Nizza.", "vero"],
         ["Il re Francesco II aspetta Garibaldi a Napoli.", "falso", "il re Francesco II è già a Gaeta"],
         ["Molti volontari sono studenti.", "non si dice"],
-        ["L'esercito delle Due Sicilie è piccolo.", "falso", "che ha un esercito molto più grande"],
+        ["L'esercito delle Due Sicilie è piccolo.", "falso", "L'isola è parte del Regno delle Due Sicilie, che ha un esercito molto più grande."],
         ["Il re del Piemonte arriva a Teano in treno.", "non si dice"]
       ],
       hunt: { label: "Tocá las preposiciones a, in, da y las articuladas", targets: ["da", "a", "in", "ad", "del", "delle", "al", "nel"] } },
@@ -380,7 +380,7 @@
       ],
       vf: [
         ["I pitagorici avevano i soldi in comune.", "vero"],
-        ["La gente di Crotone sapeva come decidevano i pitagorici.", "falso", "in segreto, dietro una porta chiusa"],
+        ["La gente di Crotone sapeva come decidevano i pitagorici.", "falso", "Così per anni i pitagorici hanno deciso quasi tutto a Crotone: in segreto, dietro una porta chiusa."],
         ["Cilone conosceva bene la matematica.", "non si dice"],
         ["I nuovi parlavano molto con il maestro.", "falso", "I nuovi dovevano tacere per cinque anni"],
         ["Quel giorno anche Pitagora era nella casa.", "non si dice"]
@@ -407,7 +407,7 @@
         ["Dolci è tornato a casa la sera del 2 febbraio.", "falso", "Dolci è rimasto in carcere fino al processo, a marzo"],
         ["Il Comune ha pagato gli uomini a febbraio.", "non si dice"],
         ["Danilo Dolci è nato in Sicilia.", "falso", "si è trasferito in Sicilia dal Nord"],
-        ["Gli uomini hanno riparato la strada per soldi.", "falso", "lavora gratis"]
+        ["Gli uomini hanno riparato la strada per soldi.", "falso", "avevano trovato una risposta strana: lavora gratis. È lo sciopero alla rovescia."]
       ],
       hunt: { label: "Tocá los participios de los pasados con si y de los que cuentan algo anterior", targets: ["trasferito", "riuniti", "fatti", "trovato", "alzate", "messe", "dimenticata", "portato", "difesi"], neutral: ["arrivata", "tornata", "bastato", "rimasto", "mostrato"] } },
 
@@ -451,7 +451,7 @@
       ],
       vf: [
         ["I malati non potevano decidere a che ora mangiare.", "vero"],
-        ["Per Basaglia la malattia non esiste.", "falso", "Non diceva mica che la prima non esiste"],
+        ["Per Basaglia la malattia non esiste.", "falso", "Per Basaglia quella vita non li curava affatto: era una seconda malattia. Non diceva mica che la prima non esiste."],
         ["L'infermiere si è arrabbiato con il direttore.", "non si dice"],
         ["Il cavallo era troppo grande per il cancello.", "vero"],
         ["La legge è piaciuta a tutti i medici.", "non si dice"]
@@ -499,7 +499,7 @@
       ],
       vf: [
         ["Villella è morto in carcere.", "vero"],
-        ["Oggi la scienza usa ancora le misure di Lombroso.", "falso", "quelle misure non provano niente"],
+        ["Oggi la scienza usa ancora le misure di Lombroso.", "falso", "Oggi sappiamo che quelle misure non provano niente."],
         ["Lombroso aveva la faccia di un assassino.", "non si dice"],
         ["La teoria di Lombroso ha avuto molto successo.", "vero"],
         ["Qualcuno vorrebbe trovare i colpevoli con il computer.", "vero"]
@@ -522,9 +522,9 @@
       ],
       vf: [
         ["Levi va dai malati quando lo chiamano.", "vero"],
-        ["Da Roma arrivano medici e medicine.", "falso", "ne arrivano solo tasse e guerre"],
+        ["Da Roma arrivano medici e medicine.", "falso", "Di Roma i contadini sanno poco, e non ne aspettano niente di buono: ne arrivano solo tasse e guerre."],
         ["Ad Aliano Levi ha dipinto i contadini.", "non si dice"],
-        ["Levi non è più tornato ad Aliano.", "falso", "È sepolto nel cimitero di Aliano"],
+        ["Levi non è più tornato ad Aliano.", "falso", "Ai contadini aveva promesso di tornare. È sepolto nel cimitero di Aliano."],
         ["Levi ha curato anche il sindaco di Aliano.", "non si dice"]
       ],
       hunt: { label: "Tocá las partículas ne y ci", targets: ["ne", "ci"] } }

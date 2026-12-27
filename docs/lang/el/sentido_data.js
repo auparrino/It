@@ -215,7 +215,7 @@
       q: [
         ["Terminaste el trámite, abriste la puerta del banco y él justo pasaba por la vereda.", "a"],
         ["Estabas en el café de enfrente. Miraste para el banco y él cruzaba la puerta hacia la calle.", "b"],
-        ["Venías de pagar la luz en el banco y lo encontraste sentado en la plaza, leyendo.", "a"],
+        ["Saliste de pagar la luz y, desde la puerta del banco, lo viste sentado en la plaza, leyendo.", "a"],
         ["La policía quiere saber si estuvo adentro del banco. Vos pasabas en colectivo y sos testigo de que sí.", "b"]
       ],
       why: "El gerundio (*βγαίνοντας*) es siempre del mismo que hace el otro verbo: yo lo vi, yo salía. Si salía el otro, *να βγαίνει*." },
@@ -260,7 +260,7 @@
         ["Los padres están tristes por la mala nota del hijo: «trabajamos demasiado, no lo ayudamos».", "a"],
         ["Se rompió una ventana. Nikos dice que fue Petros, y Petros dice que fue Nikos.", "b"],
         ["Los dos socios fundieron la empresa. Según él, ella gastó de más; según ella, él no vendía nada.", "b"],
-        ["Dos amigos iban juntos en el auto y chocaron. Cada uno te jura que el error fue suyo.", "a"]
+        ["Dos amigos iban juntos en el auto y chocaron. Cada uno te dice: «la culpa fue mía».", "a"]
       ],
       why: "El castellano dice «se culpan» en los dos casos; el griego separa: *τον εαυτό τους* es hacia adentro, *ο ένας τον άλλο* es cruzado." },
 
@@ -350,7 +350,7 @@
         ["El martes se firma la venta de la casa, y sin tu hermano no se puede hacer.", "a"],
         ["Le dejás la llave a un amigo que anda de viaje: tu casa es su casa, avise o no avise.", "b"]
       ],
-      why: "*οπωσδήποτε* viene de «cómo» (*όπως*): sea como sea, no faltes. *οποτεδήποτε* viene de «cuándo» (*όποτε*): el momento lo elegís vos." },
+      why: "*οπωσδήποτε* viene de «como» (*όπως*): sea como sea, no faltes. *οποτεδήποτε* viene de «cuando» (*όποτε*): el momento lo elegís vos." },
 
     { id: "se-32", week: 49, tema: "el último de la lista o el desenlace",
       a: "Τέλος, μίλησε ο πρόεδρος.", b: "Τελικά, μίλησε ο πρόεδρος.",

@@ -1,5 +1,5 @@
 /* Suoni, dictogloss e capa de frecuencia: datos íntegros, sesiones que se
-   arman, puntuación del dictogloss, cobertura y verificador léxico.
+   arman, cobertura y verificador léxico.
    Run: node tools/it/test_suoni.js  */
 var fs = require("fs"), path = require("path");
 var pack = require("../lib/pack.js");
@@ -93,15 +93,8 @@ ok(sawReal, "il dettato usa le frasi registrate");
 ok(Dg.TESTI.length === 47, "47 testi di dictogloss");
 Dg.TESTI.forEach(function (t) {
   ok(t.chunks.length === 6, "sei blocchi: settimana " + t.week);
-  t.chunks.forEach(function (c) {
-    ok(S.chunkFound(c, t.text), "blocco nel testo: " + t.week + " / " + c);
-  });
-  ok(S.dgScore(t, t.text).pct === 100, "il testo intero recupera tutto: " + t.week);
-  ok(S.dgScore(t, "ciao").found.length === 0, "niente non recupera niente: " + t.week);
 });
 ok(S.dgFor(13) === null && S.dgFor(11), "settimane di boss senza testo");
-ok(S.chunkFound("ci vediamo domani", "ci vediamo poi domani") && S.chunkMatch("ci vediamo domani", "domani ci vediamo") === "variant" && !S.chunkFound("ci vediamo domani", "ciao a tutti"), "ordine e finestra: in un altro ordine conta, con il blocco originale a vista");
-ok(S.chunkMatch("quattro sedie", "quattro sedia") === "variant" && S.chunkMatch("molti libri", "tanti libri") === "partial" && !S.chunkMatch("il cane è bianco", "il gatto è nero"), "altra forma, quasi, niente");
 
 /* ---------------------------------------------------------- frequenza */
 F.load(pack.data("it", "frequenza.json"));

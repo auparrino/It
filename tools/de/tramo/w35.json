@@ -133,6 +133,196 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Der Laden gehört uns",
+  "genre": "Reportage im Radio",
+  "es": "En un pueblo cerró el último almacén. Dos años después, los vecinos abren uno propio. Una periodista cuenta desde ahí, en vivo, lo que dice la gente.",
+  "speakers": [
+   "Florian, Moderator",
+   "Carla, Reporterin"
+  ],
+  "sexes": [
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Sie hören «Land und Leute». In Ellenbach hat vor zwei Jahren der letzte Laden zugemacht. Heute Morgen ist dort wieder einer eröffnet worden, und zwar von den Bewohnern selbst. Unsere Reporterin Carla Voss ist vor Ort. Carla, was ist da los?"
+   ],
+   [
+    "B",
+    "Hallo, Florian! Hier ist richtig was los. Ich stehe zwischen Äpfeln und Zahnpasta, und die Schlange geht bis auf die Straße."
+   ],
+   [
+    "A",
+    "Wie haben die das denn geschafft? So ein kleiner Laden lohnt sich doch nicht, heißt es immer."
+   ],
+   [
+    "B",
+    "Genau das hat man den Leuten hier auch gesagt. Frau Kühn, die Ortsvorsteherin, hat mir erzählt, fünf Supermärkte hätten abgesagt: Das Dorf sei zu klein. Da habe sie sich gedacht: Na gut, dann machen wir es halt selbst."
+   ],
+   [
+    "A",
+    "Und woher kam das Geld?"
+   ],
+   [
+    "B",
+    "Das ist eine Genossenschaft. Jeder kann also Anteile kaufen, einer kostet hundert Euro. 312 von 640 Einwohnern haben mitgemacht. Frau Kühn sagt, der Laden gehöre jetzt dem halben Dorf, und deshalb werde hier auch keiner klauen."
+   ],
+   [
+    "A",
+    "Nicht schlecht! Und wer sitzt an der Kasse?"
+   ],
+   [
+    "B",
+    "Eine Verkäuferin ist fest angestellt, die anderen helfen freiwillig. Herr Moll zum Beispiel, ein Rentner, räumt jeden Dienstag die Regale ein. Er sagt, seit der Rente habe er kaum noch jemanden getroffen. Jetzt kenne er sogar die Namen von allen Hunden."
+   ],
+   [
+    "A",
+    "Schön. Gibt es denn auch kritische Stimmen?"
+   ],
+   [
+    "B",
+    "Ja, natürlich. Eine Frau hat mir gesagt, die Milch sei hier zwanzig Cent teurer als im Supermarkt. Sie wisse noch nicht, ob sie jede Woche komme. Und ein junger Vater meinte, am ersten Tag sei immer alles voll. Aber wie sehe das im Februar aus?"
+   ],
+   [
+    "A",
+    "Und was antwortet Frau Kühn darauf?"
+   ],
+   [
+    "B",
+    "Sie sagt, sie habe keine Angst vor dem Februar. Wer für eine Packung Milch zwölf Kilometer fahre, der spare ja auch nichts. Außerdem gebe es hier etwas, was kein Supermarkt habe."
+   ],
+   [
+    "A",
+    "Nämlich?"
+   ],
+   [
+    "B",
+    "Einen Tisch mit vier Stühlen. Da sitzen seit acht Uhr dieselben vier Leute, trinken Kaffee und reden über alle, die reinkommen. Über mich übrigens auch."
+   ],
+   [
+    "A",
+    "Und was sagen sie über dich?"
+   ],
+   [
+    "B",
+    "Die Frau vom Radio habe die falschen Schuhe an. Und na ja, sie haben recht: Draußen ist alles voller Matsch."
+   ],
+   [
+    "A",
+    "Dann kauf dir doch welche! Carla Voss, vielen Dank nach Ellenbach."
+   ],
+   [
+    "B",
+    "Gummistiefel gibt es hier wirklich, für 29 Euro. Ich stehe schon in der Schlange!"
+   ]
+  ],
+  "gloss": {
+   "eröffnet": "(eröffnen) inaugurado",
+   "Schlange": "(die Schlange) cola, fila",
+   "lohnt": "(sich lohnen) vale la pena, rinde",
+   "heißt": "(heißt es immer) eso dicen siempre",
+   "Ortsvorsteherin": "(die Ortsvorsteherin) la que está al frente del pueblo",
+   "halt": "(dann machen wir es halt selbst) entonces lo hacemos nosotros y listo",
+   "Genossenschaft": "(die Genossenschaft) cooperativa",
+   "klauen": "robar, afanar",
+   "angestellt": "(fest angestellt) con contrato fijo",
+   "freiwillig": "como voluntarios",
+   "räumt": "(die Regale einräumen) acomoda la mercadería en los estantes",
+   "Rente": "(die Rente) jubilación",
+   "wisse": "(sie wisse nicht) que no sabe: lo dice ella, no la periodista",
+   "nämlich": "¿a saber?, ¿qué cosa?",
+   "Matsch": "(der Matsch) barro",
+   "Gummistiefel": "(der Gummistiefel) botas de goma"
+  },
+  "questions": [
+   [
+    "Warum haben die Bewohner selbst einen Laden gegründet?",
+    [
+     "Der alte Besitzer hatte die Bewohner darum gebeten",
+     "Kein Supermarkt wollte in das kleine Dorf",
+     "Die Supermärkte waren ihnen zu teuer",
+     "Das Dorf hatte viel Geld bekommen"
+    ],
+    "Kein Supermarkt wollte in das kleine Dorf"
+   ],
+   [
+    "Warum wird laut Frau Kühn im Laden niemand klauen?",
+    [
+     "Es hängen dort überall kleine Kameras",
+     "Eine Verkäuferin ist immer da",
+     "Der Laden gehört den Kunden selbst",
+     "Es gibt dort nichts Teures"
+    ],
+    "Der Laden gehört den Kunden selbst"
+   ],
+   [
+    "Was hat sich für Herrn Moll geändert?",
+    [
+     "Er hat wieder Kontakt zu anderen Leuten",
+     "Er verdient neben der Rente etwas Geld",
+     "Er hat sich einen Hund gekauft",
+     "Er arbeitet wieder in seinem alten Beruf"
+    ],
+    "Er hat wieder Kontakt zu anderen Leuten"
+   ],
+   [
+    "Welche Sorge hat der junge Vater?",
+    [
+     "Dass die Milch noch teurer wird",
+     "Dass die Helfer bald Geld verlangen",
+     "Dass es im Winter im Laden kalt ist",
+     "Dass später weniger Kunden kommen"
+    ],
+    "Dass später weniger Kunden kommen"
+   ],
+   [
+    "Was gibt es nach Meinung von Frau Kühn nur in Ellenbach?",
+    [
+     "Einen Platz zum Sitzen und Reden",
+     "Die billigste Milch der Region",
+     "Einen Parkplatz vor der Tür",
+     "Frisches Obst aus den Gärten der Nachbarn"
+    ],
+    "Einen Platz zum Sitzen und Reden"
+   ]
+  ],
+  "vf": [
+   [
+    "Fast die Hälfte der Einwohner hat Anteile gekauft.",
+    "richtig"
+   ],
+   [
+    "Der Laden hat auch am Sonntag geöffnet.",
+    "steht nicht im Text"
+   ],
+   [
+    "Im Laden arbeiten nur freiwillige Helfer.",
+    "falsch"
+   ],
+   [
+    "Eine Kundin sagt, die Milch koste hier mehr als im Supermarkt.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "fünf Supermärkte hätten abgesagt: Das Dorf sei zu klein",
+    "Frau Kühn sagt, der Laden gehöre jetzt dem halben Dorf, und deshalb werde hier auch keiner klauen.",
+    "Er sagt, seit der Rente habe er kaum noch jemanden getroffen. Jetzt kenne er sogar die Namen von allen Hunden.",
+    "Und ein junger Vater meinte, am ersten Tag sei immer alles voll. Aber wie sehe das im Februar aus?",
+    "Einen Tisch mit vier Stühlen."
+   ],
+   "vf": [
+    "312 von 640 Einwohnern haben mitgemacht.",
+    "",
+    "Eine Verkäuferin ist fest angestellt, die anderen helfen freiwillig.",
+    "Eine Frau hat mir gesagt, die Milch sei hier zwanzig Cent teurer als im Supermarkt."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -171,5 +361,118 @@
   "t": "Du warst bei der Sitzung und schreibst für die Webseite deiner Schule einen Bericht: Gib wieder, was die Bürgermeisterin, Herr Demir und Greta gesagt haben (indirekte Rede), und erkläre, wie es jetzt weitergeht. Keine eigene Meinung. Erste Zeile: ein Titel.",
   "es": "Crónica para la web de la escuela: qué dijeron la intendenta, Demir y Greta (en discurso indirecto, con Konjunktiv I), y cómo sigue. Sin opinar. En la primera línea, un título.",
   "model": "Ein Plan für das Freibad\n\nAm Dienstagabend diskutierten rund dreihundert Bürger im Rathaus über die Zukunft des Freibads. Zunächst erklärte die Bürgermeisterin Heike Sander, das Bad sei seit den Neunzigerjahren kaum erneuert worden. Die Reparatur koste 2,8 Millionen Euro, und dieses Geld habe die Stadt nicht.\n\nYusuf Demir vom Schwimmverein widersprach. Es gehe um die Sicherheit der Kinder, sagte er. Jedes dritte Kind in der Grundschule könne nicht richtig schwimmen. Außerdem sei das Freibad ein Ort für alle, auch für Familien mit wenig Geld.\n\nDann stellte unsere Mitschülerin Greta Lohmann einen Plan vor. Sie schlug vor, eine Genossenschaft zu gründen: Jeder Bürger könne für fünfzig Euro einen Anteil kaufen und dürfe dann mitentscheiden. Mehr als sechshundert Personen hätten schon unterschrieben. In anderen Orten funktioniere dieses Modell seit Jahren.\n\nDie Bürgermeisterin sagte nach der Sitzung, sie wolle den Vorschlag prüfen lassen. Allerdings löse eine Genossenschaft nicht alle Probleme. In diesem Sommer bleibt das Bad auf jeden Fall geöffnet. Die endgültige Entscheidung fällt im November. Bis dahin können sich alle Schüler, die mitmachen möchten, bei Greta in der 10a melden."
+ },
+ "breve": {
+  "title": "Ein Pinguin auf Reisen",
+  "genre": "Radionachrichten",
+  "es": "El noticiero de las doce: una biblioteca, los trenes después de la tormenta y un pingüino que volvió.",
+  "speaker": "Nachrichtensprecher",
+  "voice": 0,
+  "text": [
+   "Zwölf Uhr, die Nachrichten. Bad Hallbach: Die Stadtbibliothek wird nun doch nicht geschlossen. Das teilte eine Sprecherin der Stadt mit. Ein ehemaliger Schüler habe der Stadt 400 000 Euro geschenkt, sagte sie. Der Mann wolle seinen Namen nicht nennen. Er habe nur einen Wunsch: Die Bibliothek müsse auch am Sonntag öffnen.",
+   "Zugverkehr: Nach dem Sturm in der Nacht fahren auf der Strecke nach Norden seit neun Uhr wieder Züge. Ein Sprecher der Bahn sagte, es könne aber noch bis zum Abend Verspätungen geben.",
+   "Und im Zoo ist der Pinguin wieder da, der seit Montag verschwunden war. Er sei nie weit weg gewesen, erklärte die Direktorin. Eine Besucherin habe ihn gestern bei den Flamingos entdeckt. Es gehe ihm gut, er habe allerdings zwei Kilo zugenommen.",
+   "Das Wetter: am Nachmittag viele Wolken, höchstens 16 Grad. Die nächsten Nachrichten hören Sie um 13 Uhr."
+  ],
+  "tabella": [
+   [
+    "Geschenk für die Bibliothek (Euro)",
+    "400 000",
+    [
+     "400000",
+     "400.000",
+     "vierhunderttausend",
+     "400 000 Euro",
+     "400.000 Euro",
+     "400000 Euro"
+    ]
+   ],
+   [
+    "Neuer Öffnungstag der Bibliothek",
+    "Sonntag",
+    [
+     "am Sonntag",
+     "sonntags"
+    ]
+   ],
+   [
+    "Uhrzeit, seit der wieder Züge fahren",
+    "9",
+    [
+     "neun",
+     "9 Uhr",
+     "neun Uhr",
+     "seit neun Uhr",
+     "seit 9 Uhr"
+    ]
+   ],
+   [
+    "So viele Kilo hat der Pinguin zugenommen",
+    "2",
+    [
+     "zwei",
+     "2 Kilo",
+     "zwei Kilo"
+    ]
+   ],
+   [
+    "Höchste Temperatur am Nachmittag (Grad)",
+    "16",
+    [
+     "sechzehn",
+     "16 Grad"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Die Bibliothek wird geschlossen.",
+    false
+   ],
+   [
+    "Man kennt den Namen des Mannes, der das Geld gab.",
+    false
+   ],
+   [
+    "Am Nachmittag können Züge noch zu spät kommen.",
+    true
+   ],
+   [
+    "Eine Besucherin hat den Pinguin gefunden.",
+    true
+   ],
+   [
+    "Der Pinguin ist krank.",
+    false
+   ],
+   [
+    "Der Pinguin war in der Nähe geblieben.",
+    true
+   ]
+  ],
+  "gloss": {
+   "nun doch nicht": "al final no, contra lo que se decía",
+   "ehemaliger": "ex, antiguo",
+   "Strecke": "(die Strecke) tramo, recorrido",
+   "allerdings": "eso sí",
+   "zugenommen": "(zunehmen) engordado"
+  },
+  "citas": {
+   "tabella": [
+    "Ein ehemaliger Schüler habe der Stadt 400 000 Euro geschenkt",
+    "Die Bibliothek müsse auch am Sonntag öffnen.",
+    "seit neun Uhr wieder Züge",
+    "er habe allerdings zwei Kilo zugenommen",
+    "höchstens 16 Grad"
+   ],
+   "info": [
+    "Die Stadtbibliothek wird nun doch nicht geschlossen.",
+    "Der Mann wolle seinen Namen nicht nennen.",
+    "es könne aber noch bis zum Abend Verspätungen geben",
+    "Eine Besucherin habe ihn gestern bei den Flamingos entdeckt.",
+    "Es gehe ihm gut",
+    "Er sei nie weit weg gewesen, erklärte die Direktorin."
+   ]
+  }
  }
 }

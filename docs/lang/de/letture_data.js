@@ -19,7 +19,10 @@
   var SERIES = [
     { id: "settimana", name: "Lesen", emoji: "📖",
       blurb: "«Leer»: uno o dos textos cortos por semana sobre historia, filosofía y política del mundo de lengua alemana, y sobre " +
-             "la vida de todos los días, con la gramática que estás viendo y palabras que ya conocés. Las que no, están glosadas: tocalas." }
+             "la vida de todos los días, con la gramática que estás viendo y palabras que ya conocés. Las que no, están glosadas: tocalas." },
+    { id: "idee", name: "Ideen", emoji: "💡",
+      blurb: "Historia, filosofía, política y sociología: del hombre del hielo a Hartmut Rosa, de una ciudad de la Edad Media a la central atómica que nunca " +
+             "se encendió, en textos cortos para leer por gusto. Cada texto se abre en su semana, con la gramática que ya viste; las palabras nuevas están glosadas: tocalas." }
   ];
 
   root.LETTURE_DATA = {
@@ -39,7 +42,7 @@
     /* The today screen (app.js readTodayHtml): the readings of the week,
        and one of an earlier week still unread, right under the main button,
        each with its theme (the reading's «tema»). */
-    today: { title: "📖 Para leer hoy",
+    today: { title: "📖 Para leer hoy", prefer: "idee",
              temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política", "sociología": "👥 sociología", vida: "🌿 vida" } }
   };
 })(typeof window !== "undefined" ? window : globalThis);

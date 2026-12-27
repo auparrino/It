@@ -77,7 +77,7 @@ WEEK = {
                     ["Η Ελένη μιλάει *στους καλεσμένους*.", "Eleni les habla a los invitados."],
                     ["Έγραψα *στην Άννα*, αλλά δεν *της* είπα τίποτα.", "Le escribí a Anna, pero no le dije nada."],
                 ],
-                "warn": "Nosotros lo decimos dos veces, «**le** di el libro **a María**». El griego elige una: *έδωσα το βιβλίο **στη Μαρία*** o ***της** έδωσα το βιβλίο*.",
+                "warn": "Nosotros lo decimos dos veces, «**le** di el libro **a María**». En griego alcanza con decirlo una vez: *έδωσα το βιβλίο **στη Μαρία*** o ***της** έδωσα το βιβλίο*.",
                 "tip": "A varios, siempre *τους*, sean ellos o ellas.",
                 "more": ["También vas a oír el nombre en genitivo, sin *σε*: *Έδωσα της Μαρίας το βιβλίο.* Quiere decir lo mismo, pero es menos común. Vos usá *στη Μαρία*."],
                 "q": [
@@ -85,14 +85,17 @@ WEEK = {
                       why="El que recibe va con *σε*: *σε + τον* es *στον Νίκο*."),
                     q("*Δίνω το δώρο στις φίλες μου.* Con pronombre: *… δίνω το δώρο.*", "Τους", ["Τους", "Τις", "Της"],
                       why="«A ellas» también es *τους*; *τις* es «las», las cosas."),
-                    q("¿Cuál está bien?", "Έδωσα το βιβλίο στη Μαρία.", ["Έδωσα το βιβλίο στη Μαρία.", "Της έδωσα το βιβλίο στη Μαρία.", "Έδωσα το βιβλίο τη Μαρία."],
-                      why="O *στη Μαρία* o *της*, no los dos juntos como en castellano."),
+                    q("¿Cuál está bien?", "Έδωσα το βιβλίο στη Μαρία.", ["Έδωσα το βιβλίο στη Μαρία.", "Του έδωσα το βιβλίο στη Μαρία.", "Έδωσα το βιβλίο τη Μαρία."],
+                      why="A quien recibe va con *σε*, *στη Μαρία*. *Του* es «a él» y no sirve para María."),
                 ],
             },
             {
                 "h": "Los verbos de dar: έδωσα, έστειλα, έφερα, έδειξα",
-                "r": "Cuatro verbos para aprender de memoria: *δίνω*, ***έδωσα***, di; *στέλνω*, ***έστειλα***, mandé; *φέρνω*, ***έφερα***, traje; *δείχνω*, ***έδειξα***, mostré.",
-                "p": ["La *έ-* del principio se cae con «nosotros» y «ustedes»: *δώσαμε*. También con *θα* y *να*: *θα **δώσω***, *να **στείλω***."],
+                "r": ("Hay cuatro pasados para aprender de memoria. *Δίνω* da ***έδωσα***, di. *Στέλνω* da "
+    "***έστειλα***, mandé. *Φέρνω* da ***έφερα***, traje. *Δείχνω* da ***έδειξα***, mostré."),
+                "p": [("La *έ-* del principio se cae con «nosotros» y con «ustedes»: *δώσαμε*, dimos. También "
+     "se cae con *θα* y con *να*: *θα **δώσω***, voy a dar, y *θέλω να **στείλω***, quiero "
+     "mandar.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["δίνω", "έδωσα", "δώσαμε", "να δώσω", "dar"],
                     ["στέλνω", "έστειλα", "στείλαμε", "να στείλω", "mandar"],
@@ -109,7 +112,7 @@ WEEK = {
                     ["Θα σας *δείξω* το σπίτι.", "Les voy a mostrar la casa."],
                     ["Της *δάνεισα* το αυτοκίνητό μου και δεν το *επέστρεψε* ακόμα.", "Le presté mi auto y todavía no lo devolvió."],
                 ],
-                "warn": "*Επιστρέφω*, devolver, la lleva en el medio: *επ**έ**στρεψα*.",
+                "warn": "En *επιστρέφω*, devolver, esa *έ* aparece en el medio y no al principio: *επ**έ**στρεψα*, devolví.",
                 "more": ["*φέρνω* es traer y también llevar a donde está el otro: *Τι να φέρω στο πάρτι;* es «¿qué llevo a la fiesta?»."],
                 "q": [
                     q("¿Cuál es el aoristo de *δίνω* (yo)?", "έδωσα", ["έδωσα", "έδωσε", "δώσω"],
@@ -376,7 +379,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο Σόλων ήταν και ποιητής.", "σωστό"],
-                ["Ο Σόλων έδωσε τη γη των πλουσίων στους φτωχούς.", "λάθος", "ο Σόλων δεν τους την έδωσε"],
+                ["Ο Σόλων έδωσε τη γη των πλουσίων στους φτωχούς.", "λάθος", "Οι φτωχοί ζήτησαν και τη γη των πλουσίων: ο Σόλων δεν τους την έδωσε."],
                 ["Ο Σόλων πήγε με πλοίο στην Αίγυπτο.", "δεν αναφέρεται"],
                 ["Μετά τον νόμο, οι ξένοι δούλοι ήταν ελεύθεροι.", "λάθος", "Οι ξένοι δούλοι, όχι"],
                 ["Η οικογένεια του Σόλωνα είχε μεγάλα χρέη.", "δεν αναφέρεται"],
@@ -438,7 +441,7 @@ WEEK = {
                 ["Η Κατερίνα έχει μόνο μία τσάντα.", "λάθος", "Έχει δέκα τσάντες!"],
                 ["Η Κατερίνα είναι τριάντα χρονών.", "δεν αναφέρεται"],
                 ["Τώρα η Κατερίνα έχει δύο πορτοφόλια.", "σωστό"],
-                ["Η Κατερίνα βρήκε το πορτοφόλι της στον δρόμο.", "λάθος", "Ήταν μέσα σε μια τσάντα."],
+                ["Η Κατερίνα βρήκε το πορτοφόλι της στον δρόμο.", "λάθος", "Σήμερα το πρωί βρήκα το δικό μου. Ήταν μέσα σε μια τσάντα."],
             ],
             "hunt": {"label": "Tocá los pronombres débiles en genitivo, cada vez que aparecen (dicen a quién o de quién)",
                      "targets": ["σου", "της", "μου", "σας", "τους"]},

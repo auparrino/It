@@ -30,7 +30,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Tres géneros, tres artículos",
-                "r": "Nosotros tenemos «el» y «la». El griego tiene tres: *ο* (masculino), *η* (femenino) y *το* (neutro, ni uno ni otro). *Ο δρόμος*, la calle; *η πόρτα*, la puerta; *το σπίτι*, la casa.",
+                "r": ("Nosotros tenemos «el» y «la». El griego tiene uno más. *Ο* es el masculino: *ο δρόμος*, "
+    "la calle. *Η* es el femenino: *η πόρτα*, la puerta. *Το* es el neutro, que no es ni uno "
+    "ni otro: *το σπίτι*, la casa."),
                 "p": ["El neutro no es «el de las cosas». Hay cosas en los tres grupos, y hay personas en el neutro: un chico es *το παιδί*.",
                  "Por eso cada palabra se aprende con su artículo, como si fueran una sola."],
                 "table": {"head": ["Género", "Artículo", "Suena", "Ejemplo"], "rows": [
@@ -56,8 +58,13 @@ WEEK = {
             },
             {
                 "h": "La terminación avisa",
-                "r": "El final de la palabra casi siempre te dice el género. Si termina en *-ς*, es masculina: *ο δρόμος*. En *-α* o *-η*, femenina: *η πόρτα*. En *-ο* o *-ι*, neutra: *το σπίτι*.",
-                "p": ["Hay un cuarto grupo que engaña: las que terminan en *-μα* parecen femeninas y son neutras, *το πρόβλημα*."],
+                "r": ("El final de la palabra casi siempre te dice el género. Si termina en *-ς*, es "
+    "masculina, como *ο δρόμος*. Si termina en *-α* o en *-η*, es femenina, como *η πόρτα*. "
+    "Si termina en *-ο* o en *-ι*, es neutra, como *το σπίτι*."),
+                "p": [("Hay un grupo que engaña. Las que terminan en *-μα* parecen femeninas, por la *α* del "
+     "final, pero son neutras: *το πρόβλημα*, el problema, y *το όνομα*, el nombre."),
+    ("Más adelante vas a ver unas pocas en *-ος* que tampoco siguen la regla y van con *το*, "
+     "como *το λάθος*, el error.")],
                 "table": {"head": ["Género", "Termina en", "Ejemplos"], "rows": [
                     ["masculino (ο)", "-ος, -ας, -ης", "ο δρόμος, ο ήλιος · ο άντρας, ο ταμίας · ο χάρτης"],
                     ["femenino (η)", "-α, -η", "η πόρτα, η καρέκλα, η θάλασσα · η φίλη, η Αργεντινή"],
@@ -70,8 +77,11 @@ WEEK = {
                     ["το κλειδ*ί*", "la llave: «to klidí»"],
                     ["το μάθη*μα*", "la lección, la clase: «to máthima»"],
                 ],
-                "warn": "Las masculinas terminan en *-ς*: por eso *ο χάρτης* (el mapa) y *ο ταμίας* «tamías» (el cajero) son masculinas aunque se parezcan a una femenina. Y las que terminan en *-μα* son **neutras**: *το πρόβλημα, το δράμα, το όνομα*.",
-                "tip": "Las palabras en *-μα* pasaron al castellano como masculinas justamente por eso: «el problema, el drama, el tema, el clima». Si en castellano es «el …ma», en griego lleva *το*.",
+                "warn": ("Fijate si hay una *-ς* al final. *Ο χάρτης*, el mapa, y *ο ταμίας* «tamías», el cajero, "
+    "se parecen a una femenina, pero esa *-ς* avisa que son masculinas."),
+                "tip": ("A muchas de *-μα* las reconocés porque también son nuestras: «el problema», «el drama», "
+    "«el tema», «el clima». Si en castellano la palabra termina en «-ma» y lleva «el», en "
+    "griego casi seguro va con *το*: *το δράμα*."),
                 "more": [
                     "Hay masculinas con otra vocal delante de la *-ς*: *ο καφές*, *ο μπαμπάς*. La pista sigue siendo la *-ς*.",
                     "Unas pocas femeninas terminan en *-ος*, sobre todo islas: *η Νάξος, η Πάρος, η Μύκονος, η Ρόδος*.",
@@ -190,7 +200,8 @@ WEEK = {
                     ["*Αυτό το* βιβλίο είναι καλό.", "Este libro es bueno."],
                     ["*Αυτή η* καρέκλα είναι μικρή.", "Esta silla es chica."],
                 ],
-                "warn": "No digas *αυτό σπίτι*: entre el demostrativo y el sustantivo va siempre el artículo, *αυτό το σπίτι*. Y cuidado con el género: «esta casa» es neutro en griego.",
+                "warn": ("No digas *αυτό σπίτι*: entre «este» y la cosa va siempre el artículo, *αυτό το σπίτι*. "
+    "Y cuidado con el género: «esta casa» es neutro en griego."),
                 "tip": "Si no sabés qué es la cosa (y entonces tampoco su género), usá el neutro: *Τι είναι αυτό;*",
                 "q": [
                     q("¿Cómo preguntás «¿Qué es esto?»?", "Τι είναι αυτό;", ["Τι είναι αυτό;", "Τι είναι αυτός;", "Πού είναι αυτό;"],
@@ -220,10 +231,10 @@ WEEK = {
                 ],
                 "warn": "El femenino común termina en *-η*, no en *-α*: *μικρή*, *καλή*. El impulso del castellano es ponerle una «a».",
                 "tip": "*ωραίος* hace el femenino en *-α*, *ωραία*, porque antes de la terminación hay una vocal. Les pasa a todos los adjetivos así; por ahora alcanza con este.",
-                "more": [
-                    "El acento no se mueve: *μικρός, μικρή, μικρό*; *μεγάλος, μεγάλη, μεγάλο*.",
-                    "*καλά* (bien), de la semana 1, es el adverbio de *καλός*: *Είμαι καλά* (estoy bien), pero *Ο καφές είναι καλός* (el café es bueno).",
-                ],
+                "more": ["El acento no se mueve: *μικρός, μικρή, μικρό*; *μεγάλος, μεγάλη, μεγάλο*.",
+    ("*καλά* (bien), de la semana 1, sale de *καλός*, pero dice cómo está o cómo se hace algo "
+     "y no cambia: *Είμαι καλά* (estoy bien). En cambio *Ο καφές είναι καλός* (el café es "
+     "bueno).")],
                 "q": [
                     q("¿Cuál va?", "μικρή", ["μικρή", "μικρό", "μικρός"], stem="Η καρέκλα είναι ___.",
                       why="*καρέκλα* es femenina: el adjetivo termina en *-η*, *μικρή*."),
@@ -236,8 +247,11 @@ WEEK = {
             {
                 "h": "Dónde va el adjetivo",
                 "r": "El adjetivo va **antes** de la cosa: *το **μεγάλο** σπίτι*, «la grande casa»; *ένα **μικρό** νησί*, una isla chica.",
-                "p": ["Los tres hacen juego: si la cosa es de *το*, el adjetivo termina en *-ο*; si es de *η*, en *-η*; si es de *ο*, en *-ος*.",
-                 "«Muy» es *πολύ*, y no cambia: *ένα **πολύ** ωραίο νησί*."],
+                "p": [("El adjetivo va **antes** de la cosa: *το **μεγάλο** σπίτι*, «la grande casa»; *ένα "
+     "**μικρό** νησί*, una isla chica."),
+    ("Los tres hacen juego. Si la cosa es de *το*, el adjetivo termina en *-ο*. Si es de *ο*, "
+     "en *-ος*. Si es de *η*, en *-η* (*η μικρή πόρτα*) o en *-α* (*η ωραία θάλασσα*)."),
+    "«Muy» es *πολύ*, y no cambia: *ένα **πολύ** ωραίο νησί*."],
                 "ex": [
                     ["το *μεγάλο* σπίτι", "la casa grande"],
                     ["ένα *μικρό* νησί", "una isla chica"],

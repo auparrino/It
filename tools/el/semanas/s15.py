@@ -58,7 +58,10 @@ WEEK = {
             {
                 "h": "Los masculinos: -ου, o sin la ς",
                 "r": "Los que terminan en *-ος* pasan a *-ου*: *ο φίλος*, *του φίλ**ου***. Los demás solo pierden la *ς*: *ο πατέρας*, *του πατέρα*; *ο καφές*, *του καφέ*.",
-                "p": ["Si la palabra es larga, la fuerza se corre un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*."],
+                "p": [("Muchas palabras largas en *-ος* que tienen la fuerza en la tercera sílaba contando "
+     "desde el final la corren un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*."),
+    ("Cuando llamás a alguien, el nombre va sin artículo y también pierde la *ς*: *Νίκο!*, "
+     "*Κώστα!*, *Γιάννη!* Con «amigo» y «señor» termina en *-ε*: *φίλε*, *κύριε*.")],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["ο φίλος", "του φίλου", "del amigo"],
                     ["ο Νίκος", "του Νίκου", "de Nikos"],
@@ -76,7 +79,7 @@ WEEK = {
                     ["Το σπίτι *του παππού* είναι στο χωριό.", "La casa del abuelo está en el pueblo."],
                     ["Ο σκύλος *του γείτονα* είναι στον κήπο μας.", "El perro del vecino está en nuestro jardín."],
                     ["Το όνομα *του δρόμου* είναι μεγάλο.", "El nombre de la calle es largo."],
-                    ["Η εξουσία *του δήμου*: αυτό είναι η δημοκρατία.", "El poder del pueblo: eso es la democracia."],
+                    ["Η εξουσία *του δήμου*: αυτό είναι η δημοκρατία.", "El poder del *δήμος*, que en griego antiguo era «el pueblo» (hoy es «el municipio»): eso es la democracia."],
                 ],
                 "warn": "La *ς* no se queda. *Του Νίκος* no existe.",
                 "more": [
@@ -95,7 +98,9 @@ WEEK = {
             {
                 "h": "Los femeninos suman una ς; los neutros",
                 "r": "Los femeninos hacen lo contrario y suman una *ς*: *η Μαρία*, *της Μαρία**ς***; *η πόλη*, *της πόλη**ς***.",
-                "p": ["Los de *το* tienen tres finales. *-ο* pasa a *-ου*: *του βιβλί**ου***. *-ι* pasa a *-ιού*, con la fuerza al final: *του σπιτ**ιού***. Y *-μα* pasa a *-ματος*: *του μαθή**ματος***."],
+                "p": [("Los de *το* más comunes tienen tres finales. *-ο* pasa a *-ου*: *του βιβλί**ου***. *-ι* "
+     "pasa a *-ιού*, con la fuerza al final: *του σπιτ**ιού***. Y *-μα* pasa a *-ματος*: *του "
+     "μαθή**ματος***.")],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["η Μαρία", "της Μαρίας", "de María"],
                     ["η μητέρα", "της μητέρας", "de la madre"],
@@ -167,7 +172,9 @@ WEEK = {
             },
             {
                 "h": "Dos plurales que faltaban: -ματα y -εις",
-                "r": "Dos grupos hacen el plural distinto. Los de *-μα* suman *-τα*: *το μάθη**μα***, *τα μαθή**ματα***. Y algunos femeninos en *-η* pasan a *-εις*: *η πόλη*, *οι πόλ**εις***; *η λέξη*, *οι λέξ**εις***.",
+                "r": ("Hay dos grupos que hacen el plural de otra manera. Las palabras en *-μα* suman *-τα*: "
+    "*το μάθη**μα***, la clase, da *τα μαθή**ματα***. Y algunas femeninas en *-η* pasan a "
+    "*-εις*: *η πόλη*, la ciudad, da *οι πόλ**εις***."),
                 "table": {"head": ["", "το μάθημα", "η πόλη", "η λέξη"], "rows": [
                     ["Singular", "το μάθημα", "η πόλη", "η λέξη"],
                     ["Genitivo singular", "του μαθήματος", "της πόλης", "της λέξης"],
@@ -182,8 +189,10 @@ WEEK = {
                     ["Δεν καταλαβαίνω αυτές τις *λέξεις*.", "No entiendo estas palabras."],
                     ["Τα *ονόματα* των *πόλεων* είναι στον χάρτη.", "Los nombres de las ciudades están en el mapa."],
                 ],
-                "warn": "No todos los de *-η* hacen eso. *Η αδελφή* y *η φίλη* siguen siendo *οι αδελφ**ές***, *οι φίλ**ες***.",
-                "tip": "Van con *-εις* casi todas las que terminan en *-ση*, *-ξη* y *-ψη*, más *η πόλη*.",
+                "warn": ("No todas las femeninas en *-η* hacen eso. *Η αδελφή*, la hermana, y *η φίλη*, la amiga, "
+    "siguen como las demás: *οι αδελφ**ές***, *οι φίλ**ες***."),
+                "tip": ("Hacen *-εις* casi todas las que terminan en *-ση*, *-ξη* y *-ψη*, como *η λέξη*, la "
+    "palabra, que da *οι λέξεις*. *Η πόλη* se aprende aparte."),
                 "more": ["Como *το μάθημα* van *το όνομα* (*τα ονόματα*), *το διαμέρισμα* (*τα διαμερίσματα*), *το μήνυμα* (*τα μηνύματα*), *το πράγμα* (*τα πράγματα*) y *το πρόβλημα* (*τα προβλήματα*). Como *η πόλη* va *η άνοιξη*."],
                 "q": [
                     q("¿Cuál es el plural de *το μήνυμα*?", "τα μηνύματα", ["τα μηνύματα", "τα μήνυμα", "του μηνύματος"],
@@ -250,7 +259,10 @@ WEEK = {
             },
             {
                 "h": "Dónde está: πάνω στο, κάτω από το",
-                "r": "Para decir dónde, una palabra y después *σε* o *από*. Con *σε* van *πάνω*, encima; *μέσα*, adentro; *μπροστά*, delante: ***πάνω στο** τραπέζι*. Con *από*, *κάτω*, debajo; *πίσω*, detrás; *έξω*, afuera: ***κάτω από το** τραπέζι*.",
+                "r": ("Para decir dónde está algo van dos palabras. La segunda es *σε* si la primera es "
+    "*πάνω*, encima, *μέσα*, adentro, o *μπροστά*, delante: ***πάνω στο** τραπέζι*. Es *από* "
+    "si la primera es *κάτω*, debajo, *πίσω*, detrás, o *έξω*, afuera: ***κάτω από το** "
+    "τραπέζι*."),
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["πάνω σε", "encima de, sobre", "πάνω στο τραπέζι"],
                     ["κάτω από", "debajo de", "κάτω από το κρεβάτι"],
@@ -267,8 +279,9 @@ WEEK = {
                     ["Ο κήπος είναι *πίσω από το* σπίτι.", "El jardín está detrás de la casa."],
                     ["Το μπάνιο είναι *ανάμεσα στο* υπνοδωμάτιο και *στην* κουζίνα.", "El baño está entre el dormitorio y la cocina."],
                 ],
-                "warn": "«Encima **de** la mesa» tiene un «de», pero no es de dueño. *Πάνω του τραπεζιού* está mal.",
-                "tip": "Solas también sirven: *έξω κάνει κρύο*, afuera hace frío.",
+                "warn": ("Nosotros decimos «encima **de** la mesa», pero ese «de» no habla de un dueño. Por eso "
+    "*πάνω του τραπεζιού* está mal."),
+                "tip": "La primera palabra también sirve sola, sin nada detrás: *έξω κάνει κρύο*, afuera hace frío.",
                 "more": [
                     "Con una persona se usa el pronombre corto, sin *σε* ni *από*: *δίπλα μου* (al lado mío), *μπροστά σου* (delante tuyo), *πίσω μας* (detrás nuestro). Igual que en el castellano rioplatense.",
                     "*πάνω από* es «por encima de», sin tocar: *πάνω από το τραπέζι υπάρχει ένα παράθυρο*. Y *μπροστά* se oye también con *από*: *μπροστά από το σπίτι*.",

@@ -119,8 +119,14 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: βρέθηκε, στάλθηκε, δόθηκε, ειπώθηκε",
-                "r": "Los más usados se aprenden de memoria: ***βρέθηκε***, fue encontrado; ***στάλθηκε***, fue mandado; ***δόθηκε***, fue dado; ***χάθηκε***, se perdió; ***κλάπηκε***, fue robado.",
-                "p": ["Dos para contar historia: ***καταστράφηκε***, fue destruido, y ***μετατράπηκε σε***, se convirtió en."],
+                "r": ("Algunos de los más usados no siguen la regla y se aprenden de a uno. ***Βρέθηκε*** es "
+    "«se encontró» o «apareció». ***Στάλθηκε*** es «se mandó» y ***δόθηκε***, «se dio». "
+    "***Χάθηκε*** es «se perdió» y ***κλάπηκε***, «lo robaron»."),
+                "p": [("El final es casi siempre el que ya conocés. Lo que hay que aprender es el medio: "
+     "*στέλνω* hace *στ**ά**λθηκε*, *δίνω* hace *δ**ό**θηκε* y *λέω*, ***ειπώ**θηκε*, se dijo."),
+    ("Dos te sirven para contar historia. ***Καταστράφηκε*** es «fue destruido». "
+     "***Μετατράπηκε*** es «se convirtió», y lo que viene va con *σε*: *μετατράπηκε **σε** "
+     "μουσείο*, se convirtió en museo.")],
                 "table": {"head": ["Presente", "Aoristo pasivo (eso)", "Con θα", "Castellano"], "rows": [
                     ["βρίσκω", "βρέθηκε", "θα βρεθεί", "se encontró, apareció"],
                     ["στέλνω", "στάλθηκε", "θα σταλεί", "se mandó"],
@@ -207,8 +213,11 @@ WEEK = {
             },
             {
                 "h": "Contar la historia de un monumento",
-                "r": "Para contar la vida de un edificio: *ιδρύθηκε*, se fundó; *χτίστηκε*, se construyó; *καταστράφηκε*, fue destruido; *μετατράπηκε σε*, se convirtió en; *σώθηκε*, se salvó.",
-                "p": ["El año va con *το*, ***το** 1687*. El siglo, con *τον*, ***τον** πέμπτο αιώνα*, en el siglo V."],
+                "r": ("La vida de un edificio se cuenta con pocos verbos. *Ιδρύθηκε* es «se fundó» y "
+    "*χτίστηκε*, «se construyó». *Καταστράφηκε* es «fue destruido» y *σώθηκε*, «se salvó». "
+    "Si cambió de uso, *μετατράπηκε **σε** εκκλησία*, se convirtió en iglesia."),
+                "p": ["El año va con *το*: ***το** 1687*, en 1687. El siglo va con *τον*: ***τον** πέμπτο αιώνα*, en el siglo V.",
+    "Para lo que llegó hasta hoy va el presente: *σήμερα **σώζονται** μόνο ερείπια*, hoy quedan solo ruinas."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Χτίστηκε τον πέμπτο αιώνα π.Χ.", "Se construyó en el siglo V a. C."],
                     ["Ιδρύθηκε το 1834.", "Se fundó en 1834."],
@@ -224,7 +233,7 @@ WEEK = {
                     ["Στην *ανασκαφή* *βρέθηκαν* *κολόνες* από *μάρμαρο*.", "En la excavación se encontraron columnas de mármol."],
                     ["*Αργότερα* το *τζαμί* *μετατράπηκε* σε μουσείο.", "Más tarde la mezquita se convirtió en museo."],
                 ],
-                "warn": "«En 1834» no lleva «en»: *το 1834*, no *στο 1834*.",
+                "warn": "Nosotros decimos «**en** 1834». El griego no traduce ese «en»: se dice *το 1834*, no *στο 1834*.",
                 "q": [
                     q("«En 1834» es…", "το 1834", ["το 1834", "στο 1834", "σε 1834"],
                       why="El año va con *το*, sin *σε*: *το 1834*. «En» no se traduce."),
@@ -250,7 +259,8 @@ WEEK = {
                     ["Ο *δημοσιογράφος* ρώτησε πού *βρέθηκε* το *θύμα*.", "El periodista preguntó dónde encontraron a la víctima."],
                     ["Μετά την *επιστροφή* του, ο κλέφτης *συνελήφθη* στο αεροδρόμιο.", "A su regreso, el ladrón fue detenido en el aeropuerto."],
                 ],
-                "warn": "En un accidente o una guerra no se dice *πέθανε*, que es morir de viejo o enfermo. Es ***σκοτώθηκε***.",
+                "warn": ("Para quien muere en un accidente o una guerra, lo más común es ***σκοτώθηκε***. "
+    "*Πέθανε* es «murió», y se usa sobre todo para quien muere de viejo o enfermo."),
                 "q": [
                     q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα από την αστυνομία", "σύμφωνα της αστυνομίας"],
                       why="*Σύμφωνα* pide *με* y acusativo: «de acuerdo con». No es *από*."),
@@ -459,9 +469,9 @@ WEEK = {
             ],
             "vf": [
                 ["Ο κλέφτης συνελήφθη στο λιμάνι.", "σωστό"],
-                ["Στην πυρκαγιά σκοτώθηκαν δύο άνθρωποι.", "λάθος", "Δύο άνθρωποι τραυματίστηκαν ελαφρά"],
+                ["Στην πυρκαγιά σκοτώθηκαν δύο άνθρωποι.", "λάθος", "Ευτυχώς δεν σκοτώθηκε κανείς"],
                 ["Οι αρχαιολόγοι βρήκαν και αρχαία νομίσματα.", "δεν αναφέρεται"],
-                ["Τα δύο μικρά αγάλματα βρέθηκαν στην Κρήτη.", "λάθος", "Τα αγάλματα βρέθηκαν στην τσάντα του"],
+                ["Τα δύο μικρά αγάλματα βρέθηκαν στην Κρήτη.", "λάθος", "Χθες το απόγευμα συνελήφθη από την αστυνομία στο λιμάνι του Πειραιά, την ώρα που ετοιμαζόταν να μπει σε ένα πλοίο για την Κρήτη. Τα αγάλματα βρέθηκαν στην τσάντα του"],
                 ["Στη Ρόδο η φωτιά άρχισε το πρωί.", "λάθος", "Πυρκαγιά ξέσπασε χθες το βράδυ"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo pasivo",

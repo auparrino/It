@@ -173,9 +173,8 @@ var CTX = {};
 (function () {
   var read = function (f) { return fs.readFileSync(path.join(pack.DOCS, "js", f), "utf8"); };
   var app = read("app.js");
-  ok(!/recordError\(\{\s*cat:\s*f\.cat,\s*target:\s*f\.msg/.test(app), "Scrivi y el dictogloss ya no guardan el mensaje donde va la forma correcta");
+  ok(!/recordError\(\{\s*cat:\s*f\.cat,\s*target:\s*f\.msg/.test(app), "Scrivi ya no guarda el mensaje donde va la forma correcta");
   ok(/Errores\.recordFindings\(state, hard, text/.test(app), "Scrivi anota sus hallazgos con bad/good/why");
-  ok(/Errores\.recordFindings\(state, dg\.findings/.test(app), "el dictogloss anota con el objeto común");
   ok(/Errores\.record\(state, Errores\.fromRow\(h\[1\]/.test(app), "la revisión final de Parla anota con el objeto común");
   ok(/recordFindings: function \(findings, text, reg\)/.test(app) && /H\.recordFindings\(r\.check\.findings/.test(read("tramo.js")), "la tarea del tramo anota sus errores");
   ok(/H\.recordRows\(a\.errors/.test(read("tramo.js")), "los errores de la rúbrica de la IA también (fuera del puntaje si no tienen tipo)");

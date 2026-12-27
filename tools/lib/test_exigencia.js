@@ -118,6 +118,6 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
 });
 // app.js mixes them when a round starts (nothing shows them as the course lists them)
 var app = require("fs").readFileSync(require("path").join(pack.DOCS, "js", "app.js"), "utf8");
-ok(/items = items\.map\(Drills\.mixOptions\)/.test(app), "app.js: startRound mezcla las opciones");
+ok(/items = items\.map\(.*\.map\(Drills\.mixOptions\)/.test(app), "app.js: startRound mezcla las opciones");
 console.log("\ncontroles: " + checks + "   errores: " + fails);
 process.exit(fails ? 1 : 0);

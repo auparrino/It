@@ -30,16 +30,16 @@
           fonts: ["fonts/fraunces-normal.woff2", "fonts/fraunces-italic.woff2"] },
     // El alemán: las 52 semanas de A1 a C1, sin todos los módulos todavía.
     // missing: los archivos del paquete que todavía no tiene (el núcleo
-    // anda sin ellos: sin frases, banco, mediación…).
+    // anda sin ellos: sin banco…).
     de: { name: "Deutsch", flag: "🇩🇪", brand: "Weg C1", storage: "wegc1",
           blurb: "Alemán desde cero hasta C1 en un año, con los Alpes y el cielo blanco y azul de Baviera.",
           themeColor: { light: "#bfdcf3", dark: "#13253c" }, bg: "#f7f5f0",
           fonts: ["fonts/grenze-gotisch.woff2"],
-          missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
-                    "idee_data.js", "diagnosi.js",
+          missing: ["conjugator.js", "trabajo_data.js", "formule_data.js",
+                    "diagnosi.js",
                     "freq_data.js", "ascolto_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json", "toque.json"] },
     // El griego moderno: las temporadas que ya están escritas (tools/el/curso.py).
@@ -47,11 +47,11 @@
           blurb: "Griego moderno desde el alfabeto, con el blanco de cal y el azul de las islas del Egeo.",
           themeColor: { light: "#a9d8ee", dark: "#0c2238" }, bg: "#fbfcfd",
           fonts: ["fonts/gfs-didot-greek.woff2", "fonts/gfs-didot-latin.woff2", "fonts/noto-greek-400.woff2", "fonts/noto-greek-700.woff2", "fonts/noto-greek-400-italic.woff2"],
-          missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
-                    "idee_data.js", "diagnosi.js",
+          missing: ["conjugator.js", "trabajo_data.js", "formule_data.js",
+                    "diagnosi.js",
                     "freq_data.js", "ascolto_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json", "toque.json"] }
   };
@@ -70,11 +70,11 @@
     { lang: "diagnosi.js" }, { core: "corrector.js" }, { lang: "scrivi.js" },
     { core: "banca.js" }, { lang: "freq_data.js" }, { core: "frequenza.js" },
     { lang: "ascolto_data.js" }, { lang: "dictogloss_data.js" }, { lang: "esame_data.js" }, { lang: "voci_cv_data.js" }, { lang: "audio_data.js" },
-    { core: "suoni.js" },
+    { core: "suoni.js" }, { lang: "escucha_data.js" }, { core: "escucha.js" },
     { core: "ubicacion.js" },
     { lang: "duelli_data.js" }, { core: "duelli.js" },
     { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { lang: "eligiendo_data.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js" }, { core: "verbos.js" }, { lang: "enredos_data.js" }, { core: "vinetas.js" }, { core: "vinetas_dic.js" }, { lang: "contrastes_data.js" }, { core: "contrastes.js" }, { core: "enredos.js" }, { lang: "claves_data.js" }, { core: "claves.js" },
-    { lang: "oido_data.js" }, { lang: "calcos_data.js", solo: ["it", "pt"] }, { lang: "cadena_data.js", solo: ["de", "el"] }, { core: "finos.js" }, { lang: "taller_data.js" }, { core: "taller.js" },
+    { lang: "oido_data.js" }, { lang: "calcos_data.js" }, { lang: "cadena_data.js", solo: ["de", "el"] }, { core: "finos.js" }, { lang: "taller_data.js" }, { core: "taller.js" },
     { lang: "tropiezos_data.js", solo: ["de", "el"] }, { core: "tropiezos.js" }, { lang: "devolucion_data.js" }, { core: "devolucion.js" }, { core: "orden.js" }, { core: "juez.js" }, { core: "hoja.js" },
     { lang: "apoyo_data.js" }, { core: "apoyo.js" }, { lang: "citas_data.js" },
     { lang: "porque_data.js" }, { core: "porque.js" },

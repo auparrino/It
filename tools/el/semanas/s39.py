@@ -173,7 +173,7 @@ WEEK = {
                 "ex": [
                     ["Ο καπετάνιος ανακοίνωσε *ότι* το πλοίο *θα φύγει* με δύο ώρες καθυστέρηση.", "El capitán anunció que el barco iba a salir con dos horas de demora."],
                     ["Η κυρία στο κατάλυμα ρώτησε *αν* θέλουμε πρωινό.", "La señora del alojamiento preguntó si queríamos desayuno."],
-                    ["Ο οδηγός είπε στους τουρίστες *να μην* αφήσουν τίποτα στο λεωφορείο.", "El guía les dijo a los turistas que no dejaran nada en el micro."],
+                    ["Ο οδηγός είπε στους τουρίστες *να μην* αφήσουν τίποτα στο λεωφορείο.", "El chofer les dijo a los turistas que no dejaran nada en el micro."],
                     ["Ο Κοραής πίστευε *ότι* η παιδεία ήταν πιο σημαντική από τα όπλα.", "Koraís creía que la educación era más importante que las armas."],
                 ],
                 "warn": "Si en castellano cambia el verbo, «que esperáramos», va *να*.",

@@ -255,7 +255,7 @@ def check(cfg, r, rid, week, lex, errs, warns):
         if not isinstance(x, (list, tuple)) or len(x) not in (2, 3):
             err("vf %d: va [afirmación, valor] y, en la falsa, el trozo del texto que la desmiente" % i)
             continue
-        if len(x) == 3 and (x[1] != VF_OPTIONS[1] or not str(x[2]).strip() or x[2] not in " ".join(text.split())):
+        if len(x) == 3 and (x[1] != VF_OPTIONS[1] or not str(x[2]).strip() or not all(" ".join(p.split()) in " ".join(text.split()) for p in str(x[2]).split(" … "))):
             err("vf %d: el trozo «%s» va solo en la falsa, copiado tal cual del texto" % (i, x[2]))
         if len(x) == 2 and x[1] == VF_OPTIONS[1]:
             warns.append("%s (semana %d): vf %d, falsa sin el trozo que la desmiente" % (rid, week, i))

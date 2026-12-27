@@ -52,7 +52,8 @@ WEEK = {
                     ["Ο *εν λόγω* υπάλληλος δεν εργάζεται πια εδώ.", "El empleado en cuestión ya no trabaja acá."],
                     ["*Δεδομένου ότι* το κατάστημα είναι κλειστό, θα έρθουμε αύριο.", "Dado que el local está cerrado, venimos mañana."],
                 ],
-                "warn": "No se corrigen con el griego de hoy. Para hablar está *στο μεταξύ*.",
+                "warn": ("No se arman ni se corrigen con las reglas del griego de hoy: se aprenden enteras. *Εν "
+    "τω μεταξύ* se oye mucho al hablar, y también *στο μεταξύ*."),
                 "tip": "Ya usabas una: *εντάξει* es *εν τάξει*, «en orden».",
                 "q": [
                     q("«En todo caso» es…", "εν πάση περιπτώσει", ["εν πάση περιπτώσει", "εν τω μεταξύ", "εκ των υστέρων"],
@@ -65,7 +66,9 @@ WEEK = {
             },
             {
                 "h": "Της πόλεως: el genitivo culto",
-                "r": "En carteles y papeles vas a leer *της πόλ**εως*** en lugar de *της πόλης*. Es lo mismo, en la forma antigua. Lo hacen las que tienen plural en *-εις*: *της κυβερνήσ**εως***.",
+                "r": ("En carteles y papeles vas a leer *της πόλ**εως*** en lugar de *της πόλης*. Es lo mismo, "
+    "en la forma antigua. Lo hacen las que tienen plural en *-εις*: *της κυβερνήσ**εως***. "
+    "Aparte, *Ελλάδα* tiene su propia forma antigua: *της Ελλάδ**ος***."),
                 "table": {"head": ["Nominativo", "Genitivo de todos los días", "Genitivo culto", "Dónde lo ves"], "rows": [
                     ["η πόλη", "της πόλης", "της πόλεως", "οι κάτοικοι της πόλεως"],
                     ["η κατάσταση", "της κατάστασης", "της καταστάσεως", "λόγω της καταστάσεως"],
@@ -116,7 +119,12 @@ WEEK = {
             },
             {
                 "h": "Λόγω, μέσω, βάσει, προς",
-                "r": "Tres más con la forma de «del»: ***λόγω** της απεργίας*, debido a la huelga; ***μέσω** του υπουργείου*, por medio del ministerio; ***βάσει** του νόμου*, según la ley. *Προς*, hacia, lleva la de *τον*.",
+                "r": ("Tres palabras más llevan detrás la forma de «del», como *υπέρ*. ***Λόγω** της απεργίας* "
+    "es «debido a la huelga». ***Μέσω** του υπουργείου* es «por medio del ministerio». "
+    "***Βάσει** του νόμου* es «según la ley»."),
+  "p": ["*Μέσω* sirve también para un viaje: ***μέσω** Αθήνας* es «vía Atenas».",
+    ("*Προς*, hacia, es distinta. Lleva la forma de *τον* y *την*: *περπατάμε **προς τη** "
+     "θάλασσα*, caminamos hacia el mar.")],
                 "table": {"head": ["Preposición", "Caso", "Castellano", "Ejemplo", "De todos los días"], "rows": [
                     ["λόγω", "genitivo", "debido a", "λόγω της απεργίας", "εξαιτίας, γιατί…"],
                     ["μέσω", "genitivo", "por medio de, vía", "μέσω Αθήνας", "από"],
@@ -130,7 +138,7 @@ WEEK = {
                     ["*Βάσει του* νόμου, το κατάστημα πρέπει να κλείνει στις εννέα.", "Según la ley, el local tiene que cerrar a las nueve."],
                     ["Περπατούσαμε αργά *προς τη* θάλασσα.", "Caminábamos despacio hacia el mar."],
                 ],
-                "warn": "*Λόγω* es «debido a». *Ο λόγος*, con *ο*, es la razón o el discurso.",
+                "warn": "*Λόγω*, con *ω*, es «debido a». *Ο λόγος*, con su artículo, es la razón o el discurso.",
                 "q": [
                     q("«Vía Atenas» es…", "μέσω Αθήνας", ["μέσω Αθήνας", "λόγω Αθήνας", "προς Αθήνας"],
                       why="*μέσω* es «a través de», y pide genitivo: *Αθήνας*."),
@@ -168,7 +176,12 @@ WEEK = {
             },
             {
                 "h": "Ο ισχύων νόμος: el participio activo",
-                "r": "Es nuestro «-nte» de «vigente» o «interesante»: *ο ισχύ**ων** νόμος*, la ley vigente; *μια ενδιαφέρ**ουσα** ιδέα*, una idea interesante; *το παρ**όν** έγγραφο*, el presente documento.",
+                "r": ("«La ley que rige» es «la ley vige**nte**». Ese final nuestro cambia en griego con la "
+    "palabra que acompaña. Con *ο* es *-ων*: *ο ισχύ**ων** νόμος*, la ley vigente. Con *η* "
+    "es *-ουσα*: *μια ενδιαφέρ**ουσα** ιδέα*, una idea interesante."),
+  "p": [("Con *το* es *-ον*, a veces con la fuerza ahí: *ένα ενδιαφέρ**ον** βιβλίο*, un libro "
+     "interesante; *το παρ**όν** έγγραφο*, el presente documento."),
+    "Solos, *το παρόν* es el presente y *το παρελθόν*, el pasado. «Del pasado» es *του παρελθ**όντος***."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Nominativo", "ο υπάρχων", "η υπάρχουσα", "το υπάρχον"],
                     ["Genitivo", "του υπάρχοντος", "της υπάρχουσας", "του υπάρχοντος"],
@@ -183,7 +196,8 @@ WEEK = {
                     ["Διάβασα ένα πολύ *ενδιαφέρον* βιβλίο.", "Leí un libro muy interesante."],
                     ["Οι ιστορικοί γράφουν για τα λάθη του *παρελθόντος*.", "Los historiadores escriben sobre los errores del pasado."],
                 ],
-                "warn": "No los armes con cualquier verbo. Aprendé los que veas, y al hablar decí *ο νόμος **που ισχύει***.",
+                "warn": ("No los armes vos con cualquier verbo. Aprendé los que veas escritos. Al hablar se dice "
+    "con *που*: *ο νόμος **που ισχύει***, la ley que rige."),
                 "q": [
                     q("«Una idea interesante» es…", "μια ενδιαφέρουσα ιδέα", ["μια ενδιαφέρουσα ιδέα", "μια ενδιαφέρον ιδέα", "μια ενδιαφέρων ιδέα"],
                       why="*Ιδέα* es femenina: *ενδιαφέρουσα*. *Ενδιαφέρων* es de un hombre, y *ενδιαφέρον*, neutro."),
@@ -193,7 +207,9 @@ WEEK = {
             },
             {
                 "h": "Ο εργαζόμενος, ο ενδιαφερόμενος: el participio en -όμενος / -ούμενος",
-                "r": "*-μένος* dice cómo quedó algo. *-όμενος* dice quién lo está haciendo: *ο εργαζ**όμενος***, el que trabaja; *ο ενδιαφερ**όμενος***, el interesado. Salen de verbos en *-ομαι*.",
+                "r": ("*-μένος* dice cómo quedó algo. *-όμενος* y *-ούμενος* dicen quién está en eso, "
+    "haciéndolo o recibiéndolo: *ο εργαζ**όμενος***, el que trabaja; *ο κατηγορ**ούμενος***, "
+    "el acusado. Salen de verbos en *-μαι*."),
                 "table": {"head": ["Verbo", "Participio", "Castellano", "Ejemplo"], "rows": [
                     ["εργάζομαι", "ο εργαζόμενος", "el trabajador", "Οι εργαζόμενοι ζητούν αυξήσεις."],
                     ["ενδιαφέρομαι", "ο ενδιαφερόμενος", "el interesado", "Οι ενδιαφερόμενοι να τηλεφωνήσουν."],
@@ -208,7 +224,7 @@ WEEK = {
                     ["Η *λεγόμενη* καθαρεύουσα ήταν η γλώσσα του κράτους.", "La llamada katharévousa era la lengua del Estado."],
                     ["Θα τα πούμε την *ερχόμενη* εβδομάδα.", "Nos vemos la semana que viene."],
                 ],
-                "warn": "La fuerza no se mueve de la *ό*: *οι εργαζ**ό**μενοι*.",
+                "warn": "En *οι εργαζ**ό**μενοι* la fuerza se queda en la *ό*. Solo se corre en «de los»: *των εργαζομ**έ**νων*.",
                 "q": [
                     q("«Los trabajadores» es…", "οι εργαζόμενοι", ["οι εργαζόμενοι", "οι εργαζομένων", "οι εργασίες"],
                       why="El acento no se mueve en *οι εργαζόμενοι*; baja recién en el genitivo, *των εργαζομένων*."),

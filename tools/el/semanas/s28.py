@@ -201,7 +201,14 @@ WEEK = {
             },
             {
                 "h": "Φαίνεται, πρόκειται, αξίζει: los impersonales",
-                "r": "Algunos verbos no cambian nunca, hables de quien hables: *φαίνεται ότι*, parece que; *αξίζει να*, vale la pena; *πρόκειται να*, va a. Quién lo hace se ve en el verbo que sigue: *πρόκειται να **φύγουμε***, vamos a irnos.",
+                "r": ("En «parece que», «vale la pena» o «está previsto que», el verbo queda siempre igual, "
+    "hables de quien hables. Quién lo hace se ve en el verbo que sigue: *πρόκειται να "
+    "**φύγω***, me voy a ir; *πρόκειται να **φύγουμε***, nos vamos a ir."),
+  "p": [("*Φαίνεται ότι* es «parece que». *Αξίζει να* es «vale la pena»: *αξίζει να το δεις*, "
+     "vale la pena verlo. *Χρειάζεται να* es «hace falta que» y *αρκεί να*, «alcanza con que»."),
+    ("*Πρόκειται* tiene dos sentidos, y te avisa la palabra de atrás. Con *να* es algo que "
+     "está previsto. Con *για* es «se trata de»: *πρόκειται **για** λάθος*, se trata de un "
+     "error.")],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["φαίνεται ότι…", "parece que…", "Φαίνεται ότι θα βρέξει."],
                     ["πρόκειται να…", "va a… (está previsto)", "Το μουσείο πρόκειται να κλείσει."],
@@ -219,7 +226,8 @@ WEEK = {
                     ["*Αξίζει να* πας στο μουσείο.", "Vale la pena que vayas al museo."],
                     ["*Μπορεί να* βρέξει αύριο.", "Puede que llueva mañana."],
                 ],
-                "warn": "***Μπορεί** να έρθω* es «puede que vaya». ***Μπορώ** να έρθω*, «puedo ir».",
+                "warn": ("*Μπορεί* y *μπορώ* se parecen y no son lo mismo. ***Μπορεί** να έρθω* es «puede que "
+    "vaya», y no cambia nunca. ***Μπορώ** να έρθω* es «puedo ir», y cambia con la persona."),
                 "more": ["En pasado: *φαινόταν, χρειαζόταν, απαγορευόταν, επιτρεπόταν, άξιζε, αρκούσε* y, con aumento adelante, *επρόκειτο*."],
                 "q": [
                     q("«Puede que llegue tarde» es…", "Μπορεί να αργήσω.", ["Μπορεί να αργήσω.", "Μπορώ να αργήσω.", "Πρέπει να αργήσω."],

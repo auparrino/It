@@ -360,7 +360,7 @@
       A("Aqui ___ mel é excelente.", "o", "a", "mel", "«La miel» cambia de género: *o mel*."),
       A("O Martín tem ___ nariz grande.", "o", "a", "nariz", "«La nariz» cambia de género: *o nariz*."),
       A("Aqui ___ costume é diferente.", "o", "a", "costume", "«La costumbre» cambia: las que terminan en *-ume* son masculinas, *o costume*."),
-      A("___ legume é bom com arroz.", "O", "A", "legume", "«La legumbre» cambia: *o legume*, como *o costume*.", ["bom"]),
+      A("___ legume é bom com arroz.", "O", "A", "legume", "«La verdura» (zanahoria, zapallo) es *o legume*, masculino como *o costume*.", ["bom"]),
       A("Não é a casa: ___ problema é o rato.", "o", "a", "problema", "Termina en *-a*, pero es masculino, igual que en castellano: *o problema*."),
       A("Hoje tem sol: ___ dia está excelente.", "o", "a", "dia", "Este coincide con el castellano: *o dia*, masculino."),
       A("___ mapa é grande, e o hotel está aqui.", "O", "A", "mapa", "Termina en *-a*, pero es masculino, igual que en castellano: *o mapa*."),
@@ -479,7 +479,7 @@
     // Semana 7: el dos tiene femenino, y manda el género del portugués (duas
     // pontes, dois legumes), también en 22, en 2.000 y en la hora.
     { id: "doisduas", week: 7, title: "dois o duas", sub: "el dos concuerda con lo que se cuenta", items: [
-      A("Compro ___ legumes na feira.", "dois", "duas", "legumes", "*o legume* es masculino, al revés que en castellano: *dois legumes*."),
+      A("Compro ___ legumes na feira.", "dois", "duas", "legumes", "*o legume* (la verdura) es masculino, al revés que en castellano: *dois legumes*."),
       A("O João tem ___ mapas do Rio.", "dois", "duas", "mapas", "*o mapa* termina en *-a*, pero es masculino: *dois mapas*."),
       A("Temos ___ problemas com o hotel.", "dois", "duas", "problemas", "*o problema* termina en *-a*, pero es masculino: *dois problemas*."),
       A("Faltam ___ dias para o carnaval.", "dois", "duas", "dias", "*o dia* es masculino: *dois dias*."),
@@ -548,7 +548,7 @@
       B("Ela estuda ___ Salvador.", "em", "no", "Salvador", "Casi todas las ciudades van sin artículo: *em Salvador*."),
       B("O festival de cinema é ___ Buenos Aires.", "em", "no", "Buenos Aires", "*Buenos Aires* va sin artículo: *em Buenos Aires*."),
       B("Vocês moram ___ Niterói?", "em", "no", "Niterói", "*Niterói* va sin artículo: *em Niterói*."),
-      B("O museu fica ___ Laranjeiras.", "em", "na", "Laranjeiras", "*Laranjeiras* va sin artículo, como Copacabana: *em Laranjeiras*.")
+      B("O museu fica ___ Laranjeiras.", "em", "na", "Laranjeiras", "Lo común es *em Laranjeiras* (también se oye *nas Laranjeiras*). *Na* no puede ir, porque el nombre está en plural.")
     ] },
 
     // Semana 11: fui (eu) o foi (ele, ela, você, a gente; también de ser).
@@ -643,7 +643,7 @@
       B("O senhor? Eu ___ telefono amanhã.", "lhe", "o", "telefono", "*telefonar a alguém*: indirecto → *lhe telefono*."),
       B("Os alunos? A professora ___ explicou a regra.", "lhes", "os", "explicou", "*explicar algo a alguém*: indirecto, plural → *lhes*."),
       B("A sua mãe? Nós ___ escrevemos um cartão.", "lhe", "a", "escrevemos", "*escrever algo a alguém*: indirecto → *lhe escrevemos*."),
-      B("Esse assunto ___ interessa, senhor?", "lhe", "o", "interessa", "*interessar a alguém*: indirecto → *lhe interessa*."),
+      B("Essa mala ___ pertence, senhor?", "lhe", "o", "pertence", "*pertencer a alguém*: indirecto → *lhe pertence*."),
       B("O Pedro? Eu ___ pedi ajuda.", "lhe", "o", "pedi", "*pedir algo a alguém*: indirecto → *lhe pedi*."),
       B("A Ana? Eu ___ perguntei o nome do restaurante.", "lhe", "a", "perguntei", "*perguntar algo a alguém*: indirecto → *lhe perguntei*."),
       B("Os turistas? O guia ___ mostrou o Pão de Açúcar.", "lhes", "os", "mostrou", "*mostrar algo a alguém*: indirecto, plural → *lhes*.")
@@ -768,7 +768,7 @@
       A("Desculpa, hoje eu ___ sem tempo.", "estou", "fico", "hoje", "Cómo estás hoy: *estou sem tempo*."),
       B("Depois da trilha, eu ___ muito cansado.", "fiquei", "estive", "Depois da trilha", "Un cambio después de algo (*depois da trilha*): *ficar* → *fiquei cansado*."),
       B("Quando viu a conta, ele ___ vermelho.", "ficou", "esteve", "Quando viu a conta", "Se puso colorado al ver algo: cambio → *ficou vermelho*."),
-      B("Ela ___ nervosa com a notícia.", "ficou", "esteve", "com a notícia", "Se puso nerviosa por algo: *ficou nervosa*. «Se pôs nervosa» es calco: en Brasil no se usa."),
+      B("Ela ___ nervosa com a notícia.", "ficou", "esteve", "com a notícia", "Se puso nerviosa por algo: *ficou nervosa*. *Se pôs nervosa* existe, pero suena a libro."),
       B("Com a chuva, a rua ___ alagada.", "ficou", "esteve", "Com a chuva", "Un cambio causado por algo (*com a chuva*): *ficou alagada*."),
       B("Depois da festa, a sala ___ uma bagunça.", "ficou", "esteve", "Depois da festa", "Cómo quedó después: *ficou uma bagunça*."),
       B("Quando o professor chegou, todos ___ quietos.", "ficaram", "estiveram", "Quando o professor chegou", "Se quedaron callados al llegar el profesor: *ficaram*."),
@@ -891,7 +891,7 @@
       A("O autor reconheceu o erro que ___ na primeira edição.", "cometera", "cometesse", "reconheceu", "Un hecho anterior: *cometera* (= tinha cometido)."),
       A("Quando acordei, a chuva forte já ___.", "passara", "passasse", "Quando acordei", "Ya había pasado al despertarme: *passara*."),
       A("Ela contou que ___ o Pelé quando criança.", "conhecera", "conhecesse", "contou que", "*contou que* + un hecho anterior: *conhecera* (= tinha conhecido)."),
-      B("Se eu ___ tempo, viajaria mais.", "tivesse", "tivera", "Se", "Después de *se* hipotético: *tivesse*. El «si tuviera» del castellano no pasa: *tivera* es pluscuamperfecto."),
+      B("Se eu ___ tempo, viajaria mais.", "tivesse", "tivera", "Se", "Después de *se* hipotético: *tivesse*. El «si tuviera» del castellano no pasa: *tivera* quiere decir «había tenido»."),
       B("Embora ___ cansada, ela foi à reunião.", "estivesse", "estivera", "Embora", "*embora* pide subjuntivo: *estivesse*, no *estivera*."),
       B("Se ela ___ a verdade, não teria ido.", "soubesse", "soubera", "Se ela", "Después de *se*: *soubesse*. *Soubera* = había sabido."),
       B("Mesmo que ___ dinheiro, ele não compraria.", "tivesse", "tivera", "Mesmo que", "*mesmo que* + subjuntivo: *tivesse*."),
@@ -1011,7 +1011,7 @@
     { id: "proclise", week: 49, title: "me disseram o disseram-me", sub: "con un atractor o al principio", items: [
       A("Não ___ nada sobre a reunião.", "me disseram", "disseram-me", "Não", "*não* atrae al pronombre: *não me disseram*."),
       A("Ninguém ___ o resultado da prova.", "me avisou", "avisou-me", "Ninguém", "*ninguém* atrae al pronombre: *ninguém me avisou*."),
-      A("O relatório que ___ ontem está incompleto.", "nos enviaram", "enviaram-nos", "que", "*que* (relativo) atrae: *que nos enviaram*."),
+      A("O relatório que ___ ontem está incompleto.", "nos enviaram", "enviaram-nos", "que", "*que* atrae: *que nos enviaram*."),
       A("Sempre ___ com respeito.", "o trataram", "trataram-no", "Sempre", "*sempre* atrae: *sempre o trataram*."),
       A("Já ___ a resposta oficial do ministério.", "lhe deram", "deram-lhe", "Já", "*já* atrae: *já lhe deram*."),
       A("Quem ___ essa informação?", "lhe passou", "passou-lhe", "Quem", "*quem* atrae: *quem lhe passou*."),
@@ -1191,7 +1191,7 @@
       A("Esperei ___ Pedro uma hora no metrô.", "o", "ao", "Esperei", "*Esperar alguém* va directo: *esperei o Pedro*."),
       A("Você conhece ___ irmão da Bia?", "o", "ao", "conhece", "*Conhecer alguém* va directo: *conhece o irmão*."),
       A("Convidei ___ vizinhos do terceiro andar.", "os", "aos", "Convidei", "*Convidar alguém* va directo: *convidei os vizinhos*."),
-      A("A Ana namora ___ filho do seu Manuel.", "o", "ao", "namora", "*Namorar alguém* va directo, sin *a* ni *com*."),
+      A("A Ana namora ___ filho do seu Manuel.", "o", "ao", "namora", "*Namorar alguém* va directo, sin *a*. Al hablar también se oye mucho *namorar com*."),
       A("No centro, vi ___ prefeito numa padaria.", "o", "ao", "vi", "*Ver alguém* va directo: *vi o prefeito*."),
       A("A professora ouviu ___ alunos com paciência.", "os", "aos", "ouviu", "*Ouvir alguém* va directo: *ouviu os alunos*."),
       A("Os alunos ajudaram ___ professor a carregar as cadeiras.", "o", "ao", "ajudaram", "*Ajudar alguém a fazer algo*: la persona va directa; la *a*, delante del verbo."),
@@ -1331,7 +1331,7 @@
       B("___ pagamento chegou tarde demais.", "O", "A", "pagamento", "**-mento** es masculino → *o*."),
       A("Todos criticaram ___ decisão do juiz.", "a", "o", "decisão", "**-são**, «-sión»: *a decisão*."),
       B("Todos criticaram ___ comportamento do juiz.", "o", "a", "comportamento", "**-mento** → *o comportamento*."),
-      A("___ viagem durou dois dias.", "A", "O", "viagem", "«**El** viaje» es *a viagem*: las en **-agem** son femeninas."),
+      A("___ viagem durou dois dias.", "A", "O", "viagem", "«**El** viaje» es *a viagem*: las palabras en **-agem** son casi siempre femeninas."),
       B("___ casamento durou dois dias.", "O", "A", "casamento", "**-mento** → *o casamento*."),
       A("O relatório explica ___ redução dos gastos.", "a", "o", "redução", "**-ção** → *a redução*."),
       B("O relatório explica ___ aumento dos gastos.", "o", "a", "aumento", "**-mento** → *o aumento*."),
@@ -1352,7 +1352,7 @@
     { id: "chegandoterminada", week: 42, title: "chegando o terminada", sub: "al principio de la frase: ¿lo hace el de la frase (chegando) o ya quedó hecho (terminada)?", items: [
       A("___ em casa, ele ligou para a mãe.", "Chegando", "Chegada", "ele ligou", "Él llega y él llama: «**al llegar**» → *Chegando*."),
       B("___ a reunião, a sala ficou vazia.", "Terminada", "Terminando", "a reunião", "La reunión ya **está terminada**, y la copia: *a reunião*, *terminad**a***."),
-      A("___ a carta, ela começou a chorar.", "Lendo", "Lida", "ela começou", "Ella leía **mientras** empezó a llorar → *Lendo*."),
+      A("___ a carta, ela chorava a cada frase.", "Lendo", "Lida", "a cada frase", "Lloraba **mientras** leía → *Lendo*."),
       B("___ o contrato, a obra começou.", "Assinado", "Assinando", "o contrato", "El contrato ya **está firmado**, y lo copia: *o contrato*, *assinad**o***. La obra no firma nada."),
       A("___ mais cedo, você pega menos trânsito.", "Saindo", "Saída", "você pega", "«**Si salís** antes»: lo hacés vos → *Saindo*."),
       B("___ a porta, o frio parou de entrar.", "Fechada", "Fechando", "a porta", "La puerta ya **está cerrada**: *a porta*, *fechad**a***. El frío no la cierra."),
@@ -1368,7 +1368,7 @@
       B("___ a lei, os protestos começaram.", "Aprovada", "Aprovando", "a lei", "La ley ya **estaba aprobada** → *Aprovada*."),
       A("___ devagar, ele evitou o acidente.", "Dirigindo", "Dirigido", "ele evitou", "Él manejaba: «**manejando** despacio» → *Dirigindo*."),
       B("___ os votos, o resultado saiu à noite.", "Contados", "Contando", "os votos", "Los votos ya **están contados**: *os votos*, *contad**os***."),
-      A("___ a verdade, ela ficou mais tranquila.", "Dizendo", "Dita", "ela ficou", "Ella la dijo: «**diciendo** la verdad» → *Dizendo*."),
+      A("___ sempre a verdade, ela dorme tranquila.", "Dizendo", "Dita", "sempre", "La que la dice es ella: «**diciendo** siempre la verdad» → *Dizendo*."),
       B("___ a verdade, o silêncio tomou conta da sala.", "Dita", "Dizendo", "a verdade", "La verdad ya **está dicha**: *a verdade*, *dit**a***. El silencio no la dice.")
     ] },
 
@@ -1398,11 +1398,11 @@
     { id: "amanhadiaseguinte", week: 33, title: "amanhã o no dia seguinte", sub: "¿lo dice él mismo ahí (amanhã, aqui) o lo contás vos después (no dia seguinte, lá)?", items: [
       A("O João me disse: «Viajo ___ cedo».", "amanhã", "no dia seguinte", "Viajo", "Son sus palabras, entre comillas → *amanhã*."),
       B("No ano passado o João disse que viajava ___.", "no dia seguinte", "amanhã", "No ano passado", "Lo contás un año más tarde: ese «mañana» ya pasó → *no dia seguinte*."),
-      A("A Ana escreveu: «Fico ___ até domingo».", "aqui", "lá", "Fico", "Habla Ana, desde donde está → *aqui*."),
+      A("A Ana escreveu do Recife: «Estou adorando o Recife e fico ___ até domingo».", "aqui", "lá", "fico", "Habla Ana, desde donde está → *aqui*."),
       B("A Ana escreveu do Recife que ficava ___ até domingo.", "lá", "aqui", "do Recife", "Vos no estás en Recife: para vos es «allá» → *lá*."),
       A("O ministro declarou: «___ eu assino a lei».", "Hoje", "Naquele dia", "eu assino", "Cita textual: *eu assino* → *hoje*."),
       B("O livro conta que ___ o ministro assinou a lei.", "naquele dia", "hoje", "O livro conta", "Contado mucho después: «**aquel día**» → *naquele dia*."),
-      A("Minha avó dizia: «___ casa é cheia de lembranças».", "Esta", "Aquela", "é cheia", "Habla ella, adentro de su casa → *esta*."),
+      A("Sentada na sala, minha avó dizia: «___ casa é cheia de lembranças».", "Esta", "Aquela", "é cheia", "Habla ella, adentro de su casa → *esta*."),
       B("Minha avó dizia que ___ casa era cheia de lembranças.", "aquela", "esta", "era cheia", "Lo contás vos, desde lejos → *aquela*."),
       A("O Pedro gritou: «Cheguei ___ à noite!»", "ontem", "na véspera", "Cheguei", "El que habla es Pedro → *ontem*."),
       B("O Pedro contou que tinha chegado ___.", "na véspera", "ontem", "tinha chegado", "Su «ayer» visto por vos: «el día **antes**» → *na véspera*."),
@@ -1414,8 +1414,8 @@
       B("O vizinho tinha avisado que a festa seria ___.", "no dia seguinte", "amanhã", "tinha avisado", "El aviso ya es viejo → *no dia seguinte*."),
       A("Meu tio gritava: «Venham ___!»", "cá", "lá", "Venham", "El tío llama hacia él → *cá*."),
       B("Meu tio mandava as crianças irem para ___, longe da rua.", "lá", "cá", "longe da rua", "Contado desde afuera, y lejos → *lá*."),
-      A("A professora disse: «Leiam ___ texto em casa».", "este", "aquele", "Leiam", "La profesora tiene el texto en la mano → *este*."),
-      B("A professora pediu que lêssemos ___ texto em casa.", "aquele", "este", "pediu que lêssemos", "Lo contás vos, después → *aquele*.")
+      A("Com a folha na mão, a professora disse: «Leiam ___ texto em casa».", "este", "aquele", "Leiam", "La profesora tiene el texto en la mano → *este*."),
+      B("Anos atrás, a professora pediu que lêssemos ___ texto em casa.", "aquele", "este", "pediu que lêssemos", "Lo contás vos, después → *aquele*.")
     ] },
 
     { id: "maumal", week: 46, title: "mau o mal", sub: "suenan igual: ¿lo contrario sería bom (mau) o bem (mal)?", items: [

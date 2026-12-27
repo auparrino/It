@@ -2,6 +2,200 @@
  "week": 34,
  "level": "B2",
  "fuente": "w-34",
+ "ascolto": {
+  "title": "Der Koffer auf dem Schrank",
+  "genre": "Podcast über Familiengeschichten",
+  "es": "En un podcast sobre objetos que nadie se anima a tirar, Cem lleva la valija de su abuelo Hasan, que llegó de Turquía a Colonia en 1965 «por dos años».",
+  "speakers": [
+   "Jana, Moderatorin",
+   "Cem"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Willkommen bei «Familienstücke», dem Podcast über Dinge, die keiner wegwerfen kann. Heute ist Cem hier, und er hat einen Koffer mitgebracht. Cem, was ist da drin?"
+   ],
+   [
+    "B",
+    "Nichts! Also, heute ist nichts mehr drin. Das ist der Koffer von meinem Opa Hasan."
+   ],
+   [
+    "A",
+    "Erzähl mal."
+   ],
+   [
+    "B",
+    "Mein Opa ist 1965 aus der Türkei nach Köln gekommen, zu Ford, ans Band. Er wollte nur zwei Jahre bleiben, Geld verdienen, zurückgehen und ein Haus bauen. Deshalb hat er den Koffer nie richtig ausgepackt. Der lag immer oben auf dem Schrank."
+   ],
+   [
+    "A",
+    "Zwei Jahre lang?"
+   ],
+   [
+    "B",
+    "Zweiundvierzig!"
+   ],
+   [
+    "A",
+    "Nein!"
+   ],
+   [
+    "B",
+    "Doch. Obwohl er längst eine Wohnung hatte, obwohl meine Mutter hier zur Schule ging. Jedes Jahr hat er gesagt: «Nächsten Sommer gehen wir zurück.» Und meine Oma hat jedes Jahr gesagt: «Ja, ja, Hasan», und neue Gardinen gekauft."
+   ],
+   [
+    "A",
+    "Deine Oma wusste also Bescheid."
+   ],
+   [
+    "B",
+    "Klar. Die hat viel früher verstanden, dass sie bleiben. Sie hat auch Deutsch gelernt, auf dem Markt, beim Streiten über Tomatenpreise. Mein Opa stand am Band, und da war es so laut, dass sowieso niemand geredet hat."
+   ],
+   [
+    "A",
+    "Und hat ihm denn keiner einen Kurs angeboten?"
+   ],
+   [
+    "B",
+    "Nö. Das hat damals kaum jemanden interessiert. Man dachte halt: Die gehen ja wieder. Und er selbst dachte das ja auch!"
+   ],
+   [
+    "A",
+    "Und was war nun in dem Koffer?"
+   ],
+   [
+    "B",
+    "Den haben wir erst nach seinem Tod aufgemacht. Ein weißes Hemd, ein Paar Schuhe, ein Schlüssel für ein Haus, das es gar nicht gab, und ein Zettel mit deutschen Wörtern. «Morgen» stand da, «Feierabend», «bitte langsam»."
+   ],
+   [
+    "A",
+    "Puh. Das berührt mich jetzt."
+   ],
+   [
+    "B",
+    "Mich auch, jedes Mal. Weißt du, er hat sich immer ein bisschen geschämt, weil er nicht so gut Deutsch sprach. Trotzdem hat er vierzig Jahre lang allen Nachbarn die Fahrräder repariert. Ganz ohne Grammatik."
+   ],
+   [
+    "A",
+    "Und wo liegt der Koffer jetzt?"
+   ],
+   [
+    "B",
+    "Na, auf meinem Schrank natürlich! Aber ich benutze ihn. Nächste Woche fahre ich in die Türkei und sehe mir den Ort an, wo das Haus stehen sollte."
+   ],
+   [
+    "A",
+    "Und danach?"
+   ],
+   [
+    "B",
+    "Danach komme ich zurück und packe aus. Sofort! Das habe ich meiner Oma versprochen."
+   ]
+  ],
+  "gloss": {
+   "band": "(ans Band) a la línea de montaje",
+   "längst": "desde hacía rato",
+   "doch": "¡sí!: contradice el «no» del otro",
+   "Gardinen": "(die Gardine) cortinas",
+   "sowieso": "igual, de todos modos",
+   "nö": "no, forma hablada",
+   "halt": "(man dachte halt) y, se pensaba nomás que…",
+   "nun": "(was war nun in dem Koffer?) entonces, ¿qué había?",
+   "Zettel": "(der Zettel) papelito",
+   "berührt": "(berühren) me toca, me conmueve",
+   "geschämt": "(sich schämen) tenido vergüenza",
+   "puh": "uf"
+  },
+  "questions": [
+   [
+    "Warum packte der Großvater seinen Koffer nie aus?",
+    [
+     "Er hatte im Schrank keinen Platz mehr",
+     "Er wollte vor der Familie etwas verstecken",
+     "Er dachte, dass er bald zurückgeht",
+     "Er musste oft die Wohnung wechseln"
+    ],
+    "Er dachte, dass er bald zurückgeht"
+   ],
+   [
+    "Was zeigt sich daran, dass die Großmutter Gardinen kaufte?",
+    [
+     "Für sie war klar, dass sie bleiben",
+     "Sie gab das Geld für das Haus aus",
+     "Sie wollte ihren Mann ärgern",
+     "Sie zog jedes Jahr mit der Familie um"
+    ],
+    "Für sie war klar, dass sie bleiben"
+   ],
+   [
+    "Warum lernte der Großvater bei der Arbeit kein Deutsch?",
+    [
+     "Die Kollegen am Band sprachen alle nur Türkisch",
+     "Der Chef hatte das Reden verboten",
+     "Er arbeitete immer ganz allein",
+     "Der Lärm war so groß, dass alle schwiegen"
+    ],
+    "Der Lärm war so groß, dass alle schwiegen"
+   ],
+   [
+    "Zu welchem Haus gehört der Schlüssel im Koffer?",
+    [
+     "Zu dem Haus, in dem die Oma heute wohnt",
+     "Zu einem Haus, das nie gebaut wurde",
+     "Zu dem Haus eines Nachbarn in Köln",
+     "Zu dem Haus, in dem Hasan geboren wurde"
+    ],
+    "Zu einem Haus, das nie gebaut wurde"
+   ],
+   [
+    "Was will Cem anders machen als sein Großvater?",
+    [
+     "Den Koffer nach der Reise gleich auspacken",
+     "Für immer in die Türkei ziehen",
+     "Den Koffer endlich wegwerfen",
+     "Das Haus dort zu Ende bauen"
+    ],
+    "Den Koffer nach der Reise gleich auspacken"
+   ]
+  ],
+  "vf": [
+   [
+    "Cems Mutter ging in Deutschland zur Schule.",
+    "richtig"
+   ],
+   [
+    "Die Familie wusste schon früh, was in dem Koffer war.",
+    "falsch"
+   ],
+   [
+    "Cem arbeitet heute auch in der Autofabrik.",
+    "steht nicht im Text"
+   ],
+   [
+    "Der Großvater half den Nachbarn mit ihren Fahrrädern.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Er wollte nur zwei Jahre bleiben, Geld verdienen, zurückgehen und ein Haus bauen. Deshalb hat er den Koffer nie richtig ausgepackt.",
+    "Die hat viel früher verstanden, dass sie bleiben.",
+    "Mein Opa stand am Band, und da war es so laut, dass sowieso niemand geredet hat.",
+    "ein Schlüssel für ein Haus, das es gar nicht gab",
+    "Danach komme ich zurück und packe aus. Sofort!"
+   ],
+   "vf": [
+    "obwohl meine Mutter hier zur Schule ging",
+    "Den haben wir erst nach seinem Tod aufgemacht.",
+    "",
+    "Trotzdem hat er vierzig Jahre lang allen Nachbarn die Fahrräder repariert."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -41,5 +235,113 @@
   "t": "Schreib für die Webseite deiner Sprachschule einen kurzen Artikel über Armando Rodrigues de Sá: Wer war er, warum wurde er berühmt, was sieht man auf dem Foto nicht, und warum ist seine Geschichte heute noch wichtig? Erste Zeile: ein Titel.",
   "es": "Nota para la web de la escuela: quién fue, por qué se hizo famoso, qué no muestra la foto y por qué importa hoy. En la primera línea, un título. Usá *obwohl, trotzdem, deshalb, so … dass*.",
   "model": "Ein Moped und eine vergessene Geschichte\n\nIm September 1964 stieg der Zimmermann Armando Rodrigues de Sá in Köln aus dem Zug. Er kam aus Portugal, sprach kaum Deutsch und wollte nur arbeiten. Plötzlich rief man seinen Namen: Er war der millionste Gastarbeiter. Obwohl er keinen Führerschein hatte, schenkte man ihm ein Moped. Das Foto ging durch alle Zeitungen, deshalb kennen es viele Deutsche bis heute.\n\nWas das Bild nicht zeigt, ist der Rest des Lebens. Rodrigues arbeitete jahrelang und schickte sein Geld nach Hause. Dann wurde er schwer krank und kehrte in sein Dorf zurück. Die Behandlung war so teuer, dass seine Familie alles Ersparte verlor. Dabei war er in Deutschland versichert. Offenbar hatte ihm das niemand erklärt. Er starb mit nur 53 Jahren.\n\nSeine Geschichte ist noch immer aktuell. Damals sprach man von «Gästen» und dachte weder an Sprachkurse noch an Wohnungen. Trotzdem blieben etwa drei Millionen Menschen. Wer heute neue Arbeitskräfte sucht, sollte deshalb nicht nur Blumen mitbringen, sondern auch Informationen."
+ },
+ "breve": {
+  "title": "Heute ohne Kaffee",
+  "genre": "Durchsage im Zug",
+  "es": "El jefe del tren habla por los parlantes: hay demora, cambia el recorrido y pasó algo en el coche comedor.",
+  "speaker": "Zugchef",
+  "voice": 0,
+  "text": [
+   "Meine Damen und Herren, hier spricht Ihr Zugchef. Obwohl wir in Köln pünktlich abgefahren sind, kommen wir in Frankfurt heute mit einer Verspätung von rund 40 Minuten an. Der Grund ist ein technisches Problem auf der Strecke. Unser Zug fährt deshalb nicht über Montabaur, sondern am Rhein entlang.",
+   "Fahrgäste nach Montabaur steigen bitte in Koblenz aus. Dort wartet vor dem Bahnhof ein Bus auf Sie.",
+   "Und nun zu Ihren Anschlüssen in Frankfurt: Der Zug nach München um 17 Uhr 50 kann leider nicht warten. Sie kommen heute trotzdem noch an: Der nächste fährt um 18 Uhr 54 von Gleis 8. Ihre Fahrkarte gilt auch dort, Sie müssen also nichts ändern.",
+   "Unser Restaurant in Wagen 6 ist geöffnet. Die Kaffeemaschine ist aber so heiß geworden, dass wir sie ausschalten mussten. Deshalb bekommen Sie dort heute kaltes Wasser, und zwar kostenlos. Ich weiß, das ist nicht dasselbe. Ich hätte jetzt auch gern einen Kaffee."
+  ],
+  "tabella": [
+   [
+    "Verspätung in Frankfurt (Minuten)",
+    "40",
+    [
+     "vierzig",
+     "40 Minuten",
+     "rund 40",
+     "rund 40 Minuten"
+    ]
+   ],
+   [
+    "Stadt, in der der Bus wartet",
+    "Koblenz",
+    [
+     "in Koblenz"
+    ]
+   ],
+   [
+    "Abfahrt des nächsten Zugs nach München",
+    "18.54",
+    [
+     "18:54",
+     "18 Uhr 54",
+     "18.54 Uhr",
+     "um 18.54 Uhr"
+    ]
+   ],
+   [
+    "Gleis des Zugs nach München",
+    "8",
+    [
+     "acht",
+     "Gleis 8"
+    ]
+   ],
+   [
+    "Wagen mit dem Restaurant",
+    "6",
+    [
+     "sechs",
+     "Wagen 6"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Der Zug ist in Köln pünktlich losgefahren.",
+    true
+   ],
+   [
+    "Der Zug fährt heute eine andere Strecke.",
+    true
+   ],
+   [
+    "Der Zug um 17 Uhr 50 wartet auf die Fahrgäste.",
+    false
+   ],
+   [
+    "Man braucht für den nächsten Zug eine neue Fahrkarte.",
+    false
+   ],
+   [
+    "Das Wasser im Restaurant kostet nichts.",
+    true
+   ],
+   [
+    "Das Restaurant ist heute geschlossen.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Strecke": "(die Strecke) tramo, recorrido",
+   "entlang": "(am Rhein entlang) a lo largo del Rin",
+   "Anschlüssen": "(der Anschluss) combinaciones",
+   "gilt": "(gelten) sirve, vale",
+   "und zwar": "y además, más precisamente"
+  },
+  "citas": {
+   "tabella": [
+    "mit einer Verspätung von rund 40 Minuten",
+    "Fahrgäste nach Montabaur steigen bitte in Koblenz aus. Dort wartet vor dem Bahnhof ein Bus auf Sie.",
+    "Der nächste fährt um 18 Uhr 54 von Gleis 8.",
+    "Der nächste fährt um 18 Uhr 54 von Gleis 8.",
+    "Unser Restaurant in Wagen 6 ist geöffnet."
+   ],
+   "info": [
+    "Obwohl wir in Köln pünktlich abgefahren sind",
+    "Unser Zug fährt deshalb nicht über Montabaur, sondern am Rhein entlang.",
+    "Der Zug nach München um 17 Uhr 50 kann leider nicht warten.",
+    "Ihre Fahrkarte gilt auch dort, Sie müssen also nichts ändern.",
+    "Deshalb bekommen Sie dort heute kaltes Wasser, und zwar kostenlos.",
+    "Unser Restaurant in Wagen 6 ist geöffnet."
+   ]
+  }
  }
 }

@@ -38,7 +38,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Dies, damit, dadurch: retomar lo dicho",
-                "r": "Para volver a todo lo que acabás de decir, *dies*: *die Preise steigen. **Dies** zeigt, dass…*, esto muestra que. También *dadurch*, de ese modo, y *daraus*, de ahí.",
+                "r": ("«Esto», cuando es todo lo que acabás de decir, es *dies*: *die Preise steigen. **Dies** "
+    "zeigt, dass…*, los precios suben, y esto muestra que… También podés seguir con "
+    "*dadurch*, «de ese modo», o con *daraus*, «de ahí»."),
                 "ex": [
                     ["Die Zahl der Studierenden hat sich verdoppelt. *Dies* zeigt, wie attraktiv der Standort ist.", "La cantidad de estudiantes se duplicó. Esto muestra lo atractiva que es la sede."],
                     ["Die Regierung hat das Gesetz verabschiedet. *Damit* ist die Debatte vorerst beendet.", "El gobierno aprobó la ley. Con eso, el debate queda cerrado por ahora."],
@@ -46,8 +48,9 @@ WEEK = {
                     ["*Eines* ist klar: So kann es nicht weitergehen.", "Una cosa está clara: así no se puede seguir."],
                     ["Ich möchte *darauf* hinweisen, dass die Frist morgen endet.", "Quiero señalar que el plazo vence mañana."],
                 ],
-                "warn": "*Dieser* buscaría una cosa masculina. Para una idea entera, *dies*.",
-                "tip": "Para anunciar algo: ***eines** ist klar: wir brauchen Zeit*.",
+                "warn": "*Dieser* buscaría una cosa masculina en la frase anterior. Para una idea entera va *dies*.",
+                "tip": ("Para anunciar algo sirve *eines*, «una cosa»: ***eines** ist klar: Wir brauchen Zeit*, "
+    "una cosa está clara: necesitamos tiempo."),
                 "q": [
                     q("Completá: *Die Preise sind gestiegen. ___ zeigt, dass die Nachfrage groß ist.*", "Dies", ["Dies", "Dieser", "Welches"],
                       why="Retoma toda la oración anterior, no un sustantivo: neutro, *dies*. *dieser* buscaría un masculino."),
@@ -102,7 +105,9 @@ WEEK = {
             },
             {
                 "h": "Ordenar, sumar, contrastar, concluir",
-                "r": "Las que ordenan un texto van primero, y enseguida el verbo, sin coma: ***darüber hinaus ist** die Methode billig*, además; ***demnach***, por lo tanto; ***zunächst***, en primer lugar.",
+                "r": ("Las palabras que ordenan un texto suelen ir primero, y entonces el verbo va enseguida, "
+    "sin coma: ***darüber hinaus ist** die Methode billig*, además, el método es barato. "
+    "Igual van ***demnach***, por lo tanto, y ***zunächst***, en primer lugar."),
                 "table": {"head": ["Función", "Conectores"], "rows": [
                     ["ordenar", "zunächst, erstens / zweitens, anschließend, schließlich, zuletzt"],
                     ["sumar", "darüber hinaus, des Weiteren, ferner, außerdem, zudem"],
@@ -115,7 +120,8 @@ WEEK = {
                     ["In Spanien isst man spät. *Im Gegensatz dazu* isst man in Deutschland oft schon um sechs.", "En España se come tarde. En cambio, en Alemania se come muchas veces a las seis."],
                     ["Die Daten sind eindeutig. *Somit* ist die Hypothese bestätigt.", "Los datos son claros. Con lo cual, la hipótesis queda confirmada."],
                 ],
-                "warn": "Nosotros ponemos una coma, «Además, el método es barato». En alemán la coma y ese orden están mal.",
+                "warn": ("Nosotros ponemos una coma, «Además, el método es barato». En alemán no va la coma, y "
+    "detrás de *darüber hinaus* tiene que venir el verbo."),
                 "q": [
                     q("¿Cuál es correcta?", "Darüber hinaus ist die Methode billig.", ["Darüber hinaus ist die Methode billig.", "Darüber hinaus, die Methode ist billig.", "Darüber hinaus die Methode ist billig."],
                       why="*Darüber hinaus* ocupa el primer lugar, sin coma: segundo va el verbo, *ist*."),
@@ -148,14 +154,16 @@ WEEK = {
             },
             {
                 "h": "Cerrar y resumir: kurz gesagt",
-                "r": "Para cerrar, ***kurz gesagt***, en pocas palabras; ***alles in allem***, en definitiva; ***unterm Strich***, en resumidas cuentas.",
+                "r": ("Para cerrar tenés tres fórmulas. ***Kurz gesagt*** es «en pocas palabras», ***alles in "
+    "allem*** es «en definitiva» y ***unterm Strich***, «en resumidas cuentas»."),
                 "ex": [
                     ["*Kurz gesagt*: Das Projekt war zu teuer.", "En pocas palabras: el proyecto era demasiado caro."],
                     ["*Alles in allem* war die Konferenz ein Erfolg.", "En definitiva, el congreso fue un éxito."],
                     ["*Unterm Strich* bleibt wenig übrig.", "En resumidas cuentas, queda poco."],
                     ["*Zusammenfassend lässt sich sagen*, dass die Reform ihr Ziel verfehlt hat.", "En resumen, se puede decir que la reforma no alcanzó su objetivo."],
                 ],
-                "warn": "Con las dos últimas va el verbo enseguida: *alles in allem **war** es gut*. *Kurzum* va con coma y no mueve nada.",
+                "warn": ("Con las dos últimas va el verbo enseguida: *alles in allem **war** es gut*, en "
+    "definitiva estuvo bien. *Kurzum*, «en suma», lleva una coma detrás y no mueve nada."),
                 "q": [
                     q("Completá: *Alles in allem ___.*", "war es ein gutes Jahr", ["war es ein gutes Jahr", "es war ein gutes Jahr", "es ein gutes Jahr war"],
                       why="*Alles in allem* ocupa el primer lugar: sigue *war*, y después *es*."),
@@ -187,7 +195,10 @@ WEEK = {
             },
             {
                 "h": "Referir: qué hace el autor con lo que dice",
-                "r": "Elegí el verbo que cuente cómo lo dijo: *behaupten*, afirmar sin probarlo; *betonen*, subrayar; *einräumen*, admitir. Lo que dice, con la forma de la semana 35: *die Autorin schreibt, die Lage **sei** ernst*.",
+                "r": ("Elegí el verbo que cuente cómo lo dijo el autor. *Behaupten* es afirmar algo sin "
+    "probarlo, *betonen* es subrayar y *einräumen*, admitir. Lo que dijo va en la forma de "
+    "la semana 35: *die Autorin schreibt, die Lage **sei** ernst*, la autora escribe que la "
+    "situación es seria."),
                 "table": {"head": ["Verbo", "Qué hace el autor"], "rows": [
                     ["behaupten", "afirma (sin que esté probado)"],
                     ["betonen, hervorheben", "destaca, subraya"],

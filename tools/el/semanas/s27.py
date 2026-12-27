@@ -33,7 +33,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Έχω γράψει: cómo se arma",
-                "r": "«Ya lo tengo escrito» es ***έχω γράψει***: *έχω* cambia con la persona y lo otro queda igual. *Έχω γράψει*, *έχεις γράψει*, *έχουμε γράψει*.",
+                "r": ("Para decir «escribí» o «he escrito», sin decir qué día fue, hay una forma de dos "
+    "palabras: ***έχω γράψει***. La primera cambia con la persona y la segunda queda igual: "
+    "*έχω γράψει*, *έχεις γράψει*, *έχουμε γράψει*."),
                 "p": ["Lo que queda igual es la forma de *θα* para «él»: *θα **γράψει***, *έχω **γράψει***. Si dudás, decí primero esa frase.",
                  "Este tiempo se llama *perfecto*, y vas a ver el nombre en las consignas."],
                 "table": {"head": ["", "γράφω", "διαβάζω", "μιλάω", "En castellano"], "rows": [
@@ -94,7 +96,13 @@ WEEK = {
             },
             {
                 "h": "Cuándo va el perfecto",
-                "r": "Es para lo que miramos desde hoy: algo que hiciste alguna vez, *έχεις πάει **ποτέ**;*; lo que ya está, *έχω φάει **ήδη***; lo que falta, ***δεν** έχω φάει **ακόμα***.",
+                "r": ("Va cuando mirás lo que pasó desde hoy, sin decir qué día fue. «Alguna vez» es *ποτέ*: "
+    "*έχεις πάει **ποτέ** στην Κρήτη;* «Ya» es *ήδη*: *έχω φάει **ήδη***, ya comí. «Todavía "
+    "no» es *δεν* con *ακόμα*: ***δεν** έχω φάει **ακόμα***."),
+  "p": [("Hay otro «ya», el de la sorpresa, y es *κιόλας*. *Έχει φύγει **κιόλας**;* es «¿ya se "
+     "fue?», porque no lo esperabas."),
+    ("Para elegir, fijate si dijiste cuándo. *Μέχρι τώρα*, hasta ahora, no señala ningún día: "
+     "va con *έχω*. *Χθες*, ayer, sí lo señala, y ahí va el pasado común.")],
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["ποτέ", "Έχεις πάει ποτέ στην Κρήτη;", "¿Fuiste alguna vez a Creta?"],
                     ["δεν … ποτέ", "Δεν έχω δει ποτέ χιόνι.", "Nunca vi la nieve."],
@@ -110,7 +118,8 @@ WEEK = {
                     ["*Μέχρι τώρα έχω μάθει* τρεις γλώσσες.", "Hasta ahora aprendí tres idiomas."],
                     ["*Πρόσφατα* έχω διαβάσει πολλά για την αρχαία Αθήνα.", "Hace poco leí mucho sobre la Atenas antigua."],
                 ],
-                "warn": "«Nunca fui» conserva el *δεν*: ***δεν** έχω πάει **ποτέ***.",
+                "warn": ("Nosotros decimos «nunca fui», sin «no». En griego el *δεν* va siempre, como en «no fui "
+    "nunca»: ***δεν** έχω πάει **ποτέ***."),
                 "tip": "Al hablar, muchas de estas también se dicen con el pasado común: *πήγες ποτέ;*",
                 "q": [
                     q("¿Qué significa *Δεν έχω τελειώσει ακόμα*?", "Todavía no terminé.", ["Todavía no terminé.", "Ya terminé.", "Nunca termino."],
@@ -137,12 +146,13 @@ WEEK = {
                     ["Το 2020 *πέτυχε* μια θέση σε μια μεγάλη εταιρεία.", "En 2020 consiguió un puesto en una empresa grande."],
                     ["Σήμερα το πρωί *ξύπνησα* στις έξι.", "Hoy a la mañana me desperté a las seis."],
                 ],
-                "warn": "En España dicen «hoy **he comido**». En griego con una fecha eso no va.",
+                "warn": ("En España dicen «hoy **he comido**». En griego, para contar lo que hiciste a una hora o "
+    "en un momento del día, va el pasado común: *σήμερα το μεσημέρι **έφαγα** ψάρι*."),
                 "q": [
                     q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."],
                       why="*Πέρσι* dice cuándo: va el aoristo, *πήγα*."),
-                    q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta ποτέ", "porque φάει va con θα solamente"],
-                      why="*Σήμερα* dice cuándo: *σήμερα έφαγα ψάρι*. El perfecto no lleva fecha."),
+                    q("¿Por qué *πέρσι έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta ποτέ", "porque φάει va con θα solamente"],
+                      why="*Πέρσι* señala un momento que ya terminó: *πέρσι έφαγα ψάρι*."),
                     q("«Aprobé los exámenes» es…", "Πέρασα τις εξετάσεις.", ["Πέρασα τις εξετάσεις.", "Έχασα τις εξετάσεις.", "Πέρασα από τις εξετάσεις."],
                       why="*περνάω* va directo, sin *από*; *έχασα* es «perdí»."),
                 ],
@@ -168,7 +178,7 @@ WEEK = {
                 "q": [
                     q("«Cuando llegué, se había ido» es *Όταν έφτασα, …*", "είχε φύγει", ["είχε φύγει", "έχει φύγει", "θα φύγει"],
                       why="Cuando llegaste ya había pasado: *είχε φύγει*; *έχει φύγει* es «se fue», visto desde hoy."),
-                    q("¿Cómo se arma el pluscuamperfecto?", "είχα + la forma de θα para «él»", ["είχα + la forma de θα para «él»", "είχα + el aoristo", "έχω + el aoristo"],
+                    q("¿Cómo se arma «había escrito»?", "είχα + la forma de θα para «él»", ["είχα + la forma de θα para «él»", "είχα + el aoristo", "έχω + el aoristo"],
                       why="Es el perfecto con *έχω* en pasado; la segunda palabra no cambia."),
                 ],
             },

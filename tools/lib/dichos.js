@@ -103,6 +103,8 @@ function dichos(code) {
   /* el Taller: cada oración armada y cada vuelta de una frase que crece */
   if (x.Taller) {
     x.Taller.LUGAR.forEach(function (y) { bien("taller", y.id, y.week, x.Taller.item(y).answer, y.es); dice("taller", y.id, y.week, y.why); });
+    x.Taller.PIEZA.forEach(function (p) { x.Taller.pasa(p.id).forEach(function (it) { bien("taller", it.id, p.week, it.say, it.es); dice("taller", it.id, p.week, it.note); }); });
+    x.Taller.CONTESTA.concat(x.Taller.CORTE, x.Taller.CARTEL, x.Taller.MAYUS).forEach(function (y) { dice("taller", y.id, y.week, y.why); });
     x.Taller.FUERZA.forEach(function (y) { dice("taller", y.id, y.week, y.why); });
     x.Taller.CRECE.forEach(function (c) { x.Taller.sube(c.id).forEach(function (it) { it.accept.forEach(function (a) { bien("taller", it.id, c.week, a, it.es); }); dice("taller", it.id, c.week, it.note); }); });
   }

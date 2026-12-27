@@ -95,7 +95,11 @@ WEEK = {
             },
             {
                 "h": "Η αύξηση των τιμών: estilo nominal contra estilo verbal",
-                "r": "Lo mismo, con un verbo o con una cosa: *η κυβέρνηση **αύξησε** τους φόρους*, o ***η αύξηση των** φόρων*. La segunda es más corta y sirve para resumir y para informes.",
+                "r": ("Lo mismo se puede decir con un verbo o con el nombre de la acción. Con el verbo queda "
+    "*η κυβέρνηση **αύξησε** τους φόρους*, el gobierno aumentó los impuestos. Con el nombre "
+    "queda ***η αύξηση των** φόρων*, el aumento de los impuestos."),
+  "p": ["La segunda ocupa menos lugar. Por eso sirve para títulos, resúmenes e informes.",
+    "Lo que recibía la acción pasa a la forma de «de los»: *τους φόρους* se vuelve *των φόρων*."],
                 "table": {"head": ["Verbo", "Sustantivo", "Ejemplo nominal"], "rows": [
                     ["αυξάνω", "η αύξηση", "η αύξηση των φόρων"],
                     ["μειώνω", "η μείωση", "η μείωση των μισθών"],
@@ -112,7 +116,7 @@ WEEK = {
                     ["*Ο ορισμός της αυτονομίας* στον Καστοριάδη.", "La definición de autonomía en Castoriadis."],
                     ["*Η μείωση των μισθών* προκάλεσε διαμαρτυρίες.", "La reducción de los salarios provocó protestas."],
                 ],
-                "warn": "Al hablar, el verbo. Y nunca tres «de» seguidos.",
+                "warn": "Al hablar va el verbo, porque lo otro suena a informe. Y al escribir, no pongas nunca tres «de» seguidos.",
                 "q": [
                     q("*Η κυβέρνηση μείωσε τους μισθούς*, en estilo nominal, es…", "η μείωση των μισθών", ["η μείωση των μισθών", "η μείωση τους μισθούς", "η μείωση οι μισθοί"],
                       why="El «de» del estilo nominal es genitivo: *των μισθών*."),
@@ -175,7 +179,13 @@ WEEK = {
             },
             {
                 "h": "Καλησπέρα σας: presentar en público",
-                "r": "Para presentar algo: ***Καλησπέρα σας. Ονομάζομαι**…* Decí el tema, ***θα σας μιλήσω για***. Decí las partes, ***η ομιλία μου χωρίζεται σε** τρεις ενότητες*. Y cerrá con ***σας ευχαριστώ για την προσοχή σας***.",
+                "r": ("Para presentar algo en público hay frases hechas. ***Καλησπέρα σας. Ονομάζομαι**…* es "
+    "«buenas tardes, me llamo». El tema va con ***θα σας μιλήσω για***, les voy a hablar de. "
+    "Cerrás con ***σας ευχαριστώ για την προσοχή σας***, gracias por su atención."),
+  "p": [("Después del tema, decí en cuántas partes va: ***η ομιλία μου χωρίζεται σε** τρεις "
+     "ενότητες*, mi charla se divide en tres secciones."),
+    ("Si presentás a otra persona, *σας συστήνω **την** Ελένη*, les presento a Eleni. Los que "
+     "escuchan son *το ακροατήριο*, el público.")],
                 "table": {"head": ["Momento", "Griego", "Castellano"], "rows": [
                     ["abrir", "Καλησπέρα σας. Θα σας μιλήσω για…", "Buenas tardes. Les voy a hablar de…"],
                     ["el plan", "Η ομιλία μου χωρίζεται σε τρεις ενότητες.", "Mi charla se divide en tres secciones."],
@@ -191,14 +201,14 @@ WEEK = {
                     ["*Περνάω τώρα στο δεύτερο σημείο*: την ανάλυση.", "Paso ahora al segundo punto: el análisis."],
                     ["*Σας ευχαριστώ για την προσοχή σας.* Είμαι στη διάθεσή σας για ερωτήσεις.", "Gracias por su atención. Quedo a su disposición para preguntas."],
                 ],
-                "warn": "«**Se** divide» es *χωρίζ**εται***, sin traducir el «se».",
+                "warn": "El «se» de «**se** divide» no se traduce con otra palabra. Ya está en el final del verbo: *χωρίζ**εται***.",
                 "q": [
                     q("«Mi charla se divide en tres secciones» es…", "Η ομιλία μου χωρίζεται σε τρεις ενότητες.", ["Η ομιλία μου χωρίζεται σε τρεις ενότητες.", "Η ομιλία μου χωρίζει σε τρεις ενότητες.", "Η ομιλία μου χωρίζεται από τρεις ενότητες."],
                       why="«Se divide» es *-εται*, *χωρίζεται*, y va con *σε*."),
                     q("Para presentar a una colega en una reunión decís…", "Σας συστήνω την Ελένη.", ["Σας συστήνω την Ελένη.", "Σας συστήνω η Ελένη.", "Σας συστήνομαι την Ελένη."],
                       why="Ella es la presentada: acusativo, *την Ελένη*."),
                     q("*το ακροατήριο* es…", "el público que escucha", ["el público que escucha", "el que da la charla", "la sala de conciertos"],
-                      why="Es de *ακούω*, oír, como «auditorio»: los que escuchan."),
+                      why="Es de *ακροώμαι*, escuchar con atención, como «auditorio» viene de «oír»: los que escuchan."),
                 ],
             },
             {
@@ -542,7 +552,7 @@ WEEK = {
                 ["Η Ελλάδα βγήκε από τα προγράμματα το 2018.", "σωστό"],
                 ["Μετά το 2002 η Αργεντινή κράτησε το σύστημα «ένα πέσο, ένα δολάριο».", "λάθος", "στις αρχές του 2002 εγκατέλειψε το σύστημα"],
                 ["Ο δημοσιογράφος δουλεύει σε μια εφημερίδα της Θεσσαλονίκης.", "δεν αναφέρεται"],
-                ["Στην Ελλάδα το όριο στις τράπεζες μπήκε πριν από την Αργεντινή.", "λάθος", "Τον Ιούνιο του 2015 οι τράπεζες έκλεισαν για τρεις εβδομάδες"],
+                ["Στην Ελλάδα το όριο στις τράπεζες μπήκε πριν από την Αργεντινή.", "λάθος", "τον Δεκέμβριο του 2001 η κυβέρνηση έβαλε όριο στα χρήματα που μπορούσε να πάρει κανείς από την τράπεζα … Τον Ιούνιο του 2015 οι τράπεζες έκλεισαν για τρεις εβδομάδες και μπήκε όριο εξήντα ευρώ τη μέρα στα ΑΤΜ"],
                 ["Ο αρθρογράφος έζησε και στις δύο χώρες.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los 6 verbos de la lección con que la περίληψη presenta lo que hace el autor (αναφέρεται…)",

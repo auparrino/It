@@ -35,7 +35,10 @@ WEEK = {
         "blocks": [
             {
                 "h": "Tres registros",
-                "r": "Lo mismo se dice de tres maneras. A un amigo, *ich hab das nicht **kapiert***. En general, *nicht **verstanden***. En una carta, *leider konnte ich Ihr Schreiben nicht **nachvollziehen***.",
+                "r": ("«No lo entendí» se dice de tres maneras. A un amigo le decís *ich hab das nicht "
+    "**kapiert***. En general decís *ich habe das nicht **verstanden***. En una carta "
+    "escribís *leider konnte ich Ihr Schreiben nicht **nachvollziehen***, lamentablemente no "
+    "pude comprender su carta."),
                 "table": {"head": ["Coloquial", "Estándar", "Formal / escrito"], "rows": [
                     ["kriegen", "bekommen", "erhalten"],
                     ["gucken", "sehen, schauen", "betrachten"],
@@ -50,7 +53,7 @@ WEEK = {
                     ["Haben Sie meine E-Mail *bekommen*?", "¿Recibió mi mail? (estándar)"],
                     ["Wir bestätigen hiermit, Ihr Schreiben *erhalten* zu haben.", "Por la presente confirmamos haber recibido su carta. (formal)"],
                 ],
-                "warn": "Lo que queda mal es mezclar. Si empezás con *Sehr geehrte*, seguí así hasta el final.",
+                "warn": "Lo que queda mal es mezclar. Si empezás una carta con *Sehr geehrte*, seguí así hasta el final.",
                 "q": [
                     q("¿Cuál es el equivalente formal de *kriegen*?", "erhalten", ["erhalten", "kapieren", "holen"],
                       why="En una carta se *erhält*. *kapieren* también es de la charla, pero es entender."),
@@ -60,7 +63,9 @@ WEEK = {
             },
             {
                 "h": "Saludo y despedida",
-                "r": "Se abre con *Sehr geehrt**er** Herr Müller,* o *Sehr geehrt**e** Frau Weber,* y una coma. Lo que sigue empieza con minúscula. Se cierra con *Mit freundlichen Grüßen*, sin coma.",
+                "r": ("Se abre con *Sehr geehrt**er** Herr Müller,* o *Sehr geehrt**e** Frau Weber,* y una "
+    "coma. Lo que sigue empieza con minúscula, salvo que sea una palabra que siempre lleva "
+    "mayúscula, como *Sie* o *Ihr*. Se cierra con *Mit freundlichen Grüßen*, sin coma."),
                 "table": {"head": ["Registro", "Saludo", "Despedida"], "rows": [
                     ["formal, destinatario desconocido", "Sehr geehrte Damen und Herren,", "Mit freundlichen Grüßen"],
                     ["formal, con nombre", "Sehr geehrte Frau Dr. Schmidt, / Sehr geehrter Herr Weber,", "Mit freundlichen Grüßen"],
@@ -97,7 +102,8 @@ WEEK = {
                     ["*Hiermit* kündige ich meinen Vertrag fristgerecht zum 31. März.", "Por la presente rescindo mi contrato, en término, al 31 de marzo."],
                     ["*Bezug nehmend auf* Ihr Schreiben vom 3. Mai teile ich Ihnen mit, dass …", "En referencia a su carta del 3 de mayo, le comunico que …"],
                 ],
-                "warn": "*Sie*, *Ihnen* e *Ihr*, de «usted», van siempre con mayúscula. Con minúscula son «ella» o «ellos».",
+                "warn": ("*Sie*, *Ihnen* e *Ihr*, de «usted», van siempre con mayúscula. Con minúscula, *sie* e "
+    "*ihnen* son «ella» o «ellos»."),
                 "more": ["*Bezug nehmend auf* también se escribe junto: *bezugnehmend auf*. Las dos grafías están admitidas."],
                 "q": [
                     q("En *Ich danke Ihnen*, *Ihnen* es…", "usted (formal)", ["usted (formal)", "ellos", "ella"],
@@ -193,7 +199,9 @@ WEEK = {
             },
             {
                 "h": "Abreviaturas de cartas",
-                "r": "Las más comunes: *z. Hd.*, a la atención de; *z. B.*, por ejemplo; *i. A.*, por orden de; *bzgl.*, respecto de. Van en el encabezado y en las notas.",
+                "r": ("En el encabezado vas a ver *z. Hd.*, que es «a la atención de», y *bzgl.*, «respecto "
+    "de». Al lado de la firma aparece *i. A.*, «por orden de». Y en cualquier texto, *z. "
+    "B.*, «por ejemplo»."),
                 "table": {"head": ["Abreviatura", "Completa", "Significado"], "rows": [
                     ["z. Hd.", "zu Händen", "a la atención de"],
                     ["i. A.", "im Auftrag", "por orden de (firma un empleado)"],
@@ -209,7 +217,9 @@ WEEK = {
                     ["Bitte senden Sie uns *ggf.* weitere Nachweise.", "De ser necesario, envíenos más comprobantes."],
                     ["*Gemäß* § 5 des Vertrags ist die Kündigung schriftlich einzureichen.", "Según el art. 5 del contrato, la rescisión debe presentarse por escrito."],
                 ],
-                "warn": "En el texto escribí la palabra entera. *Gemäß* lleva dativo, *gemäß **dem** Vertrag*, y *bezüglich*, genitivo.",
+                "warn": ("En el texto de una carta formal queda mejor la palabra entera. Fijate en el caso: "
+    "*gemäß* lleva dativo, *gemäß **dem** Vertrag*, según el contrato, y *bezüglich* lleva "
+    "genitivo."),
                 "q": [
                     q("*z. Hd.* significa…", "a la atención de", ["a la atención de", "por ejemplo", "con referencia a"],
                       why="*zu Händen*, «a las manos de». «Por ejemplo» es *z. B.*"),

@@ -121,6 +121,273 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Der Kühlschrank und der Bär",
+  "genre": "Gespräch in der WG-Küche",
+  "es": "Nico, un cocinero argentino, vuelve del trabajo con una duda sobre un modismo que le enseñó su compañero de casa. Conversación de a tres, con interrupciones.",
+  "speakers": [
+   "Nico, aus Rosario",
+   "Hanna, Mitbewohnerin",
+   "Paul, Mitbewohner"
+  ],
+  "sexes": [
+   "m",
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Hallo zusammen. Ich muss euch mal was fragen. Was heißt «den Kühlschrank streicheln»?"
+   ],
+   [
+    "C",
+    "Äh… wieso?"
+   ],
+   [
+    "A",
+    "Weil du mir am Montag gesagt hast, das sagt man, wenn jemand faul ist. Und heute habe ich es im Restaurant benutzt."
+   ],
+   [
+    "B",
+    "Paul! Das hast du nicht wirklich gemacht!"
+   ],
+   [
+    "C",
+    "Das war doch nur Spaß! Ich dachte, er merkt das sofort."
+   ],
+   [
+    "A",
+    "Ich habe also zu meiner Chefin gesagt: «Keine Sorge, ich streichle hier nicht den Kühlschrank.» Vor der ganzen Küche. Und dann war es still. So still, dass man die Suppe gehört hat."
+   ],
+   [
+    "B",
+    "Und was hat sie gesagt?"
+   ],
+   [
+    "A",
+    "Sie hat den Kühlschrank angeschaut. Dann hat sie mich angeschaut. Und dann hat sie gefragt, ob ich müde bin."
+   ],
+   [
+    "C",
+    "Tut mir leid, ehrlich. Aber gib zu, das klingt total echt."
+   ],
+   [
+    "A",
+    "Bei euch klingt ja alles echt, das ist mein Problem! Euch ist etwas wurst, ihr versteht Bahnhof, ihr habt Tomaten auf den Augen. Woher soll ich denn wissen, wo Schluss ist?"
+   ],
+   [
+    "B",
+    "Also, für das, was Paul da gemacht hat, gibt es auch einen Ausdruck: Er hat dir einen Bären aufgebunden."
+   ],
+   [
+    "A",
+    "Einen was?"
+   ],
+   [
+    "B",
+    "Einen Bären. Das heißt, er hat dir etwas Falsches erzählt, und du hast es geglaubt."
+   ],
+   [
+    "A",
+    "Nein, nein. Zweimal falle ich nicht darauf rein. Das hast du jetzt auch erfunden."
+   ],
+   [
+    "B",
+    "Doch, das gibt es wirklich! Schlag nach."
+   ],
+   [
+    "A",
+    "Moment… Tatsächlich. «Jemandem einen Bären aufbinden.» Ihr seid verrückt. Wer trägt denn einen Bären auf dem Rücken und merkt es nicht?"
+   ],
+   [
+    "C",
+    "Siehst du, das ist doch viel absurder als mein Kühlschrank."
+   ],
+   [
+    "A",
+    "Auf Spanisch nimmt man jemandem nur das Haar."
+   ],
+   [
+    "B",
+    "Auch nicht schlecht. Da fehlt einem hinterher wenigstens etwas."
+   ],
+   [
+    "A",
+    "Und das war ja noch nicht alles. Gestern hat meine Chefin gesagt: «Morgen Mittag kommt der Kritiker von der Zeitung. Drück uns die Daumen!»"
+   ],
+   [
+    "B",
+    "Oh nein. Was hast du gemacht?"
+   ],
+   [
+    "A",
+    "Na, gedrückt. Ihren Daumen. Ziemlich fest."
+   ],
+   [
+    "C",
+    "Ich kann nicht mehr."
+   ],
+   [
+    "B",
+    "Man drückt doch die eigenen, Nico! So, in der Hand."
+   ],
+   [
+    "A",
+    "Das weiß ich jetzt auch. Sie hat gelacht und gemeint, so fest habe ihr noch keiner Glück gewünscht."
+   ],
+   [
+    "C",
+    "Und wie war es mit dem Kritiker?"
+   ],
+   [
+    "A",
+    "Gut! Er hat zweimal Nachtisch bestellt. Meine Chefin sagte, da hätten wir aber Schwein gehabt. Und ich habe geantwortet: Nein, er hatte doch Fisch."
+   ],
+   [
+    "B",
+    "Du bist ja noch schlimmer als Paul."
+   ],
+   [
+    "A",
+    "Das war Absicht! Das mit dem Schwein kannte ich schon lange. Zum ersten Mal haben sie über meinen Witz gelacht und nicht über mein Deutsch."
+   ],
+   [
+    "C",
+    "Dann bin ich ja erleichtert. Und was ist jetzt mit dem Kühlschrank?"
+   ],
+   [
+    "A",
+    "Ach so. Der Koch sagt das jetzt auch. Heute Nachmittag hat er gerufen: «Hört auf, den Kühlschrank zu streicheln, die Gäste warten!» Und alle haben es verstanden."
+   ],
+   [
+    "B",
+    "Dann ist es ab heute eine Redewendung."
+   ],
+   [
+    "A",
+    "Eben. Und du, Paul, machst heute den Abwasch. Oder willst du etwa den Kühlschrank streicheln?"
+   ],
+   [
+    "C",
+    "Den ganzen Abwasch? Allein?"
+   ],
+   [
+    "A",
+    "Allein. Aber wir drücken dir die Daumen. Die eigenen."
+   ]
+  ],
+  "gloss": {
+   "streicheln": "acariciar",
+   "faul": "vago, haragán",
+   "wurst": "(das ist mir wurst) me da lo mismo",
+   "Bahnhof": "(nur Bahnhof verstehen) no entender un pomo",
+   "Tomaten": "(Tomaten auf den Augen haben) no ver lo que está a la vista",
+   "Bären": "(jemandem einen Bären aufbinden) hacerle creer un cuento a alguien",
+   "rein": "(darauf reinfallen) caer, morder el anzuelo",
+   "Schlag": "(schlag nach) buscalo (en el diccionario)",
+   "Daumen": "(jemandem die Daumen drücken) hacer fuerza por alguien, cruzar los dedos",
+   "Nachtisch": "postre",
+   "Schwein": "(Schwein haben) tener suerte",
+   "Absicht": "(das war Absicht) fue a propósito",
+   "erleichtert": "aliviado",
+   "Redewendung": "modismo",
+   "Abwasch": "(den Abwasch machen) lavar los platos"
+  },
+  "questions": [
+   [
+    "Was stimmt über den Ausdruck «den Kühlschrank streicheln»?",
+    [
+     "Nur Köche benutzen ihn",
+     "Paul hat ihn erfunden",
+     "Hanna kennt ihn seit ihrer Kindheit",
+     "Nico hat ihn im Wörterbuch gefunden"
+    ],
+    "Paul hat ihn erfunden"
+   ],
+   [
+    "Wie hat die Chefin auf Nicos Satz reagiert?",
+    [
+     "Sie hat ihn wütend nach Hause geschickt",
+     "Sie hat laut gelacht",
+     "Sie hat gefragt, ob er müde ist",
+     "Sie hat seinen Satz korrigiert"
+    ],
+    "Sie hat gefragt, ob er müde ist"
+   ],
+   [
+    "Warum glaubt Nico Hanna am Anfang nicht?",
+    [
+     "Er fürchtet, wieder hereingelegt zu werden",
+     "Er findet den Ausdruck nicht im Wörterbuch",
+     "Er weiß nicht, was ein Bär ist",
+     "Er denkt, dass Hanna müde ist"
+    ],
+    "Er fürchtet, wieder hereingelegt zu werden"
+   ],
+   [
+    "Was hat Nico beim Daumendrücken falsch gemacht?",
+    [
+     "Er hat dem Kritiker die Hand gegeben",
+     "Er hat sich an der Küchentür verletzt",
+     "Er hat der Chefin kein Glück gewünscht",
+     "Er hat den Daumen der Chefin gedrückt"
+    ],
+    "Er hat den Daumen der Chefin gedrückt"
+   ],
+   [
+    "Warum sagt Nico, der Kritiker habe Fisch gehabt?",
+    [
+     "Er kennt den Ausdruck mit dem Schwein nicht",
+     "Er macht absichtlich einen Witz",
+     "Er hat die Bestellung verwechselt",
+     "Er will die Chefin korrigieren"
+    ],
+    "Er macht absichtlich einen Witz"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Koch benutzt Pauls Ausdruck jetzt auch.",
+    "richtig",
+    "Der Koch sagt das jetzt auch. Heute Nachmittag hat er gerufen: «Hört auf, den Kühlschrank zu streicheln, die Gäste warten!»"
+   ],
+   [
+    "Paul wollte Nico mit dem Ausdruck helfen.",
+    "falsch",
+    "Das war doch nur Spaß!"
+   ],
+   [
+    "Der Kritiker hat gut über das Restaurant geschrieben.",
+    "steht nicht im Text"
+   ],
+   [
+    "Der Kritiker hat zweimal Nachtisch bestellt.",
+    "richtig",
+    "Er hat zweimal Nachtisch bestellt."
+   ],
+   [
+    "Nico wohnt seit einem Jahr in Deutschland.",
+    "steht nicht im Text"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Das war doch nur Spaß! Ich dachte, er merkt das sofort.",
+    "Und dann hat sie gefragt, ob ich müde bin.",
+    "Zweimal falle ich nicht darauf rein. Das hast du jetzt auch erfunden.",
+    "Man drückt doch die eigenen, Nico!",
+    "Das war Absicht! Das mit dem Schwein kannte ich schon lange."
+   ],
+   "vf": [
+    "Der Koch sagt das jetzt auch. Heute Nachmittag hat er gerufen: «Hört auf, den Kühlschrank zu streicheln, die Gäste warten!»",
+    "Das war doch nur Spaß!",
+    "",
+    "Er hat zweimal Nachtisch bestellt.",
+    ""
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -163,5 +430,111 @@
   "t": "Ein deutscher Freund lernt Spanisch und zieht nach Buenos Aires. Schreib ihm eine Mail: Erzähl kurz von der Kolumne, erklär ihm zwei oder drei Redewendungen aus deinem Land (was sie wörtlich heißen und was sie bedeuten), warne ihn vor einem Fehler und mach ihm Mut.",
   "es": "Mail a un amigo alemán que se va a Buenos Aires: contale de la columna, explicale dos o tres modismos nuestros (literal y sentido), avisale de un error típico y dale ánimo. Registro informal.",
   "model": "Lieber Jonas,\n\ndu ziehst also wirklich nach Buenos Aires! Ich habe gerade eine Kolumne gelesen, die perfekt zu dir passt. Ein Argentinier erzählt darin, wie er in Leipzig nur Bahnhof verstanden hat. Bei dir wird es umgekehrt sein, deshalb bekommst du von mir eine kleine Einführung.\n\nWenn jemand sagt, etwas sei «un quilombo», dann herrscht dort Chaos. Das wirst du oft hören, zum Beispiel über den Verkehr. «Estar al horno» heißt wörtlich «im Ofen sein» und bedeutet, dass man große Probleme hat. Und wenn dir ein Kollege «Ponete las pilas» zuruft, sollst du keine Batterien kaufen: Du sollst dich endlich anstrengen.\n\nPass auf mit dem ersten Ausdruck! Unter Freunden benutzt ihn jeder, aber in einem Bewerbungsgespräch wäre er so unpassend wie «Das ist mir wurst» bei einer alten Dame. Hör am Anfang lieber genau zu, wer was zu wem sagt.\n\nUnd hab keine Angst vor Fehlern. Die Leute werden lachen, aber freundlich, und meistens bekommst du danach einen Mate. Ich habe in Deutschland monatelang falsche Sachen gesagt, und die besten Freundschaften haben genau so angefangen.\n\nÜbrigens: Zieh dich warm an, wenn du im Juli ankommst. Das meine ich ausnahmsweise wörtlich.\n\nSchreib mir, sobald du da bist!\nDein Tomás"
+ },
+ "breve": {
+  "title": "Das Rätsel der Woche",
+  "genre": "Gewinnspiel im Radio",
+  "es": "Una locutora cuenta una historia que esconde un modismo y explica cómo participar del sorteo.",
+  "speaker": "Moderatorin",
+  "voice": 1,
+  "text": [
+   "Und hier kommt es wieder, unser Rätsel der Woche! Heute suchen wir eine Redewendung. Ich erzähle Ihnen eine kleine Geschichte, und Sie rufen an.",
+   "Also: Herr Lehmann fragt seine Frau, ob sie das neue Sofa bezahlt hat. Sie redet über das Wetter, über die Nachbarn und über die Farbe des Sofas. Nur eine Antwort gibt sie ihm nicht. Was macht Frau Lehmann? Kleine Hilfe: Es ist heiß, und man isst es mit dem Löffel.",
+   "Anrufen können Sie bis Freitag, zwölf Uhr. Unter allen richtigen Antworten verlosen wir zwei Karten für das Kabarett am achtundzwanzigsten Mai. Außerdem bekommen die ersten zehn Anrufer ein Kochbuch, ganz egal, was sie antworten.",
+   "Die Lösung der letzten Woche war übrigens: den Nagel auf den Kopf treffen. Gewusst haben es dreiundsechzig Hörerinnen und Hörer, gewonnen hat Frau Petersen aus Kiel. Herzlichen Glückwunsch!"
+  ],
+  "tabella": [
+   [
+    "Letzter Tag zum Anrufen",
+    "Freitag",
+    [
+     "bis Freitag",
+     "freitags"
+    ]
+   ],
+   [
+    "Datum des Kabaretts",
+    "28. Mai",
+    [
+     "achtundzwanzigster Mai",
+     "achtundzwanzigsten Mai",
+     "28.5."
+    ]
+   ],
+   [
+    "Geschenk für die ersten zehn Anrufer",
+    "Kochbuch",
+    [
+     "ein Kochbuch",
+     "das Kochbuch"
+    ]
+   ],
+   [
+    "Richtige Antworten letzte Woche",
+    "63",
+    [
+     "dreiundsechzig"
+    ]
+   ],
+   [
+    "Wohnort der Gewinnerin",
+    "Kiel",
+    [
+     "aus Kiel",
+     "in Kiel"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Frau Lehmann beantwortet die Frage ihres Mannes nicht.",
+    true
+   ],
+   [
+    "Frau Lehmann hat das Sofa schon bezahlt.",
+    false
+   ],
+   [
+    "Zu gewinnen gibt es zwei Karten für das Kabarett.",
+    true
+   ],
+   [
+    "Die Antwort muss man mit der Post schicken.",
+    false
+   ],
+   [
+    "Das Kochbuch bekommt man auch mit einer falschen Antwort.",
+    true
+   ],
+   [
+    "Letzte Woche kannte niemand die Lösung.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Rätsel": "adivinanza",
+   "Redewendung": "modismo",
+   "verlosen": "sorteamos",
+   "Kabarett": "espectáculo de humor político",
+   "Kleine Hilfe": "una pista (la respuesta: um den heißen Brei herumreden, irse por las ramas)",
+   "den Nagel auf den Kopf treffen": "dar en el clavo"
+  },
+  "citas": {
+   "tabella": [
+    "Anrufen können Sie bis Freitag, zwölf Uhr.",
+    "Unter allen richtigen Antworten verlosen wir zwei Karten für das Kabarett am achtundzwanzigsten Mai.",
+    "Außerdem bekommen die ersten zehn Anrufer ein Kochbuch, ganz egal, was sie antworten.",
+    "Gewusst haben es dreiundsechzig Hörerinnen und Hörer, gewonnen hat Frau Petersen aus Kiel.",
+    "Gewusst haben es dreiundsechzig Hörerinnen und Hörer, gewonnen hat Frau Petersen aus Kiel."
+   ],
+   "info": [
+    "Nur eine Antwort gibt sie ihm nicht.",
+    "",
+    "Unter allen richtigen Antworten verlosen wir zwei Karten für das Kabarett am achtundzwanzigsten Mai.",
+    "Anrufen können Sie bis Freitag, zwölf Uhr.",
+    "Außerdem bekommen die ersten zehn Anrufer ein Kochbuch, ganz egal, was sie antworten.",
+    "Gewusst haben es dreiundsechzig Hörerinnen und Hörer, gewonnen hat Frau Petersen aus Kiel."
+   ]
+  }
  }
 }

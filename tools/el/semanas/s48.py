@@ -32,6 +32,9 @@ WEEK = {
             {
                 "h": "Σα βγεις: el σαν que es «cuando»",
                 "r": "En los poemas y en las canciones, *σαν* o *σα* delante de un verbo es «cuando»: ***Σα βγεις** στον πηγαιμό για την Ιθάκη*, cuando salgas en viaje hacia Ítaca. Así empieza el poema más famoso de Kavafis.",
+  "p": [("Para saber cuál es, mirá qué viene detrás. Si es un verbo, es «cuando»: ***σαν έρθει** "
+     "το καλοκαίρι*, cuando llegue el verano. Si es una persona o una cosa, es «como»: "
+     "*μιλάει **σαν δάσκαλος***, habla como un maestro.")],
                 "table": {"head": ["Literario", "Corriente", "Castellano"], "rows": [
                     ["Σα βγεις στον δρόμο…", "Όταν βγεις στον δρόμο…", "Cuando salgas al camino…"],
                     ["Σαν έρθει το καλοκαίρι…", "Όταν έρθει το καλοκαίρι…", "Cuando llegue el verano…"],
@@ -45,7 +48,7 @@ WEEK = {
                     ["*Σαν* τελείωσε ο πόλεμος, γύρισε από την ξενιτιά.", "Cuando terminó la guerra, volvió de tierras extrañas."],
                     ["Μιλάει *σαν* δάσκαλος.", "Habla como un maestro."],
                 ],
-                "warn": "Con *να* sigue siendo «como si». Y al escribir vos, *όταν*.",
+                "warn": "*Σαν να* sigue siendo «como si». Y este «cuando» es para leerlo: al escribir vos, usá *όταν*.",
                 "q": [
                     q("*Σαν έρθει ο Νίκος, θα φάμε* quiere decir…", "Cuando venga Nikos, vamos a comer.", ["Cuando venga Nikos, vamos a comer.", "Como si viniera Nikos, vamos a comer.", "Como Nikos, vamos a comer."],
                       why="En la lengua literaria, *σαν* + verbo es «cuando». Con un sustantivo es «como»."),
@@ -55,7 +58,10 @@ WEEK = {
             },
             {
                 "h": "Νάναι, θάβγαινες, σ' έδωσε: las vocales que se comen",
-                "r": "El verso junta palabras y se come una letra: ***νάναι*** es *να είναι*; ***θάβγαινες***, *θα έβγαινες*; ***απ' τους***, *από τους*. Leelo en voz alta y separalo.",
+                "r": ("Al decir un verso, dos palabras se juntan y se pierde una letra. *Να είναι* queda "
+    "***νάναι*** y *θα έβγαινες*, ***θάβγαινες***. A veces hay un apóstrofo: ***απ' τους*** "
+    "es *από τους*. Leelo en voz alta y separá las dos palabras."),
+  "p": ["***Σ' έδωσε*** es *σε έδωσε*, te dio. Así lo escribe Kavafis. Hoy se dice *σου έδωσε*."],
                 "table": {"head": ["Se lee", "Completo", "Castellano"], "rows": [
                     ["νάναι", "να είναι", "que sea"],
                     ["νάχεις", "να έχεις", "que tengas"],
@@ -71,7 +77,8 @@ WEEK = {
                     ["Χωρίς αυτήν δεν *θάβγαινες* στον δρόμο.", "Sin ella no habrías salido al camino."],
                     ["Όπως και να *'χει*, θα έρθω.", "Sea como sea, voy a venir."],
                 ],
-                "warn": "En el diccionario no están. Buscá las dos palabras por separado, y no las copies al escribir.",
+                "warn": ("Así juntas no están en el diccionario: buscá cada palabra por separado. Y no las copies "
+    "cuando escribas vos."),
                 "q": [
                     q("*νάχεις* es…", "να έχεις", ["να έχεις", "να έχει", "ναι, έχεις"],
                       why="Son *να* y *έχεις* pegadas: se comió la *έ* y el acento pasó a la *ά*."),
@@ -109,7 +116,11 @@ WEEK = {
             },
             {
                 "h": "Η σκέψις, της πόλεως, η Ιθάκες: las formas cultas",
-                "r": "En textos viejos hay finales antiguos. Volvelos a los de hoy: *η σκέψ**ις*** es *η σκέψη*; *της πόλ**εως***, *της πόλης*; ***η** Ιθάκες*, en Kavafis, *οι Ιθάκες*.",
+                "r": ("Los textos viejos tienen finales que ya no se usan. Cambialos por los de hoy y los "
+    "entendés. *Η σκέψ**ις*** es *η σκέψη*, el pensamiento. *Της πόλ**εως*** es *της πόλης*, "
+    "de la ciudad. *Του ποιητ**ού*** es *του ποιητή*, del poeta."),
+  "p": [("Hay uno que engaña más, en Kavafis: ***η** Ιθάκες*. Parece una sola y son «las Ítacas». "
+     "El final *-ες* te avisa que son varias, y ese *η* es el *οι* de hoy: *οι Ιθάκες*.")],
                 "table": {"head": ["Culto o viejo", "Hoy", "Castellano"], "rows": [
                     ["η σκέψις", "η σκέψη", "el pensamiento"],
                     ["η λύσις", "η λύση", "la solución"],
@@ -138,7 +149,12 @@ WEEK = {
             },
             {
                 "h": "Αφηγούμαι, περιγράφω, απαγγέλλω: hablar de un libro",
-                "r": "Para hablar de un libro: *το μυθιστόρημα*, la novela; *το διήγημα*, el cuento; *ο στίχος*, el verso; *η πλοκή*, la trama; *ο αφηγητής*, el narrador. Y tres verbos: *αφηγούμαι*, narrar; *περιγράφω*, describir; *απαγγέλλω*, recitar.",
+                "r": ("Un libro puede ser *το μυθιστόρημα*, una novela, o *το διήγημα*, un cuento. Lo que pasa "
+    "en él es *η πλοκή*, la trama. El que lo cuenta es *ο αφηγητής*, el narrador. En un "
+    "poema, cada renglón es *ο στίχος*, el verso."),
+  "p": [("Hay tres verbos para hablar de esto. *Αφηγούμαι* es narrar: *ο αφηγητής **αφηγείται** "
+     "την ιστορία*, el narrador cuenta la historia. *Περιγράφω* es describir. *Απαγγέλλω* es "
+     "recitar un poema.")],
                 "table": {"head": ["Presente", "Aoristo", "Con να"], "rows": [
                     ["αφηγούμαι", "αφηγήθηκα", "να αφηγηθώ"],
                     ["αφηγείται", "αφηγήθηκε", "να αφηγηθεί"],
@@ -153,7 +169,8 @@ WEEK = {
                     ["Το μυθιστόρημα έχει απλή *πλοκή* και έναν περήφανο πρωταγωνιστή.", "La novela tiene una trama simple y un protagonista orgulloso."],
                     ["Σε αυτή την *παρομοίωση* η ζωή είναι σαν ταξίδι.", "En esta comparación la vida es como un viaje."],
                 ],
-                "warn": "En pasado la *έ-* va adentro: *περι**έ**γραψε*, describió.",
+                "warn": ("En pasado la *έ-* va adentro: *περι**έ**γραψε*, describió. En *απαγγέλλω*, la *α* del "
+    "medio se vuelve *ή*: *απ**ή**γγειλα*, recité."),
                 "q": [
                     q("«Describió» es…", "περιέγραψε", ["περιέγραψε", "περιγράψει", "περιγράφει"],
                       why="El aumento va adentro, *περι-έ-γραψε*, y el *περι-* no cambia."),
@@ -165,7 +182,12 @@ WEEK = {
             },
             {
                 "h": "Ξενιτιά, νοσταλγία, παρακμή: cuatro clásicos y sus temas",
-                "r": "Tres temas que vuelven siempre: *η ξενιτιά*, vivir lejos de casa; *η νοσταλγία*, la nostalgia; *η παρακμή*, la decadencia. Los vas a ver en cuatro autores, *Σολωμός*, *Βιζυηνός*, *Παπαδιαμάντης* y *Καβάφης*.",
+                "r": ("Tres temas vuelven siempre. *Η ξενιτιά* es vivir lejos de la tierra de uno. *Η "
+    "νοσταλγία* es la nostalgia. *Η παρακμή* es la decadencia, cuando algo que fue grande se "
+    "viene abajo."),
+  "p": [("Los vas a ver en cuatro autores: *Σολωμός* y *Καβάφης*, que son poetas, y *Βιζυηνός* y "
+     "*Παπαδιαμάντης*, que escribieron relatos."),
+    "*Νοσταλγία* se arma con dos palabras viejas: *νόστος*, el regreso, y *άλγος*, el dolor."],
                 "table": {"head": ["Autor", "Vida", "Una obra"], "rows": [
                     ["Σολωμός", "Zante 1798 – Corfú 1857", "Ύμνος εις την Ελευθερίαν (1823)"],
                     ["Βιζυηνός", "Tracia 1849 – Atenas 1896", "Το αμάρτημα της μητρός μου (1883)"],
@@ -179,7 +201,8 @@ WEEK = {
                     ["Τα *νιάτα* περνούν γρήγορα.", "La juventud pasa rápido."],
                     ["Ο άνθρωπος είναι *θνητός*, αλλά ο στίχος μένει.", "El hombre es mortal, pero el verso queda."],
                 ],
-                "warn": "La juventud y la vejez van en plural: ***τα** νιάτα*, ***τα** γηρατειά*.",
+                "warn": ("«La juventud» y «la vejez» van en plural: ***τα** νιάτα*, ***τα** γηρατειά*. El verbo "
+    "también: *τα νιάτα **περνούν** γρήγορα*, la juventud pasa rápido."),
                 "q": [
                     q("Τα νιάτα ___ γρήγορα.", "περνούν", ["περνούν", "περνάει", "περνάω"],
                       why="*Τα νιάτα* es plural, aunque «la juventud» sea una: *περνούν*."),
@@ -246,7 +269,7 @@ WEEK = {
         ["η περιπλάνηση", "el vagar, la errancia", "Η Οδύσσεια είναι η ιστορία μιας μεγάλης περιπλάνησης."],
         ["το νόημα", "el sentido", "Ποιο είναι το νόημα αυτού του στίχου;"],
         ["η νοσταλγία", "la nostalgia", "Νιώθω νοσταλγία για το χωριό μου."],
-        ["η ξενιτιά", "la tierra ajena, el destierro", "Ο παππούς μου πέρασε είκοσι χρόνια στην ξενιτιά."],
+        ["η ξενιτιά", "la tierra ajena, la vida lejos de la patria", "Ο παππούς μου πέρασε είκοσι χρόνια στην ξενιτιά."],
         ["τα γηρατειά", "la vejez", "Τα γηρατειά δεν είναι πάντα δύσκολα."],
         ["τα νιάτα", "la juventud", "Στα νιάτα του ταξίδεψε σε όλο τον κόσμο."],
         ["η παρακμή", "la decadencia", "Η πόλη ζούσε μια εποχή παρακμής."],

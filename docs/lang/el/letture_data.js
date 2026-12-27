@@ -6,7 +6,8 @@
  *
  * Solo la configuración: los textos están en letture_settimana.js, que arma
  * tools/el/build_lecturas.py desde tools/el/lecturas_t*.py, y la lógica en
- * el núcleo (docs/js/letture.js), que lee window.LETTURE_DATA.  El griego no
+ * el núcleo (docs/js/letture.js), que lee window.LETTURE_DATA.  Los de la
+ * serie «Ιδέες» están en idee_data.js, escritos a mano.  El griego no
  * tiene (todavía) una historia por capítulos: EPISODI va vacío.
  *
  * Lo propio de otro alfabeto: `letters` (las letras de una palabra: sin
@@ -20,7 +21,10 @@
   var SERIES = [
     { id: "settimana", name: "Διαβάζω", emoji: "📖",
       blurb: "«Leo»: uno o dos textos cortos por semana sobre historia, filosofía y política de Grecia, y sobre la vida de " +
-             "todos los días, con la gramática que estás viendo y palabras que ya conocés. Las que no, están glosadas: tocalas." }
+             "todos los días, con la gramática que estás viendo y palabras que ya conocés. Las que no, están glosadas: tocalas." },
+    { id: "idee", name: "Ιδέες", emoji: "💡",
+      blurb: "«Ideas»: historia, filosofía y política del mundo griego, de las tablillas de Cnosos a los trenes de Múnich y las cédulas " +
+             "del 2000, en textos cortos para leer por gusto. Cada texto se abre en su semana, con la gramática que ya viste; las palabras nuevas están glosadas: tocalas." }
   ];
 
   root.LETTURE_DATA = {
@@ -44,8 +48,8 @@
     hunt: "Caza de formas · ",
     /* The today screen (app.js readTodayHtml): the readings of the week,
        and one of an earlier week still unread, right under the main button,
-       each with its theme (the reading's «tema»). */
-    today: { title: "📖 Para leer hoy",
+       each with its theme (the reading's «tema»); the «Ιδέες» ones first. */
+    today: { title: "📖 Para leer hoy", prefer: "idee",
              temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política", "sociología": "👥 sociología", vida: "🌿 vida" } }
   };
 })(typeof window !== "undefined" ? window : globalThis);

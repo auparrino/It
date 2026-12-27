@@ -2,6 +2,293 @@
  "week": 45,
  "level": "C1",
  "fuente": "w-45",
+ "ascolto": {
+  "title": "Die Akte Gartenzwerg",
+  "genre": "Telefongespräch mit einem Verein",
+  "es": "El socio de un club de huertas se enteró de que el club lleva un cuaderno sobre él. Llama a la secretaria para pedir, muy formalmente, que se lo muestren.",
+  "speakers": [
+   "Herr Pfeiffer, Gartenbesitzer",
+   "Frau Lindner, Schriftführerin"
+  ],
+  "sexes": [
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Guten Tag, Frau Lindner. Pfeiffer hier, Garten siebenundzwanzig. Ich möchte hiermit Einsicht in meine Akte beantragen."
+   ],
+   [
+    "B",
+    "Guten Tag, Herr Pfeiffer. In welche Akte denn, bitte?"
+   ],
+   [
+    "A",
+    "In die, von der mir der Kassenwart gestern beim dritten Bier erzählt hat."
+   ],
+   [
+    "B",
+    "Ach so. Die. Also, eine Akte würde ich das nicht nennen. Das ist eher ein Heft."
+   ],
+   [
+    "A",
+    "Frau Lindner, steht mein Name auf dem Heft?"
+   ],
+   [
+    "B",
+    "Na ja, schon."
+   ],
+   [
+    "A",
+    "Dann ist es eine Akte. Und ich habe ein Recht darauf, zu erfahren, was darin steht. Ich bitte Sie, mir die Einträge vorzulesen."
+   ],
+   [
+    "B",
+    "Am Telefon? Eigentlich müssten Sie das schriftlich beantragen. Aber gut, weil Sie es sind. Moment, meine Brille. So. «Zwölfter Mai. Hecke einen Meter zweiundvierzig hoch. Erlaubt sind ein Meter fünfundzwanzig.»"
+   ],
+   [
+    "A",
+    "Das ist falsch."
+   ],
+   [
+    "B",
+    "Der Vorstand hat gemessen."
+   ],
+   [
+    "A",
+    "Dann hat der Vorstand im Loch gestanden. Vom Weg aus gemessen sind es ein Meter dreißig. Ich bitte Sie, das zu korrigieren."
+   ],
+   [
+    "B",
+    "Streichen darf ich nichts, ich kann es nur ergänzen. Ich schreibe also dazu: «Herr Pfeiffer ist anderer Meinung.»"
+   ],
+   [
+    "A",
+    "Einverstanden. Weiter."
+   ],
+   [
+    "B",
+    "«Dritter Juni. Besuch bis nach Mitternacht. Es wurde gesungen.»"
+   ],
+   [
+    "A",
+    "Das war mein sechzigster Geburtstag! Sie waren doch selbst da!"
+   ],
+   [
+    "B",
+    "Ja, das steht hier auch. «Anwesend: der gesamte Vorstand.»"
+   ],
+   [
+    "A",
+    "Das darf ja wohl nicht wahr sein. Und steht da auch, wer gesungen hat?"
+   ],
+   [
+    "B",
+    "Das wurde nicht notiert."
+   ],
+   [
+    "A",
+    "Sie haben gesungen, Frau Lindner. Dreimal dasselbe Lied."
+   ],
+   [
+    "B",
+    "Herr Pfeiffer, das gehört nun wirklich nicht in die Akte."
+   ],
+   [
+    "A",
+    "Eben! Da gehört so einiges nicht hinein. Was kommt noch?"
+   ],
+   [
+    "B",
+    "«Zwanzigster Juli. Gartenzwerg Nummer fünf aufgestellt. Zweck unbekannt.»"
+   ],
+   [
+    "A",
+    "Zweck unbekannt? Ein Gartenzwerg braucht doch keinen Zweck!"
+   ],
+   [
+    "B",
+    "Moment, das Nächste habe ich noch. «Vierter August. Herr Pfeiffer mäht den Rasen. Sonntag, dreizehn Uhr zehn.»"
+   ],
+   [
+    "A",
+    "Das war nicht ich, das war mein Schwager! Ich war an dem Tag an der Nordsee, das kann ich beweisen."
+   ],
+   [
+    "B",
+    "Dann ergänze ich: «Schwager.»"
+   ],
+   [
+    "A",
+    "Aber noch einmal zu dem Zwerg. Warum hat mich denn niemand gefragt?"
+   ],
+   [
+    "B",
+    "Ja, warum eigentlich nicht? Wissen Sie, diese Hefte gibt es schon seit fünfzig Jahren. Jeder Schriftführer hat sie von seinem Vorgänger bekommen und einfach weitergeschrieben. Ich auch. Ehrlich gesagt habe ich mich nie gefragt, wozu."
+   ],
+   [
+    "A",
+    "Gibt es denn so ein Heft über jeden Garten?"
+   ],
+   [
+    "B",
+    "Über alle zweiundsechzig."
+   ],
+   [
+    "A",
+    "Und wo liegen die alle?"
+   ],
+   [
+    "B",
+    "In meiner Küche, im Schrank neben dem Mehl. Der ist abgeschlossen, Herr Pfeiffer. Meistens."
+   ],
+   [
+    "A",
+    "Gibt es denn auch eins über Ihren Garten?"
+   ],
+   [
+    "B",
+    "Über meinen auch. Da steht nur: «Keine besonderen Vorfälle.»"
+   ],
+   [
+    "A",
+    "Und wer hat das geschrieben?"
+   ],
+   [
+    "B",
+    "Na ja… das habe ich selbst geschrieben."
+   ],
+   [
+    "A",
+    "Soso. Frau Lindner, dann mache ich Ihnen einen Vorschlag. Sie senden mir bis Ende der Woche eine Kopie zu. Und bei der nächsten Versammlung beantrage ich, dass jeder sein Heft mit nach Hause nehmen darf. Und dass danach keiner mehr mitschreibt."
+   ],
+   [
+    "B",
+    "Diesen Antrag müssten Sie bis zum fünfzehnten einreichen. Schriftlich, in zwei Exemplaren."
+   ],
+   [
+    "A",
+    "Selbstverständlich. Und was passiert dann mit meinem Antrag?"
+   ],
+   [
+    "B",
+    "Der kommt in Ihre Akte."
+   ]
+  ],
+  "gloss": {
+   "Einsicht": "(Einsicht in die Akte beantragen) pedir ver el expediente",
+   "Kassenwart": "tesorero (de un club)",
+   "Schriftführer": "secretario (el que lleva las actas de un club)",
+   "Einträge": "anotaciones",
+   "Hecke": "cerco vivo, ligustrina",
+   "Vorstand": "comisión directiva",
+   "ergänzen": "agregar, completar",
+   "anwesend": "presente(s)",
+   "gesamte": "entero, en pleno",
+   "Gartenzwerg": "enanito de jardín",
+   "Zweck": "finalidad, para qué",
+   "Vorgänger": "antecesor",
+   "Vorfälle": "incidentes, novedades",
+   "Versammlung": "asamblea",
+   "einreichen": "presentar (un escrito)",
+   "Exemplaren": "(in zwei Exemplaren) por duplicado"
+  },
+  "questions": [
+   [
+    "Woher weiß Herr Pfeiffer von dem Heft?",
+    [
+     "Frau Lindner hat ihm einen Brief geschrieben",
+     "Es lag offen auf dem Tisch des Vorstands",
+     "Er hat es bei der Versammlung gesehen",
+     "Der Kassenwart hat ihm davon erzählt"
+    ],
+    "Der Kassenwart hat ihm davon erzählt"
+   ],
+   [
+    "Was geschieht mit dem Eintrag über die Hecke?",
+    [
+     "Er bleibt stehen und wird ergänzt",
+     "Er wird sofort aus dem Heft gestrichen",
+     "Der Vorstand misst am nächsten Tag noch einmal",
+     "Herr Pfeiffer muss die Hecke schneiden"
+    ],
+    "Er bleibt stehen und wird ergänzt"
+   ],
+   [
+    "Warum ärgert ihn der Eintrag vom dritten Juni?",
+    [
+     "Das Datum des Festes stimmt nicht",
+     "Der Vorstand hat selbst mitgefeiert",
+     "Er war an diesem Abend gar nicht im Garten",
+     "Sein Name ist falsch geschrieben"
+    ],
+    "Der Vorstand hat selbst mitgefeiert"
+   ],
+   [
+    "Warum hat Frau Lindner die Hefte weitergeführt?",
+    [
+     "Das Gesetz verlangt es von jedem Verein",
+     "Es gab früher viele Diebstähle",
+     "Man hat es eben immer so gemacht",
+     "Die Mitglieder haben sie darum gebeten"
+    ],
+    "Man hat es eben immer so gemacht"
+   ],
+   [
+    "Was ist an Frau Lindners eigenem Heft komisch?",
+    [
+     "Es ist viel dicker als alle anderen Hefte",
+     "Sie hat es schon vor Jahren verloren",
+     "Darin geht es fast nur um ihre Lieder",
+     "Den Eintrag hat sie selbst geschrieben"
+    ],
+    "Den Eintrag hat sie selbst geschrieben"
+   ]
+  ],
+  "vf": [
+   [
+    "Frau Lindner liest ihm die Einträge am Telefon vor.",
+    "richtig",
+    "Ich bitte Sie, mir die Einträge vorzulesen. […] Aber gut, weil Sie es sind."
+   ],
+   [
+    "Die Hefte gibt es erst seit ein paar Jahren.",
+    "falsch",
+    "diese Hefte gibt es schon seit fünfzig Jahren"
+   ],
+   [
+    "Herr Pfeiffer möchte eine Kopie seines Heftes haben.",
+    "richtig",
+    "Sie senden mir bis Ende der Woche eine Kopie zu."
+   ],
+   [
+    "Herr Pfeiffer hat sich schon einmal über einen Nachbarn beschwert.",
+    "steht nicht im Text"
+   ],
+   [
+    "Der Verein hat über jeden Garten ein Heft.",
+    "richtig",
+    "Über alle zweiundsechzig."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "In die, von der mir der Kassenwart gestern beim dritten Bier erzählt hat.",
+    "Streichen darf ich nichts, ich kann es nur ergänzen.",
+    "Sie waren doch selbst da!",
+    "Jeder Schriftführer hat sie von seinem Vorgänger bekommen und einfach weitergeschrieben. Ich auch. Ehrlich gesagt habe ich mich nie gefragt, wozu.",
+    "das habe ich selbst geschrieben."
+   ],
+   "vf": [
+    "Ich bitte Sie, mir die Einträge vorzulesen. […] Aber gut, weil Sie es sind.",
+    "diese Hefte gibt es schon seit fünfzig Jahren",
+    "Sie senden mir bis Ende der Woche eine Kopie zu.",
+    "",
+    "Über alle zweiundsechzig."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -43,5 +330,114 @@
   "t": "Du hast erfahren, dass eine Behörde oder eine Firma viele Daten über dich gespeichert hat. Schreib einen formellen Brief: Beantrage Einsicht, nenn das Recht oder das Interesse, auf das du dich berufst, stell drei konkrete Fragen, setz eine Frist und bitte um eine Bestätigung.",
   "es": "Carta formal: pedís ver los datos que guardaron sobre vos, en qué te apoyás, tres preguntas concretas, un plazo y un acuse de recibo. Usá *beantragen, mitteilen, erhalten, umgehend*.",
   "model": "Betreff: Antrag auf Einsicht in meine gespeicherten Daten\n\nSehr geehrte Damen und Herren,\n\nseit 2019 bin ich Kundin Ihres Unternehmens. Vor Kurzem habe ich der Presse entnommen, dass Sie auch nach dem Ende eines Vertrags Daten Ihrer Kunden speichern. Hiermit beantrage ich daher Einsicht in alle Informationen, die Sie über mich besitzen. Ich berufe mich dabei auf mein gesetzliches Recht auf Auskunft.\n\nInsbesondere bitte ich Sie, mir Folgendes mitzuteilen: Erstens, welche Daten über mich gespeichert sind und seit wann. Zweitens, zu welchem Zweck sie verwendet werden. Drittens, ob und an wen sie weitergegeben wurden.\n\nSollten einzelne Angaben falsch sein, behalte ich mir vor, ihre Korrektur zu verlangen. Daten, die für den Vertrag nicht mehr notwendig sind, bitte ich zu löschen und mir die Löschung schriftlich zu bestätigen.\n\nIhre Antwort erwarte ich innerhalb eines Monats, spätestens jedoch bis zum 15. Juni. Eine Kopie meines Ausweises liegt diesem Schreiben bei. Bitte bestätigen Sie mir umgehend den Eingang meines Antrags.\n\nFalls für die Bearbeitung weitere Unterlagen erforderlich sind, stehe ich Ihnen gern zur Verfügung.\n\nVielen Dank im Voraus für Ihre Mühe.\n\nMit freundlichen Grüßen\nFlorencia Aguirre"
+ },
+ "breve": {
+  "title": "Nachricht vom Stadtarchiv",
+  "genre": "förmliche Nachricht auf der Mailbox",
+  "es": "Una empleada del archivo municipal deja un mensaje formal: encontró el expediente que pidió el señor Amsler y le da un turno.",
+  "speaker": "Frau Keller, Stadtarchiv",
+  "voice": 1,
+  "text": [
+   "Guten Tag, Herr Amsler, hier spricht Keller vom Stadtarchiv. Ich beziehe mich auf Ihr Schreiben vom vierten März, in dem Sie Einsicht in die Akte Ihres Großvaters beantragt haben.",
+   "Ich freue mich, Ihnen mitteilen zu können, dass wir die Akte gefunden haben. Sie umfasst einhundertsechsunddreißig Seiten. Zwei Blätter dürfen wir Ihnen leider nicht zeigen, da dort andere Personen genannt werden.",
+   "Sie können die Akte am achtzehnten März ab zehn Uhr im Lesesaal einsehen. Bitte bringen Sie Ihren Ausweis und die Geburtsurkunde Ihres Vaters mit. Die Einsicht ist kostenlos, für jede Kopie berechnen wir dreißig Cent.",
+   "Sollten Sie verhindert sein, so bitte ich Sie, den Termin bis spätestens Freitag abzusagen. Sie erreichen mich vormittags unter der Durchwahl vierundfünfzig. Vielen Dank und auf Wiederhören."
+  ],
+  "tabella": [
+   [
+    "Herr Amsler hat geschrieben am",
+    "4. März",
+    [
+     "vierter März",
+     "vierten März",
+     "4.3."
+    ]
+   ],
+   [
+    "Zahl der Seiten",
+    "136",
+    [
+     "einhundertsechsunddreißig",
+     "hundertsechsunddreißig"
+    ]
+   ],
+   [
+    "Termin im Lesesaal am",
+    "18. März",
+    [
+     "achtzehnter März",
+     "achtzehnten März",
+     "18.3."
+    ]
+   ],
+   [
+    "Preis pro Kopie (Cent)",
+    "30",
+    [
+     "dreißig",
+     "30 Cent",
+     "dreißig Cent",
+     "0,30"
+    ]
+   ],
+   [
+    "Durchwahl von Frau Keller",
+    "54",
+    [
+     "vierundfünfzig"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Es geht um die Akte des Großvaters.",
+    true
+   ],
+   [
+    "Frau Keller schickt die Akte mit der Post.",
+    false
+   ],
+   [
+    "Einen Teil der Akte darf Herr Amsler nicht sehen.",
+    true
+   ],
+   [
+    "Für die Einsicht muss man etwas bezahlen.",
+    false
+   ],
+   [
+    "Frau Keller ist nur nachmittags zu erreichen.",
+    false
+   ],
+   [
+    "Herr Amsler soll einen Ausweis mitbringen.",
+    true
+   ]
+  ],
+  "gloss": {
+   "beziehe mich auf": "(sich beziehen auf) hacer referencia a",
+   "umfasst": "abarca, tiene",
+   "einsehen": "consultar (un documento)",
+   "Geburtsurkunde": "partida de nacimiento",
+   "verhindert": "(verhindert sein) no poder ir",
+   "Durchwahl": "interno (del teléfono)"
+  },
+  "citas": {
+   "tabella": [
+    "Ich beziehe mich auf Ihr Schreiben vom vierten März, in dem Sie Einsicht in die Akte Ihres Großvaters beantragt haben.",
+    "Sie umfasst einhundertsechsunddreißig Seiten.",
+    "Sie können die Akte am achtzehnten März ab zehn Uhr im Lesesaal einsehen.",
+    "Die Einsicht ist kostenlos, für jede Kopie berechnen wir dreißig Cent.",
+    "Sie erreichen mich vormittags unter der Durchwahl vierundfünfzig."
+   ],
+   "info": [
+    "Ich beziehe mich auf Ihr Schreiben vom vierten März, in dem Sie Einsicht in die Akte Ihres Großvaters beantragt haben.",
+    "Sie können die Akte am achtzehnten März ab zehn Uhr im Lesesaal einsehen.",
+    "Zwei Blätter dürfen wir Ihnen leider nicht zeigen, da dort andere Personen genannt werden.",
+    "Die Einsicht ist kostenlos, für jede Kopie berechnen wir dreißig Cent.",
+    "Sie erreichen mich vormittags unter der Durchwahl vierundfünfzig.",
+    "Bitte bringen Sie Ihren Ausweis und die Geburtsurkunde Ihres Vaters mit."
+   ]
+  }
  }
 }

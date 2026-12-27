@@ -62,7 +62,8 @@ WEEK = {
                     ["Das Büro *des Kollegen* ist im zweiten Stock.", "La oficina del compañero está en el segundo piso."],
                     ["Die Meinung *des Kunden* ist wichtig.", "La opinión del cliente es importante."],
                 ],
-                "warn": "*Anna**'s*** es del inglés. En alemán va sin apóstrofo.",
+                "warn": ("*Anna**'s*** es del inglés. En alemán va sin apóstrofo. Solo se acepta en el nombre de "
+    "un negocio, como *Eva's Blumenladen*, y así lo vas a ver en carteles."),
                 "q": [
                     q("«la valija de Peter»", "Peters Koffer", ["Peters Koffer", "Peter's Koffer", "Peter Koffer"],
                       why="El dueño va adelante con una *-s* pegada y sin apóstrofo: *Peters Koffer*. *Peter's* es del inglés."),
@@ -72,7 +73,9 @@ WEEK = {
             },
             {
                 "h": "El adjetivo en genitivo: siempre -en",
-                "r": "El adjetivo lleva siempre *-en*: *wegen des schlecht**en** Wetters*, *die Farbe der neu**en** Tasche*. No hay nada que elegir.",
+                "r": ("Cuando delante hay un artículo o *mein*, *dein* y los demás, el adjetivo lleva *-en*: "
+    "*wegen des schlecht**en** Wetters*, *die Farbe der neu**en** Tasche*. No hay nada que "
+    "elegir."),
                 "ex": [
                     ["wegen *des schlechten* Wetter*s*", "por el mal tiempo"],
                     ["die Abfahrt *des letzten* Zug*es*", "la salida del último tren"],
@@ -100,7 +103,8 @@ WEEK = {
                     ["*Trotz des* Regen*s* sind wir spazieren gegangen.", "A pesar de la lluvia salimos a caminar."],
                     ["*Trotz der* langen Wartezeit war der Service gut.", "A pesar de la larga espera, la atención fue buena."],
                 ],
-                "warn": "Van con una cosa. Si lo que sigue tiene un verbo, es *weil*: ***weil** es regnet*.",
+                "warn": ("*Wegen* y *trotz* van con una cosa, no con un verbo. Si la causa tiene verbo, es "
+    "*weil*: ***weil** es regnet*."),
                 "more": [
                     "En el habla vas a oír *wegen dem Wetter* (con dativo). Es muy común, pero en lo escrito va genitivo: *wegen des Wetters*.",
                     "Con pronombres hay formas especiales: *meinetwegen* (por mí; también «por mí, está bien»), *deinetwegen* (por vos, por tu culpa).",
@@ -216,7 +220,7 @@ WEEK = {
     "vocab": [
         ["die Verspätung", "el retraso, la demora", "Der Zug hat zwanzig Minuten Verspätung."],
         ["ausfallen", "cancelarse, suspenderse", "Wegen des Streiks fällt der Flug aus."],
-        ["der Anschluss", "la conexión, el combinado (tren, vuelo)", "Ich habe meinen Anschluss in Frankfurt verpasst."],
+        ["der Anschluss", "la conexión, la combinación (tren, vuelo)", "Ich habe meinen Anschluss in Frankfurt verpasst."],
         ["der Bahnsteig", "el andén", "Bitte warten Sie auf dem Bahnsteig, bis der Zug hält."],
         ["der Streik", "la huelga, el paro", "Der Streik dauert bis Mittwoch."],
         ["die Durchsage", "el anuncio por altoparlante", "Haben Sie die Durchsage verstanden?"],

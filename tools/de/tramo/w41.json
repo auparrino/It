@@ -2,6 +2,244 @@
  "week": 41,
  "level": "C1",
  "fuente": "w-41",
+ "ascolto": {
+  "title": "Ein Karton voller Teelöffel",
+  "genre": "Gespräch in der Familie",
+  "es": "Una nieta ayuda al abuelo a ordenar el garaje, en el este de Alemania. Una caja con cucharitas lo hace contar algo que la familia no sabía.",
+  "speakers": [
+   "Jule, Enkelin",
+   "Opa Horst"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Opa, was ist das denn hier? Ein Karton voller Teelöffel?"
+   ],
+   [
+    "B",
+    "Zeig mal. Ach, die habe ich ja ewig nicht gesehen. Die sind aus dem Betrieb, aus der Kantine."
+   ],
+   [
+    "A",
+    "Hast du die geklaut?"
+   ],
+   [
+    "B",
+    "Gerettet. An dem Tag, an dem sie die Kantine ausgeräumt haben, lag alles im Container vor der Fabrik. Teller, Töpfe, Löffel. Da habe ich halt zugegriffen."
+   ],
+   [
+    "A",
+    "Wann war das?"
+   ],
+   [
+    "B",
+    "Im Frühjahr zweiundneunzig. Da waren wir noch vierzig Leute. Drei Jahre vorher waren wir achthundert."
+   ],
+   [
+    "A",
+    "Achthundert? In einer Möbelfabrik?"
+   ],
+   [
+    "B",
+    "Wir haben Schränke für das ganze Land gebaut. Und dann kam das neue Geld, und auf einmal wollte jeder einen Schrank aus dem Westen. Ich übrigens auch, das gebe ich zu."
+   ],
+   [
+    "A",
+    "Moment. Du hast Schränke gebaut und dir einen Schrank aus dem Westen gekauft?"
+   ],
+   [
+    "B",
+    "Na ja, deine Oma wollte den. Aber getragen habe ich ihn, und stolz war ich auch. Tja. Und ein Jahr später hat man uns erklärt, infolge der geringen Nachfrage sei der Betrieb leider nicht zu retten. Das weiß ich noch wörtlich."
+   ],
+   [
+    "A",
+    "Wer hat euch das erklärt?"
+   ],
+   [
+    "B",
+    "So ein junger Mann aus Hannover. Der war gar nicht unfreundlich. Der hatte bloß keine Ahnung, vor wem er da steht. Dreißig Jahre Arbeit, und er schaut auf die Uhr."
+   ],
+   [
+    "A",
+    "In der Schule haben wir gelernt, dass viele Fabriken aufgrund der alten Maschinen keine Chance hatten."
+   ],
+   [
+    "B",
+    "Das stimmt ja auch. Unsere Säge war älter als ich. Das ist doch das Verrückte: Es stimmt, und es tut trotzdem weh."
+   ],
+   [
+    "A",
+    "Und was hast du danach gemacht?"
+   ],
+   [
+    "B",
+    "Alles Mögliche. Zuerst einen Computerkurs. Dann noch einen Computerkurs. Und dann habe ich vier Jahre lang Pizza ausgefahren, mit fünfzig. Der Chef hätte mein Sohn sein können."
+   ],
+   [
+    "A",
+    "War er denn wenigstens nett?"
+   ],
+   [
+    "B",
+    "Der schon. Der hat immer gefragt, wie man ein richtiges Regal baut. Der hat mir zugehört."
+   ],
+   [
+    "A",
+    "Das hat mir Mama nie erzählt."
+   ],
+   [
+    "B",
+    "Deine Mutter weiß das auch nicht. Ich habe immer gesagt, ich fahre Taxi. Irgendwie klang das besser."
+   ],
+   [
+    "A",
+    "Opa! Warum hast du denn nichts gesagt?"
+   ],
+   [
+    "B",
+    "Hat ja keiner gefragt. Alle haben gesagt: Sei froh, du kannst jetzt nach Italien fahren. Bin ich ja auch. Italien war wunderschön. Aber man kann in Rimini am Strand sitzen und trotzdem an eine Säge denken."
+   ],
+   [
+    "A",
+    "Weißt du was? Im Stadtmuseum suchen sie gerade Leute, die von dieser Zeit erzählen. Und Gegenstände suchen die auch."
+   ],
+   [
+    "B",
+    "Was wollen die denn mit einem Teelöffel?"
+   ],
+   [
+    "A",
+    "Na, genau das, was du mir gerade erzählt hast. Der Löffel allein ist doch langweilig."
+   ],
+   [
+    "B",
+    "Hm. Einen würde ich hergeben. Aber die anderen bleiben hier. Mit denen rühre ich schließlich jeden Morgen meinen Kaffee um."
+   ],
+   [
+    "A",
+    "Du hast doch gesagt, du hättest sie ewig nicht gesehen!"
+   ],
+   [
+    "B",
+    "Die hier nicht. Die guten liegen in der Küche."
+   ]
+  ],
+  "gloss": {
+   "Betrieb": "empresa, fábrica",
+   "Kantine": "comedor de la fábrica",
+   "geklaut": "afanado, robado (coloquial)",
+   "ausgeräumt": "vaciado",
+   "zugegriffen": "(zugreifen) agarrar, aprovechar",
+   "zweiundneunzig": "1992",
+   "geringen": "escasa",
+   "Nachfrage": "demanda",
+   "retten": "salvar",
+   "Ahnung": "(keine Ahnung haben) no tener ni idea",
+   "Säge": "sierra",
+   "ausgefahren": "(Pizza ausfahren) repartir pizza",
+   "Gegenstände": "objetos",
+   "hergeben": "dar, desprenderse de",
+   "rühre": "(umrühren) revolver"
+  },
+  "questions": [
+   [
+    "Woher hat Opa Horst die Teelöffel?",
+    [
+     "Aus einem Hotel am Strand von Rimini",
+     "Aus dem Container vor der Fabrik",
+     "Aus dem Lager des Stadtmuseums",
+     "Aus der Küche seiner Tochter"
+    ],
+    "Aus dem Container vor der Fabrik"
+   ],
+   [
+    "Was gibt er über den Schrank zu?",
+    [
+     "Er hat ihn heimlich aus der Fabrik mitgenommen",
+     "Er hat ihn seiner Frau nie bezahlt",
+     "Er hat selbst einen aus dem Westen gekauft",
+     "Er hat ihn beim Tragen kaputt gemacht"
+    ],
+    "Er hat selbst einen aus dem Westen gekauft"
+   ],
+   [
+    "Was sagt er zu dem Argument mit den alten Maschinen?",
+    [
+     "Es ist richtig, aber es tröstet ihn nicht",
+     "Es stimmt nur für andere Fabriken, nicht für seine",
+     "Es ist eine Lüge aus dem Schulbuch",
+     "Er hört es heute zum ersten Mal"
+    ],
+    "Es ist richtig, aber es tröstet ihn nicht"
+   ],
+   [
+    "Was hat er seiner Tochter nie erzählt?",
+    [
+     "Dass seine Fabrik geschlossen wurde",
+     "Dass er in Italien am Strand war",
+     "Dass er Taxi gefahren ist",
+     "Dass er Pizza ausgefahren hat"
+    ],
+    "Dass er Pizza ausgefahren hat"
+   ],
+   [
+    "Warum passt ein Teelöffel laut Jule ins Museum?",
+    [
+     "Weil er sehr alt und wertvoll ist",
+     "Weil zu ihm eine Geschichte gehört",
+     "Weil das Museum eine alte Küche einrichtet",
+     "Weil es sonst keine mehr davon gibt"
+    ],
+    "Weil zu ihm eine Geschichte gehört"
+   ]
+  ],
+  "vf": [
+   [
+    "Im Frühjahr 1992 arbeiteten in der Fabrik nur noch vierzig Leute.",
+    "richtig",
+    "Da waren wir noch vierzig Leute."
+   ],
+   [
+    "Der junge Mann aus Hannover war unfreundlich.",
+    "falsch",
+    "Der war gar nicht unfreundlich."
+   ],
+   [
+    "Jule arbeitet selbst im Stadtmuseum.",
+    "steht nicht im Text"
+   ],
+   [
+    "Opa Horst will dem Museum alle Löffel geben.",
+    "falsch",
+    "Einen würde ich hergeben. Aber die anderen bleiben hier."
+   ],
+   [
+    "Die Reise nach Italien hat ihm gefallen.",
+    "richtig",
+    "Italien war wunderschön."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "An dem Tag, an dem sie die Kantine ausgeräumt haben, lag alles im Container vor der Fabrik.",
+    "Und dann kam das neue Geld, und auf einmal wollte jeder einen Schrank aus dem Westen. Ich übrigens auch, das gebe ich zu.",
+    "Das ist doch das Verrückte: Es stimmt, und es tut trotzdem weh.",
+    "Und dann habe ich vier Jahre lang Pizza ausgefahren, mit fünfzig.",
+    "Na, genau das, was du mir gerade erzählt hast. Der Löffel allein ist doch langweilig."
+   ],
+   "vf": [
+    "Da waren wir noch vierzig Leute.",
+    "Der war gar nicht unfreundlich.",
+    "",
+    "Einen würde ich hergeben. Aber die anderen bleiben hier.",
+    "Italien war wunderschön."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -42,5 +280,102 @@
   "t": "In einem Forum wird gefragt: «Wie lange dauert es, bis ein geteiltes Land wieder eins ist?» Schreib einen Beitrag: Gib wieder, was Steffen Mau über den Osten sagt, erklär sein Bild vom Knochen, sag, ob es dich überzeugt, und vergleich mit einer Krise oder einem Bruch in deinem Land.",
   "es": "Aporte a un foro: qué dice Mau del Este, qué significa la imagen del hueso, si te convence, y una comparación con una crisis de tu país. Usá *aufgrund, infolge, angesichts, zufolge*.",
   "model": "Hallo in die Runde,\n\nich habe gerade einen Text über den Soziologen Steffen Mau gelesen und möchte etwas zur Diskussion beitragen. Mau zufolge ist die ostdeutsche Gesellschaft voller Brüche. Er vergleicht sie mit einem Knochen, der zwar geheilt, aber schief zusammengewachsen ist. Von außen sieht man nichts, doch der Mensch bewegt sich anders.\n\nMich überzeugt dieses Bild. Infolge der Privatisierung haben damals sehr viele Leute ihre Arbeit verloren, und mit der Arbeit auch ihren Platz im Leben. Das lässt sich nicht mit einer Tabelle reparieren, in der steht, dass die Renten gestiegen sind. Beides ist wahr: Den meisten geht es besser, und trotzdem fehlt etwas.\n\nIch komme aus Argentinien, und bei uns gibt es einen ähnlichen Bruch. Aufgrund der Krise von 2001 verloren viele Familien ihr Erspartes über Nacht. Seitdem ist über zwanzig Jahre vergangen, aber meine Mutter vertraut noch immer keiner Bank. Statistisch ist diese Krise längst vorbei. In unserer Küche ist sie es nicht.\n\nWie lange dauert es also? Vermutlich so lange, bis die einen erzählen dürfen, ohne dass die anderen sofort mit Zahlen antworten.\n\nViele Grüße\nMarcela"
+ },
+ "breve": {
+  "title": "Erzählcafé im Stadtmuseum",
+  "genre": "Ankündigung im Radio",
+  "es": "Un museo invita por radio a contar cómo fue el último día de trabajo, y pide objetos de las viejas fábricas.",
+  "speaker": "Sprecher",
+  "voice": 0,
+  "text": [
+   "Was haben Sie am Tag nach dem Mauerfall gemacht? Waren Sie bei der Arbeit, im Stau oder einfach im Bett? Das Stadtmuseum sucht Menschen, die erzählen, und Menschen, die zuhören.",
+   "Am neunten November öffnet um fünfzehn Uhr das erste Erzählcafé. Das Thema lautet: Mein letzter Arbeitstag. Angesichts des großen Interesses ist eine Anmeldung nötig, denn der Saal hat nur fünfundvierzig Plätze.",
+   "Außerdem sammelt das Museum Gegenstände aus den Betrieben der Region: Werkzeug, Ausweise, Geschirr. Bitte schicken Sie nichts mit der Post. Bringen Sie Ihr Stück persönlich vorbei, und zwar immer mittwochs. Was Sie uns leihen, bekommen Sie innerhalb eines Jahres zurück.",
+   "Der Eintritt ist frei, Kaffee und Kuchen kosten zusammen vier Euro fünfzig. Anmelden können Sie sich telefonisch oder direkt an der Museumskasse."
+  ],
+  "tabella": [
+   [
+    "Datum des ersten Erzählcafés",
+    "9. November",
+    [
+     "neunter November",
+     "neunten November",
+     "9.11."
+    ]
+   ],
+   [
+    "Plätze im Saal",
+    "45",
+    [
+     "fünfundvierzig"
+    ]
+   ],
+   [
+    "Wochentag für die Gegenstände",
+    "Mittwoch",
+    [
+     "mittwochs"
+    ]
+   ],
+   [
+    "Preis für Kaffee und Kuchen (Euro)",
+    "4,50",
+    [
+     "vier Euro fünfzig",
+     "4 Euro 50",
+     "4,5"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Wer kommen möchte, muss sich anmelden.",
+    true
+   ],
+   [
+    "Der Eintritt kostet vier Euro.",
+    false
+   ],
+   [
+    "Man kann auch kommen, um nur zuzuhören.",
+    true
+   ],
+   [
+    "Gegenstände kann man mit der Post schicken.",
+    false
+   ],
+   [
+    "Das Museum gibt geliehene Gegenstände zurück.",
+    true
+   ],
+   [
+    "Das Erzählcafé findet jede Woche statt.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Mauerfall": "caída del Muro",
+   "Stau": "embotellamiento",
+   "lautet": "es, dice (así se anuncia un título o un tema)",
+   "Werkzeug": "herramientas",
+   "Geschirr": "vajilla",
+   "leihen": "prestar"
+  },
+  "citas": {
+   "tabella": [
+    "Am neunten November öffnet um fünfzehn Uhr das erste Erzählcafé.",
+    "Angesichts des großen Interesses ist eine Anmeldung nötig, denn der Saal hat nur fünfundvierzig Plätze.",
+    "Bringen Sie Ihr Stück persönlich vorbei, und zwar immer mittwochs.",
+    "Der Eintritt ist frei, Kaffee und Kuchen kosten zusammen vier Euro fünfzig."
+   ],
+   "info": [
+    "Angesichts des großen Interesses ist eine Anmeldung nötig, denn der Saal hat nur fünfundvierzig Plätze.",
+    "Der Eintritt ist frei, Kaffee und Kuchen kosten zusammen vier Euro fünfzig.",
+    "Das Stadtmuseum sucht Menschen, die erzählen, und Menschen, die zuhören.",
+    "Bitte schicken Sie nichts mit der Post.",
+    "Was Sie uns leihen, bekommen Sie innerhalb eines Jahres zurück.",
+    ""
+   ]
+  }
  }
 }

@@ -111,13 +111,14 @@
       cellStopOf = extra;
       var base = ["il", "lo", "la", "l", "i", "gli", "le", "un", "una", "alle", "alla", "al", "dalle", "dalla", "dal", "entro", "ogni",
                   "circa", "ore", "euro", "di", "del", "della", "a", "e"];
-      cellStopRe = new RegExp("\\b(" + base.concat(extra.map(plain)).join("|") + ")\\b", "g");
+      // spaces and not \b, which only knows the Latin letters (Greek: «στις», «το»)
+      cellStopRe = new RegExp("(^|\\s)(?:" + base.concat(extra.map(plain)).join("|").replace(/ς/g, "σ") + ")(?=\\s|$)", "g");
     }
     return cellStopRe;
   }
   function cellKey(s) {
-    return plain(s).replace(/(\d)\s*h\s*(\d\d)\b/g, "$1:$2").replace(/(\d)\s*h\b/g, "$1")
-      .replace(/(\d)[:.,](00)\b/g, "$1").replace(/(\d)[:.](\d)/g, "$1 $2").replace(/[^a-z0-9%\s]/g, " ")
+    return plain(s).replace(/ς/g, "σ").replace(/(\d)\s*h\s*(\d\d)\b/g, "$1:$2").replace(/(\d)\s*h\b/g, "$1")
+      .replace(/(\d)[:.,](00)\b/g, "$1").replace(/(\d)[:.](\d)/g, "$1 $2").replace(/[^a-z0-9α-ω%\s]/g, " ")
       .replace(cellStop(), " ")
       .replace(/\s+/g, " ").trim();
   }
@@ -455,7 +456,7 @@
         (tts ? '<div class="row" style="margin-top:10px"><button class="btn" id="trplay">🔊 Escuchar de nuevo con el texto</button><button class="tab" id="trstop">⏹</button></div>' : "") +
         glossHtml(a.gloss) + "</div>" +
         // «Tu amiga no entendió»: contarlo en castellano (mediacion.js, opcional)
-        (rad && root.Mediacion ? root.Mediacion.html(H.state(), "radio:" + cur.week) : "") +
+        // (no summary of what was heard: nobody wanted to write it)
         '<div class="row" style="margin-top:12px"><button class="btn" id="trdone">Listo</button>' +
         (rad ? '<button class="tab" id="trredo">🔁 Responder otra vez</button>' : '<button class="tab" id="trwrite">🖋️ Ir a la tarea</button>') + "</div>";
     }
@@ -485,7 +486,7 @@
     var k = Object.keys(g || {});
     if (!k.length) return "";
     return '<details class="trgloss"><summary>' + esc(title || "Palabras y expresiones") + "</summary><ul>" + k.map(function (w) {
-      return "<li><b" + langAttr() + ">" + esc(w) + "</b> — " + esc(g[w]) + "</li>";
+      return "<li><b" + langAttr() + ">" + esc(w) + "</b> — " + mk(g[w]) + "</li>";
     }).join("") + "</ul></details>";
   }
 
@@ -563,10 +564,11 @@
     return best && best.n >= Math.max(2, (A.length * 2 + Q.length) * 0.34) ? best.f : "";
   }
   // Each answer: the ones missed with what was marked, what goes and where it is said
+  // (d[6]: the piece picked by hand, «citas» in the data; without it, the closest sentence)
   function filas(detail, trozos, dl, title) {
     return '<div class="trf">' + detail.map(function (d) {
       if (d[1]) return '<div class="trf-1 si"><span' + dl + ">" + esc(d[0]) + "</span> ✓</div>";
-      var ev = d[5] === false ? "" : donde(trozos, d[0], d[4] || d[4] === undefined ? d[2] : "");
+      var ev = d[6] || (d[5] === false ? "" : donde(trozos, d[0], d[4] || d[4] === undefined ? d[2] : ""));
       var why = !trozos.length ? "" : d[5] === false ? "El audio no dice eso: fijate en la transcripción, acá abajo, qué dice en su lugar o si no lo nombra." : ev ? "" : "Buscalo en la transcripción, acá abajo.";
       return '<div class="trf-1 no"><b' + dl + ">" + esc(d[0]) + '</b><p class="el-dif">' + (d[3] ? "<s" + dl + ">" + esc(d[3]) + "</s> → " : d[3] == null ? "" : "Sin contestar → ") + "<b" + dl + ">" + esc(d[2]) + "</b></p>" +
         (ev ? "<p>📄 En el audio: <span" + langAttr() + ">«" + esc(ev) + "»</span></p>" : "<p>" + why + "</p>") +
@@ -575,11 +577,11 @@
   }
 
   function deliverAsc() {
-    var a = cur.s.ascolto, ok = 0, detail = [];
+    var a = cur.s.ascolto, ok = 0, detail = [], ci = a.citas || {}, cq = ci.questions || [], cv = ci.vf || [];
     a.questions.forEach(function (q, i) {
       var sel = document.querySelector('input[name="tq' + i + '"]:checked'), right = !!sel && sel.value === q[2];
       if (right) ok++;
-      detail.push([q[0], right, q[2], sel ? sel.value : "", q[1]]);
+      detail.push([q[0], right, q[2], sel ? sel.value : "", q[1], undefined, cq[i]]);
     });
     (a.info || []).forEach(function (v, i) {
       var sel = document.querySelector('input[name="ti' + i + '"]:checked'), right = !!sel && (sel.value === "y") === v[1];
@@ -589,7 +591,7 @@
     (a.info ? [] : a.vf).forEach(function (v, i) {
       var sel = document.querySelector('input[name="tv' + i + '"]:checked'), right = !!sel && sel.value === v[1];
       if (right) ok++;
-      detail.push([v[0], right, v[1], sel ? sel.value : "", null, !/non si|não se|no se|nicht|δεν/i.test(v[1])]);
+      detail.push([v[0], right, v[1], sel ? sel.value : "", null, !/non si|não se|no se|nicht|δεν/i.test(v[1]), cv[i]]);
     });
     var n = a.questions.length + (a.info ? a.info.length : a.vf.length), pct = Math.round(ok / n * 100);
     stop();
@@ -654,17 +656,17 @@
   }
 
   function deliverBrv() {
-    var b = cur.s.breve, ok = 0, detail = [];
+    var b = cur.s.breve, ok = 0, detail = [], ci = b.citas || {}, ct = ci.tabella || [], cn = ci.info || [];
     b.tabella.forEach(function (c, i) {
       var inp = document.querySelector('[data-cell="' + i + '"]'), right = !!inp && cellOk(inp.value, c);
       if (right) ok++;
-      detail.push([c[0], right, c[1], inp ? inp.value.trim() : ""]);
+      detail.push([c[0], right, c[1], inp ? inp.value.trim() : "", undefined, undefined, ct[i]]);
     });
     var yes = LG().code === "pt" ? ["Diz", "Não diz"] : ["Lo dice", "No lo dice"];
     b.info.forEach(function (v, i) {
       var sel = document.querySelector('input[name="tb' + i + '"]:checked'), right = !!sel && (sel.value === "y") === v[1];
       if (right) ok++;
-      detail.push([v[0], right, v[1] ? yes[0] : yes[1], sel ? sel.value === "y" ? yes[0] : yes[1] : "", null, v[1]]);
+      detail.push([v[0], right, v[1] ? yes[0] : yes[1], sel ? sel.value === "y" ? yes[0] : yes[1] : "", null, v[1], cn[i]]);
     });
     var n = b.tabella.length + b.info.length, pct = Math.round(ok / n * 100);
     stop();
@@ -932,7 +934,6 @@
       on("trdeliver", screen === "tramo-brv" ? deliverBrv : deliverAsc);
       on("trwrite", function () { open("scr", cur.week, cur.from); });
       on("trredo", function () { open(cur.kind, cur.week, cur.from); root.scrollTo(0, 0); });
-      if (root.Mediacion) root.Mediacion.wire();
       document.querySelectorAll("[data-trrate]").forEach(function (b) {
         b.onclick = function () { cur.rate = +b.dataset.trrate; stop(); H.render(); };
       });

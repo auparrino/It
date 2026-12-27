@@ -134,6 +134,258 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Auf Seite vierzig, seit November",
+  "genre": "Gespräch unter Freunden",
+  "es": "Dos amigos están en la puerta, a punto de tocar el timbre: hoy el grupo de lectura habla de «La montaña mágica», de Thomas Mann. Uno de los dos tiene algo que confesar.",
+  "speakers": [
+   "Jochen",
+   "Katrin"
+  ],
+  "sexes": [
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Katrin, warte mal kurz, bevor du klingelst. Ich muss dir etwas gestehen."
+   ],
+   [
+    "B",
+    "Du hast den Wein vergessen."
+   ],
+   [
+    "A",
+    "Nein, den Wein habe ich. Ich habe das Buch nicht gelesen."
+   ],
+   [
+    "B",
+    "Den «Zauberberg»? Jochen, wir hatten drei Monate Zeit! Das war doch deine Idee!"
+   ],
+   [
+    "A",
+    "Ich weiß. Ich bin auf Seite vierzig. Seit November."
+   ],
+   [
+    "B",
+    "Und was willst du da drin gleich sagen?"
+   ],
+   [
+    "A",
+    "Na ja, ich habe mir eine Zusammenfassung angehört. Elf Minuten, beim Kochen. Junger Mann besucht seinen Cousin im Sanatorium, will drei Wochen bleiben und bleibt sieben Jahre. Das ist doch das Wesentliche, oder?"
+   ],
+   [
+    "B",
+    "Das ist, als würdest du mir erzählen, du warst in Italien, weil dir jemand eine Postkarte geschickt hat."
+   ],
+   [
+    "A",
+    "Komm, übertreib mal nicht. Ich weiß, worum es geht, und ich kenne das Ende, womit ich schon mehr weiß als Stefan. Der liest immer nur, was hinten auf dem Buch steht."
+   ],
+   [
+    "B",
+    "Wobei Stefan das wenigstens zugibt."
+   ],
+   [
+    "A",
+    "Autsch. Aber im Ernst, Katrin: Was hast du denn davon, dass du alle tausend Seiten gelesen hast? Was weißt du jetzt, was ich nicht weiß?"
+   ],
+   [
+    "B",
+    "Hm. Gute Frage. Wissen… eigentlich gar nicht so viel. Es passiert ja fast nichts. Die liegen auf dem Balkon, messen Fieber und essen fünfmal am Tag."
+   ],
+   [
+    "A",
+    "Siehst du!"
+   ],
+   [
+    "B",
+    "Nein, warte. Genau das ist es ja. Am Anfang habe ich mich furchtbar gelangweilt, weshalb ich nach hundert Seiten fast aufgehört hätte. Und dann, so um Seite dreihundert, habe ich gemerkt, dass ich gar nicht mehr sagen kann, wie viel Zeit vergangen ist. Im Buch nicht, und bei mir auch nicht. Der junge Mann verliert da oben das Gefühl für die Zeit, und ich habe es mit ihm verloren. Das kann dir keiner in elf Minuten erzählen."
+   ],
+   [
+    "A",
+    "Okay. Das kam in meiner Zusammenfassung nicht vor."
+   ],
+   [
+    "B",
+    "Eben. Das kommt in keiner vor."
+   ],
+   [
+    "A",
+    "Und gab es nichts, was dich genervt hat?"
+   ],
+   [
+    "B",
+    "Doch, natürlich! Zwei Herren streiten sich da seitenlang über Gott und die Welt, und am Ende wusste ich nicht einmal mehr, wem ich recht gebe."
+   ],
+   [
+    "A",
+    "Weißt du, was das Schlimme ist? Mit zwanzig habe ich ganze Nächte durchgelesen. Und jetzt lese ich eine Seite, und nach der Hälfte greift meine Hand ganz allein zum Handy. Ich merke das gar nicht. Plötzlich sehe ich ein Video über Waschbären."
+   ],
+   [
+    "B",
+    "Das kenne ich. Bei mir waren es Kuchenrezepte."
+   ],
+   [
+    "A",
+    "Und wie hast du es dann geschafft?"
+   ],
+   [
+    "B",
+    "Ganz einfach: Ich habe im Bus gelesen. Zwanzig Minuten hin, zwanzig Minuten zurück, und das Handy lag unten in der Tasche, unter den Äpfeln. Die erste Woche war schrecklich. In der dritten habe ich zweimal meine Haltestelle verpasst."
+   ],
+   [
+    "A",
+    "Das ist ein gutes Zeichen, oder?"
+   ],
+   [
+    "B",
+    "Das beste. Also, was machen wir jetzt? Sagst du es ihnen?"
+   ],
+   [
+    "A",
+    "Muss ich? Ich könnte doch einfach nicken und ab und zu «ja, ja, die Zeit» sagen."
+   ],
+   [
+    "B",
+    "Könntest du. Aber ich sitze daneben, und ich lache dann."
+   ],
+   [
+    "A",
+    "Na gut. Dann sage ich eben die Wahrheit: Ich bin auf Seite vierzig, und ich bleibe dran."
+   ],
+   [
+    "B",
+    "Und weißt du, was passieren wird? Stefan wird erleichtert sein. Und Monika auch. Die hat mich gestern angerufen und gefragt, ob der Cousin am Ende eigentlich gesund wird."
+   ],
+   [
+    "A",
+    "Nein!"
+   ],
+   [
+    "B",
+    "Doch. Und Peter kann heute leider nicht kommen, er schreibt, er habe plötzlich Rückenschmerzen."
+   ],
+   [
+    "A",
+    "Dann hat es ja außer dir keiner gelesen!"
+   ],
+   [
+    "B",
+    "Willkommen im Lesekreis. Und jetzt klingel endlich, der Wein wird warm."
+   ]
+  ],
+  "gloss": {
+   "gestehen": "confesar",
+   "Zusammenfassung": "resumen",
+   "Wesentliche": "(das Wesentliche) lo esencial",
+   "womit": "con lo cual",
+   "wobei": "aunque, si bien",
+   "weshalb": "por lo cual",
+   "zugibt": "(zugeben) admitir",
+   "Waschbären": "mapaches",
+   "Haltestelle": "parada",
+   "verpasst": "(die Haltestelle verpassen) pasarse de parada",
+   "dran": "(dranbleiben) seguir, no aflojar",
+   "erleichtert": "aliviado",
+   "Lesekreis": "grupo de lectura"
+  },
+  "questions": [
+   [
+    "Was gesteht Jochen vor der Tür?",
+    [
+     "Er hat den Wein zu Hause vergessen",
+     "Er hat das falsche Buch gekauft",
+     "Er hat das Buch kaum angefangen",
+     "Er möchte den Lesekreis verlassen"
+    ],
+    "Er hat das Buch kaum angefangen"
+   ],
+   [
+    "Was will Katrin mit der Postkarte aus Italien sagen?",
+    [
+     "Eine Zusammenfassung ersetzt das Lesen nicht",
+     "Reisen ist schöner, als dicke Bücher zu lesen",
+     "Jochen soll ihr öfter eine Karte schreiben",
+     "Der Roman spielt gar nicht in Italien"
+    ],
+    "Eine Zusammenfassung ersetzt das Lesen nicht"
+   ],
+   [
+    "Was hat Katrin beim Lesen erlebt?",
+    [
+     "Sie war schon von der ersten Seite an begeistert",
+     "Sie verlor wie die Hauptfigur das Zeitgefühl",
+     "Sie konnte nachts nicht mehr schlafen",
+     "Sie bekam Lust auf eine Reise in die Berge"
+    ],
+    "Sie verlor wie die Hauptfigur das Zeitgefühl"
+   ],
+   [
+    "Wie hat sie das dicke Buch geschafft?",
+    [
+     "Sie hat nur die wichtigsten Kapitel gelesen",
+     "Sie hat ihr Handy verkauft",
+     "Sie hat es beim Kochen gehört",
+     "Sie hat jeden Tag unterwegs gelesen"
+    ],
+    "Sie hat jeden Tag unterwegs gelesen"
+   ],
+   [
+    "Warum braucht sich Jochen nicht zu schämen?",
+    [
+     "Die anderen reden lieber über den Wein als über Bücher",
+     "Die anderen haben es auch nicht gelesen",
+     "Stefan hat das Buch auch schrecklich gefunden",
+     "Heute kommt außer ihnen niemand"
+    ],
+    "Die anderen haben es auch nicht gelesen"
+   ]
+  ],
+  "vf": [
+   [
+    "Jochen hatte dieses Buch selbst vorgeschlagen.",
+    "richtig",
+    "Das war doch deine Idee!"
+   ],
+   [
+    "Katrin hat das Buch von Anfang an gern gelesen.",
+    "falsch",
+    "Am Anfang habe ich mich furchtbar gelangweilt"
+   ],
+   [
+    "Der Lesekreis trifft sich immer bei Monika.",
+    "steht nicht im Text"
+   ],
+   [
+    "Früher hat Jochen nachts lange gelesen.",
+    "richtig",
+    "Mit zwanzig habe ich ganze Nächte durchgelesen."
+   ],
+   [
+    "Stefan behauptet, er habe das ganze Buch gelesen.",
+    "falsch",
+    "Wobei Stefan das wenigstens zugibt."
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Ich bin auf Seite vierzig. Seit November.",
+    "Das kann dir keiner in elf Minuten erzählen.",
+    "Der junge Mann verliert da oben das Gefühl für die Zeit, und ich habe es mit ihm verloren.",
+    "Ganz einfach: Ich habe im Bus gelesen.",
+    "Dann hat es ja außer dir keiner gelesen!"
+   ],
+   "vf": [
+    "Das war doch deine Idee!",
+    "Am Anfang habe ich mich furchtbar gelangweilt",
+    "",
+    "Mit zwanzig habe ich ganze Nächte durchgelesen.",
+    "Wobei Stefan das wenigstens zugibt."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -184,5 +436,113 @@
   "t": "Schreib für eine Schulzeitschrift eine Zusammenfassung des Artikels: worum es geht, welche Rolle die Geschichte aus der Antike spielt, was die Forschung sagt, welche Gegenargumente genannt werden und zu welchem Schluss der Text kommt. Sachlich, mit eigenen Worten, mit Verweisen wie «laut» oder «zufolge».",
   "es": "Resumen del artículo para una revista escolar: tema, para qué sirve la historia de la Antigüedad, qué dice la investigación, qué se responde y a qué conclusión llega. Con tus palabras, sin opinar, usando *laut*, *zufolge* y sustantivos en vez de verbos.",
   "model": "Der Artikel geht der Frage nach, ob die digitalen Medien unsere Fähigkeit zum Lesen verändern. Zu Beginn erinnert der Autor an einen Dialog von Platon, in dem bereits die Schrift als Gefahr für das Gedächtnis dargestellt wird. Diese Geschichte aus der Antike dient als Warnung vor voreiligen Urteilen: Neue Medien wurden schon immer kritisiert, und dennoch war die Kritik nicht ganz falsch, denn jeder Gewinn bringt auch einen Verlust mit sich.\n\nAnschließend wird erklärt, dass das Lesen im Unterschied zum Sprechen nicht angeboren ist. Laut der Forscherin Maryanne Wolf muss das Gehirn dafür verschiedene Bereiche neu miteinander verbinden. Beim «tiefen Lesen» nimmt man nicht nur Informationen auf, sondern denkt mit und fühlt sich in andere ein. Am Bildschirm fehlt dafür häufig die Zeit. Studien zufolge ist das Verständnis längerer Texte auf Papier etwas besser, und viele Menschen merken nicht, wie wenig sie digital behalten.\n\nAllerdings nennt der Autor auch Gegenargumente. Insgesamt wird heute mehr gelesen als früher, und die konzentrierte Lektüre langer Romane war nie der Normalfall. Im 18. Jahrhundert hielt man sie sogar für schädlich.\n\nDer Artikel kommt zu dem Schluss, dass die Fähigkeit nicht verschwindet, sondern nur aus der Übung gerät. Als Beleg dient ein Versuch von Wolf mit sich selbst: Durch tägliches, bewusst langsames Lesen gewann sie innerhalb von zwei Wochen ihre Konzentration zurück. Tiefes Lesen ist demnach eine Gewohnheit, die sich jeder wieder aneignen kann."
+ },
+ "breve": {
+  "title": "Eine Nacht mit der «Odyssee»",
+  "genre": "Ankündigung der Stadtbibliothek",
+  "es": "Una biblioteca organiza una maratón de lectura en voz alta: un día y una noche, un canto de la Odisea por hora.",
+  "speaker": "Sprecher der Bibliothek",
+  "voice": 0,
+  "text": [
+   "Ein Buch, eine Nacht, eine ganze Stadt: Am zwanzigsten November liest die Stadtbibliothek die «Odyssee» vor, einen Tag und eine Nacht lang. Um achtzehn Uhr geht es los. Zu jeder vollen Stunde beginnt einer der vierundzwanzig Gesänge.",
+   "Dafür werden sechsundneunzig Stimmen gesucht, wobei jeder etwa zehn Minuten liest. Üben muss man nicht, auch Fehler sind willkommen. Anmelden kann man sich bis zum dritten November, allerdings nicht im Internet, sondern nur in der Bibliothek selbst.",
+   "Wer lieber zuhört, kann kommen und gehen, wann er möchte. Bitte bringen Sie ein Kissen mit, denn die Stühle sind hart. Handys bleiben am Eingang, wodurch es im Saal hoffentlich still wird.",
+   "Um Mitternacht gibt es Suppe, um sechs Uhr Frühstück. Beides ist umsonst. Wer alle Gesänge hört, bekommt eine Urkunde. Letztes Jahr waren das drei Personen, und zwei davon haben geschlafen."
+  ],
+  "tabella": [
+   [
+    "Beginn der Lesung (Uhr)",
+    "18",
+    [
+     "achtzehn",
+     "18 Uhr",
+     "achtzehn Uhr",
+     "18:00"
+    ]
+   ],
+   [
+    "Zahl der gesuchten Stimmen",
+    "96",
+    [
+     "sechsundneunzig"
+    ]
+   ],
+   [
+    "Lesezeit pro Person (Minuten)",
+    "10",
+    [
+     "zehn",
+     "zehn Minuten"
+    ]
+   ],
+   [
+    "Anmeldung bis zum",
+    "3. November",
+    [
+     "dritter November",
+     "dritten November",
+     "3.11."
+    ]
+   ],
+   [
+    "Was man mitbringen soll",
+    "Kissen",
+    [
+     "ein Kissen",
+     "das Kissen"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Man muss nicht perfekt vorlesen können.",
+    true
+   ],
+   [
+    "Man kann sich auch im Internet anmelden.",
+    false
+   ],
+   [
+    "Zuhörer dürfen jederzeit gehen.",
+    true
+   ],
+   [
+    "Im Saal darf man das Handy benutzen.",
+    false
+   ],
+   [
+    "Das Frühstück kostet nichts.",
+    true
+   ],
+   [
+    "Die Suppe gibt es um sechs Uhr morgens.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Gesänge": "cantos (las partes de la Odisea)",
+   "wobei": "y en eso, y cada uno… (agrega un detalle)",
+   "allerdings": "eso sí, sin embargo",
+   "Kissen": "almohadón",
+   "wodurch": "con lo cual",
+   "Urkunde": "diploma"
+  },
+  "citas": {
+   "tabella": [
+    "Um achtzehn Uhr geht es los.",
+    "Dafür werden sechsundneunzig Stimmen gesucht, wobei jeder etwa zehn Minuten liest.",
+    "Dafür werden sechsundneunzig Stimmen gesucht, wobei jeder etwa zehn Minuten liest.",
+    "Anmelden kann man sich bis zum dritten November, allerdings nicht im Internet, sondern nur in der Bibliothek selbst.",
+    "Bitte bringen Sie ein Kissen mit, denn die Stühle sind hart."
+   ],
+   "info": [
+    "Üben muss man nicht, auch Fehler sind willkommen.",
+    "Anmelden kann man sich bis zum dritten November, allerdings nicht im Internet, sondern nur in der Bibliothek selbst.",
+    "Wer lieber zuhört, kann kommen und gehen, wann er möchte.",
+    "Handys bleiben am Eingang, wodurch es im Saal hoffentlich still wird.",
+    "Um Mitternacht gibt es Suppe, um sechs Uhr Frühstück. Beides ist umsonst.",
+    "Um Mitternacht gibt es Suppe, um sechs Uhr Frühstück."
+   ]
+  }
  }
 }

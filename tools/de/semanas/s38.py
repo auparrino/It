@@ -129,7 +129,9 @@ WEEK = {
             },
             {
                 "h": "Cuándo: bei, nach, vor, während, seit",
-                "r": "Cada palabra con verbo tiene su par para una cosa. *Nachdem* es *nach*; *bevor*, *vor*; *seitdem*, *seit*; *wenn*, *bei*: ***bei der** Benutzung des Geräts*, al usar el aparato.",
+                "r": ("Cada palabra que va con un verbo tiene su par para ir con una cosa. *Nachdem* pasa a "
+    "*nach*, *bevor* pasa a *vor* y *seitdem*, a *seit*. *Wenn* pasa a *bei*: ***bei der** "
+    "Benutzung des Geräts*, al usar el aparato."),
                 "table": {"head": ["Subordinada", "Preposición", "Ejemplo nominal"], "rows": [
                     ["wenn / als", "bei", "bei der Benutzung des Geräts"],
                     ["nachdem", "nach", "nach der Auswertung der Daten"],
@@ -142,7 +144,7 @@ WEEK = {
                     ["Bevor das Medikament zugelassen wird, wird es getestet. → *Vor der Zulassung* wird das Medikament getestet.", "Antes de su aprobación, el medicamento se prueba."],
                     ["Seit die Firma gegründet wurde, … → *Seit der Gründung* der Firma …", "Desde la fundación de la empresa …"],
                 ],
-                "warn": "*Während* es la misma en las dos, y con una cosa lleva genitivo. Las demás, dativo.",
+                "warn": "*Während* es la misma en las dos, y con una cosa lleva genitivo. Las demás de esta lista llevan dativo.",
                 "q": [
                     q("*Nachdem die Daten ausgewertet waren* → ___ der Auswertung der Daten", "Nach", ["Nach", "Vor", "Bei"],
                       why="*Nachdem* + verbo pasa a *nach* + sustantivo. *Bei* es para lo que pasa a la vez."),
@@ -152,7 +154,9 @@ WEEK = {
             },
             {
                 "h": "Por qué, para qué, cómo: wegen, trotz, zu, durch, ohne",
-                "r": "Lo mismo con las otras. *Weil* es *wegen*; *obwohl*, *trotz*; *indem*, *durch*; y *um … zu* es *zum* o *zur*: ***zur** Lösung des Problems*, para resolver el problema.",
+                "r": ("Con las otras pasa lo mismo. *Weil* pasa a *wegen*, *obwohl* pasa a *trotz* e *indem*, "
+    "a *durch*. *Um … zu* pasa a *zum* o a *zur*: ***zur** Lösung des Problems*, para "
+    "resolver el problema."),
                 "table": {"head": ["Subordinada", "Preposición", "Ejemplo nominal"], "rows": [
                     ["weil", "wegen (+ gen.)", "wegen der hohen Kosten"],
                     ["obwohl", "trotz (+ gen.)", "trotz der guten Ergebnisse"],
@@ -167,7 +171,8 @@ WEEK = {
                     ["Um Energie einzusparen, … → *Zur Einsparung* von Energie …", "Para ahorrar energía …"],
                     ["Indem man Abfall trennt, … → *Durch die Trennung* von Abfall …", "Separando la basura …"],
                 ],
-                "warn": "*Zum* o *zur* depende de la palabra que sigue: *die Lösung*, ***zur***; *der Schutz*, ***zum***.",
+                "warn": ("Que vaya *zum* o *zur* depende de la palabra que sigue. Con *die Lösung* va ***zur***, "
+    "y con *der Schutz*, ***zum***."),
                 "q": [
                     q("*Obwohl die Ergebnisse gut sind* → ___ der guten Ergebnisse", "Trotz", ["Trotz", "Wegen", "Während"],
                       why="*obwohl* + oración se vuelve *trotz* + sustantivo: a pesar de. *wegen* diría lo contrario, la causa."),

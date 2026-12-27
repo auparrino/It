@@ -47,7 +47,9 @@ WEEK = {
             },
             {
                 "h": "Imperativo con du",
-                "r": "A un amigo, sacale *du* y el *-st* a la forma de siempre: *du gehst* da *geh!*, ¡andá!; *du nimmst* da *nimm!*, ¡tomá!",
+                "r": ("A un amigo, sacale *du* y el *-st* a la forma de siempre: *du gehst* da *geh!*, ¡andá!; "
+    "*du nimmst* da *nimm!*, ¡tomá! Si antes del final ya había una *s*, sacá solo la *t*: "
+    "*du liest* da *lies!*, ¡leé!"),
                 "p": ["Los que cambian *a* por *ä* acá vuelven atrás: *du fährst*, pero *fahr!* Los que cambian la *e* la mantienen cambiada: *nimm!*, *lies!*"],
                 "table": {"head": ["Infinitivo", "Presente (du)", "Imperativo (du)"], "rows": [
                     ["gehen", "du gehst", "Geh!"],
@@ -66,7 +68,10 @@ WEEK = {
                     ["*Sei* bitte leise!", "¡Hacé silencio, por favor!"],
                 ],
                 "warn": "No se dice a quién le hablás: *komm!*, y no *komm du!*",
-                "more": ["En registro cuidado a veces se agrega *-e*: *Gehe!*, *Komme!* Es correcto pero suena anticuado. Con los verbos que cambian *e → i* nunca: *Nimm!*, no «Nimme!».", "Si la raíz termina en *-t* o *-d*, esa *-e* va siempre: *Arbeite!*, *Warte!* (esperá)."],
+                "more": [("En registro cuidado a veces se agrega *-e*: *Gehe!*, *Komme!* Es correcto pero suena "
+     "anticuado. Con los verbos que cambian *e → i* nunca: *Nimm!*, no «Nimme!». "),
+    (" Si la raíz termina en *-t* o *-d*, esa *-e* casi siempre va: *Arbeite!*, *Warte!* "
+     "(esperá). Hay excepciones, como *Halt!* (¡pará!).")],
                 "q": [
                     q("Imperativo con *du* de *nehmen*:", "Nimm!", ["Nimm!", "Nehmt!", "Nimmst!"],
                       why="Se saca la *-st* de *du nimmst* y queda *Nimm!*, con la *i*. *Nehmt!* es para varios."),
@@ -102,9 +107,12 @@ WEEK = {
             },
             {
                 "h": "mit dem Bus, mit der U-Bahn",
-                "r": "En qué viajás se dice con *mit*, «con», y el artículo cambia: *ich fahre **mit dem** Bus*, voy en colectivo; ***mit der** U-Bahn*, en subte.",
-                "p": ["Las palabras de *der* y de *das* llevan *dem*; las de *die* llevan *der*. Es una forma nueva del artículo, el dativo, que vas a ver entera en la semana 13. Por ahora aprendé cada transporte con lo suyo.",
-                 "A pie es *zu Fuß*, y con *gehen*: *ich gehe zu Fuß*."],
+                "r": ("Para decir en qué viajás se usa *mit*, «con», y el artículo cambia. «Voy en colectivo» "
+    "es *ich fahre **mit dem** Bus*. «En subte» es ***mit der** U-Bahn*."),
+                "p": [("Las palabras de *der* y de *das* llevan *dem*, y las de *die* llevan *der*. Es una "
+     "forma nueva del artículo, el dativo, que vas a ver entera en la semana 13. Por ahora "
+     "aprendé cada transporte con lo suyo."),
+    "«A pie» es *zu Fuß*, sin *mit*, y va con *gehen*: *ich gehe zu Fuß*."],
                 "table": {"head": ["Nominativo", "Con mit (dativo)", "Castellano"], "rows": [
                     ["der Bus", "mit dem Bus", "en colectivo"],
                     ["der Zug", "mit dem Zug", "en tren"],
@@ -119,7 +127,8 @@ WEEK = {
                     ["Wir fahren *mit der* U-Bahn.", "Vamos en subte."],
                     ["Fährst du *mit dem* Fahrrad? – Nein, ich gehe *zu Fuß*.", "¿Vas en bici? – No, voy a pie."],
                 ],
-                "tip": "*Ich fahre Fahrrad* (ando en bici, la actividad) y *Ich fahre mit dem Fahrrad* (voy en bici a algún lado) son las dos correctas.",
+                "tip": ("*Ich fahre Fahrrad* cuenta lo que hacés: ando en bici. *Ich fahre mit dem Fahrrad* "
+    "cuenta en qué vas a algún lado: voy en bici. Las dos son correctas."),
                 "q": [
                     q("«en tren»", "mit dem Zug", ["mit dem Zug", "mit der Zug", "zu Zug"],
                       why="El medio de transporte va con *mit*, y detrás de *mit* *der Zug* pasa a *dem Zug*."),
@@ -131,9 +140,12 @@ WEEK = {
             },
             {
                 "h": "Subir, bajar, combinar",
-                "r": "Subir a un tren o a un colectivo es *einsteigen*; bajar, *aussteigen*; combinar, *umsteigen*. Los tres se separan: *wo **steige** ich **aus**?*, ¿dónde me bajo?",
-                "p": ["El pedacito dice para dónde vas: *ein*, adentro; *aus*, afuera; *um*, de uno a otro.",
-                 "El colectivo y el tranvía paran en *die Haltestelle*. El tren, en *der Bahnhof*."],
+                "r": ("Al tren o al colectivo te subís con *einsteigen* y te bajás con *aussteigen*. Combinar "
+    "es *umsteigen*. Los tres se separan, y el pedacito se va al final: *wo **steige** ich "
+    "**aus**?*, ¿dónde me bajo?"),
+                "p": ["El pedacito dice para dónde vas. *Ein* es «adentro», *aus* es «afuera» y *um* es pasar de uno a otro.",
+    ("El colectivo y el tranvía paran en *die Haltestelle*, la parada. El tren para en *der "
+     "Bahnhof*, la estación.")],
                 "ex": [
                     ["Wo *steige* ich *aus*?", "¿Dónde me bajo?"],
                     ["*Steigen Sie* am Bahnhof *um*!", "¡Combine en la estación!"],
@@ -141,7 +153,8 @@ WEEK = {
                     ["Die Haltestelle ist hier an der Ecke.", "La parada está acá en la esquina."],
                     ["Der Zug fährt um Viertel nach neun.", "El tren sale a las nueve y cuarto."],
                 ],
-                "warn": "*Aufsteigen* parece «subir», pero es subir a un caballo o ascender de puesto. Al colectivo, *einsteigen*.",
+                "warn": ("*Aufsteigen* parece «subir», pero es subir a un caballo o ascender de puesto. Para el "
+    "colectivo se usa *einsteigen*."),
                 "more": ["*fahren* también es «salir» un tren o un colectivo: *Der Bus fährt um acht*.", "La *S-Bahn* es el tren urbano y suburbano; la *U-Bahn* (*Untergrundbahn*), el subte."],
                 "q": [
                     q("«Combinar» (cambiar de línea) es…", "umsteigen", ["umsteigen", "einsteigen", "aussteigen"],
@@ -176,9 +189,14 @@ WEEK = {
             },
             {
                 "h": "Dar indicaciones",
-                "r": "Con tres palabras mandás a cualquiera a cualquier lado: *geradeaus*, derecho; *links*, a la izquierda; *rechts*, a la derecha. *Gehen Sie geradeaus und dann links*.",
-                "p": ["Para decir dónde doblar: ***an der Ampel***, en el semáforo; ***an der Ecke***, en la esquina; ***an der Kreuzung***, en el cruce. Y «hasta el semáforo», ***bis zur Ampel***.",
-                 "No se cuentan cuadras, se cuentan calles: *die zweite Straße rechts*, la segunda a la derecha."],
+                "r": ("Con tres palabras mandás a cualquiera a cualquier lado. *Geradeaus* es «derecho», "
+    "*links* es «a la izquierda» y *rechts*, «a la derecha». «Siga derecho y después a la "
+    "izquierda» es *Gehen Sie geradeaus und dann links*."),
+                "p": [("Para decir dónde hay que doblar se usa *an der*. «En el semáforo» es ***an der "
+     "Ampel***, «en la esquina» es ***an der Ecke*** y «en el cruce», ***an der Kreuzung***. "
+     "«Hasta el semáforo» es ***bis zur Ampel***."),
+    ("En alemán no se cuentan cuadras, se cuentan las calles que aparecen: *die zweite Straße "
+     "rechts* es «la segunda calle a la derecha».")],
                 "ex": [
                     ["*Gehen Sie geradeaus* bis zur Ampel.", "Siga derecho hasta el semáforo."],
                     ["*An der Ampel* gehen Sie *links*.", "En el semáforo doble a la izquierda."],

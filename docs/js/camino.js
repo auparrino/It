@@ -24,8 +24,8 @@
   /* Los pasos, en orden, y qué misiones junta cada uno. */
   var PASOS = [
     ["leccion", ["lez", "prep"]],
-    ["palabras", ["vocab", "vocab2", "scene"]],
-    ["practica", ["play", "mas", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena", "taller", "crece"]],
+    ["palabras", ["vocab", "vocab2", "vocab3", "scene"]],
+    ["practica", ["play", "mas", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena", "taller", "crece", "pieza", "contesta"]],
     ["caso", ["expediente"]],
     ["enigma", ["enigma"]],
     ["duelo", ["duello", "sentido", "crase"]],

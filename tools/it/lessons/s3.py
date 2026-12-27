@@ -51,11 +51,13 @@ LESSONS = {
     "answer": "Arriva sempre tardi.",
     "options": ["Arriva sempre tardi.", "Arriva sempre tarde.", "Arriva sempre tardo."],
     "why": "*Tardi* es el adverbio, fijo en *-i*. *Tardo* es un adjetivo, «lento» o «tardío»."}],
-  "r": ("Los más usados tienen forma propia. Los que menos se adivinan son *spesso* (seguido, a "
-   "menudo), *subito* (enseguida), *presto* (pronto, temprano), *volentieri* (con gusto), "
-   "*ormai* (ya, a esta altura) y *purtroppo* (lamentablemente)."),
-  "p": [("*Piano* y *forte* sirven para la voz y para la velocidad: *parla piano*, hablá bajito; "
-    "*vai piano*, andá despacio.")],
+  "r": ("Muchas palabras que dicen cómo o cuándo no terminan en *-mente*, y se aprenden una por "
+    "una. Las que menos se adivinan son *spesso* (seguido, a menudo), *subito* (enseguida), "
+    "*volentieri* (con gusto) y *purtroppo* (lamentablemente)."),
+  "p": [("*Presto* es «pronto» y también «temprano»: *mi alzo presto*, me levanto temprano. "
+     "*Ormai* es «ya», cuando querés decir «a esta altura»: *ormai è tardi*, ya es tarde."),
+    ("*Piano* y *forte* sirven para la voz y para la velocidad: *parla piano*, hablá bajito; "
+     "*vai piano*, andá despacio.")],
   "table": {"head": ["Adverbio", "Significa", "Ejemplo"],
    "rows": [["bene", "bien", "Canta *bene*."],
     ["male", "mal", "Scrive *male*."],
@@ -154,9 +156,9 @@ LESSONS = {
     "answer": "semmai",
     "options": ["semmai", "insomma", "dunque"],
     "why": "*Semmai* da vuelta la cosa: «en todo caso, vos». *Insomma* resume y *dunque* concluye."}],
-  "r": ("Estas palabras no agregan información, ordenan la charla. *Dunque* arranca o retoma, "
-   "«bueno»; *insomma* resume, «en fin»; *in effetti* te da la razón, «la verdad que sí»; "
-   "*tra l'altro* suma algo, «además»."),
+  "r": ("Estas palabras no agregan información: ordenan la charla. *Dunque* arranca o retoma, "
+    "como nuestro «bueno». *Insomma* resume, como «en fin». *In effetti* le da la razón al "
+    "otro: «la verdad que sí». *Tra l'altro* suma algo más: «además»."),
   "p": ["No hace falta que las uses todas. Elegí dos y probalas esta semana."],
   "table": {"head": ["Marcador", "Significa", "Ejemplo"],
    "rows": [["dunque", "bueno, entonces (para retomar)", "*Dunque*, cominciamo."],
@@ -172,7 +174,8 @@ LESSONS = {
    ["Com'è andata? — *Insomma*, non benissimo.", "¿Cómo te fue? — Más o menos, no muy bien."],
    ["È caro. — *In effetti*, costa troppo.", "Es caro. — La verdad que sí, sale demasiado."],
    ["Ti è piaciuto? — *Altro che*!", "¿Te gustó? — ¡Y cómo!"]],
-  "tip": "*insomma* solo, con tono dudoso, es «más o menos, no tanto»: *Ti piace? — Insomma...*"},
+  "tip": ("Si te preguntan algo y contestás *insomma* solo, con tono de duda, quiere decir «más o "
+    "menos»: *Ti piace? — Insomma…*")},
 
  {"h": "Forse è a casa; può darsi che sia a casa",
   "q": [{"prompt": "Elegí la que va.",
@@ -215,9 +218,10 @@ LESSONS = {
     " sarà a quest'ora?* (¿quién será a esta hora?).")]},
 
  {"h": "Appunto, eppure, magari: qué pensás",
-  "r": ("No dicen cómo se hace algo, sino qué pensás. *Appunto* es «justamente»; *eppure*, «y sin"
-   " embargo»; *magari*, «capaz que»; *mica*, «para nada»."),
-  "p": ["*Magari* solo es otra cosa: *magari!*, ¡ojalá!"],
+  "r": ("Estas palabras muestran qué pensás de lo que decís. Con *appunto* confirmás: "
+    "«justamente». Con *eppure* marcás algo que no esperabas: «y sin embargo». Con *magari* "
+    "lo ves posible: «capaz que». Con *mica* negás con más fuerza: «para nada»."),
+  "p": ["Si *magari* va solo, ya no es «capaz que». Es un deseo: *magari!*, ¡ojalá!"],
   "table": {"head": ["Adverbio", "Qué hace", "Ejemplo"],
    "rows": [["sicuramente", "lo das por seguro", "*Sicuramente* ha ragione lei."],
     ["probabilmente", "lo ves probable", "*Probabilmente* arriva tardi."],
@@ -338,8 +342,7 @@ LESSONS = {
     "Apenas llegue, te llamo (charlando, también *appena arrivo, ti chiamo*)."],
    ["Ti aspetto *finché* non arrivi.", "Te espero hasta que llegues."]],
   "more": [("Ojo con el modo: donde el castellano pone subjuntivo (*apenas llegue*, *hasta que "
-    "vuelvas*, *después de que hable*), el italiano pone indicativo: *appena arriverò*, "
-    "*finché non torni*, *dopo che ho parlato*. Solo *prima che* pide congiuntivo: *prima che"
+    "vuelvas*, *después de que hable*), el italiano pone indicativo: *appena arriverò*, *finché non torni*, *dopo che avrò parlato*. Solo *prima che* pide congiuntivo: *prima che"
     " piova*.")]},
 
  {"h": "Innanzitutto, d'altra parte, infine",
@@ -395,8 +398,11 @@ LESSONS = {
     "condizione di tornare presto*.")]},
 
  {"h": "Comunque, né… né, non solo… ma anche",
-  "r": ("*Comunque* es «igual», «de todos modos»: *non ho tempo; **comunque** ti aiuto*. *Né… né*"
-   " es «ni… ni». *Non solo… ma anche*, «no solo… sino también»."),
+  "r": ("Cuando algo no cambia tu decisión, decís «igual» o «de todos modos». En italiano es "
+    "*comunque*: *non ho tempo; **comunque** ti aiuto*, no tengo tiempo, igual te ayudo."),
+  "p": ["«Ni… ni» es *né… né*: *né Anna né Luca*, ni Anna ni Luca.",
+    ("«No solo… sino también» es *non solo… ma anche*: ***non solo** è caro, **ma anche** "
+     "lontano*, no solo es caro, sino también lejano.")],
   "table": {"head": ["Conector", "Sentido", "Ojo con"],
    "rows": [["anche se", "aunque (hecho real)", "indicativo; benché pide congiuntivo"],
     ["comunque / lo stesso", "de todos modos / igual", "Ci provo lo stesso."],
@@ -407,8 +413,9 @@ LESSONS = {
    ["Non ho tempo; *comunque* ti aiuto.", "No tengo tiempo; igual te ayudo."],
    ["*Non solo* è caro, *ma anche* lontano.", "No solo es caro, sino también lejano."],
    ["*Né* Anna *né* Luca sono venuti.", "Ni Anna ni Luca vinieron."]],
-  "warn": ("*Né* sigue la regla de *nessuno*. Después del verbo hace falta *non*: *non sono venuti "
-   "né Anna né Luca*. Antes, no: *né Anna né Luca sono venuti*.")},
+  "warn": ("*Né* sigue la regla de *nessuno*. Si va después del verbo, delante hace falta *non*: "
+    "*non sono venuti né Anna né Luca*. Si va antes, no hace falta: *né Anna né Luca sono "
+    "venuti*.")},
 
  {"h": "Cioè, per quanto ne so, così… che",
   "r": ("*Cioè* aclara, «o sea». *Per quanto ne so* te cubre, «por lo que sé». *Così… che* es "
@@ -531,8 +538,8 @@ LESSONS = {
   "warn": "Con *io* y con *tu* es igual, así que decí quién si hay dudas: *volevo che **tu** parlassi*."},
 
  {"h": "Facessi, dicessi, dessi",
-  "r": ("Se arman con el mismo comienzo que *facevo* y *dicevo*: *facessi*, *dicessi*, *bevessi*."
-   " Solo dos se apartan: *dare* da *dessi* y *stare*, *stessi*."),
+  "r": ("Se arman con el mismo comienzo que *facevo* y *dicevo*: *facessi*, *dicessi*, "
+    "*bevessi*. Además de *essere*, se apartan dos: *dare* da *dessi* y *stare*, *stessi*."),
   "table": {"head": ["Verbo", "io/tu", "lui/lei", "loro"],
    "rows": [["fare (hacer)", "facessi", "facesse", "facessero"],
     ["dire (decir)", "dicessi", "dicesse", "dicessero"],
@@ -553,12 +560,13 @@ LESSONS = {
   "ex": [["Credevo che *fosse partito*.", "Creía que se había ido."],
    ["Pensavo che *aveste* già *mangiato*.", "Pensaba que ya habían comido."],
    ["Magari l'*avessi saputo* prima!", "¡Ojalá lo hubiera sabido antes!"]],
-  "more": [("También es la forma obligatoria en el *se* de la hipótesis imposible del pasado (*se "
+  "more": [("También es la forma que va, al escribir, en el *se* de la hipótesis imposible del pasado (*se "
     "l'avessi saputo...*). La frase completa, con su condizionale, la armás en la semana 33.")]},
 
  {"h": "Credevo che venisse, vorrei che venisse",
-  "r": ("Aparecen cuando el primer verbo está en pasado, o es *vorrei*: *credevo che "
-   "**venisse***, creía que venía; *vorrei che tu **venissi***, querría que vinieras."),
+  "r": ("*Venisse* y *fosse venuto* aparecen cuando el primer verbo está en pasado, o es "
+    "*vorrei*: *credevo che **venisse***, creía que venía; *vorrei che tu **venissi***, "
+    "querría que vinieras."),
   "p": [("Si lo otro pasó antes todavía, dos piezas: *credevo che **fosse venuto***, creía que "
     "había venido."),
    ("Con *volevo* y *vorrei* el castellano hace exactamente lo mismo. Con *credevo* no: "
@@ -666,7 +674,9 @@ LESSONS = {
    ["Il ministro *si sarebbe dimesso* ieri sera.", "El ministro habría renunciado anoche."]]},
 
  {"h": "Trampas del hispanohablante",
-  "r": "Cuatro calcos frecuentes: auxiliar equivocado, condicional simple, *potrei* por *avrei potuto* y reflexivo sin *essere*.",
+  "r": ("Cuatro errores que salen del castellano. Usar *avere* donde va *essere*. Usar una sola "
+    "palabra, *verrebbe*, donde van dos. Decir *potrei* en lugar de *avrei potuto*. Y "
+    "olvidar *essere* con los verbos que llevan *mi*, *ti*, *si*."),
   "ex": [["*Sarei uscito* con voi.", "Habría salido con ustedes."],
          ["Ha detto che *sarebbe uscito* più tardi.", "Dijo que saldría más tarde."],
          ["Adesso *potrei* aiutarti; ieri *avrei potuto*.", "Ahora podría ayudarte; ayer habría podido."]],
@@ -678,16 +688,19 @@ LESSONS = {
   "warn": "*Venire, andare, uscire, partire, arrivare* y los reflexivos llevan *essere*, también en el condicional compuesto."},
 
  {"h": "Quejarse y reclamar sin perder la razón",
-  "r": "Un reclamo tiene **tres pasos**: el hecho, lo que esperabas y lo que "
-       "pedís. Firme, sin gritos ni disculpas de más.",
+  "r": ("Un reclamo se entiende mejor si contás **tres cosas** en orden: qué pasó, qué esperabas "
+    "y qué pedís. Decilo firme, sin gritos y sin disculparte de más."),
+  "p": [("Qué pasó: *la lavatrice che ho comprato non funziona*, el lavarropas que compré no "
+     "funciona. Qué esperabas: *mi aspettavo che arrivasse entro venerdì*, esperaba que "
+     "llegara el viernes a más tardar. Para lo que pedís, empezá con *vorrei*.")],
   "ex": [["*Mi scusi, ma* la lavatrice che ho comprato non funziona.", "Disculpe, pero el lavarropas que compré no funciona."],
          ["*Mi aspettavo che* arrivasse entro venerdì.", "Esperaba que llegara el viernes, a más tardar."],
          ["*Vorrei segnalare* un problema con la fattura.", "Quisiera señalar un problema con la factura."],
          ["*Non è possibile che* nessuno mi abbia avvisato.", "No puede ser que nadie me haya avisado."]],
   "warn": "*È una vergogna!* o *esigo* (exijo) suben el conflicto y te dejan sin "
           "margen. Guardalos para cuando lo amable ya no funcionó.",
-  "tip": "*Mi scusi, ma…* abre el reclamo: la disculpa es de forma, el *ma* "
-         "anuncia la queja.",
+  "tip": ("Para abrir el reclamo sirve *mi scusi, ma…* No te estás disculpando de verdad: es una "
+    "fórmula amable, y el *ma* avisa que viene la queja."),
   "more": ["En un mail: *Le scrivo per segnalare…*, *Mi aspetterei una risposta "
            "entro…*, *Resto in attesa di un Suo riscontro* (quedo a la espera de "
            "su respuesta). Lo oral y lo escrito piden la misma estructura."]},
@@ -757,7 +770,7 @@ LESSONS = {
    ["Pensavo che *sarebbe stato* più facile.", "Pensaba que iba a ser más fácil."]],
   "warn": ("Nosotros usamos una sola palabra, «llegaría», y por eso sale *arriverebbe*. En italiano "
    "ahí no va."),
-  "more": [("Vale con congiuntivo o sin él. La forma es *avrei* / *sarei* + participio (*avrebbe "
+  "more": [("Vale igual después de *pensavo che* y después de *ha detto che* o *sapevo che*. La forma es *avrei* / *sarei* + participio (*avrebbe "
     "capito*, *sarebbe arrivato*); la tabla completa y sus otros usos los viste en la semana "
     "31.")]},
 
@@ -821,14 +834,15 @@ LESSONS = {
    ["Se *avessi* tempo, ti *chiamerei*.", "Si tuviera tiempo, te llamaría."],
    ["Se *avessi avuto* tempo, ti *avrei chiamato*.", "Si hubiera tenido tiempo, te habría llamado."],
    ["Se *verrai* a Roma, ti *porterò* al Colosseo.", "Si venís a Roma, te llevo al Coliseo."]],
-  "warn": ("Una sola diferencia, en la primera: si hablás del futuro, el italiano pone futuro en las"
-   " dos partes, *se **verrai** a Roma, ti **porterò** al Colosseo*."),
+  "warn": ("Una sola diferencia, en la primera: si hablás del futuro, el italiano puede poner "
+    "futuro en las dos partes, *se **verrai** a Roma, ti **porterò** al Colosseo*. También "
+    "vale el presente: *se **vieni**, ti **porto***."),
   "more": [("El tipo I habla de algo que puede pasar de verdad. El II, de algo improbable o contrario"
     " a los hechos de hoy. El III, de algo que ya no puede pasar porque el momento pasó.")]},
 
  {"h": "Se potessi, verrei: nunca «se potrei»",
-  "r": ("Detrás de *se* va siempre *potessi*, *avessi*, *fossi*. Las formas en *-rei* van en la "
-   "otra mitad: *se **potessi**, **verrei** subito*."),
+  "r": ("Cuando imaginás algo, detrás de *se* va *potessi*, *avessi*, *fossi*. Las formas en "
+    "*-rei* van en la otra mitad: *se **potessi**, **verrei** subito*."),
   "p": ["Es lo mismo que con «si podría»: se oye, pero está mal."],
   "ex": [["Se *fossi* ricco, *comprerei* una casa al mare.", "Si fuera rico, me compraría una casa en la playa."],
    ["Se *potessi*, *verrei* subito.", "Si pudiera, iría enseguida."],
@@ -845,9 +859,12 @@ LESSONS = {
    ["Se non *fossi* così timido, le *avresti parlato*.", "Si no fueras tan tímido, le habrías hablado."]]},
 
  {"h": "A meno che, purché, nel caso in cui",
-  "r": ("Hay otras maneras de poner una condición, y todas piden congiuntivo: *a meno che non "
-   "piova*, a menos que llueva; *purché tu guidi piano*, con tal de que manejes despacio; "
-   "*nel caso in cui*, en caso de que."),
+  "r": ("«Si» no es la única manera de poner una condición. «Con tal de que» es *purché* y «a "
+    "menos que» es *a meno che non*. Las dos piden congiuntivo: *ti presto la macchina "
+    "purché tu **guidi** piano*, te presto el auto con tal de que manejes despacio."),
+  "p": [("«En caso de que» es *nel caso in cui* o, más formal, *qualora*. También piden "
+     "congiuntivo: *qualora **fosse** necessario, mi chiami*, en caso de que fuera necesario, "
+     "llámeme.")],
   "ex": [["Vengo, *a meno che non piova*.", "Voy, a menos que llueva."],
    ["Ti presto la macchina *purché* tu *guidi* piano.", "Te presto el auto con tal de que manejes despacio."],
    ["*Qualora fosse* necessario, mi chiami.", "En caso de que fuera necesario, llámeme."],
@@ -985,7 +1002,7 @@ LESSONS = {
    {"prompt": "¿Cuál está bien?",
     "answer": "La ragazza che parla è mia sorella.",
     "options": ["La ragazza che parla è mia sorella.", "La ragazza la quale parla è mia sorella.", "La ragazza cui parla è mia sorella."],
-    "why": "Es ella la que habla: *che*. *La quale* solo va entre comas, y *cui*, tras preposición."}],
+    "why": "Es ella la que habla: *che*. Sin preposición delante, *la quale* pide una coma, y *cui* va tras preposición."}],
   "r": ("Las comas cambian el sentido, igual que en castellano. *Gli studenti che hanno studiato*"
    " son solo los que estudiaron. *Gli studenti, che hanno studiato,* son todos, y además "
    "estudiaron."),
@@ -1020,7 +1037,7 @@ LESSONS = {
     "answer": "da",
     "options": ["da", "che", "di"],
     "why": ("«Nada **que** hacer» es *niente da fare*: *da* + infinitivo es lo que hay que hacer. "
-     "*Che* no va con infinitivo.")}],
+     "Acá *che* no sirve.")}],
   "r": ("Si buscás algo que todavía no encontraste, congiuntivo: *cerco un appartamento che "
    "**abbia** un balcone*. Si ya existe, no: *ho trovato un appartamento che **ha** un "
    "balcone*."),
@@ -1106,13 +1123,16 @@ LESSONS = {
     "rubata*.")]},
 
  {"h": "È rimasto ferito: quedó herido",
-  "r": ("Para cómo quedó algo o alguien, *rimanere*: *è **rimasto** ferito*, quedó herido; *la "
-   "città è **rimasta** distrutta*; *siamo **rimasti** sorpresi*."),
+  "r": ("Para decir cómo quedó algo o alguien va *rimanere*: *è **rimasto** ferito*, quedó "
+    "herido. Los dos finales copian a quien quedó así: *la città è rimast**a** "
+    "distrutt**a***, la ciudad quedó destruida."),
+  "p": ["*Restare* sirve para lo mismo: *il parco resta chiuso il lunedì*, el parque queda cerrado los lunes."],
   "ex": [["Tutti *sono rimasti sorpresi* dalle sue parole.", "Todos quedaron sorprendidos por sus palabras."],
    ["La città *è rimasta distrutta* dal terremoto.", "La ciudad quedó destruida por el terremoto."],
    ["Due persone *sono rimaste ferite* nell'incidente.", "Dos personas quedaron heridas en el accidente."],
    ["Il parco *resta chiuso* il lunedì.", "El parque queda cerrado los lunes."]],
-  "tip": "Elegí según lo que querés contar. Lo que se hace, *viene pulita*. Cómo quedó, *è rimasta pulita*."},
+  "tip": ("Elegí según lo que querés contar. *La stanza viene pulita* dice que alguien la limpia. "
+    "*La stanza è rimasta pulita* dice cómo quedó.")},
 
  {"h": "Vengono raccolti, vanno ridotte: en las noticias",
   "r": ("En una misma noticia vas a encontrar las tres: lo que se hace, *i rifiuti **vengono "
@@ -1209,7 +1229,7 @@ LESSONS = {
   "warn": "*Se lo beve* existe, pero quiere decir que alguien se lo toma él."},
 
  {"h": "Si va? ¿Vamos?",
-  "q": [{"prompt": "En el habla toscana, «andiamo al cinema» es…",
+  "q": [{"prompt": "En la charla, dicho con *si*, «andiamo al cinema» es…",
     "answer": "si va al cinema",
     "options": ["si va al cinema", "si andiamo al cinema", "si vanno al cinema"],
     "why": "*Si* + tercera singular vale por *noi*. El verbo no pasa a *andiamo* ni a *vanno*."},
@@ -1224,10 +1244,12 @@ LESSONS = {
    ["Allora, *si mangia*?", "Bueno, ¿comemos?"]]},
 
  {"h": "Hai ragione, però… Discutir sin pelear",
-  "r": ("Para no estar de acuerdo, primero dale algo al otro: ***hai ragione, però** non si può "
-   "fare tutto subito*. Para meterte en la charla, pedí permiso: ***scusa se ti "
-   "interrompo***."),
-  "p": ["Si te cortan a vos, *fammi finire*, dejame terminar."],
+  "r": ("Para no estar de acuerdo sin pelear, primero dale algo al otro y después poné tu "
+    "«pero»: ***hai ragione, però** non si può fare tutto subito*, tenés razón, pero no se "
+    "puede hacer todo ya."),
+  "p": ["Para mostrar los dos lados sirve *da un lato… dall'altro*: por un lado… por el otro.",
+    ("Para meterte en la charla, pedí permiso: *scusa se ti interrompo*, perdón que te "
+     "interrumpa. Si te cortan a vos, decí *fammi finire*, dejame terminar.")],
   "ex": [["*Hai ragione, però* non si può fare tutto subito.", "Tenés razón, pero no se puede hacer todo ya."],
    ["*Da un lato* è comodo, *dall'altro* costa molto.", "Por un lado es cómodo, por el otro cuesta mucho."],
    ["*Scusa se ti interrompo*: posso dire una cosa?", "Perdón que te interrumpa: ¿puedo decir algo?"],
@@ -1244,8 +1266,7 @@ LESSONS = {
  {"h": "Parlò, vendé, partirono",
   "r": ("Se parecen a las nuestras: *parlò* es «habló», *partì*, «partió», *parlarono*, "
    "«hablaron», *partirono*, «partieron». Las de «él» y «ellos» son las que más vas a leer."),
-  "p": [("Los verbos en *-ere* tienen dos formas para lo mismo, y las dos valen: *vendé* o "
-    "*vendette*, vendió.")],
+  "p": ["Muchos verbos en *-ere* tienen dos formas para lo mismo, y las dos valen: *vendé* o *vendette*, vendió."],
   "table": {"head": ["", "parlare", "vendere", "dormire"],
    "rows": [["io", "parlai", "vendei / vendetti", "dormii"],
     ["tu", "parlasti", "vendesti", "dormisti"],
@@ -1259,11 +1280,13 @@ LESSONS = {
   "tip": "La tilde no es un detalle: *parlo* es «hablo» y *parlò*, «habló»."},
 
  {"h": "Prese, disse, scrisse: los irregulares",
-  "r": ("Muchos verbos cambian el comienzo en tres personas nada más, *io*, *lui* y *loro*: "
-   "*presi, prese, presero* (tomé, tomó, tomaron). En las otras tres queda el verbo normal: "
-   "*prendemmo*."),
-  "p": [("Para leer, alcanza con reconocer los de «él»: *disse* (dijo), *fece* (hizo), *vide* "
-    "(vio), *venne* (vino), *scrisse* (escribió), *prese* (tomó).")],
+  "r": ("«Tomó» es *prese*, y no se parece a *prendere*. A muchos verbos les pasa, pero solo en "
+    "tres personas, *io*, *lui* y *loro*: *presi, prese, presero*. En las otras tres sigue "
+    "el verbo de siempre: *prendesti, prendemmo, prendeste*."),
+  "p": [("No hace falta memorizar la tabla. Para leer, alcanza con reconocer los de «él»: *disse* "
+     "(dijo), *fece* (hizo), *vide* (vio), *venne* (vino), *scrisse* (escribió), *prese* "
+     "(tomó)."),
+    "De la forma de «él» salen las otras dos: *prese* da *presi* y *presero*, y *disse* da *dissi* y *dissero*."],
   "table": {"head": ["Verbo", "io", "tu", "lui", "noi", "voi", "loro"],
    "rows": [["prendere (tomar)", "presi", "prendesti", "prese", "prendemmo", "prendeste", "presero"],
     ["scrivere (escribir)", "scrissi", "scrivesti", "scrisse", "scrivemmo", "scriveste", "scrissero"],
@@ -1294,12 +1317,12 @@ LESSONS = {
    ["La guerra *finì* nel 1945.", "La guerra terminó en 1945."],
    ["Un giorno *arrivò* uno straniero.", "Un día llegó un forastero."],
    ["Stamattina *ho preso* il treno.", "Esta mañana tomé el tren."]],
-  "more": [("Ninguna de las dos costumbres regionales es incorrecta al hablar. Pero en un texto "
-    "escrito, un hecho histórico va en passato remoto y lo que todavía pesa en el presente, "
-    "en passato prossimo."),
-   ("Los siglos se nombran por los cientos: *il Cinquecento* = los 1500, el siglo XVI; *il "
-    "Settecento* = el XVIII; *il Novecento* = el XX. *Leonardo dipinse la Gioconda nel "
-    "Cinquecento.*")]},
+  "more": [("Al hablar, unas zonas de Italia usan este pasado y otras casi no, y las dos costumbres "
+     "son correctas. En un texto escrito, un hecho histórico va en passato remoto y lo que "
+     "todavía pesa en el presente, en passato prossimo. "),
+    (" Los siglos se nombran por los cientos: *il Cinquecento* = los 1500, el siglo XVI; *il "
+     "Settecento* = el XVIII; *il Novecento* = el XX. *Leonardo dipinse la Gioconda nel "
+     "Cinquecento.*")]},
 
  {"h": "Appena ebbe finito: solo para leer",
   "r": ("En las novelas vas a encontrar *ebbe finito* o *fu partito* después de *appena* y "
@@ -1311,9 +1334,11 @@ LESSONS = {
     "trapassato prossimo o por *dopo* + infinitivo compuesto (*dopo aver finito, uscì*).")]},
 
  {"h": "Era notte; qualcuno bussò",
-  "r": ("Es la misma elección que entre «era» y «golpeó». Lo que pasa y hace avanzar el cuento, "
-   "*bussò*; cómo estaba todo, *era*: ***era** una notte fredda; qualcuno **bussò** alla "
-   "porta*."),
+  "r": ("Al contar un cuento elegís igual que en castellano entre «era» y «golpeó». Lo que pasa "
+    "y hace avanzar la historia es *bussò*. Cómo estaba todo es *era*: ***era** una notte "
+    "fredda; qualcuno **bussò** alla porta*."),
+  "p": [("Hacete esta pregunta: «¿y qué pasó?». Si la frase la contesta, va *bussò*, *arrivò*, "
+     "*volle*. Si pinta la escena o cuenta una costumbre, va *era*, *dormiva*, *andava*.")],
   "table": {"head": ["Pista", "Tiempo", "Ejemplo"],
    "rows": [["un giorno, all'improvviso, poi, alla fine", "remoto (la acción)", "Un giorno *arrivò* uno straniero."],
     ["ogni giorno, sempre, di solito", "imperfetto (la costumbre)", "Ogni giorno *andava* al porto."],
@@ -1325,8 +1350,8 @@ LESSONS = {
    ["Mentre Cola *nuotava*, il re *gettò* la coppa.", "Mientras Cola nadaba, el rey tiró la copa."],
    ["*Era* una notte fredda; all'improvviso qualcuno *bussò* alla porta.",
     "Era una noche fría; de repente alguien golpeó la puerta."]],
-  "tip": ("Para pasar un relato a esta forma, cambiá solo lo que pasó: *ho comprato*, *comprò*. "
-   "*Era* y *aveva* quedan como están.")},
+  "tip": ("Para pasar un relato a esta forma, cambiá solo lo que pasó: *ha comprato* se vuelve "
+    "*comprò*. *Era* y *aveva* quedan como están.")},
 ]},
 
 38: {
@@ -1403,10 +1428,12 @@ LESSONS = {
     "(¿dónde lo habrá puesto?), *chissà chi era*. Va con indicativo o futuro.")]},
 
  {"h": "Ha ammesso, ha promesso, ha ribadito: no solo dire",
-  "r": ("Para no repetir «dijo», contá qué hizo al decirlo: *ha **ammesso***, admitió; *ha "
-   "**promesso***, prometió; *mi ha **suggerito***, me sugirió; *ha **ribadito***, insistió "
-   "en que."),
-  "p": ["Con una sola palabra decís lo que dijo y cómo lo dijo."],
+  "r": ("Para no repetir «dijo», usá un verbo que cuente qué hizo la persona al decirlo. *Ha "
+    "ammesso* es «admitió», *ha promesso* es «prometió» y *ha suggerito*, «sugirió». *Ha "
+    "ribadito* es «reiteró», o sea, lo dijo otra vez y con firmeza."),
+  "p": [("Detrás puede ir *che* y la frase entera: *ha ribadito che non era d'accordo*, reiteró "
+     "que no estaba de acuerdo. Si habla de sí misma, también puede ir *di* y el verbo: *ha "
+     "ammesso **di** aver sbagliato*, admitió que se había equivocado.")],
   "table": {"head": ["Para", "Verbos", "Ejemplo"],
    "rows": [["afirmar",
      "affermare (afirmar), sostenere (sostener), dichiarare (declarar)",
@@ -1422,8 +1449,9 @@ LESSONS = {
    ["Mi *ha suggerito* di riposare.", "Me sugirió que descansara."],
    ["Ha *promesso* che sarebbe tornato presto.", "Prometió que volvería pronto."],
    ["*Ha ribadito* che non era d'accordo.", "Reiteró que no estaba de acuerdo."]],
-  "warn": ("Los que niegan o proponen piden congiuntivo: *nega che **sia** vero*, *propone che si "
-   "**parta** subito*.")},
+  "warn": ("«Niega que **sea** cierto» y «propone que **salgamos** ya» cambian el verbo. En "
+    "italiano pasa lo mismo, va congiuntivo: *nega che **sia** vero*, *propone che si "
+    "**parta** subito*.")},
 
  {"h": "Tornando a casa: al leer",
   "q": [{"prompt": "¿Qué relación marca el gerundio? «Pur essendo stanca, è uscita.»",
@@ -1524,9 +1552,8 @@ LESSONS = {
    ["«Vengo» → Disse che *veniva*.", "Dijo que venía."],
    ["«Verrò» → Disse che *sarebbe venuto*.", "Dijo que vendría."]]},
 
- {"h": "Los cuatro errores que más nos salen",
-  "r": ("Cuatro frases que el castellano nos hace decir mal. Tapá la columna de la derecha, "
-   "corregilas vos y después mirá."),
+ {"h": "Los errores que más nos salen",
+  "r": "Frases que el castellano nos hace decir mal. Tapá la columna de la derecha, corregilas vos y después mirá.",
   "table": {"head": ["No", "Sí"],
    "rows": [["credo che è tardi", "credo che sia tardi"],
     ["che lui parla (-are)", "che lui parli"],

@@ -127,7 +127,8 @@
       var ids = Object.keys(root.MAPAS_DATA.scenes).filter(function (k) { var sp = root.MAPAS_DATA.scenes[k].prep; return sp && (ps.indexOf(sp) >= 0 || (sp.indexOf(" ") > 0 && ps.length > 1 && said.indexOf(sp) >= 0)); });
       if (ids.length && (root.MAPAS_DATA.week || 1) <= wk) fig = root.Mapas.figure(ids);
     }
-    return '<button class="btn ghost" id="prlist">← Todas</button>' +
+    // opened from a week: back to it, not to the list
+    return (H.semana && H.semana() ? '<button class="btn ghost" id="prback">← ' + esc(H.back()) + '</button> <button class="tab" id="prlist">Todas las preposiciones</button>' : '<button class="btn ghost" id="prlist">← Todas</button>') +
       '<h1 class="prh">' + (fig ? "" : dibujo(d)) + '<span lang="' + esc(H.tts()) + '">' + esc(d.p) + "</span> <small>" + esc(d.es) + "</small></h1>" +
       '<p class="lead">' + mk(d.idea) + "</p>" + (d.caso ? '<p class="prcaso">' + mk(d.caso) + "</p>" : "") +
       ((d.junta || []).length ? '<section class="blk fus"><h2>Se junta con el artículo</h2><p class="fus-r" id="fusr" aria-live="polite"><b class="pz">' + esc(d.p) + '</b><i>+</i><b class="pz va">?</b><i>=</i><b class="pz ok">…</b></p>' +

@@ -261,15 +261,50 @@ function validate(f, d) {
   }
 });
 
-/* El alemán y el griego (5.0): lectura y escritura, sin escucha larga.  Doce
-   semanas traen su texto largo y las otras doce escriben sobre la lectura de
-   la semana («fuente»); las veinticuatro, su tarea. */
+/* El alemán y el griego (5.0): lectura y escritura.  Doce semanas traen su
+   texto largo y las otras doce escriben sobre la lectura de la semana
+   («fuente»); las veinticuatro, su tarea.  Las semanas que ya tienen escucha
+   larga (ascolto) y corta (breve) pasan los controles del italiano. */
+function escuchas(code, w, s, T, semana, W) {
+  const A = s.ascolto, B = s.breve, en = "semana " + w;
+  if (!A || !B) return ok(false, en + ": van las dos escuchas, la larga y la corta");
+  const voces = ["A", "B", "C"].slice(0, A.speakers.length), guion = A.turns.map((t) => t[1]).join(" "), n = W(guion), tg = TARGET.listen(w);
+  ok(A.title && A.genre && A.es && A.speakers.length >= 2 && A.speakers.length <= 3 && A.sexes.length === A.speakers.length, en + ": título, género, presentación y dos o tres voces");
+  ok(A.turns.every((t) => voces.indexOf(t[0]) >= 0 && t[1]) && voces.every((v) => A.turns.some((t) => t[0] === v)), en + ": cada turno con su voz");
+  ok(n >= tg * 0.9 && n <= tg * 1.25, en + ": escucha larga de " + n + " palabras; van " + Math.round(tg * 0.9) + "-" + Math.round(tg * 1.25));
+  checkQs(code, en + ", escucha", A.questions, 5, A.vf, 4);
+  ok(new Set(A.questions.map((q) => q[1].indexOf(q[2]))).size >= 3, en + ": la buena cambia de lugar");
+  Object.keys(A.gloss).forEach((g) => ok(guion.toLowerCase().indexOf(g.toLowerCase()) >= 0, en + ": glosa «" + g + "» que no está en la escucha"));
+  const texto = B.text.join(" "), nb = W(texto), low = low0(texto);
+  ok(B.title && B.genre && B.es && B.speaker && (B.voice === 0 || B.voice === 1) && B.text.length >= 3, en + ": la escucha corta, completa");
+  ok(nb >= 110 && nb <= 320, en + ": escucha corta de " + nb + " palabras (110-320)");
+  ok(B.tabella.length >= 4 && B.tabella.length <= 6, en + ": de 4 a 6 datos");
+  B.tabella.forEach((c, i) => {
+    const formas = [c[1]].concat(c[2]);
+    ok(formas.some((a) => low.indexOf(low0(a)) >= 0), en + ": «" + c[1] + "» no está en el audio");
+    formas.forEach((a) => ok(T.cellOk(a, c) && T.cellOk(" " + a.toUpperCase() + ". ", c), en + ": la tabla no acepta «" + a + "»"));
+    B.tabella.forEach((o, j) => { if (j !== i && o[1] !== c[1]) ok(!T.cellOk(o[1], c), en + ": la tabla acepta «" + o[1] + "» para «" + c[0] + "»"); });
+  });
+  ok(B.info.length === 6 && B.info.filter((v) => v[1] === true).length === 3 && B.info.every((v) => typeof v[1] === "boolean"), en + ": seis afirmaciones, tres y tres");
+  Object.keys(B.gloss).forEach((g) => ok(low.indexOf(low0(g)) >= 0, en + ": glosa «" + g + "» que no está en la escucha corta"));
+  // the piece the correction shows (citas): word for word ([…] joins two), "" when it comes from the whole, and none for what is not said
+  const esta = (c, t) => c.split(/\s*\[…\]\s*/).every((p) => t.indexOf(p) >= 0);
+  if (A.citas) A.questions.concat(A.vf).forEach((q, i) => {
+    const nq = A.questions.length, c = i < nq ? A.citas.questions[i] : A.citas.vf[i - nq], no = i >= nq && q[1] === VF[code][2];
+    ok(no ? !c : !c || esta(c, guion), en + ": la cita de «" + q[0] + "»");
+  });
+  if (B.citas) B.tabella.concat(B.info).forEach((q, i) => {
+    const nt = B.tabella.length, c = i < nt ? B.citas.tabella[i] : B.citas.info[i - nt];
+    ok(!c || esta(c, texto), en + ": la cita de «" + q[0] + "»");
+  });
+}
 ["de", "el"].forEach(function (code) {
   LANG = code;
   const x = pack(code), T = x.Tramo, D = x.TRAMO_DATA, c = pack.data(code, "course.json"), G = D.GENRES;
   const T_VF = VF[code];
   const W = (s) => String(s).split(/\s+/).filter((t) => /\p{L}/u.test(t)).length;
   const fresh = JSON.stringify(D), dir = path.join(__dirname, "..", code, "tramo");
+  T.attach({ esc: (s) => String(s), langName: () => code, state: () => ({}) });
   x.Scrivi.learnCourse({ items: c.items, readings: x.Letture.EPISODI, weeks: c.weeks, genders: c.genders, extra: T.lexTexts() });
   ok(D.SETTIMANE.map((s) => s.week).join() === WEEKS.join(), "las 24 semanas del tramo");
   let largas = 0, antes = 0;
@@ -288,6 +323,7 @@ function validate(f, d) {
     const fuente = s.lettura ? s.lettura.text : (x.Letture.byId(s.fuente) || {}).text;
     if (!fuente) return ok(false, "semana " + w + ": sin texto de partida");
     ok(!T.evaluate(k, fuente, w, s, { noCheck: true }).ok, "semana " + w + ": copiar el texto no pasa");
+    if (s.ascolto || s.breve) escuchas(code, w, s, T, c.weeks[w - 1], W);
     if (!s.lettura) return ok(x.Letture.byId(s.fuente).week <= w, "semana " + w + ": la lectura de partida ya está abierta");
     largas++;
     const l = s.lettura;
@@ -298,6 +334,11 @@ function validate(f, d) {
     ok(Object.keys(l.gloss).length >= 15, "semana " + w + ": glosas");
     Object.keys(l.gloss).concat(l.hunt.targets).forEach((q) => ok(low.indexOf(" " + q.toLowerCase() + " ") >= 0, "semana " + w + ": «" + q + "» no está en el texto"));
   });
+  if (code === "el") {
+    const cel = ["Μέρα", "Πέμπτη", []];
+    ok(T.cellOk("την Πέμπτη", cel) && T.cellOk("ΠΕΜΠΤΗ", cel) && T.cellOk("πεμπτη.", cel) && !T.cellOk("Τρίτη", cel) && !T.cellOk("την", cel) && !T.cellOk("", cel), "cellOk (el): la palabra en griego, con artículo, en mayúsculas o sin acento");
+    ok(T.cellOk("στις 7:00", ["Ώρα", "7", []]) && !T.cellOk("7:30", ["Ώρα", "7", []]), "cellOk (el): horas");
+  }
   ok(largas === 12, "doce textos largos: " + largas);
 });
 console.log(bad ? "✗ test_tramo: " + bad + " problemas" : "✓ test_tramo: " + checks + " controles");

@@ -5,7 +5,7 @@
    percorso.  Falla si una misión jugada entera no se mueve (el caso de
    «Palabras de la semana» en 0 / 20 antes de la 3.0.2), o si no queda hecha
    después de jugarla las veces que su criterio pide.  Las lecciones, la
-   lectura con sus preguntas, el dictogloss, las escuchas del tramo, Tres
+   lectura con sus preguntas, la escucha de la semana, las escuchas del tramo, Tres
    vueltas y el capítulo de la Biblioteca se terminan como lo haría el
    alumno; el texto de la semana, la tarea, la radio y «Fuera de la app»
    tienen su propia prueba de humo (solo se anota qué pantalla abren).
@@ -29,6 +29,7 @@ function chromiumPath() {
 // How many full plays a mission may need, by its own criterion (and why).
 const PLAYS = {
   vocab: 8,        // up to 7 new words a round: 20 words, three rounds; up to 50 in Greek, seven
+  vocab3: 4,       // the words only to be recognised, eight a round
   play: 3,         // the three rounds of the practice (rondas.js)
   lez: 1,          // a lesson read to the end
   play2: 1,        // Dominala: one session, 85 %
@@ -83,7 +84,7 @@ const NEEDS_DAYS = { scene: 1, mas: 1 };        // «Más ejercicios»: ten of t
       ? "Questa settimana ho letto un testo e ho ascoltato una storia. Mi è piaciuta molto perché parla della vita di tutti i giorni. La protagonista lavora in una città grande e ogni mattina prende il treno. Racconta i suoi amici, la sua famiglia e il suo lavoro. Alla fine decide di cambiare casa e di vivere vicino al mare. "
       : "Esta semana eu li um texto e ouvi uma história. Gostei muito porque fala da vida de todos os dias. A protagonista trabalha numa cidade grande e toda manhã pega o trem. Ela conta dos amigos, da família e do trabalho. No final ela decide mudar de casa e morar perto do mar. ";
     /* The missions with a screen of their own, finished as a learner
-       would: the reading and its questions, the dictogloss, the long and
+       would: the reading and its questions, the listening of the week, the long and
        short listening, the three rounds, a chapter of the Library. */
     async function finishScreen(screen, W) {
       if (screen === "lettura") {
@@ -91,9 +92,11 @@ const NEEDS_DAYS = { scene: 1, mas: 1 };        // «Más ejercicios»: ten of t
         for (let k = 0; k < 24 && (await page.$(".el-h.now button, #elsig")); k++) { await click("#elsig") || await click(".el-h.now button"); await page.waitForTimeout(30); }
         if (await click("#elfin") || await click("#lquiz")) { await page.waitForTimeout(60); await playOut(); return true; } return false; }
       if (screen === "dictogloss") {
-        await click("#dgwrite"); await page.waitForTimeout(60);
-        const t = await page.evaluate((w) => (window.Suoni && Suoni.dgFor(w) || {}).text || "", W);
-        await fill("#dgtext", t); return click("#dgcheck");
+        // the changed words, and the six forms (escucha.js)
+        await page.evaluate((w) => { Escucha.partes(w).forEach((x, i) => { if (x.c != null) document.querySelector('[data-esw="' + i + '"]').click(); }); }, W);
+        await click("#esver"); await page.waitForTimeout(40); if (!(await click("#essig"))) return false;
+        for (let k = 0; k < 6; k++) { await page.waitForTimeout(40); await click("[data-eso]"); await page.waitForTimeout(40); if (!(await click("#esnext"))) return false; }
+        return true;
       }
       if (screen === "tramo-asc" || screen === "tramo-brv") return click("#trdeliver");
       if (screen === "eplus") {

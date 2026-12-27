@@ -96,7 +96,7 @@
         ],
         vf: [
           ["Giacomo ha una busta bianca.", "vero"],
-          ["Il carabiniere va con Giacomo fino al fiume.", "falso", "va verso il fiume, a piedi, da solo"],
+          ["Il carabiniere va con Giacomo fino al fiume.", "falso", "Giacomo saluta il carabiniere davanti al portone e va verso il fiume, a piedi, da solo."],
           ["Il cappello di Giacomo è nuovo.", "non si dice"],
           ["Giacomo vuole tornare prima delle otto.", "vero"],
           ["Nell'auto nera ci sono tre uomini.", "falso", "In quell'auto, con questo caldo, ci sono cinque uomini"]
@@ -123,7 +123,7 @@
         ],
         vf: [
           ["Velia aspetta sul balcone fino alla mattina.", "vero"],
-          ["Le due lettere di Velia sono per la polizia.", "falso", "Tutte e due sono per Giacomo"],
+          ["Le due lettere di Velia sono per la polizia.", "falso", "La mattina dopo manda due lettere: una alla Camera e una al partito. Tutte e due sono per Giacomo."],
           ["Il giardino del piano di sopra è di un medico.", "non si dice"],
           ["Modigliani abita vicino a Velia.", "non si dice"],
           ["I bambini dormono nella camera della madre.", "non si dice"]
@@ -282,7 +282,7 @@
         ],
         vf: [
           ["Il cane Trapani si agita nel bosco.", "vero"],
-          ["I giudici riescono a provare i loro sospetti.", "falso", "non riescono a provarlo"],
+          ["I giudici riescono a provare i loro sospetti.", "falso", "I giudici lo sospettano, ma non riescono a provarlo."],
           ["Caratelli conosce Giacomo da molti anni.", "non si dice"],
           ["Per i giudici, forse qualcuno conosce già quel posto.", "vero"],
           ["Caratelli è nel bosco per lavoro.", "falso", "un carabiniere in vacanza"]
@@ -391,10 +391,10 @@
         ],
         vf: [
           ["Alcuni fascisti avevano restituito la tessera.", "vero"],
-          ["Il 3 gennaio tutti i deputati dell'opposizione si sono seduti in aula.", "falso", "Molti posti erano vuoti"],
+          ["Il 3 gennaio tutti i deputati dell'opposizione si sono seduti in aula.", "falso", "Molti posti erano vuoti: i deputati dell'Aventino non si erano mai più seduti lì."],
           ["Rossi ha passato il Natale con Dumini.", "non si dice"],
           ["L'opposizione sperava nel re.", "vero"],
-          ["Rossi non sapeva niente della squadra segreta.", "falso", "Rossi conosceva bene la macchina, perché ci aveva lavorato dentro"]
+          ["Rossi non sapeva niente della squadra segreta.", "falso", "La squadra segreta non si era mossa da sola: anche altre volte, secondo lui, il capo aveva voluto quelle aggressioni. Rossi conosceva bene la macchina, perché ci aveva lavorato dentro."]
         ],
         hunt: { label: "Tocá los participios de los verbos con si (si è alzato, si erano seduti…)", targets: ["mossa", "chiesti", "allontanati", "riempita", "fatto", "presentati", "seduti", "alzato", "fermato"], skip: ["fatto una"] },
         prev: "La denuncia de un hombre honesto le saca el caso al juez; pero a fin de año un diario publica lo que Rossi había escrito contra Mussolini.",
@@ -555,7 +555,7 @@
         ],
         vf: [
           ["Due figli di Giacomo sono entrati nell'assemblea.", "vero"],
-          ["Dumini è rimasto in carcere fino alla morte.", "falso", "nel 1956 è libero"],
+          ["Dumini è rimasto in carcere fino alla morte.", "falso", "Dumini prende l'ergastolo, ma nel 1956 è libero."],
           ["Del Giudice ha votato per la repubblica.", "non si dice"],
           ["Per molti storici l'ordine è venuto da Mussolini.", "vero"],
           ["Del Giudice parla perché vuole vendetta.", "falso", "Non lo fa per vendetta, spiega"]

@@ -155,7 +155,7 @@ Martín macht schnell Kaffee. Der Nachmittag ist sehr schön, und um sieben holt
       [["¿Qué quiere hacer Martín?", "tomar un café enseguida", "tomar un café el jueves", "ver una película"],
        ["¿Qué hace Martín con la cita?", "no la anota y se la olvida", "la cambia para otro día", "la anota en la agenda"],
        ["¿Cómo llega Jonas?", "puntual y con torta", "media hora tarde", "puntual y sin avisar nada"]],
-      [["Jonas hat heute Zeit.", F, "Das geht leider nicht."], ["Am Mittwoch kauft Jonas ein.", R], ["Jonas kommt um vier.", F, "Es ist halb fünf."], ["Martín sieht einen Film mit Jonas.", N], ["Jonas bringt Kuchen mit.", R]],
+      [["Jonas hat heute Zeit.", F, "«Jetzt? Das geht leider nicht."], ["Am Mittwoch kauft Jonas ein.", R], ["Jonas kommt um vier.", F, "Es ist halb fünf."], ["Martín sieht einen Film mit Jonas.", N], ["Jonas bringt Kuchen mit.", R]],
       ["Tocá los pedacitos que se separaron del verbo", "an mit nach auf ein fern"])],
     9: [_l("📌", "Sechs Zettel", "el imperativo: Machen Sie…, nehmt…, komm…, gib mir…", """
 Zettel 1: «An alle Nachbarn! Machen Sie bitte die Tür zu! Es ist kalt! Familie Schulz, erster Stock.»
@@ -217,7 +217,7 @@ Eine Stunde später ist Diego in Köln angekommen. Die Frau war noch da, mit der
       [["¿Por qué se levanta Diego?", "porque tiene hambre", "porque llegó a su estación", "porque busca su bolso"],
        ["¿Qué pasa en Hamm?", "el tren se divide en dos", "el tren se rompe", "Diego baja a comprar"],
        ["¿Quién tiene el bolso?", "una pasajera del vagón 23", "un empleado del tren", "la policía de Colonia"]],
-      [["Diego ist in Wagen 23 geblieben.", F, "Seine Tasche ist in Wagen 23 geblieben."], ["Diego war zuerst in Düsseldorf und dann in Köln.", R], ["Die Tasche war sehr teuer.", N], ["Die Tasche ist nach Köln gefahren.", R], ["Diego hat in Köln Freunde besucht.", N]],
+      [["Diego ist in Wagen 23 geblieben.", F, "Er ist aufgestanden und hat im Zug ein Brötchen gegessen. Seine Tasche ist in Wagen 23 geblieben."], ["Diego war zuerst in Düsseldorf und dann in Köln.", R], ["Die Tasche war sehr teuer.", N], ["Die Tasche ist nach Köln gefahren.", R], ["Diego hat in Köln Freunde besucht.", N]],
       ["Tocá los verbos que hicieron el pasado con sein", "gefahren aufgestanden geblieben passiert geworden gereist ausgestiegen angekommen"])],
     13: [_l("🏺", "Die Vase reist", "el dativo: dem, der, ihr, ihm, y verbos como schenken, gefallen, danken", """
 Oma Inés schenkt ihrer Enkelin Clara eine Vase. Clara dankt ihr, aber die Vase gefällt ihr nicht. Sie ist groß, grün und hat Augen.

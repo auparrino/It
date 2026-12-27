@@ -740,7 +740,7 @@
       article: /^(der|die|das)\s+/
     },
 
-    // No phrase scenes yet (frasi_data.js is missing): every scene in week 52.
+    // Every scene of frasi_data.js says its week.
     sceneWeek: {},
 
     traps: {

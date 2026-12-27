@@ -3,8 +3,8 @@
  * tools/de/build_lecturas.py) leídas por el núcleo (docs/js/letture.js) con
  * la configuración alemana (docs/lang/de/letture_data.js): las letras (ä, ö,
  * ü, ß), las glosas, las glosas de opción múltiple, la caza y la sesión de
- * preguntas.  Y «Idee» / «Ideias» del italiano y del portugués
- * (idee_data.js), que el núcleo suma a los demás episodios.
+ * preguntas.  Y «Idee» / «Ideias» / «Ideen» / «Ιδέες» (idee_data.js), que el núcleo
+ * suma a los demás episodios.
  *
  *   node tools/de/test_lecturas.js
  */
@@ -22,13 +22,10 @@ function eq(a, b, msg) { ok(a === b, msg + " (" + JSON.stringify(a) + " ≠ " + 
   ok((Boot.LANGS.de.missing || []).indexOf(f) < 0, "boot.js: " + f + " ya no falta en el alemán");
   ok(Boot.langFiles("de").indexOf("lang/de/" + f) >= 0, "el service worker guarda " + f);
 });
-// idee_data.js: Italian and Portuguese have it, German and Greek do not
-["it", "pt"].forEach(function (c) {
-  ok(Boot.langFiles(c).indexOf("lang/" + c + "/idee_data.js") >= 0, c + ": el service worker guarda idee_data.js");
-  ok(fs.existsSync(path.join(pack.langDir(c), "idee_data.js")), c + ": idee_data.js existe");
-});
-["de", "el"].forEach(function (c) {
-  ok(Boot.langFiles(c).indexOf("lang/" + c + "/idee_data.js") < 0 && !fs.existsSync(path.join(pack.langDir(c), "idee_data.js")), c + ": sin idee_data.js (missing)");
+// idee_data.js: the languages that have it declare it, the others say it is missing
+pack.ALL.forEach(function (c) {
+  var hay = fs.existsSync(path.join(pack.langDir(c), "idee_data.js"));
+  ok((Boot.langFiles(c).indexOf("lang/" + c + "/idee_data.js") >= 0) === hay, c + ": idee_data.js " + (hay ? "lo guarda el service worker" : "está en missing"));
 });
 var names = Boot.ORDER.map(function (e) { return e.lang || e.core; });
 ok(names.indexOf("idee_data.js") > names.indexOf("letture_data.js") && names.indexOf("idee_data.js") < names.indexOf("letture.js"),
@@ -122,8 +119,11 @@ eps.forEach(function (ep) {
   ok(L.isOpen(ep, {}, ep.week) && !L.isOpen(ep, {}, ep.week - 1), T + "se abre en su semana, no antes");
 });
 
-/* ---- Idee / Ideias: the «idee» series of Italian and Portuguese ---- */
-[["it", "Idee", ["vero", "falso", "non si dice"]], ["pt", "Ideias", ["verdadeiro", "falso", "não se diz"]]].forEach(function (x) {
+/* ---- Idee / Ideias / Ideen / Ιδέες: the «idee» series ---- */
+[["it", "Idee", ["vero", "falso", "non si dice"]], ["pt", "Ideias", ["verdadeiro", "falso", "não se diz"]],
+  ["de", "Ideen", ["richtig", "falsch", "steht nicht im Text"]], ["el", "Ιδέες", ["σωστό", "λάθος", "δεν αναφέρεται"]]].filter(function (x) {
+  return fs.existsSync(path.join(pack.langDir(x[0]), "idee_data.js"));
+}).forEach(function (x) {
   var code = x[0], c = pack(code, { upTo: "letture.js", includeStop: true, strict: true }), Li = c.Letture;
   var list = Li.ofSeries("idee"), crs = pack.data(code, "course.json");
   ok(Array.isArray(c.IDEE_DATA) && c.IDEE_DATA.length > 0 && list.length === c.IDEE_DATA.length, code + ": IDEE_DATA entra entero en la serie «idee» (" + list.length + ")");

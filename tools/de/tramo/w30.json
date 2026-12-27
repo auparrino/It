@@ -2,6 +2,201 @@
  "week": 30,
  "level": "B2",
  "fuente": "w-30",
+ "ascolto": {
+  "title": "Das Ticket im Kochbuch",
+  "genre": "Familiengespräch",
+  "es": "De un libro de cocina viejo se cae un pasaje de barco a Buenos Aires, de 1924, sin usar. Mara le pregunta a su tío Rolf qué pasó.",
+  "speakers": [
+   "Mara",
+   "Onkel Rolf"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Onkel Rolf, schau mal, was aus dem alten Kochbuch gefallen ist! Eine Schiffskarte. Hamburg – Buenos Aires, 12. April 1924, dritte Klasse."
+   ],
+   [
+    "B",
+    "Ach, die gibt es noch! Das ist die Karte von deinem Urgroßvater Emil."
+   ],
+   [
+    "A",
+    "Emil war in Argentinien?"
+   ],
+   [
+    "B",
+    "Eben nicht! Er ist nie gefahren. Schau mal genau hin: Die Karte ist wie neu."
+   ],
+   [
+    "A",
+    "Und warum nicht? Hatte er Angst?"
+   ],
+   [
+    "B",
+    "Ach was! Der Koffer war gepackt, er hatte sich von allen verabschiedet. Und auf dem Weg zum Hafen sieht er eine junge Frau mit einem kaputten Fahrrad."
+   ],
+   [
+    "A",
+    "Nein! Uroma Grete?"
+   ],
+   [
+    "B",
+    "Genau die. Er hat ihr die Kette repariert. Eine Viertelstunde, hat er immer gesagt. Na ja, es waren wohl eher zwei Stunden. Und als er endlich am Hafen ankam, war das Schiff weg."
+   ],
+   [
+    "A",
+    "Oh nein! Da hätte ich geweint."
+   ],
+   [
+    "B",
+    "Hat er auch! Grete hat mir erzählt, er hat auf seinem Koffer gesessen, als wäre die Welt untergegangen."
+   ],
+   [
+    "A",
+    "Und wenn das Fahrrad nicht kaputt gewesen wäre?"
+   ],
+   [
+    "B",
+    "Dann wäre Emil nach Buenos Aires gefahren, hätte dort vielleicht eine Bäckerei aufgemacht, und uns beide würde es gar nicht geben."
+   ],
+   [
+    "A",
+    "Komische Vorstellung. Hat er es denn später mal bereut? Ich meine, drüben hätte er vielleicht ein besseres Leben gehabt."
+   ],
+   [
+    "B",
+    "Weißt du, das habe ich ihn auch mal gefragt. Er hat lange überlegt, und dann hat er gesagt: «Ich wäre gern Argentinier geworden. Aber nicht ohne Grete.»"
+   ],
+   [
+    "A",
+    "Ist das schön! Hätte ich ihn doch bloß kennengelernt!"
+   ],
+   [
+    "B",
+    "Du hättest ihn gemocht. Und das Beste kommt ja noch: Weißt du, was er Grete jedes Jahr am 12. April geschenkt hat?"
+   ],
+   [
+    "A",
+    "Blumen?"
+   ],
+   [
+    "B",
+    "Eine Fahrradkette."
+   ],
+   [
+    "A",
+    "Nein! Also, die Karte muss in einen Rahmen. An die Wand, über das Sofa."
+   ],
+   [
+    "B",
+    "Unbedingt. Das ist schließlich die beste Reise, die unsere Familie nie gemacht hat."
+   ]
+  ],
+  "gloss": {
+   "Schiffskarte": "(die Schiffskarte) pasaje de barco",
+   "Urgroßvater": "(der Urgroßvater) bisabuelo",
+   "Uroma": "(die Uroma) bisabuela",
+   "eben": "(eben nicht) justamente no",
+   "was": "(ach was!) ¡qué va!",
+   "verabschiedet": "(sich verabschieden) despedido",
+   "Kette": "(die Kette) cadena",
+   "wohl": "(es waren wohl eher zwei Stunden) habrán sido más bien dos horas",
+   "bereut": "(bereuen) lamentado, arrepentido",
+   "kennengelernt": "(hätte ich ihn doch bloß kennengelernt!) ¡ojalá lo hubiera conocido!",
+   "Rahmen": "(der Rahmen) marco",
+   "unbedingt": "sin falta, obvio",
+   "schließlich": "al fin y al cabo"
+  },
+  "questions": [
+   [
+    "Woran sieht man, dass die Schiffskarte nie benutzt wurde?",
+    [
+     "Auf der Rückseite steht ein Brief",
+     "Das Datum der Reise fehlt",
+     "Sie sieht noch ganz neu aus",
+     "Es steht kein Name darauf"
+    ],
+    "Sie sieht noch ganz neu aus"
+   ],
+   [
+    "Warum kam Emil zu spät zum Hafen?",
+    [
+     "Er half einer Frau mit ihrem Rad",
+     "Er hatte seinen Koffer nicht gepackt",
+     "Er hatte im letzten Moment Angst",
+     "Er hatte den falschen Tag im Kopf"
+    ],
+    "Er half einer Frau mit ihrem Rad"
+   ],
+   [
+    "Was will Rolf mit «eher zwei Stunden» sagen?",
+    [
+     "Emil konnte keine Fahrräder reparieren",
+     "Die junge Frau hat Emil gut gefallen",
+     "Der Weg zum Hafen war sehr lang",
+     "Das Schiff ist zu früh losgefahren"
+    ],
+    "Die junge Frau hat Emil gut gefallen"
+   ],
+   [
+    "Wie dachte Emil später über die verpasste Reise?",
+    [
+     "Er wollte nie wieder darüber sprechen",
+     "Er war sein Leben lang böse auf Grete",
+     "Er wollte sie als alter Mann noch machen",
+     "Mit Grete war ihm das Leben hier lieber"
+    ],
+    "Mit Grete war ihm das Leben hier lieber"
+   ],
+   [
+    "Warum bekam Grete jedes Jahr eine Fahrradkette?",
+    [
+     "Zur Erinnerung an ihren ersten Tag",
+     "Weil ihr Rad so oft kaputt war",
+     "Weil Emil in einem Fahrradladen arbeitete",
+     "Als Ersatz für die Reise nach Argentinien"
+    ],
+    "Zur Erinnerung an ihren ersten Tag"
+   ]
+  ],
+  "vf": [
+   [
+    "Mara hat ihren Urgroßvater noch gekannt.",
+    "falsch"
+   ],
+   [
+    "Rolf hat mit Emil über die Reise gesprochen.",
+    "richtig"
+   ],
+   [
+    "Grete wollte auch nach Argentinien auswandern.",
+    "steht nicht im Text"
+   ],
+   [
+    "Mara möchte die Karte an die Wand hängen.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Die Karte ist wie neu.",
+    "Er hat ihr die Kette repariert.",
+    "Eine Viertelstunde, hat er immer gesagt. Na ja, es waren wohl eher zwei Stunden.",
+    "«Ich wäre gern Argentinier geworden. Aber nicht ohne Grete.»",
+    "Er hat ihr die Kette repariert. […] Weißt du, was er Grete jedes Jahr am 12. April geschenkt hat?"
+   ],
+   "vf": [
+    "Hätte ich ihn doch bloß kennengelernt!",
+    "Weißt du, das habe ich ihn auch mal gefragt.",
+    "",
+    "Also, die Karte muss in einen Rahmen. An die Wand, über das Sofa."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -43,5 +238,114 @@
   "t": "Du hast «Ein Tag zu spät» gelesen. Schreib einer Freundin eine Mail: Erzähl ihr kurz, was Walter Benjamin passiert ist, überleg, was gewesen wäre, wenn …, und erzähl von einem Zufall in deinem eigenen Leben (er darf klein sein).",
   "es": "Mail a una amiga: contale qué le pasó a Benjamin, qué habría pasado si…, y una casualidad de tu vida, aunque sea chica. Usá *wäre … gekommen, hätte … gewusst*. Registro informal.",
   "model": "Liebe Sofía,\n\nich muss dir von einem Text erzählen, der mir nicht aus dem Kopf geht. Er handelt von Walter Benjamin, dem Philosophen. 1940 floh er zu Fuß über die Berge nach Spanien, denn in Frankreich war er nicht mehr sicher. Er war krank, trotzdem trug er eine schwere Tasche. Als er ankam, durfte plötzlich niemand mehr ins Land. In der Nacht hat er sich wahrscheinlich das Leben genommen. Am nächsten Tag konnten die anderen weiterfahren.\n\nWäre er einen Tag früher gekommen, hätte er alles geschafft! Er wäre nach New York gereist und hätte vielleicht noch zehn Bücher geschrieben. Ist das nicht furchtbar? Ein einziger Tag.\n\nSeitdem denke ich über Zufälle nach. Mein größter Zufall war zum Glück ein schöner: Wenn ich damals den Bus nicht verpasst hätte, hätte ich Lucas nie kennengelernt. Er stand auch zu spät an der Haltestelle und fluchte. Jetzt sind wir seit vier Jahren zusammen.\n\nUnd du? Gibt es bei dir auch so einen Tag?\n\nIch umarme dich\nDeine Paula"
+ },
+ "breve": {
+  "title": "Glück im Altpapier",
+  "genre": "Radionachrichten",
+  "es": "El cierre de un noticiero de radio: dos casualidades con final feliz y el pronóstico.",
+  "speaker": "Nachrichtensprecherin",
+  "voice": 1,
+  "text": [
+   "Zum Schluss noch zwei Meldungen über den Zufall. Kassel: Eine Rentnerin hätte beinahe einen Millionengewinn weggeworfen. Die Achtundsechzigjährige hatte im Juli einen Lottoschein gekauft und ihn dann in einer Zeitung vergessen.",
+   "Am Dienstag brachte sie ihr Altpapier zum Container. Hätte es nicht geregnet, wäre der Schein wohl für immer verschwunden. So aber wurde die oberste Zeitung nass, die Frau nahm sie noch einmal in die Hand, und der Schein fiel auf die Straße. Der Gewinn: 1,8 Millionen Euro. «Ich hätte mich mein Leben lang geärgert», sagte sie. Kaufen will sie erst mal nur eins: eine neue Lesebrille.",
+   "Auch in Bremen hat der Zufall geholfen. Ein Musiker hatte seine Trompete im Zug liegen lassen. Eine Reisende nahm sie mit, und weil sie am Abend ins Konzert ging, stand sie plötzlich vor dem Mann, dem das Instrument gehörte. Das Konzert begann nur zwölf Minuten später als geplant.",
+   "Und das Wetter: Morgen regnet es im Norden weiter. Passen Sie also gut auf Ihr Altpapier auf!"
+  ],
+  "tabella": [
+   [
+    "Alter der Rentnerin",
+    "68",
+    [
+     "achtundsechzig",
+     "68 Jahre",
+     "Achtundsechzigjährige"
+    ]
+   ],
+   [
+    "Gewinn (in Millionen Euro)",
+    "1,8",
+    [
+     "1.8",
+     "1,8 Millionen",
+     "1,8 Millionen Euro",
+     "eins Komma acht",
+     "1 800 000"
+    ]
+   ],
+   [
+    "Tag, an dem sie das Altpapier wegbrachte",
+    "Dienstag",
+    [
+     "am Dienstag"
+    ]
+   ],
+   [
+    "Stadt, in der das Konzert stattfand",
+    "Bremen",
+    [
+     "in Bremen"
+    ]
+   ],
+   [
+    "Das Konzert begann so viele Minuten später",
+    "12",
+    [
+     "zwölf",
+     "12 Minuten",
+     "zwölf Minuten"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Der Lottoschein lag in einer Zeitung.",
+    true
+   ],
+   [
+    "Die Frau will jetzt eine Weltreise machen.",
+    false
+   ],
+   [
+    "Ohne den Regen wäre der Schein weg gewesen.",
+    true
+   ],
+   [
+    "Der Musiker musste das Konzert absagen.",
+    false
+   ],
+   [
+    "Morgen ist es im Norden trocken.",
+    false
+   ],
+   [
+    "Der Musiker hatte sein Instrument im Zug vergessen.",
+    true
+   ]
+  ],
+  "gloss": {
+   "beinahe": "casi",
+   "Lottoschein": "(der Lottoschein) boleta de la lotería",
+   "Gewinn": "(der Gewinn) premio",
+   "Altpapier": "(das Altpapier) papel para reciclar",
+   "Lesebrille": "(die Lesebrille) anteojos para leer",
+   "Trompete": "(die Trompete) trompeta"
+  },
+  "citas": {
+   "tabella": [
+    "Die Achtundsechzigjährige",
+    "Der Gewinn: 1,8 Millionen Euro.",
+    "Am Dienstag brachte sie ihr Altpapier zum Container.",
+    "Auch in Bremen hat der Zufall geholfen.",
+    "Das Konzert begann nur zwölf Minuten später als geplant."
+   ],
+   "info": [
+    "hatte im Juli einen Lottoschein gekauft und ihn dann in einer Zeitung vergessen",
+    "Kaufen will sie erst mal nur eins: eine neue Lesebrille.",
+    "Hätte es nicht geregnet, wäre der Schein wohl für immer verschwunden.",
+    "Das Konzert begann nur zwölf Minuten später als geplant.",
+    "Morgen regnet es im Norden weiter.",
+    "Ein Musiker hatte seine Trompete im Zug liegen lassen."
+   ]
+  }
  }
 }

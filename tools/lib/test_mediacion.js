@@ -1,7 +1,8 @@
 /* Mediación (docs/js/mediacion.js, lang/<código>/mediacion_data.js): «Tu
  * amiga no entendió: contale en castellano, en 2 frases, qué pasó», en los
- * idiomas con Radio:
- * - una tarea por episodio de la Radio y por cada lectura que la trae (que
+ * cuatro idiomas (desde la 6.0, solo de una lectura: de lo que se escucha no se
+ * pide un resumen):
+ * - una tarea por cada lectura que la trae (que
  *   existe en letture_data.js), con lo que la amiga quiere saber, 3-5 claves
  *   con sus formas en castellano, un «need» posible y una versión modelo;
  * - la versión modelo pasa su propia corrección con todas las claves, en
@@ -9,11 +10,12 @@
  * - la corrección sin IA: vacío, corto, copiado de la lengua meta (la
  *   transcripción) o sin los datos no pasa; con los datos, sí; las formas
  *   cortas solo valen como palabra entera («mar» no es «Martín»);
+ * - con otro alfabeto (MEDIACION_DATA.letras), lo que quedó en esas letras
+ *   cuenta como lengua meta, y contestar con la pregunta tampoco pasa;
  * - la IA recibe la consigna, el texto original y lo escrito;
  * - lo que guarda: state.mediacion, que el guardado descarta si está roto;
  *   xp una sola vez;
- * - dónde aparece: el resultado de la Radio (tramo.js) y el de una lectura
- *   (app.js); boot.js lo carga (y el alemán todavía no lo tiene); el núcleo
+ * - dónde aparece: el resultado de una lectura (app.js); boot.js lo carga; el núcleo
  *   no nombra ningún idioma.
  *   Run: node tools/lib/test_mediacion.js */
 "use strict";
@@ -24,34 +26,30 @@ var T = require("./testkit.js")("es"), ok = T.ok;
 
 var SRC = fs.readFileSync(path.join(pack.DOCS, "js", "mediacion.js"), "utf8");
 var code0 = SRC.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "");
-ok(!/italian|portugu|brasil|\bLa Via\b|Rumo C1|Radio Portici|Calçadão/i.test(code0), "mediacion.js no nombra ningún idioma");
+ok(!/italian|portugu|brasil|\bLa Via\b|Rumo C1|Weg C1|Radio Portici|Calçadão|Kastanie/i.test(code0), "mediacion.js no nombra ningún idioma");
 ok(Boot.coreFiles().indexOf("js/mediacion.js") >= 0, "el service worker guarda mediacion.js");
 var names = Boot.ORDER.map(function (e) { return e.lang || e.core || e.shared; });
 ok(names.indexOf("mediacion_data.js") > names.indexOf("radio.js") && names.indexOf("mediacion.js") < names.indexOf("app.js"),
   "boot.js carga los datos y el módulo después de radio.js y antes de app.js");
-ok((Boot.LANGS.de.missing || []).indexOf("mediacion_data.js") >= 0, "el alemán todavía no tiene mediacion_data.js (sin Radio)");
 var APP = fs.readFileSync(path.join(pack.DOCS, "js", "app.js"), "utf8");
 var TRAMO = fs.readFileSync(path.join(pack.DOCS, "js", "tramo.js"), "utf8");
 ok(/round\.kind === "lettura" && window\.Mediacion\) html \+= Mediacion\.html\(state, "lettura:" \+ round\.arg\)/.test(APP), "el resultado de una lectura trae la mediación");
 ok(/Mediacion\.wire\(\)/.test(APP) && /Mediacion\.attach\(/.test(APP), "app.js la cablea y le pasa lo que necesita");
-ok(/rad && root\.Mediacion \? root\.Mediacion\.html\(H\.state\(\), "radio:" \+ cur\.week\)/.test(TRAMO) && /root\.Mediacion\.wire\(\)/.test(TRAMO),
-  "el resultado de la Radio trae la mediación");
+ok(!/Mediacion\.html/.test(TRAMO), "después de escuchar no se pide un resumen");
 var ENGINE = fs.readFileSync(path.join(pack.DOCS, "js", "engine.js"), "utf8");
 ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
 
-["it", "pt"].forEach(function (code) {
+["it", "pt", "de", "el"].forEach(function (code) {
   var L = code + " · ";
   ok(Boot.langFiles(code).indexOf("lang/" + code + "/mediacion_data.js") >= 0, L + "mediacion_data.js en los archivos del idioma");
   var ctx = pack(code, { upTo: "app.js" });
-  var M = ctx.Mediacion, D = ctx.MEDIACION_DATA, R = ctx.Radio, Le = ctx.Letture;
-  ok(M && D && R && Le, L + "mediacion.js, sus datos, radio.js y letture.js cargados");
+  var M = ctx.Mediacion, D = ctx.MEDIACION_DATA, Le = ctx.Letture;
+  ok(M && D && Le, L + "mediacion.js, sus datos y letture.js cargados");
   if (!M || !D) return;
-  T.eq(Object.keys(D.radio).map(Number).sort(function (a, b) { return a - b; }), R.weeks(), L + "una tarea por episodio de la Radio");
   ok(Object.keys(D.letture).length >= 3, L + "algunas lecturas traen la tarea");
   ok(Array.isArray(D.notEs) && D.notEs.length >= 10 && D.notEs.every(function (w) { return M.plain(w) === w; }), L + "notEs: palabras ya normalizadas");
 
-  var keys = Object.keys(D.radio).map(function (w) { return "radio:" + w; })
-    .concat(Object.keys(D.letture).map(function (id) { return "lettura:" + id; }));
+  var keys = Object.keys(D.letture).map(function (id) { return "lettura:" + id; });
   keys.forEach(function (key) {
     var K = L + key + " · ", t = M.task(key);
     ok(t, K + "la tarea existe");
@@ -80,6 +78,7 @@ ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
     var copied = M.evaluate(t, src.slice(0, 600));
     ok(!copied.ok && copied.foreign.length >= M.FOREIGN, K + "el original copiado no pasa: está en la lengua meta");
     ok(!M.evaluate(t, "No sé, no entendí nada de lo que dijeron, perdón, la próxima te cuento bien.").ok, K + "sin los datos no pasa");
+    ok(!M.evaluate(t, t.pide + " " + t.pide).ok, K + "repetir la pregunta no pasa");
     var short = t.claves.map(function (c) { return c[1][0]; }).join(" ");
     ok(!M.evaluate(t, short).ok || short.split(" ").length >= M.MIN_WORDS, K + "solo las palabras clave, sueltas y cortas, no pasa");
   });
@@ -88,6 +87,11 @@ ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
   ok(M.has(M.plain("Fue al mar."), "mar") && !M.has(M.plain("Martín llamó."), "mar"), L + "«mar» es palabra entera, no «Martín»");
   ok(M.has(M.plain("Le dolía la garganta"), "garganta") && M.has(M.plain("los anteojos"), "anteojo"), L + "las formas largas son comienzos de palabra");
   ok(M.has(M.plain("Nápoles"), "napoles") && M.has(M.plain("PEQUEÑO"), "pequeno"), L + "sin tildes ni mayúsculas");
+
+  if (D.letras) {
+    var t0 = M.task(keys[0]), W = M.source(keys[0]).match(new RegExp("[" + D.letras + "]{3,}", "g")).slice(0, 3);
+    ok(!M.evaluate(t0, t0.modelo + " " + W.join(" ")).ok && M.evaluate(t0, t0.modelo + " " + W[0]).ok, L + "tres palabras en el otro alfabeto no pasan; una sola (un nombre), sí");
+  }
 
   // the AI's prompt
   var t1 = M.task(keys[0]);
@@ -103,7 +107,7 @@ ok(/"mediacion"/.test(ENGINE), "engine.js conoce state.mediacion");
   M._reset();
   var h = M.html(state, keys[0]);
   ok(/id="medtext"/.test(h) && /lang="es"/.test(h) && /<details/.test(h) && h.indexOf(ctxEsc(t1.pide)) >= 0, L + "el bloque: plegado, con la pregunta y la caja en castellano");
-  ok(M.html(state, "radio:99") === "" && M.html(state, "lettura:no-existe") === "", L + "sin tarea, nada");
+  ok(M.html(state, "lettura:no-existe") === "", L + "sin tarea, nada");
   ok(!/medai/.test(h), L + "sin clave, sin botón de IA");
   var els = {};
   ctx.document = {

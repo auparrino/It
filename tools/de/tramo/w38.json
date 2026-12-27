@@ -2,6 +2,255 @@
  "week": 38,
  "level": "B2",
  "fuente": "w-38",
+ "ascolto": {
+  "title": "So redet doch kein Mensch!",
+  "genre": "Gespräch unter Schülern",
+  "es": "Amelie tiene que exponer en la escuela sobre el elemento químico que lleva el nombre de Lise Meitner. Tarek la escucha practicar y le corrige el estilo.",
+  "speakers": [
+   "Amelie",
+   "Tarek"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "So, hör mal zu. Erster Satz vom Referat: «Nach der Herstellung des Elements 109 im August 1982 in Darmstadt erfolgte fünfzehn Jahre später die offizielle Benennung nach der Physikerin Lise Meitner.»"
+   ],
+   [
+    "B",
+    "Äh. Und jetzt noch mal auf Deutsch?"
+   ],
+   [
+    "A",
+    "Das ist Deutsch!"
+   ],
+   [
+    "B",
+    "Das ist Behördendeutsch. So redet doch kein Mensch! Sag mal einfach, was passiert ist."
+   ],
+   [
+    "A",
+    "Na ja, 1982 haben sie in Darmstadt ein neues Element hergestellt, und 1997 hat es endlich offiziell seinen Namen bekommen: Meitnerium."
+   ],
+   [
+    "B",
+    "Siehst du? Geht doch. Und wie haben die das hergestellt?"
+   ],
+   [
+    "A",
+    "«Durch den Beschuss von Bismut mit ...»"
+   ],
+   [
+    "B",
+    "Amelie!"
+   ],
+   [
+    "A",
+    "Okay, okay. Sie haben ganz schnelle Eisenatome auf Bismut geschossen. Und weißt du, wie viele Atome vom neuen Element am Ende da waren?"
+   ],
+   [
+    "B",
+    "Keine Ahnung. Eine Million?"
+   ],
+   [
+    "A",
+    "Eins."
+   ],
+   [
+    "B",
+    "Was? Ein einziges Atom?"
+   ],
+   [
+    "A",
+    "Ja, und nach ein paar Tausendstelsekunden war es schon wieder weg."
+   ],
+   [
+    "B",
+    "Das ist ja super! Damit musst du anfangen! Da hören alle zu, sogar Jonas in der letzten Reihe."
+   ],
+   [
+    "A",
+    "Und Lise Meitner? Die kommt dann erst später?"
+   ],
+   [
+    "B",
+    "Klar. Zuerst fragen sich alle: Warum so viel Theater um ein einziges Atom? Und dann sagst du, wie es heißt und wer diese Frau war."
+   ],
+   [
+    "A",
+    "Meinst du? Ich finde das ein bisschen unwissenschaftlich."
+   ],
+   [
+    "B",
+    "Ach was. Auf dem Blatt, das du verteilst, kannst du ja so schreiben wie vorhin. Da passt das, da muss alles kurz sein. Aber beim Reden musst du halt Geschichten erzählen."
+   ],
+   [
+    "A",
+    "Hm. Dann habe ich noch eine, aber die ist ein bisschen gemein. Otto Hahn hat doch damals den Nobelpreis bekommen, und Meitner nicht."
+   ],
+   [
+    "B",
+    "Ja, das weiß ich noch. Total unfair."
+   ],
+   [
+    "A",
+    "Genau. Und die Amerikaner haben das Element 105 jahrelang «Hahnium» genannt, nach Hahn. Der Name stand sogar schon in Büchern. Aber bei der endgültigen Entscheidung 1997 ist er rausgeflogen."
+   ],
+   [
+    "B",
+    "Moment mal. Das heißt, Meitner hat heute ein Element, und Hahn hat keins?"
+   ],
+   [
+    "A",
+    "So ist es."
+   ],
+   [
+    "B",
+    "Wahnsinn! Das ist doch dein Schluss! Damit hörst du auf."
+   ],
+   [
+    "A",
+    "«Trotz des fehlenden Nobelpreises ...»"
+   ],
+   [
+    "B",
+    "Amelie, bitte!"
+   ],
+   [
+    "A",
+    "War nur ein Scherz. Also: «Den Preis hat Hahn bekommen. Aber von den beiden steht nur eine im Periodensystem.»"
+   ],
+   [
+    "B",
+    "Jetzt habe ich Gänsehaut. Du brauchst nur noch einen Titel."
+   ],
+   [
+    "A",
+    "«Die Bedeutung der ...» Nein, warte: «Ein Atom für Lise»."
+   ],
+   [
+    "B",
+    "Siehst du, du kannst es ja doch! Und was kriege ich für meine Beratung?"
+   ],
+   [
+    "A",
+    "Nach dem Ende des Referats erfolgt der gemeinsame Verzehr eines Eises."
+   ],
+   [
+    "B",
+    "Den Satz verstehe sogar ich!"
+   ]
+  ],
+  "gloss": {
+   "Referat": "(das Referat) exposición oral",
+   "erfolgte": "(erfolgen) tuvo lugar, se hizo: verbo de oficina",
+   "Benennung": "(die Benennung) el acto de ponerle nombre",
+   "Behördendeutsch": "(das Behördendeutsch) alemán de trámite, de oficina pública",
+   "doch": "(geht doch!) ¡viste que se puede!",
+   "theater": "(so viel Theater um etwas) tanto lío por algo",
+   "Beschuss": "(der Beschuss) bombardeo",
+   "Bismut": "(das Bismut) bismuto",
+   "Tausendstelsekunden": "(die Tausendstelsekunde) milésimas de segundo",
+   "verteilst": "(verteilen) repartís",
+   "vorhin": "hace un rato",
+   "halt": "(du musst halt Geschichten erzählen) y, tenés que contar historias",
+   "gemein": "malo, cruel",
+   "rausgeflogen": "(rausfliegen) quedó afuera, voló",
+   "wahnsinn": "¡qué locura!",
+   "Scherz": "(der Scherz) chiste",
+   "Gänsehaut": "(die Gänsehaut) piel de gallina",
+   "kriege": "(kriegen) recibo: hablado, por «bekommen»",
+   "Verzehr": "(der Verzehr) consumo (de comida)"
+  },
+  "questions": [
+   [
+    "Was stört Tarek am ersten Satz?",
+    [
+     "Er enthält zwei falsche Jahreszahlen",
+     "Er klingt wie ein Brief vom Amt",
+     "Er sagt nicht, um wen es geht",
+     "Er ist für ein Referat zu kurz"
+    ],
+    "Er klingt wie ein Brief vom Amt"
+   ],
+   [
+    "Womit soll das Referat nach Tareks Meinung beginnen?",
+    [
+     "Mit dem Leben von Otto Hahn",
+     "Mit der Frage nach dem fehlenden Nobelpreis",
+     "Mit dem Namen des Labors",
+     "Mit der Zahl der hergestellten Atome"
+    ],
+    "Mit der Zahl der hergestellten Atome"
+   ],
+   [
+    "Wo passt der schwere Stil laut Tarek gut?",
+    [
+     "Auf dem Blatt für die Mitschüler",
+     "Am Anfang des Referats",
+     "Am Schluss des Referats",
+     "Nirgends, er ist in der Schule immer falsch"
+    ],
+    "Auf dem Blatt für die Mitschüler"
+   ],
+   [
+    "Warum findet Amelie die zweite Geschichte «ein bisschen gemein»?",
+    [
+     "Meitner wollte den Namen gar nicht",
+     "Hahn musste den Preis zurückgeben",
+     "Hahn hat am Ende kein Element bekommen",
+     "Die Amerikaner haben Meitner vergessen"
+    ],
+    "Hahn hat am Ende kein Element bekommen"
+   ],
+   [
+    "Was macht Amelie mit ihrem Satz über das Eis?",
+    [
+     "Sie zeigt, dass sie nichts gelernt hat",
+     "Sie macht Witze über ihren eigenen Stil",
+     "Sie sagt Tarek, dass er jetzt nach Hause gehen soll",
+     "Sie übt noch einmal den Schluss"
+    ],
+    "Sie macht Witze über ihren eigenen Stil"
+   ]
+  ],
+  "vf": [
+   [
+    "Das neue Atom blieb mehrere Tage lang stabil.",
+    "falsch"
+   ],
+   [
+    "Der Name «Meitnerium» wurde erst Jahre nach der Entdeckung offiziell.",
+    "richtig"
+   ],
+   [
+    "Amelie hat das Labor in Darmstadt besucht.",
+    "steht nicht im Text"
+   ],
+   [
+    "«Hahnium» stand eine Zeit lang in Büchern.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Das ist Behördendeutsch. So redet doch kein Mensch!",
+    "Was? Ein einziges Atom? […] Damit musst du anfangen!",
+    "Auf dem Blatt, das du verteilst, kannst du ja so schreiben wie vorhin. Da passt das, da muss alles kurz sein.",
+    "Aber bei der endgültigen Entscheidung 1997 ist er rausgeflogen.",
+    "Nach dem Ende des Referats erfolgt der gemeinsame Verzehr eines Eises. […] Den Satz verstehe sogar ich!"
+   ],
+   "vf": [
+    "nach ein paar Tausendstelsekunden war es schon wieder weg",
+    "1982 haben sie in Darmstadt ein neues Element hergestellt, und 1997 hat es endlich offiziell seinen Namen bekommen",
+    "",
+    "Der Name stand sogar schon in Büchern."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -42,5 +291,113 @@
   "t": "Eine Schule in deiner Stadt sucht einen neuen Namen. Schreib der Schulleitung einen formellen Brief: Schlag Lise Meitner vor, stell ihr Leben und ihre Leistung kurz vor, begründe, warum sie ein gutes Vorbild ist, und schlag vor, wie man die Schüler beteiligen kann.",
   "es": "Carta formal a la dirección de una escuela que busca nombre: proponés a Lise Meitner, contás su vida y su logro, justificás y sugerís cómo sumar a los alumnos. Usá estilo nominal: *nach der Flucht, trotz ihrer Leistung*.",
   "model": "Sehr geehrte Frau Direktorin Hartmann,\n\nmit Freude habe ich gelesen, dass Ihre Schule einen neuen Namen sucht. Ich möchte Ihnen Lise Meitner vorschlagen.\n\nDie Physikerin arbeitete mehr als dreißig Jahre in Berlin. Wegen ihrer jüdischen Herkunft musste sie 1938 fliehen. Trotz dieser schwierigen Lage fand sie noch im selben Winter gemeinsam mit ihrem Neffen die Erklärung für die Kernspaltung. Den Nobelpreis erhielt jedoch allein ihr Kollege Otto Hahn.\n\nMeiner Ansicht nach ist sie aus zwei Gründen ein Vorbild. Erstens zeigt ihr Leben, dass Mut und Neugier stärker sein können als Ungerechtigkeit. Zweitens hat sie Verantwortung übernommen: Die Mitarbeit am Bau der Atombombe lehnte sie ab. Gerade für junge Menschen, die sich für Naturwissenschaften interessieren, ist diese Haltung wichtig.\n\nAußerdem möchte ich anregen, die Schüler an der Entscheidung zu beteiligen. Jede Klasse könnte eine Person vorstellen, und am Ende würde gemeinsam abgestimmt. So wäre der neue Name von Anfang an auch ihr Name.\n\nÜber eine Antwort würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nValentina Ríos"
+ },
+ "breve": {
+  "title": "Vor der Prüfung",
+  "genre": "Hinweise vor einer Prüfung",
+  "es": "El que toma un examen de alemán da las instrucciones antes de empezar.",
+  "speaker": "Prüfer",
+  "voice": 0,
+  "text": [
+   "Guten Morgen und herzlich willkommen zur Prüfung. Bitte hören Sie vor dem Öffnen der Hefte genau zu.",
+   "Die schriftliche Prüfung dauert ohne Pausen 190 Minuten. Nach dem Leseteil gibt es eine Pause von 15 Minuten. Während der Prüfung ist die Benutzung von Handys und Wörterbüchern verboten. Wer sein Handy trotz des Verbots benutzt, muss den Raum sofort verlassen.",
+   "Schreiben Sie bitte mit Kugelschreiber, nicht mit Bleistift. Zur Korrektur eines Fehlers genügt ein einfacher Strich, Sie brauchen kein neues Blatt. Beim Hören haben Sie am Ende fünf Minuten Zeit für die Übertragung Ihrer Lösungen.",
+   "Beim Verlassen des Raums geben Sie bitte Ihren Ausweis ab. Nach Ihrer Rückkehr bekommen Sie ihn wieder. Die Ergebnisse erfahren Sie drei Wochen nach der Prüfung im Büro, Zimmer 204. Und nach der Abgabe der Hefte wartet im Flur ein Kaffee auf Sie. Viel Erfolg!"
+  ],
+  "tabella": [
+   [
+    "Dauer der schriftlichen Prüfung (Minuten)",
+    "190",
+    [
+     "hundertneunzig",
+     "einhundertneunzig",
+     "190 Minuten"
+    ]
+   ],
+   [
+    "Pause nach dem Leseteil (Minuten)",
+    "15",
+    [
+     "fünfzehn",
+     "15 Minuten"
+    ]
+   ],
+   [
+    "Zeit für die Übertragung der Lösungen (Minuten)",
+    "5",
+    [
+     "fünf",
+     "5 Minuten",
+     "fünf Minuten"
+    ]
+   ],
+   [
+    "Die Ergebnisse gibt es nach … Wochen",
+    "3",
+    [
+     "drei",
+     "3 Wochen",
+     "drei Wochen"
+    ]
+   ],
+   [
+    "Zimmer, in dem man die Ergebnisse erfährt",
+    "204",
+    [
+     "Zimmer 204"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Ein Wörterbuch ist erlaubt.",
+    false
+   ],
+   [
+    "Man soll mit Kugelschreiber schreiben.",
+    true
+   ],
+   [
+    "Für jeden Fehler bekommt man ein neues Blatt.",
+    false
+   ],
+   [
+    "Wer hinausgeht, gibt vorher seinen Ausweis ab.",
+    true
+   ],
+   [
+    "Nach der Prüfung gibt es einen Kaffee.",
+    true
+   ],
+   [
+    "Die Pause ist nach dem Hören.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Hefte": "(das Heft) cuadernillos",
+   "Benutzung": "(die Benutzung) uso",
+   "Kugelschreiber": "(der Kugelschreiber) birome",
+   "Strich": "(der Strich) raya, tachón",
+   "Übertragung": "(die Übertragung) acá, pasar las respuestas a la hoja final",
+   "Abgabe": "(die Abgabe) entrega"
+  },
+  "citas": {
+   "tabella": [
+    "Die schriftliche Prüfung dauert ohne Pausen 190 Minuten.",
+    "Nach dem Leseteil gibt es eine Pause von 15 Minuten.",
+    "Beim Hören haben Sie am Ende fünf Minuten Zeit für die Übertragung Ihrer Lösungen.",
+    "Die Ergebnisse erfahren Sie drei Wochen nach der Prüfung im Büro, Zimmer 204.",
+    "Die Ergebnisse erfahren Sie drei Wochen nach der Prüfung im Büro, Zimmer 204."
+   ],
+   "info": [
+    "Während der Prüfung ist die Benutzung von Handys und Wörterbüchern verboten.",
+    "Schreiben Sie bitte mit Kugelschreiber, nicht mit Bleistift.",
+    "Sie brauchen kein neues Blatt",
+    "Beim Verlassen des Raums geben Sie bitte Ihren Ausweis ab.",
+    "Und nach der Abgabe der Hefte wartet im Flur ein Kaffee auf Sie.",
+    "Nach dem Leseteil gibt es eine Pause von 15 Minuten."
+   ]
+  }
  }
 }

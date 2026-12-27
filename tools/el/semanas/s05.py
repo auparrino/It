@@ -140,7 +140,7 @@ WEEK = {
                     q("¿Cómo decís «Conozco a Kostas»?", "Ξέρω τον Κώστα.", ["Ξέρω τον Κώστα.", "Ξέρω ο Κώστας.", "Ξέρω τον Κώστας."],
                       why="Kostas es el conocido: *τον*, y su nombre pierde la *-ς*, *Κώστα*."),
                     q("*Τον Γιώργο ξέρει η Άννα.* ¿Quién conoce a quién?", "Anna conoce a Yorgos.", ["Anna conoce a Yorgos.", "Yorgos conoce a Anna.", "No se puede saber."],
-                      why="*η Άννα* está en nominativo: ella conoce; *τον Γιώργο* es el conocido, aunque vaya primero."),
+                      why="*η Άννα* lleva la forma del que hace la acción: ella conoce; *τον Γιώργο* es el conocido, aunque vaya primero."),
                 ],
             },
             {
@@ -191,9 +191,11 @@ WEEK = {
             },
             {
                 "h": "Los números del 0 al 10",
-                "r": "Varios números ya los conocés por palabras nuestras: *τρία*, de trío; *πέντε*, de pentágono; *έξι*, de hexágono; *οκτώ*, de octógono; *δέκα*, de década.",
-                "p": ["Así, tal como están en la tabla, sirven para contar, para un teléfono y para los precios.",
-                 "Tres tienen una forma más de todos los días: *εφτά*, *οχτώ* y *εννιά*. Las dos valen."],
+                "r": ("Varios números ya los conocés por palabras nuestras. *Τρία* se parece a «trío». *Πέντε* "
+    "está en «pentágono», *έξι* en «hexágono», *οκτώ* en «octógono» y *δέκα* en «década»."),
+                "p": ["Así, tal como están en la tabla, sirven para contar, para dar un teléfono y para los precios.",
+    ("El siete, el ocho y el nueve tienen además una forma de todos los días: *εφτά*, *οχτώ* "
+     "y *εννιά*. Las dos valen.")],
                 "table": {"head": ["Número", "Griego", "Fijate"], "rows": [
                     ["0", "μηδέν", "con η"],
                     ["1", "ένα", "con una cosa masculina o femenina: ένας, μία"],
@@ -213,7 +215,8 @@ WEEK = {
                     ["Δύο και τρία κάνουν *πέντε*.", "Dos y tres son cinco."],
                     ["*έξι, επτά, οκτώ, εννέα, δέκα*", "seis, siete, ocho, nueve, diez"],
                 ],
-                "warn": "*Επτά* es siete, y a veces se escucha como un seis, que es *έξι*. Pensá en «heptágono».",
+                "warn": ("Al oír *επτά* tienta pensar en el seis, y es el siete. Acordate de «heptágono», que "
+    "tiene siete lados. El seis es *έξι*."),
                 "more": ["Delante de una palabra masculina o femenina, el 3 y el 4 tienen otra forma (*τρεις, τέσσερις*): la vas a necesitar cuando aprendas el plural. Con *ευρώ*, que es neutro, van *τρία* y *τέσσερα*."],
                 "q": [
                     q("¿Qué número es *επτά*?", "7", ["7", "6", "8"],

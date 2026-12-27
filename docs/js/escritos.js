@@ -78,7 +78,7 @@
     if (src.as) return !!(((state.tramo || {}).asc || {})[src.as]);
     return !!(state.dictogloss || {})[src.dg];
   }
-  var KIND = { lectura: "Lectura", larga: "Lectura larga", dictogloss: "Dictogloss", escucha: "Escucha transcripta" };
+  var KIND = { lectura: "Lectura", larga: "Lectura larga", dictogloss: "Escucha de la semana", escucha: "Escucha transcripta" };
 
   /* ----------------------------------------------------------- pasajes */
 
@@ -342,6 +342,13 @@
     H.show("escritos");
   }
 
+  // How many parts there are to put in order (what the mission says before opening it).
+  function partes(state, arg) {
+    var p = String(arg).split("|"), src = byId(p[0]), lv = +p[1] || 1, t = src && passage(src, lv, 0);
+    var b = t && root.Ordenar.build(t.text, Object.assign({ unit: src.kind === "escucha" ? "intervenciones" : null }, root.Ordenar.level ? root.Ordenar.level(lv) : {}));
+    return b ? b.units.length : 0;
+  }
+
   function back() {
     var from = cur && cur.from;
     if (from === "briefing") { cur = null; H.toWeek(); return; }
@@ -472,11 +479,12 @@
   function renderOrdenar() {
     var b = cur.built, s = cur.src, units = b.units, done = cur.pass === 2;
     var html = head("Ordená el texto" + (cur.week ? " · semana " + cur.week : "") + pasLabel(), s.title);
-    if (cur.pass === 0) html += '<p class="lead">Las ' + b.unit + " de este texto están desordenadas. La primera ya está en su lugar. " +
-      "Tocá las demás en el orden en que van. Las palabras marcadas son la pista: <mark class=\"esc-clue\">conectores y tiempo</mark> " +
+    if (cur.pass === 0) html += '<p class="lead">' + (/s$/.test(b.unit) && /os$/.test(b.unit) ? "Los " + b.unit + " de este texto están desordenados. El primero ya está en su lugar. " +
+      "Tocá los demás" : "Las " + b.unit + " de este texto están desordenadas. La primera ya está en su lugar. " +
+      "Tocá las demás") + " en el orden en que van. Las palabras marcadas son la pista: <mark class=\"esc-clue\">conectores y tiempo</mark> " +
       "(después, pero, a la noche…) y <mark class=\"esc-clue ref\">lo que remite a algo ya dicho</mark> (él, ella, eso).</p>";
     var status = cur.grade ? cur.grade.inPlace : null;
-    html += '<div class="card"><div class="options esc-order">' +
+    html += '<div class="card"><p class="muted small esc-cuenta">Ordenadas: ' + (cur.order.length + 1) + " de " + units.length + '</p><div class="options esc-order">' +
       '<div class="opt esc-piece anchor">' + clueHtml(units[0]) + "</div>" +
       cur.order.map(function (u, i) {
         var cls = status ? (status[i] ? " right" : " wrong") : "";
@@ -668,7 +676,7 @@
   var api = { attach: attach, missions: missions, handles: handles, go: go, open: open, render: render, wire: wire,
               variaciones: variaciones, roundDone: roundDone, pausaItem: pausaItem, treinoHtml: treinoHtml,
               sources: sources, allSources: allSources, passages: passages, passage: passage, passageWords: passageWords,
-              clozeItem: clozeItem, tilesItem: tilesItem, byId: byId, orderSource: orderSource, current: function () { return cur; } };
+              clozeItem: clozeItem, tilesItem: tilesItem, byId: byId, orderSource: orderSource, partes: partes, current: function () { return cur; } };
   if (typeof module === "object" && module.exports) module.exports = api;
   root.Escritos = api;
 })(typeof window !== "undefined" ? window : globalThis);

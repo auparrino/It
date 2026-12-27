@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Semana 38 — Χρόνια πολλά!  να para desear y exclamar (να 'σαι καλά, να ζήσετε, να τα εκατοστήσεις), la elisión de la lengua hablada (να 'ρθεις, μου 'πε, θα 'θελα) y las fórmulas de cada ocasión."""
+"""Semana 38 — Χρόνια πολλά!  να para desear y exclamar (να 'σαι καλά, να ζήσετε, να τα εκατοστίσεις), la elisión de la lengua hablada (να 'ρθεις, μου 'πε, θα 'θελα) y las fórmulas de cada ocasión."""
 from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 
@@ -19,10 +19,10 @@ WEEK = {
     "level": "B2",
     "focus": "Desear como un griego. Donde el castellano dice «¡que…!» («¡que te mejores!», «¡que la pases bien!»), el griego dice *να*: *Να γίνεις καλά! Να περάσεις καλά!* Y cada ocasión tiene su fórmula fija, que hay que saber de memoria porque no se traduce palabra por palabra.",
     "fare": "Saludar en un cumpleaños, un santo, un casamiento, un bautismo y un entierro; desear buen viaje, buen mes y buena Pascua; entender la lengua hablada, que se come vocales (*να 'ρθεις, μου 'πε*). Y leer cómo cayó Constantinopla en 1453 y cómo se vive la Pascua en un pueblo.",
-    "tema": "να para desear y exclamar (να είσαι καλά, να ζήσεις, να σας ζήσει, να τα εκατοστήσεις, να ήξερες…!, πού να ξέρω;), la elisión (να 'σαι, να 'ρθεις, θα 'ρθω, μου 'πε, το 'χω, σ' αγαπώ), las fórmulas (καλή όρεξη, καλό μήνα, περαστικά, συγχαρητήρια, συλλυπητήρια, Χριστός ανέστη); las fiestas y la caída de Constantinopla",
+    "tema": "να para desear y exclamar (να είσαι καλά, να ζήσεις, να σας ζήσει, να τα εκατοστίσεις, να ήξερες…!, πού να ξέρω;), la elisión (να 'σαι, να 'ρθεις, θα 'ρθω, μου 'πε, το 'χω, σ' αγαπώ), las fórmulas (καλή όρεξη, καλό μήνα, περαστικά, συγχαρητήρια, συλλυπητήρια, Χριστός ανέστη); las fiestas y la caída de Constantinopla",
     "keys": [
         "El «¡que…!» de los deseos es *να* + el verbo, como en la semana 11: *Να περάσεις καλά!* (una vez: tema del aoristo), *Να είσαι καλά!*, *Να προσέχεις!* (algo que dura: presente). Lo negativo, *να μη(ν)*: *Να μη χαθούμε!*",
-        "Las bendiciones fijas: *Να ζήσεις!* (al que cumple años o festeja su santo), *Να ζήσετε!* (a los novios), *Να σας ζήσει!* (a los padres, por el hijo), *Να τα εκατοστήσεις!* (que llegues a los cien).",
+        "Las bendiciones fijas: *Να ζήσεις!* (al que cumple años o festeja su santo), *Να ζήσετε!* (a los novios), *Να σας ζήσει!* (a los padres, por el hijo), *Να τα εκατοστίσεις!* (que llegues a los cien).",
         "*να* también exclama: *Να ήξερες…!* («¡si supieras…!»), *Πού να ξέρω;* («¿qué sé yo?»), *Τι να κάνουμε;* («¿qué le vamos a hacer?»).",
         "Hablando, el verbo pierde su primera vocal y queda un apóstrofo: *να 'σαι, να 'ρθεις, θα 'ρθω, μου 'πε, το 'χω*. Y la palabrita también puede perder la suya: *σ' αγαπώ, μ' αρέσει*. En un texto formal se escribe entero.",
         "Las fórmulas con *καλός* van en acusativo, porque por dentro dicen «te deseo…»: *Καλό μήνα!* (no *καλός μήνας*), *Καλή χρονιά!*, *Καλά Χριστούγεννα!*",
@@ -38,12 +38,12 @@ WEEK = {
             {
                 "h": "Να + verbo: «¡que te mejores!»",
                 "r": "Nuestro «¡que…!» para desear es *να*: ***να** γίνεις καλά!*, ¡que te mejores!; ***να** περάσεις καλά!*, ¡que la pases bien!; ***να** είσαι καλά!*, ¡que estés bien!",
-                "table": {"head": ["Deseo", "Aspecto", "Castellano"], "rows": [
+                "table": {"head": ["Deseo", "¿Una vez o dura?", "Castellano"], "rows": [
                     ["Να περάσεις καλά!", "una vez", "¡Que la pases bien!"],
                     ["Να γίνεις γρήγορα καλά!", "una vez", "¡Que te mejores pronto!"],
                     ["Να είσαι καλά!", "algo que dura", "¡Que estés bien! (y: ¡gracias!)"],
                     ["Να προσέχεις!", "algo que dura", "¡Cuidate!"],
-                    ["Να μη χαθούμε!", "negativo", "¡No nos perdamos!"],
+                    ["Να μη χαθούμε!", "una vez, con «no»", "¡No nos perdamos!"],
                 ]},
                 "ex": [
                     ["Φεύγετε για τη Νάξο; *Να περάσετε* καλά!", "¿Se van a Naxos? ¡Que la pasen bien!"],
@@ -66,16 +66,18 @@ WEEK = {
             },
             {
                 "h": "Να ζήσεις, να σας ζήσει: las bendiciones de la vida",
-                "r": "Al que cumple años, ***Να ζήσεις!***, ¡que vivas!, o ***Να τα εκατοστήσεις!***, ¡que llegues a los cien! A los novios, ***Να ζήσετε!*** Y a los padres de un bebé, ***Να σας ζήσει!***, que les viva.",
+                "r": ("Al que cumple años, ***Να ζήσεις!***, ¡que vivas!, o ***Να τα εκατοστίσεις!***, ¡que "
+    "llegues a los cien! A los novios, ***Να ζήσετε!*** Y a los padres de un bebé, ***Να σας "
+    "ζήσει!***, que les viva."),
                 "table": {"head": ["A quién", "Qué le decís", "Qué quiere decir"], "rows": [
-                    ["al que cumple años o tiene su santo", "Να ζήσεις! Να τα εκατοστήσεις!", "¡Que vivas! ¡Que llegues a los cien!"],
+                    ["al que cumple años o tiene su santo", "Να ζήσεις! Να τα εκατοστίσεις!", "¡Que vivas! ¡Que llegues a los cien!"],
                     ["al que cumple, entre amigos", "Να μας ζήσεις!", "¡Que vivas (para nosotros)!"],
                     ["a los novios", "Να ζήσετε!", "¡Que vivan!"],
-                    ["a los padres (bautismo, casamiento)", "Να σας ζήσει!", "¡Que les viva (el hijo)!"],
+                    ["a los padres (nacimiento, bautismo)", "Να σας ζήσει!", "¡Que les viva (el hijo)!"],
                     ["a un soltero, en un casamiento", "Και στα δικά σου!", "¡Que pronto sea el tuyo!"],
                 ]},
                 "ex": [
-                    ["Χρόνια πολλά, Ελένη! *Να τα εκατοστήσεις!*", "¡Feliz cumpleaños, Eleni! ¡Que llegues a los cien!"],
+                    ["Χρόνια πολλά, Ελένη! *Να τα εκατοστίσεις!*", "¡Feliz cumpleaños, Eleni! ¡Que llegues a los cien!"],
                     ["Συγχαρητήρια στη νύφη και στον γαμπρό! *Να ζήσετε!*", "¡Felicitaciones a la novia y al novio! ¡Que vivan!"],
                     ["Κυρία Μαρία, *να σας ζήσει* το μωρό!", "Señora María, ¡que les viva el bebé!"],
                     ["Η νύφη στην Άννα: «Ευχαριστώ! *Και στα δικά σου!*»", "La novia, a Ana: «¡Gracias! ¡Que pronto sea el tuyo!»"],
@@ -84,15 +86,18 @@ WEEK = {
                 "q": [
                     q("En el bautismo, a los padres:", "Να σας ζήσει!", ["Να σας ζήσει!", "Να ζήσετε!", "Να ζήσεις!"],
                       why="El que vive es el hijo, *ζήσει*, y los padres son *σας*: «que les viva»."),
-                    q("A los novios:", "Να ζήσετε!", ["Να ζήσετε!", "Να σας ζήσει!", "Να τα εκατοστήσεις!"],
+                    q("A los novios:", "Να ζήσετε!", ["Να ζήσετε!", "Να σας ζήσει!", "Να τα εκατοστίσεις!"],
                       why="Los que viven son ellos dos, «ustedes»: *ζήσετε*."),
-                    q("*Να τα εκατοστήσεις!* se dice…", "en un cumpleaños o un santo", ["en un cumpleaños o un santo", "en un entierro", "a alguien enfermo"],
-                      why="*Εκατοστήσεις* tiene *εκατό*, cien: que llegues a los cien. A un enfermo, *περαστικά*."),
+                    q("*Να τα εκατοστίσεις!* se dice…", "en un cumpleaños o un santo", ["en un cumpleaños o un santo", "en un entierro", "a alguien enfermo"],
+                      why="*Εκατοστίσεις* tiene *εκατό*, cien: que llegues a los cien. A un enfermo, *περαστικά*."),
                 ],
             },
             {
                 "h": "Να para exclamar: «¡si supieras!», «¿qué sé yo?»",
-                "r": "*Να* también exclama: ***να ήξερες** πόσο κουράστηκα!*, ¡si supieras cuánto me cansé! ***Να δεις που** θα έρθει!*, ¡vas a ver que viene! Y ***πού να ξέρω;***, ¿qué sé yo?",
+                "r": ("*Να* también sirve para exclamar. ***Να ήξερες** πόσο κουράστηκα!* es «¡si supieras "
+    "cuánto me cansé!». ***Να δεις που** θα έρθει!* es «¡vas a ver que viene!»."),
+  "p": [("También va en preguntas que no esperan respuesta. ***Πού να ξέρω;*** es «¿qué sé yo?». "
+     "***Τι να κάνουμε;*** es «¿qué le vamos a hacer?».")],
                 "table": {"head": ["Griego", "Castellano", "Qué hace"], "rows": [
                     ["Να ήξερες…!", "¡Si supieras…!", "exclama lo que el otro no sabe"],
                     ["Να έβλεπες…!", "¡Si vieras…!", "exclama lo que el otro no ve"],
@@ -107,7 +112,8 @@ WEEK = {
                     ["— Πού είναι ο Πέτρος; — *Πού να ξέρω;*", "— ¿Dónde está Petros? — ¿Qué sé yo?"],
                     ["Χάσαμε το πλοίο. *Τι να κάνουμε;*", "Perdimos el barco. ¿Qué le vamos a hacer?"],
                 ],
-                "warn": "*Να **ήξερες*** es «si supieras». *Να **ξέρεις***, «que sepas».",
+                "warn": ("*Να **ήξερες*** es «si supieras», porque el otro no lo sabe. *Να **ξέρεις*** es «que "
+    "sepas», porque se lo estás diciendo."),
                 "q": [
                     q("«¡Si supieras cuánto me cansé!» es…", "Να ήξερες πόσο κουράστηκα!",
                       ["Να ήξερες πόσο κουράστηκα!", "Να ξέρεις πόσο κουράστηκα!", "Αν ξέρεις πόσο κουράστηκα!"],
@@ -118,7 +124,9 @@ WEEK = {
             },
             {
                 "h": "Να 'σαι, να 'ρθεις: el verbo pierde su vocal",
-                "r": "Al hablar rápido, el verbo pierde su primera letra y se escribe un apóstrofo: *να είσαι*, ***να 'σαι***; *να έρθεις*, ***να 'ρθεις***; *θα είναι*, ***θα 'ναι***.",
+                "r": ("Al hablar rápido, el verbo pierde el sonido del principio y en su lugar se escribe un "
+    "apóstrofo: *να είσαι*, ***να 'σαι***; *να έρθεις*, ***να 'ρθεις***; *θα είναι*, ***θα "
+    "'ναι***."),
                 "table": {"head": ["Entero", "Hablado", "Castellano"], "rows": [
                     ["να είσαι", "να 'σαι", "que estés / que seas"],
                     ["να είναι", "να 'ναι", "que esté / que sea"],
@@ -147,7 +155,12 @@ WEEK = {
             },
             {
                 "h": "Μου 'πε, το 'χω, σ' αγαπώ: con los pronombres",
-                "r": "Pasa también con las palabritas: *μου είπε*, ***μου 'πε***; *το έχω*, ***το 'χω***; *πού είναι*, ***πού 'ναι***. A veces la que se achica es la palabrita: ***σ' αγαπώ***, te quiero; ***μ' αρέσει***, me gusta.",
+                "r": ("Con *μου*, *το* y *πού* pasa lo mismo. *Μου είπε*, me dijo, queda ***μου 'πε***. *Το "
+    "έχω*, lo tengo, queda ***το 'χω***. *Πού είναι*, dónde está, queda ***πού 'ναι***."),
+  "p": [("A veces la que se corta es la palabrita de adelante: ***σ' αγαπώ*** es *σε αγαπώ*, te "
+     "quiero, y ***μ' αρέσει*** es *μου αρέσει*, me gusta. El apóstrofo está siempre donde "
+     "falta la letra."),
+    "Si la letra que se fue tenía la fuerza, la fuerza pasa a la palabra de adelante. *Μου 'πε* se dice «múpe»."],
                 "table": {"head": ["Entero", "Hablado", "Qué se cae"], "rows": [
                     ["μου είπε", "μου 'πε", "la ει del verbo"],
                     ["το έχω", "το 'χω", "la ε del verbo"],
@@ -163,7 +176,8 @@ WEEK = {
                     ["*Σ' αγαπώ* πολύ.", "Te quiero mucho."],
                     ["*Μ' αρέσει* αυτό το τραγούδι.", "Me gusta esta canción."],
                 ],
-                "tip": "Las canciones griegas están llenas de esto.",
+                "tip": ("Las canciones griegas están llenas de esto. Si algo no te suena, buscá el apóstrofo y "
+    "devolvele la letra que falta."),
                 "q": [
                     q("*μου 'πε* es…", "μου είπε", ["μου είπε", "μου έπεσε", "μου λέει"],
                       why="Falta la *εί-* de *είπε*, «dijo»; *λέει* es «dice»."),
@@ -227,7 +241,9 @@ WEEK = {
             },
             {
                 "h": "Συγχαρητήρια, περαστικά, συλλυπητήρια: la vida y la muerte",
-                "r": "***Συγχαρητήρια!***, felicitaciones. ***Περαστικά!***, que te mejores, a un enfermo. ***Συλλυπητήρια***, mi pésame, en un entierro.",
+                "r": ("***Συγχαρητήρια!*** es «¡felicitaciones!», por un título o un casamiento. "
+    "***Περαστικά!*** es «¡que te mejores!», y se le dice a un enfermo. ***Συλλυπητήρια*** "
+    "es «mi pésame», y se dice en un entierro."),
                 "table": {"head": ["Momento", "Qué decís", "Castellano"], "rows": [
                     ["un título, un casamiento", "Συγχαρητήρια!", "¡Felicitaciones!"],
                     ["alguien enfermo", "Περαστικά!", "¡Que te mejores!"],
@@ -240,7 +256,9 @@ WEEK = {
                     ["*Συλλυπητήρια* για τον πατέρα σας.", "Mis condolencias por su padre."],
                     ["Στην κηδεία ήρθε όλο το χωριό.", "Al entierro vino todo el pueblo."],
                 ],
-                "warn": "La primera y la última se parecen mucho. Buscá adentro *χαρ-*, de alegría, o *λυπ-*, de pena.",
+                "warn": ("La primera y la última se parecen mucho, y no conviene confundirlas. Mirá el medio de "
+    "la palabra. *Συγ**χαρ**ητήρια* tiene *χαρ-*, de alegría. *Συλ**λυπ**ητήρια* tiene "
+    "*λυπ-*, de pena."),
                 "q": [
                     q("En un entierro:", "Συλλυπητήρια.", ["Συλλυπητήρια.", "Συγχαρητήρια!", "Περαστικά!"],
                       why="*Συλλυπητήρια* son las condolencias; *Συγχαρητήρια* son las felicitaciones."),
@@ -339,9 +357,9 @@ WEEK = {
         tr(0, "¡Si supieras cuánto trabajé!", "Να ήξερες πόσο δούλεψα!",
            ["Να 'ξερες πόσο δούλεψα!", "Να 'ξερες πόσο πολύ δούλεψα!", "Να ήξερες πόσο πολύ δούλεψα!", "Να ήξερες πόσο δούλευα!"],
            "«¡Si supieras!» es *Να ήξερες!*, con el imperfecto de *ξέρω*. Después, lo que pasó: *πόσο δούλεψα*."),
-        ty(0, "Escribí lo que le decís al que cumple años: «¡que llegues a los cien!».", "Χρόνια πολλά! …", "Να τα εκατοστήσεις!",
-           ["Να τα εκατοστίσεις!"],
-           note="Una fórmula fija: *Να τα εκατοστήσεις!* (también se escribe *εκατοστίσεις*, de *εκατοστίζω*). *τα* son los años (*τα χρόνια*); *εκατό* es «cien»."),
+        ty(0, "Escribí lo que le decís al que cumple años: «¡que llegues a los cien!».", "Χρόνια πολλά! …", "Να τα εκατοστίσεις!",
+           ["Να τα εκατοστήσεις!"],
+           note="Una fórmula fija: *Να τα εκατοστίσεις!* (de *εκατοστίζω*; también lo vas a ver escrito con *η*). *τα* son los años (*τα χρόνια*); *εκατό* es «cien»."),
         fx(0, "Να γίνεσαι γρήγορα καλά!", "γίνεσαι", "γίνεις", "aspecto",
            "Curarse es un cambio que pasa una vez: tema del aoristo, *να γίνεις*. El presente *γίνεσαι* sería algo que se repite."),
         fx(0, "Χρόνια πολλά, Ελένη! Να ζήσει!", "ζήσει", "ζήσεις", "persona",
@@ -510,7 +528,7 @@ WEEK = {
                 ["Ο σουλτάνος ήταν μόλις είκοσι ενός χρονών.", "σωστό"],
                 ["Το σώμα του αυτοκράτορα βρέθηκε την ίδια μέρα.", "λάθος", "το σώμα του δεν βρέθηκε ποτέ με σιγουριά"],
                 ["Οι πολιορκημένοι είχαν κι αυτοί μικρά κανόνια.", "δεν αναφέρεται"],
-                ["Ο αυτοκράτορας πλήρωσε τον Ουρβανό για τα κανόνια.", "λάθος", "δεν είχε χρήματα να τον πληρώσει"],
+                ["Ο αυτοκράτορας πλήρωσε τον Ουρβανό για τα κανόνια.", "λάθος", "Ο αυτοκράτορας όμως δεν είχε χρήματα να τον πληρώσει"],
                 ["Ο Ιουστινιάνης πέθανε λίγες μέρες μετά τη μάχη.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo pasivo (-θηκ-, -στηκ-) y el tema pasivo con να (-θεί)",

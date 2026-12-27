@@ -52,7 +52,7 @@ WEEK = {
                 ],
             },
             {
-                "h": "Separables con cambio vocálico",
+                "h": "Separables que además cambian la vocal",
                 "r": "Si el verbo de adentro cambia la vocal, la sigue cambiando cuando se separa. *Sehen* da *er sieht*, así que *fernsehen* (mirar tele) da *er **sieht fern***.",
                 "p": ["Igual con los que cambian la *a*: *anfangen* (empezar), *der Film **fängt** um acht **an***; *einladen* (invitar), *sie **lädt** uns **ein***."],
                 "table": {"head": ["Persona", "fernsehen", "anfangen", "einladen"], "rows": [
@@ -87,7 +87,7 @@ WEEK = {
                     ["Ich *besuche* Paul. (no se separa)", "Visito a Paul."],
                     ["Ich *verstehe* das nicht. (no se separa)", "No entiendo eso."],
                 ],
-                "tip": "Si el pedacito existe solo, como *auf*, *an* o *mit*, se separa. *Be* y *ver* solos no quieren decir nada, y se quedan.",
+                "tip": "*auf*, *an*, *mit*, *ein* y *aus* se separan. *be-*, *ver-* y *ge-* no se separan nunca.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich will heute einkaufen.", ["Ich will heute einkaufen.", "Ich will heute kaufen ein.", "Ich will einkaufen heute."],
                       why="Con un modal, el separable no se separa: va entero y al final de todo. *kaufen ein* nunca aparece así."),
@@ -98,8 +98,10 @@ WEEK = {
             {
                 "h": "Viertel: el cuarto",
                 "r": "*Viertel* es el cuarto de hora. «Y cuarto» es *Viertel **nach***, y «menos cuarto», *Viertel **vor***: *Viertel nach drei*, las tres y cuarto; *Viertel vor sieben*, las siete menos cuarto.",
-                "p": ["*Nach* es «después de» y *vor*, «antes de». Pensalo así y no hay que memorizar nada: *Viertel vor zehn*, un cuarto antes de las diez, 9:45.",
-                 "Con *halb* no hay *nach* ni *vor*, y nombra la hora que viene: *halb acht* son las siete y media."],
+                "p": [("*Nach* es «después de» y *vor*, «antes de». Pensalo así y no hay que memorizar nada: "
+     "*Viertel vor zehn*, un cuarto antes de las diez, 9:45. "),
+    (" Para decir «y media» no se usa *nach* ni *vor*: se dice *halb*, que nombra la hora que "
+     "viene. *Halb acht* son las siete y media.")],
                 "table": {"head": ["Hora", "En la calle", "Oficial"], "rows": [
                     ["8:15", "Viertel nach acht", "acht Uhr fünfzehn"],
                     ["8:30", "halb neun", "acht Uhr dreißig"],
@@ -122,9 +124,12 @@ WEEK = {
             },
             {
                 "h": "Minutos y «kurz vor»",
-                "r": "*Nach* es «y» y *vor* es «menos»: *fünf nach acht*, las ocho y cinco; *zehn vor neun*, las nueve menos diez.",
-                "p": ["Cerca de la media, el alemán cuenta desde la media: *fünf vor halb neun* es cinco antes de las ocho y media, 8:25. Alcanza con que lo entiendas; vos podés decir *acht Uhr fünfundzwanzig*.",
-                 "*Kurz vor* y *kurz nach* son «un poquito antes» y «un poquito después»."],
+                "r": ("*Nach* hace de «y», y *vor*, de «menos». Los minutos van primero: *fünf nach acht* son "
+    "las ocho y cinco, y *zehn vor neun*, las nueve menos diez."),
+                "p": [("Cerca de la media, el alemán cuenta desde la media. *Fünf vor halb neun* es cinco "
+     "minutos antes de las ocho y media, o sea, 8:25. Alcanza con que lo entiendas, porque "
+     "vos podés decir *acht Uhr fünfundzwanzig*."),
+    "Si no querés ser exacto, tenés *kurz vor*, «un poquito antes de», y *kurz nach*, «un poquito después de»."],
                 "table": {"head": ["Hora", "Alemán"], "rows": [
                     ["8:05", "fünf nach acht"],
                     ["8:10", "zehn nach acht"],
@@ -139,7 +144,8 @@ WEEK = {
                     ["Der Zug kommt um *zehn vor* vier.", "El tren llega a las cuatro menos diez."],
                     ["Es ist *fünf vor halb* drei.", "Son las dos y veinticinco."],
                 ],
-                "tip": "Para preguntar la hora: *Wie spät ist es?* Para preguntar a qué hora: *Um wie viel Uhr…?* o *Wann…?*",
+                "tip": ("Para preguntar la hora se dice *Wie spät ist es?* Para preguntar a qué hora pasa algo, "
+    "se dice *Um wie viel Uhr…?* o *Wann…?*"),
                 "q": [
                     q("*zehn vor sieben* es…", "6:50", ["6:50", "7:10", "7:50"],
                       why="*vor* es «antes de»: diez minutos antes de las siete, 6:50. Con *nach* serían las 7:10."),
@@ -191,9 +197,13 @@ WEEK = {
             },
             {
                 "h": "Más verbos que cambian la vocal",
-                "r": "Hay más verbos que cambian la vocal con *du* y con *er*, igual que *essen* y *fahren*. La *e* pasa a *i* o a *ie*: *er gibt* (da), *er hilft* (ayuda), *er sieht* (ve). La *a* pasa a *ä*: *er trägt* (lleva).",
+                "r": ("Hay más verbos que cambian la vocal con *du* y con *er*, igual que *essen* y *fahren*. "
+    "La *e* pasa a *i* o a *ie*: *geben*, dar, hace *er gibt*, y *sehen*, ver, hace *er "
+    "sieht*. La *a* pasa a *ä*: *tragen*, llevar, hace *er trägt*."),
                 "p": ["Con las demás personas no pasa nada: *ich gebe*, *wir geben*, *ihr gebt*.",
-                 "Los que más vas a usar son *geben* (dar), *helfen* (ayudar), *treffen* (encontrarse con), *vergessen* (olvidar), *sehen* (ver), *laufen* (correr), *tragen* (llevar) y *waschen* (lavar)."],
+    ("Además de esos tres, vas a usar mucho *helfen*, ayudar, que hace *er hilft*. También "
+     "*treffen* (encontrarse con), *vergessen* (olvidar), *laufen* (correr) y *waschen* "
+     "(lavar). La tabla tiene las formas de todos.")],
                 "table": {"head": ["Infinitivo", "du", "er, sie, es", "pero: ihr"], "rows": [
                     ["geben", "gibst", "gibt", "gebt"],
                     ["helfen", "hilfst", "hilft", "helft"],

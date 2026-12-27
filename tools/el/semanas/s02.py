@@ -81,10 +81,10 @@ WEEK = {
                 "p": ["No hace falta una lista, porque la boca elige sola. Apoyá los dedos en la garganta: con *ρ*, *ν* o una vocal vibra, y sale «v»; con *τ*, *κ* o *χ* no vibra, y sale «f».",
                  "Si tratás de decir «avtós» rápido, vas a terminar diciendo «aftós»."],
                 "table": {"head": ["Se escribe", "Delante de…", "Suena", "Ejemplo"], "rows": [
-                    ["αυ", "vocal o consonante sonora", "«av»", "αύριο «ávrio», mañana"],
-                    ["αυ", "consonante sorda", "«af»", "αυτός «aftós», él"],
-                    ["ευ", "vocal o consonante sonora", "«ev»", "ευρώ «evró», euro"],
-                    ["ευ", "consonante sorda", "«ef»", "ευχαριστώ «efjaristó», gracias"],
+                    ["αυ", "vocal, o consonante que hace vibrar la garganta", "«av»", "αύριο «ávrio», mañana"],
+                    ["αυ", "consonante que no hace vibrar la garganta", "«af»", "αυτός «aftós», él"],
+                    ["ευ", "vocal, o consonante que hace vibrar la garganta", "«ev»", "ευρώ «evró», euro"],
+                    ["ευ", "consonante que no hace vibrar la garganta", "«ef»", "ευχαριστώ «efjaristó», gracias"],
                 ]},
                 "ex": [
                     ["*αυ*τός, *αυ*τή", "él, ella: «aftós», «aftí»"],
@@ -96,9 +96,9 @@ WEEK = {
                 "more": ["El acento, si lo llevan, se escribe sobre la segunda letra, la *υ*: *αύριο* «ávrio»."],
                 "q": [
                     q("¿Cómo se lee *αυτή* (ella)?", "«aftí»", ["«aftí»", "«autí»", "«avtí»"],
-                      why="Delante de *τ*, que es sorda, *αυ* suena «af»: *αυτή*, «aftí»."),
+                      why="Delante de *τ*, que no hace vibrar la garganta, *αυ* suena «af»: *αυτή*, «aftí»."),
                     q("¿Cómo se lee *ευρώ* (euro)?", "«evró»", ["«evró»", "«euró»", "«efró»"],
-                      why="Delante de *ρ*, que es sonora, *ευ* suena «ev»: *ευρώ*, «evró»."),
+                      why="Delante de *ρ*, que hace vibrar la garganta, *ευ* suena «ev»: *ευρώ*, «evró»."),
                     q("En *αύριο* «ávrio», ¿dónde se escribe el acento?", "sobre la segunda letra del par", ["sobre la segunda letra del par", "sobre la primera letra del par", "no se escribe"],
                       why="El acento de un par de letras se escribe siempre en la segunda: *αύριο*, *ούζο*."),
                 ],
@@ -122,14 +122,16 @@ WEEK = {
                 ],
                 "warn": "*αυτή* (ella) y *αυτοί* (ellos) suenan idéntico: al oído las separa el contexto; por escrito, la terminación. En los dictados, mirá dos veces qué «i» va.",
                 "tip": "Una pista que sirve desde ya: *-η* al final suele ser femenino (*φίλη, αυτή*) y *-οι*, masculino plural (*αυτοί*).",
-                "more": ["Dos consonantes iguales se leen como una sola: *Ελλάδα* «eláda», *Άννα* «ána», *θάλασσα* «thálasa». Y *γι* delante de vocal es una «y»: *Γιάννης* «yánis», como en *γεια* «ya»."],
+                "more": [("Dos consonantes iguales casi siempre se leen como una sola: *Ελλάδα* «eláda», *Άννα* "
+     "«ána», *θάλασσα* «thálasa». La excepción es *γγ*, que suena «ng». Y *γι* delante de "
+     "vocal es una «y»: *Γιάννης* «yánis», como en *γεια* «ya».")],
                 "q": [
                     q("¿Cuál de estas NO suena «i»?", "ε", ["ε", "υ", "οι"],
                       why="La *ε* suena «e»; *υ* y *οι* suenan «i», igual que *η*, *ι* y *ει*."),
                     q("¿Cómo se lee *εμείς* (nosotros)?", "«emís»", ["«emís»", "«eméis»", "«emés»"],
                       why="*ει* es un solo sonido, «i»: *εμείς*, «emís»."),
                     q("¿Cómo se lee *Ελλάδα*?", "«eláda»", ["«eláda»", "«el-láda»", "«eyáda»"],
-                      why="Las letras dobles suenan como una sola, y *λλ* nunca es nuestra ll: «eláda»."),
+                      why="Las dos *λ* suenan como una sola, nunca como nuestra ll: «eláda»."),
                 ],
             },
             {
@@ -156,7 +158,7 @@ WEEK = {
                 "more": ["*αυτοί* sirve para un grupo de varones o mixto. Para un grupo solo de mujeres es *αυτές* «aftés», y hay un tercer género, el neutro (*αυτό*), que llega en la semana 3."],
                 "q": [
                     q("¿Qué significa *εμείς*?", "nosotros", ["nosotros", "ustedes", "ellos"],
-                      why="*Εμείς* tiene la μ de *μου*: nosotros. «Ustedes» es *εσείς*, con la σ de *σου*."),
+                      why="*Εμείς* tiene la *μ* de «me»: nosotros. «Ustedes» es *εσείς*, con la *σ* de *εσύ*."),
                     q("¿Cómo se dice «ella»?", "αυτή", ["αυτή", "αυτός", "εσύ"],
                       why="*Αυτή*, con *-ή*, es ella. *Αυτός*, con *-ός*, es él."),
                     q("¿Hace falta decir siempre el pronombre?", "no: el verbo ya dice quién es", ["no: el verbo ya dice quién es", "sí, siempre", "solo en las preguntas"],
@@ -165,9 +167,12 @@ WEEK = {
             },
             {
                 "h": "El verbo είμαι: ser y estar",
-                "r": "«Ser» y «estar» son un solo verbo, *είμαι*: *είμαι από την Αργεντινή*, soy de Argentina; *είμαι εδώ*, estoy acá.",
-                "p": ["Una forma vale por dos: *είναι* es «él es», «ella es» y también «ellos son». Quién es lo dice el resto de la frase.",
-                 "Las de una sola persona se distinguen por la letra del medio: *εί**μ**αι*, yo; *εί**σ**αι*, vos; *εί**ν**αι*, él o ella."],
+                "r": ("«Ser» y «estar» son un solo verbo, *είμαι*. *Είμαι από την Αργεντινή* es «soy de "
+    "Argentina» y *είμαι εδώ*, «estoy acá»."),
+                "p": [("Una forma vale por dos. *Είναι* es «él es», «ella es» y también «ellos son». Quién es "
+     "lo dice el resto de la frase."),
+    ("Las tres de una sola persona cambian en una letra, la del medio. *Εί**μ**αι* es «yo "
+     "soy», *εί**σ**αι* es «vos sos» y *εί**ν**αι* es «él es» o «ella es».")],
                 "table": {"head": ["Persona", "Forma", "Suena", "Castellano"], "rows": [
                     ["εγώ", "είμαι", "«íme»", "soy, estoy"],
                     ["εσύ", "είσαι", "«íse»", "sos, estás"],
@@ -196,9 +201,12 @@ WEEK = {
             },
             {
                 "h": "Negar y preguntar: δεν y el «;»",
-                "r": "Para decir que no, *δεν* delante del verbo: *δεν είμαι από την Ισπανία*, no soy de España. El «no» que contesta solo es otro, *όχι*.",
-                "p": ["Para preguntar sí o no, las palabras quedan igual y sube la voz. Al escribir se agrega el *;*",
-                 "*Πού* (dónde) y *πώς* (cómo) van al principio: *πού είναι ο Νίκος;*"],
+                "r": ("Para decir que no, poné *δεν* delante del verbo: *δεν είμαι από την Ισπανία*, no soy de "
+    "España. El «no» que se contesta solo es otra palabra, *όχι*."),
+                "p": [("Si la pregunta se contesta con sí o no, las palabras quedan en el mismo orden y sube la "
+     "voz. Al escribir se agrega el *;* al final."),
+    ("Las palabras que preguntan van al principio. *Πού* es «dónde» y *πώς* es «cómo»: *πού "
+     "είναι ο Νίκος;*, ¿dónde está Nikos?")],
                 "ex": [
                     ["*Δεν* είμαι από την Ισπανία.", "No soy de España.: «den íme»"],
                     ["Όχι, *δεν* είναι εδώ.", "No, no está acá."],
@@ -206,8 +214,10 @@ WEEK = {
                     ["*Πού* είσαι; – Εδώ!", "¿Dónde estás? – ¡Acá!: «pu íse»"],
                     ["*Πώς* είσαι; – Καλά.", "¿Cómo estás? – Bien.: «pos íse»"],
                 ],
-                "warn": "En castellano «no» sirve para todo; en griego son dos: *Όχι, δεν είμαι* («No, no soy»). Nunca *όχι είμαι*.",
-                "tip": "*πού* y *πώς*, cuando preguntan, llevan acento aunque tengan una sola sílaba: así se distinguen de *που* y *πως* («que»), que vas a ver más adelante.",
+                "warn": ("En castellano el mismo «no» sirve para las dos cosas. En griego son dos palabras: *όχι, "
+    "δεν είμαι* es «no, no soy». *Όχι είμαι* no se dice."),
+                "tip": ("*Πού* y *πώς* llevan acento aunque tengan una sola sílaba. El acento avisa que "
+    "preguntan. Sin él son otras palabras, *που* y *πως*, que vas a ver más adelante."),
                 "q": [
                     q("¿Cómo se dice «No estoy acá»?", "Δεν είμαι εδώ.", ["Δεν είμαι εδώ.", "Όχι είμαι εδώ.", "Είμαι δεν εδώ."],
                       why="Para negar el verbo va *δεν* justo adelante; *όχι* es el «no» que se contesta solo."),
@@ -219,9 +229,11 @@ WEEK = {
             },
             {
                 "h": "Με λένε… — decir tu nombre",
-                "r": "Para decir tu nombre, *με λένε Μαρία*. Palabra por palabra es «me dicen María».",
-                "p": ["Cambia solo la palabrita de adelante. *Πώς **σε** λένε;*, ¿cómo te llamás?; ***τον** λένε Νίκο*, él se llama Nikos; ***την** λένε Άννα*, ella se llama Ana. *Λένε* queda siempre igual.",
-                 "Cuando te presentan a alguien, *χαίρω πολύ*, mucho gusto."],
+                "r": "Para decir tu nombre se usa *με λένε*: *με λένε Μαρία*. Palabra por palabra es «me dicen María».",
+                "p": [("Según de quién hablás cambia la palabrita de adelante, y *λένε* queda igual. *Πώς "
+     "**σε** λένε;* es «¿cómo te llamás?». ***Τον** λένε Νίκο* es «él se llama Nikos» y "
+     "***την** λένε Άννα*, «ella se llama Ana»."),
+    "Cuando te presentan a alguien, decís *χαίρω πολύ*, mucho gusto."],
                 "table": {"head": ["Griego", "Suena", "Castellano"], "rows": [
                     ["Πώς σε λένε;", "«pos se léne»", "¿Cómo te llamás?"],
                     ["Πώς σας λένε;", "«pos sas léne»", "¿Cómo se llama usted? ¿Cómo se llaman?"],
@@ -236,9 +248,12 @@ WEEK = {
                     ["*Την λένε* Σοφία.", "Se llama Sofía."],
                     ["*Χαίρω πολύ*, Σοφία!", "¡Mucho gusto, Sofía!"],
                 ],
-                "warn": "No mezcles las dos maneras. Es *με λένε Μαρία* o *είμαι η Μαρία*, nunca las dos juntas.",
-                "tip": "*το όνομα* «to ónoma» es «el nombre». En un hotel o en una oficina te lo piden así: *Το όνομα, παρακαλώ;*",
-                "more": ["Los nombres de varón que terminan en *-ς* la pierden después de *με λένε* y *τον λένε*: *Νίκος* → *Με λένε Νίκο*; *Γιώργος* → *Τον λένε Γιώργο*. Los de mujer y los extranjeros (*Μαρτίν*) no cambian. El porqué (el acusativo) llega en la semana 5; por ahora, sacale la *ς*."],
+                "warn": ("No mezcles las dos maneras de presentarte. Decís *με λένε Μαρία* o decís *είμαι η "
+    "Μαρία*, pero nunca las dos cosas juntas."),
+                "tip": "«El nombre» es *το όνομα*, «to ónoma». En un hotel o en un trámite te lo piden así: *Το όνομα, παρακαλώ;*",
+                "more": [("Los nombres de varón que terminan en *-ς* la pierden después de *με λένε* y *τον λένε*: "
+     "*Νίκος* → *Με λένε Νίκο*; *Γιώργος* → *Τον λένε Γιώργο*. Los de mujer y los extranjeros "
+     "(*Μαρτίν*) no cambian. El porqué llega en la semana 5; por ahora, sacale la *ς*.")],
                 "q": [
                     q("¿Cómo le preguntás el nombre a un chico de tu edad?", "Πώς σε λένε;", ["Πώς σε λένε;", "Πώς σας λένε;", "Πώς με λένε;"],
                       why="A un chico de tu edad le decís de vos, *σε*; *σας* es para usted o para varios."),
@@ -268,7 +283,9 @@ WEEK = {
                     ["Είμαι *από το* Μπουένος Άιρες.", "Soy de Buenos Aires."],
                 ],
                 "warn": "El artículo del país no se puede sacar, aunque en castellano digamos «de Argentina» a secas.",
-                "tip": "*εσύ* para amigos, chicos y gente de tu edad; *εσείς* para desconocidos mayores, en un negocio o en una oficina. Si dudás, *εσείς*: nadie se ofende. Con *ο κύριος* «kírios» (el señor) y *η κυρία* «kiría» (la señora) va siempre *εσείς*.",
+                "tip": ("Usá *εσύ* con amigos, con chicos y con gente de tu edad. Usá *εσείς* con desconocidos "
+    "mayores y en los negocios. Si dudás, *εσείς*, que nadie se ofende. Con *ο κύριος* "
+    "«kírios», el señor, y *η κυρία* «kiría», la señora, va siempre *εσείς*."),
                 "more": [
                     "Delante de algunas consonantes (como la *χ* de *Χιλή*) el *την* pierde la *ν*: *από τη Χιλή*. Si escribís *από την Χιλή*, se entiende igual.",
                     "Para llamar a una señora: *Κυρία Παπαδοπούλου!* Para llamar a un señor la palabra cambia un poco: *Κύριε!* «kírie». Lo ves más adelante.",

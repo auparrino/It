@@ -54,8 +54,12 @@ WEEK = {
             },
             {
                 "h": "Verbo + preposición + dativo",
-                "r": "Con *von*, *mit*, *nach* y *zu* no hay duda, porque esas siempre llevan dativo: *ich träume **von einer** Reise*, sueño con un viaje.",
-                "p": ["Con *an* y *vor* no hay manera de deducirlo. *Teilnehmen an*, participar en, y *Angst haben vor*, tener miedo de, llevan dativo, y se aprenden así: *Angst **vor der** Prüfung*."],
+                "r": ("*Von*, *mit*, *nach* y *zu* llevan siempre dativo, y con estos verbos también. «Sueño "
+    "con un viaje» es *ich träume **von einer** Reise*."),
+                "p": [("*Vor*, con estos verbos, también lleva dativo: *Angst haben vor*, tener miedo de. Con "
+     "*an* no hay manera de deducirlo: *teilnehmen an*, participar en, lleva dativo, y "
+     "*denken an*, acusativo. Aprendelos con un ejemplo entero: *Angst **vor der** Prüfung*, "
+     "miedo al examen.")],
                 "table": {"head": ["Verbo", "Caso", "Castellano"], "rows": [
                     ["träumen von", "dativo", "soñar con"],
                     ["sich beschäftigen mit", "dativo", "ocuparse de, dedicarse a"],
@@ -70,7 +74,9 @@ WEEK = {
                     ["Das Kind *hat Angst vor dem* Hund.", "El nene le tiene miedo al perro."],
                     ["Sie *nimmt an einem* Online-Kurs *teil*.", "Participa en un curso online."],
                 ],
-                "warn": "Acá no sirve preguntarse «¿dónde o adónde?». *Denken an* lleva acusativo, y *teilnehmen an*, dativo, y ninguno de los dos es un lugar.",
+                "warn": ("Acá no sirve preguntarse «¿dónde o adónde?», porque no se habla de un lugar. La palabra "
+    "puede ser la misma y el caso, otro: *denken an* lleva acusativo, y *teilnehmen an*, "
+    "dativo."),
                 "q": [
                     q("Completá: *Sie träumt ___ einer Reise nach Japan.*", "von", ["von", "auf", "über"],
                       why="«Soñar con» es *träumen von*. *mit* sería estar acompañado en el sueño."),
@@ -134,8 +140,11 @@ WEEK = {
             },
             {
                 "h": "Preguntar por personas: auf wen? mit wem?",
-                "r": "Si preguntás por una persona, van separadas: ***auf wen** wartest du?*, ¿a quién esperás?; ***mit wem** sprichst du?*, ¿con quién hablás?",
-                "p": ["*Wen* o *wem* depende del verbo. Si lleva acusativo, *wen*, que termina como *den*. Si lleva dativo, *wem*, que termina como *dem*."],
+                "r": ("Si preguntás por una persona, la palabrita y la pregunta van separadas. «¿A quién "
+    "esperás?» es ***auf wen** wartest du?* «¿Con quién hablás?» es ***mit wem** sprichst "
+    "du?*"),
+                "p": [("El verbo decide si va *wen* o *wem*. Si lleva acusativo, va *wen*, que termina como "
+     "*den*. Si lleva dativo, va *wem*, que termina como *dem*.")],
                 "ex": [
                     ["*Auf wen* wartest du? – Auf meine Schwester.", "¿A quién esperás? – A mi hermana."],
                     ["*An wen* denkst du? – An Paul.", "¿En quién pensás? – En Paul."],
@@ -175,7 +184,7 @@ WEEK = {
             },
             {
                 "h": "darauf, dass…: anunciar una oración",
-                "r": "A veces lo que esperás es una frase entera: «tengo ganas de **que vengas**». En alemán, *ich freue mich **darauf, dass** du kommst*. *Darauf* avisa que ahora viene qué.",
+                "r": "A veces lo que esperás es una frase entera: «tengo ganas de **que vengas**». En alemán, *ich freue mich **darauf, dass** du kommst*. *Darauf* avisa que ahora viene la explicación de qué es.",
                 "p": ["Se arma en dos pasos. Primero el verbo con su *da-*, como si la frase terminara ahí. Después una coma y *dass*, con el verbo al final."],
                 "ex": [
                     ["Ich freue mich *darauf*, *dass* wir uns bald sehen.", "Tengo ganas de que nos veamos pronto."],
@@ -184,7 +193,7 @@ WEEK = {
                     ["Es geht *darum*, *dass* alle mitmachen.", "Se trata de que todos participen."],
                 ],
                 "more": ["Con *es geht um* (se trata de) el *darum* es obligatorio: *Es geht darum, dass…*. Con *sich freuen* o *sich ärgern* muchas veces se omite en el habla: *Ich freue mich, dass du da bist.*",
-                         "Sin preposición, el cartel es ***es***: *Es freut mich, dass du kommst* (me alegra que vengas), *Ich finde **es** wichtig, dass…*, *Es ist schade, dass…*. Si la oración con *dass* pasa **adelante**, el *es* desaparece: *Dass du kommst, freut mich* (nunca «Dass du kommst, freut es mich»). En castellano no hay nada parecido: «me alegra que…» no lleva ningún «lo»."],
+                         "Sin preposición, lo que anuncia la oración que viene es ***es***: *Es freut mich, dass du kommst* (me alegra que vengas), *Ich finde **es** wichtig, dass…*, *Es ist schade, dass…*. Si la oración con *dass* pasa **adelante**, el *es* desaparece: *Dass du kommst, freut mich* (nunca «Dass du kommst, freut es mich»). En castellano no hay nada parecido: «me alegra que…» no lleva ningún «lo»."],
                 "q": [
                     q("Completá: *Er ärgert sich ___, dass der Bus zu spät kommt.*", "darüber", ["darüber", "worüber", "über"],
                       why="*sich ärgern über*, y lo que da bronca viene después, con *dass*: *darüber* lo anuncia. *worüber* pregunta."),
@@ -194,7 +203,9 @@ WEEK = {
             },
             {
                 "h": "Medios e internet",
-                "r": "Cuando «sobre» o «de» dice el tema, es *über*: *sprechen **über***, *schreiben **über***, *diskutieren **über***. Va con acusativo.",
+                "r": ("Con *sprechen*, *schreiben* y *diskutieren*, de qué se habla va con *über*: *sprechen "
+    "**über***, *schreiben **über***, *diskutieren **über***. Va con acusativo. Con otros "
+    "verbos, el tema puede ir con *von*, como en *träumen **von***."),
                 "table": {"head": ["Verbo", "Castellano", "Ejemplo"], "rows": [
                     ["berichten über + Akk.", "informar sobre", "Die Zeitung berichtet über die Wahl."],
                     ["sich informieren über + Akk.", "informarse sobre", "Ich informiere mich im Internet über das Wetter."],
@@ -217,7 +228,9 @@ WEEK = {
             },
             {
                 "h": "Adjetivos con preposición: los 8 básicos",
-                "r": "Los adjetivos también traen su palabra: *stolz **auf***, orgulloso de; *verliebt **in***, enamorado de; *zufrieden **mit***, conforme con. Se aprenden juntos, como los verbos.",
+                "r": ("Los adjetivos también traen su palabra fija, y se aprenden juntos, como los verbos. "
+    "«Orgulloso de» es *stolz **auf***, «enamorado de» es *verliebt **in*** y «conforme "
+    "con», *zufrieden **mit***."),
                 "table": {"head": ["Alemán", "Castellano", "Ejemplo"], "rows": [
                     ["stolz auf + Akk.", "orgulloso de", "Ich bin stolz auf dich."],
                     ["sauer auf + Akk.", "enojado con", "Sie ist sauer auf ihren Chef."],
@@ -233,7 +246,8 @@ WEEK = {
                     ["Bist du *mit* dem Ergebnis *zufrieden*?", "¿Estás conforme con el resultado?"],
                     ["Ich bin noch nicht *mit* den Hausaufgaben *fertig*.", "Todavía no terminé la tarea."],
                 ],
-                "warn": "En esta lista nuestro «de» nunca es *von*. Y ojo con un par: *interessiert **an***, pero *sich interessieren **für***.",
+                "warn": ("En esta lista nuestro «de» nunca es *von*. Y hay un par que se cruza: con el adjetivo "
+    "se dice *interessiert **an***, y con el verbo, *sich interessieren **für***."),
                 "more": ["La lista larga (*abhängig von, neidisch auf, gespannt auf…*) llega en la semana 48."],
                 "q": [
                     q("«Estoy orgulloso de vos.»", "Ich bin stolz auf dich.", ["Ich bin stolz auf dich.", "Ich bin stolz von dir.", "Ich bin stolz über dich."],

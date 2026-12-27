@@ -125,8 +125,12 @@ WEEK = {
             },
             {
                 "h": "Ich helfe dir: verbos que van con el que recibe",
-                "r": "Algunos verbos llevan siempre a la persona en dativo: *helfen* (ayudar), *danken* (agradecer), *gratulieren* (felicitar), *gehören* (ser de alguien), *antworten* (contestar). *Ich helfe **dir***, te ayudo.",
-                "p": ["En la mayoría el castellano ayuda, porque también decimos «**le** agradezco», «**le** contesto». Con «ayudar» y «felicitar» no, porque decimos «lo ayudo». Esos dos hay que aprenderlos."],
+                "r": ("Algunos verbos llevan siempre a la persona en dativo. El que más vas a usar es "
+    "*helfen*, ayudar: *ich helfe **dir***, te ayudo. Igual van *danken* (agradecer), "
+    "*gratulieren* (felicitar), *gehören* (ser de alguien) y *antworten* (contestar)."),
+                "p": [("En la mayoría el castellano ayuda, porque también decimos «**le** agradezco» y «**le** "
+     "contesto». Con «ayudar» y «felicitar» nos engaña, porque decimos «**lo** ayudo» y "
+     "«**lo** felicito». Esos dos hay que aprenderlos.")],
                 "table": {"head": ["Verbo", "Ejemplo", "Castellano"], "rows": [
                     ["helfen", "Ich helfe dir.", "Te ayudo."],
                     ["danken", "Wir danken Ihnen.", "Le agradecemos."],
@@ -134,7 +138,7 @@ WEEK = {
                     ["gehören", "Der Koffer gehört mir.", "La valija es mía."],
                     ["antworten", "Er antwortet der Lehrerin.", "Le responde a la profesora."],
                 ]},
-                "tip": "*Wem gehört das?* = ¿de quién es esto? – *Das gehört mir.* = es mío.",
+                "tip": "«¿De quién es esto?» se dice *Wem gehört das?* Y «es mío», *Das gehört mir.*",
                 "more": ["Y al revés: *fragen* y *anrufen* van con **acusativo**, aunque digamos «le pregunto» o «le hablo por teléfono»: *Ich frage den Mann*, *Ich rufe ihn an*. Pero *Ich antworte dem Mann*."],
                 "q": [
                     q("Completá: *Ich helfe ___ Bruder.*", "meinem", ["meinem", "meinen", "mein"],
@@ -186,7 +190,8 @@ WEEK = {
             {
                 "h": "Ich gebe es dir: te lo doy",
                 "r": "Si la cosa es «lo» o «la», pasa adelante de la persona: *ich gebe **es dir***, te lo doy. Es justo al revés que en castellano: «lo a vos».",
-                "p": ["Pasa porque lo corto va primero. *Es* es lo más corto que hay, y siempre queda pegado al verbo."],
+                "p": [("Pasa porque lo corto va primero. *Es* es lo más corto que hay y va bien cerca del "
+     "verbo: en el medio solo se puede meter el que hace la acción.")],
                 "table": {"head": ["Dativo", "Acusativo", "Oración"], "rows": [
                     ["sustantivo", "sustantivo", "Ich gebe dem Kind den Ball."],
                     ["pronombre", "sustantivo", "Ich gebe ihm den Ball."],
@@ -206,7 +211,8 @@ WEEK = {
             },
             {
                 "h": "Den Kollegen: masculinos que suman -n",
-                "r": "Unos cuantos masculinos llevan una *-n* o *-en* cada vez que no son los que hacen la acción: *der Kollege kommt*, pero *ich frage den Kollege**n***, le pregunto al compañero.",
+                "r": ("Unos cuantos masculinos suman una *-n* o *-en* cuando algo les llega o les pasa: *der "
+    "Kollege kommt*, pero *ich frage den Kollege**n***, le pregunto al compañero."),
                 "p": ["Son casi todos personas. Los reconocés por el final: los que terminan en *-e*, como *der Kunde* (el cliente), y los que vienen de afuera en *-ent* o *-ist*, como *der Student*, *der Tourist*.",
                  "Hay tres más que conviene saber: *der Mensch* (la persona), *der Nachbar* (el vecino) y *der Herr*."],
                 "table": {"head": ["", "der Kollege", "der Student", "der Nachbar", "der Herr"], "rows": [
@@ -229,7 +235,7 @@ WEEK = {
                     q("Completá: *Kennst du den ___?* (der Student)", "Studenten", ["Studenten", "Student", "Studentin"],
                       why="*der Student* suma *-en* apenas deja de ser el sujeto: *den Studenten*. *Studentin* es una mujer."),
                     q("¿Cuándo *der Kollege* NO suma *-n*?", "en el nominativo singular", ["en el nominativo singular", "en acusativo", "en dativo"],
-                      why="La *-n* falta solo cuando es el sujeto: *Der Kollege kommt*. En acusativo y dativo, *den / dem Kollegen*."),
+                      why="Va sin *-n* si hace la acción, *der Kollege kommt*, o detrás de *sein*, *er ist mein Kollege*. Si no, *den, dem Kollegen*."),
                 ],
             },
         ],

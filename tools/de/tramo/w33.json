@@ -128,6 +128,228 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Vor dem Nebelmeer",
+  "genre": "Gespräch im Museum",
+  "es": "En la Kunsthalle de Hamburgo, Hanna quiere mostrarle a Ben un cuadro famoso de Caspar David Friedrich. Ben tiene hambre y le duelen los pies.",
+  "speakers": [
+   "Hanna",
+   "Ben"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Ben, jetzt komm doch mal her! Das hier musst du dir ansehen."
+   ],
+   [
+    "B",
+    "Noch ein Bild? Hanna, ich habe brennende Füße und einen knurrenden Magen."
+   ],
+   [
+    "A",
+    "Nur fünf Minuten. Das ist Caspar David Friedrich, «Der Wanderer über dem Nebelmeer». Dafür sind wir doch hier!"
+   ],
+   [
+    "B",
+    "Ach, das kenne ich. Das hängt bei meinem Zahnarzt."
+   ],
+   [
+    "A",
+    "Eben. Jeder kennt es, und keiner guckt hin. Also: Was siehst du?"
+   ],
+   [
+    "B",
+    "Na ja, einen Mann von hinten."
+   ],
+   [
+    "A",
+    "Und weiter?"
+   ],
+   [
+    "B",
+    "Er steht auf einem dunklen Felsen, in einem grünen Mantel, mit einem Stock in der Hand. Und beim Friseur war er auch schon lange nicht mehr."
+   ],
+   [
+    "A",
+    "Da oben weht halt Wind! Und was ist im Hintergrund?"
+   ],
+   [
+    "B",
+    "Nebel. Ein paar Felsen ragen da raus, und ganz hinten sind Berge."
+   ],
+   [
+    "A",
+    "Und jetzt die Preisfrage: Was macht der Mann für ein Gesicht?"
+   ],
+   [
+    "B",
+    "Woher soll ich das wissen? Er steht doch mit dem Rücken zu uns."
+   ],
+   [
+    "A",
+    "Genau das ist das Überraschende! Du siehst nicht ihn an, du siehst mit ihm in die Landschaft. Vielleicht lächelt er, vielleicht weint er."
+   ],
+   [
+    "B",
+    "Oder er denkt: Mist, und wo ist jetzt das versprochene Restaurant?"
+   ],
+   [
+    "A",
+    "Du bist unmöglich!"
+   ],
+   [
+    "B",
+    "Nein, im Ernst, das hat was. Wenn man länger hinschaut, wird es richtig still im Kopf. Wo ist das eigentlich?"
+   ],
+   [
+    "A",
+    "In Sachsen, im Elbsandsteingebirge. Aber genau so gibt es den Ort nicht. Friedrich hat draußen einzelne Felsen gezeichnet und sie dann zu Hause im Atelier neu zusammengesetzt."
+   ],
+   [
+    "B",
+    "Also hat er geschummelt?"
+   ],
+   [
+    "A",
+    "Er hat gemalt, Ben. Nicht fotografiert."
+   ],
+   [
+    "B",
+    "Auch wieder wahr. Hast du eben die zwei Leute vor uns gesehen? Die haben ein Foto gemacht und sind sofort weitergelaufen."
+   ],
+   [
+    "A",
+    "Elf Sekunden. Ich habe mitgezählt."
+   ],
+   [
+    "B",
+    "Warte mal, bleib so stehen. Vor dem Bild, mit dem Rücken zu mir."
+   ],
+   [
+    "A",
+    "Wieso denn?"
+   ],
+   [
+    "B",
+    "Na, jetzt habe ich zwei Wanderer: einen gemalten und eine lachende. So. Und was ist das für ein Bild da drüben, das mit dem Schiff?"
+   ],
+   [
+    "A",
+    "Ben! Du wolltest doch essen gehen."
+   ],
+   [
+    "B",
+    "Gleich. Nur noch fünf Minuten."
+   ]
+  ],
+  "gloss": {
+   "brennende": "(brennende Füße) los pies que me arden",
+   "knurrenden": "(einen knurrenden Magen) la panza que me hace ruido de hambre",
+   "Nebelmeer": "(das Nebelmeer) mar de niebla",
+   "eben": "justamente (y en «hast du eben gesehen?», recién)",
+   "guckt": "(hingucken) mira con atención; hablado, por «hinsehen»",
+   "Felsen": "(der Felsen) roca, peñasco",
+   "halt": "(da oben weht halt Wind) y sí, ahí arriba sopla viento",
+   "ragen": "(Felsen ragen da raus) asoman unas rocas",
+   "Preisfrage": "(die Preisfrage) la pregunta del millón",
+   "mist": "¡maldición! (suave)",
+   "hat": "(das hat was) tiene lo suyo, algo tiene",
+   "Atelier": "(das Atelier) taller del pintor",
+   "zusammengesetzt": "(zusammensetzen) armado, combinado",
+   "geschummelt": "(schummeln) hecho trampa",
+   "wieso": "¿por qué?",
+   "mitgezählt": "(mitzählen) contado mientras tanto"
+  },
+  "questions": [
+   [
+    "Warum hat Ben am Anfang keine Lust auf das Bild?",
+    [
+     "Er hat gleich einen Termin beim Zahnarzt",
+     "Er mag keine Bilder ohne Farben",
+     "Er war gestern schon in diesem Museum",
+     "Er ist müde und möchte etwas essen"
+    ],
+    "Er ist müde und möchte etwas essen"
+   ],
+   [
+    "Was meint Hanna mit «Jeder kennt es, und keiner guckt hin»?",
+    [
+     "Das Bild hängt an einer schlechten Stelle im Saal",
+     "Berühmte Bilder sieht man kaum richtig an",
+     "Die meisten Besucher mögen nur neue Kunst",
+     "Das Original ist kleiner als die Kopien"
+    ],
+    "Berühmte Bilder sieht man kaum richtig an"
+   ],
+   [
+    "Was findet Hanna an dem Mann überraschend?",
+    [
+     "Man schaut mit ihm zusammen in die Ferne",
+     "Man erkennt sofort, was er denkt",
+     "Man sieht ihn auch auf vielen anderen Bildern",
+     "Man weiß genau, wer er war"
+    ],
+    "Man schaut mit ihm zusammen in die Ferne"
+   ],
+   [
+    "Wie ist die Landschaft auf dem Bild entstanden?",
+    [
+     "Friedrich hat einen Ort genau abgemalt",
+     "Friedrich hat nach einem Foto gemalt",
+     "Friedrich hat echte Felsen neu kombiniert",
+     "Friedrich hat alles im Kopf erfunden"
+    ],
+    "Friedrich hat echte Felsen neu kombiniert"
+   ],
+   [
+    "Was hat sich am Ende geändert?",
+    [
+     "Ben kauft eine Kopie des Bildes für seinen Zahnarzt",
+     "Ben ist böse, weil Hanna über ihn lacht",
+     "Ben geht allein ins Restaurant",
+     "Ben möchte jetzt selbst noch Bilder ansehen"
+    ],
+    "Ben möchte jetzt selbst noch Bilder ansehen"
+   ]
+  ],
+  "vf": [
+   [
+    "Der Mann auf dem Bild hat einen Stock in der Hand.",
+    "richtig"
+   ],
+   [
+    "Zwei Besucher haben lange vor dem Bild gestanden.",
+    "falsch"
+   ],
+   [
+    "Hanna hat an der Universität Kunst studiert.",
+    "steht nicht im Text"
+   ],
+   [
+    "Den gemalten Ort findet man in Sachsen genau so wieder.",
+    "falsch"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Hanna, ich habe brennende Füße und einen knurrenden Magen.",
+    "Das hängt bei meinem Zahnarzt. […] Jeder kennt es, und keiner guckt hin.",
+    "Du siehst nicht ihn an, du siehst mit ihm in die Landschaft.",
+    "Friedrich hat draußen einzelne Felsen gezeichnet und sie dann zu Hause im Atelier neu zusammengesetzt.",
+    "Und was ist das für ein Bild da drüben, das mit dem Schiff? […] Gleich. Nur noch fünf Minuten."
+   ],
+   "vf": [
+    "Er steht auf einem dunklen Felsen, in einem grünen Mantel, mit einem Stock in der Hand.",
+    "Die haben ein Foto gemacht und sind sofort weitergelaufen.",
+    "",
+    "Aber genau so gibt es den Ort nicht."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -168,5 +390,102 @@
   "t": "Schreib für das Schülermagazin eine Rezension der Erzählung «Die Nachtwache»: Worum geht es (ohne das Ende zu verraten), was gefällt dir, was weniger, und wem würdest du sie empfehlen? Erste Zeile: ein Titel.",
   "es": "Reseña del cuento: de qué trata, sin contar el final; qué te gustó y qué no; a quién se lo recomendás. En la primera línea, un título. Usá participios como adjetivo.",
   "model": "Ein Mann, ein Bild, ein Zettel\n\n«Die Nachtwache» erzählt von Herrn Lindner, der seit einunddreißig Jahren nachts ein Museum bewacht. Er versteht nichts von Kunst, aber er kennt jedes Bild wie einen alten Nachbarn. In seiner vorletzten Nacht findet er vor der lesenden Frau in Saal sieben einen gefalteten Zettel. Was darauf steht und was er damit macht, soll hier nicht verraten werden.\n\nBesonders gelungen finde ich die Sprache. Mit wenigen Worten sieht man die verlassenen Säle und hört den tropfenden Wasserhahn. Die Erzählung ist leise, und gerade deshalb berührt sie. Mir gefällt auch der Humor: Die Hauptfigur nimmt ihre Vorschriften sehr ernst und bricht sie dann doch.\n\nWeniger überzeugt hat mich der Brief des Kindes. So klug schreibt in der fünften Klasse kaum jemand. Allerdings stört das nicht lange, denn es geht hier weniger um das Kind als um den Blick des alten Mannes.\n\nEmpfehlen würde ich die Geschichte allen, die im Museum zu schnell gehen. Nach dem Lesen bleibt man automatisch stehen. Und wer Deutsch lernt, findet nebenbei schöne Beispiele für Partizipien."
+ },
+ "breve": {
+  "title": "Eine Mutter unter dem Himmel",
+  "genre": "Audioguide",
+  "es": "La audioguía de la Neue Wache, en Berlín, un edificio casi vacío con una sola escultura, de Käthe Kollwitz.",
+  "speaker": "Audioguide",
+  "voice": 1,
+  "text": [
+   "Sie stehen in der Neuen Wache, mitten in Berlin. Geplant hat das Haus der Architekt Schinkel, und 1818 wurde es fertig. Heute erinnert es an die Opfer von Krieg und Gewalt.",
+   "Der Raum ist fast leer. In der Mitte sehen Sie eine sitzende Frau, die ihren toten Sohn zwischen den Knien hält. Die trauernde Mutter ist ein Werk von Käthe Kollwitz. Die Künstlerin hatte im Ersten Weltkrieg selbst einen Sohn verloren.",
+   "Das Original ist nur knapp 40 Zentimeter hoch und passt auf einen Tisch. Die vergrößerte Figur, die Sie hier sehen, ist ungefähr viermal so groß und steht seit 1993 in diesem Raum.",
+   "Schauen Sie jetzt nach oben. Genau über der Figur ist in der Decke eine runde Öffnung ohne Glas. Im Sommer fällt die Sonne auf die schweigende Frau, im Winter liegt manchmal Schnee auf ihren Schultern. Das ist kein Fehler: Die Mutter soll nicht geschützt sein. Bitte sprechen Sie hier leise."
+  ],
+  "tabella": [
+   [
+    "Jahr, in dem das Haus fertig wurde",
+    "1818",
+    [
+     "im Jahr 1818"
+    ]
+   ],
+   [
+    "Höhe des Originals (Zentimeter)",
+    "40",
+    [
+     "vierzig",
+     "knapp 40",
+     "knapp vierzig",
+     "40 Zentimeter",
+     "40 cm"
+    ]
+   ],
+   [
+    "Name der Künstlerin",
+    "Käthe Kollwitz",
+    [
+     "Kollwitz",
+     "Kaethe Kollwitz"
+    ]
+   ],
+   [
+    "Die große Figur steht hier seit …",
+    "1993",
+    [
+     "seit 1993"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Der Raum ist voll mit Bildern.",
+    false
+   ],
+   [
+    "Kollwitz verlor selbst einen Sohn im Krieg.",
+    true
+   ],
+   [
+    "Die Figur hier ist genauso groß wie das Original.",
+    false
+   ],
+   [
+    "Die Öffnung in der Decke hat kein Glas.",
+    true
+   ],
+   [
+    "Auf die Figur kann Schnee fallen.",
+    true
+   ],
+   [
+    "Im Winter ist das Haus geschlossen.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Opfer": "(das Opfer) víctimas",
+   "trauernde": "(die trauernde Mutter) la madre que está de duelo",
+   "knapp": "(knapp 40 Zentimeter) casi 40, un poquito menos",
+   "vergrößerte": "(vergrößern) ampliada",
+   "schweigende": "(die schweigende Frau) la mujer que calla"
+  },
+  "citas": {
+   "tabella": [
+    "1818 wurde es fertig",
+    "Das Original ist nur knapp 40 Zentimeter hoch",
+    "Die trauernde Mutter ist ein Werk von Käthe Kollwitz.",
+    "steht seit 1993 in diesem Raum"
+   ],
+   "info": [
+    "Der Raum ist fast leer.",
+    "Die Künstlerin hatte im Ersten Weltkrieg selbst einen Sohn verloren.",
+    "Die vergrößerte Figur, die Sie hier sehen, ist ungefähr viermal so groß",
+    "eine runde Öffnung ohne Glas",
+    "im Winter liegt manchmal Schnee auf ihren Schultern",
+    ""
+   ]
+  }
  }
 }

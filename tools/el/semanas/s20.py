@@ -159,15 +159,17 @@ WEEK = {
             {
                 "h": "Cuándo va: lo que se hacía seguido y cómo eran las cosas",
                 "r": "Acá el castellano ayuda. Donde decís «jugaba», «iba» o «vivía», va este pasado. Donde decís «jugué» o «fui», el otro.",
-                "p": ["Sirve para lo que se repetía, *κάθε καλοκαίρι **πηγαίναμε** στο νησί*, y para contar cómo eran las cosas, *το σπίτι **ήταν** μικρό*."],
+                "p": ["Sirve para lo que se repetía: *κάθε καλοκαίρι **πηγαίναμε** στο νησί*, todos los veranos íbamos a la isla.",
+    "También sirve para contar cómo eran las cosas: *το σπίτι **ήταν** μικρό*, la casa era chica."],
                 "ex": [
                     ["Κάθε καλοκαίρι *πηγαίναμε* στο χωριό.", "Todos los veranos íbamos al pueblo."],
                     ["Πέρσι *πήγαμε* μία φορά στο χωριό.", "El año pasado fuimos una vez al pueblo."],
                     ["Παλιά οι άνθρωποι *έγραφαν* γράμματα.", "Antes la gente escribía cartas."],
                     ["Το σχολείο μου *ήταν* παλιό και *είχε* μια μεγάλη αυλή.", "Mi escuela era vieja y tenía un patio grande."],
                 ],
-                "warn": "«Solía ir» no tiene verbo propio. Alcanza con *πήγαινα*.",
-                "tip": "Hay dos «viejo». Una casa es *παλιό σπίτι*. Un templo de la Antigüedad, *αρχαίος ναός*.",
+                "warn": "Para «solía ir» no hace falta otro verbo. Alcanza con *πήγαινα*, iba.",
+                "tip": ("«Viejo» se dice de dos maneras. Una casa vieja es *παλιό σπίτι*. Un templo de la "
+    "Antigüedad es *αρχαίος ναός*."),
                 "more": ["La semana que viene se ven los dos pasados juntos en la misma oración («leía cuando sonó el teléfono»). Por ahora: lo de siempre, imperfecto; lo de una vez, aoristo."],
                 "q": [
                     q("«Todos los domingos comíamos en lo de mi abuela»: ¿qué pasado va?", "imperfecto: τρώγαμε", ["imperfecto: τρώγαμε", "aoristo: φάγαμε", "cualquiera de los dos"],

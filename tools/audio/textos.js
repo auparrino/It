@@ -12,7 +12,7 @@
  *     de las tablas: sayIndex), con «A → B» leído como «A, B»;
  *   - las palabras de la semana y su ejemplo (la frase del día, el repaso);
  *   - las fichas de preposiciones y de verbos, «La misma frase, otro sentido»
- *     y el dictogloss.
+ *     el dictogloss y las frases de todos los días.
  * Si app.js cambia lo que lee, cambiar esto también: lo que no esté grabado
  * suena con la voz del teléfono, así que un desfase no rompe nada.
  */
@@ -132,14 +132,15 @@ function add(t) {
     }
   });
 });
+// (items() sortea cuáles van con hueco: se le pide muchas veces, para juntarlos todos)
 // las fichas (preposiciones, verbos), la misma frase con otro sentido, la crase y el dictogloss
 ((ctx.Prep || {}).LISTA || []).forEach(function (d) {
   d.usos.forEach(function (u) { u.ex.forEach(function (e) { add(strip(e[0])); }); });
-  ctx.Prep.items(d.p, 52).forEach(function (it) { add(spoken(it)); });
+  for (var n = 0; n < 60; n++) ctx.Prep.items(d.p, 52).forEach(function (it) { add(spoken(it)); });
 });
 ((ctx.Verbos || {}).DATA || { verbos: [] }).verbos.forEach(function (x) {
   x.ej.forEach(function (e) { add(strip(e[0])); });
-  ctx.Verbos.items(x.v, 52).forEach(function (it) { add(spoken(it)); });
+  for (var n = 0; n < 60; n++) ctx.Verbos.items(x.v, 52).forEach(function (it) { add(spoken(it)); });
 });
 // los enredos y los contrastes: la oración con su respuesta, la que se lee y la forma suelta
 ((ctx.Enredos || {}).DATA || []).forEach(function (e) {
@@ -151,7 +152,11 @@ function add(t) {
 // el Taller: la oración armada, la palabra y cada vuelta de la frase que crece
 if (ctx.Taller) {
   ctx.Taller.LUGAR.concat(ctx.Taller.FUERZA).forEach(function (x) { add(ctx.Taller.item(x).say); });
+  ctx.Taller.PIEZA.forEach(function (x) { ctx.Taller.pasa(x.id).forEach(function (it) { add(it.say); }); });
+  ctx.Taller.CONTESTA.concat(ctx.Taller.CORTE, ctx.Taller.CARTEL, ctx.Taller.MAYUS).forEach(function (x) { add(ctx.Taller.item(x).say); if (x.t === "contesta") add(x.s); });
   ctx.Taller.CRECE.forEach(function (c) { ctx.Taller.sube(c.id).forEach(function (it) { add(it.say); }); });
 }
-if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
+// las frases de todos los días, escena por escena
+if (ctx.Frasi && ctx.Frasi.SCENES) ctx.Frasi.SCENES.forEach(function (e) { ctx.Frasi.ofScene(e.id).forEach(function (p) { add(p.it); }); });
+if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) { add(dgt.text); if (ctx.Escucha) ctx.Escucha.oraciones(dgt.text).forEach(add); } }
 process.stdout.write(JSON.stringify(out));

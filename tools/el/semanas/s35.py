@@ -151,8 +151,13 @@ WEEK = {
             },
             {
                 "h": "Για να: «para» y «para que»",
-                "r": "El griego tiene una sola para «para» y «para que»: *για να*. *Ήρθα **για να** σε **δω***, vine para verte. *Σου το λέω **για να** το **ξέρεις***, te lo digo para que lo sepas.",
-                "p": ["El final del verbo dice quién lo hace, y con eso alcanza."],
+                "r": ("«Para» y «para que» se dicen igual en griego: *για να*. «Vine para verte» es *ήρθα "
+    "**για να** σε **δω***. «Te lo digo para que lo sepas» es *σου το λέω **για να** το "
+    "**ξέρεις***."),
+                "p": [("No tenés que elegir entre dos formas. El final del verbo ya dice quién lo hace: *δω* "
+     "soy yo y *ξέρεις* sos vos."),
+    ("«Para no» y «para que no» son *για να **μην***: *μιλάω σιγά **για να μην** ξυπνήσει το "
+     "μωρό*, hablo bajo para que no se despierte el bebé.")],
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["Vine para verte.", "Ήρθα για να σε δω."],
                     ["Te lo digo para que lo sepas.", "Σου το λέω για να το ξέρεις."],
@@ -165,7 +170,8 @@ WEEK = {
                     ["Μιλάω σιγά *για να μην* ξυπνήσει το μωρό.", "Hablo bajo para que no se despierte el bebé."],
                     ["Πρέπει να προστατέψουμε τα δάση *για να* έχουν τα παιδιά μας καθαρό αέρα.", "Tenemos que proteger los bosques para que nuestros hijos tengan aire limpio."],
                 ],
-                "warn": "Con un verbo, *για* no va sola. Solo con una cosa: *ένα δώρο **για** τη Μαρία*.",
+                "warn": ("*Για* va sola delante de una cosa o de una persona: *ένα δώρο **για** τη Μαρία*, un "
+    "regalo para María. Si lo que sigue es un verbo, hace falta el *να*."),
                 "q": [
                     q("«Te lo digo para que lo sepas» es…", "Σου το λέω για να το ξέρεις.",
                       ["Σου το λέω για να το ξέρεις.", "Σου το λέω για το ξέρεις.", "Σου το λέω για να θα το ξέρεις."],

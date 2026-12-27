@@ -1,1273 +1,3612 @@
 {
-"sumar": {
-"cx-a-27-01": [
-"Quem quiser pode ir mais cedo",
-"Quem quiser pode ir antes"
-],
-"cx-a-27-02": [
-"Escolha o que parecer melhor para você",
-"Escolhe o que parecer melhor pra você"
-],
-"cx-a-27-03": [
-"Aonde você for, eu vou",
-"Onde você for, eu vou",
-"Para onde você for, eu vou",
-"Vou aonde tu fores"
-],
-"cx-a-28-01": [
-"Quando eu tiver dinheiro, vou comprar uma casa pra mim em Paraty",
-"Quando tiver dinheiro, vou comprar uma casa pra mim em Paraty",
-"Quando eu tiver dinheiro, compro uma casa pra mim em Paraty"
-],
-"cx-a-29-01": [
-"Assim que terminarmos o relatório, vamos te mandar",
-"Assim que terminarmos o relatório, nós vamos te mandar",
-"Assim que terminarmos o relatório, a gente vai te mandar",
-"Logo que terminarmos o relatório, vamos te mandar"
-],
-"cx-a-31-01": [
-"Assim que o ministro falar, eu aviso",
-"Assim que o ministro falar, aviso"
-],
-"cx-a-32-01": [
-"Enquanto tiver vaga, a gente aceita inscrições",
-"Enquanto tiver vaga, aceitamos inscrições"
-],
-"cx-b-11-01": [
-"Há duas semanas cheguei ao Rio",
-"Há duas semanas cheguei no Rio",
-"Há duas semanas eu cheguei ao Rio"
-],
-"cx-b-21-01": [
-"Já faz três anos que moro no Rio",
-"Já faz três anos que eu moro no Rio"
-],
-"cx-b-21-02": [
-"Já faz um mês que não vejo a Bia",
-"Já faz um mês que eu não vejo a Bia"
-],
-"cx-b-30-01": [
-"Há anos que eu não ia à praia"
-],
-"cx-b-21-03": [
-"Cheguei agora mesmo",
-"Cheguei agorinha",
-"Eu cheguei agora mesmo",
-"Acabei de chegar agora mesmo"
-],
-"cx-b-21-04": [
-"Acabamos de terminar de jantar",
-"Terminamos de jantar agora mesmo"
-],
-"cx-b-30-02": [
-"Fiquei feliz por eles terem vindo",
-"Me alegrou que vocês tenham vindo"
-],
-"cx-b-30-03": [
-"É estranho que ainda não tenham ligado",
-"É estranho ainda não terem ligado",
-"É estranho eles ainda não terem telefonado",
-"É estranho que eles ainda não tenham telefonado"
-],
-"cx-b-32-01": [
-"Trouxe o livro para tu leres",
-"Trouxe o livro pra tu ler",
-"Trouxe o livro para você poder ler"
-],
-"cx-b-32-02": [
-"Até eles chegarem, a gente não vai começar",
-"Não vamos começar até eles chegarem",
-"A gente não vai começar até eles chegarem"
-],
-"cx-b-22-01": [
-"Antes da entrevista, fiquei nervoso",
-"Antes da entrevista, eu fiquei nervoso",
-"Antes da entrevista, fiquei nervosa"
-],
-"cx-b-28-01": [
-"Se ficasse famoso, esqueceria da gente",
-"Se ele ficasse famoso, esqueceria a gente",
-"Se ela ficasse famosa, ia esquecer da gente"
-],
-"cx-b-32-03": [
-"Estão dizendo que o bairro ficou perigoso"
-],
-"cx-c-5-05": [
-"Tu trabalhas no centro e estudas à noite?",
-"Tu trabalha no centro e estuda à noite?"
-],
-"cx-c-8-02": [
-"O que é que você vai fazer neste sábado?",
-"O que é que você vai fazer este sábado?"
-],
-"cx-c-10-01": [
-"A casa da gente está perto da praia",
-"A casa da gente fica pertinho da praia",
-"A casa da gente fica próxima da praia"
-],
-"cx-c-11-03": [
-"Quando é que tu chegaste?",
-"Quando foi que tu chegaste?",
-"Quando é que tu chegou?"
-],
-"cx-c-12-01": [
-"A gente se encontrou ontem na praia"
-],
-"cx-c-12-03": [
-"A gente se encontra às oito, certo?",
-"A gente se vê às oito, tá?",
-"A gente se encontra às oito, fechado?",
-"A gente se vê às oito, combinado?"
-],
-"cx-c-12-04": [
-"A Bia disse que ela vai vir",
-"Bia disse que ela vai vir",
-"A Bia falou que ela vai vir",
-"A Bia disse que ela está vindo"
-],
-"cx-c-14-02": [
-"Do que é que você está precisando?",
-"O que é que você está precisando?",
-"De que é que tu precisas?"
-],
-"cx-c-15-01": [
-"Quando criança, eu morava em Rosário"
-],
-"cx-c-16-01": [
-"A Bia telefonou pra gente ontem",
-"A Bia deu uma ligada pra gente ontem",
-"Ontem a Bia telefonou pra gente"
-],
-"cx-c-20-02": [
-"Não gostei disso não"
-],
-"cx-c-23-01": [
-"Espero que a gente se encontre em breve",
-"Espero que a gente se encontre logo",
-"Espero que nos encontremos em breve",
-"Espero que a gente se veja logo logo"
-],
-"cx-c-27-02": [
-"Quando a gente se vir, vou te contar"
-],
-"cx-c-32-01": [
-"Aqui nós nos levantamos cedo",
-"Aqui nos levantamos cedo"
-],
-"gr0-1-05": [
-"Onde é que fica o hotel?",
-"O hotel fica onde?",
-"O hotel é onde?"
-],
-"gr0-3-01": [
-"Onde é que fica a estação?",
-"A estação fica onde?",
-"A estação é onde?"
-],
-"gr0-3-02": [
-"A festa é lá na casa da Bia",
-"A festa vai ser lá na casa da Bia"
-],
-"gr0-9-01": [
-"O museu fica distante do centro; o show é na praia",
-"O museu fica longe do centro; o espetáculo é na praia"
-],
-"gr0-13-02": [
-"Eu sigo a Bia e a Bia me segue"
-],
-"gr0-12-05": [
-"Me dá uma ligada amanhã",
-"Me telefone amanhã",
-"Amanhã você me liga"
-],
-"gr0-12-06": [
-"Me dá um minutinho",
-"Me dê um minutinho",
-"Me dá só um minuto",
-"Me dá só um minutinho"
-],
-"gr0-24-02": [
-"Me dá uma ajuda com as malas",
-"Me dá uma mão com as malas",
-"Me dê uma ajuda com as malas",
-"Me dá uma ajudinha com as malas"
-],
-"gr0-15-02": [
-"Continuo vivendo no Rio",
-"Ainda estou morando no Rio",
-"Eu continuo vivendo no Rio"
-],
-"gr0-21-01": [
-"Já faz um ano que parei de comer carne",
-"Já faz um ano que eu parei de comer carne",
-"Já faz um ano que deixei de comer carne"
-],
-"gr0-26-01": [
-"Começou a chover e paramos de brincar",
-"Começou a chover e a gente parou de brincar",
-"Começou a chover e nós paramos de brincar"
-],
-"gr0-15-09": [
-"Fiquei vendo o mar",
-"Eu fiquei vendo o mar",
-"Fiquei observando o mar",
-"Fiquei contemplando o mar"
-],
-"gr0-26-03": [
-"Ficamos papeando até tarde",
-"A gente ficou papeando até tarde",
-"Ficamos conversando até tarde da noite",
-"Ficamos jogando conversa fora até tarde"
-],
-"gr1-23-04": [
-"Que lástima que você não possa vir",
-"É pena que você não possa vir",
-"Que pena que tu não possas vir",
-"Lástima que você não possa vir"
-],
-"gr1-26-01": [
-"Talvez vá chover amanhã",
-"Talvez amanhã vá chover",
-"Pode ser que vá chover amanhã"
-],
-"gr1-26-02": [
-"A menos que chova, vamos à partida"
-],
-"gr1-25-07": [
-"Procuro alguém que possa ficar com o cachorro no fim de semana",
-"Procuro alguém que possa tomar conta do cachorro no fim de semana",
-"Busco alguém que possa cuidar do cachorro no fim de semana"
-],
-"gr1-31-01": [
-"Não conheço ninguém que saiba falar russo",
-"Eu não conheço ninguém que saiba falar russo",
-"Não conheço nenhuma pessoa que fale russo"
-],
-"gr1-29-03": [
-"Vi vocês saírem do bar",
-"Eu vi vocês saírem do bar"
-],
-"gr2-19-06": [
-"Foi um grande engano",
-"Foi um grande equívoco",
-"Aquilo foi um grande erro"
-],
-"gr2-26-03": [
-"Você chegou na hora exata",
-"Tu chegaste bem na hora",
-"Você chegou no momento exato"
-],
-"gr2-20-03": [
-"Quero uma outra cerveja",
-"Vou querer outra cerveja",
-"Vou querer mais uma cerveja",
-"Eu quero uma outra cerveja"
-],
-"gr2-23-01": [
-"Qualquer coisa, me chama",
-"Qualquer coisa, é só me chamar",
-"Qualquer coisa, me dá uma ligada",
-"Qualquer coisa, é só ligar"
-],
-"gr2-12-05": [
-"Espera só um minutinho",
-"Me espera só um minutinho",
-"Espera aí um minutinho",
-"Me espera um instantinho"
-],
-"gr2-16-01": [
-"Pode me fazer um favorzinho?",
-"Você pode me fazer um favorzinho?"
-],
-"gr2-21-01": [
-"Eu já tinha falado pra você que ia chover",
-"Eu já havia te dito que ia chover",
-"Eu já tinha dito pra você que ia chover",
-"Eu já tinha te dito que choveria"
-],
-"gr2-24-01": [
-"Estou esperando por você na porta",
-"Estou na porta te esperando",
-"Tô na porta te esperando"
-],
-"gr3-8-09": [
-"Tu vens à festa?",
-"Tu vem pra festa?"
-],
-"gr3-8-11": [
-"Estou cansado, por isso vou ficar em casa",
-"Estou cansado, então vou ficar em casa",
-"Estou cansado, por isso eu vou ficar em casa"
-],
-"gr3-20-05": [
-"Por que é que tu não vieste ontem?",
-"Por que foi que tu não vieste ontem?",
-"Por que é que tu não veio ontem?"
-],
-"gr3-26-02": [
-"Pode usar o meu computador, desde que desligue depois",
-"Pode usar meu computador, desde que o desligue depois",
-"Pode usar o meu computador, contanto que desligue depois",
-"Pode usar meu computador, desde que desligue depois"
-],
-"gr4-7-08": [
-"Na segunda vou trabalhar",
-"Na segunda eu vou trabalhar"
-],
-"gr4-7-09": [
-"Em março vou estar no Rio",
-"Em março eu vou estar no Rio",
-"Em março estarei no Rio",
-"Em março vou estar no Rio de Janeiro"
-],
-"gr4-9-02": [
-"Em uma hora eu chego na praia",
-"Em uma hora chego à praia",
-"Em uma hora chego na praia"
-],
-"gr4-13-02": [
-"As aulas começam em duas semanas",
-"Em duas semanas começam as aulas",
-"As aulas vão começar daqui a duas semanas",
-"Em duas semanas as aulas começam"
-],
-"gr4-9-05": [
-"Obrigado pela sua ajuda",
-"Obrigada pela sua ajuda"
-],
-"gr4-11-05": [
-"Obrigado pelo presente, gostei demais",
-"Obrigada pelo presente, gostei demais"
-],
-"gr4-24-01": [
-"Pode ser que a gente vá à praia amanhã",
-"É capaz de a gente ir à praia amanhã",
-"Pode ser que a gente vá na praia amanhã",
-"Pode ser que amanhã a gente vá à praia"
-],
-"gr4-14-01": [
-"Minha senhora, a senhora mora aqui?"
-],
-"gr4-28-02": [
-"Será que você não poderia me ajudar com a mudança?",
-"Você me ajudaria com a mudança?",
-"Será que você me ajudaria com a mudança?",
-"Você não me ajudaria com a mudança?",
-"Não poderia me ajudar com a mudança?"
-],
-"gr4-18-02": [
-"Será que você poderia dar uma olhada no meu texto?",
-"Você daria uma olhada no meu texto?",
-"Você poderia dar uma olhadinha no meu texto?"
-],
-"gr4-22-03": [
-"Vou levar este"
-],
-"gr4-22-04": [
-"Fiquei envergonhado",
-"Fiquei envergonhada",
-"Fiquei sem graça",
-"Eu fiquei envergonhado"
-],
-"gr4-23-01": [
-"Oxalá dê certo",
-"Oxalá dê tudo certo",
-"Tomara que isso dê certo"
-],
-"s1-01-29": [
-"Oi, tudo certo?",
-"E aí, tudo bem?",
-"E aí, tudo bom?",
-"Oi, tudo bem com você?"
-],
-"s1-01-30": [
-"Me chamo Sofía. Prazer em conhecer você.",
-"Me chamo Sofía. Prazer em te conhecer."
-],
-"s1-01-31": [
-"Você é da Argentina?"
-],
-"s1-01-33": [
-"Tenho trinta anos de idade",
-"Eu tenho trinta anos de idade"
-],
-"s1-01-36": [
-"Elas tão com sede"
-],
-"s1-02-35": [
-"Existe uma farmácia aqui"
-],
-"s1-02-36": [
-"Existem mensagens novas"
-],
-"s1-03-28": [
-"É uma bela praia",
-"Esta é uma praia linda",
-"Essa é uma praia linda",
-"Essa é uma praia bonita"
-],
-"s1-03-31": [
-"Estamos no barzinho da esquina",
-"A gente está no barzinho da esquina",
-"A gente tá no barzinho da esquina"
-],
-"s1-03-32": [
-"Esta é a praia dos cariocas",
-"Essa é a praia dos cariocas"
-],
-"s1-03-35": [
-"O hotel fica próximo da praia",
-"O hotel está próximo da praia",
-"O hotel fica pertinho da praia",
-"O hotel fica próximo à praia"
-],
-"s1-04-29": [
-"As praias são belas"
-],
-"s1-04-36": [
-"Tem os olhos azuis",
-"Ele tem os olhos azuis",
-"Ela tem os olhos azuis",
-"Você tem os olhos azuis"
-],
-"s1-05-28": [
-"Você sabe falar português?",
-"Tu sabe falar português?"
-],
-"s1-06-30": [
-"O que você faz neste sábado?",
-"O que você faz este sábado?"
-],
-"s1-06-32": [
-"Quer um chimarrão?",
-"Você quer um chimarrão?",
-"Quer tomar um mate?",
-"Você quer tomar um mate?"
-],
-"s1-07-29": [
-"Tenho vinte e um anos de idade",
-"Estou com vinte e um anos",
-"Eu tenho vinte e um anos de idade"
-],
-"s1-07-30": [
-"Duas cervejas, por gentileza",
-"Duas cervejinhas, por favor"
-],
-"s1-07-32": [
-"No sábado vai ter feira",
-"Sábado vai ter feira",
-"Tem feira sábado"
-],
-"s1-07-33": [
-"O carnaval cai em fevereiro",
-"O carnaval acontece em fevereiro"
-],
-"s1-07-36": [
-"A festa vai começar às dez",
-"A festa vai começar às dez horas"
-],
-"s1-08-29": [
-"Por que cê tá no Rio?"
-],
-"s1-08-31": [
-"O que você vai fazer neste sábado?",
-"O que você vai fazer este sábado?",
-"O que é que você vai fazer neste sábado?",
-"O que é que você vai fazer este sábado?"
-],
-"s1-09-29": [
-"Estou indo à praia",
-"Tô indo pra praia",
-"Estou indo pra praia"
-],
-"s1-09-31": [
-"Estou indo de ônibus",
-"Eu estou indo de ônibus",
-"Tô indo de ônibus"
-],
-"s1-09-32": [
-"Estamos indo a pé",
-"A gente está indo a pé",
-"A gente tá indo a pé"
-],
-"s1-09-33": [
-"O metrô passa em Copacabana"
-],
-"s1-09-34": [
-"Às sete eu saio de casa",
-"Às sete saio de casa"
-],
-"s1-09-35": [
-"Vire à direita",
-"Dobre à direita",
-"Você entra à direita",
-"Entra à direita"
-],
-"s1-10-29": [
-"Essa mala aí é minha"
-],
-"s1-10-31": [
-"Qual é o número do seu telefone?",
-"Qual é o seu número de telefone?",
-"Qual o teu telefone?"
-],
-"s1-10-32": [
-"O que é isso aí?",
-"Isso é o quê?",
-"O que é que é isso?"
-],
-"s1-10-33": [
-"Moro neste edifício",
-"Eu moro neste edifício"
-],
-"s1-10-35": [
-"Meu vô é de Minas",
-"O meu vô é de Minas"
-],
-"s1-11-37": [
-"Você já visitou Salvador?"
-],
-"s1-12-30": [
-"Fala mais devagar, por favor",
-"Por favor, fala mais devagar"
-],
-"s1-12-32": [
-"Não faça isto!",
-"Não faz isto!"
-],
-"s1-12-33": [
-"Às sete eu me levanto",
-"Às sete eu levanto",
-"Levanto às sete horas",
-"Eu levanto às sete horas"
-],
-"s1-12-34": [
-"Qual é o teu nome?"
-],
-"s1-12-36": [
-"Está doendo a minha cabeça",
-"Tá doendo a minha cabeça",
-"Está doendo minha cabeça"
-],
-"s1-12-37": [
-"Tome este medicamento",
-"Tome esse medicamento"
-],
-"s1-13-16": [
-"Na praia tem muita gente",
-"Na praia há muita gente"
-],
-"s2-14-14": [
-"Minha irmã gosta de gato",
-"A minha irmã gosta de gato"
-],
-"s2-14-32": [
-"Estou precisando de um café",
-"Tô precisando de um café",
-"Preciso de um cafezinho",
-"Eu estou precisando de um café"
-],
-"s2-14-33": [
-"Você se recorda da Ana?"
-],
-"s2-15-12": [
-"Quando criança, eu morava no Rio",
-"Quando criança, eu morava no Rio de Janeiro"
-],
-"s2-15-14": [
-"Todos os dias meu avô ia à praia",
-"Todos os dias o meu avô ia à praia"
-],
-"s2-15-32": [
-"Estava fazendo calor e tinha muita gente na praia",
-"Estava fazendo calor e havia muita gente na praia"
-],
-"s2-15-33": [
-"Aos domingos, íamos ao Maracanã",
-"Aos domingos, a gente ia ao Maracanã",
-"Aos domingos, nós íamos ao Maracanã",
-"Aos domingos a gente ia no Maracanã"
-],
-"s2-15-34": [
-"Morei em Salvador durante dois anos",
-"Morei durante dois anos em Salvador"
-],
-"s2-15-43": [
-"Quando eu saí, chovia"
-],
-"s2-15-44": [
-"Conheci o Rafa lá na Lapa",
-"Foi na Lapa que eu conheci o Rafa"
-],
-"s2-16-10": [
-"Te telefono amanhã",
-"Te dou uma ligada amanhã",
-"Te dou uma ligadinha amanhã",
-"Amanhã eu te telefono"
-],
-"s2-16-12": [
-"Pode passar o sal?",
-"Você pode passar o sal?",
-"Passa o sal?"
-],
-"s2-16-26": [
-"Irei comprá-lo amanhã",
-"Eu irei comprá-lo amanhã",
-"Amanhã irei comprá-lo"
-],
-"s2-16-27": [
-"Entreguei o presente a ela",
-"Entreguei o presente para ela",
-"Entreguei o presente pra ela",
-"Eu entreguei o presente a ela",
-"Eu entreguei o presente pra ela"
-],
-"s2-16-41": [
-"Isso aqui é pra mim?",
-"Isso aqui é para mim?",
-"É pra mim isso?"
-],
-"s2-17-13": [
-"Farei o que for possível",
-"Vou fazer o que for possível",
-"Eu farei o que for possível",
-"Farei todo o possível"
-],
-"s2-17-14": [
-"Na segunda teremos uma reunião",
-"Temos uma reunião na segunda",
-"Segunda teremos uma reunião",
-"Na segunda vamos ter uma reunião"
-],
-"s2-17-30": [
-"Amanhã eu trabalho cedo",
-"Amanhã vou trabalhar logo cedo",
-"Amanhã eu vou trabalhar logo cedo"
-],
-"s2-17-31": [
-"Vou te telefonar à noite",
-"Eu vou te telefonar à noite",
-"Te telefono à noite"
-],
-"s2-17-42": [
-"Vai chover amanhã, será?"
-],
-"s2-17-43": [
-"Está fazendo um calorão",
-"Tá fazendo um calorão"
-],
-"s2-17-44": [
-"Te prometo que voltarei",
-"Prometo que irei voltar",
-"Te prometo que vou voltar"
-],
-"s2-18-11": [
-"Eu jamais falaria isso",
-"Eu nunca diria uma coisa dessas"
-],
-"s2-18-12": [
-"Eu queria tomar um café",
-"Queria tomar um café",
-"Eu gostaria de um cafezinho",
-"Gostaria de um cafezinho"
-],
-"s2-18-29": [
-"Será que você poderia me trazer a conta?",
-"Poderia trazer a conta para mim?",
-"Poderia trazer a conta pra mim?",
-"Será que o senhor poderia me trazer a conta?"
-],
-"s2-18-31": [
-"Seria possível mudar para outro quarto?",
-"Seria possível trocarmos de quarto?",
-"Seria possível mudar pra outro quarto?"
-],
-"s2-18-42": [
-"Você deveria experimentar açaí",
-"Você deveria provar açaí",
-"Deveria experimentar o açaí",
-"Tu deverias provar o açaí"
-],
-"s2-18-43": [
-"Se eu fosse você, ficaria",
-"Se eu fosse você, eu ficaria",
-"Se eu estivesse no seu lugar, ficaria",
-"Se eu estivesse no seu lugar, eu ficaria"
-],
-"s2-18-44": [
-"Você disse que viria",
-"O senhor disse que viria"
-],
-"s2-19-38": [
-"É a praia mais bela do Rio",
-"É a mais bela praia do Rio",
-"Ela é a praia mais bonita do Rio"
-],
-"s2-19-39": [
-"O hotel fica muito próximo"
-],
-"s2-19-40": [
-"Fui mesmo assim",
-"Eu fui mesmo assim",
-"Assim mesmo, eu fui",
-"Assim mesmo, fui"
-],
-"s2-19-41": [
-"Esse foi o melhor dia do ano",
-"Aquele foi o melhor dia do ano"
-],
-"s2-20-16": [
-"Vou todos os dias à praia",
-"Eu vou todos os dias à praia"
-],
-"s2-20-17": [
-"Não estou com nenhum problema",
-"Não estou com problema nenhum",
-"Não tô com nenhum problema",
-"Não tô com problema nenhum",
-"Eu não estou com problema nenhum"
-],
-"s2-21-11": [
-"O que você vem fazendo?",
-"O que tens feito?",
-"O que cê vem fazendo?"
-],
-"s2-21-29": [
-"Hoje eu comi uma feijoada",
-"Hoje comi uma feijoada"
-],
-"s2-21-30": [
-"Você já visitou o Brasil?",
-"Você já visitou o Brasil alguma vez?",
-"Você já esteve alguma vez no Brasil?"
-],
-"s2-21-31": [
-"Ultimamente andamos saindo pouco",
-"Ultimamente a gente anda saindo pouco",
-"Ultimamente a gente vem saindo pouco",
-"Nos últimos tempos temos saído pouco"
-],
-"s2-21-32": [
-"Não vi ainda esse filme",
-"Eu não vi ainda esse filme"
-],
-"s2-21-43": [
-"Quando cheguei, vocês já tinham ido embora",
-"Quando eu cheguei, vocês já tinham ido embora"
-],
-"s2-21-44": [
-"Jamais tinha visto o mar",
-"Eu jamais tinha visto o mar",
-"Você nunca tinha visto o mar"
-],
-"s2-23-12": [
-"Tomara que isso seja verdade",
-"Oxalá isso seja verdade"
-],
-"s2-23-29": [
-"Espero que você curta",
-"Espero que você goste disso"
-],
-"s2-23-31": [
-"É importante que você repouse",
-"É importante você repousar",
-"É importante tu descansares"
-],
-"s2-23-32": [
-"Tomara que não vá chover amanhã"
-],
-"s2-23-41": [
-"É possível que eu vá à praia"
-],
-"s2-23-42": [
-"Acho que ele vai vir",
-"Acho que ela vai vir",
-"Eu acho que ele vai vir"
-],
-"s2-23-43": [
-"Duvido que ele saiba disso",
-"Duvido que saiba disso",
-"Duvido que você saiba",
-"Duvido que ela saiba disso"
-],
-"s2-24-09": [
-"Vou te passar o endereço pra você não se perder",
-"Te passo o endereço pra você não se perder",
-"Vou te passar o endereço para que você não se perca",
-"Estou te mandando o endereço para que você não se perca"
-],
-"s2-24-10": [
-"Aguarde até que ele chegue",
-"Aguarde até ele chegar",
-"Aguarda até ele chegar"
-],
-"s2-24-11": [
-"Saí sem dizer uma palavra",
-"Eu saí sem dizer uma palavra"
-],
-"s2-24-25": [
-"Mesmo estando cansada, ela vai sair",
-"Ainda que esteja cansada, ela vai sair",
-"Ela vai sair, apesar de estar cansada",
-"Embora cansada, ela vai sair"
-],
-"s2-24-26": [
-"Caso chova, vou ficar em casa",
-"Caso chova, eu vou ficar em casa",
-"Vou ficar em casa caso chova"
-],
-"s2-24-27": [
-"Você pode ir, contanto que você volte cedo",
-"Pode ir, contanto que você volte cedo",
-"Podes ir, desde que voltes cedo",
-"Pode ir, com a condição de que volte cedo"
-],
-"s2-24-42": [
-"Não fique preocupado",
-"Não fique preocupada"
-],
-"s2-24-43": [
-"Já que tá aqui, fica pra jantar"
-],
-"s2-25-10": [
-"O jovem que mora no Leblon"
-],
-"s2-25-11": [
-"A amiga com quem fiz a viagem",
-"A amiga com quem eu fiz a viagem"
-],
-"s2-25-26": [
-"Não compreendi o que ele disse"
-],
-"s2-26-07": [
-"Aos dez anos, eu morava em Olinda"
-],
-"s2-26-08": [
-"Eu queria tomar uma água de coco",
-"Eu gostaria de tomar uma água de coco",
-"Gostaria de tomar uma água de coco",
-"Queria tomar uma água de coco"
-],
-"s2-26-17": [
-"Não tenho dormido bem"
-],
-"s2-26-18": [
-"Tomara que tenha sol amanhã",
-"Tomara que dê sol amanhã"
-],
-"s3-27-25": [
-"Quando eu tiver um tempo, vou visitar o Cristo",
-"Quando eu tiver tempo, vou conhecer o Cristo",
-"Quando eu tiver um tempinho, vou visitar o Cristo"
-],
-"s3-27-26": [
-"Se você fizer feijoada, eu levo a caipirinha",
-"Se você fizer a feijoada, eu levo caipirinha"
-],
-"s3-27-27": [
-"Quando você vir o Rafa, dê-lhe um abraço",
-"Quando tu vires o Rafa, dá um abraço nele",
-"Quando vir o Rafa, dê-lhe um abraço"
-],
-"s3-27-28": [
-"Assim que chegarmos ao Rio, vamos te ligar",
-"Assim que chegarmos no Rio, vamos te ligar",
-"Assim que chegarmos ao Rio, a gente vai te ligar"
-],
-"s3-27-29": [
-"Enquanto estiver aqui, esta casa é sua",
-"Enquanto você estiver por aqui, a casa é sua",
-"Enquanto você estiver aqui, esta casa é sua",
-"Enquanto você estiver aqui, essa casa é sua"
-],
-"s3-27-30": [
-"Se tu quiseres, vamos à praia"
-],
-"s3-27-31": [
-"Faça do jeito que você achar melhor",
-"Faz do jeito que você achar melhor",
-"Faça como te parecer melhor",
-"Faz como te parecer melhor"
-],
-"s3-28-25": [
-"Se eu tivesse dinheiro, faria uma viagem para a Bahia",
-"Se eu tivesse dinheiro, faria uma viagem pra Bahia",
-"Se eu tivesse dinheiro, eu faria uma viagem para a Bahia"
-],
-"s3-28-26": [
-"Se a gente fosse rico, moraria no Leblon"
-],
-"s3-28-28": [
-"O que você faria se ganhasse a loteria?",
-"Se você ganhasse na loteria, o que faria?",
-"Se ganhasse na loteria, o que você faria?",
-"O que tu farias se ganhasses na loteria?"
-],
-"s3-28-29": [
-"Se eu soubesse sambar, ia dançar no bloco",
-"Se eu soubesse dançar samba, dançaria no bloco",
-"Se eu soubesse sambar, eu ia dançar no bloco"
-],
-"s3-28-31": [
-"Ele fala como se fosse um carioca",
-"Ela fala como se fosse uma carioca",
-"Fala como se fosse um carioca"
-],
-"s3-29-25": [
-"Trouxe o mapa para que eles encontrem o Cristo",
-"Trouxe o mapa pra que eles encontrem o Cristo",
-"Trouxe o mapa para que eles achem o Cristo"
-],
-"s3-29-26": [
-"Fechem a janela antes de sair",
-"Fechem a janela antes de saírem",
-"Fechem a janela antes de vocês saírem",
-"Antes de irem embora, fechem a janela"
-],
-"s3-29-29": [
-"Vocês foram embora sem a gente saber",
-"Vocês foram embora sem sabermos",
-"Vocês saíram sem a gente saber"
-],
-"s3-29-30": [
-"Ao chegarmos ao Rio, telefonamos para a mamãe",
-"Ao chegarmos ao Rio, telefonamos pra mamãe",
-"Ao chegarmos no Rio, telefonamos para a mamãe"
-],
-"s3-29-32": [
-"Fala mais alto pra gente poder ouvir"
-],
-"s3-30-25": [
-"Se eu tivesse ficado sabendo, teria ido",
-"Se eu tivesse ficado sabendo, eu teria ido"
-],
-"s3-30-26": [
-"Vocês teriam visto o Cristo se tivessem chegado cedo"
-],
-"s3-30-27": [
-"Se eu tivesse aceitado esse emprego, hoje estaria morando em Recife",
-"Se eu tivesse aceitado aquele emprego, hoje eu moraria no Recife",
-"Se eu tivesse aceitado esse trabalho, hoje moraria no Recife"
-],
-"s3-30-28": [
-"Espero que elas tenham gostado do passeio"
-],
-"s3-30-29": [
-"Talvez já tenha ido embora",
-"Talvez ele já tenha ido embora",
-"Pode ser que ele já tenha saído",
-"Talvez ela já tenha ido embora"
-],
-"s3-30-31": [
-"Até dezembro terei concluído o curso",
-"Terei terminado o curso até dezembro",
-"Até dezembro já vou ter terminado o curso"
-],
-"s3-30-32": [
-"Não consigo acreditar que ele tenha dito isso",
-"Não acredito que ele tenha falado isso",
-"Não acredito que você tenha dito isso",
-"Não consigo acreditar que ela tenha dito isso"
-],
-"s3-31-26": [
-"Ele disse que tinha visto a partida",
-"Ele falou que tinha visto a partida"
-],
-"s3-31-27": [
-"Ele prometeu que iria voltar",
-"Ela prometeu que iria voltar",
-"Prometeu que iria voltar"
-],
-"s3-31-29": [
-"Ele disse que chegava no outro dia",
-"Ele falou que chegava no outro dia"
-],
-"s3-31-30": [
-"Ela perguntou se eu ia ao bloco",
-"Ela perguntou se eu ia no bloco",
-"Ela perguntou se eu iria ao bloco"
-],
-"s3-31-31": [
-"Você quis saber quanto custava"
-],
-"s3-31-32": [
-"A vizinha comentou que o administrador tinha ido embora",
-"A vizinha comentou que o síndico tinha ido embora do prédio"
-],
-"s3-32-26": [
-"Estamos precisando de garçons",
-"Procuramos garçons"
-],
-"s3-32-27": [
-"Aqui falamos espanhol",
-"Aqui a gente fala espanhol"
-],
-"s3-32-28": [
-"Não são aceitos cartões",
-"Cartões não são aceitos",
-"Não aceitam cartão"
-],
-"s3-32-29": [
-"Dizem que vem chuva",
-"Estão dizendo que vem chuva"
-],
-"s3-32-30": [
-"Furtaram meu celular",
-"Furtaram o meu celular",
-"Furtaram o celular"
-],
-"s3-32-31": [
-"Telefonaram do banco pra você",
-"Telefonaram para você do banco",
-"Telefonaram pra você do banco",
-"Te telefonaram do banco"
-],
-"s3-32-32": [
-"No Rio se vive bem",
-"No Rio vive-se bem",
-"No Rio a gente vive bem",
-"As pessoas vivem bem no Rio"
-],
-"t4pt1-13-06": [
-"Minhas amigas argentinas estão muito cansadas: elas vão dormir no hotel.",
-"Minhas amigas argentinas estão muito cansadas, elas vão dormir no hotel.",
-"As minhas amigas argentinas estão muito cansadas: elas vão dormir no hotel."
-],
-"t4pt14-12-02": [
-"Me dá uma ligada amanhã",
-"Me telefone amanhã",
-"Amanhã você me liga"
-],
-"t4pt14-12-03": [
-"Me dá uma mãozinha?",
-"Me dá uma ajudinha?",
-"Dá uma mãozinha pra mim?"
-],
-"t4pt14-14-06": [
-"A gente bate uma pelada toda quinta",
-"Batemos uma pelada toda quinta",
-"A gente bate uma pelada toda quinta-feira",
-"Toda quinta a gente bate uma pelada"
-],
-"t4pt14-14-07": [
-"Faço academia três vezes por semana",
-"Eu faço academia três vezes por semana",
-"Três vezes por semana eu vou à academia",
-"Três vezes por semana vou à academia"
-],
-"t4pt14-14-11": [
-"Meu irmão tem uma namorada carioca",
-"O meu irmão tem uma namorada carioca"
-],
-"t4pt14-14-13": [
-"O filme me pareceu excelente",
-"Achei ótimo o filme",
-"Achei o filme muito legal"
-],
-"t4pt14-15-08": [
-"A gente tinha um quintal enorme atrás de casa",
-"Nós tínhamos um quintal enorme atrás de casa",
-"Tínhamos um quintal enorme atrás de casa",
-"A gente tinha um quintal imenso atrás da casa"
-],
-"t4pt14-15-09": [
-"A garotada brincava na rua",
-"A meninada brincava na rua",
-"As crianças estavam brincando na rua"
-],
-"t4pt14-16-05": [
-"Vi ele ontem lá na Lapa",
-"Eu vi ele ontem lá na Lapa",
-"Ontem eu vi ele lá na Lapa"
-],
-"t4pt14-16-08": [
-"Entreguei o presente pra ela",
-"Eu entreguei o presente pra ela",
-"Entreguei o presente a ela",
-"Entreguei o presente para ela",
-"Eu entreguei o presente a ela"
-],
-"t4pt14-16-09": [
-"Embrulha pra presente pra mim?",
-"Pode embrulhar pra presente pra mim?"
-],
-"t4pt14-17-05": [
-"Amanhã tenho uma aula às oito",
-"Amanhã tenho aula às oito horas",
-"Amanhã eu tenho aula às oito horas"
-],
-"t4pt14-17-06": [
-"Minha fantasia de Carnaval fica pronta na sexta",
-"A minha fantasia de Carnaval fica pronta na sexta"
-],
-"t4pt14-18-07": [
-"A gorjeta já vem inclusa na conta",
-"A gorjeta já está inclusa na conta",
-"A gorjeta já tá inclusa na conta"
-],
-"t4pt14-18-08": [
-"O que vocês têm de sobremesa?",
-"Quais são as sobremesas?",
-"Que sobremesas vocês têm?",
-"Que sobremesa tem?"
-],
-"t4pt14-19-06": [
-"Chinelos são mais confortáveis do que tênis",
-"O chinelo é mais confortável do que o tênis",
-"O chinelo é mais confortável que o tênis",
-"Os chinelos são mais cômodos do que os tênis"
-],
-"t4pt14-20-05": [
-"Não estou com problema nenhum",
-"Não estou com nenhum problema",
-"Eu não estou com problema nenhum",
-"Não tô com nenhum problema",
-"Não tô com problema nenhum"
-],
-"t4pt14-20-07": [
-"Não veio nem Bia nem Rafa",
-"Nem Bia nem Rafa veio"
-],
-"t4pt14-20-08": [
-"Que estranho, ninguém apareceu",
-"Que esquisito, ninguém apareceu",
-"Estranho, ninguém veio",
-"Que esquisito, não apareceu ninguém"
-],
-"t4pt14-22-07": [
-"Os juros estão inclusos na parcela",
-"Os juros já estão inclusos na parcela",
-"Os juros estão inclusos na prestação",
-"Os juros estão embutidos na parcela"
-],
-"t4pt14-23-07": [
-"Espero que a comida esteja muito gostosa",
-"Espero que a comida esteja saborosa",
-"Espero que a comida esteja ótima"
-],
-"t4pt14-24-05": [
-"Ainda que chova, a gente vai à praia",
-"Ainda que chova, a gente vai na praia"
-],
-"t4pt14-24-07": [
-"Vou comprar a passagem antes que fique mais cara",
-"Vou comprar a passagem antes que ela suba"
-],
-"t4pt14-24-08": [
-"Vamos sair cedo, antes de a estrada ficar cheia",
-"Vamos sair cedo, antes da estrada ficar cheia",
-"Vamos sair cedo, antes da estrada encher",
-"Vamos sair cedo, antes de a estrada encher"
-],
-"t4pt14-25-06": [
-"O estojo que tu me deste é lindo",
-"É lindo o estojo que você me deu",
-"O estojo que ganhei de você é lindo"
-],
-"t4pt14-25-09": [
-"Chegou atrasada, o que é normal",
-"Chegou com atraso, o que é normal",
-"Ele chegou com atraso, o que é normal",
-"Você chegou atrasado, o que é normal"
-],
-"t4pt27-28-08": [
-"Que azar o meu! Perdi o ônibus",
-"Perdi o ônibus, que azar!"
-],
-"t4pt27-28-09": [
-"Por acaso encontrei ele na feira",
-"Por acaso, eu encontrei ele na feira"
-],
-"t4pt27-28-10": [
-"Entramos gratuitamente no museu",
-"Entramos no museu sem pagar"
-],
-"t4pt27-29-07": [
-"Preparou o bolo com muito capricho",
-"Ela preparou o bolo com muito capricho",
-"Ele preparou o bolo com muito capricho"
-],
-"t4pt27-29-08": [
-"Que má sorte, começou a chover!",
-"Começou a chover, que azar!"
-],
-"t4pt27-30-06": [
-"O livro teve sucesso",
-"O livro teve muito sucesso",
-"O livro foi um sucesso total",
-"O livro teve um grande sucesso"
-],
-"t4pt27-30-07": [
-"O ocorrido ontem saiu em todos os jornais",
-"O ocorrido de ontem saiu em todos os jornais",
-"O caso de ontem saiu em todos os jornais",
-"O acontecimento de ontem foi notícia em todos os jornais"
-],
-"t4pt27-30-08": [
-"Se não me engano, o museu fecha toda segunda",
-"Salvo engano, o museu fecha às segundas"
-],
-"t4pt27-30-10": [
-"Ao longo dos anos, o bar virou um ponto de encontro"
-],
-"t4pt27-31-07": [
-"A peça fez um grande sucesso em São Paulo",
-"A peça fez grande sucesso em São Paulo",
-"A peça teve grande sucesso em São Paulo",
-"A peça de teatro fez muito sucesso em São Paulo"
-],
-"t4pt27-32-06": [
-"Comprei pão na vendinha da esquina",
-"Comprei o pão na mercearia da esquina",
-"Eu comprei pão na vendinha da esquina"
-],
-"t4pt27-32-07": [
-"Cole a fotografia no caderno",
-"Cola a fotografia no caderno"
-],
-"s1-04-34": [
-"É muito bela",
-"Ela é muito bela"
-],
-"s1-08-32": [
-"Vamos comer lá na feira",
-"A gente vai comer lá na feira"
-],
-"s3-33-32": [
-"Me dá um minutinho",
-"Me dê um minutinho",
-"Me dá só um minuto",
-"Me dá só um minutinho"
-]
-},
-"quitar": {
-"s3-31-30": [
-"ia ir "
-],
-"t4pt14-25-06": [
-"presenteou"
-],
-"s3-28-28": [
-"tu farias",
-"tu faria"
-],
-"cx-a-28-01": [
-"vou me comprar"
-],
-"s1-12-36": [
-"Dói a cabeça"
-],
-"t4pt14-24-05": [
-"Embora"
-],
-"s3-31-32": [
-"síndico foi embora"
-],
-"cx-a-31-01": [
-"Quando o ministro"
-],
-"gr3-8-09": [
-"ê vai "
-]
-}
+ "sumar": {
+  "cx-a-27-01": [
+   "Quem quiser pode ir mais cedo",
+   "Quem quiser pode ir antes"
+  ],
+  "cx-a-27-02": [
+   "Escolha o que parecer melhor para você",
+   "Escolhe o que parecer melhor pra você"
+  ],
+  "cx-a-27-03": [
+   "Aonde você for, eu vou",
+   "Onde você for, eu vou",
+   "Para onde você for, eu vou",
+   "Vou aonde tu fores"
+  ],
+  "cx-a-28-01": [
+   "Quando eu tiver dinheiro, vou comprar uma casa pra mim em Paraty",
+   "Quando tiver dinheiro, vou comprar uma casa pra mim em Paraty",
+   "Quando eu tiver dinheiro, compro uma casa pra mim em Paraty"
+  ],
+  "cx-a-29-01": [
+   "Assim que terminarmos o relatório, vamos te mandar",
+   "Assim que terminarmos o relatório, nós vamos te mandar",
+   "Assim que terminarmos o relatório, a gente vai te mandar",
+   "Logo que terminarmos o relatório, vamos te mandar",
+   "Assim que terminarmos o relatório, mandamos pra você"
+  ],
+  "cx-a-31-01": [
+   "Assim que o ministro falar, eu aviso",
+   "Assim que o ministro falar, aviso"
+  ],
+  "cx-a-32-01": [
+   "Enquanto tiver vaga, a gente aceita inscrições",
+   "Enquanto tiver vaga, aceitamos inscrições",
+   "Enquanto houver lugar, aceitam-se inscrições",
+   "Enquanto houver lugar, se aceitam inscrições",
+   "Enquanto houver lugar, as inscrições são aceitas"
+  ],
+  "cx-b-11-01": [
+   "Há duas semanas cheguei ao Rio",
+   "Há duas semanas cheguei no Rio",
+   "Há duas semanas eu cheguei ao Rio"
+  ],
+  "cx-b-21-01": [
+   "Já faz três anos que moro no Rio",
+   "Já faz três anos que eu moro no Rio"
+  ],
+  "cx-b-21-02": [
+   "Já faz um mês que não vejo a Bia",
+   "Já faz um mês que eu não vejo a Bia"
+  ],
+  "cx-b-30-01": [
+   "Há anos que eu não ia à praia",
+   "Fazia anos que eu não ia para a praia",
+   "Fazia anos que eu não ia pra praia"
+  ],
+  "cx-b-21-03": [
+   "Cheguei agora mesmo",
+   "Cheguei agorinha",
+   "Eu cheguei agora mesmo",
+   "Acabei de chegar agora mesmo"
+  ],
+  "cx-b-21-04": [
+   "Acabamos de terminar de jantar",
+   "Terminamos de jantar agora mesmo"
+  ],
+  "cx-b-30-02": [
+   "Fiquei feliz por eles terem vindo",
+   "Me alegrou que vocês tenham vindo",
+   "Fiquei feliz que eles tenham vindo",
+   "Fiquei feliz que eles vieram"
+  ],
+  "cx-b-30-03": [
+   "É estranho que ainda não tenham ligado",
+   "É estranho ainda não terem ligado",
+   "É estranho eles ainda não terem telefonado",
+   "É estranho que eles ainda não tenham telefonado"
+  ],
+  "cx-b-32-01": [
+   "Trouxe o livro para tu leres",
+   "Trouxe o livro pra tu ler",
+   "Trouxe o livro para você poder ler"
+  ],
+  "cx-b-32-02": [
+   "Até eles chegarem, a gente não vai começar",
+   "Não vamos começar até eles chegarem",
+   "A gente não vai começar até eles chegarem",
+   "Enquanto eles não chegarem, a gente não começa",
+   "Enquanto eles não chegarem, não começamos",
+   "Até que cheguem, não começamos",
+   "Até chegarem, não começamos"
+  ],
+  "cx-b-22-01": [
+   "Antes da entrevista, fiquei nervoso",
+   "Antes da entrevista, eu fiquei nervoso",
+   "Antes da entrevista, fiquei nervosa"
+  ],
+  "cx-b-28-01": [
+   "Se ficasse famoso, esqueceria da gente",
+   "Se ele ficasse famoso, esqueceria a gente",
+   "Se ela ficasse famosa, ia esquecer da gente"
+  ],
+  "cx-b-32-03": [
+   "Estão dizendo que o bairro ficou perigoso"
+  ],
+  "cx-c-5-05": [
+   "Tu trabalhas no centro e estudas à noite?",
+   "Tu trabalha no centro e estuda à noite?"
+  ],
+  "cx-c-8-02": [
+   "O que é que você vai fazer neste sábado?",
+   "O que é que você vai fazer este sábado?"
+  ],
+  "cx-c-10-01": [
+   "A casa da gente está perto da praia",
+   "A casa da gente fica pertinho da praia",
+   "A casa da gente fica próxima da praia"
+  ],
+  "cx-c-11-03": [
+   "Quando é que tu chegaste?",
+   "Quando foi que tu chegaste?",
+   "Quando é que tu chegou?"
+  ],
+  "cx-c-12-01": [
+   "A gente se encontrou ontem na praia"
+  ],
+  "cx-c-12-03": [
+   "A gente se encontra às oito, certo?",
+   "A gente se vê às oito, tá?",
+   "A gente se encontra às oito, fechado?",
+   "A gente se vê às oito, combinado?"
+  ],
+  "cx-c-12-04": [
+   "A Bia disse que ela vai vir",
+   "Bia disse que ela vai vir",
+   "A Bia falou que ela vai vir",
+   "A Bia disse que ela está vindo"
+  ],
+  "cx-c-14-02": [
+   "Do que é que você está precisando?",
+   "O que é que você está precisando?",
+   "De que é que tu precisas?"
+  ],
+  "cx-c-15-01": [
+   "Quando criança, eu morava em Rosário",
+   "Quando eu era criança, vivia em Rosário."
+  ],
+  "cx-c-16-01": [
+   "A Bia telefonou pra gente ontem",
+   "A Bia deu uma ligada pra gente ontem",
+   "Ontem a Bia telefonou pra gente"
+  ],
+  "cx-c-20-02": [
+   "Não gostei disso não"
+  ],
+  "cx-c-23-01": [
+   "Espero que a gente se encontre em breve",
+   "Espero que a gente se encontre logo",
+   "Espero que nos encontremos em breve",
+   "Espero que a gente se veja logo logo"
+  ],
+  "cx-c-27-02": [
+   "Quando a gente se vir, vou te contar",
+   "Quando a gente se encontrar, eu te conto."
+  ],
+  "gr0-1-05": [
+   "Onde é que fica o hotel?",
+   "O hotel fica onde?",
+   "O hotel é onde?"
+  ],
+  "gr0-3-01": [
+   "Onde é que fica a estação?",
+   "A estação fica onde?",
+   "A estação é onde?"
+  ],
+  "gr0-3-02": [
+   "A festa é lá na casa da Bia",
+   "A festa vai ser lá na casa da Bia",
+   "A festa é na casa de Bia",
+   "A festa vai ser na casa de Bia"
+  ],
+  "gr0-9-01": [
+   "O museu fica distante do centro; o show é na praia",
+   "O museu fica longe do centro; o espetáculo é na praia"
+  ],
+  "gr0-13-02": [
+   "Eu sigo a Bia e a Bia me segue"
+  ],
+  "gr0-12-05": [
+   "Me dá uma ligada amanhã",
+   "Me telefone amanhã",
+   "Amanhã você me liga"
+  ],
+  "gr0-12-06": [
+   "Me dá um minutinho",
+   "Me dê um minutinho",
+   "Me dá só um minuto",
+   "Me dá só um minutinho"
+  ],
+  "gr0-24-02": [
+   "Me dá uma ajuda com as malas",
+   "Me dá uma mão com as malas",
+   "Me dê uma ajuda com as malas",
+   "Me dá uma ajudinha com as malas"
+  ],
+  "gr0-15-02": [
+   "Continuo vivendo no Rio",
+   "Ainda estou morando no Rio",
+   "Eu continuo vivendo no Rio",
+   "Sigo vivendo no Rio",
+   "Eu sigo vivendo no Rio"
+  ],
+  "gr0-21-01": [
+   "Já faz um ano que parei de comer carne",
+   "Já faz um ano que eu parei de comer carne",
+   "Já faz um ano que deixei de comer carne"
+  ],
+  "gr0-26-01": [
+   "Começou a chover e paramos de brincar",
+   "Começou a chover e a gente parou de brincar",
+   "Começou a chover e nós paramos de brincar"
+  ],
+  "gr0-15-09": [
+   "Fiquei vendo o mar",
+   "Eu fiquei vendo o mar",
+   "Fiquei observando o mar",
+   "Fiquei contemplando o mar"
+  ],
+  "gr0-26-03": [
+   "Ficamos papeando até tarde",
+   "A gente ficou papeando até tarde",
+   "Ficamos conversando até tarde da noite",
+   "Ficamos jogando conversa fora até tarde"
+  ],
+  "gr1-23-04": [
+   "Que lástima que você não possa vir",
+   "É pena que você não possa vir",
+   "Que pena que tu não possas vir",
+   "Lástima que você não possa vir"
+  ],
+  "gr1-26-01": [
+   "Talvez vá chover amanhã",
+   "Talvez amanhã vá chover",
+   "Pode ser que vá chover amanhã"
+  ],
+  "gr1-26-02": [
+   "A menos que chova, vamos à partida"
+  ],
+  "gr1-25-07": [
+   "Procuro alguém que possa ficar com o cachorro no fim de semana",
+   "Procuro alguém que possa tomar conta do cachorro no fim de semana",
+   "Busco alguém que possa cuidar do cachorro no fim de semana"
+  ],
+  "gr1-31-01": [
+   "Não conheço ninguém que saiba falar russo",
+   "Eu não conheço ninguém que saiba falar russo",
+   "Não conheço nenhuma pessoa que fale russo"
+  ],
+  "gr1-29-03": [
+   "Vi vocês saírem do bar",
+   "Eu vi vocês saírem do bar"
+  ],
+  "gr2-19-06": [
+   "Foi um grande engano",
+   "Foi um grande equívoco",
+   "Aquilo foi um grande erro"
+  ],
+  "gr2-26-03": [
+   "Você chegou na hora exata",
+   "Tu chegaste bem na hora",
+   "Você chegou no momento exato"
+  ],
+  "gr2-20-03": [
+   "Quero uma outra cerveja",
+   "Vou querer outra cerveja",
+   "Vou querer mais uma cerveja",
+   "Eu quero uma outra cerveja"
+  ],
+  "gr2-23-01": [
+   "Qualquer coisa, me chama",
+   "Qualquer coisa, é só me chamar",
+   "Qualquer coisa, me dá uma ligada",
+   "Qualquer coisa, é só ligar"
+  ],
+  "gr2-12-05": [
+   "Espera só um minutinho",
+   "Me espera só um minutinho",
+   "Espera aí um minutinho",
+   "Me espera um instantinho"
+  ],
+  "gr2-16-01": [
+   "Pode me fazer um favorzinho?",
+   "Você pode me fazer um favorzinho?"
+  ],
+  "gr2-21-01": [
+   "Eu já tinha falado pra você que ia chover",
+   "Eu já havia te dito que ia chover",
+   "Eu já tinha dito pra você que ia chover",
+   "Eu já tinha te dito que choveria"
+  ],
+  "gr2-24-01": [
+   "Estou esperando por você na porta",
+   "Estou na porta te esperando",
+   "Tô na porta te esperando"
+  ],
+  "gr3-8-09": [
+   "Tu vens à festa?",
+   "Tu vem pra festa?"
+  ],
+  "gr3-8-11": [
+   "Estou cansado, por isso vou ficar em casa",
+   "Estou cansado, então vou ficar em casa",
+   "Estou cansado, por isso eu vou ficar em casa"
+  ],
+  "gr3-20-05": [
+   "Por que é que tu não vieste ontem?",
+   "Por que foi que tu não vieste ontem?",
+   "Por que é que tu não veio ontem?"
+  ],
+  "gr3-26-02": [
+   "Pode usar o meu computador, desde que desligue depois",
+   "Pode usar meu computador, desde que o desligue depois",
+   "Pode usar o meu computador, contanto que desligue depois",
+   "Pode usar meu computador, desde que desligue depois"
+  ],
+  "gr4-7-08": [
+   "Na segunda vou trabalhar",
+   "Na segunda eu vou trabalhar"
+  ],
+  "gr4-7-09": [
+   "Em março vou estar no Rio",
+   "Em março eu vou estar no Rio",
+   "Em março estarei no Rio",
+   "Em março vou estar no Rio de Janeiro"
+  ],
+  "gr4-9-02": [
+   "Em uma hora eu chego na praia",
+   "Em uma hora chego à praia",
+   "Em uma hora chego na praia"
+  ],
+  "gr4-13-02": [
+   "As aulas começam em duas semanas",
+   "Em duas semanas começam as aulas",
+   "As aulas vão começar daqui a duas semanas",
+   "Em duas semanas as aulas começam"
+  ],
+  "gr4-9-05": [
+   "Obrigado pela sua ajuda",
+   "Obrigada pela sua ajuda"
+  ],
+  "gr4-11-05": [
+   "Obrigado pelo presente, gostei demais",
+   "Obrigada pelo presente, gostei demais"
+  ],
+  "gr4-24-01": [
+   "Pode ser que a gente vá à praia amanhã",
+   "É capaz de a gente ir à praia amanhã",
+   "Pode ser que a gente vá na praia amanhã",
+   "Pode ser que amanhã a gente vá à praia"
+  ],
+  "gr4-14-01": [
+   "Minha senhora, a senhora mora aqui?",
+   "A senhora vive aqui?"
+  ],
+  "gr4-28-02": [
+   "Será que você não poderia me ajudar com a mudança?",
+   "Você me ajudaria com a mudança?",
+   "Será que você me ajudaria com a mudança?",
+   "Você não me ajudaria com a mudança?",
+   "Não poderia me ajudar com a mudança?",
+   "Você poderia me ajudar na mudança?",
+   "Você não poderia me ajudar na mudança?",
+   "Será que você poderia me ajudar na mudança?"
+  ],
+  "gr4-18-02": [
+   "Será que você poderia dar uma olhada no meu texto?",
+   "Você daria uma olhada no meu texto?",
+   "Você poderia dar uma olhadinha no meu texto?"
+  ],
+  "gr4-22-03": [
+   "Vou levar este"
+  ],
+  "gr4-22-04": [
+   "Fiquei envergonhado",
+   "Fiquei envergonhada",
+   "Fiquei sem graça",
+   "Eu fiquei envergonhado"
+  ],
+  "gr4-23-01": [
+   "Oxalá dê certo",
+   "Oxalá dê tudo certo",
+   "Tomara que isso dê certo",
+   "Tomara que saia tudo bem"
+  ],
+  "s1-01-29": [
+   "Oi, tudo certo?",
+   "E aí, tudo bem?",
+   "E aí, tudo bom?",
+   "Oi, tudo bem com você?"
+  ],
+  "s1-01-30": [
+   "Me chamo Sofía. Prazer em conhecer você.",
+   "Me chamo Sofía. Prazer em te conhecer."
+  ],
+  "s1-01-31": [
+   "Você é da Argentina?"
+  ],
+  "s1-01-33": [
+   "Tenho trinta anos de idade",
+   "Eu tenho trinta anos de idade"
+  ],
+  "s1-01-36": [
+   "Elas tão com sede"
+  ],
+  "s1-02-35": [
+   "Existe uma farmácia aqui"
+  ],
+  "s1-02-36": [
+   "Existem mensagens novas"
+  ],
+  "s1-03-28": [
+   "É uma bela praia",
+   "Esta é uma praia linda",
+   "Essa é uma praia linda",
+   "Essa é uma praia bonita"
+  ],
+  "s1-03-31": [
+   "Estamos no barzinho da esquina",
+   "A gente está no barzinho da esquina",
+   "A gente tá no barzinho da esquina"
+  ],
+  "s1-03-32": [
+   "Esta é a praia dos cariocas",
+   "Essa é a praia dos cariocas"
+  ],
+  "s1-03-35": [
+   "O hotel fica próximo da praia",
+   "O hotel está próximo da praia",
+   "O hotel fica pertinho da praia",
+   "O hotel fica próximo à praia"
+  ],
+  "s1-04-29": [
+   "As praias são belas"
+  ],
+  "s1-04-36": [
+   "Tem os olhos azuis",
+   "Ele tem os olhos azuis",
+   "Ela tem os olhos azuis",
+   "Você tem os olhos azuis"
+  ],
+  "s1-05-28": [
+   "Você sabe falar português?",
+   "Tu sabe falar português?"
+  ],
+  "s1-06-30": [
+   "O que você faz neste sábado?",
+   "O que você faz este sábado?"
+  ],
+  "s1-06-32": [
+   "Quer um chimarrão?",
+   "Você quer um chimarrão?",
+   "Quer tomar um mate?",
+   "Você quer tomar um mate?"
+  ],
+  "s1-07-29": [
+   "Tenho vinte e um anos de idade",
+   "Estou com vinte e um anos",
+   "Eu tenho vinte e um anos de idade"
+  ],
+  "s1-07-30": [
+   "Duas cervejas, por gentileza",
+   "Duas cervejinhas, por favor"
+  ],
+  "s1-07-32": [
+   "No sábado vai ter feira",
+   "Sábado vai ter feira",
+   "Tem feira sábado"
+  ],
+  "s1-07-33": [
+   "O carnaval cai em fevereiro",
+   "O carnaval acontece em fevereiro"
+  ],
+  "s1-07-36": [
+   "A festa vai começar às dez",
+   "A festa vai começar às dez horas"
+  ],
+  "s1-08-29": [
+   "Por que cê tá no Rio?"
+  ],
+  "s1-08-31": [
+   "O que você vai fazer neste sábado?",
+   "O que você vai fazer este sábado?",
+   "O que é que você vai fazer neste sábado?",
+   "O que é que você vai fazer este sábado?"
+  ],
+  "s1-09-29": [
+   "Estou indo à praia",
+   "Tô indo pra praia",
+   "Estou indo pra praia"
+  ],
+  "s1-09-31": [
+   "Estou indo de ônibus",
+   "Eu estou indo de ônibus",
+   "Tô indo de ônibus"
+  ],
+  "s1-09-32": [
+   "Estamos indo a pé",
+   "A gente está indo a pé",
+   "A gente tá indo a pé"
+  ],
+  "s1-09-33": [
+   "O metrô passa em Copacabana"
+  ],
+  "s1-09-34": [
+   "Às sete eu saio de casa",
+   "Às sete saio de casa"
+  ],
+  "s1-09-35": [
+   "Vire à direita",
+   "Dobre à direita",
+   "Você entra à direita",
+   "Entra à direita"
+  ],
+  "s1-10-29": [
+   "Essa mala aí é minha"
+  ],
+  "s1-10-31": [
+   "Qual é o número do seu telefone?",
+   "Qual é o seu número de telefone?",
+   "Qual o teu telefone?"
+  ],
+  "s1-10-32": [
+   "O que é isso aí?",
+   "Isso é o quê?",
+   "O que é que é isso?"
+  ],
+  "s1-10-33": [
+   "Moro neste edifício",
+   "Eu moro neste edifício",
+   "Vivo neste prédio."
+  ],
+  "s1-10-35": [
+   "Meu vô é de Minas",
+   "O meu vô é de Minas"
+  ],
+  "s1-11-37": [
+   "Você já visitou Salvador?"
+  ],
+  "s1-12-30": [
+   "Fala mais devagar, por favor",
+   "Por favor, fala mais devagar"
+  ],
+  "s1-12-33": [
+   "Às sete eu me levanto",
+   "Às sete eu levanto",
+   "Levanto às sete horas",
+   "Eu levanto às sete horas"
+  ],
+  "s1-12-34": [
+   "Qual é o teu nome?"
+  ],
+  "s1-12-36": [
+   "Está doendo a minha cabeça",
+   "Tá doendo a minha cabeça",
+   "Está doendo minha cabeça"
+  ],
+  "s1-12-37": [
+   "Tome este medicamento",
+   "Tome esse medicamento"
+  ],
+  "s1-13-16": [
+   "Na praia tem muita gente",
+   "Na praia há muita gente"
+  ],
+  "s2-14-14": [
+   "Minha irmã gosta de gato",
+   "A minha irmã gosta de gato"
+  ],
+  "s2-14-32": [
+   "Estou precisando de um café",
+   "Tô precisando de um café",
+   "Preciso de um cafezinho",
+   "Eu estou precisando de um café"
+  ],
+  "s2-14-33": [
+   "Você se recorda da Ana?"
+  ],
+  "s2-15-12": [
+   "Quando criança, eu morava no Rio",
+   "Quando criança, eu morava no Rio de Janeiro",
+   "Quando eu era criança, vivia no Rio."
+  ],
+  "s2-15-14": [
+   "Todos os dias meu avô ia à praia",
+   "Todos os dias o meu avô ia à praia"
+  ],
+  "s2-15-32": [
+   "Estava fazendo calor e tinha muita gente na praia",
+   "Estava fazendo calor e havia muita gente na praia"
+  ],
+  "s2-15-33": [
+   "Aos domingos, íamos ao Maracanã",
+   "Aos domingos, a gente ia ao Maracanã",
+   "Aos domingos, nós íamos ao Maracanã",
+   "Aos domingos a gente ia no Maracanã"
+  ],
+  "s2-15-34": [
+   "Morei em Salvador durante dois anos",
+   "Morei durante dois anos em Salvador"
+  ],
+  "s2-15-43": [
+   "Quando eu saí, chovia"
+  ],
+  "s2-15-44": [
+   "Conheci o Rafa lá na Lapa",
+   "Foi na Lapa que eu conheci o Rafa"
+  ],
+  "s2-16-10": [
+   "Te telefono amanhã",
+   "Te dou uma ligada amanhã",
+   "Te dou uma ligadinha amanhã",
+   "Amanhã eu te telefono"
+  ],
+  "s2-16-12": [
+   "Pode passar o sal?",
+   "Você pode passar o sal?",
+   "Passa o sal?"
+  ],
+  "s2-16-26": [
+   "Irei comprá-lo amanhã",
+   "Eu irei comprá-lo amanhã",
+   "Amanhã irei comprá-lo"
+  ],
+  "s2-16-27": [
+   "Entreguei o presente a ela",
+   "Entreguei o presente para ela",
+   "Entreguei o presente pra ela",
+   "Eu entreguei o presente a ela",
+   "Eu entreguei o presente pra ela"
+  ],
+  "s2-16-41": [
+   "Isso aqui é pra mim?",
+   "Isso aqui é para mim?",
+   "É pra mim isso?"
+  ],
+  "s2-17-13": [
+   "Farei o que for possível",
+   "Vou fazer o que for possível",
+   "Eu farei o que for possível",
+   "Farei todo o possível"
+  ],
+  "s2-17-14": [
+   "Na segunda teremos uma reunião",
+   "Temos uma reunião na segunda",
+   "Segunda teremos uma reunião",
+   "Na segunda vamos ter uma reunião"
+  ],
+  "s2-17-30": [
+   "Amanhã eu trabalho cedo",
+   "Amanhã vou trabalhar logo cedo",
+   "Amanhã eu vou trabalhar logo cedo"
+  ],
+  "s2-17-31": [
+   "Vou te telefonar à noite",
+   "Eu vou te telefonar à noite",
+   "Te telefono à noite"
+  ],
+  "s2-17-42": [
+   "Vai chover amanhã, será?"
+  ],
+  "s2-17-43": [
+   "Está fazendo um calorão",
+   "Tá fazendo um calorão"
+  ],
+  "s2-17-44": [
+   "Te prometo que voltarei",
+   "Prometo que irei voltar",
+   "Te prometo que vou voltar"
+  ],
+  "s2-18-11": [
+   "Eu jamais falaria isso",
+   "Eu nunca diria uma coisa dessas"
+  ],
+  "s2-18-12": [
+   "Eu queria tomar um café",
+   "Queria tomar um café",
+   "Eu gostaria de um cafezinho",
+   "Gostaria de um cafezinho"
+  ],
+  "s2-18-29": [
+   "Será que você poderia me trazer a conta?",
+   "Poderia trazer a conta para mim?",
+   "Poderia trazer a conta pra mim?",
+   "Será que o senhor poderia me trazer a conta?"
+  ],
+  "s2-18-31": [
+   "Seria possível mudar para outro quarto?",
+   "Seria possível trocarmos de quarto?",
+   "Seria possível mudar pra outro quarto?"
+  ],
+  "s2-18-42": [
+   "Você deveria experimentar açaí",
+   "Você deveria provar açaí",
+   "Deveria experimentar o açaí",
+   "Tu deverias provar o açaí"
+  ],
+  "s2-18-43": [
+   "Se eu fosse você, ficaria",
+   "Se eu fosse você, eu ficaria",
+   "Se eu estivesse no seu lugar, ficaria",
+   "Se eu estivesse no seu lugar, eu ficaria"
+  ],
+  "s2-18-44": [
+   "Você disse que viria",
+   "O senhor disse que viria"
+  ],
+  "s2-19-38": [
+   "É a praia mais bela do Rio",
+   "É a mais bela praia do Rio",
+   "Ela é a praia mais bonita do Rio"
+  ],
+  "s2-19-39": [
+   "O hotel fica muito próximo"
+  ],
+  "s2-19-40": [
+   "Fui mesmo assim",
+   "Eu fui mesmo assim",
+   "Assim mesmo, eu fui",
+   "Assim mesmo, fui"
+  ],
+  "s2-19-41": [
+   "Esse foi o melhor dia do ano",
+   "Aquele foi o melhor dia do ano"
+  ],
+  "s2-20-16": [
+   "Vou todos os dias à praia",
+   "Eu vou todos os dias à praia"
+  ],
+  "s2-20-17": [
+   "Não estou com nenhum problema",
+   "Não estou com problema nenhum",
+   "Não tô com nenhum problema",
+   "Não tô com problema nenhum",
+   "Eu não estou com problema nenhum"
+  ],
+  "s2-21-11": [
+   "O que você vem fazendo?",
+   "O que tens feito?",
+   "O que cê vem fazendo?"
+  ],
+  "s2-21-29": [
+   "Hoje eu comi uma feijoada",
+   "Hoje comi uma feijoada"
+  ],
+  "s2-21-30": [
+   "Você já visitou o Brasil?",
+   "Você já visitou o Brasil alguma vez?",
+   "Você já esteve alguma vez no Brasil?"
+  ],
+  "s2-21-31": [
+   "Ultimamente andamos saindo pouco",
+   "Ultimamente a gente anda saindo pouco",
+   "Ultimamente a gente vem saindo pouco",
+   "Nos últimos tempos temos saído pouco"
+  ],
+  "s2-21-32": [
+   "Não vi ainda esse filme",
+   "Eu não vi ainda esse filme"
+  ],
+  "s2-21-43": [
+   "Quando cheguei, vocês já tinham ido embora",
+   "Quando eu cheguei, vocês já tinham ido embora"
+  ],
+  "s2-21-44": [
+   "Jamais tinha visto o mar",
+   "Eu jamais tinha visto o mar",
+   "Você nunca tinha visto o mar"
+  ],
+  "s2-23-12": [
+   "Tomara que isso seja verdade",
+   "Oxalá isso seja verdade"
+  ],
+  "s2-23-29": [
+   "Espero que você curta",
+   "Espero que você goste disso"
+  ],
+  "s2-23-31": [
+   "É importante que você repouse",
+   "É importante você repousar",
+   "É importante tu descansares"
+  ],
+  "s2-23-32": [
+   "Tomara que não vá chover amanhã"
+  ],
+  "s2-23-41": [
+   "É possível que eu vá à praia"
+  ],
+  "s2-23-42": [
+   "Acho que ele vai vir",
+   "Acho que ela vai vir",
+   "Eu acho que ele vai vir"
+  ],
+  "s2-23-43": [
+   "Duvido que ele saiba disso",
+   "Duvido que saiba disso",
+   "Duvido que você saiba",
+   "Duvido que ela saiba disso"
+  ],
+  "s2-24-09": [
+   "Vou te passar o endereço pra você não se perder",
+   "Te passo o endereço pra você não se perder",
+   "Vou te passar o endereço para que você não se perca",
+   "Estou te mandando o endereço para que você não se perca"
+  ],
+  "s2-24-10": [
+   "Aguarde até que ele chegue",
+   "Aguarde até ele chegar",
+   "Aguarda até ele chegar"
+  ],
+  "s2-24-11": [
+   "Saí sem dizer uma palavra",
+   "Eu saí sem dizer uma palavra"
+  ],
+  "s2-24-25": [
+   "Mesmo estando cansada, ela vai sair",
+   "Ainda que esteja cansada, ela vai sair",
+   "Ela vai sair, apesar de estar cansada",
+   "Embora cansada, ela vai sair"
+  ],
+  "s2-24-26": [
+   "Caso chova, vou ficar em casa",
+   "Caso chova, eu vou ficar em casa",
+   "Vou ficar em casa caso chova"
+  ],
+  "s2-24-27": [
+   "Você pode ir, contanto que você volte cedo",
+   "Pode ir, contanto que você volte cedo",
+   "Podes ir, desde que voltes cedo",
+   "Pode ir, com a condição de que volte cedo"
+  ],
+  "s2-24-42": [
+   "Não fique preocupado",
+   "Não fique preocupada"
+  ],
+  "s2-24-43": [
+   "Já que tá aqui, fica pra jantar"
+  ],
+  "s2-25-10": [
+   "O jovem que mora no Leblon"
+  ],
+  "s2-25-11": [
+   "A amiga com quem fiz a viagem",
+   "A amiga com quem eu fiz a viagem"
+  ],
+  "s2-25-26": [
+   "Não compreendi o que ele disse"
+  ],
+  "s2-26-07": [
+   "Aos dez anos, eu morava em Olinda"
+  ],
+  "s2-26-08": [
+   "Eu queria tomar uma água de coco",
+   "Eu gostaria de tomar uma água de coco",
+   "Gostaria de tomar uma água de coco",
+   "Queria tomar uma água de coco"
+  ],
+  "s2-26-17": [
+   "Não tenho dormido bem"
+  ],
+  "s2-26-18": [
+   "Tomara que tenha sol amanhã",
+   "Tomara que dê sol amanhã"
+  ],
+  "s3-27-25": [
+   "Quando eu tiver um tempo, vou visitar o Cristo",
+   "Quando eu tiver tempo, vou conhecer o Cristo",
+   "Quando eu tiver um tempinho, vou visitar o Cristo"
+  ],
+  "s3-27-26": [
+   "Se você fizer feijoada, eu levo a caipirinha",
+   "Se você fizer a feijoada, eu levo caipirinha"
+  ],
+  "s3-27-27": [
+   "Quando você vir o Rafa, dê-lhe um abraço",
+   "Quando tu vires o Rafa, dá um abraço nele",
+   "Quando vir o Rafa, dê-lhe um abraço"
+  ],
+  "s3-27-28": [
+   "Assim que chegarmos ao Rio, vamos te ligar",
+   "Assim que chegarmos no Rio, vamos te ligar",
+   "Assim que chegarmos ao Rio, a gente vai te ligar"
+  ],
+  "s3-27-29": [
+   "Enquanto estiver aqui, esta casa é sua",
+   "Enquanto você estiver por aqui, a casa é sua",
+   "Enquanto você estiver aqui, esta casa é sua",
+   "Enquanto você estiver aqui, essa casa é sua"
+  ],
+  "s3-27-30": [
+   "Se tu quiseres, vamos à praia"
+  ],
+  "s3-27-31": [
+   "Faça do jeito que você achar melhor",
+   "Faz do jeito que você achar melhor",
+   "Faça como te parecer melhor",
+   "Faz como te parecer melhor"
+  ],
+  "s3-28-25": [
+   "Se eu tivesse dinheiro, faria uma viagem para a Bahia",
+   "Se eu tivesse dinheiro, faria uma viagem pra Bahia",
+   "Se eu tivesse dinheiro, eu faria uma viagem para a Bahia"
+  ],
+  "s3-28-26": [
+   "Se a gente fosse rico, moraria no Leblon",
+   "Se a gente fosse rica, moraria no Leblon",
+   "Se a gente fosse rico, viveria no Leblon"
+  ],
+  "s3-28-28": [
+   "O que você faria se ganhasse a loteria?",
+   "Se você ganhasse na loteria, o que faria?",
+   "Se ganhasse na loteria, o que você faria?",
+   "O que tu farias se ganhasses na loteria?"
+  ],
+  "s3-28-29": [
+   "Se eu soubesse sambar, ia dançar no bloco",
+   "Se eu soubesse dançar samba, dançaria no bloco",
+   "Se eu soubesse sambar, eu ia dançar no bloco"
+  ],
+  "s3-28-31": [
+   "Ele fala como se fosse um carioca",
+   "Ela fala como se fosse uma carioca",
+   "Fala como se fosse um carioca"
+  ],
+  "s3-29-25": [
+   "Trouxe o mapa para que eles encontrem o Cristo",
+   "Trouxe o mapa pra que eles encontrem o Cristo",
+   "Trouxe o mapa para que eles achem o Cristo",
+   "Trouxe o mapa pra que vocês encontrem o Cristo"
+  ],
+  "s3-29-26": [
+   "Fechem a janela antes de sair",
+   "Fechem a janela antes de saírem",
+   "Fechem a janela antes de vocês saírem",
+   "Antes de irem embora, fechem a janela"
+  ],
+  "s3-29-29": [
+   "Vocês foram embora sem a gente saber",
+   "Vocês foram embora sem sabermos",
+   "Vocês saíram sem a gente saber"
+  ],
+  "s3-29-30": [
+   "Ao chegarmos ao Rio, telefonamos para a mamãe",
+   "Ao chegarmos ao Rio, telefonamos pra mamãe",
+   "Ao chegarmos no Rio, telefonamos para a mamãe"
+  ],
+  "s3-29-32": [
+   "Fala mais alto pra gente poder ouvir",
+   "Fala mais alto para que escutemos",
+   "Fale mais alto para que escutemos",
+   "Fala mais alto para que a gente escute",
+   "Fale mais alto para que a gente escute"
+  ],
+  "s3-30-25": [
+   "Se eu tivesse ficado sabendo, teria ido",
+   "Se eu tivesse ficado sabendo, eu teria ido"
+  ],
+  "s3-30-26": [
+   "Vocês teriam visto o Cristo se tivessem chegado cedo"
+  ],
+  "s3-30-27": [
+   "Se eu tivesse aceitado esse emprego, hoje estaria morando em Recife",
+   "Se eu tivesse aceitado aquele emprego, hoje eu moraria no Recife",
+   "Se eu tivesse aceitado esse trabalho, hoje moraria no Recife"
+  ],
+  "s3-30-28": [
+   "Espero que elas tenham gostado do passeio"
+  ],
+  "s3-30-29": [
+   "Talvez já tenha ido embora",
+   "Talvez ele já tenha ido embora",
+   "Pode ser que ele já tenha saído",
+   "Talvez ela já tenha ido embora"
+  ],
+  "s3-30-31": [
+   "Até dezembro terei concluído o curso",
+   "Terei terminado o curso até dezembro",
+   "Até dezembro já vou ter terminado o curso"
+  ],
+  "s3-30-32": [
+   "Não consigo acreditar que ele tenha dito isso",
+   "Não acredito que ele tenha falado isso",
+   "Não acredito que você tenha dito isso",
+   "Não consigo acreditar que ela tenha dito isso",
+   "Não acredito que ele disse isso",
+   "Não acredito que ela disse isso"
+  ],
+  "s3-31-26": [
+   "Ele disse que tinha visto a partida",
+   "Ele falou que tinha visto a partida"
+  ],
+  "s3-31-27": [
+   "Ele prometeu que iria voltar",
+   "Ela prometeu que iria voltar",
+   "Prometeu que iria voltar"
+  ],
+  "s3-31-29": [
+   "Ele disse que chegava no outro dia",
+   "Ele falou que chegava no outro dia"
+  ],
+  "s3-31-30": [
+   "Ela perguntou se eu ia ao bloco",
+   "Ela perguntou se eu ia no bloco",
+   "Ela perguntou se eu iria ao bloco",
+   "Ele perguntou se eu ia ao bloco",
+   "Ela me perguntou se eu ia no bloco"
+  ],
+  "s3-31-31": [
+   "Você quis saber quanto custava"
+  ],
+  "s3-31-32": [
+   "A vizinha comentou que o administrador tinha ido embora",
+   "A vizinha comentou que o síndico tinha ido embora do prédio"
+  ],
+  "s3-32-26": [
+   "Estamos precisando de garçons",
+   "Procuramos garçons"
+  ],
+  "s3-32-27": [
+   "Aqui falamos espanhol",
+   "Aqui a gente fala espanhol"
+  ],
+  "s3-32-28": [
+   "Não são aceitos cartões",
+   "Cartões não são aceitos",
+   "Não aceitam cartão",
+   "Não aceitam cartões"
+  ],
+  "s3-32-29": [
+   "Dizem que vem chuva",
+   "Estão dizendo que vem chuva"
+  ],
+  "s3-32-30": [
+   "Furtaram meu celular",
+   "Furtaram o meu celular",
+   "Furtaram o celular"
+  ],
+  "s3-32-31": [
+   "Telefonaram do banco pra você",
+   "Telefonaram para você do banco",
+   "Telefonaram pra você do banco",
+   "Te telefonaram do banco"
+  ],
+  "s3-32-32": [
+   "No Rio se vive bem",
+   "No Rio vive-se bem",
+   "No Rio a gente vive bem",
+   "As pessoas vivem bem no Rio"
+  ],
+  "t4pt1-13-06": [
+   "Minhas amigas argentinas estão muito cansadas: elas vão dormir no hotel.",
+   "Minhas amigas argentinas estão muito cansadas, elas vão dormir no hotel.",
+   "As minhas amigas argentinas estão muito cansadas: elas vão dormir no hotel."
+  ],
+  "t4pt14-12-02": [
+   "Me dá uma ligada amanhã",
+   "Me telefone amanhã",
+   "Amanhã você me liga"
+  ],
+  "t4pt14-12-03": [
+   "Me dá uma mãozinha?",
+   "Me dá uma ajudinha?",
+   "Dá uma mãozinha pra mim?"
+  ],
+  "t4pt14-14-06": [
+   "A gente bate uma pelada toda quinta",
+   "Batemos uma pelada toda quinta",
+   "A gente bate uma pelada toda quinta-feira",
+   "Toda quinta a gente bate uma pelada"
+  ],
+  "t4pt14-14-07": [
+   "Faço academia três vezes por semana",
+   "Eu faço academia três vezes por semana",
+   "Três vezes por semana eu vou à academia",
+   "Três vezes por semana vou à academia"
+  ],
+  "t4pt14-14-11": [
+   "Meu irmão tem uma namorada carioca",
+   "O meu irmão tem uma namorada carioca"
+  ],
+  "t4pt14-14-13": [
+   "O filme me pareceu excelente",
+   "Achei ótimo o filme",
+   "Achei o filme muito legal"
+  ],
+  "t4pt14-15-08": [
+   "A gente tinha um quintal enorme atrás de casa",
+   "Nós tínhamos um quintal enorme atrás de casa",
+   "Tínhamos um quintal enorme atrás de casa",
+   "A gente tinha um quintal imenso atrás da casa"
+  ],
+  "t4pt14-15-09": [
+   "A garotada brincava na rua",
+   "A meninada brincava na rua",
+   "As crianças estavam brincando na rua"
+  ],
+  "t4pt14-16-05": [
+   "Vi ele ontem lá na Lapa",
+   "Eu vi ele ontem lá na Lapa",
+   "Ontem eu vi ele lá na Lapa"
+  ],
+  "t4pt14-16-08": [
+   "Entreguei o presente pra ela",
+   "Eu entreguei o presente pra ela",
+   "Entreguei o presente a ela",
+   "Entreguei o presente para ela",
+   "Eu entreguei o presente a ela"
+  ],
+  "t4pt14-16-09": [
+   "Embrulha pra presente pra mim?",
+   "Pode embrulhar pra presente pra mim?"
+  ],
+  "t4pt14-17-05": [
+   "Amanhã tenho uma aula às oito",
+   "Amanhã tenho aula às oito horas",
+   "Amanhã eu tenho aula às oito horas"
+  ],
+  "t4pt14-17-06": [
+   "Minha fantasia de Carnaval fica pronta na sexta",
+   "A minha fantasia de Carnaval fica pronta na sexta"
+  ],
+  "t4pt14-18-07": [
+   "A gorjeta já vem inclusa na conta",
+   "A gorjeta já está inclusa na conta",
+   "A gorjeta já tá inclusa na conta"
+  ],
+  "t4pt14-18-08": [
+   "O que vocês têm de sobremesa?",
+   "Quais são as sobremesas?",
+   "Que sobremesas vocês têm?",
+   "Que sobremesa tem?"
+  ],
+  "t4pt14-19-06": [
+   "Chinelos são mais confortáveis do que tênis",
+   "O chinelo é mais confortável do que o tênis",
+   "O chinelo é mais confortável que o tênis",
+   "Os chinelos são mais cômodos do que os tênis",
+   "Os chinelos são mais cômodos que os tênis",
+   "Chinelos são mais confortáveis que tênis"
+  ],
+  "t4pt14-20-05": [
+   "Não estou com problema nenhum",
+   "Não estou com nenhum problema",
+   "Eu não estou com problema nenhum",
+   "Não tô com nenhum problema",
+   "Não tô com problema nenhum"
+  ],
+  "t4pt14-20-07": [
+   "Não veio nem Bia nem Rafa",
+   "Nem Bia nem Rafa veio"
+  ],
+  "t4pt14-20-08": [
+   "Que estranho, ninguém apareceu",
+   "Que esquisito, ninguém apareceu",
+   "Estranho, ninguém veio",
+   "Que esquisito, não apareceu ninguém"
+  ],
+  "t4pt14-22-07": [
+   "Os juros estão inclusos na parcela",
+   "Os juros já estão inclusos na parcela",
+   "Os juros estão inclusos na prestação",
+   "Os juros estão embutidos na parcela"
+  ],
+  "t4pt14-23-07": [
+   "Espero que a comida esteja muito gostosa",
+   "Espero que a comida esteja saborosa",
+   "Espero que a comida esteja ótima"
+  ],
+  "t4pt14-24-05": [
+   "Ainda que chova, a gente vai à praia",
+   "Ainda que chova, a gente vai na praia"
+  ],
+  "t4pt14-24-07": [
+   "Vou comprar a passagem antes que fique mais cara",
+   "Vou comprar a passagem antes que ela suba"
+  ],
+  "t4pt14-24-08": [
+   "Vamos sair cedo, antes de a estrada ficar cheia",
+   "Vamos sair cedo, antes da estrada ficar cheia",
+   "Vamos sair cedo, antes da estrada encher",
+   "Vamos sair cedo, antes de a estrada encher"
+  ],
+  "t4pt14-25-06": [
+   "O estojo que tu me deste é lindo",
+   "É lindo o estojo que você me deu",
+   "O estojo que ganhei de você é lindo"
+  ],
+  "t4pt14-25-09": [
+   "Chegou atrasada, o que é normal",
+   "Chegou com atraso, o que é normal",
+   "Ele chegou com atraso, o que é normal",
+   "Você chegou atrasado, o que é normal"
+  ],
+  "t4pt27-28-08": [
+   "Que azar o meu! Perdi o ônibus",
+   "Perdi o ônibus, que azar!"
+  ],
+  "t4pt27-28-09": [
+   "Por acaso encontrei ele na feira",
+   "Por acaso, eu encontrei ele na feira",
+   "Achei ele por acaso na feira",
+   "Eu achei ele por acaso na feira"
+  ],
+  "t4pt27-28-10": [
+   "Entramos gratuitamente no museu",
+   "Entramos no museu sem pagar"
+  ],
+  "t4pt27-29-07": [
+   "Preparou o bolo com muito capricho",
+   "Ela preparou o bolo com muito capricho",
+   "Ele preparou o bolo com muito capricho"
+  ],
+  "t4pt27-29-08": [
+   "Que má sorte, começou a chover!",
+   "Começou a chover, que azar!"
+  ],
+  "t4pt27-30-06": [
+   "O livro teve sucesso",
+   "O livro teve muito sucesso",
+   "O livro foi um sucesso total",
+   "O livro teve um grande sucesso"
+  ],
+  "t4pt27-30-07": [
+   "O ocorrido ontem saiu em todos os jornais",
+   "O ocorrido de ontem saiu em todos os jornais",
+   "O caso de ontem saiu em todos os jornais",
+   "O acontecimento de ontem foi notícia em todos os jornais"
+  ],
+  "t4pt27-30-08": [
+   "Se não me engano, o museu fecha toda segunda",
+   "Salvo engano, o museu fecha às segundas",
+   "Se não estou errado, o museu fecha às segundas"
+  ],
+  "t4pt27-30-10": [
+   "Ao longo dos anos, o bar virou um ponto de encontro"
+  ],
+  "t4pt27-31-07": [
+   "A peça fez um grande sucesso em São Paulo",
+   "A peça fez grande sucesso em São Paulo",
+   "A peça teve grande sucesso em São Paulo",
+   "A peça de teatro fez muito sucesso em São Paulo"
+  ],
+  "t4pt27-32-06": [
+   "Comprei pão na vendinha da esquina",
+   "Comprei o pão na mercearia da esquina",
+   "Eu comprei pão na vendinha da esquina",
+   "Comprei pão no armazém da esquina",
+   "Eu comprei pão no armazém da esquina"
+  ],
+  "t4pt27-32-07": [
+   "Cole a fotografia no caderno",
+   "Cola a fotografia no caderno"
+  ],
+  "s1-04-34": [
+   "É muito bela",
+   "Ela é muito bela"
+  ],
+  "s1-08-32": [
+   "Vamos comer lá na feira",
+   "A gente vai comer lá na feira"
+  ],
+  "s3-33-32": [
+   "Me dá um minutinho",
+   "Me dê um minutinho",
+   "Me dá só um minuto",
+   "Me dá só um minutinho"
+  ],
+  "pr41-017": [
+   "Se eu soubesse a resposta, lhe diria.",
+   "Se eu soubesse a resposta, eu lhe diria.",
+   "Se eu soubesse a resposta, diria para você."
+  ],
+  "s4-42-27": [
+   "Quando a gente chegou, a festa já tinha terminado",
+   "Quando a gente chegou, a festa já tinha acabado"
+  ],
+  "t4pt40-40-05": [
+   "A autora apresenta uma questão importante sobre o censo."
+  ],
+  "s4-42-29": [
+   "Terminada a reunião, a gente foi para a praia"
+  ],
+  "pr42-009": [
+   "Quando chegou, me ligou.",
+   "Ela me ligou ao chegar."
+  ],
+  "pc1-43-02": [
+   "Agradeceria que o senhor me informasse se ainda há vagas no mestrado",
+   "Eu agradeceria que o senhor me informasse se ainda há vagas no mestrado",
+   "Agradeceria que o senhor me informasse se ainda existem vagas no mestrado"
+  ],
+  "pc1-43-09": [
+   "Prezado senhor, informo que sua matrícula foi aprovada."
+  ],
+  "s4-43-25": [
+   "Estimada Senhora Souza",
+   "Cara Senhora Souza"
+  ],
+  "s4-43-26": [
+   "Fico à espera da sua resposta. Atenciosamente",
+   "Fico aguardando a sua resposta. Atenciosamente"
+  ],
+  "s4-43-28": [
+   "Anexo os documentos solicitados",
+   "Estou anexando os documentos solicitados"
+  ],
+  "s4-43-30": [
+   "Queria solicitar uma prorrogação do prazo",
+   "Eu queria solicitar uma prorrogação do prazo"
+  ],
+  "pr43-018": [
+   "Queria solicitar uma reunião.",
+   "Eu queria solicitar uma reunião."
+  ],
+  "s4-43-31": [
+   "Eu lhe agradeceria se pudesse responder até sexta",
+   "Eu lhe agradeceria se pudesse responder até sexta-feira",
+   "Agradeceria que respondesse até sexta-feira"
+  ],
+  "s4-43-32": [
+   "Estou à disposição para quaisquer esclarecimentos"
+  ],
+  "t4pt40-43-07": [
+   "Solicito que estenda o prazo de entrega até sexta-feira.",
+   "Solicito que estenda o prazo de entrega até a sexta-feira.",
+   "Solicito que estenda o prazo de entrega até sexta.",
+   "Solicito-lhe que estenda o prazo de entrega até sexta-feira.",
+   "Solicito que o senhor estenda o prazo de entrega até sexta-feira.",
+   "Solicito que a senhora estenda o prazo de entrega até sexta-feira."
+  ],
+  "s4-44-30": [
+   "Meu ex-namorado está fazendo uma pós-graduação em Coimbra"
+  ],
+  "s4-44-31": [
+   "Vai devagarinho, que o piso está molhado",
+   "Vá devagarinho, que o piso está molhado",
+   "Anda devagarinho, que o piso está molhado",
+   "Ande devagarinho, que o piso está molhado"
+  ],
+  "t4pt40-44-07": [
+   "Não se preocupe: a gente vai se virar.",
+   "Não se preocupe: vamos nos virar."
+  ],
+  "cx-a-45-01": [
+   "Quando você passar pela oficina, retira o carro",
+   "Quando passar pela oficina, retira o carro",
+   "Quando você passar na oficina, retira o carro",
+   "Quando passar na oficina, retira o carro"
+  ],
+  "pc1-45-01": [
+   "O advogado impugnou a multa, e o juiz acabou lhe dando razão",
+   "O advogado impugnou a multa, e o juiz acabou dando razão a ele",
+   "O advogado impugnou a multa, e o juiz acabou dando-lhe razão"
+  ],
+  "s4-45-28": [
+   "Você pode me dar um copo d'água",
+   "Você pode me dar um copo de água"
+  ],
+  "s4-45-46": [
+   "Embora tenha sido longa, a viagem valeu a pena"
+  ],
+  "t4pt40-45-02": [
+   "Pretendo viajar para o Recife em julho.",
+   "Pretendo viajar ao Recife em julho.",
+   "Pretendo ir ao Recife em julho.",
+   "Estou planejando viajar para Recife em julho."
+  ],
+  "t4pt40-45-08": [
+   "Ele adora exibir seu carro novo.",
+   "Ele adora exibir o seu carro novo.",
+   "Ele adora se exibir com seu carro novo.",
+   "Ele adora se exibir com o seu carro novo.",
+   "Ele adora se gabar do seu carro novo.",
+   "Ele adora se gabar de seu carro novo."
+  ],
+  "t4pt40-45-11": [
+   "Largou o emprego e foi viver na praia.",
+   "Deixou o emprego e foi viver na praia.",
+   "Largou o trabalho e foi viver na praia.",
+   "Deixou o trabalho e foi viver na praia."
+  ],
+  "t4pt40-45-19": [
+   "Fiquei sem graça de pedir dinheiro para ela.",
+   "Fiquei sem graça de pedir dinheiro pra ela.",
+   "Fiquei sem graça de pedir dinheiro a ela.",
+   "Fiquei com vergonha de pedir dinheiro para ela.",
+   "Fiquei com vergonha de pedir dinheiro pra ela.",
+   "Fiquei com vergonha de pedir dinheiro a ela.",
+   "Tive vergonha de pedir dinheiro para ele.",
+   "Tive vergonha de pedir dinheiro a ele.",
+   "Tive vergonha de lhe pedir dinheiro."
+  ],
+  "pr45-006": [
+   "Qual o seu sobrenome?"
+  ],
+  "pc1-46-04": [
+   "Angola e Moçambique seguem a norma de Portugal, ainda que tenham assinado o Acordo de 1990"
+  ],
+  "mz-46-23": [
+   "Desliga o fogo, senão o arroz vai queimar.",
+   "Apaga o fogo, senão queima o arroz."
+  ],
+  "mz-46-25": [
+   "Se não chover, a gente vai para a praia.",
+   "Se não chover, a gente vai pra praia.",
+   "Se não chover, vamos pra praia.",
+   "Se não chover, nós vamos para a praia."
+  ],
+  "s4-46-28": [
+   "Meu celular ficou sem bateria",
+   "O meu celular ficou sem bateria",
+   "A bateria do meu celular acabou"
+  ],
+  "t4pt40-46-09": [
+   "Tô com saudade do sotaque de Lisboa.",
+   "Tô com saudades do sotaque de Lisboa."
+  ],
+  "pr46-044": [
+   "Corra, senão a gente vai perder o trem."
+  ],
+  "cx-a-47-01": [
+   "Enquanto não se demonstrar o contrário, a hipótese continua de pé",
+   "Enquanto não se demonstrar o contrário, a hipótese segue de pé",
+   "Enquanto não for demonstrado o contrário, a hipótese continua de pé"
+  ],
+  "cx-b-47-02": [
+   "Se cometermos o mesmo erro de novo, vamos perder a confiança do público"
+  ],
+  "cx-b-47-04": [
+   "Embora não estejamos de acordo, é preciso ouvi-los",
+   "Embora não estejamos de acordo, temos que ouvi-los",
+   "Embora não estejamos de acordo, é preciso escutá-los",
+   "Embora não estejamos de acordo, temos que escutá-los",
+   "Ainda que não estejamos de acordo, é preciso ouvi-los",
+   "Mesmo que não estejamos de acordo, é preciso ouvi-los",
+   "Apesar de não estarmos de acordo, é preciso ouvi-los",
+   "Mesmo que não concordemos, é preciso ouvi-los",
+   "Mesmo que não concordemos, temos que ouvi-los",
+   "Embora não concordemos, temos que escutá-los"
+  ],
+  "pc1-47-07": [
+   "o comércio local, entretanto,",
+   "o comércio local, todavia,"
+  ],
+  "lx-47-06": [
+   "Não tem por que se preocupar"
+  ],
+  "s4-47-27": [
+   "Pelo visto, o museu vai reabrir"
+  ],
+  "s4-47-28": [
+   "Apesar de estar suja, a praia está cheia"
+  ],
+  "s4-47-29": [
+   "Por mais que estude, sempre me engano com a crase",
+   "Por mais que eu estude, sempre me confundo com a crase"
+  ],
+  "s4-47-30": [
+   "Ainda que chova, a gente vai a Petrópolis",
+   "Mesmo chovendo, vamos a Petrópolis"
+  ],
+  "s4-47-46": [
+   "O metrô é não só caro como também lento"
+  ],
+  "t4pt40-47-18": [
+   "A autora salienta a desigualdade."
+  ],
+  "cx-c-49-01": [
+   "Nós nos reunimos na segunda para revisar o relatório",
+   "Reunimo-nos na segunda para revisar o relatório"
+  ],
+  "pc1-49-03": [
+   "Agradeço-lhe a sua resposta e lhe enviarei os documentos na segunda-feira",
+   "Agradeço-lhe sua resposta e lhe enviarei os documentos na segunda-feira",
+   "Agradeço-lhe pela sua resposta e lhe enviarei os documentos na segunda-feira"
+  ],
+  "pc1-49-10": [
+   "Senhor diretor, informo que a reunião foi adiada para sexta-feira."
+  ],
+  "t4pt40-49-12": [
+   "Finalmente conseguimos pagar a dívida com o banco.",
+   "Finalmente a gente conseguiu pagar a dívida com o banco."
+  ],
+  "pr49-019": [
+   "Amanhã vai ter festa.",
+   "Tem festa amanhã.",
+   "Amanhã tem festa."
+  ],
+  "pc1-50-04": [
+   "É hora de pôr em prática o que se aprendeu e de aproveitar a experiência.",
+   "É hora de colocar em prática o que se aprendeu e de aproveitar a experiência."
+  ],
+  "s4-50-25": [
+   "Insisto em pagar o jantar"
+  ],
+  "gr1-51-02": [
+   "Quando vocês tiverem lido o relatório, nós o discutimos.",
+   "Quando tiverem lido o relatório, nós o discutimos."
+  ],
+  "s4-51-29": [
+   "Vamos para a praia às três",
+   "A gente vai para a praia às três"
+  ],
+  "t4pt14-16-06": [
+   "Eu comprei"
+  ],
+  "pr17-049": [
+   "Será que horas são?"
+  ],
+  "pr18-021": [
+   "Eu gostaria de uma cerveja, por favor."
+  ],
+  "pr18-041": [
+   "Você podia repetir, por favor?"
+  ],
+  "pr01-011": [
+   "Tchau, até mais!"
+  ],
+  "s1-01-19": [
+   "certo"
+  ],
+  "pr03-059": [
+   "O hotel fica na frente da praia."
+  ],
+  "pr04-030": [
+   "Há muitas praias bonitas."
+  ],
+  "cx-c-5-02": [
+   "Sim, trabalhamos."
+  ],
+  "cx-c-5-03": [
+   "Não, não falo."
+  ],
+  "cx-c-6-01": [
+   "Sim, posso."
+  ],
+  "cx-c-8-04": [
+   "Não, não estou."
+  ],
+  "cx-c-11-02": [
+   "Sim, gostamos."
+  ],
+  "cx-c-14-03": [
+   "Não, não preciso."
+  ],
+  "pr05-046": [
+   "Eu tomo o café da manhã às sete."
+  ],
+  "pr06-011": [
+   "O que você faz hoje de noite?"
+  ],
+  "cx-c-8-01": [
+   "Onde é que mora a Bia?"
+  ],
+  "pr08-006": [
+   "Onde é que ela mora?"
+  ],
+  "pr08-014": [
+   "Por que você não vai sair hoje?"
+  ],
+  "pr08-041": [
+   "O que é que você quer?"
+  ],
+  "pr09-036": [
+   "Onde é que fica a rodoviária?"
+  ],
+  "pr09-041": [
+   "Muito obrigado pelo café."
+  ],
+  "pr09-047": [
+   "Você segue reto e vira à esquerda.",
+   "Siga em frente e dobre à esquerda.",
+   "Você segue em frente e dobra à esquerda."
+  ],
+  "pr09-050": [
+   "Vou de ônibus para casa."
+  ],
+  "pr10-032": [
+   "Que é isto?"
+  ],
+  "pr11-030": [
+   "Ela me falou a verdade."
+  ],
+  "pr12-018": [
+   "A garganta está doendo."
+  ],
+  "gr4-13-01": [
+   "há | dentro de",
+   "faz | dentro de"
+  ],
+  "pr14-005": [
+   "Eu gosto de cachorro.",
+   "Gosto de cachorro."
+  ],
+  "pr15-019": [
+   "Estava fazendo muito calor."
+  ],
+  "lg-16-03": [
+   "Ficou genial!",
+   "Ficou muito bom!",
+   "Ficou incrível!"
+  ],
+  "pr18-006": [
+   "Eu queria morar no Rio.",
+   "Eu gostaria de viver no Rio."
+  ],
+  "pr18-013": [
+   "Eu não falaria isso."
+  ],
+  "pr18-026": [
+   "Eu, no seu lugar, esperaria.",
+   "No teu lugar, eu esperaria."
+  ],
+  "pr18-027": [
+   "Ela disse que iria chegar tarde."
+  ],
+  "pr18-028": [
+   "Eles disseram que iriam ajudar."
+  ],
+  "pr18-046": [
+   "Ele disse que iria viajar no dia seguinte."
+  ],
+  "pr18-044": [
+   "Que tal a gente jantar fora?"
+  ],
+  "pr19-029": [
+   "O filme é excelente."
+  ],
+  "pr21-031": [
+   "Almocei agora."
+  ],
+  "pr21-037": [
+   "Passo para buscá-la às sete.",
+   "Vou pegar ela às sete."
+  ],
+  "pr22-024": [
+   "A gente se mudou de casa em maio."
+  ],
+  "t4pt14-23-06": [
+   "Me senti tonto no elevador",
+   "Fiquei enjoado no elevador"
+  ],
+  "pr23-021": [
+   "Espero que goste do Brasil."
+  ],
+  "pr23-023": [
+   "Quero que venha comigo."
+  ],
+  "pr23-038": [
+   "Não creio que ele venha."
+  ],
+  "pr25-003": [
+   "O filme que vi ontem era muito bom.",
+   "O filme que eu vi ontem era muito bom."
+  ],
+  "pr25-031": [
+   "Busco um hotel que esteja perto da praia."
+  ],
+  "pr27-021": [
+   "Quando for grande, vai entender."
+  ],
+  "pr36-034": [
+   "À noite, às vezes saio.",
+   "À noite, às vezes eu saio.",
+   "Às vezes saio de noite.",
+   "Às vezes eu saio de noite."
+  ],
+  "s3-28-44": [
+   "Eu viajaria para Fernando de Noronha se eu tivesse dinheiro.",
+   "Viajaria para Fernando de Noronha se tivesse dinheiro.",
+   "Eu viajaria para Fernando de Noronha se tivesse dinheiro."
+  ],
+  "s3-30-24": [
+   "buscava"
+  ],
+  "s3-30-44": [
+   "Nós teríamos ficado em casa se tivesse chovido.",
+   "A gente teria ficado em casa se tivesse chovido."
+  ],
+  "s3-30-45": [
+   "Se eu tivesse estudado, eu teria passado no vestibular.",
+   "Eu teria passado no vestibular se eu tivesse estudado.",
+   "Teria passado no vestibular se eu tivesse estudado."
+  ],
+  "s3-30-46": [
+   "Quando eu tiver terminado o relatório, eu te aviso.",
+   "Quando eu terminar o relatório, eu te aviso.",
+   "Te aviso quando eu tiver terminado o relatório.",
+   "Te aviso quando eu terminar o relatório."
+  ],
+  "pr30-023": [
+   "Até dezembro já terei terminado.",
+   "Até dezembro vou ter terminado."
+  ],
+  "pr30-038": [
+   "havia esquecido"
+  ],
+  "s3-31-28": [
+   "Ela me pediu para ir com ela",
+   "Ela me pediu pra ir com ela",
+   "Me pediu para ir com ela",
+   "Me pediu pra ir com ela"
+  ],
+  "s3-31-45": [
+   "O guia pediu que não tocassem nas obras."
+  ],
+  "lx-31-06": [
+   "Marcamos às oito",
+   "A gente marcou às oito",
+   "Combinamos para as oito",
+   "Marcamos para as oito"
+  ],
+  "pr31-006": [
+   "Ela disse que havia visto o jogo."
+  ],
+  "pr31-008": [
+   "Ela disse que havia comprado um carro."
+  ],
+  "pr31-010": [
+   "Ela disse que havia trabalhado muito."
+  ],
+  "pr31-017": [
+   "Ela me pediu pra ajudar.",
+   "Ela me pediu pra ajudar ela.",
+   "Ela pediu pra eu ajudar ela."
+  ],
+  "pr31-036": [
+   "A gente combinou jantar na terça."
+  ],
+  "pr32-025": [
+   "Você come bem neste bar."
+  ],
+  "cx-b-33-02": [
+   "A gente marcou de se ver na sexta",
+   "Marcamos de nos ver na sexta"
+  ],
+  "cx-b-33-03": [
+   "Ele passa a vida reclamando",
+   "Ela passa a vida reclamando"
+  ],
+  "s3-33-29": [
+   "Direi a verdade a ele",
+   "Direi a verdade a ela"
+  ],
+  "s3-33-30": [
+   "Ligo pra você amanhã",
+   "Amanhã eu ligo pra você"
+  ],
+  "s3-33-43": [
+   "Vou te falar"
+  ],
+  "t4pt27-33-01": [
+   "Disseram-me | Eu o vi | me cumprimentou | me pediu | Vou mandar-lhe",
+   "Disseram-me | Eu o vi | me cumprimentou | me pediu | Vou lhe mandar"
+  ],
+  "pr33-007": [
+   "Eu me chamo Pedro."
+  ],
+  "pr33-031": [
+   "Me dê um café, por favor."
+  ],
+  "cx-a-34-01": [
+   "Enquanto não houver um acordo, o projeto fica parado"
+  ],
+  "s3-34-30": [
+   "Todos vieram, inclusive o administrador",
+   "Veio todo mundo, até o síndico",
+   "Veio todo mundo, inclusive o síndico"
+  ],
+  "t4pt27-34-04": [
+   "Um cano se rompeu e a cozinha alagou",
+   "Um cano se rompeu e a cozinha inundou",
+   "Um cano se rompeu e a cozinha ficou inundada"
+  ],
+  "pr34-005": [
+   "Choveu muito; todavia, o jogo não foi cancelado."
+  ],
+  "cx-b-35-01": [
+   "É melhor que falemos pessoalmente",
+   "É melhor que falemos sobre isso pessoalmente"
+  ],
+  "cx-b-35-02": [
+   "Antes que vocês saiam, assinem aqui",
+   "Assinem aqui antes de irem embora",
+   "Assinem aqui antes de vocês irem embora"
+  ],
+  "lx-35-e6": [
+   "Na realidade não tenho fome",
+   "Na verdade estou sem fome"
+  ],
+  "lx-35-e7": [
+   "Planejo viajar em julho"
+  ],
+  "s3-35-32": [
+   "A pessoa de quem eu falei é carioca",
+   "A pessoa de quem eu falei para você é carioca"
+  ],
+  "pr35-006": [
+   "Prefiro o café ao chá."
+  ],
+  "pr35-016": [
+   "Sonhei com a minha vó.",
+   "Sonhei com minha vó."
+  ],
+  "pr35-020": [
+   "Espero pela Ana na estação."
+  ],
+  "pr35-031": [
+   "Esqueci da senha.",
+   "Eu me esqueci da senha."
+  ],
+  "s3-36-27": [
+   "Dei o livro pra ela"
+  ],
+  "t4pt27-36-06": [
+   "Moro no Rio faz dois anos",
+   "Vivo no Rio faz dois anos"
+  ],
+  "t4pt27-36-11": [
+   "Este artista não necessita de apresentação"
+  ],
+  "cx-b-37-02": [
+   "Pedi a eles para proporem outra data"
+  ],
+  "cx-a-38-01": [
+   "Se você quiser, passo para te pegar amanhã",
+   "Se você quiser, passo para te buscar amanhã",
+   "Se você quiser, vou te buscar amanhã"
+  ],
+  "cx-b-38-02": [
+   "Vi o Rafa agora mesmo no bar",
+   "Acabei de encontrar o Rafa no bar"
+  ],
+  "gr0-38-01": [
+   "Me passa"
+  ],
+  "lx-38-06": [
+   "Dá para ir caminhando?",
+   "Dá pra ir caminhando?"
+  ],
+  "s3-38-25": [
+   "Tô cansada, sabe",
+   "Tô cansada, viu"
+  ],
+  "s3-38-26": [
+   "Vou na praia, cê vem",
+   "Vou na praia, você vem"
+  ],
+  "t4pt27-38-10": [
+   "Me pareceu estranho que ele não ligasse",
+   "Me pareceu estranho ele não ter ligado",
+   "Achei estranho que ele não tivesse ligado",
+   "Estranhei que ele não tivesse ligado"
+  ],
+  "pr38-010": [
+   "Esse filme, já vi."
+  ],
+  "pr38-011": [
+   "Essa música, já ouvi.",
+   "Essa música, já escutei."
+  ],
+  "pr38-015": [
+   "Quem ligou fui eu."
+  ],
+  "gr3-39-01": [
+   "Estava tanto calor que fomos à praia",
+   "Estava tão quente que fomos à praia"
+  ],
+  "s3-39-07": [
+   "Se eu tivesse estudado, teria sido aprovado",
+   "Se eu tivesse estudado, teria sido aprovada"
+  ],
+  "t4pt27-39-10": [
+   "Que má sorte! Esqueci a pasta"
+  ],
+  "gr1-41-03": [
+   "Oxalá você estivesse aqui!"
+  ],
+  "pr12-012": [
+   "Eu me esqueci da chave."
+  ],
+  "pr14-025": [
+   "Eu necessito trabalhar."
+  ],
+  "pr15-007": [
+   "Eu jogava na rua."
+  ],
+  "pr10-008": [
+   "Os meus pais vivem em Córdoba."
+  ],
+  "pr10-038": [
+   "Vivo nesta rua."
+  ],
+  "pr15-009": [
+   "Os meus avós viviam em Córdoba."
+  ],
+  "pr18-007": [
+   "Você viveria no Brasil?"
+  ],
+  "pr11-012": [
+   "Dormiste bem?"
+  ],
+  "pr15-005": [
+   "Antes trabalhava num banco."
+  ],
+  "pr15-006": [
+   "Antes comíamos na casa da avó."
+  ],
+  "pr15-008": [
+   "Antes fumava."
+  ],
+  "gr2-20-12": [
+   "Todo o mundo veio",
+   "Veio todo o mundo"
+  ],
+  "s2-20-13": [
+   "demasiado"
+  ],
+  "s2-20-41": [
+   "Eu tampouco vou."
+  ],
+  "pr20-015": [
+   "— Não vou. — Eu tampouco."
+  ],
+  "cx-b-22-02": [
+   "Meu irmão se fez médico",
+   "Meu irmão fez-se médico",
+   "O meu irmão se fez médico"
+  ],
+  "pr22-021": [
+   "Ele ficou corado.",
+   "Ficou corado."
+  ],
+  "s2-25-14": [
+   "o filme do qual falei"
+  ],
+  "s2-25-31": [
+   "o filme do qual gosto"
+  ],
+  "cx-c-27-01": [
+   "Vou",
+   "Vou, sim.",
+   "Vou sim"
+  ],
+  "pr03-045": [
+   "É minha casa."
+  ],
+  "gr2-6-01": [
+   "menor"
+  ],
+  "pr09-017": [
+   "Vou a casa."
+  ],
+  "s3-34-32": [
+   "Mesmo que chova muito, falta água",
+   "Mesmo chovendo muito, falta água"
+  ],
+  "pr34-027": [
+   "estivesse"
+  ],
+  "pr29-031": [
+   "Deixa-me pagar."
+  ],
+  "s4-46-30": [
+   "O chiado carioca se parece ao de Lisboa.",
+   "O chiado carioca parece-se ao de Lisboa"
+  ],
+  "s4-47-31": [
+   "Além disso, o orçamento se duplicou."
+  ],
+  "cx-a-48-02": [
+   "Sempre que seja possível, citem a fonte original"
+  ],
+  "mz-46-20": [
+   "No começo",
+   "No início",
+   "No princípio",
+   "De início"
+  ],
+  "mz-46-21": [
+   "Assim que",
+   "Logo que"
+  ],
+  "pr45-011": [
+   "A rua é longa e larga.",
+   "A rua é larga e comprida.",
+   "A rua é larga e longa."
+  ],
+  "pr44-032": [
+   "Vivo pertinho da praia.",
+   "Eu vivo pertinho da praia."
+  ],
+  "gr3-47-03": [
+   "Os dados foram divulgados ontem. Esses dados mostram queda do desemprego."
+  ],
+  "pc1-47-08": [
+   "No meu ponto de vista, o projeto ignora os moradores da Maré."
+  ],
+  "pr49-020": [
+   "Ontem encontrei ele."
+  ],
+  "cx-a-50-02": [
+   "Aconteça o que acontecer, não desiste"
+  ],
+  "gr1-51-03": [
+   "Terminado",
+   "Depois de terminar"
+  ],
+  "ex-cl-12": [
+   "sobre"
+  ],
+  "ex-tr-09": [
+   "nós lermos",
+   "a gente ler"
+  ],
+  "pr04-017": [
+   "cinzento"
+  ],
+  "pr38-007": [
+   "Onde está todo mundo?",
+   "Onde tá todo mundo?"
+  ],
+  "s4-51-26": [
+   "Se você puder, vem no ensaio da Mangueira",
+   "Se puder, vem no ensaio da Mangueira"
+  ],
+  "s2-14-17": [
+   "Gosto muito do Rio de Janeiro."
+  ]
+ },
+ "quitar": {
+  "s3-31-30": [
+   "ia ir "
+  ],
+  "t4pt14-25-06": [
+   "presenteou"
+  ],
+  "s3-28-28": [
+   "tu farias",
+   "tu faria"
+  ],
+  "cx-a-28-01": [
+   "vou me comprar"
+  ],
+  "s1-12-36": [
+   "Dói a cabeça"
+  ],
+  "t4pt14-24-05": [
+   "Embora"
+  ],
+  "s3-31-32": [
+   "síndico foi embora"
+  ],
+  "cx-a-31-01": [
+   "Quando o ministro"
+  ],
+  "gr3-8-09": [
+   "ê vai "
+  ]
+ },
+ "cambiar": {
+  "pr45-015": {
+   "answer": "atendeu"
+  },
+  "ex-cl-13": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-18": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-22": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses.",
+   "note": "Después de *embora, ainda que, mesmo que* o *se bem que* va el subjuntivo: *haja*. En castellano se puede decir «aunque hay», pero en portugués *embora* lo exige."
+  },
+  "ex-cl-27": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses.",
+   "note": "Para un lugar va *onde*, *em que* o *na qual*. *Havia anos* es «hacía años»: *haver* acá no cambia a plural."
+  },
+  "ex-cl-29": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-42": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-46": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-55": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-59": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses.",
+   "note": "Después de *embora, ainda que* o *mesmo que* va el subjuntivo: *esteja*. En castellano se puede decir «aunque está», pero en portugués *embora* lo exige."
+  },
+  "ex-cl-62": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "ex-cl-68": {
+   "prompt": "Complete com uma palavra ou uma expressão curta, ou com a forma pedida do verbo entre parênteses."
+  },
+  "s3-32-18": {
+   "prompt": "Complete com o verbo entre parênteses e «se»."
+  },
+  "s3-32-19": {
+   "prompt": "Complete com o verbo entre parênteses e «se»."
+  },
+  "lx-38-06": {
+   "stem": "¿Se puede ir caminando? (con «dar»)"
+  },
+  "s1-10-30": {
+   "note": "«De él» es *dele*, detrás del sustantivo: *o carro dele*. Y el color «negro» de las cosas se dice sobre todo *preto*: *o carro preto*. *Negro* se usa para las personas y en algunas expresiones, como *buraco negro*."
+  },
+  "gr0-12-04": {
+   "note": "En el habla, la orden negativa también va con la forma de *ele*: *não faz isso!* *Não faça* es lo escrito. «Não faças», con -s, casi no se oye en Brasil."
+  },
+  "s1-12-12": {
+   "options": [
+    "lembra",
+    "acorda",
+    "lembro"
+   ]
+  },
+  "gr2-12-02": {
+   "note": "*minuto* termina en *-o* sin la fuerza: se cambia por *-inho*, *minutinho*. En Brasil el diminutivo de todos los días es *-inho*, no *-ito*."
+  },
+  "gr2-12-03": {
+   "note": "El diminutivo de todos los días en portugués es *-inho*: *rapidinho* (enseguida). «Rapidito» es castellano."
+  },
+  "s1-13-02": {
+   "note": "Casi todas las palabras en -agem son femeninas: a viagem, a passagem, a mensagem. (*Personagem* vale de las dos formas: o personagem y a personagem.)"
+  },
+  "gr4-13-07": {
+   "note": "*alergia* se escribe sin tilde: la fuerza cae en la anteúltima sílaba (a-ler-GI-a) y la palabra termina en *-a*. Esas no la llevan, como *academia* o *anemia*."
+  },
+  "t4pt1-13-02": {
+   "note": "fui (yo fui) termina en «úi»; foi (él, ella o usted fue), en «ôi», con la o cerrada. Sin sujeto, el verbo es la única pista."
+  },
+  "pr14-030": {
+   "note": "*Acordar* es sobre todo despertarse. *Acordar-se* por «acordarse» figura en el diccionario, pero casi no se usa: lo normal es *lembrar*, *não me lembro*."
+  },
+  "s2-15-20": {
+   "note": "En *nós* la fuerza cae en la tercera sílaba contando desde el final, y eso siempre lleva tilde: *falávamos*, *comíamos*. En las otras cae en la anteúltima y no la lleva: *falava*, *comia*. Los verbos en *-air* tienen otra tilde, la que separa la *i*: *saía*, *caía*."
+  },
+  "s2-15-21": {
+   "note": "*ser*: era, era, éramos, eram. En *nós* la fuerza cae en la tercera sílaba contando desde el final (É-ra-mos): lleva tilde."
+  },
+  "s2-16-36": {
+   "note": "*Com* + *nós* se fusiona en *conosco* (en Brasil, con una sola *n* antes de la *o*), como *comigo* y *contigo*; en español «con nosotros» no se fusiona. ✗*com nós* solo se usa con un refuerzo: *com nós dois*. *Consigo* es «consigo mismo»."
+  },
+  "s2-16-37": {
+   "note": "Con *eu*, *tu* y *nós* la palabra se funde con *com*: *comigo*, *contigo*, *conosco*. Con él no: *com ele*."
+  },
+  "s2-16-45": {
+   "note": "*Com* se fusiona con algunos pronombres: *comigo*, *contigo*, *conosco*. Con él y con *você* va separado: *com ele*, *com você*."
+  },
+  "gr2-17-01": {
+   "note": "Con *vou* + infinitivo, en Brasil el pronombre va entre los dos: *vou te mandar*. «Te vou mandar» suena raro en Brasil. *Vou mandar-te* es de Portugal."
+  },
+  "pr12-015": {
+   "options": [
+    "tomo",
+    "faço",
+    "toma"
+   ]
+  },
+  "pr18-047": {
+   "options": [
+    "ia",
+    "vou",
+    "foi"
+   ]
+  },
+  "prag-12-4": {
+   "stem": "En el subte, le pisaste el pie a alguien: ___"
+  },
+  "t4pt14-16-01": {
+   "answer": "Yo lo vi a él en el subte.",
+   "options": [
+    "Yo lo vi a él en el subte.",
+    "Él me vio a mí en el subte."
+   ]
+  },
+  "t4pt14-16-02": {
+   "answer": "Él me vio a mí en el subte.",
+   "options": [
+    "Él me vio a mí en el subte.",
+    "Yo lo vi a él en el subte."
+   ]
+  },
+  "gr2-20-12": {
+   "note": "En Brasil se dice mucho *todo mundo* (también *todo o mundo*), y el verbo va en singular porque se habla de *mundo*. Con *todos*, el verbo va en plural."
+  },
+  "s2-20-05": {
+   "note": "*Ideia* es femenino: *nenhuma ideia*. *Alguma* delante no sirve para decir «ninguna»."
+  },
+  "pr20-004": {
+   "note": "«Todos los días» es *todo dia*. *Tudo* no va con palabras como *dia*."
+  },
+  "gr2-20-09": {
+   "note": "Delante de una palabra que nombra cosas o personas va *todo / toda / todos / todas*, y cambia con ella: *todos os meus amigos*. *Tudo* no se usa así."
+  },
+  "s2-20-23": {
+   "answer": "tudo es «todo» en general, sin nombrar nada; todo, toda, todos van con algo o alguien ya nombrado.",
+   "options": [
+    "tudo es «todo» en general, sin nombrar nada; todo, toda, todos van con algo o alguien ya nombrado.",
+    "tudo es para cosas (comi tudo); todo, toda y todos, solo para personas.",
+    "tudo es plural y todo es singular."
+   ],
+   "note": "*Tudo* es «todo» en general y no cambia. *Todo / toda / todos / todas* van con la palabra que nombra (*todo dia*), o la dan por sabida (*todos vieram*)."
+  },
+  "pr20-021": {
+   "note": "*Outro* suele ir sin *um*: *outro café*. También se dice *mais um café*."
+  },
+  "s2-20-41": {
+   "note": "*Tampoco* es castellano. En el habla de Brasil se dice *eu também não vou*. *Eu tampouco vou* también existe."
+  },
+  "cx-b-21-01": {
+   "note": "Igual que en castellano: *faz / há* + tiempo + *que* + presente, porque seguís viviendo ahí. No hace falta el tiempo compuesto: *moro no Rio há três anos*. «Vivir» en un lugar es *morar*."
+  },
+  "s2-21-34": {
+   "note": "*Hoje* + un hecho: *acordei*. *Tenho acordado* sería una costumbre de estos días."
+  },
+  "s2-21-02": {
+   "note": "*Fazer* → *feito*, que es irregular. Este tiempo se arma con *ter* + *feito*, no con *fazendo*."
+  },
+  "s2-21-36": {
+   "stem": "¿Cómo se dice «he comido» cuando es algo que pasó una vez (hoy he comido)?",
+   "note": "Para algo que pasó una vez, *comi* es «comí» y «he comido». *Tenho comido* es otra cosa: vengo comiendo."
+  },
+  "t4pt14-21-02": {
+   "note": "*Tinha estudado* (TCHI-nha): «había estudiado». *Tem estudado* sería «viene estudiando»."
+  },
+  "t4pt14-21-04": {
+   "note": "*Sogra* tiene la *o* abierta (ó). *Sogro* y el plural *sogros* la tienen cerrada (ô)."
+  },
+  "lx-21-07": {
+   "prompt": "Tocá la palabra que en el habla de Brasil se cambia por otra, y corregila.",
+   "note": "Para algo perdido, en Brasil lo normal es *procurar*. *Buscar* suele ser ir a traer algo."
+  },
+  "pr21-030": {
+   "stem": "A gente acabou ___ chegar. (recién llegamos)"
+  },
+  "cx-b-22-01": {
+   "note": "«Ponerse» nervioso, rojo o triste es, en general, *ficar*: *fiquei nervoso*. *Pôr-se nervoso* existe, pero suena a libro o a Portugal."
+  },
+  "cx-b-22-05": {
+   "prompt": "Tocá la palabra que en el habla de Brasil se cambia por otra, y corregila.",
+   "note": "En Brasil, «se puso triste» se dice *ficou triste*. *Pôs-se triste* existe, pero suena a libro."
+  },
+  "cx-b-22-02": {
+   "note": "«Hacerse» + una profesión es *virar* en la charla, o *tornar-se*: *virou médico*. «Se recibió de médico» sería *se formou em Medicina*."
+  },
+  "gr0-22-01": {
+   "options": [
+    "ficou",
+    "pôs",
+    "fez"
+   ],
+   "note": "«Hacerse famoso» es, en general, *ficar famoso*: *ficou famosa*. En la charla también se oye *virou famosa*."
+  },
+  "gr0-26-04": {
+   "prompt": "Tocá la palabra que en el habla de Brasil se cambia por otra, y corregila.",
+   "note": "En Brasil, «se puso colorado» se dice *ficou vermelho*. *Pôs-se vermelho* existe, pero suena a libro."
+  },
+  "gr3-22-01": {
+   "note": "Acá *meia* es «media hora»: va en femenino por *hora*, aunque no se diga. Por eso *meio-dia e meia* y *meia-noite e meia*."
+  },
+  "lg-22-04": {
+   "note": "*-eza*, como en castellano. Ojo: *beleza* va con una sola *l* (en castellano, «belleza»)."
+  },
+  "s2-22-23": {
+   "stem": "Hay verbos con dos participios (pagado / pago, entregado / entregue). Según la regla, ¿cuál va con cada auxiliar?"
+  },
+  "pr22-004": {
+   "note": "«La torta» es acá *o bolo*, que es masculino. «Por mi» es *pela minha*."
+  },
+  "pr22-008": {
+   "stem": "O correio tinha ___ a carta. (la forma larga)"
+  },
+  "pr22-010": {
+   "stem": "Eu já tinha ___ o convite. (la forma larga)"
+  },
+  "col-25-1": {
+   "options": [
+    "leva",
+    "traz",
+    "pega"
+   ]
+  },
+  "col-25-2": {
+   "options": [
+    "levam",
+    "trazem",
+    "pegam"
+   ]
+  },
+  "gr4-24-03": {
+   "note": "Lo más usado en Brasil es *levar a sério*, con *a* y sin artículo. *Tomar a sério* también existe."
+  },
+  "col-27-2": {
+   "options": [
+    "der",
+    "puser",
+    "fizer"
+   ]
+  },
+  "col-28-1": {
+   "options": [
+    "na",
+    "da",
+    "em"
+   ],
+   "note": "«Ganar la lotería» se dice mucho *ganhar na loteria* (*em + a*)."
+  },
+  "s2-24-14": {
+   "note": "Como en castellano: *vim para ver* / *vim para que você veja*. En portugués, además, al hablar se oye *para você ver*."
+  },
+  "s2-25-22": {
+   "note": "Para destacar algo, «lo que» se dice *o que*. En el habla se oye *o que eu mais gosto*. Por escrito es *do que eu mais gosto*, porque se dice *gostar de*. El portugués no tiene el *lo* de «lo que»."
+  },
+  "s2-25-29": {
+   "note": "El «lo» de «lo que» o «lo bueno» es *o* en portugués: *o que*, *o bom*."
+  },
+  "pr25-012": {
+   "note": "El «lo» de «lo que» es *o* en portugués: *o que*."
+  },
+  "lx-25-05": {
+   "note": "*Tentar* va sin *de* delante del otro verbo: *tentei dormir*."
+  },
+  "pr25-036": {
+   "note": "*Tentar* va sin *de*: *tentei ligar*, *tentei te ligar*."
+  },
+  "t4pt14-25-05": {
+   "note": "Una casa de dos plantas es *sobrado*. *Em* + *um* = *num*."
+  },
+  "s2-26-02": {
+   "note": "Para que se entienda «de él» se dice *dele*, que es *de* y *ele* juntos. En el habla de Brasil, *seu* se entiende casi siempre como «tuyo»."
+  },
+  "cx-a-27-03": {
+   "note": "«Adonde vayas» es *aonde você for*: *ir* en futuro do subjuntivo (*foram → for*). En el habla también se oye *onde você for*."
+  },
+  "s3-27-41": {
+   "stem": "Después de se y quando, ¿cuándo va futuro do subjuntivo y cuándo indicativo?"
+  },
+  "pr27-023": {
+   "options": [
+    "quiser",
+    "queria",
+    "quisesse"
+   ]
+  },
+  "pr27-024": {
+   "options": [
+    "quiser",
+    "querer",
+    "quisesse"
+   ]
+  },
+  "s3-28-20": {
+   "note": "Hipótesis irreal: *se* + imperfeito do subjuntivo. Machado también escribió crónicas sobre el Río del siglo XIX."
+  },
+  "s3-28-36": {
+   "note": "En la forma de *nós*, la fuerza cae en la tercera sílaba contando desde el final, y esas palabras siempre llevan tilde: *fôssemos, tivéssemos, falássemos*."
+  },
+  "s1-01-02": {
+   "note": "A *tudo bem?* se contesta con *tudo bem* (o *tudo ótimo*). *Todo* es otra palabra: va delante de otra, como en *todo dia* («todos los días»). Cuando «todo» va solo, es *tudo*."
+  },
+  "s1-01-06": {
+   "options": [
+    "jota",
+    "gê",
+    "agá"
+   ]
+  },
+  "s1-01-07": {
+   "options": [
+    "é",
+    "i",
+    "agá"
+   ]
+  },
+  "s1-01-36": {
+   "note": "Lo más común es *estar com*: *estou com sede* («tengo sed»), *estou com fome* («tengo hambre»). *Ter sede* y *ter fome* también se oyen. Ojo: *a sede* es además «la sede»."
+  },
+  "s1-02-14": {
+   "options": [
+    "Há",
+    "Hão",
+    "Têm"
+   ]
+  },
+  "s1-02-35": {
+   "note": "«Hay» se dice *tem* al hablar y *há* al escribir formal, y los dos van en singular. *Farmácia* lleva tilde en la primera *a*. En castellano «farmacia» se escribe sin tilde."
+  },
+  "gr4-2-03": {
+   "options": [
+    "polícia",
+    "polícias",
+    "policiais"
+   ]
+  },
+  "pr01-019": {
+   "prompt": "Te deletrean «jota, o, a com til, o». ¿Qué nombre es?"
+  },
+  "pr01-021": {
+   "options": [
+    "avó",
+    "avô",
+    "avós"
+   ]
+  },
+  "pr02-012": {
+   "options": [
+    "canções",
+    "canhões",
+    "cações"
+   ]
+  },
+  "pr02-042": {
+   "note": "Casi todas las palabras en *-agem* son femeninas: *a viagem*, el viaje."
+  },
+  "pr02-048": {
+   "note": "*Tem* con el sentido de «hay» no lleva sombrerito, aunque sean muchas. *Têm* quiere decir «tienen»."
+  },
+  "s1-03-08": {
+   "options": [
+    "à",
+    "a",
+    "ao"
+   ]
+  },
+  "t4pt1-03-01": {
+   "note": "La palabra *no* suena «nu», corta y sin fuerza. Con nombres que llevan artículo (*o Rio*) hay que usarla: *estou no Rio*."
+  },
+  "s1-04-14": {
+   "note": "*Chato* es «pesado, aburrido»: una persona que cansa. *Chato* también quiere decir «chato, plano», pero dicho de una persona se entiende «pesado». *Esquisito* sería «raro»."
+  },
+  "pr04-027": {
+   "stem": "A água está muy fria.",
+   "note": "«Muy» no existe en portugués: se dice *muito*, entero.",
+   "bad": "muy"
+  },
+  "pr04-022": {
+   "options": [
+    "muito",
+    "muita",
+    "muitas"
+   ]
+  },
+  "s1-05-11": {
+   "options": [
+    "acordo",
+    "acordar",
+    "acorda"
+   ],
+   "note": "*Acordar* es despertarse, y lo más común es decirlo sin *me*: *eu acordo cedo*."
+  },
+  "s1-05-34": {
+   "note": "«Despertarse» es *acordar*, y lo más común es decirlo sin *me*: *eu acordo cedo*. «Temprano» es *cedo*. Ojo: «acordar» algo con alguien es *combinar*."
+  },
+  "pr05-038": {
+   "note": "*Acordar* es despertarse, y lo más común es decirlo sin *me*. «Acordar» algo con alguien es *combinar*."
+  },
+  "gr2-6-01": {
+   "note": "Para la edad, lo más claro es *mais novo / mais nova* (menor) y *mais velho / mais velha* (mayor). *Menor* también se usa para la edad, como en *meu irmão menor*, pero puede entenderse como tamaño."
+  },
+  "gr0-6-05": {
+   "note": "*repetir* cambia solo en *eu* (*repito*). Con *ela* es *repete*, con *e*. «Repite» es castellano. *Repita* sirve para pedir: *repita, por favor*."
+  },
+  "pr06-036": {
+   "note": "El que siente el gusto es el que habla, *eu*. La cosa que le gusta va con *de*."
+  },
+  "pr06-039": {
+   "note": "No es como «me gusta»: en portugués la frase empieza por quien siente el gusto, *eu gosto*. La cosa va con *de*."
+  },
+  "pr06-044": {
+   "note": "La frase empieza por ellos, que son los que sienten el gusto: *eles gostam de*. Después va el verbo sin cambiar, *dançar*."
+  },
+  "asc-pt-7-04": {
+   "note": "*treze* (13) termina en «zi», con zumbido. *três* (3) termina en s."
+  },
+  "gr2-7-07": {
+   "note": "«La mitad» se dice *a metade*, con *-de* como en *cidade*. Nunca «mitade». *Meio* también puede querer decir «medio» o «mitad», pero para «la mitad de la pizza» se dice *metade*."
+  },
+  "pr07-027": {
+   "note": "Lo más común es preguntar en plural: *que horas são?* También existe *que hora é?*"
+  },
+  "gr3-8-03": {
+   "options": [
+    "Você é argentino, né?",
+    "Você é argentino, viu?",
+    "Você é argentino, tá?"
+   ],
+   "note": "Para pedir que te confirmen: *né?* (o *não é?*). El «¿viste?» porteño no es *viu?*: en Brasil *viu?* remata un aviso o un pedido (*se cuida, viu?*). *tá?* pide que el otro acepte algo, como «¿dale?»."
+  },
+  "s1-04-10": {
+   "note": "Gris es *cinza*, que también quiere decir «ceniza». Como color casi nunca cambia: *o céu está cinza*, *camisas cinza*."
+  },
+  "s1-04-11": {
+   "note": "Delante de una palabra que describe (*bonita*), *muito* quiere decir «muy» y no cambia nunca. «Muy» no existe."
+  },
+  "s1-04-34": {
+   "note": "«Muy» se dice *muito*. Delante de una palabra que describe no cambia: *muito linda*, *muito lindos*. El portugués no tiene una forma aparte para «muy»."
+  },
+  "s1-04-44": {
+   "note": "*Muito* cambia cuando va con una cosa o persona (*muitos amigos*, *muitas praias*: «muchos», «muchas»). No cambia delante de una palabra que describe (*muito bonita*: «muy linda»)."
+  },
+  "s1-08-04": {
+   "note": "«¿Quién?» es *quem*, y sirve para uno o para varios (no hay un «quiénes»). La *m* final solo hace que la *e* suene por la nariz."
+  },
+  "s1-08-39": {
+   "note": "«¿Cuántos?» se escribe *quantos*, con *qu* (suena «cu») y sin tilde. Cambia según lo que contás: *quantas pessoas?*"
+  },
+  "s1-08-46": {
+   "note": "«¿Quién?» es *quem*, y sirve para una o varias personas (no hay un «quiénes»). La *m* final solo hace que la *e* suene por la nariz."
+  },
+  "gr4-9-06": {
+   "note": "«Por lo menos» es *pelo menos*. Donde el castellano dice «lo», acá va *o*, y *por* + *o* se juntan en *pelo*."
+  },
+  "s1-09-05": {
+   "options": [
+    "à",
+    "a",
+    "ao"
+   ]
+  },
+  "s1-09-12": {
+   "options": [
+    "até",
+    "em",
+    "a"
+   ]
+  },
+  "s1-10-01": {
+   "options": [
+    "Minha",
+    "Meu",
+    "Minhas"
+   ]
+  },
+  "s1-10-03": {
+   "options": [
+    "minha",
+    "meu",
+    "minhas"
+   ]
+  },
+  "pr09-049": {
+   "options": [
+    "para",
+    "de",
+    "em"
+   ]
+  },
+  "t4pt27-29-05": {
+   "note": "Fijate en toda la palabra: *quarenta* = 40, *catorze* (o *quatorze*) = 14, *quatrocentas* = 400. *Quarenta*, *quatorze* y *quatrocentas* empiezan igual, así que no alcanza con oír el principio."
+  },
+  "gr1-30-01": {
+   "note": "*Caso chova* (chovo → chova) / *se chover* (igual al infinitivo). *Caso* va con presente do subjuntivo; *se* con algo futuro, con futuro do subjuntivo. Dicen lo mismo, así que usás uno de los dos, no los dos juntos. Y tras el *se* de condición no va el presente do subjuntivo."
+  },
+  "t4pt27-30-05": {
+   "note": "*Mil oitocentos e oitenta e oito* = 1888 (*oitenta* = 80, *vinte e dois* = 22, *oito* = 8). La *e* va antes de las decenas y de las unidades, pero acá no va entre *mil* y *oitocentos*."
+  },
+  "t4pt27-30-09": {
+   "note": "«Ponerse» + adjetivo es *ficar*: *ficou pálida*, *fiquei nervoso*. Va sin *se*. *Pôs-se pálida* existe, pero suena a libro."
+  },
+  "s3-31-08": {
+   "prompt": "«Este é o meu bairro.» → Você conta isso outro dia, longe dali: Ele disse que ___ era o bairro dele."
+  },
+  "s3-32-10": {
+   "options": [
+    "Dizem",
+    "Dizem-se",
+    "Digam"
+   ],
+   "note": "Cuando no importa quién lo dice: *dizem que*, sin *eles* (formal: *diz-se que*). En la charla también se oye *diz que*."
+  },
+  "gr0-33-02": {
+   "note": "«Dejó de» = *deixou de* (o *parou de*) + infinitivo. Sin *de*, *deixou dirigir* es «dejó (permitió) manejar». Con *a* no se dice «dejar de»."
+  },
+  "gr1-33-01": {
+   "note": "*Caso precise* / *se precisar*. *Caso* va con presente do subjuntivo; *se* con algo futuro, con futuro do subjuntivo. Dicen lo mismo, así que usás uno de los dos, no los dos juntos. Y tras el *se* de condición no va el presente do subjuntivo."
+  },
+  "s3-33-15": {
+   "note": "Palabras como *quando*, *se* y *embora* traen el pronombre delante del verbo: *quando o vi*."
+  },
+  "s3-33-23": {
+   "note": "En Brasil, cuando hay dos verbos juntos (*estou esperando*), el pronombre va en el medio, sin guion: *estou te esperando*."
+  },
+  "pr33-035": {
+   "options": [
+    "reclamando",
+    "reclamar",
+    "reclamado"
+   ]
+  },
+  "cx-a-34-03": {
+   "prompt": "Os dados que vocês ___ (trazer, «traigan») para o debate precisam ter fonte."
+  },
+  "gr3-34-01": {
+   "note": "Acá acompaña a un verbo (*choveu*): va *tanto*, que no cambia. *Tão* va con palabras como *cansado* o *rápido* (*tão cansado*). *Tanto* va con verbos (*choveu tanto*). Y con cosas que se cuentan cambia: *tanta gente*, *tantos carros*."
+  },
+  "col-29-1": {
+   "options": [
+    "prestarem",
+    "entregarem",
+    "fazerem"
+   ]
+  },
+  "s3-34-31": {
+   "note": "«O sea» se dice *ou seja* o *isto é*, para aclarar lo que dijiste. Y si hablás de la playa en general podés decir *ama praia* o *ama a praia*."
+  },
+  "s3-34-32": {
+   "note": "«Aunque» con un hecho: *embora* (o *ainda que*) con el verbo cambiado (*chova*), o *apesar de* con el verbo sin cambiar (*apesar de chover*)."
+  },
+  "col-36-1": {
+   "stem": "Ela deu ___ luz gêmeos.",
+   "note": "«Dar a luz» es *dar à luz*, con crase (a + a luz). Lo que nace va directo, sin «a»: *dar à luz gêmeos*."
+  },
+  "cx-a-36-02": {
+   "stem": "Quando eu ___ (ir) à reunião amanhã, levo os documentos."
+  },
+  "gr1-42-01": {
+   "stem": "Quando ele ___ (chegar) amanhã, eu ligo. / Ele disse que, quando ___ (chegar), ligaria."
+  },
+  "pr35-024": {
+   "note": "El lugar donde vivís va con *em*: *morar na rua*."
+  },
+  "gr1-36-01": {
+   "note": "Con *ser* se ve clarísimo: después de *caso* va *seja*, y después de *se*, hablando del futuro, va *for*. Dicen lo mismo, pero no se mezclan: ni «caso for» ni «se seja»."
+  },
+  "gr2-36-02": {
+   "note": "Después de la coma, si nadie nombra antes quién lo dijo, lo escrito pone *me* detrás del verbo: *Ontem, disseram-me*. Si se nombra quién, también va delante: *Ontem, o diretor me disse*."
+  },
+  "s3-36-44": {
+   "note": "Los dos lugares dependen del mismo verbo, y cada femenino lleva su crase: *à praia e à feira*."
+  },
+  "s3-38-01": {
+   "note": "*para o* se dice *pro* y *para a*, *pra*. Delante de *o*, lo más común es *pro*."
+  },
+  "s3-38-37": {
+   "note": "*para o* se funde en *pro* (y *para a*, en *pra*)."
+  },
+  "s3-38-03": {
+   "note": "En la norma y en casi todo Brasil, después de *para* o *com* va *você*: *é pra você*. *Cê* va sobre todo antes del verbo."
+  },
+  "s3-38-35": {
+   "note": "*Cê* va sobre todo antes del verbo (*cê vem?*). Después de *para*, la forma que vale en todos lados es *você*: *pra você*."
+  },
+  "s3-38-08": {
+   "options": [
+    "Tinha muita gente no bloco.",
+    "Tinham muita gente no bloco.",
+    "Haviam muita gente no bloco."
+   ]
+  },
+  "s3-38-09": {
+   "options": [
+    "Tem muitas pessoas aqui.",
+    "Têm muitas pessoas aqui.",
+    "Hão muitas pessoas aqui."
+   ]
+  },
+  "s3-38-12": {
+   "note": "En el habla carioca, «copado» se dice *maneiro* (*que show maneiro!*). *Mané* es «gil, tonto», y *maneira* es el femenino (*uma festa maneira*): *show* es masculino. *Copado*, en portugués, no quiere decir eso: se usa, por ejemplo, para un árbol de copa grande."
+  },
+  "s3-38-28": {
+   "note": "*Cadê?* es «¿dónde está?» o «¿dónde están?» en el habla de Brasil. No cambia y va sin verbo: *cadê as chaves?* Por escrito: *onde estão*."
+  },
+  "s3-38-46": {
+   "note": "*Porque* da la causa. En el habla se dice *tava* y *ir no*: *não fui no bloco porque tava cansado*."
+  },
+  "gr2-39-02": {
+   "note": "Con una cosa que se nombra, *tanto* cambia como ella: *tanta paciência*, *tantos amigos*. Con una cualidad va *tão*, que no cambia: *tão paciente quanto você*."
+  },
+  "gr3-38-08": {
+   "note": "Se destaca qué querés: *o que eu quero é dormir* (lo que quiero es dormir). «Lo que» es *o que*, sin «lo». Para destacar algo también sirven *foi a Bia que…* y *eu é que…*."
+  },
+  "gr3-38-11": {
+   "note": "Cuando destacás a alguien con *foi… que*, el verbo cambia según quién sea: *foram eles que…*, *fui eu que…*, como «fueron ellos los que». «Foi eles que» se oye mucho al hablar."
+  },
+  "gr3-40-07": {
+   "note": "El verbo concuerda con quien se destaca: *fui eu que fiz* (o *fui eu quem fez*). «Foi eu que fiz» se oye, pero por escrito es error."
+  },
+  "gr3-40-08": {
+   "note": "Con artículo (*a entrada*), la palabra cambia como *entrada*: *é proibida a entrada*. Sin artículo, no cambia: *é proibido entrada*."
+  },
+  "t4pt40-40-04": {
+   "note": "«Tomar medidas» se dice *tomar medidas* o *tomar providências*. La deforestación es *o desmatamento* (de *mato*, monte)."
+  },
+  "t4pt40-40-05": {
+   "note": "«Plantear una cuestión» es *levantar uma questão* (o *colocar*). *Plantar uma questão* no se dice, porque *plantar* no quiere decir «plantear». *Questão* (cuestión, asunto) no es *pergunta* (pregunta)."
+  },
+  "t4pt40-41-09": {
+   "options": [
+    "tinham saído",
+    "têm saído",
+    "teriam saído"
+   ]
+  },
+  "pr41-018": {
+   "prompt": "Qual é a forma da conversa?"
+  },
+  "pr41-039": {
+   "note": "*Quem me dera* se dice de corrido, como un suspiro."
+  },
+  "t4pt40-42-05": {
+   "note": "*Feitas as contas*: el participio concuerda con *as contas* (femenino plural). Se oye la -s final, que se liga con *as* y suena como z: «fêi-ta-zas»."
+  },
+  "t4pt40-42-08": {
+   "note": "*O olho* se dice con o cerrada [ô] y *os olhos* con o abierta [ó]. Lo mismo pasa en *ovo / ovos* y *corpo / corpos*."
+  },
+  "t4pt40-43-07": {
+   "note": "«Extender el plazo» es *prorrogar o prazo* o *estender o prazo*: las dos valen. Y tras *solicitar que* va *prorrogue* o *estenda*, como en castellano «que extienda»."
+  },
+  "pc1-47-10": {
+   "note": "«Por lo tanto» es castellano. En portugués es *portanto*, en una sola palabra. También sirven *por isso*, *logo* o *assim*."
+  },
+  "s4-46-30": {
+   "note": "«Parecerse a» es *parecer-se com*, que es lo más común en Brasil. También vale *parecer-se a*."
+  },
+  "s4-46-34": {
+   "note": "Desde el Acuerdo Ortográfico (en Brasil, vigente desde 2009 y obligatorio desde 2016), *ideia* va sin tilde. La perdieron las palabras como *ideia*, *europeia* o *heroico*, que tienen la fuerza en *ei* u *oi*, en la penúltima sílaba."
+  },
+  "s4-45-20": {
+   "note": "Falso amigo: *presunto* es, en el uso diario, «jamón». Para «supuesto» lo común es *suposto* o *suspeito*."
+  },
+  "s4-48-34": {
+   "note": "«O sea» es *ou seja*: nuestro «o» en portugués se escribe *ou*. *O*, sin *u*, es «el» o «lo»."
+  },
+  "pr48-008": {
+   "note": "Acá usás el verbo *concordar*, que quiere decir «estar de acuerdo». También se dice *estar de acordo*."
+  },
+  "s4-47-31": {
+   "note": "«Además» es *além disso* y «presupuesto» es *orçamento*. «Duplicarse» se dice *dobrar* o *duplicar*, y no hace falta el «se»."
+  },
+  "pc1-47-04": {
+   "note": "Primero concedés (*não se pode negar que*) y después contestás con *no entanto*, *contudo* o *porém*. «Sin embargo» no se copia: *sem embargo* casi no se usa en Brasil."
+  },
+  "s4-49-40": {
+   "note": "Al empezar la oración el pronombre va detrás (*Enviei-lhe*) o, con el futuro, en el medio (*dir-lhe-ei*). Después de *não*, *quem*, *já* o *que* va delante (*não me disseram*)."
+  },
+  "pc1-49-09": {
+   "note": "«Se lo envié» no se copia: en portugués no existe ese «se» que reemplaza a «le». Queda *eu já o enviei* o, si nombrás a quién, *eu já lhe enviei* o *já o enviei ao senhor*."
+  },
+  "t4pt40-45-08": {
+   "note": "En Brasil, *presumir* se usa sobre todo como «suponer» (*presumo que ele saiba*). Para alardear lo común es *se gabar (de)*, *se exibir* u *ostentar*."
+  },
+  "t4pt40-45-10": {
+   "note": "La firma de un documento es *a assinatura* (de *assinar*). *Firma* en Brasil suele ser una empresa (*uma firma de engenharia*), aunque en trámites de escribanía también es la firma: *reconhecer firma*."
+  },
+  "pr45-041": {
+   "options": [
+    "assinatura",
+    "assinante",
+    "competência"
+   ],
+   "note": "«Firma» de un contrato es *assinatura*. *Assinante* es la persona que firma o que está suscripta."
+  },
+  "pr45-039": {
+   "note": "La «propina» que se le deja al mozo es *gorjeta*. En portugués, *propina* es una coima."
+  },
+  "cx-a-48-01": {
+   "note": "*Quem quiser*: cuando se habla de cualquiera que quiera hacer algo más adelante, lo usual es esta forma. Es una frase típica del final de una nota de divulgación."
+  },
+  "cx-a-48-02": {
+   "note": "«Siempre que sea posible» → *sempre que for possível* (lo más común) o, más corto, *sempre que possível*."
+  },
+  "gr4-44-04": {
+   "note": "Vocales distintas (*a* + *e*): todo junto, *infraestrutura*. Antes del Acuerdo de 1990 llevaba guion. En portugués no va la *c* de «estructura»."
+  },
+  "s4-49-10": {
+   "options": [
+    "recursos",
+    "trocados",
+    "bufunfa"
+   ]
+  },
+  "s4-49-06": {
+   "options": [
+    "Onde está",
+    "Aonde está"
+   ]
+  },
+  "mz-46-11": {
+   "options": [
+    "senão",
+    "se não"
+   ]
+  },
+  "mz-46-12": {
+   "options": [
+    "Se não",
+    "Senão"
+   ]
+  },
+  "pr44-025": {
+   "options": [
+    "ex-namorado",
+    "namorado",
+    "noivo"
+   ]
+  },
+  "t4pt40-44-02": {
+   "note": "En las palabras en *-oso*, la *o* cambia de sonido: es cerrada solo en el masculino singular (*famoso*) y abierta en *famosa*, *famosos*, *famosas* [ó]."
+  },
+  "t4pt40-44-03": {
+   "note": "La *o* cambia de sonido al pasar al plural: *o povo* [ô] → *os povos* [ó]. Lo mismo en *porto / portos* y *corpo / corpos*."
+  },
+  "t4pt40-49-09": {
+   "note": "La *o* cambia de sonido al pasar al plural: *o fogo* [ô] → *os fogos* [ó]. Lo mismo en *jogo / jogos*."
+  },
+  "gr3-47-04": {
+   "note": "Para destacar algo se lo deja al final, detrás de *é*: *o que o país precisa é de investimento*. El *de* de *precisar de* se mantiene."
+  },
+  "gr3-49-02": {
+   "note": "*Eles é que…* suena a charla. En un texto formal se usa *ser* delante y en el mismo número: *foram eles que decidiram*."
+  },
+  "lx-47-05": {
+   "note": "*Haja o que houver* es «pase lo que pase». En la segunda parte va la forma que mira hacia adelante: *houver*."
+  },
+  "pr49-025": {
+   "note": "*Cadê*: solo para hablar. Al escribir formal, *onde está todo mundo?*."
+  },
+  "s4-50-03": {
+   "options": [
+    "levou",
+    "pegou",
+    "fez"
+   ]
+  },
+  "pr50-003": {
+   "options": [
+    "leva",
+    "pega",
+    "dá"
+   ]
+  },
+  "pr50-006": {
+   "stem": "Preciso levar isso em sério.",
+   "note": "*Levar a sério*: «tomarse en serio». Va con *a*, no con *em*.",
+   "bad": "em",
+   "good": "a"
+  },
+  "pr50-025": {
+   "options": [
+    "os olhos",
+    "os dentes",
+    "as orelhas"
+   ],
+   "note": "La expresión más común es *custar os olhos da cara*."
+  },
+  "pr50-029": {
+   "stem": "Isso custa os olhos na cara.",
+   "note": "La frase es *custar os olhos da cara*: «da», como «de la cara».",
+   "bad": "na",
+   "good": "da"
+  },
+  "ex-cl-09": {
+   "note": "*Servir para* + verbo es «servir para», igual que en castellano."
+  },
+  "ex-cl-12": {
+   "note": "Lo más común es *chamar a atenção para* algo. También se oye *sobre*."
+  },
+  "ex-cl-44": {
+   "note": "Al contar lo que otro dijo en pasado, el futuro (*vou pensar*) pasa a *pensaria*. Para «pensar en algo» se dice *pensar em*."
+  },
+  "ex-co-11": {
+   "note": "*Fazer de conta (que)* es «hacer de cuenta, fingir», con el mismo verbo que en el Río de la Plata: *faziam de conta que eram piratas*."
+  },
+  "ex-fp-08": {
+   "note": "Se usa el final *-ice*: *velhice* (vejez), como en *meninice*, *chatice*, *burrice*."
+  },
+  "ex-fa-14": {
+   "prompt": "Escolha o que completa a frase (cuidado com o gênero)."
+  },
+  "ex-fa-15": {
+   "prompt": "Escolha o que completa a frase (cuidado com o gênero)."
+  },
+  "ex-fa-16": {
+   "prompt": "Escolha o que completa a frase (cuidado com o gênero)."
+  },
+  "cx-b-35-01": {
+   "note": "En vez de *é melhor que* con subjuntivo, se puede decir *é melhor* y el infinitivo con la persona: *é melhor conversarmos* (o *a gente conversar*). Y «hablar algo» es *conversar sobre isso*, con *sobre*."
+  },
+  "cx-c-12-01": {
+   "note": "*A gente* es «nosotros» pero va como «él»: *a gente se viu*. «A gente nos» mezcla dos personas y copia nuestro «nos». Más formal: *nós nos vimos*."
+  },
+  "cx-c-12-02": {
+   "note": "*A gente* va como «él», así que se corrigen las dos palabras: *a gente se vê amanhã*. «A gente nos» copia nuestro «nos». Con *nós* sí es *nós nos vemos*."
+  },
+  "cx-c-12-03": {
+   "note": "*A gente* va como «él»: *a gente se encontra*, no «a gente nos». *Encontrar-se* (verse con alguien) lleva *se*. El «¿dale?» al final de un plan es *combinado?* o *tá?*."
+  },
+  "cx-c-32-01": {
+   "note": "*A gente* va como «él»: *aqui a gente se levanta cedo*, no «a gente nos». Al hablar, el «nosotros» de todos los días es *a gente*. *Acordar* (despertarse) va sin *se* en Brasil."
+  },
+  "cx-c-38-05": {
+   "note": "*A gente* va como «él»: *a gente se vê depois do trabalho?*, no «a gente nos». «Laburo» se dice *trabalho* o *serviço* (*trampo*, en São Paulo)."
+  },
+  "cx-c-38-06": {
+   "note": "*A gente* va como «él»: *a gente se fala*, no «a gente nos». *A gente se fala* (hablamos después) es una despedida de todos los días."
+  },
+  "ex-cl-05": {
+   "note": "Palabras como *logo, já, sempre, nunca, não* tiran el *se* para adelante del verbo: *logo se tornou*, no ✗ *logo tornou-se*."
+  },
+  "ex-cl-19": {
+   "note": "Se dice *acusar alguém*, sin *a*, y es un hombre (Freyre): *o*, nunca ✗ *lo*. En el portugués cuidado de Brasil va antes del verbo cuando se nombra quién: *alguns críticos o acusam*."
+  },
+  "ex-cl-48": {
+   "note": "*Servir para* lleva la misma preposición que en castellano: *não servir para nada* (también *não servir de nada*). *Dissera* es «había dicho» y es propio de lo escrito. Al hablar se dice *tinha dito*."
+  },
+  "ex-cl-57": {
+   "note": "Se dice *declarar uma coisa* y la palabra es femenina (*a espécie*): *a*, nunca ✗ *la*. En el portugués cuidado de Brasil va antes del verbo cuando se nombra quién: *uma lei a declarou*. Es la Lei 6.607, de 1978."
+  },
+  "ex-cl-61": {
+   "note": "Para el tiempo que pasó, *há* (de *haver*, con h y tilde) es «hace», y no cambia a plural. Al hablar también se dice *faz*. No lo confundas con *a*: *daqui a três anos* es «dentro de tres años»."
+  },
+  "ex-tr-01": {
+   "note": "*Embora* con subjuntivo se puede decir con *apesar de* y el infinitivo: *apesar de estar*."
+  },
+  "ex-tr-17": {
+   "note": "Con *você*, en lo cuidado «a vos, a usted» es *lhe*, no *te*. Con *vou* y otro verbo, en Brasil valen *contar-lhe* y *lhe contar*."
+  },
+  "ex-rg-02": {
+   "note": "Al hablar, «hay» se dice con *tem*. En lo escrito formal va *há*, de *haver*, que no cambia aunque sean muchas: *há muitas pessoas*."
+  },
+  "ex-rg-20": {
+   "note": "*Gente boa* no cambia (*ele é muito gente boa*), como nuestro «buena onda». En un tono neutro o formal: *simpático*, *amável*."
+  },
+  "ex-co-14": {
+   "note": "*Tomar banho* es bañarse o ducharse, sin «se». *Dar banho* es bañar a otro: *dar banho no cachorro*."
+  },
+  "gr0-6-02": {
+   "note": "*seguir*: *eu sigo*, *você segue*. La *e* pasa a *i* solo con *eu*. Con los demás queda *e*: no digas «sigue», que es castellano."
+  },
+  "gr0-6-07": {
+   "note": "*conseguir* con *eu* es *consigo*, con *i*, no «consego». Ese cambio es solo de *eu*. Y *porta* no parte la vocal como «puerta»."
+  },
+  "gr0-12-02": {
+   "note": "*dormir*: *eu durmo* (con *u*), *ele dorme* (con *o*). No se parte la vocal como en «duermo»."
+  },
+  "gr1-25-01": {
+   "note": "Después de *que pena que* va el subjuntivo: *possa*. No se parte la vocal como en «pueda»."
+  },
+  "gr2-40-01": {
+   "note": "*Paupérrimo* es la forma culta de «pobrísimo», sacada del latín *pauper*. En la charla: *pobríssimo* o *muito pobre*."
+  },
+  "gr2-40-02": {
+   "note": "*Célebre → celebérrimo* (famosísimo). Termina en *-érrimo*, como *paupérrimo* y *libérrimo*, y es de la prensa y los textos cultos."
+  },
+  "gr2-51-04": {
+   "note": "«El más caro de» es *o mais caro da*: *de* más *a*. *Que* es para comparar dos cosas (*mais caro que Botafogo*)."
+  },
+  "gr2-20-06": {
+   "note": "Sin una palabra al lado, «todo» es *tudo*, que no cambia: *tudo bem*, *tudo ótimo*. *Todo* va junto a una palabra."
+  },
+  "gr2-26-05": {
+   "note": "Sin una palabra al lado, es *tudo*. Igual que *nada*, no cambia."
+  },
+  "gr3-20-04": {
+   "note": "Delante de *opções*, en lo escrito *bastante* va en plural: *bastantes opções*. En la charla se oye sin la *s*. Junto a un verbo no cambia: *elas falam bastante*. Nunca «bastante de»."
+  },
+  "gr3-51-04": {
+   "note": "Sin *a* delante de *paciência*, queda *é necessário*: *é necessário paciência*. Con *a*, cambia: *é necessária a paciência*."
+  },
+  "gr4-35-07": {
+   "note": "Se dice *ajudar alguém*, sin la *a* de «ayudar a Lucas». La *a* queda para el verbo que sigue: *a fazer*."
+  },
+  "pc1-46-03": {
+   "note": "«Cuesta» es *é difícil* o *custa*. A quien entendés va sin *a*: *entender os lisboetas*. En Brasil, en cambio, esas vocales se debilitan pero se oyen."
+  },
+  "pc1-47-03": {
+   "note": "«Haya crecido» es *embora tenha crescido*. Con *apesar de* va el infinitivo: *apesar de a economia ter crescido*. Ahí no se junta *de a*, porque *a economia* es quien creció."
+  },
+  "s1-06-06": {
+   "note": "*poder* no parte la vocal: *pode*, nunca «puede». *Podes* es de *tu*."
+  },
+  "s1-06-07": {
+   "note": "*querer → ela quer*: la vocal no se parte y no lleva *-e* al final. *Quis* es el pasado («quiso»)."
+  },
+  "s1-06-13": {
+   "note": "*dormir* no parte la vocal: *ela dorme*. Solo cambia con *eu*: *durmo*."
+  },
+  "s1-06-28": {
+   "note": "*preferir → ela prefere*, sin partir la vocal como en «prefiere»."
+  },
+  "s1-06-32": {
+   "note": "*querer → você quer*, sin partir la vocal como en «quiere»."
+  },
+  "s1-06-37": {
+   "note": "*poder* no parte la vocal: *você pode*."
+  },
+  "s1-06-38": {
+   "note": "*dormir* no parte la vocal: *ela dorme*."
+  },
+  "s1-06-44": {
+   "note": "El portugués no parte la vocal: *ela dorme*, *ele prefere*. En *dormir, preferir* y *sentir* la vocal cambia solo con *eu*. Ojo: *subir* va al revés (*eu subo, ele sobe*), igual que *fugir* (*fujo, foge*)."
+  },
+  "s1-12-10": {
+   "note": "Con *você* va *se*: *você se chama*."
+  },
+  "s1-12-13": {
+   "note": "«Ducharse» o «bañarse» es *tomar banho*, sin *me*. *Banheiro* es el cuarto de baño. El verbo es *tomar*, no *fazer*."
+  },
+  "s1-12-27": {
+   "note": "«Cepillarse los dientes» es *escovar os dentes*, sin *se*: *ela escova os dentes*. Es cosa de este verbo, porque *se vestir* y *se levantar* sí lo llevan."
+  },
+  "s1-12-38": {
+   "note": "Con *você* va *se*: *você se chama*."
+  },
+  "s1-12-39": {
+   "note": "*Acordar* es «despertarse» y no lleva *me*: *eu acordo às sete*. *Me acordo* copia nuestro «me despierto»."
+  },
+  "s1-13-08": {
+   "note": "Delante de *lindas*, *muito* quiere decir «muy» y no cambia: *muito lindas*."
+  },
+  "s2-16-06": {
+   "note": "A João lo viste, y va sin *a*: *o*. *Eu o vi* es «lo vi»."
+  },
+  "s2-17-35": {
+   "note": "Para el calor y el frío va *faz*, siempre en singular. Con *ser* no va (no: *é muito calor*). Al hablar también se oye *tá (um) calor*, y con *quente*, *está quente*."
+  },
+  "s2-17-43": {
+   "note": "*Faz calor* va siempre en singular. «Mucho» es *muito*, nunca «muy» ni «mucho»."
+  },
+  "s2-17-45": {
+   "note": "*Fazer* para el clima no dice quién y va en singular: *faz calor*."
+  },
+  "s2-19-26": {
+   "note": "«La más linda de» es *a mais bonita de*, y *de* más *o* da *do*: *do Brasil*."
+  },
+  "s2-19-30": {
+   "note": "De *bom*, «el mejor» es *o melhor*."
+  },
+  "s2-19-31": {
+   "note": "*Ótimo* es «buenísimo», así que no lleva *muito*. Y no se dice «mais bom» ni «mais boa»: es *melhor* u *ótimo*."
+  },
+  "s2-19-36": {
+   "note": "*Péssimo* es «malísimo», de *ruim* o *mau*."
+  },
+  "s2-19-37": {
+   "note": "«El más famoso de» lleva *de*, y *de* más *a* da *da*: *o mais famoso da cidade*."
+  },
+  "s2-20-01": {
+   "note": "Sin una palabra detrás, «todo» es *tudo*, que no cambia: *comi tudo*. *Todo* o *toda* van junto a una palabra (*todo o bolo*)."
+  },
+  "s2-20-02": {
+   "note": "*Tudo bem?* es «¿todo bien?». *Tudo* no cambia. *Todo* solo va junto a una palabra."
+  },
+  "s2-21-04": {
+   "note": "Con *ter*, el participio no cambia y termina en *-o*: *tem saído*."
+  },
+  "s2-21-19": {
+   "note": "Algo que se repite hasta hoy (*ultimamente*) va con *ter* y el participio, que no cambia: *tem chovido*."
+  },
+  "s2-21-41": {
+   "note": "Con *ter*, el participio no cambia: *comido*."
+  },
+  "s2-21-43": {
+   "note": "«Irse» es *ir embora*. «Se habían ido» es *tinham ido embora*, con el imperfeito de *ter* y el participio. *Haver* queda para lo escrito."
+  },
+  "s2-22-04": {
+   "note": "Con *ter* va la forma larga, que no cambia: *acendido*. *Aceso* o *acesa* van con *ser* o *estar*."
+  },
+  "s2-22-07": {
+   "note": "Con *ter*, el participio no cambia. En Brasil también se dice *tinha gasto*."
+  },
+  "s2-23-08": {
+   "note": "*posso → possa*, «pueda», sin partir la vocal."
+  },
+  "s2-23-11": {
+   "note": "*durmo → durma*, «duerma», sin partir la vocal."
+  },
+  "s3-28-08": {
+   "note": "Para imaginar algo que no es real hoy: *se vivesse*. *Vivera* no es «viviera»: es «había vivido», de lo literario (semana 41)."
+  },
+  "s3-28-35": {
+   "note": "«Si tuviera» se dice *se eu tivesse*. *Tivera* no es «tuviera»: es «había tenido», de lo literario."
+  },
+  "s3-29-03": {
+   "note": "*sair → saírem*, con tilde en la *í* para que no se pronuncie pegada a la *a* (como *saíram*, *saísse*)."
+  },
+  "s3-32-23": {
+   "note": "Para decir «uno va» o «vamos», al hablar va *a gente* con el verbo en singular."
+  },
+  "s3-32-32": {
+   "note": "«Se vive» es *vive-se*. Al hablar, *a gente vive* o *você vive*."
+  },
+  "s3-33-05": {
+   "note": "El verbo abre la frase y no hay palabra que tire el pronombre adelante: va detrás. El premio es lo que se entrega, y a quién se lo dan es *lhe*, no *o* (que daría *entregaram-no*)."
+  },
+  "s3-33-06": {
+   "note": "Palabras como *já, sempre, aqui* tiran el pronombre para adelante: *já lhe contei*. La historia es lo que contaste, y a quién es *lhe*, no *o*. Canudos es la guerra que narró Euclides da Cunha en «Os Sertões»."
+  },
+  "s3-35-07": {
+   "note": "Se dice *ajudar alguém*, sin *a* de «a alguien»: *ajudei o vizinho*."
+  },
+  "s3-35-12": {
+   "note": "Es *simpatizar com*, sin *me*: *simpatizei com ele*."
+  },
+  "s3-35-18": {
+   "note": "Se dice *esperar o ônibus*, sin preposición. También existe *esperar por*: *espero pelo ônibus*."
+  },
+  "s3-35-38": {
+   "note": "A quien ayudás va sin *a*: *ajudar o Rafa*. Con lugares la *a* se queda."
+  },
+  "s3-38-36": {
+   "note": "Al hablar se dice *vi ele*, pero en una carta formal va *o*: *vi-o* (o *eu o vi*)."
+  },
+  "s4-40-25": {
+   "note": "De *aumentar* sale *o aumento*, y *de* más *os* da *dos*. Se dice *preocupar o governo*, sin «a»."
+  },
+  "s4-40-41": {
+   "note": "Cuando *haver* quiere decir «hay», queda siempre en singular: *há, havia, houve, haverá*. Con ayuda de otro verbo también: *pode haver*, *deve haver*."
+  },
+  "s4-40-43": {
+   "note": "«Hubo» es *houve*, de *haver*, y no cambia a plural: *houve um apagão*. Al hablar, *teve*."
+  },
+  "s4-41-18": {
+   "note": "Al hablar, «habían vuelto» es *tinha* y el participio (*tinham voltado*). La Lei da Anistia es de 1979, y el régimen militar terminó en 1985."
+  },
+  "s4-41-34": {
+   "note": "En castellano escrito «ya saliera» puede ser «ya había salido», pero en portugués *saísse* es solo subjuntivo. Lo que pasó antes de otro pasado es *tinha saído* (al escribir, también *havia saído* o *saíra*)."
+  },
+  "s4-41-40": {
+   "note": "Los dos quieren decir «había salido»: *saíra* se lee y *tinha saído* se dice."
+  },
+  "s4-43-17": {
+   "note": "En *segue em anexo*, *anexo* queda igual después de *em*."
+  },
+  "s4-48-10": {
+   "note": "En *o texto trata de*, el texto es quien trata. *Trata-se de* es «se trata de» y no dice quién."
+  },
+  "s4-49-21": {
+   "note": "*Far-se-ia* es *faria* con el *se* metido en el medio: «se haría». Se reconoce en lo escrito. En la charla, «se iba a hacer una reunión» es *ia ter uma reunião*."
+  },
+  "s4-49-34": {
+   "note": "*Haver* con el sentido de «hubo» no va en plural: *houve muitas reclamações*."
+  },
+  "s4-49-41": {
+   "note": "*Ter* con el sentido de «hay» es del habla, y *haver*, de lo escrito. Ninguno de los dos dice quién."
+  },
+  "s4-50-13": {
+   "note": "*Tomar banho* es «bañarse, ducharse», sin *me*: *vou tomar banho*."
+  },
+  "t4pt14-15-02": {
+   "note": "*Comeu* termina en *e* y *u* dichas juntas, con la fuerza ahí: es perfeito. El imperfeito sería *comia*."
+  },
+  "t4pt14-23-02": {
+   "note": "*Vá* (subjuntivo) es una sola vocal abierta, y *vai* termina en *a* e *i* juntas. Con *quero que* y otra persona va subjuntivo."
+  },
+  "t4pt40-45-15": {
+   "note": "En *gratuito* y *gratuita*, *ui* se dice de un golpe y la fuerza cae en la *u*: gra-TUI-to. «Gra-tu-Í-to» es un error frecuente."
+  },
+  "t4pt40-48-03": {
+   "note": "*Fazer* para el tiempo que pasó no va en plural: *faz dois anos* («hace dos años»), como *houve*."
+  },
+  "t4pt40-50-04": {
+   "note": "La vocal se abre en el plural: *o poço* [ô] → *os poços* [ó]."
+  },
+  "t4pt40-51-03": {
+   "note": "La vocal se abre en el plural: *o osso* [ô] → *os ossos* [ó]."
+  },
+  "pr11-046": {
+   "stem": "Eles não ___ vir ontem. (querer: «no quisieron»)"
+  },
+  "s4-50-33": {
+   "note": "En Brasil, al hablar, «cumplir años» se dice *fazer anos*: *amanhã eu faço 25 anos*. *Cumprir 25 anos* existe, pero suena raro. *Cumprir* se usa sobre todo para una promesa o una ley.",
+   "prompt": "Toque na palavra que um brasileiro não usaria ao falar e corrija."
+  },
+  "lg-05-01": {
+   "note": "Acá va *eu*: *eu moro*. En Brasil el sujeto se dice mucho más que en castellano."
+  },
+  "s1-01-12": {
+   "note": "Entre dos vocales, la *s* suena con un zumbido, como de abeja: *casa*. En el Río de la Plata no hacemos ese sonido ni en «casa» ni en «caza». Al principio (*sala*) y escrita *ss* (*passo*) suena como nuestra *s*."
+  }
+ },
+ "sacar": {
+  "t4pt40-41-16": [
+   "tinha nascido",
+   "havia nascido"
+  ],
+  "t4pt40-42-01": [
+   "Depois de ter terminado"
+  ],
+  "pr42-009": [
+   "Me ligou quando ela chegou."
+  ],
+  "cx-b-43-01": [
+   "Lhes escrevo para poderem revisar o contrato",
+   "Lhes escrevo para poderem analisar o contrato",
+   "Lhes escrevo para vocês poderem revisar o contrato",
+   "Lhes escrevo para vocês poderem analisar o contrato",
+   "Lhes escrevo para que possam revisar o contrato",
+   "Lhes escrevo para que possam analisar o contrato",
+   "Lhes escrevo para que vocês possam revisar o contrato",
+   "Lhes escrevo para que vocês possam analisar o contrato"
+  ],
+  "gr1-43-05": [
+   "Lhe enviarei a fatura amanhã.",
+   "Lhe envio a fatura amanhã."
+  ],
+  "pc1-45-01": [
+   "O advogado contestou a multa, e o juiz acabou lhe dando a razão",
+   "O advogado contestou a multa, e o juiz acabou dando a razão a ele",
+   "O advogado contestou a multa, e o juiz terminou lhe dando a razão",
+   "O advogado contestou a multa, e o juiz terminou dando a razão a ele",
+   "O advogado recorreu da multa, e o juiz acabou lhe dando a razão",
+   "O advogado recorreu da multa, e o juiz acabou dando a razão a ele",
+   "O advogado recorreu da multa, e o juiz terminou lhe dando a razão",
+   "O advogado recorreu da multa, e o juiz terminou dando a razão a ele"
+  ],
+  "s4-46-45": [
+   "Mia Couto, nascido na Beira, ganhou o Prêmio Camões em 2013"
+  ],
+  "s4-46-46": [
+   "O Acordo Ortográfico assinado em 1990 unificou quase toda a grafia"
+  ],
+  "gr3-47-01": [
+   "Os dados são incompletos, de modo que não é possível concluir nada"
+  ],
+  "gr3-48-03": [
+   "aquele"
+  ],
+  "t4pt40-43-09": [
+   "pedir"
+  ],
+  "t4pt40-49-14": [
+   "colocaram",
+   "botaram",
+   "enfiaram"
+  ],
+  "s4-49-44": [
+   "Não conseguimos entrar, porque havia muitas pessoas",
+   "Não conseguimos entrar porque havia muita gente"
+  ],
+  "s4-50-44": [
+   "DaMatta estudou o jeitinho, uma forma de contornar as regras"
+  ],
+  "s1-06-24": [
+   "coloco",
+   "boto"
+  ],
+  "s1-11-27": [
+   "colocou",
+   "botou"
+  ],
+  "t4pt1-07-04": [
+   "O show começa às 21h30.",
+   "O show começa às 21:30."
+  ],
+  "t4pt1-11-03": [
+   "Ontem a gente comeu em um restaurante baiano."
+  ],
+  "pr05-042": [
+   "No sábado Às vezes eu trabalho.",
+   "No sábado Às vezes trabalho."
+  ],
+  "pr12-016": [
+   "À noite Escovo os dentes."
+  ],
+  "gr2-8-04": [
+   "Está muito calor",
+   "Está muito quente",
+   "Faz muito calor"
+  ],
+  "s1-09-20": [
+   "para"
+  ],
+  "s1-09-24": [
+   "até o"
+  ],
+  "s1-10-21": [
+   "Esta"
+  ],
+  "s1-10-29": [
+   "Esta mala é minha.",
+   "A mala é minha."
+  ],
+  "s1-10-32": [
+   "O que é isto?"
+  ],
+  "s1-12-32": [
+   "Não faça isto!",
+   "Não faz isto!"
+  ],
+  "s2-18-11": [
+   "Eu nunca diria isto",
+   "Nunca diria isto",
+   "Ele nunca diria isto",
+   "Ela nunca diria isto"
+  ],
+  "pr10-011": [
+   "em"
+  ],
+  "pr14-010": [
+   "de"
+  ],
+  "cx-c-11-01": [
+   "Já"
+  ],
+  "pr12-007": [
+   "Não te preocupes."
+  ],
+  "t4pt14-16-06": [
+   "Eu comprei?"
+  ],
+  "pr17-018": [
+   "Vou poder ir amanhã.",
+   "Eu vou poder ir amanhã."
+  ],
+  "pr17-034": [
+   "O trem vai chegar às oito.",
+   "O trem vai chegar às oito horas."
+  ],
+  "pr17-049": [
+   "Que horas vão ser?"
+  ],
+  "pr18-021": [
+   "Ele queria uma cerveja, por favor.",
+   "Ela queria uma cerveja, por favor."
+  ],
+  "pr18-041": [
+   "Você pode repetir, por favor?"
+  ],
+  "s2-19-33": [
+   "facilíssima"
+  ],
+  "pr19-009": [
+   "A Bia é tão alta como a Ana."
+  ],
+  "pr21-027": [
+   "havia saído"
+  ],
+  "pr21-028": [
+   "havia passado"
+  ],
+  "s2-24-25": [
+   "Ela está cansada, mas vai sair",
+   "Está cansada, mas vai sair"
+  ],
+  "pr25-010": [
+   "Esta é a casa em que eu nasci.",
+   "Esta é a casa em que nasci."
+  ],
+  "pr27-007": [
+   "Quando vocês voltarem, me avisa."
+  ],
+  "pr38-015": [
+   "Eu fui eu que liguei.",
+   "Eu fui eu quem liguei.",
+   "Eu fui eu quem ligou."
+  ],
+  "s4-41-30": [
+   "Amanhã Quem dera chovesse",
+   "Quem dera chovesse amanhã"
+  ],
+  "pr36-034": [
+   "À noite Às vezes saio.",
+   "À noite Às vezes eu saio."
+  ],
+  "t4pt27-30-13": [
+   "tenha-se arrependido"
+  ],
+  "cx-a-33-01": [
+   "Quando a senhora o receber, entregue o ao diretor."
+  ],
+  "cx-a-30-01": [
+   "Quando eu tiver terminado o mestrado, eu volto para a Argentina.",
+   "Quando eu tiver terminado o mestrado, volto pra Argentina."
+  ],
+  "t4pt27-35-03": [
+   "Esse é o filme a que assisti ontem."
+  ],
+  "cx-a-36-01": [
+   "Quando você chegar à rodoviária, pega o ônibus para Ipanema.",
+   "Quando você chegar à rodoviária, pegue o ônibus pra Ipanema."
+  ],
+  "t4pt27-38-07": [
+   "Você vai mesmo pra Ouro Preto no feriado?",
+   "Cê vai mesmo para Ouro Preto no feriado?",
+   "Você vai mesmo para Ouro Preto no feriado?"
+  ],
+  "cx-a-41-01": [
+   "Quando o leitor chegar ao último capítulo, vai entender tudo."
+  ],
+  "t4pt40-41-13": [
+   "Quando cheguei no cais, o navio já partira."
+  ],
+  "pr30-010": [
+   "O que você tinha feito?",
+   "O que é que você tinha feito?",
+   "Que é que você tinha feito?",
+   "Que você tinha feito?"
+  ],
+  "pr30-032": [
+   "cheguem"
+  ],
+  "gr0-33-01": [
+   "Apesar da crise, a empresa vem crescendo",
+   "Mesmo com a crise, a empresa vem crescendo"
+  ],
+  "t4pt40-40-04": [
+   "O ministério tomou providências para combater o desmatamento.",
+   "O ministério tomou medidas para combater o desmatamento."
+  ],
+  "s3-38-32": [
+   "Estou chegando",
+   "Eu estou chegando"
+  ],
+  "s4-40-32": [
+   "Nesse trabalho, analisamos a obra de Darcy Ribeiro"
+  ],
+  "s3-34-32": [
+   "Chove muito, mas falta água"
+  ],
+  "s3-30-24": [
+   "teria buscado"
+  ],
+  "pr30-038": [
+   "esqueci"
+  ],
+  "t4pt27-31-09": [
+   "ficou"
+  ],
+  "s3-31-45": [
+   "O guia pediu aos turistas para não tocarem nas obras."
+  ],
+  "s3-32-45": [
+   "Falam que o bairro está mudando.",
+   "Diz-se que o bairro está mudando."
+  ],
+  "gr3-34-03": [
+   "Saí cedo, de forma que cheguei a tempo",
+   "Saí cedo, de forma que eu cheguei a tempo"
+  ],
+  "s3-35-44": [
+   "O filme ao qual assisti ontem era de Glauber Rocha."
+  ],
+  "s3-35-46": [
+   "A cidade onde moro é pequena."
+  ],
+  "s3-36-46": [
+   "A loja funciona das nove às seis."
+  ],
+  "s4-40-46": [
+   "A Constituição, promulgada em 1988, é chamada de «Constituição Cidadã»",
+   "A Constituição promulgada em 1988 é chamada de Constituição Cidadã"
+  ],
+  "pr38-012": [
+   "Foi a Bia quem me contou."
+  ],
+  "pr31-017": [
+   "Ela pediu que eu a ajudasse.",
+   "Ela me pediu que a ajudasse."
+  ],
+  "s3-32-20": [
+   "Falam"
+  ],
+  "s3-32-24": [
+   "Dizem",
+   "Diz-se"
+  ],
+  "s3-32-22": [
+   "a gente paga"
+  ],
+  "s3-32-23": [
+   "você vai"
+  ],
+  "pr32-025": [
+   "Neste bar a gente come bem."
+  ],
+  "pr32-028": [
+   "Eles aceitam cartão."
+  ],
+  "cx-c-32-01": [
+   "Aqui nós nos levantamos cedo",
+   "Aqui nos levantamos cedo"
+  ],
+  "cx-b-38-01": [
+   "Fiquei de lhe ligar e esqueci",
+   "Fiquei de lhe ligar e me esqueci",
+   "Fiquei de lhe ligar e acabei esquecendo",
+   "Eu fiquei de lhe ligar e esqueci",
+   "Eu fiquei de lhe ligar e me esqueci",
+   "Eu fiquei de lhe ligar e acabei esquecendo"
+  ],
+  "gr4-38-01": [
+   "Será que a Bia virá hoje"
+  ],
+  "s3-33-31": [
+   "Eu o vi na praia"
+  ],
+  "s3-38-31": [
+   "Eu o vi na praia ontem",
+   "Ontem eu o vi na praia"
+  ],
+  "s3-33-43": [
+   "Eu lhe direi",
+   "Lhe direi"
+  ],
+  "s4-40-42": [
+   "venda"
+  ],
+  "t4pt40-40-06": [
+   "fim"
+  ],
+  "pr40-017": [
+   "O aumento dos preços preocupa a todos."
+  ],
+  "s4-41-42": [
+   "havia visto"
+  ],
+  "s4-41-16": [
+   "havia sido"
+  ],
+  "s4-41-19": [
+   "havia escrito"
+  ],
+  "s4-41-18": [
+   "haviam voltado",
+   "voltaram"
+  ]
+ },
+ "porque": {
+  "col-32-2": {
+   "sacam-se": "«Sacar fotocopias» no se dice con *sacar*, que es sacar plata del banco. Las copias y las fotos se «tiran»: *tirar*.",
+   "tomam-se": "*Tomar* es beber, o tomar un remedio. Las copias y las fotos van con *tirar*."
+  },
+  "gr2-17-02": {
+   "Te estou": "Al hablar en Brasil, la palabrita va pegada a *esperando*, después de *estou*: *estou te esperando*.",
+   "Estou-te": "Con el guion es la forma de Portugal. Acá te piden cómo se habla en Brasil: *te* suelto, antes de *esperando*."
+  },
+  "gr2-33-01": {
+   "Me informaram": "Así se dice al hablar. En un texto formal la oración no empieza con *me*: va atrás, con guion."
+  },
+  "gr2-36-01": {
+   "Nos comunicaram": "Así se dice al hablar. En un texto formal la oración no empieza con *nos*: va atrás, con guion."
+  },
+  "gr3-4-01": {
+   "Obrigado!": "*Obrigado* lo dice un varón. Acá habla una chica, y no importa que el mozo sea varón."
+  },
+  "gr3-49-01": {
+   "O prefeito, ele afirmou que a obra atrasará.": "Cambió el verbo, pero sigue diciendo dos veces quién habla: *o prefeito* y *ele*. Al escribir alcanza con una."
+  },
+  "s1-03-04": {
+   "Os": "*Os* es «los», para varios. El Cristo es uno solo: *o*."
+  },
+  "s3-33-01": {
+   "Me disse": "Es lo que se oye en Brasil al hablar. Acá piden lo formal, y ahí la oración no empieza con *me*."
+  },
+  "s3-33-11": {
+   "Dá-me um café?": "Con el *me* atrás y guion suena a libro. Al hablar en Brasil va adelante, como en «me das»."
+  },
+  "s4-40-12": {
+   "Se observam": "El plural está bien, pero en la norma escrita la oración no empieza con *se*: va atrás, con guion."
+  },
+  "s4-46-02": {
+   "Passa-me": "Con el *me* atrás y guion suena a libro. Entre amigos va adelante, como en «me pasás»."
+  },
+  "s4-49-08": {
+   "Me disseram": "Es la misma forma de la charla que había que cambiar. En lo formal, el *me* pasa atrás, con guion."
+  },
+  "s4-49-09": {
+   "Te direi": "El futuro está bien, pero en lo muy formal la oración no empieza con *te*. Con el futuro va en el medio: *dir-te-ei*."
+  },
+  "s4-51-12": {
+   "Tem": "*Tem* por «hay» es de la charla. Un *ofício* es una carta formal, y ahí va *há*."
+  },
+  "t4pt40-48-07": {
+   "Os moradores do bairro, reclamaram da obra.": "Esa coma separa a los que reclamaron del verbo. Entre quién lo hace y qué hace no va una coma sola.",
+   "Os moradores, do bairro reclamaram da obra.": "*Do bairro* dice qué vecinos son: va pegado a *moradores*, sin coma en el medio."
+  },
+  "t4pt40-48-08": {
+   "O projeto porém, não avançou.": "Falta la coma de adelante. *Porém* en el medio de la oración va encerrado entre dos.",
+   "O projeto, porém não avançou.": "Falta la coma de atrás. *Porém* en el medio de la oración va encerrado entre dos."
+  },
+  "pr01-006": {
+   "Obrigado!": "*Obrigado* lo dice un varón. Acá agradece una mujer."
+  },
+  "pr01-007": {
+   "Obrigada!": "*Obrigada* lo dice una mujer. El que habla es un hombre, aunque le agradezca a una mujer."
+  },
+  "pr03-043": {
+   "Os": "*Os* es «los», para varios. João es uno solo: *o*."
+  },
+  "pr09-019": {
+   "Chego no aeroporto às dez.": "Es lo que casi todos dicen al hablar. En un texto escrito, *chegar* lleva *a*: *ao aeroporto*.",
+   "Chego pro aeroporto às dez.": "*Pro* es *para o* dicho rápido, y no va en un texto escrito. Además, *chegar* no lleva *para*."
+  },
+  "pr33-001": {
+   "Ela disse-me a verdade.": "Existe, pero es de lo escrito. Al hablar en Brasil, *me* va antes del verbo, como en castellano."
+  },
+  "pr36-012": {
+   "Vou no mercado.": "Se oye al hablar, pero no sirve de prueba: *no* no tiene ninguna *a* adentro. Hay que buscar si sale *ao*."
+  },
+  "pr41-018": {
+   "Eu já havia ido embora.": "Está bien y quiere decir lo mismo, pero es de lo escrito. En la charla se usa *tinha*."
+  }
+ }
 }

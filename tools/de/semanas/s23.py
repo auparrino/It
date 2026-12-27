@@ -27,7 +27,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "werden: ponerse, llegar a ser",
-                "r": "*Werden* solo quiere decir ponerse, volverse, llegar a ser: *es **wird** dunkel*, se pone oscuro; *sie **wird** Ärztin*, va a ser médica.",
+                "r": ("*Werden*, cuando es el único verbo, quiere decir ponerse, volverse, llegar a ser: *es "
+    "**wird** dunkel*, se pone oscuro; *sie **wird** Ärztin*, va a ser médica."),
                 "table": {"head": ["Persona", "werden"], "rows": [
                     ["ich", "werde"],
                     ["du", "wirst"],
@@ -93,7 +94,8 @@ WEEK = {
             },
             {
                 "h": "Infinitivo con zu",
-                "r": "Cuando un verbo sigue a otro, el segundo va al final con *zu* delante: *ich versuche, mehr **zu lesen***, trato de leer más. En castellano ahí va «de», o nada.",
+                "r": ("Cuando un verbo sigue a otro, el segundo va al final con *zu* delante: *ich versuche, "
+    "mehr **zu lesen***, trato de leer más. En castellano ahí va «de», «a» o nada."),
                 "p": ["No llevan *zu* los verbos como *müssen*, *können* y *wollen*, ni *werden*: *ich muss **lernen***. Tampoco *gehen*, *bleiben*, *sehen*, *hören* ni *lassen*: *ich gehe **schwimmen***, voy a nadar.",
                  "Si el que hace la segunda cosa es otro, va *dass*: *ich hoffe, **dass du** kommst*, espero que vengas."],
                 "table": {"head": ["Verbo o expresión", "Ejemplo"], "rows": [
@@ -208,9 +210,15 @@ WEEK = {
             },
             {
                 "h": "mir o mich: más reflexivos en dativo",
-                "r": "Es la cuenta de la semana 17. Si además de vos hay otra cosa, va *mir*: *ich wünsche **mir** ein Handy*, me pido un celular; *ich sehe **mir** den Film an*, me miro la película.",
-                "p": ["Van así *sich vorstellen*, imaginarse; *sich merken*, retener algo; *sich leisten*, darse el gusto. En los tres hay otra cosa: lo que imaginás, lo que retenés, lo que pagás.",
-                 "*Vorstellen* cambia según eso. *Ich stelle **mich** vor* es «me presento», estoy yo solo. *Ich stelle **mir** das vor* es «me lo imagino»."],
+                "r": ("Es la cuenta de la semana 17: si además de vos hay otra cosa, y va directa, sin una "
+    "palabrita adelante, va *mir*. *Ich wünsche **mir** ein Handy* es «quiero que me regalen "
+    "un celular». *Ich sehe **mir** den Film an* es «me miro la película». En cambio, en "
+    "*ich freue **mich** auf den Film* hay un *auf*, y va *mich*."),
+                "p": [("También van así *sich vorstellen*, imaginarse, *sich merken*, retener algo en la "
+     "cabeza, y *sich leisten*, darse un gusto. En los tres hay otra cosa: lo que imaginás, "
+     "lo que retenés, lo que pagás."),
+    ("*Vorstellen* cambia según eso. *Ich stelle **mich** vor* es «me presento», y ahí estás "
+     "vos solo. *Ich stelle **mir** das vor* es «me lo imagino», y ahí hay otra cosa.")],
                 "table": {"head": ["Acusativo (solo yo)", "Dativo (yo + otra cosa)"], "rows": [
                     ["Ich stelle **mich** vor. (me presento)", "Ich stelle **mir** das schwierig vor. (me lo imagino difícil)"],
                     ["Ich freue **mich**.", "Ich wünsche **mir** ein Fahrrad."],
@@ -224,7 +232,7 @@ WEEK = {
                     ["Was *wünschst du dir* zum Geburtstag?", "¿Qué querés que te regalen para tu cumple?"],
                     ["Das kann ich *mir* nicht *leisten*.", "No me lo puedo permitir."],
                 ],
-                "tip": "El problema es solo con *ich* y *du*. *Sich*, *uns* y *euch* no cambian.",
+                "tip": "El problema es solo con *ich* y con *du*, porque *sich*, *uns* y *euch* no cambian.",
                 "q": [
                     q("«¡Imaginate!» (a un amigo)", "Stell dir vor!", ["Stell dir vor!", "Stell dich vor!", "Stell vor dir!"],
                       why="«Imaginarse» algo es con dativo: *stell dir vor*. *stell dich vor* es «presentate»."),

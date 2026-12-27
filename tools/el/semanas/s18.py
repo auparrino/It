@@ -30,8 +30,11 @@ WEEK = {
         "blocks": [
             {
                 "h": "El presente de los verbos en -ώ",
-                "r": "*Μπορώ*, puedo; *μπορείς*, podés; *μπορεί*, puede. Son los finales de *γράφω*, pero con la fuerza al final. Con varios aparece *-ού-*: *μπορ**ούμε***, *μπορ**ούν***.",
-                "p": ["Así van *οδηγώ*, manejar; *τηλεφωνώ*, llamar por teléfono; *αργώ*, tardar; *προσπαθώ*, intentar; *ζω*, vivir."],
+                "r": ("*Μπορώ* es «puedo», *μπορείς* es «podés» y *μπορεί* es «puede». Son los finales de "
+    "*γράφω*, pero acá la fuerza cae siempre en ellos. Con «nosotros» y «ellos» aparece "
+    "*-ού-*: *μπορ**ούμε***, podemos, y *μπορ**ούν***, pueden."),
+                "p": [("Hay cinco más que van igual. *Οδηγώ* es «manejo», *τηλεφωνώ* es «llamo por teléfono» y "
+     "*αργώ* es «tardo». *Προσπαθώ* es «intento» y *ζω* es «vivo».")],
                 "table": {"head": ["", "μπορώ", "οδηγώ", "ζω"], "rows": [
                     ["εγώ", "μπορώ", "οδηγώ", "ζω"],
                     ["εσύ", "μπορείς", "οδηγείς", "ζεις"],
@@ -47,8 +50,10 @@ WEEK = {
                     ["*Προσπαθώ* να μάθω ελληνικά.", "Intento aprender griego."],
                     ["Τα παιδιά *τηλεφωνούν* στη γιαγιά τους κάθε Κυριακή.", "Los chicos llaman a su abuela todos los domingos."],
                 ],
-                "warn": "No los mezcles con los de *μιλάω*. Esos hacen *μιλ**άς***, y estos, *μπορ**είς***. Fijate siempre en la forma de «vos».",
-                "tip": "Ya tenías dos: *ευχαριστώ* y *παρακαλώ*. Entre varios, *ευχαριστ**ούμε***.",
+                "warn": ("Son otro grupo que el de *μιλάω*. Para saber cuál es cuál, fijate en la forma de «vos»: "
+    "*μιλ**άς***, hablás, pero *μπορ**είς***, podés."),
+                "tip": ("Ya usabas dos verbos de este grupo, *ευχαριστώ* y *παρακαλώ*. Si agradecen varios, "
+    "dicen *ευχαριστ**ούμε***."),
                 "more": [
                     "*ζω* es corto y sus formas de una sílaba no llevan acento escrito: *ζω, ζεις, ζει, ζουν*. De *ζω* salen *το ζώο* (el animal) y nuestro «zoológico».",
                     "*ζω* y *μένω*: los dos sirven para decir dónde vivís (*ζω / μένω στην Αθήνα*). Pero «estar vivo» o «vivir bien» es *ζω*, y «quedarse» es *μένω*.",
@@ -64,8 +69,12 @@ WEEK = {
             },
             {
                 "h": "El aoristo: -ησα (y unos pocos en -εσα)",
-                "r": "El pasado lleva casi siempre *-ησα*, como *μίλησα*: *τηλεφώνησα*, llamé; *οδήγησα*, manejé; *άργησα*, llegué tarde.",
-                "p": ["Tres llevan *-εσα* y se aprenden aparte: *μπόρεσα*, pude; *κάλεσα*, invité; *πόνεσα*, me dolió. Con *θα* y *να*, igual: *θα τηλεφων**ήσω***, *να μπορ**έσω***."],
+                "r": ("El pasado de estos verbos termina casi siempre en *-ησα*, como *μίλησα*. *Τηλεφώνησα* "
+    "es «llamé por teléfono», *οδήγησα* es «manejé» y *άργησα* es «llegué tarde»."),
+                "p": [("Hay tres que terminan en *-εσα* y se aprenden aparte. *Μπόρεσα* es «pude», *κάλεσα* es "
+     "«invité» y *πόνεσα* es «tuve dolor»."),
+    ("Con *θα* y con *να* se queda la misma vocal: *θα τηλεφων**ήσω***, voy a llamar, y *δεν "
+     "θα μπορ**έσω***, no voy a poder.")],
                 "table": {"head": ["Presente", "Con να / θα", "Aoristo (yo)", "Aoristo (nosotros)", "Castellano"], "rows": [
                     ["τηλεφωνώ", "να τηλεφωνήσω", "τηλεφώνησα", "τηλεφωνήσαμε", "llamé por teléfono"],
                     ["οδηγώ", "να οδηγήσω", "οδήγησα", "οδηγήσαμε", "manejé"],
@@ -83,7 +92,8 @@ WEEK = {
                     ["Ο παππούς μου *έζησε* ενενήντα χρόνια.", "Mi abuelo vivió noventa años."],
                     ["Θα σε *καλέσω* στα γενέθλιά μου.", "Te voy a invitar a mi cumpleaños."],
                 ],
-                "warn": "Nosotros decimos «**la** llamé». En griego se llama **a** alguien: ***της** τηλεφώνησα*, o *τηλεφώνησα **στη** Μαρία*.",
+                "warn": ("Nosotros decimos «**la** llamé». En griego se le llama **a** alguien, y va la palabrita "
+    "de «a ella»: ***της** τηλεφώνησα*. Con el nombre es *τηλεφώνησα **στη** Μαρία*."),
                 "q": [
                     q("¿Cuál es el aoristo de *τηλεφωνώ* (yo)?", "τηλεφώνησα", ["τηλεφώνησα", "τηλεφώνησε", "τηλεφωνήσω"],
                       why="Los en *-ώ* hacen *-ησα*, con el acento atrás: *τηλεφώνησα*. En *-ε*, llamó él."),
@@ -95,8 +105,10 @@ WEEK = {
             },
             {
                 "h": "Με πονάει το κεφάλι: me duele la cabeza",
-                "r": "Se arma como el nuestro: ***με πονάει** το κεφάλι μου*, me duele la cabeza. Si duelen dos cosas, ***με πονάνε** τα πόδια μου*. Y se agrega *μου*, «mi cabeza».",
-                "p": ["También vas a oír *μου πονάει*. En pasado es *με **πόνεσε***, me dolió."],
+                "r": ("Se arma casi como en castellano. ***Με πονάει** το κεφάλι μου* es «me duele la cabeza». "
+    "Si duelen dos cosas, el verbo va en plural: ***με πονάνε** τα πόδια μου*, me duelen los "
+    "pies. Y se agrega *μου*, como si dijeras «mi cabeza»."),
+                "p": ["También vas a oír *μου πονάει*. El pasado es *με **πόνεσε***, me dolió."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Πού πονάς; / Πού πονάτε;", "¿Dónde te duele? / ¿Dónde le duele?"],
                     ["Με πονάει το κεφάλι μου.", "Me duele la cabeza."],
@@ -114,8 +126,10 @@ WEEK = {
                     ["Χθες *με πόνεσε* πολύ το αυτί μου.", "Ayer me dolió mucho el oído."],
                     ["Έχω έναν *πόνο* εδώ, στην καρδιά.", "Tengo un dolor acá, en el corazón."],
                 ],
-                "warn": "El género engaña. *Το χέρι*, la mano, y *το κεφάλι*, la cabeza, son de *το*. *Ο λαιμός*, la garganta, es masculino.",
-                "tip": "Muchas las conocés por los médicos: *καρδιά*, cardiólogo; *δόντι*, odontólogo; *πόδι*, podólogo.",
+                "warn": ("El género no es el nuestro. *Το χέρι*, la mano, y *το κεφάλι*, la cabeza, son neutros. "
+    "*Ο λαιμός*, la garganta, es masculino."),
+                "tip": ("Varias partes del cuerpo están en el nombre de su médico. *Καρδιά* está en "
+    "«cardiólogo», *δόντι* en «odontólogo» y *πόδι* en «podólogo»."),
                 "more": [
                     "*το χέρι* es la mano y también el brazo; *το πόδι*, el pie y también la pierna. Los plurales: *τα χέρια, τα πόδια, τα μάτια, τα αυτιά, τα δόντια*.",
                     "A un enfermo se le desea *Περαστικά!* («que se te pase»).",
@@ -162,7 +176,9 @@ WEEK = {
             {
                 "h": "Uno, tres y cuatro cambian con el género",
                 "r": "Nosotros cambiamos «un» y «una». El griego cambia también el tres y el cuatro: ***τρεις** φορές*, tres veces, pero ***τρία** χάπια*, tres pastillas. Lo mismo ***τέσσερις*** y ***τέσσερα***.",
-                "p": ["*Τρεις* y *τέσσερις* van con las cosas de *ο* y de *η*. *Τρία* y *τέσσερα*, con las de *το*, y para contar. Los demás números no cambian."],
+                "p": [("*Τρεις* y *τέσσερις* van con las cosas de *ο* y de *η*. *Τρία* y *τέσσερα*, con las de "
+     "*το*, y para contar. Hasta el cien, los que no terminan en uno, tres o cuatro quedan "
+     "siempre igual.")],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["1", "ένας (acusativo: έναν)", "μία", "ένα"],
                     ["3", "τρεις", "τρεις", "τρία"],
@@ -192,7 +208,9 @@ WEEK = {
             },
             {
                 "h": "Los cientos, el mil y los años",
-                "r": "Cien es *εκατό*, y con algo detrás, *εκατόν*: *εκατόν είκοσι*. Los demás terminan en *-κόσια*: *διακόσια*, *τριακόσια*. Mil es *χίλια*, y dos mil, *δύο χιλιάδες*.",
+                "r": ("Cien es *εκατό*, y delante de otro número, *εκατόν*: *εκατόν είκοσι*. Los demás "
+    "terminan en *-κόσια*: *διακόσια*, *τριακόσια*. Mil es *χίλια*, y dos mil, *δύο "
+    "χιλιάδες*."),
                 "p": ["Un año se dice entero, con *το*: ***το** χίλια εννιακόσια ογδόντα*, en 1980. Sin ninguna palabra para «en».",
                  "Del 200 al 1000 cambian con lo que contás: *διακόσι**ες** φορές*, *διακόσι**οι** άνθρωποι*."],
                 "table": {"head": ["Número", "Griego"], "rows": [
@@ -261,8 +279,13 @@ WEEK = {
             },
             {
                 "h": "Ποιος; Πόσος; — quién, cuál, cuánto",
-                "r": "«Quién» y «cuál» son la misma palabra, y cambia según por quién preguntás: ***ποιος** ήρθε;*, ¿quién vino?; ***ποια** είναι αυτή;*, ¿quién es ella?",
-                "p": ["Si es al que ves o esperás, cambia otra vez: ***ποιον** είδες;*, ¿a quién viste? «Cuánto» hace lo mismo: ***πόσες** φορές;*, ¿cuántas veces?"],
+                "r": ("«Quién» y «cuál» son la misma palabra, y cambia según por quién preguntás. Por un "
+    "hombre es ***ποιος***: ***ποιος** ήρθε;*, ¿quién vino? Por una mujer es ***ποια***: "
+    "***ποια** είναι αυτή;*, ¿quién es ella?"),
+                "p": [("Si preguntás a quién viste o a quién esperás, el masculino pasa a *ποιον*: ***ποιον** "
+     "είδες;*, ¿a quién viste?"),
+    ("«Cuánto» también cambia, según lo que contás: ***πόσες** φορές;*, ¿cuántas veces?, pero "
+     "***πόσα** βιβλία;*, ¿cuántos libros?")],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["quién, cuál (sujeto)", "ποιος", "ποια", "ποιο"],
                     ["a quién, cuál (acusativo)", "ποιον", "ποια", "ποιο"],
@@ -281,7 +304,7 @@ WEEK = {
                     ["*Πόσες* φορές την ημέρα παίρνεις το φάρμακο;", "¿Cuántas veces por día tomás el remedio?"],
                     ["*Πόσοι* άνθρωποι περιμένουν;", "¿Cuántas personas esperan?"],
                 ],
-                "warn": "*Τι*, «qué», no cambia nunca. Y para el precio, siempre *πόσο κάνει;*",
+                "warn": "*Τι*, «qué», no cambia nunca. Y para preguntar un precio va siempre *πόσο*: *πόσο κάνει;*, ¿cuánto sale?",
                 "more": ["Para el genitivo vas a ver también las formas cortas *ποιου* y *ποιας*, y en plural *ποιων*: *Ποιανού* y *ποιου* valen lo mismo."],
                 "q": [
                     q("«¿A quién invitaste?» es…", "Ποιον κάλεσες;", ["Ποιον κάλεσες;", "Ποιος κάλεσες;", "Ποιανού κάλεσες;"],

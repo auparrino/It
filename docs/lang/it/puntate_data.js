@@ -94,7 +94,7 @@
         ],
         vf: [
           ["Il re è contento di Bruno.", "vero"],
-          ["Per Bruno l'arte della memoria è una magia nuova.", "falso", "È un'arte antica"],
+          ["Per Bruno l'arte della memoria è una magia nuova.", "falso", "Non è magia, è scienza."],
           ["Il re Enrico ha un fratello a Venezia.", "non si dice"],
           ["A Parigi Bruno ha molti libri.", "non si dice"],
           ["Il re Enrico III è un uomo religioso.", "non si dice"]

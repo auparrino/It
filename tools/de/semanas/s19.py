@@ -53,7 +53,9 @@ WEEK = {
             },
             {
                 "h": "arbeiten als, bei, in",
-                "r": "Tres palabras para el trabajo. *Als* dice de qué: ***als** Kellnerin*. *Bei*, para quién: ***bei** Siemens*. *In*, en qué lugar: ***in** einem Café*.",
+                "r": ("Hay tres palabras para hablar del trabajo. *Als* dice de qué trabajás: ***als** "
+    "Kellnerin*, de moza. *Bei* dice para quién: ***bei** Siemens*. *In* dice en qué lugar: "
+    "***in** einem Café*."),
                 "table": {"head": ["Pregunta", "Preposición", "Ejemplo"], "rows": [
                     ["¿De qué?", "als", "Ich arbeite als Programmierer."],
                     ["¿En qué empresa?", "bei", "Ich arbeite bei Siemens / bei einer Bank."],
@@ -65,7 +67,8 @@ WEEK = {
                     ["Ich bin *selbstständig*.", "Trabajo por mi cuenta."],
                     ["Wie viel *verdienst* du? – Das sage ich nicht!", "¿Cuánto ganás? – ¡Eso no lo digo!"],
                 ],
-                "warn": "Nosotros trabajamos «**en** Siemens». En alemán, con el nombre de la empresa, ***bei** Siemens*.",
+                "warn": ("Nosotros trabajamos «**en** Siemens», y por eso sale *in*. En alemán, con el nombre de "
+    "la empresa, se dice ***bei** Siemens*."),
                 "more": ["*der Chef / die Chefin* = el jefe / la jefa; *der Kollege / die Kollegin* = el compañero / la compañera de trabajo."],
                 "q": [
                     q("Completá: *Ich arbeite ___ Lehrer.*", "als", ["als", "wie", "bei"],
@@ -102,8 +105,11 @@ WEEK = {
             },
             {
                 "h": "Acusativo y dativo",
-                "r": "El resto ya lo sabés. Si el artículo muestra el caso, el adjetivo lleva *-en*: *ich suche ein**en** neu**en** Job*, *mit mein**em** neu**en** Chef*, *bei ein**er** klein**en** Firma*.",
-                "p": ["En acusativo cambia solo el masculino. En dativo, todos llevan *-en*."],
+                "r": ("Cuando la palabrita de adelante cambia por el lugar que ocupa (*einen*, *einem*, "
+    "*einer*), el adjetivo lleva *-en*. «Busco un trabajo nuevo» es *ich suche ein**en** "
+    "neu**en** Job*. «Con mi jefe nuevo» es *mit mein**em** neu**en** Chef*, y «en una "
+    "empresa chica», *bei ein**er** klein**en** Firma*."),
+                "p": ["En acusativo cambia solo el masculino. En dativo, el adjetivo lleva siempre *-en*."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativo", "ein guter Job", "eine gute Stelle", "ein gutes Gehalt", "meine guten Kollegen"],
                     ["Acusativo", "einen guten Job", "eine gute Stelle", "ein gutes Gehalt", "meine guten Kollegen"],
@@ -116,7 +122,8 @@ WEEK = {
                     ["Ich spreche mit *meinem neuen* Chef.", "Hablo con mi jefe nuevo."],
                     ["Wir arbeiten in *einem modernen* Büro.", "Trabajamos en una oficina moderna."],
                 ],
-                "warn": "En dativo plural la cosa también suma una *-n*: *mit meinen neuen Freunde**n***.",
+                "warn": ("En dativo, si son varios, la cosa también suma una *-n*: *mit meinen neuen "
+    "Freunde**n***, con mis amigos nuevos."),
                 "q": [
                     q("Completá: *Ich habe einen gut___ Chef.*", "guten", ["guten", "guter", "gutes"],
                       why="*Chef* es masculino y es el objeto: *einen guten*. La *-en* va en los dos."),
@@ -150,8 +157,12 @@ WEEK = {
             },
             {
                 "h": "Sin artículo: guter Kaffee, nette Kollegen",
-                "r": "Si no hay artículo, el adjetivo se pone la letra que tendría el artículo: *de**r** Kaffee*, *gute**r** Kaffee*; *di**e** Kollegen*, *nett**e** Kollegen*; *mit de**m** Wein*, *mit gute**m** Wein*.",
-                "p": ["Para armarlo, decí primero el artículo en tu cabeza y pasale la última letra al adjetivo."],
+                "r": ("Si no hay artículo, el adjetivo se pone la letra que tendría el artículo. De *de**r** "
+    "Kaffee* sale *gute**r** Kaffee*, buen café. De *di**e** Kollegen* sale *nett**e** "
+    "Kollegen*, compañeros simpáticos. De *mit de**m** Wein* sale *mit gute**m** Wein*, con "
+    "buen vino."),
+                "p": [("Para armarlo, decí primero el artículo en tu cabeza y pasale la última letra al "
+     "adjetivo, con una *e* antes si hace falta: de *da**s** Wasser* sale *kalt**es** Wasser*.")],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativo", "guter Kaffee", "frische Milch", "kaltes Wasser", "nette Kollegen"],
                     ["Acusativo", "guten Kaffee", "frische Milch", "kaltes Wasser", "nette Kollegen"],
@@ -163,7 +174,8 @@ WEEK = {
                     ["Wir suchen *freundliche* Mitarbeiter.", "Buscamos empleados amables."],
                     ["Ich arbeite gern mit *netten* Leuten.", "Me gusta trabajar con gente simpática."],
                 ],
-                "warn": "En plural, solo, *gut**e** Ideen*. Pero detrás de *keine* o *meine*, *keine gut**en** Ideen*.",
+                "warn": ("Si no hay nada adelante, el plural lleva *-e*: *gut**e** Ideen*, buenas ideas. Detrás "
+    "de *keine* o de *meine* lleva *-en*: *keine gut**en** Ideen*."),
                 "more": ["Lo mismo pasa detrás de un **número** y de *viele, einige, wenige, mehrere* (muchos, algunos, pocos, varios), que no son artículos: *zwei kleine Kinder, viele nette Leute, mit vielen netten Leuten* (los dos con *-en* en dativo).", "Y en los saludos de carta: *Lieber Peter, Liebe Anna* (masculino *-er*, femenino *-e*), *Liebe Grüße* (plural *-e*), *mit freundlichen Grüßen* (dativo plural *-en*)."],
                 "q": [
                     q("Completá: *Ich trinke gern heiß___ Tee.*", "heißen", ["heißen", "heißer", "heiße"],
@@ -199,8 +211,11 @@ WEEK = {
             {
                 "h": "Er ist Deutscher; etwas Neues",
                 "r": "Un alemán es *ein **Deutscher***, y una alemana, *eine **Deutsche***. Es un adjetivo que se usa solo: se escribe con mayúscula y cambia igual que los de esta semana.",
-                "p": ["Pensalo con una palabra invisible detrás: *ein deutscher (Mann)*. Así van también *Bekannte*, conocido; *Verwandte*, pariente; *Erwachsene*, adulto.",
-                 "«Algo nuevo» es *etwas Neu**es***, y «nada especial», *nichts Besonder**es***. Detrás de *etwas* y *nichts*, mayúscula y *-es*."],
+                "p": [("Pensalo con una palabra invisible detrás: *ein deutscher (Mann)*. Así van también "
+     "*Bekannte*, conocido; *Verwandte*, pariente; *Erwachsene*, adulto. "),
+    (" «Algo nuevo» es *etwas Neu**es***, y «nada especial», *nichts Besonder**es***. Detrás "
+     "de *etwas* y *nichts* va mayúscula y *-es*. La excepción que vas a ver seguido es "
+     "*etwas anderes*, «otra cosa», en minúscula.")],
                 "table": {"head": ["", "Masculino", "Femenino", "Plural"], "rows": [
                     ["con der / die", "der Deutsche", "die Deutsche", "die Deutschen"],
                     ["con ein / sin artículo", "ein Deutscher", "eine Deutsche", "Deutsche"],
@@ -214,7 +229,7 @@ WEEK = {
                     ["Ich wünsche dir *alles Gute*!", "¡Te deseo lo mejor!"],
                 ],
                 "warn": "*Er ist **Deutsch*** no es una persona. *Deutsch*, pelado, es el idioma.",
-                "more": ["Con *alles* va *-e*: *alles Gute* (lo mejor), *alles Neue*.", "Casi todos los demás gentilicios son sustantivos comunes con *-er / -in*: *der Argentinier, die Argentinierin; der Spanier*. *Deutsche* es la gran excepción.", "Los participios hacen lo mismo (*der Angestellte, ein Angestellter*): lo ves en la semana 33."],
+                "more": ["Con *alles* va *-e*: *alles Gute* (lo mejor), *alles Neue*.", "Los demás gentilicios son sustantivos comunes. Unos terminan en *-er* (*der Argentinier, die Argentinierin*) y otros en *-e* (*der Franzose, die Französin*). *Deutsche* es el que se comporta como adjetivo.", "Los participios hacen lo mismo (*der Angestellte, ein Angestellter*): lo ves en la semana 33."],
                 "q": [
                     q("Completá: *Paul ist ___.* (alemán)", "Deutscher", ["Deutscher", "Deutsche", "Deutsch"],
                       why="«Alemán», de persona, es un adjetivo con mayúscula: *ein deutscher Mann*, *Deutscher*. *Deutsch* es el idioma."),

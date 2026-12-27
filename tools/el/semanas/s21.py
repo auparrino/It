@@ -152,7 +152,9 @@ WEEK = {
             },
             {
                 "h": "Los verbos de la anécdota: έπεσα, έσπασα, πέθανε, συνέβη",
-                "r": "Para contar un accidente: ***έπεσα***, me caí; ***έσπασε***, se rompió; ***χτύπησα***, me golpeé; ***πέθανε***, murió. Y ***τι συνέβη;***, ¿qué ocurrió?",
+                "r": ("Con estos verbos contás un accidente. ***Έπεσα*** es «me caí», ***έσπασε*** es «se "
+    "rompió» y ***χτύπησα*** es «me golpeé». ***Πέθανε*** es «murió». Para preguntar qué "
+    "ocurrió se dice ***τι συνέβη;***"),
                 "table": {"head": ["Presente", "Imperfecto", "Aoristo", "Con να / θα", "Castellano"], "rows": [
                     ["πέφτω", "έπεφτα", "έπεσα", "να πέσω", "caerse"],
                     ["σπάω", "έσπαγα", "έσπασα", "να σπάσω", "romper, romperse"],
@@ -168,7 +170,8 @@ WEEK = {
                     ["Ο παππούς της *πέθανε* πέρσι.", "Su abuelo murió el año pasado."],
                     ["Τον *κατηγόρησαν*, αλλά ήταν αθώος.", "Lo acusaron, pero era inocente."],
                 ],
-                "warn": "«**Me** caí» y «**se** rompió» llevan en castellano una palabrita que en griego no está.",
+                "warn": ("Nosotros decimos «**me** caí» y «**se** rompió». En griego esa palabrita no va: alcanza "
+    "con *έπεσα* y *έσπασε*."),
                 "more": ["*Τι έγινε;* (de *γίνομαι*) es la forma de todos los días para «¿qué pasó?»; *Τι συνέβη;* es un poco más cuidada. Las dos valen."],
                 "q": [
                     q("¿Cuál es el aoristo de *πέφτω* (yo)?", "έπεσα", ["έπεσα", "έπεφτα", "πέσω"],
@@ -181,13 +184,15 @@ WEEK = {
             },
             {
                 "h": "Κάποιος y κανένας: alguien y nadie",
-                "r": "Las que empiezan con *κά-* son las de «algún»: *κάποιος*, alguien; *κάτι*, algo; *κάπου*, en algún lado; *κάποτε*, alguna vez.",
-                "p": ["Sus contrarios llevan *δεν*: ***δεν** ήρθε **κανένας***, no vino nadie; *πουθενά*, en ningún lado; *ποτέ*, nunca; *τίποτα*, nada."],
+                "r": ("Las que empiezan con *κά-* son las de «algún». *Κάποιος* es «alguien» y *κάτι* es "
+    "«algo». *Κάπου* es «en algún lado» y *κάποτε* es «en otra época» o «algún día»."),
+                "p": [("Sus contrarios van con *δεν*: ***δεν** ήρθε **κανένας***, no vino nadie. Igual que "
+     "*κανένας* van *τίποτα*, nada, *πουθενά*, en ningún lado, y *ποτέ*, nunca.")],
                 "table": {"head": ["Afirmativo", "Castellano", "Negativo (con δεν)", "Castellano"], "rows": [
                     ["κάποιος, κάποια, κάποιο", "alguien, alguno", "κανένας, καμία, κανένα", "nadie, ninguno"],
                     ["κάτι", "algo", "τίποτα", "nada"],
                     ["κάπου", "en algún lado", "πουθενά", "en ningún lado"],
-                    ["κάποτε", "alguna vez; en otro tiempo", "ποτέ", "nunca"],
+                    ["κάποτε", "en otro tiempo; algún día", "ποτέ", "nunca"],
                 ]},
                 "ex": [
                     ["*Κάποιος* χτύπησε την πόρτα.", "Alguien golpeó la puerta."],
@@ -196,7 +201,8 @@ WEEK = {
                     ["*Κάποτε* έμενα σε ένα νησί.", "En otro tiempo vivía en una isla."],
                     ["*Κανένας* δεν ήξερε *τίποτα*.", "Nadie sabía nada."],
                 ],
-                "warn": "Nosotros podemos decir «nadie vino», sin «no». En griego el *δεν* queda siempre: *κανένας **δεν** ήρθε*.",
+                "warn": ("Nosotros decimos «nadie vino», sin «no». En griego el *δεν* se queda aunque empieces "
+    "por «nadie»: *κανένας **δεν** ήρθε*."),
                 "tip": "Con una cosa femenina es *καμία*: *δεν έχω **καμία** ιδέα*, no tengo ni idea.",
                 "more": [
                     "*κανείς* es lo mismo que *κανένας*, un poco más cuidado: *Δεν ήρθε κανείς.*",
@@ -214,8 +220,10 @@ WEEK = {
             },
             {
                 "h": "Ούτε, όλος, άλλος, ο ίδιος, ο καθένας",
-                "r": "*Ούτε* es «ni», y también «tampoco»: *ούτε εγώ*, yo tampoco. *Άλλος* es «otro»; *ο ίδιος*, «el mismo»; *ο καθένας*, «cada uno».",
-                "p": ["*Όλος* es «todo», y lleva el artículo detrás, como en castellano: *όλη **η** μέρα*, *όλα **τα** παιδιά*."],
+                "r": ("*Ούτε* es «ni» y también «tampoco»: *ούτε εγώ*, yo tampoco. *Άλλος* es «otro», *ο "
+    "ίδιος* es «el mismo» y *ο καθένας* es «cada uno»."),
+                "p": [("*Όλος* es «todo». El artículo va detrás, como en castellano: *όλη **η** μέρα*, todo el "
+     "día, y *όλα **τα** παιδιά*, todos los chicos.")],
                 "table": {"head": ["Palabra", "Masculino", "Femenino", "Neutro", "Ejemplo"], "rows": [
                     ["todo", "όλος", "όλη", "όλο", "όλη η οικογένεια"],
                     ["todos", "όλοι", "όλες", "όλα", "όλοι οι φίλοι μου"],
@@ -230,7 +238,8 @@ WEEK = {
                     ["Μένουμε στην *ίδια* γειτονιά, αλλά σε *άλλον* δρόμο.", "Vivimos en el mismo barrio, pero en otra calle."],
                     ["Ο Σωκράτης δεν έγραψε τίποτα *ο ίδιος*.", "Sócrates no escribió nada él mismo."],
                 ],
-                "warn": "«Todos» copia a la cosa: ***όλοι** οι φίλοι*, ***όλες** οι φίλες*, ***όλα** τα παιδιά*.",
+                "warn": ("«Todos» cambia con la cosa. Con un masculino es ***όλοι** οι φίλοι*, con un femenino es "
+    "***όλες** οι φίλες* y con un neutro es ***όλα** τα παιδιά*."),
                 "more": [
                     "*όλα* solo, sin sustantivo, es «todo»: *Τα ξέρω όλα* (lo sé todo). *όλοι* solo es «todos»: *Ήρθαν όλοι.*",
                     "«Otro» en el sentido de «uno más» es *άλλον έναν* o *ακόμα έναν*: *Άλλον έναν καφέ, παρακαλώ.* *έναν άλλο καφέ* es un café distinto.",
@@ -347,7 +356,7 @@ WEEK = {
         ["κανένας", "nadie; ninguno", "Δεν ήρθε κανένας."],
         ["κάπου", "en algún lado", "Τα κλειδιά είναι κάπου εδώ."],
         ["πουθενά", "en ningún lado", "Δεν βρίσκω πουθενά το κινητό μου."],
-        ["κάποτε", "alguna vez; en otro tiempo", "Κάποτε έμενα στην Αθήνα."],
+        ["κάποτε", "en otro tiempo; algún día", "Κάποτε έμενα στην Αθήνα."],
         ["ούτε", "ni; tampoco", "Δεν θέλω ούτε καφέ ούτε τσάι."],
         ["όλος", "todo", "Όλος ο κόσμος ήταν στην πλατεία."],
         ["άλλος", "otro", "Θα έρθω μια άλλη μέρα."],
@@ -454,7 +463,7 @@ WEEK = {
                 ["Ο Σωκράτης έμεινε στη φυλακή περίπου έναν μήνα.", "σωστό"],
                 ["Όλοι οι δικαστές βρήκαν τον Σωκράτη ένοχο.", "λάθος", "όχι όλοι: πολλοί ψήφισαν «αθώος»"],
                 ["Η γυναίκα του Σωκράτη ήταν στο δικαστήριο.", "δεν αναφέρεται"],
-                ["Ο Σωκράτης έφυγε από τη φυλακή με τον Κρίτωνα.", "λάθος", "Ο Σωκράτης δεν δέχτηκε."],
+                ["Ο Σωκράτης έφυγε από τη φυλακή με τον Κρίτωνα.", "λάθος", "Ο φίλος του ο Κρίτων ήθελε να τον βοηθήσει να φύγει. Ο Σωκράτης δεν δέχτηκε."],
                 ["Ο Πλάτων ήταν στη φυλακή εκείνο το βράδυ.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los indefinidos: nadie, el mismo, algunos, otros, todos, toda",

@@ -1,0 +1,11 @@
+# 0
+P | Te preguntan: «Vuoi del pane?» | (querés, pero poco) | Sì, ne prendo un po'. / Sì, lo prendo un po'. / Sì, prendo un po'. | Una parte, sin nombrarlo: *ne*.
+P | Te preguntan: «Hai sigarette?» | (no tenés) | No, non ne ho. / No, non le ho. / No, non ho. | En castellano alcanza con «no tengo»; en italiano, *non ne ho*.
+Q | Contestá sin nombrar la cosa. | Quante mele compri? (tres) → ___ tre. | Ne compro | Cuántas, sin nombrarlas: *ne* delante del verbo.
+T | ¿Cuántos hermanos tenés? — Tengo dos. | Quanti fratelli hai? — Ne ho due. ~ Quanti fratelli hai? Ne ho due. ~ Quanti fratelli hai? Ne ho 2. | *Ne ho due*: sin *ne*, queda coja.
+# 7
+Q | Cambiá lo que falta por «ne» o «ci». | Parlo di politica. → Io ___ parlo. | ne | *Parlare di*: «de eso» es *ne*.
+Q | Cambiá lo que falta por «ne» o «ci». | Penso alle vacanze. → Io ___ penso. | ci | *Pensare a*: «en eso» es *ci*.
+P | ¿Qué te preguntan? | Che ne pensi? | qué te parece / en quién pensás / qué hacés | *Che ne pensi?* es «¿qué pensás de eso?».
+# 0
+H | Quante uova hai comprato? — Ne ho comprat___ sei. (falta el final) | e | *Le uova* es femenina en plural: *comprate*.

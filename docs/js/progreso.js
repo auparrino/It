@@ -400,7 +400,7 @@
     html += '<div class="card"><h2>🎧 Input de la semana</h2>' +
       '<div class="goalbar"><i style="width:' + Math.min(100, Math.round(inW / inT * 100)) + '%"></i></div>' +
       '<p class="muted">' + inW + " / " + inT + " minutos leyendo y escuchando (la meta de " + esc(lv.slice(0, 2)) + "). " +
-      "Suman las lecturas, las escuchas, la Biblioteca, " + esc(((root.LANG || {}).ui || {}).easyListen || "la escucha tranquila") + " y el dictogloss.</p></div>";
+      "Suman las lecturas, las escuchas, la Biblioteca, " + esc(((root.LANG || {}).ui || {}).easyListen || "la escucha tranquila") + " y la escucha de la semana.</p></div>";
 
     // 4. what costs the most, and its trend
     var tr = errTrend(st, now, 6);

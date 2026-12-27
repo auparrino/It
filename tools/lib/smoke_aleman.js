@@ -3,12 +3,15 @@
    recorre Heute, el Weg, la semana 1 con su lección y su ronda, la pausa,
    el repaso e Ich, y cambia de idioma y vuelve: ningún error de la página,
    ningún archivo pedido que no exista, y lo que el paquete todavía no tiene
-   (frases, examen…; las lecturas «Lesen» sí están) no aparece.
+   (laboratorio, banco…) no aparece.  Juega una escena de frases: al elegir mal
+   en el «Adiviná» se ve el porqué de esa opción.
      NODE_PATH=$(npm root -g) node tools/lib/smoke_aleman.js
      SHOTS=dir   capturas a 390×844 */
 "use strict";
 const { chromium } = require("playwright");
 const { spawn } = require("child_process");
+// What another site answers (Wikimedia, 429: too many requests) is not an error of the app.
+const ajeno = (m) => /Failed to load resource|has been blocked by CORS/.test(m.text()) && !/^https?:\/\/localhost/.test((m.location() || {}).url || "http://localhost") || /^Access to \w+ at 'https:\/\/(?!localhost)/.test(m.text());
 const fs = require("fs"), path = require("path");
 
 function chromiumPath() {
@@ -30,10 +33,18 @@ function chromiumPath() {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
   const page = await ctx.newPage();
   page.on("pageerror", e => errors.push("pageerror: " + e.message + " @ " + String(e.stack || "").split("\n").slice(1, 3).join(" ")));
-  page.on("console", m => { if (m.type() === "error" && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
+  page.on("console", m => { if (m.type() === "error" && !ajeno(m) && !/Failed to load resource: net::ERR_/.test(m.text())) errors.push("console: " + m.text()); });
   page.on("response", r => { if (r.url().startsWith(base) && r.status() >= 400) errors.push("HTTP " + r.status() + " " + r.url().slice(base.length)); });
   const snap = async (name, full) => { if (!shots) return; await page.waitForTimeout(400); await page.screenshot({ path: path.join(shots, "de-" + name + ".png"), fullPage: !!full }); };
   const text = async () => (await page.textContent("#app")).replace(/\s+/g, " ");
+  // the tiles of a phrase, in order
+  async function fichas(answer) {
+    const ws = await page.evaluate(a => window.Frasi.tileWords(a), answer);
+    for (const w of ws) {
+      const k = await page.$$eval("#tbank [data-tile]", (bs, w) => bs.findIndex(b => b.textContent.trim() === w), w);
+      if (k >= 0) await page.click("#tbank [data-tile] >> nth=" + k).catch(() => {});
+    }
+  }
   // answer what is on screen, right, until the round ends
   async function play(max) {
     let n = 0;
@@ -51,6 +62,8 @@ function chromiumPath() {
         await page.click("[data-opt] >> nth=" + Math.max(0, k)).catch(() => {});
       } else if (await page.$("#ans")) { await page.fill("#ans", it.answer); await page.click("#send"); }
       else if (await page.$("#wans")) { await page.fill("#wans", it.answer); await page.click("#wsend"); }
+      else if (await page.$("#tcheck")) { await fichas(it.answer); await page.click("#tcheck"); }   // a phrase, with its tiles
+      else if (await page.$("#reveal")) { await page.click("#reveal"); await page.click("[data-fq='2']").catch(() => {}); }
       else break;
       n++;
     }
@@ -131,8 +144,28 @@ function chromiumPath() {
   if (!loud) errors.push("sin modo silencioso la semana 1 no trajo ejercicios de escuchar: la prueba no prueba nada");
   await page.evaluate(() => window.__test.start("pausa"));   // back to the pause, as before
   await page.waitForTimeout(300);
-  if (ids.some(id => /^(frase|lab|lettura|b:|suoni)/.test(id))) errors.push("la pausa trae cosas que no son del alemán: " + ids.join(","));
+  if (ids.some(id => /^(lab|lettura|b:|suoni)/.test(id))) errors.push("la pausa trae cosas que no son del alemán: " + ids.join(","));
   await play(40);
+  // a scene of phrases: the wrong option of the «Adiviná» says why
+  await page.evaluate(() => window.__test.start("scene", "hallo", 1));
+  await page.waitForTimeout(400);
+  const g = await page.evaluate(() => {
+    const it = window.__test.item(), bad = it && it.type === "guess" ? it.options.filter(o => o !== it.answer)[0] : "";
+    return { type: it && it.type, bad: bad, why: bad ? it.why[bad].replace(/\*/g, "") : "", n: window.__test.round().items.length };
+  });
+  await snap("escena");
+  if (g.type !== "guess") errors.push("la escena «hallo» no empieza por el «Adiviná»: " + g.type);
+  else {
+    const k = await page.$$eval("[data-opt]", (bs, a) => bs.findIndex(b => b.textContent.trim() === a), g.bad);
+    await page.click("[data-opt] >> nth=" + Math.max(0, k));
+    await page.waitForTimeout(400);
+    if (!(await page.textContent("body")).replace(/\s+/g, " ").includes(g.why)) errors.push("el «Adiviná» no dice por qué está mal «" + g.bad + "»");
+    await snap("escena-mal");
+  }
+  const m = await play(60);
+  const vistas = await page.evaluate(() => Object.keys(window.__test.state().cards).filter(k => /^frase:hallo:/.test(k)).length);
+  note("escena «hallo»: " + g.n + " ítems, " + m + " respuestas, " + vistas + " frases vistas");
+  if (vistas < 6) errors.push("la escena «hallo» dejó solo " + vistas + " frases vistas");
   // Ich: the profile, the language switch
   await page.evaluate(() => { location.hash = ""; });
   await page.click("#nav button >> nth=2").catch(() => {});

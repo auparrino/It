@@ -29,7 +29,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Τον ξέρω, μου το έδωσε: los pronombres chicos",
-                "r": "Van pegados delante del verbo: ***τον** ξέρω*, lo conozco; ***του** έδωσα*, le di. Si van los dos, primero a quién: ***μου το** έδωσε*, me lo dio.",
+                "r": ("Van delante del verbo: ***τον** ξέρω*, lo conozco; ***του** έδωσα*, le di. Si van los "
+    "dos, primero a quién: ***μου το** έδωσε*, me lo dio. Solo en las órdenes van detrás: "
+    "*πες μου*."),
                 "table": {"head": ["", "Directo (lo, la)", "Indirecto (le)"], "rows": [
                     ["εγώ", "με", "μου"],
                     ["εσύ", "σε", "σου"],
@@ -43,7 +45,7 @@ WEEK = {
                     ["αυτά", "τα", "τους"],
                 ]},
                 "ex": [
-                    ["Ξέρεις τον οδηγό; – Ναι, *τον* ξέρω.", "¿Conocés al guía? – Sí, lo conozco."],
+                    ["Ξέρεις τον οδηγό; – Ναι, *τον* ξέρω.", "¿Conocés al chofer? – Sí, lo conozco."],
                     ["Έχασα τα γυαλιά μου και δεν *τα* βρίσκω.", "Perdí los anteojos y no los encuentro."],
                     ["Χθες *μου* έδειξε τη θέα από το μπαλκόνι.", "Ayer me mostró la vista desde el balcón."],
                     ["Το σχέδιο; Θα *σου το* στείλω αύριο.", "¿El plan? Te lo mando mañana."],
@@ -78,16 +80,16 @@ WEEK = {
                 "ex": [
                     ["Το ημερολόγιο *της Άννας* είναι στην τσάντα.", "El diario de Anna está en la cartera."],
                     ["Ο αρχηγός *των συμμάχων* ήταν από τη Σπάρτη.", "El jefe de los aliados era de Esparta."],
-                    ["Τίνος είναι αυτή η βαλίτσα; – *Του οδηγού*.", "¿De quién es esta valija? – Del guía."],
+                    ["Τίνος είναι αυτή η βαλίτσα; – *Του οδηγού*.", "¿De quién es esta valija? – Del chofer."],
                     ["Τα χωριά *του βουνού* είναι πιο ήσυχα.", "Los pueblos de la montaña son más tranquilos."],
                     ["Στις 28 *Οκτωβρίου* θα είμαστε στη Νάξο.", "El 28 de octubre vamos a estar en Naxos."],
                 ],
-                "warn": "*Από* es solo para de dónde venís: *είμαι **από** την Αργεντινή*.",
+                "warn": "*Από* es el «de» de dónde venís: *είμαι **από** την Αργεντινή*. Para el dueño no sirve.",
                 "q": [
                     q("«La vista de la montaña» es *η θέα…*", "του βουνού", ["του βουνού", "το βουνό", "από βουνό"],
                       why="«De la montaña» es genitivo, y *βουνό* es neutro: *του βουνού*."),
                     q("¿Cuál es el genitivo plural de *ο ναύτης*?", "των ναυτών", ["των ναυτών", "τους ναύτες", "του ναύτη"],
-                      why="En plural todos llevan *των* y *-ών*: *των ναυτών*."),
+                      why="En plural va *των* y el final *-ων*. Acá la fuerza cae en él: *των ναυτών*."),
                     q("«El plan de Eleni» es…", "το σχέδιο της Ελένης", ["το σχέδιο της Ελένης", "το σχέδιο η Ελένη", "της Ελένης σχέδιο το"],
                       why="El dueño va atrás y en genitivo: *της Ελένης*, con su *-ς*."),
                 ],
@@ -148,7 +150,8 @@ WEEK = {
                     ["Δεν *άντεξα* τη ζέστη και *μπήκα* στο ξενοδοχείο.", "No aguanté el calor y entré al hotel."],
                     ["Τα παιδιά *βαρέθηκαν* στο μουσείο.", "Los chicos se aburrieron en el museo."],
                 ],
-                "warn": "Hay dos «ganar». Un partido se gana con *κερδίζω*. A un rival se le gana con *νικάω*.",
+                "warn": ("Hay dos «ganar». Un partido o un premio se ganan con *κερδίζω*. A un rival se le gana "
+    "con *νικάω*, aunque al hablar también se oye *κερδίζω*."),
                 "more": [
                     "En *καταστρέφω* el aumento va adentro, después de *κατα-*: *κατέστρεψα*. Cuando hay sílabas de sobra se cae, como en la semana 13: *καταστρέψαμε*. Es lo mismo que viste con *επιστρέφω* → *επέστρεψα*, *επιστρέψαμε*.",
                     "Los verbos en -ιέμαι de la semana 25, en presente: *βαριέμαι, βαριέσαι, βαριέται, βαριόμαστε, βαριέστε, βαριούνται*.",
@@ -196,8 +199,10 @@ WEEK = {
             },
             {
                 "h": "Θα γράφω ή θα γράψω;: una vez o seguido",
-                "r": "Detrás de *θα* y *να* elegís. Una vez, *αύριο θα σου **γράψω***. Seguido, *θα σου **γράφω** κάθε μέρα*.",
-                "p": ["Con «cuando llegue» no va *θα*: ***όταν φτάσω**, θα σου τηλεφωνήσω*."],
+                "r": ("Detrás de *θα* y de *να* elegís según cuántas veces. Una vez es *αύριο θα σου "
+    "**γράψω***, mañana te escribo. Seguido es *θα σου **γράφω** κάθε μέρα*, te voy a "
+    "escribir todos los días."),
+                "p": ["Con «cuando llegue» no va *θα*: ***όταν φτάσω**, θα σου τηλεφωνήσω*, cuando llegue, te llamo."],
                 "table": {"head": ["", "Una vez", "Seguido, todos los días"], "rows": [
                     ["γράφω", "θα γράψω", "θα γράφω"],
                     ["τρώω", "θα φάω", "θα τρώω"],
@@ -212,7 +217,8 @@ WEEK = {
                     ["*Μόλις δεις* τη θέα, θα καταλάβεις.", "Apenas veas la vista, vas a entender."],
                     ["Πρέπει *να γυμνάζομαι* τακτικά.", "Tengo que hacer ejercicio regularmente."],
                 ],
-                "tip": "Probá con «todos los días». Si entra, la de seguido. Si entra «mañana a las ocho», la de una vez.",
+                "tip": ("Probá agregar «todos los días». Si entra, va *γράφω*, la forma de seguido. Si lo que "
+    "entra es «mañana a las ocho», va *γράψω*, la de una vez."),
                 "q": [
                     q("«Te voy a escribir todos los días» es *κάθε μέρα…*", "θα σου γράφω", ["θα σου γράφω", "θα σου γράψω", "σου έγραψα"],
                       why="Todos los días pide *γράφω*, con φ. *Θα γράψω* sería una sola vez."),
@@ -262,7 +268,7 @@ WEEK = {
                     ["si (pregunta indirecta)", "αν", "δεν ξέρω αν θα έρθει"],
                 ]},
                 "ex": [
-                    ["Ο οδηγός *που* μας έδειξε την πόλη ήταν πολύ καλός.", "El guía que nos mostró la ciudad era muy bueno."],
+                    ["Ο οδηγός *που* μας έδειξε την πόλη ήταν πολύ καλός.", "El chofer que nos mostró la ciudad era muy bueno."],
                     ["Ο Ηρόδοτος γράφει *ότι* οι Έλληνες νίκησαν στη Σαλαμίνα.", "Heródoto escribe que los griegos vencieron en Salamina."],
                     ["Θέλω *να* επισκεφτώ τους Δελφούς.", "Quiero visitar Delfos."],
                     ["Ρώτησα *αν* το πλοίο φεύγει στις οκτώ.", "Pregunté si el barco sale a las ocho."],

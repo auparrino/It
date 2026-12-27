@@ -54,7 +54,7 @@
       if (s.ascolto) add("escucha", s.ascolto.title, s.ascolto.genre, s.week, ["tr-asc", String(s.week)]);
       if (s.breve) add("escucha", s.breve.title, s.breve.genre, s.week, ["tr-brv", String(s.week)]);
     });
-    if (P.Suoni && P.Suoni.dgFor) for (var n = 1; n <= 52; n++) { var g = P.Suoni.dgFor(n); if (g) add("escucha", g.title, "Dictogloss", n, ["dictogloss", null], g.text); }
+    if (P.Suoni && P.Suoni.dgFor) for (var n = 1; n <= 52; n++) { var g = P.Suoni.dgFor(n); if (g) add("escucha", g.title, "Escuchá", n, ["dictogloss", null], g.text); }
     if (P.Enredos) P.Enredos.DATA.forEach(function (e) { add("duelo", "Enredo: " + e.v.join(" · "), e.es.join(", ") + ": los que se parecen", e.week, ["enredo", e.id], "confundo confundir verbos parecidos " + e.items.map(function (x) { return x[2]; }).join(" ")); });
     if (P.Duelli) P.Duelli.DUELLI.forEach(function (d) { add("duelo", d.title, d.sub, d.week, ["duello", d.id]); });
     if (P.Prep) P.Prep.LISTA.forEach(function (d) { add("leccion", d.p + " · " + d.es, "Preposición", d.week, ["prep", d.p], "preposicion contraccion " + d.idea + " " + (d.junta || []).map(function (j) { return j[1]; }).join(" ")); });
@@ -62,6 +62,7 @@
     if (P.Verbos) P.Verbos.DATA.verbos.forEach(function (x) { add("leccion", x.v + " · " + x.es, "Verbo", x.week, ["verbo", x.v], "verbo conjugacion " + x.clave + " " + Object.keys(x.f).map(function (t) { return x.f[t].join(" "); }).join(" ")); });
     if (P.Enigmas) P.Enigmas.DATA.forEach(function (c) { add("leer", c.title + " · " + c.es, "Un enigma: " + P.Enigmas.NOMBRE[c.tipo], c.week, ["enigma", c.id], c.intro + " " + c.q); });
     if (P.Expediente) P.Expediente.DATA.forEach(function (c) { add("leer", c.title + " · " + c.es, "Un caso para resolver", c.week, ["expediente", c.id], c.intro + " " + c.q); });
+    if (P.Taller) P.Taller.PIEZA.forEach(function (x) { add("practica", "Una pieza por vez: " + x.t, x.es, x.week, ["pieza", x.id], x.ops.join(" ")); });
     if (P.Taller) P.Taller.CRECE.forEach(function (x) { add("practica", "La frase que crece: " + x.t, "La misma oración, vuelta por vuelta", x.week, ["crece", x.id], x.es + " " + x.de); });
     if (P.Finos) {
       P.Finos.CADENAS.forEach(function (x) { add("practica", "De caso en caso: " + x.t, "La misma palabra en todas sus formas", x.week, ["cadena", x.id], x.es + " " + x.f.join(" ")); });

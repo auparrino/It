@@ -68,10 +68,10 @@
     function learnCourse(d) {
       if (hecho || !d) return;
       hecho = true;
-      (d.items || []).forEach(function (i) { [i.stem, i.answer].concat(i.accept || []).forEach(function (s) { if (s && !/[¿¡]/.test(s) && !(i.type === "translate" && s === i.stem)) learn(String(s).replace(/\([^)]*\)/g, " ").replace(/\*/g, "")); }); });
+      (d.items || []).forEach(function (i) { [i.type === "fixerr" ? "" : i.stem, i.answer].concat(i.accept || []).forEach(function (s) { if (s && !/[¿¡]/.test(s) && !(i.type === "translate" && s === i.stem)) learn(String(s).replace(/\([^)]*\)/g, " ").replace(/\*/g, "")); }); });
       (d.readings || []).forEach(function (e) { learn(String(e.text || "").replace(/\*/g, "")); });
       (d.weeks || []).forEach(function (w) {
-        (w.vocab || []).concat(w.mas || []).forEach(function (v) { learn(". " + v[0]); learn(v[2] || ""); });
+        (w.vocab || []).concat(w.mas || [], w.leer || []).forEach(function (v) { learn(". " + v[0]); learn(v[2] || ""); });
         ((w.lesson || {}).blocks || []).forEach(function (b) { (b.ex || []).forEach(function (e) { learn(String(e[0]).replace(/\*/g, "")); }); });
       });
       (d.extra || []).forEach(function (t) { learn(t); });

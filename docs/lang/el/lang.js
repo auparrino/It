@@ -203,7 +203,7 @@
       boss: "examen de la etapa", Boss: "Examen de la etapa", bosses: "Exámenes de etapa aprobados", bossesN: "exámenes de etapa de 4",
       pathLead: "Griego moderno desde el alfabeto, semana a semana. Cada semana tiene <b>3 estrellas</b>: " +
         "jugar la lección, superar la semana y dominarla.",
-      fraseDay: "Η λέξη της ημέρας · la palabra del día",
+      fraseDay: "Για σήμερα · para hoy, en griego",   // a phrase; in week 1, a word (no scene is open yet)
       calendarGreen: "verde",
       ponte: "Del español al griego con reglas.",
       falsi: "Falsos amigos", capire: "Entender",

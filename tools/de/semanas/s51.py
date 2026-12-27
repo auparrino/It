@@ -178,7 +178,9 @@ WEEK = {
             },
             {
                 "h": "Schweizerdeutsch: dos lenguas en una",
-                "r": "En Suiza se escribe un alemán y se habla otro. En la calle, en el trabajo y hasta en la radio se habla *Schweizerdeutsch*. El que vos aprendés se usa en la escuela, en las noticias y con la gente de afuera.",
+                "r": ("En la Suiza de habla alemana se escribe un alemán y se habla otro. En la calle, en el "
+    "trabajo y hasta en la radio se habla *Schweizerdeutsch*. El que vos aprendés se usa en "
+    "la escuela, en las noticias y con la gente de afuera."),
                 "p": ["Muchos suizos hablan ese segundo alemán despacio y con cuidado, como una lengua que aprendieron en la escuela. Para vos es una ventaja."],
                 "table": {"head": ["Schweizerdeutsch", "Estándar", "Qué cambia"], "rows": [
                     ["Chind, Chäs, Chuchi", "Kind, Käse, Küche", "k inicial → ch"],

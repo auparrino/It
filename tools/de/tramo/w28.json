@@ -2,6 +2,193 @@
  "week": 28,
  "level": "B2",
  "fuente": "w-28",
+ "ascolto": {
+  "title": "Zwei Straßen weiter",
+  "genre": "Gespräch mit der Großmutter",
+  "es": "Para un trabajo de la escuela, Paul graba a su abuela Renate. En agosto de 1961 ella vivía en el oeste de Berlín, y su hermana Helga, a dos cuadras, en el este.",
+  "speakers": [
+   "Paul",
+   "Oma Renate"
+  ],
+  "sexes": [
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "Oma, für die Schule machen wir ein Projekt über die Mauer. Darf ich das hier aufnehmen?"
+   ],
+   [
+    "B",
+    "Na klar. Aber du musst mich schon was fragen, sonst erzähle ich dir mein Kuchenrezept."
+   ],
+   [
+    "A",
+    "Also gut: Wo warst du am 13. August 1961?"
+   ],
+   [
+    "B",
+    "Im Bett! Das war doch ein Sonntag. Ich war einundzwanzig und war am Abend vorher tanzen gegangen. Als ich aufstand, hatten sie die Grenze schon geschlossen."
+   ],
+   [
+    "A",
+    "Und woher habt ihr das gewusst?"
+   ],
+   [
+    "B",
+    "Aus dem Radio. Bevor ich richtig wach war, stand meine Mutter schon im Mantel an der Tür. Meine Schwester Helga wohnte ja drüben, im Osten. Zwei Straßen weiter!"
+   ],
+   [
+    "A",
+    "Konntet ihr sie nicht anrufen?"
+   ],
+   [
+    "B",
+    "Ach, Junge! Telefonieren ging zwischen Ost- und West-Berlin schon seit 1952 nicht mehr. Wir sind also losgelaufen. Da lag Stacheldraht, und dahinter standen Soldaten. Nachdem wir eine Stunde gewartet hatten, kam Helga auf der anderen Seite aus dem Haus. Wir haben gewinkt. Mehr ging halt nicht."
+   ],
+   [
+    "A",
+    "Und wann habt ihr euch wieder umarmt?"
+   ],
+   [
+    "B",
+    "Weihnachten 1963. Mehr als zwei Jahre später! Da durften wir aus West-Berlin zum ersten Mal mit einem Passierschein rüber. Aber nur, wenn wir drüben Verwandte hatten."
+   ],
+   [
+    "A",
+    "Zum Glück hattest du eine Schwester."
+   ],
+   [
+    "B",
+    "Eben. Bevor ich den Schein bekam, habe ich sechs Stunden in der Kälte gestanden. Ich hatte Kaffee, Schokolade und Strümpfe eingepackt. Und während ich auf der Treppe noch überlegte, was ich sagen sollte, ging oben schon die Tür auf."
+   ],
+   [
+    "A",
+    "Und was hast du gesagt?"
+   ],
+   [
+    "B",
+    "«Du hast ja eine neue Frisur.» Stell dir das mal vor! Zwei Jahre gewartet, und dann so was."
+   ],
+   [
+    "A",
+    "Oh nein! Und Helga?"
+   ],
+   [
+    "B",
+    "Helga hat gesagt: «Und du bist zu spät, der Kaffee ist kalt.» Danach haben wir beide geweint. Am selben Abend musste ich wieder zurück."
+   ],
+   [
+    "A",
+    "Und heute wohnt sie einen Stock über dir."
+   ],
+   [
+    "B",
+    "Genau. Seitdem sie da oben wohnt, streiten wir jede Woche. Herrlich!"
+   ]
+  ],
+  "gloss": {
+   "drüben": "del otro lado (así se decía de un lado y del otro de la frontera)",
+   "rüber": "(wir durften rüber) para el otro lado: forma hablada de «hinüber»",
+   "Stacheldraht": "(der Stacheldraht) alambre de púas",
+   "gewinkt": "(winken) saludado con la mano",
+   "halt": "(mehr ging halt nicht) más no se podía, y no había vuelta que darle",
+   "Passierschein": "(der Passierschein) permiso para cruzar por el día",
+   "Verwandte": "(der Verwandte) parientes",
+   "eben": "exacto, por eso mismo",
+   "Strümpfe": "(der Strumpf) medias",
+   "Frisur": "(die Frisur) peinado",
+   "ja": "(du hast ja eine neue Frisur) ¡pero si tenés…!: «ja» muestra sorpresa",
+   "vor": "(stell dir das mal vor!) ¡imaginate!",
+   "herrlich": "¡una maravilla!"
+  },
+  "questions": [
+   [
+    "Wie erfuhr die Familie, dass die Grenze zu war?",
+    [
+     "Durch einen Anruf von Helga",
+     "Durch einen Soldaten auf der Straße",
+     "Durch das Radio",
+     "Durch die Zeitung vom Montag"
+    ],
+    "Durch das Radio"
+   ],
+   [
+    "Warum lief die Familie sofort zur Grenze?",
+    [
+     "Sie wollte noch am selben Tag in den Osten ziehen",
+     "Helga hatte im Radio etwas gesagt",
+     "Renate arbeitete auf der anderen Seite",
+     "Helga konnte man nicht anrufen"
+    ],
+    "Helga konnte man nicht anrufen"
+   ],
+   [
+    "Wer durfte Weihnachten 1963 in den Osten?",
+    [
+     "Nur Leute mit Familie auf der anderen Seite",
+     "Alle, die lange genug in der Kälte gewartet hatten",
+     "Nur Leute über zwanzig Jahre",
+     "Alle, die Geschenke mitbrachten"
+    ],
+    "Nur Leute mit Familie auf der anderen Seite"
+   ],
+   [
+    "Warum sagt Renate zu Helga nur etwas über die Frisur?",
+    [
+     "Sie ist noch böse auf ihre Schwester",
+     "Vor Aufregung fällt ihr nichts Besseres ein",
+     "Sie erkennt ihre Schwester zuerst nicht",
+     "Ein Soldat steht neben den beiden und hört alles"
+    ],
+    "Vor Aufregung fällt ihr nichts Besseres ein"
+   ],
+   [
+    "Wie ist es heute zwischen den Schwestern?",
+    [
+     "Sie streiten oft und mögen sich trotz allem",
+     "Sie sehen sich nur noch an Weihnachten",
+     "Sie sprechen seit Jahren nicht mehr miteinander",
+     "Sie schreiben sich jede Woche einen Brief"
+    ],
+    "Sie streiten oft und mögen sich trotz allem"
+   ]
+  ],
+  "vf": [
+   [
+    "Renate war am Abend vor dem 13. August tanzen.",
+    "richtig"
+   ],
+   [
+    "Helga hatte 1961 schon zwei Kinder.",
+    "steht nicht im Text"
+   ],
+   [
+    "Helga wohnte weit weg von Renates Wohnung.",
+    "falsch"
+   ],
+   [
+    "Bei ihrem ersten Besuch durfte Renate eine Woche bleiben.",
+    "falsch"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Aus dem Radio.",
+    "Telefonieren ging zwischen Ost- und West-Berlin schon seit 1952 nicht mehr.",
+    "Aber nur, wenn wir drüben Verwandte hatten.",
+    "Zwei Jahre gewartet, und dann so was.",
+    "Seitdem sie da oben wohnt, streiten wir jede Woche. Herrlich!"
+   ],
+   "vf": [
+    "Ich war einundzwanzig und war am Abend vorher tanzen gegangen.",
+    "",
+    "Zwei Straßen weiter!",
+    "Am selben Abend musste ich wieder zurück."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -41,5 +228,108 @@
   "t": "Schreib für ein Geschichtsprojekt eine Zusammenfassung von «Tunnel 29»: wann und wo, wer den Tunnel gebaut hat und warum, welche Probleme es gab und wie es ausging. Keine eigene Meinung, eigene Worte.",
   "es": "Resumen para un trabajo de historia: cuándo y dónde, quién hizo el túnel y por qué, qué problemas hubo y cómo terminó. Sin opinar, con tus palabras. Usá *nachdem, bevor, während*.",
   "model": "Der Text erzählt von einer Flucht aus Ostberlin im Jahr 1962. Nachdem die Grenze im August 1961 geschlossen worden war, lebten viele Familien getrennt.\n\nHasso Herschel war in den Westen gekommen, seine Schwester Anita dagegen wohnte mit Mann und Baby noch im Osten. Um sie zu holen, schloss er sich einer Gruppe von Studenten an, die einen Tunnel bauen wollten. Ungefähr dreißig Personen halfen mit. Sie begannen in einem Keller nahe der Mauer und arbeiteten mehrere Monate lang unter der Erde.\n\nDabei gab es große Schwierigkeiten. Immer wieder lief Wasser in den Gang, und außerdem fehlte das Geld. Erst als ein Fernsehsender aus den USA für die Filmrechte bezahlte, konnte es weitergehen. Einige Helfer kritisierten das später.\n\nIm September 1962 war der Tunnel endlich fertig. Innerhalb von zwei Tagen erreichten 29 Menschen den Westen, darunter auch Anita mit ihrer Familie. Heute erinnert eine Tafel an diese Flucht. Die damals kleine Tochter Astrid hat später sogar einen Film darüber gemacht."
+ },
+ "breve": {
+  "title": "Der Bahnhof, an dem kein Zug hielt",
+  "genre": "Audioguide",
+  "es": "La audioguía de la estación Nordbahnhof, en Berlín: por qué durante años los trenes pasaron sin parar.",
+  "speaker": "Audioguide",
+  "voice": 0,
+  "text": [
+   "Willkommen im Nordbahnhof. Bevor Sie zum Bahnsteig hinuntergehen, bleiben Sie bitte einen Moment stehen. Neunundzwanzig Jahre lang ist hier niemand ausgestiegen.",
+   "Am 13. August 1961 schloss die DDR die Grenze. Danach wurden die Eingänge des Bahnhofs zugemauert. Die Züge aus dem Westen fuhren aber weiter, denn die Linie begann und endete im Westen, und nur der Tunnel in der Mitte lag unter Ost-Berlin. Langsam und ohne Halt rollten sie durch den dunklen Bahnhof, während auf dem Bahnsteig bewaffnete Posten standen. Bald sprachen die Leute von Geisterbahnhöfen.",
+   "Rund fünfzehn solche Bahnhöfe gab es in der Stadt. Als Erste wurde die Station Jannowitzbrücke wieder geöffnet, zwei Tage nachdem die Mauer gefallen war. Der Nordbahnhof musste länger warten: Hier hielt erst am 1. September 1990 wieder ein Zug.",
+   "Die Ausstellung finden Sie im Zwischengeschoss. Der Eintritt ist frei. Nehmen Sie sich Zeit! Ihr Zug wartet zwar nicht, aber der nächste hält bestimmt."
+  ],
+  "tabella": [
+   [
+    "So viele Jahre lang ist hier niemand ausgestiegen",
+    "29",
+    [
+     "neunundzwanzig",
+     "29 Jahre",
+     "neunundzwanzig Jahre"
+    ]
+   ],
+   [
+    "Zahl der Geisterbahnhöfe in Berlin (ungefähr)",
+    "15",
+    [
+     "fünfzehn",
+     "rund 15",
+     "rund fünfzehn"
+    ]
+   ],
+   [
+    "Station, die als Erste wieder geöffnet wurde",
+    "Jannowitzbrücke",
+    [
+     "Jannowitz-Brücke",
+     "Station Jannowitzbrücke",
+     "Jannowitz"
+    ]
+   ],
+   [
+    "Tag, an dem im Nordbahnhof wieder ein Zug hielt",
+    "1. September 1990",
+    [
+     "1.9.1990",
+     "1 September 1990",
+     "am 1. September 1990",
+     "September 1990",
+     "1. September"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Die Züge fuhren langsam durch den Bahnhof.",
+    true
+   ],
+   [
+    "Die Fahrgäste konnten hier umsteigen.",
+    false
+   ],
+   [
+    "Auf dem Bahnsteig standen Posten mit Waffen.",
+    true
+   ],
+   [
+    "Der Nordbahnhof wurde als Erster wieder geöffnet.",
+    false
+   ],
+   [
+    "Für die Ausstellung muss man nichts bezahlen.",
+    true
+   ],
+   [
+    "Die Ausstellung ist unten auf dem Bahnsteig.",
+    false
+   ]
+  ],
+  "gloss": {
+   "zugemauert": "(zumauern) tapiadas",
+   "rollten": "(rollen) rodaban, pasaban despacio",
+   "bewaffnete": "armados",
+   "Posten": "(der Posten) guardias",
+   "Geisterbahnhöfen": "(der Geisterbahnhof) estaciones fantasma",
+   "Zwischengeschoss": "(das Zwischengeschoss) entrepiso"
+  },
+  "citas": {
+   "tabella": [
+    "Neunundzwanzig Jahre lang ist hier niemand ausgestiegen.",
+    "Rund fünfzehn solche Bahnhöfe gab es in der Stadt.",
+    "Als Erste wurde die Station Jannowitzbrücke wieder geöffnet",
+    "Hier hielt erst am 1. September 1990 wieder ein Zug."
+   ],
+   "info": [
+    "Langsam und ohne Halt rollten sie durch den dunklen Bahnhof",
+    "Neunundzwanzig Jahre lang ist hier niemand ausgestiegen.",
+    "während auf dem Bahnsteig bewaffnete Posten standen",
+    "Als Erste wurde die Station Jannowitzbrücke wieder geöffnet",
+    "Der Eintritt ist frei.",
+    "Die Ausstellung finden Sie im Zwischengeschoss."
+   ]
+  }
  }
 }

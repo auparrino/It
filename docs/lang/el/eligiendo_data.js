@@ -887,6 +887,191 @@
       ["και η Μεταπολίτευση *τα* επέστρεψε", "το", "Devolvió los derechos, plural: *τα πολιτικά δικαιώματα*."],
       ["Κάθε πολίτης ενός *κράτους* μέλους", "κράτος", "«De un Estado miembro»: *το κράτος* → *του κράτους*."],
       ["Η ευρωπαϊκή ιθαγένεια *προστίθεται*", "προσθέτει", "La ciudadanía «se agrega» a la nacional: pasiva."]
+    ],
+    /* «Ιδέες» (idee_data.js) */
+    "i-03": [
+      ["*Η* Λέσβος είναι ένα μεγάλο νησί", "Ο", "Termina en *-ος* y sin embargo es femenina, igual que otras islas, *η Ρόδος, η Χίος*."],
+      ["Αλλά *ένα* παλιό ποίημα λέει", "μια", "*Ποίημα* termina en *-μα*, y esas palabras son neutras: *ένα ποίημα*."],
+      ["Μόνο ένα ποίημα είναι *ολόκληρο*", "ολόκληρη", "Acompaña a *το ποίημα*, que es neutro: *ολόκληρο*."],
+      ["Το παλιό χαρτί είναι πάπυρος, και *ο* πάπυρος", "το", "*Πάπυρος* termina en *-ος* y es masculino: *ο πάπυρος*."],
+      ["Το *βιβλίο* είναι χαμένο", "βιβλία", "Es uno solo y lleva *το*: *το βιβλίο*. *Βιβλία* son varios."]
+    ],
+    "i-06": [
+      ["Αλλά *στον* Πειραιά ο δρόμος", "στο", "*Ο Πειραιάς* es masculino: *σε* + *τον* = *στον Πειραιά*."],
+      ["Πάει ευθεία *στο* λιμάνι", "στην", "*Λιμάνι* termina en *-ι*, es neutro: *στο λιμάνι*."],
+      ["το σχέδιο είναι από τον *Ιππόδαμο*", "Ιππόδαμος", "Después de *από* el nombre masculino pierde la *ς*: *από τον Ιππόδαμο*."],
+      ["στο κέντρο *υπάρχει* μία μεγάλη", "είναι", "Dice que hay una plaza: *υπάρχει*. *Είναι* dice cómo es o dónde está algo que ya se nombró."],
+      ["Εκεί *μένει* ο αγρότης", "μένω", "Habla de él, no de mí: *μένει*. *Μένω* es «vivo»."],
+      ["Είναι κοντά στον *σταθμό*", "σταθμός", "Después de *στον* va sin la *ς*: *στον σταθμό*."]
+    ],
+    "i-09": [
+      ["Εκεί έχει μια *μεγάλη* ομάδα", "μεγάλο", "Acompaña a *η ομάδα*, femenina: *μεγάλη*."],
+      ["Στον Πυθαγόρα *αρέσουν* οι αριθμοί", "αρέσει", "Lo que gusta son varios, *οι αριθμοί*: *αρέσουν*, como «le gustan»."],
+      ["Ακούνε *τον* δάσκαλο πέντε χρόνια", "ο", "El maestro es a quien escuchan: *τον δάσκαλο*. Con *ο* sería el que hace algo."],
+      ["*Οι* εχθροί του Πυθαγόρα τρέχουν", "Τους", "Los enemigos son los que corren: *οι εχθροί*. *Τους* es para quien recibe la acción."],
+      ["Και οι εχθροί *φτάνουν*", "φτάνει", "*Οι εχθροί* son varios: *φτάνουν*."]
+    ],
+    "i-12": [
+      ["οι γυναίκες δεν μπορούν να *ψηφίσουν*", "ψηφίσει", "Son *οι γυναίκες*, varias: *δεν μπορούν να ψηφίσουν*. *Ψηφίσει* es de una sola."],
+      ["Και τώρα τι θα *κάνετε*", "κάνουν", "Le pregunta a ella por todas, «ustedes», y ella contesta *θα κάνουμε*: *θα κάνετε*."],
+      ["*Θα* κάνουμε την πόλη ένα μεγάλο", "Να", "Contesta a *τι θα κάνετε* con lo que van a hacer: *θα*. Con *να* sería «hagamos»."],
+      ["τα χρήματα και το φαγητό θα *είναι* κοινά", "έχουν", "Dice cómo van a ser las cosas: *θα είναι κοινά*. *Έχουν* es «tener»."],
+      ["Και οι *κλέφτες*", "κλέφτης", "*Οι* anuncia varios: *οι κλέφτες*. *Ο κλέφτης* es uno solo."],
+      ["Εσύ πρέπει μόνο *να* πας στο δείπνο", "θα", "Lo que uno tiene que hacer va con *πρέπει να*."],
+      ["Θα *κάθεται* και αυτός", "κάθονται", "Pregunta por uno, *αυτός*, el esclavo: *θα κάθεται*. *Κάθονται* es de varios."]
+    ],
+    "i-15": [
+      ["Ποια είναι η πατρίδα *του* Ομήρου", "τον", "«La patria de Homero»: de quién, así que va *του Ομήρου*. *Τον Όμηρο* es a quién se ve o se lee."],
+      ["ποίημα δίνει τα ονόματα επτά *πόλεων*", "πόλεις", "«Los nombres de siete ciudades»: de qué, en plural: *πόλεων*."],
+      ["πήγε στα χωριά *της* Γιουγκοσλαβίας", "την", "«Los pueblos de Yugoslavia»: *της Γιουγκοσλαβίας*."],
+      ["με πάνω από δώδεκα χιλιάδες *στίχους*", "στίχοι", "Después de *από* el plural masculino termina en *-ους*: *στίχους*."],
+      ["Δεν *έμαθε* το τραγούδι λέξη λέξη", "έμαθα", "Lo hizo él, Avdo: *έμαθε*. *Έμαθα* es «aprendí»."],
+      ["η ερώτηση *των* επτά πόλεων", "τις", "«La pregunta de las siete ciudades»: de quiénes, *των*."],
+      ["Το στόμα των *ανθρώπων*", "ανθρώπους", "«La boca de la gente»: después de *των* va *-ων*."]
+    ],
+    "i-18": [
+      ["Το «Παπ» είναι η αρχή *ενός* ελληνικού ονόματος", "ένα", "«El comienzo de un nombre»: de qué, y *ένα* pasa a *ενός*."],
+      ["Εκείνος πούλησε χαλιά, *εκείνη* έραψε", "εκείνος", "«Él vendió, ella cosió»: la mujer es *εκείνη*."],
+      ["Είχαν *διακόσια* πενήντα δολάρια", "διακόσιες", "*Τα δολάρια* es neutro: *διακόσια*. *Διακόσιες* es para femeninos: *διακόσιες δραχμές*."],
+      ["Αλλά *ποια* γυναίκα μπορεί", "ποιος", "Pregunta por *η γυναίκα*, femenino: *ποια*."],
+      ["Όχι *τρεις* φορές", "τρία", "*Η φορά* es femenina: *τρεις φορές*. *Τρία* va con neutros: *τρία χρόνια*."],
+      ["το πανεπιστήμιο δεν *της* έδωσε ποτέ", "την", "«No le dio»: a quién se le da algo va en *της*. *Την* sería «no la dio»."],
+      ["αλλά λίγοι *τον* πίστεψαν", "του", "«Pocos le creyeron»: *πιστεύω* toma la persona con *τον*: *τον πίστεψαν*. El castellano engaña con su «le»."]
+    ],
+    "i-21": [
+      ["καμία Ελληνίδα δεν *μπορούσε* να ψηφίσει", "μπόρεσε", "Cuenta cómo eran esos años, una situación que duraba: *δεν μπορούσε*."],
+      ["ενώ η Παρρέν *έγραφε* κάθε εβδομάδα", "έγραψε", "*Κάθε εβδομάδα*: lo hacía seguido, *έγραφε*."],
+      ["ο Εμμανουήλ Ροΐδης, *έγραψε*: «Υπάρχουν", "έγραφε", "Un artículo, un día de 1896: *έγραψε*."],
+      ["τότε δεν το ζητούσε *κανείς*", "κάποιος", "Con *δεν* va *κανείς*, «nadie». *Κάποιος* es «alguien»."],
+      ["η κυβέρνηση την *έστειλε* εξορία", "έστελνε", "Pasó una vez, en 1918: *έστειλε*."],
+      ["Εκείνη όμως *γύρισε* και συνέχισε", "γύριζε", "Volvió una vez y siguió, dos pasos seguidos: *γύρισε και συνέχισε*."]
+    ],
+    "i-24": [
+      ["Ο Παρμενίδης πίστευε *ότι* τίποτα δεν αλλάζει", "που", "Lo que alguien cree va con *ότι*."],
+      ["σκέφτηκε μια ιστορία *που* τους έκοψε", "ότι", "«Una historia que les cortó la risa»: *που* cuenta algo de la historia."],
+      ["Επειδή είναι σίγουρος *ότι* θα κερδίσει", "να", "Está seguro de un hecho, «va a ganar»: *ότι*. *Να* es para lo que se quiere."],
+      ["Μπορείς όμως *να* πεις", "ότι", "Después de *μπορώ* va siempre *να*: *μπορείς να πεις*."],
+      ["Λένε *ότι* ένας φιλόσοφος", "που", "Lo que se dice o se cuenta va con *ότι*: *λένε ότι*."],
+      ["Ο Ζήνων δεν ήθελε *να* σταματήσει", "ότι", "Lo que uno quiere va con *να*: *ήθελε να*."],
+      ["Ήθελε να σταματήσει εμάς, *που* λέμε", "ότι", "«A nosotros, que decimos»: agrega algo sobre nosotros, *που*."]
+    ],
+    "i-28": [
+      ["χίλια χρόνια κατοικείται μόνο *από* άντρες", "με", "«Habitado por hombres»: quién lo hace, en la pasiva, va con *από*."],
+      ["Εκεί *παίρνονται* οι αποφάσεις", "παίρνουν", "Las decisiones «se toman»: *παίρνονται*. *Παίρνουν* sería «ellos toman»."],
+      ["όλη η χερσόνησος *μοιράζεται* ανάμεσα", "μοιράζει", "La península «se reparte»: *μοιράζεται*. *Μοιράζει* es el que reparte algo."],
+      ["Η είσοδος των γυναικών *απαγορεύεται*", "απαγορεύει", "«La entrada está prohibida»: *απαγορεύεται*. *Απαγορεύει* es el que prohíbe."],
+      ["όποια δεν σέβεται το άβατο *τιμωρείται*", "τιμωρεί", "La castigan a ella: *τιμωρείται*. *Τιμωρεί* sería la que castiga."],
+      ["η ερώτηση *συζητιέται* συχνά", "συζητάει", "La pregunta «se discute»: *συζητιέται*."],
+      ["στο σπίτι τους αποφασίζουν *εκείνοι*", "εκείνους", "Son los que deciden: *εκείνοι*. *Εκείνους* recibe la acción."]
+    ],
+    "i-30": [
+      ["Οι πλάκες δεν ήταν *ψημένες*", "ψημένοι", "Acompaña a *οι πλάκες*, femenino plural: *ψημένες*."],
+      ["Ύστερα τα παλάτια *κάηκαν*", "έκαψαν", "Los palacios «se quemaron»: *κάηκαν*. *Έκαψαν* es «ellos quemaron» algo."],
+      ["από έναν κόσμο *χαμένο*", "χαμένος", "Va después de *από έναν κόσμο*, así que pierde la *ς* igual que *κόσμο*: *χαμένο*."],
+      ["πέρασε χρόνια *μετρώντας* κάθε", "μετρημένη", "«Contando», mientras pasaba el tiempo: *μετρώντας*. *Μετρημένη* es «contada»."],
+      ["από μαθητής, *κρυμμένος* κάτω", "κρύβοντας", "«Escondido»: dice cómo estaba él. *Κρύβοντας* es «escondiendo» algo."],
+      ["*Ακολουθώντας* τον δρόμο της Κόμπερ", "Ακολουθούσε", "«Siguiendo», y enseguida viene *κατάλαβε*: hace falta el gerundio en *-ώντας*."],
+      ["κατάλαβε κάτι *που* δεν το περίμενε", "ότι", "«Algo que no esperaba»: *που* cuenta cómo era ese algo."]
+    ],
+    "i-32": [
+      ["Η γη θα *έπρεπε* να είναι κοινή", "πρέπει", "Es un consejo, «debería»: *θα* + imperfecto, *θα έπρεπε*."],
+      ["Όποιος θέλει να δουλέψει, ας *φυτέψει*", "φύτεψε", "«Que plante»: después de *ας* va la misma forma que con *να*, *ας φυτέψει*."],
+      ["Ο στρατός θα ήταν καλύτερος αν *είχε*", "έχει", "«Sería mejor si tuviera»: con *θα ήταν*, después de *αν* va el pasado, *είχε*."],
+      ["Οι *άλλοι* έλεγαν «είμαστε Ρωμαίοι»", "άλλους", "Son los que lo decían: *οι άλλοι*."],
+      ["οι άνθρωποι θα *προσεύχονταν* ξανά", "προσευχόταν", "«La gente rezaría»: *οι άνθρωποι* son varios, *θα προσεύχονταν*."],
+      ["*Μακάρι* να ξέραμε", "Πρέπει", "«Ojalá supiéramos»: un deseo imposible, *μακάρι να*. *Πρέπει να ξέραμε* es «seguro que sabíamos», y el libro se quemó."],
+      ["κάποιος θα έλεγε: ας το *δοκιμάσουμε*", "δοκιμάσαμε", "«Probémoslo»: con *ας* va la forma de *να δοκιμάσουμε*. *Δοκιμάσαμε* es «ya probamos»."]
+    ],
+    "i-34": [
+      ["στη γλώσσα του *κράτους*", "κράτος", "«La lengua del Estado»: *το κράτος* pasa a *του κράτους*."],
+      ["στον αρχηγό ενός *κόμματος*", "κόμμα", "«El jefe de un partido»: *το κόμμα* pasa a *του κόμματος*."],
+      ["είπε *ότι* το είχε γράψει εκείνος", "να", "Cuenta un hecho, «dijo que lo había escrito él»: *ότι*. *Είπε να* sería una orden."],
+      ["κυβερνάει *όποιος* έχει την πλειοψηφία", "ποιος", "«El que tiene la mayoría»: *όποιος*. *Ποιος* es para preguntar."],
+      ["το βάρος του *χρέους* μεγάλωνε", "χρέος", "«El peso de la deuda»: *το χρέος*, *του χρέους*."],
+      ["Μάλλον δεν *την* είπε ποτέ", "το", "Retoma *η φράση*, femenina: *την*."],
+      ["όποτε κάτι *πάει* στραβά", "πήγε", "*Όποτε*, cada vez, todavía hoy: presente, *πάει στραβά*."]
+    ],
+    "i-36": [
+      ["Το χρώμα *έβγαινε* από τη ρίζα", "βγήκε", "Cuenta cómo se hacía siempre: *έβγαινε*. *Βγήκε* es una sola vez."],
+      ["Η *ποιότητα* ήταν εξαιρετική", "ποσότητα", "Habla de lo bueno que era: *ποιότητα*, calidad. *Ποσότητα* es cantidad."],
+      ["που *ανταγωνίζονταν* η μία την άλλη", "ανταγωνίστηκαν", "Cuenta cómo era todo al principio, igual que *υπήρχαν*: *ανταγωνίζονταν*, «competían»."],
+      ["Στη Βιέννη *είχε* μεταφράσει", "έχει", "Lo había hecho antes de ese momento del relato: *είχε μεταφράσει*."],
+      ["Με τα κέρδη δεν *χτίστηκαν* μόνο", "έχτισαν", "Las mansiones «se construyeron»: *χτίστηκαν*. *Έχτισαν* es «ellos construyeron»."],
+      ["ήταν ο πρώτος *συνεταιρισμός* του κόσμου", "συνέταιρος", "La institución termina en *-ισμός*: cooperativa. *Συνέταιρος* es la persona, el socio."],
+      ["*αρκεί* να δουλεύουμε μαζί", "αρκούν", "«Alcanza con trabajar»: con *να* va siempre en singular, *αρκεί να*."]
+    ],
+    "i-38": [
+      ["εργοστάσια και της *έλειπαν* χέρια", "έλειπε", "Lo que falta son *χέρια*, varias: *έλειπαν*, como «le faltaban»."],
+      ["«*Να* προσέχεις!»", "Θα", "En el andén se dicen deseos, *ευχές*, y el deseo va con *να*. *Θα προσέχεις* también se oye, pero es una orden."],
+      ["Του χρόνου να *'ρθεις*", "'ρχεσαι", "Que venga una vez, el año que viene: *να έρθεις*, dicho rápido *να 'ρθεις*."],
+      ["πολλοί *καθισμένοι* πάνω στη βαλίτσα", "καθισμένους", "Los que viajan sentados son los que hacen el viaje, *πολλοί*: *καθισμένοι*."],
+      ["*Τον* φιλοξενούμενο τον καλωσορίζεις", "Ο", "Al huésped lo recibís vos: va *τον*, aunque esté al principio, y *τον* se repite después."],
+      ["*Θα* 'θελα να 'μουν εκεί", "Να", "«Me gustaría»: *θα ήθελα*, dicho rápido *θα 'θελα*."],
+      ["*είχαν* φύγει πάνω από μισό", "έχουν", "Ya se habían ido cuando Alemania cerró, en 1973: *είχαν φύγει*."]
+    ],
+    "i-39": [
+      ["Ήταν *γραμμένα* στη δημοτική", "γραμμένοι", "Habla de *τα βιβλία*, neutro plural: *γραμμένα*."],
+      ["Τότε τα ελληνικά *γράφονταν* με τρεις", "έγραφαν", "El griego «se escribía»: *γράφονταν*. *Έγραφαν* es «ellos escribían»."],
+      ["*Ζήτησαν* να φύγει από το πανεπιστήμιο", "Ρώτησαν", "Es pedir que haga algo: *ζήτησαν να*. *Ρώτησαν* es hacer una pregunta: *ρώτησαν αν*."],
+      ["Εκείνος απάντησε *ότι* η επιστημονική", "να", "Cuenta lo que él afirmó: *απάντησε ότι*."],
+      ["Τον *υποστήριξαν* ποιητές και πολιτικοί", "υποστήριξε", "Los que lo apoyaron vienen después y son varios: *υποστήριξαν*."],
+      ["Σαράντα χρόνια *αργότερα*", "πριν", "De 1942 a 1982, más adelante: *αργότερα*."],
+      ["*Αν* ζούσες τότε στην Αθήνα", "Όταν", "No viviste ahí, es una suposición, «si vivieras»: *αν*. *Όταν ζούσες* diría que sí."],
+      ["θα *ήσουν* ένοχος", "είσαι", "«Serías culpable»: *θα* + imperfecto, *θα ήσουν*."]
+    ],
+    "i-40": [
+      ["Ο αυτοκράτορας Λέων Γ΄, ο *οποίος* πολεμούσε", "οποία", "Habla del emperador, masculino: *ο οποίος*."],
+      ["ήταν θυμωμένος λόγω *των* εικόνων", "τις", "*Λόγω*, «a causa de», pide genitivo: *λόγω των εικόνων*."],
+      ["Έτσι άρχισε η Εικονομαχία, η *οποία* κράτησε", "οποίος", "Habla de *η Εικονομαχία*, femenina: *η οποία*."],
+      ["Όσοι ήταν *κατά* των εικόνων", "υπέρ", "Son los que traen argumentos contra las imágenes: *κατά* + genitivo. *Υπέρ* es a favor."],
+      ["Ζούσε έξω *από* την αυτοκρατορία", "σε", "«Fuera de»: *έξω από*."],
+      ["όποιος *καίει* μια εικόνα", "καίγεται", "Es el que quema algo: *καίει*. *Καίγεται* es lo que se quema."],
+      ["κανείς δεν *θα* έκανε τον κόπο", "να", "«Nadie se molestaría»: después de *αν ήταν*, va *θα έκανε*."]
+    ],
+    "i-42": [
+      ["Ζητούν την *αύξηση* του μεροκάματου", "μείωση", "Había bajado mucho, así que piden que suba: *αύξηση*. *Μείωση* es la baja."],
+      ["ανοίγει πυρ κατά *των* διαδηλωτών", "τους", "*Κατά*, «contra», pide genitivo: *κατά των διαδηλωτών*."],
+      ["Την επόμενη μέρα *δημοσιεύεται* στην", "δημοσιεύει", "La foto «se publica»: *δημοσιεύεται*. *Δημοσιεύει* es el diario que publica."],
+      ["Ο Ρίτσος δεν *της* έδωσε", "την", "«No le dio»: a quién, *της*."],
+      ["Μεταξάς *καταργεί* το Σύνταγμα", "καταργείται", "Lo hace él: *καταργεί*. *Καταργείται* es la Constitución, que «es suprimida»."],
+      ["που δεν *είχαν* ανοίξει ποτέ", "έχουν", "Antes de aprender la canción nunca habían abierto uno: *είχαν ανοίξει*."]
+    ],
+    "i-44": [
+      ["η ταυτότητα υπάρχει για *να* αποδεικνύει", "ότι", "«Para probar»: el objetivo va con *για να*."],
+      ["η αναγραφή του θρησκεύματος *απαγορεύεται*", "απαγορεύει", "«Está prohibido»: *απαγορεύεται*. *Απαγορεύει* es la autoridad que prohíbe."],
+      ["δήλωσε ότι θα *εφαρμόσει* την", "εφαρμοστεί", "Lo hace el gobierno, «va a aplicar»: *θα εφαρμόσει*. *Θα εφαρμοστεί* es la decisión, que «se aplicará»."],
+      ["Η άλλη *απαντούσε* ότι τα", "απαντάει", "Va con *έλεγε*, el ida y vuelta de aquellos meses: *απαντούσε*."],
+      ["η *κενή* γραμμή μιλάει", "κενό", "Acompaña a *η γραμμή*, femenina: *κενή*."],
+      ["*είτε* υποχρεωτική είτε προαιρετική", "ούτε", "«Ya sea… o»: *είτε… είτε*. *Ούτε* es «ni»."],
+      ["μια χρήσιμη ερώτηση, την *οποία* δικαιούται", "οποίο", "Retoma *η ερώτηση*, femenina: *την οποία*."]
+    ],
+    "i-45": [
+      ["ένας *ξυπόλητος* καμπούρης", "ξυπόλητο", "Es él, el que está ahí parado: *ένας ξυπόλητος*. Sin *ς* es para «veo a un descalzo»."],
+      ["*τα* κάνει θάλασσα, τρώει", "το", "La frase hecha lleva *τα*, que no es ninguna cosa: *τα κάνει θάλασσα*."],
+      ["Πώς *τα* βγάζει πέρα", "την", "«¿Cómo se las arregla?»: siempre *τα βγάζει πέρα*."],
+      ["τον *οποίο* όλοι έλεγαν Μίμαρο", "οποίος", "A él lo llamaban así: *τον οποίο*. *Ο οποίος* sería el que hace algo."],
+      ["ο Χατζηαβάτης ζει *κολακεύοντας*", "κολακεύει", "«Vive adulando»: el gerundio, en *-οντας*."],
+      ["μερικοί *έπεσαν* από τα σύννεφα", "ανέβηκαν", "«No lo podían creer»: la frase es *πέφτω από τα σύννεφα*, caerse de las nubes."]
+    ],
+    "i-48": [
+      ["Η αδελφή του άντρα της *είχε* πάρει", "έχει", "Es anterior a lo que se cuenta, y todo está en pasado: *είχε πάρει*."],
+      ["και μετρούσε ένα ένα *τα* πράγματα", "των", "Es lo que contaba: *τα πράγματα*."],
+      ["Ο ίδιος την *ονόμασε* «κοινωνικόν", "ονόμαζε", "Le puso ese nombre una vez, al publicarla: *ονόμασε*."],
+      ["η ζωή της ήταν μια σειρά *από* ανθρώπους", "με", "«Una serie de personas»: *μια σειρά από*."],
+      ["Ο συγγραφέας δεν *τη* δικαιολογεί", "της", "«No la justifica», a ella: *τη*. *Της* sería «a ella le»."],
+      ["*Κυνηγημένη* από τους χωροφύλακες", "Κυνηγώντας", "La persiguen a ella: «perseguida». *Κυνηγώντας* es «persiguiendo»."],
+      ["η προίκα *καταργήθηκε* με νόμο", "κατάργησε", "La dote «fue suprimida»: *καταργήθηκε*. *Κατάργησε* es quien la suprimió."],
+      ["το βλέμμα με το *οποίο* υποδέχεται", "οποίος", "Retoma *το βλέμμα*, neutro: *με το οποίο*."]
+    ],
+    "i-51": [
+      ["ο άλλος *είχε* φέρει εναντίον της", "έχει", "Es anterior a la pelea, en un relato: *είχε φέρει*."],
+      ["*Όποιος* παραβεί τη διαταγή", "Ποιος", "«El que desobedezca»: *όποιος*. *Ποιος* pregunta."],
+      ["η υπόθεση φαίνεται *απλή*", "απλώς", "Dice cómo es la historia: *απλή*. *Απλώς* es «simplemente»."],
+      ["αν ο Κρέων *ήταν* απλώς κακός", "είναι", "No lo era, es una suposición con *δεν θα άντεχε*: *αν ήταν*."],
+      ["*αυτόν* που την υπερασπίστηκε", "αυτός", "Es al que honra: *αυτόν*. *Αυτός* sería el que hace la acción."],
+      ["Ο Γερμανός φιλόσοφος Χέγκελ *έβλεπε* εδώ", "έβλεπαν", "Es uno solo, Hegel: *έβλεπε*."],
+      ["*Τον* Κρέοντα τον έπαιξε", "Ο", "El que actuó fue Mandela, así que Creonte es lo que él hizo: *τον Κρέοντα*, repetido en *τον*."],
+      ["χρειάζεται νόμους *που* ισχύουν", "ότι", "«Leyes que valen para todos»: *που* cuenta algo de las leyes."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

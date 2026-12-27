@@ -1427,6 +1427,8 @@ def main() -> None:
         if w["week"] in PAROLE_PIU:
             w["mas"] = [list(e) for e in PAROLE_PIU[w["week"]]]
     print("más palabras: %d" % sum(len(w.get("mas", [])) for w in weeks))
+    import palabras_leer
+    palabras_leer.poner(weeks, "it", lambda s, w: ex_week(s))
     if late_examples:
         print("  palabras que esperan a una semana posterior (su ejemplo usa gramática que falta): %d"
               % len({k for _, k, _ in late_examples}))

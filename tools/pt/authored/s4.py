@@ -1554,7 +1554,7 @@ cl(W, 0, "A matéria faz referência ___ Constituição de 1988.", "à",
    "*Fazer referência a* + *a Constituição* lleva *crase*: *à Constituição*. «Hacer referencia a», con la misma preposición.")
 cl(W, 1, "De acordo ___ a pesquisa, 40% dos cariocas usam o transporte público.", "com",
    "«De acuerdo con» es *de acordo com*: *acordo* es «acuerdo». Para citar fuentes también *segundo*, *conforme*.")
-cl(W, 1, "O Arpoador, ___ é, a pedra entre Ipanema e Copacabana, lota ao pôr do sol.", "isto",
+cl(W, 1, "O Arpoador, ___ é (es decir), a pedra entre Ipanema e Copacabana, lota ao pôr do sol.", "isto",
    "*Isto é* es «es decir»: introduce una aclaración, como *ou seja*. Se usa *isto*, el neutro «esto».")
 cl(W, 1, "Em outras ___, o projeto parou.", "palavras",
    "*Em outras palavras* es «en otras palabras»: *em* en lugar de «en» y *palavras* con *v*.")

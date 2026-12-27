@@ -58,7 +58,10 @@ WEEK = {
             },
             {
                 "h": "Συν-, προ-, υπερ-, αντι-: los que el castellano ya conoce",
-                "r": "Cuatro que ya usás en castellano. *Συν-* es «co-»: ***συν**εργάζομαι*, colaborar. *Προ-* es «pre-»: ***προ**βλέπω*, prever. *Υπερ-* es «hiper-»: ***υπερ**βάλλω*, exagerar. *Αντι-* es «contra»: ***αντι**δράω*, reaccionar.",
+                "r": ("Cuatro que ya usás en castellano. *Συν-* es «co-»: ***συν**εργάζομαι*, colaborar. "
+    "Delante de *φ*, *π* o *β* se escribe *συμ-*: ***συμ**φωνώ*, estar de acuerdo. *Προ-* es "
+    "«pre-»: ***προ**βλέπω*, prever. *Υπερ-* es «hiper-»: ***υπερ**βάλλω*, exagerar. *Αντι-* "
+    "es «contra»: ***αντι**δράω*, reaccionar."),
                 "table": {"head": ["Prefijo", "Castellano", "Presente", "Aoristo"], "rows": [
                     ["συν-", "con-, co-", "συνεργάζομαι", "συνεργάστηκα (να συνεργαστώ)"],
                     ["προ-", "pre-, pro-", "προβλέπω", "προέβλεψα (να προβλέψω)"],
@@ -141,7 +144,12 @@ WEEK = {
             },
             {
                 "h": "Η ποιότητα: la «-dad» del castellano",
-                "r": "Nuestro «-dad» es *-τητα*, siempre femenino: *δυνατός*, *η δυνατό**τητα***, la posibilidad; *η ποιό**τητα***, la calidad; *η ποσό**τητα***, la cantidad; *η ταχύ**τητα***, la velocidad.",
+                "r": ("Muchas palabras que en castellano terminan en «-dad» terminan en griego en *-τητα*, y "
+    "son siempre femeninas. De *δυνατός* sale *η δυνατό**τητα***, la posibilidad. De "
+    "*ταχύς*, veloz, sale *η ταχύ**τητα***, la velocidad."),
+  "p": [("Dos salen de preguntas que ya sabés. De *πόσο*, cuánto, sale *η ποσό**τητα***, la "
+     "cantidad. De *ποιος*, cuál, sale *η ποιό**τητα***, la calidad."),
+    "«De buena calidad» va sin «de», y cambian las dos palabras: *καλ**ής** ποιότητ**ας***."],
                 "table": {"head": ["Adjetivo", "Sustantivo", "Castellano"], "rows": [
                     ["ποιος", "η ποιότητα", "la calidad"],
                     ["πόσος", "η ποσότητα", "la cantidad"],
@@ -157,7 +165,8 @@ WEEK = {
                     ["Το όνειρο είναι ωραίο, αλλά η *πραγματικότητα* είναι άλλη.", "El sueño es lindo, pero la realidad es otra."],
                     ["Μια μικρή *ποσότητα* ζάχαρης φτάνει.", "Alcanza con una cantidad chica de azúcar."],
                 ],
-                "warn": "*Ποι-* sale de «cuál» y es la calidad. *Ποσ-* sale de «cuánto» y es la cantidad.",
+                "warn": ("*Ποιότητα* y *ποσότητα* se diferencian en una sola letra. Buscá la pregunta de adentro: "
+    "*ποι-* es «cuál», y es la calidad. *Ποσ-* es «cuánto», y es la cantidad."),
                 "q": [
                     q("«La cantidad» es…", "η ποσότητα", ["η ποσότητα", "η ποιότητα", "η ισότητα"],
                       why="*ποσότητα* sale de *πόσο*, «cuánto»; *ποιότητα*, de *ποιος*, es la calidad."),
@@ -198,6 +207,8 @@ WEEK = {
             {
                 "h": "Diminutivos: -άκι, -ούλα, -ίτσα",
                 "r": "Nuestro «-ito» es *-άκι*, y todo pasa a ser de *το*: *ο σκύλος*, ***το** σκυλ**άκι***; *ο καφές*, ***το** καφεδ**άκι***. Los femeninos también pueden llevar *-ούλα* o *-ίτσα*, y siguen siendo femeninos: *η γατ**ούλα***.",
+  "p": [("Para agrandar está *-άρα*, y siempre es femenina: *η ομάδα*, el equipo; *η "
+     "ομαδ**άρα***, ¡qué equipazo! Se dice con entusiasmo, no en un texto formal.")],
                 "table": {"head": ["Palabra", "Diminutivo", "Plural"], "rows": [
                     ["ο σκύλος", "το σκυλάκι", "τα σκυλάκια"],
                     ["ο καφές", "το καφεδάκι", "τα καφεδάκια"],
@@ -222,7 +233,9 @@ WEEK = {
             },
             {
                 "h": "Palabras compuestas: ασπρόμαυρος, μακρυμάλλης",
-                "r": "Dos palabras se pegan con una *-ο-* en el medio: *άσπρος* y *μαύρος* hacen *ασπρ**ό**μαυρος*, blanco y negro; *αλάτι* y *πιπέρι*, *αλατ**ο**πίπερο*. Nosotros usamos una «i»: «pelirrojo».",
+                "r": ("Casi siempre dos palabras se pegan con una *-ο-* en el medio: *άσπρος* y *μαύρος* hacen "
+    "*ασπρ**ό**μαυρος*, blanco y negro; *αλάτι* y *πιπέρι*, *αλατ**ο**πίπερο*. Nosotros "
+    "usamos una «i»: «pelirrojo». A veces la *-ο-* no está: *μακρυμάλλης*, de pelo largo."),
                 "table": {"head": ["Piezas", "Compuesto", "Castellano"], "rows": [
                     ["άσπρος + μαύρος", "ασπρόμαυρος", "blanco y negro"],
                     ["το αλάτι + το πιπέρι", "το αλατοπίπερο", "la sal y la pimienta"],
@@ -465,7 +478,7 @@ WEEK = {
             ],
             "vf": [
                 ["Για τους γιατρούς της εποχής του Ιπποκράτη, κρίση ήταν η στιγμή που μια αρρώστια αλλάζει δρόμο.", "σωστό"],
-                ["Ο Τόμας Μορ έγραψε την «Ουτοπία» στα ελληνικά.", "λάθος", "έγραψε στα λατινικά ένα βιβλίο"],
+                ["Ο Τόμας Μορ έγραψε την «Ουτοπία» στα ελληνικά.", "λάθος", "Το 1516 ο Άγγλος Τόμας Μορ έγραψε στα λατινικά ένα βιβλίο"],
                 ["Ο Τόμας Μορ έγραψε και άλλα βιβλία.", "δεν αναφέρεται"],
                 ["Στην αρχή η λέξη «οικονομία» ήταν για τις τράπεζες.", "λάθος", "Στην αρχή δεν είχε σχέση με τις τράπεζες"],
                 ["Για τον Πλάτωνα, βλέπουμε τις ιδέες με τα μάτια.", "λάθος", "δεν τις βλέπουμε με τα μάτια αλλά με τη σκέψη"],

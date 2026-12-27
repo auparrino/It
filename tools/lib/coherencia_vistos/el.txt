@@ -5,7 +5,7 @@ s2 b8 «Από πού είσαι; — de dónde sos, y el usted» | Από πο�
 s12 b7 «Cuándo y por cuánto tiempo» | la semana que viene | es «την άλλη εβδομάδα»; ahí se pregunta qué quiere decir μεθαύριο, «pasado mañana»
 s16 b6 «Regalos, fiestas y deudas» | Σου χρωστάω δέκα ευρώ. | es «te debo»; ahí se pide «me debés», que cambia quién debe y a quién
 s26 b5 «Θα γράφω ή θα γράψω;: una vez o seguido» | θα σου γράψω | vale para una vez; ahí la consigna dice «todos los días»
-s38 b1 «Να ζήσεις, να σας ζήσει: las bendiciones de la vida» | Να τα εκατοστήσεις! | es un deseo de cumpleaños; ahí se les desea algo a los novios
+s38 b1 «Να ζήσεις, να σας ζήσει: las bendiciones de la vida» | Να τα εκατοστίσεις! | es un deseo de cumpleaños; ahí se les desea algo a los novios
 s40 b0 «Εν τω μεταξύ, εν πάση περιπτώσει: las expresiones fijas» | εκ των υστέρων | existe y es «a posteriori»; ahí se pide «en todo caso»
 s42 b3 «Φέρεται να: el «habría renunciado» del rumor» | Ο υπουργός παραιτήθηκε. | lo da como un hecho; ahí se pide el rumor, «habría renunciado»
 el01-045 | Καληνύχτα! Τα λέμε! | es una despedida; ahí hay que contestar «¿cómo andás?»
@@ -50,3 +50,4 @@ el26-057 | Δεν του το είπα. | acá se lo dijo a ella
 el26-057 | Εγώ δεν του το είπα. | acá se lo dijo a ella
 el26-057 | Αυτό δεν του το είπα. | acá se lo dijo a ella
 el26-057 | Δεν του το 'πα. | acá se lo dijo a ella
+s38 b1 «Να ζήσεις, να σας ζήσει: las bendiciones de la vida» | Να σας ζήσει! | está bien dicha, pero es para los papás de un bebé: ahí se les habla a los novios

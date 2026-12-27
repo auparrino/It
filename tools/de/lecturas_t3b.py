@@ -168,7 +168,7 @@ Das Werk blieb trotzdem im Museum stehen, mit seiner gereinigten Wanne. Und wer 
       [["¿Por qué la mujer limpió la batea?", "porque para ella estaba sucia", "porque se lo pidió el museo", "porque se le cayó agua adentro"],
        ["¿Qué había pasado en Düsseldorf en 1986?", "también limpiaron una obra", "también robaron una obra", "también se quemó una obra"],
        ["¿Qué quiere hacer pensar el texto?", "que no siempre se ve qué es arte", "que el arte moderno no vale nada", "que hay que limpiar menos los museos"]],
-      [["Das Werk war 800 000 Euro wert.", R], ["Die Putzfrau musste das Werk bezahlen.", N], ["Das Werk von Beuys stand in Dortmund.", F, "1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt."], ["Es gab eine Regel für das Putzpersonal.", R], ["Kippenberger ist in Dortmund geboren.", N]],
+      [["Das Werk war 800 000 Euro wert.", R], ["Die Putzfrau musste das Werk bezahlen.", N], ["Das Werk von Beuys stand in Dortmund.", F, "1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt. Leider war auch sie Kunst, ein Werk von Joseph Beuys."], ["Es gab eine Regel für das Putzpersonal.", R], ["Kippenberger ist in Dortmund geboren.", N]],
       ["Tocá los participios que describen una cosa o a alguien", "getrockneten erschrockene strahlend gemalte lesende vergessener putzende geltende gereinigten"])],
     34: [_l("🔋", "Ein Prozent", "obwohl, trotzdem, sodass, so … dass, indem, ohne … zu, statt … zu", """
 Um neun Uhr morgens hatte Felix noch ein Prozent Akku. Um 9:04 Uhr war das Handy tot, und das Ladekabel lag in Hamburg.

@@ -61,7 +61,11 @@ WEEK = {
             },
             {
                 "h": "muss, dürfte, kann, könnte",
-                "r": "De más a menos seguro. *Muss*, casi seguro: *er **muss** krank sein*. *Dürfte*, probablemente. *Kann* o *könnte*, puede ser. Y *kann nicht*, no puede ser.",
+                "r": ("Van de más a menos seguro. Con *muss* estás casi seguro: *er **muss** krank sein*, debe "
+    "de estar enfermo. Con *dürfte* es probable: *er **dürfte** krank sein*, probablemente "
+    "esté enfermo. Con *kann* o *könnte* puede ser: *er **könnte** krank sein*, puede ser "
+    "que esté enfermo."),
+  "p": ["Si algo te parece imposible, va *kann nicht*: *das **kann nicht** stimmen*, eso no puede ser cierto."],
                 "ex": [
                     ["Sein Auto steht vor der Tür. Er *muss* zu Hause sein.", "Su auto está en la puerta. Seguro que está en casa."],
                     ["Die Reparatur *dürfte* etwa 500 Euro kosten.", "La reparación probablemente cueste unos 500 euros."],
@@ -69,7 +73,8 @@ WEEK = {
                     ["Das *kann* sein.", "Puede ser."],
                     ["Das *kann nicht* stimmen!", "¡Eso no puede ser cierto!"],
                 ],
-                "warn": "*Er **muss nicht** krank sein* no lo descarta: es «no necesariamente está enfermo». Para descartarlo, *er **kann nicht** krank sein*.",
+                "warn": ("*Er **muss nicht** krank sein* no lo descarta: es «no necesariamente está enfermo». "
+    "Para descartarlo se dice *er **kann nicht** krank sein*, no puede estar enfermo."),
                 "more": [
                     "*dürfte* nunca aparece como *darf* con este sentido: *Er darf krank sein* sería «tiene permiso para estar enfermo».",
                     "La pregunta típica para especular: *Wer könnte das sein?* (¿Quién podrá ser?)",
@@ -130,7 +135,7 @@ WEEK = {
                 ],
                 "warn": "*Er **soll** reich sein*, lo dicen los demás. *Er **will** reich sein*, lo dice él.",
                 "q": [
-                    q("*Er will den ganzen Abend zu Hause gewesen sein.* ¿Quién lo afirma?", "él mismo", ["él mismo", "otras personas", "el que habla"],
+                    q("*Er will den ganzen Abend zu Hause gewesen sein.* ¿Quién lo afirma?", "él mismo", ["él mismo", "otras personas", "el que escribe la frase"],
                       why="*will* + infinitivo perfecto es su propia versión, y uno la escucha con dudas. Lo que dicen otros va con *soll*."),
                     q("«Ella asegura haber pagado la cuenta»: *Sie ___ die Rechnung bezahlt haben.*", "will", ["will", "soll", "dürfte"],
                       why="«Asegura» de sí misma: *will … bezahlt haben*. Con *soll* lo contarían otros."),

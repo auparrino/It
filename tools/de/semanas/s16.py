@@ -28,7 +28,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Más … que: -er als",
-                "r": "Para comparar, el alemán no dice «más»: agrega **-er** al adjetivo y usa **als** (que). Sirve igual para adverbios.",
+                "r": ("Para comparar, el alemán no dice «más»: agrega **-er** al adjetivo y usa **als** (que). "
+    "Sirve igual para contar cómo se hace algo: *er läuft schnell**er***, corre más rápido."),
                 "table": {"head": ["Adjetivo", "Comparativo"], "rows": [
                     ["klein", "kleiner"],
                     ["schnell", "schneller"],
@@ -99,7 +100,9 @@ WEEK = {
             {
                 "h": "El superlativo: am …-sten",
                 "r": "«El más rápido», después del verbo, es *am schnell**sten***: se le pone *am* adelante y *-sten* atrás.",
-                "p": ["Si la palabra termina en *t*, *d*, *s*, *ß* o *z*, se mete una *e* para poder decirlo: *am heiß**e**sten*, *am kält**e**sten*. *Groß* no la lleva: *am größten*."],
+                "p": [("Si la palabra termina en *t*, *d*, *s*, *ß* o *z*, casi siempre se mete una *e* para "
+     "poder decirlo: *am heiß**e**sten*, *am kält**e**sten*. *Groß* no la lleva: *am "
+     "größten*. Tampoco *spannend*: *am spannendsten*.")],
                 "ex": [
                     ["Im Juli ist es hier *am heißesten*.", "En julio es cuando más calor hace acá."],
                     ["Der Zug ist schnell, aber das Flugzeug ist *am schnellsten*.", "El tren es rápido, pero el avión es el más rápido."],
@@ -142,7 +145,7 @@ WEEK = {
             {
                 "h": "Delante del sustantivo: die größte Stadt",
                 "r": "Si «el más grande» va delante de la cosa, se cae el *am* y manda el artículo: *Berlin ist **die größte** Stadt*. La terminación es la de siempre, la de la semana 15.",
-                "p": ["Con «más grande» también: *ich nehme den billiger**en** Pullover*, me llevo el más barato de los dos."],
+                "p": ["Con la forma de «más» también: *ich nehme den billiger**en** Pullover*, me llevo el más barato de los dos."],
                 "ex": [
                     ["Berlin ist *die größte* Stadt in Deutschland.", "Berlín es la ciudad más grande de Alemania."],
                     ["Der Winter ist *die kälteste* Jahreszeit.", "El invierno es la estación más fría."],
@@ -166,7 +169,8 @@ WEEK = {
             },
             {
                 "h": "¿Qué tiempo hace?",
-                "r": "Para el tiempo se empieza con *es*: *es regnet*, llueve; *es schneit*, nieva; *es ist kalt*, hace frío. Nuestro «hace» no se traduce.",
+                "r": ("Para hablar del tiempo muchas veces se empieza con *es*. *Es regnet* es «llueve», *es "
+    "schneit* es «nieva» y *es ist kalt*, «hace frío». Nuestro «hace» no se traduce."),
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Wie ist das Wetter?", "¿Cómo está el tiempo?"],
                     ["Die Sonne scheint.", "Hay sol."],
@@ -178,7 +182,8 @@ WEEK = {
                     ["Es sind 30 Grad.", "Hace 30 grados."],
                 ]},
                 "warn": "«Tengo frío» es *mir ist kalt*, a mí me es frío. *Ich bin kalt* quiere decir que sos una persona fría.",
-                "tip": "Bajo cero: *minus fünf Grad*. Y *das Wetter* es el tiempo de hoy; *das Klima*, el de todo el año.",
+                "tip": ("«Cinco grados bajo cero» se dice *minus fünf Grad*. Y hay dos palabras para el tiempo: "
+    "*das Wetter* es el que hace hoy, y *das Klima*, el de todo el año."),
                 "q": [
                     q("¿Cómo decís «Llueve»?", "Es regnet.", ["Es regnet.", "Es macht Regen.", "Es ist regnet."],
                       why="El tiempo usa un verbo propio: *Es regnet*. No hay «hacer», y *ist* no se le suma."),
@@ -212,7 +217,9 @@ WEEK = {
             },
             {
                 "h": "Si sabés inglés: las letras que se cambian",
-                "r": "El alemán y el inglés son parientes, y algunas letras cambian siempre igual: donde el inglés tiene **d**, el alemán tiene **t** (*day*, *Tag*). Con cinco cambios adivinás cientos de palabras.",
+                "r": ("El alemán y el inglés son parientes, y algunas letras cambian casi siempre igual: donde "
+    "el inglés tiene **d**, el alemán suele tener **t** (*day*, *Tag*). Con los seis cambios "
+    "de la tabla adivinás cientos de palabras."),
                 "table": {"head": ["Inglés → alemán", "Ejemplos", "Es"], "rows": [
                     ["t → z (al principio)", "ten → zehn · tongue → die Zunge", "diez, la lengua"],
                     ["t → ss", "water → das Wasser · eat → essen", "el agua, comer"],

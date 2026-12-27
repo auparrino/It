@@ -1,0 +1,8 @@
+# 12
+P | ¿Qué falta? | Compro ___ pane. (un poco de) | del / il / di | No decís cuánto: *del pane*.
+P | ¿Qué falta? Puede ser que nada. | Non ho ___ fratelli. (hermanos) | nada / dei / i | Con *non*, no va nada.
+Q | Decí que no hay. | C'è del pane. → Non c'è ___. | pane | Con *non*, el *del* se va.
+H | C'è ___ acqua in frigo. (un poco de) | dell' | *L'acqua*: el artículo se acorta, y *dell'* también.
+T | Compro un poco de pan. | Compro del pane. ~ Compro un po' di pane. ~ Io compro del pane. ~ Compro un poco di pane. | *Del pane*, o *un po' di pane*.
+# 13
+X | Ho qualche {amici=amico} a Roma. | *Qualche* va siempre con la palabra en singular.

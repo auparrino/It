@@ -887,7 +887,7 @@ ITEMS = [
     dict(id="rf-46-20", type="choice", topic="costruzioni", level="C1",
          prompt=CE, stem="Non me la ___ di guidare di notte.",
          options=["sento", "sente", "sentono"], answer="sento",
-         note="*sentirsela (di)* = «animarse, sentirse capaz»: *se* y *la* fijos (*non me la sento*)."),
+         note="*Sentirsela (di)* es «animarse, sentirse capaz». El *la* no cambia nunca, y delante va *me, te, se* según quién: *non me la sento*, *non te la senti*."),
     dict(id="rf-46-21", type="choice", topic="costruzioni", level="C1",
          prompt=CE, stem="Se la prende ___: arriva sempre in ritardo.",
          options=["comoda", "comodo", "comodamente"], answer="comoda",

@@ -56,6 +56,27 @@
     var c = Rv.choice({ id: it.id, type: "cloze", prompt: it.prompt, stem: it.stem, answer: a, accept: it.accept || [a] }, { week: it.week || it.wk || 52 });
     return c && c.options.length >= 3 ? c.options : it.options;
   }
+  /* A dictation, without writing it: what is heard is put together with its own
+     words and two more that sound like one of them (real words of the course).
+     One or two words are still written: there the spelling is what is learnt. */
+  var OIDAS = null;
+  function oidoFichas(it, map) {
+    if (!it || it.type !== "dictation" || !Frasi || !Frasi.tileWords) return it;
+    var own = Frasi.tileWords(it.answer), key = function (w) { return Frasi.words(w).join(" "); };
+    if (own.length < 3) return it;
+    if (!OIDAS) {
+      OIDAS = {};
+      Object.keys(map || {}).forEach(function (id) { var x = map[id]; if (x && (x.type === "translate" || x.type === "dictation") && x.dir !== "it-es") Frasi.tileWords(x.answer).forEach(function (w) { if (w.length > 2 && /^\p{L}+$/u.test(w)) OIDAS[w] = key(w); }); });
+      OIDAS = Object.keys(OIDAS).map(function (w) { return [w, OIDAS[w]]; });
+    }
+    var have = {}, near = []; own.forEach(function (w) { have[key(w)] = 1; });
+    own.forEach(function (w) {
+      var k = key(w); if (k.length < 3) return;
+      OIDAS.forEach(function (o) { if (!have[o[1]] && Math.abs(o[1].length - k.length) < 2 && o[1][0] === k[0] && Engine.editDistance(o[1], k) === 1) near.push(o); });
+    });
+    var extra = []; shuffle(near).forEach(function (o) { if (extra.length < 2 && !have[o[1]]) { have[o[1]] = 1; extra.push(o[0]); } });
+    return Object.assign({}, it, { type: "tiles", oido: true, tiles: shuffle(own.concat(extra)), prompt: "Escuchá y armá lo que oís." + (extra.length ? " Sobran " + (extra.length === 1 ? "una ficha" : "dos fichas") + "." : ""), prompt_es: "" });
+  }
   function mixOptions(it) {
     if (!it || !it.options || it.options.length < 2 || it.mixed) return it;
     var yes = String((root.LANG && root.LANG.exam && root.LANG.exam.yes) || "").toLowerCase();
@@ -416,7 +437,7 @@
     var cards = (state && state.cards) || {}, recog = (state && state.recog) || {};
     return list.map(function (it) {
       // phrases have their own ladder (tiles → memory): left alone
-      if (!it || cards[it.id] || recog[it.id] || it.src === "frasi" || it.src === "lab" || it.src === "lettura") return it;
+      if (!it || cards[it.id] || recog[it.id] || it.src === "frasi" || it.src === "lab" || it.src === "lettura" || it.src === "taller") return it;
       return recognitionOf(it, pool || list, week) || it;
     });
   }
@@ -456,6 +477,8 @@
       (w.vocab || []).forEach(function (v) { VOC[v[0]] = { v: v, week: w.week }; });
       // the second set of the week («Más palabras»): to be recognised
       (w.mas || []).forEach(function (v) { if (!VOC[v[0]]) VOC[v[0]] = { v: v, week: w.week, mas: 1 }; });
+      // the third («Palabras para leer»): optional, to be recognised
+      (w.leer || []).forEach(function (v) { if (!VOC[v[0]]) VOC[v[0]] = { v: v, week: w.week, mas: 1 }; });
     });
   }
 
@@ -707,7 +730,7 @@
   function vocabWords(course, hasta) {
     if (VW[hasta]) return VW[hasta];
     var o = VW[hasta] = {};
-    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).concat(w.mas || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
+    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).concat(w.mas || [], w.leer || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
     return o;
   }
   // a word that is almost the Spanish one (pagare, cena): asking what it means asks nothing
@@ -751,13 +774,14 @@
      met on its card and asked what it means, half of them inside their
      example.  The ones Spanish gives away (evitare, dubbio) are asked the
      other way round: what they have to be learnt for is how they are written. */
-  function masLeft(week, state) {
+  // which: "leer" for the third set of the week, «Palabras para leer»; if not, «Más palabras».
+  function masLeft(week, state, which) {
     var cards = (state && state.cards) || {};
-    return (week.mas || []).filter(function (v) { return !cards["v:" + v[0]]; }).map(function (v) { return v[0]; });
+    return (week[which || "mas"] || []).filter(function (v) { return !cards["v:" + v[0]]; }).map(function (v) { return v[0]; });
   }
-  function masSession(course, week, state) {
+  function masSession(course, week, state, which) {
     if (!VOC) indexVocab(course);
-    var left = masLeft(week, state).filter(function (w) { return VOC[w]; }), all = (week.mas || []).map(function (v) { return v[0]; });
+    var left = masLeft(week, state, which).filter(function (w) { return VOC[w]; }), all = (week[which || "mas"] || []).map(function (v) { return v[0]; });
     var now = left.length ? apart(left).slice(0, Math.ceil(left.length / Math.ceil(left.length / 8))) : shuffle(all).slice(0, 8);
     now.sort(function (a, b) { return all.indexOf(a) - all.indexOf(b); });
     return now.map(function (w, k) { return vocabItem(w, state, clara(w), k % 2 === 1); }).filter(Boolean);
@@ -1129,7 +1153,7 @@
     if (Banca && id.indexOf("b:") === 0) return Banca.item(id);
     if (Duelli && id.indexOf("duel:") === 0) return Duelli.reviewItem(id);
     if (root.Finos && /^(oido|calco):/.test(id)) return root.Finos.reviewItem(id);
-    if (root.Taller && /^(lug|fza|crece):/.test(id)) return root.Taller.reviewItem(id);
+    if (root.Taller && /^(lug|fza|crece|pieza|rsp|crt|crl|may):/.test(id)) return root.Taller.reviewItem(id);
     if (root.Sentido && id.indexOf("sent:") === 0) return root.Sentido.reviewItem(id);
     if (root.Expediente && id.indexOf("caso:") === 0) return root.Expediente.reviewItem(id);   // a paper of a case misread
     if (root.Verbos && id.indexOf("verb:") === 0) return root.Verbos.reviewItem(id);
@@ -1154,7 +1178,7 @@
                !(id.indexOf("own:ct:") === 0 && (state.own[id].it || {}).prompt !== "Completá la palabra")) ||
               (Banca && Banca.loaded() && id.indexOf("b:") === 0 && Banca.item(id)) ||
               (root.Finos && /^(oido|calco):/.test(id) && !!root.Finos.reviewItem(id)) ||
-              (root.Taller && /^(lug|fza|crece):/.test(id) && !!root.Taller.reviewItem(id)) ||
+              (root.Taller && /^(lug|fza|crece|pieza|rsp|crt|crl|may):/.test(id) && !!root.Taller.reviewItem(id)) ||
               (root.Sentido && id.indexOf("sent:") === 0 && !!root.Sentido.reviewItem(id)) ||
               (root.Expediente && id.indexOf("caso:") === 0 && !!root.Expediente.reviewItem(id)) ||
               (root.Verbos && id.indexOf("verb:") === 0 && !!root.Verbos.reviewItem(id)) ||
@@ -1278,6 +1302,11 @@
     return k;
   }
   var CHOSEN = { choice: 1, scopri: 1, garden: 1, listen: 1, tiles: 1 };
+  function propiosDe(wk, n) {
+    var T = root.Taller, all = [];
+    (T.PIEZA || []).forEach(function (p) { if (p.week === wk) all = all.concat(T.pasa(p.id)); });
+    return shuffle(all).slice(0, n);
+  }
   function buildDomina(course, week, state, opts) {
     opts = opts || {};
     var full = !opts.size || opts.size >= DOMINA_SIZE;
@@ -1305,6 +1334,14 @@
       if (r && clave(r) !== clave(it) && huecos[clave(r)]) r = null;
       if (r) { chosen++; delete r.recogNote; huecos[clave(r)] = 1; }
       return r || it;
+    });
+    out = shuffle(out);
+    // What is the language's own (the Taller's «¿qué va acá?» of this week) is asked too: up to
+    // two, in the place of others to choose, in the full session
+    if (full && root.Taller) propiosDe(week.week, 2).forEach(function (it) {
+      var k = out.findIndex(function (x) { return (x.options || CHOSEN[x.type]) && x.src !== "taller"; });
+      // (the same sentence is not asked twice, whatever its gap)
+      if (k >= 0 && !out.some(function (x) { return norm(x.stem || "") === norm(it.stem || "") || norm(String(x.stem || "").replace(/_{3,}/, x.answer || "")) === norm(it.say || ""); })) out[k] = it;
     });
     out = shuffle(out);
     // A few rules of a month ago or more, written, with new sentences
@@ -1377,8 +1414,11 @@
     var intros = [], drills = [], filler = review.slice();
     // a package without phrase scenes yet (a language that is starting):
     // the words of the week take their place
-    var noScenes = !Frasi || !Frasi.SCENES || !Frasi.SCENES.length;
-    if (noScenes && week) vocabSession(course, week, state, 3).forEach(function (it) { if (!seenIds[it.id]) { filler.push(it); seenIds[it.id] = true; } });
+    // (or whose first scene opens later: Greek, week 2)
+    var noScenes = !Frasi || !Frasi.SCENES || !Frasi.SCENES.length ||
+      !Frasi.openScenes(Math.min((state && state.unlocked) || 1, 52)).length;
+    // (and beside them where there is no conjugator yet: German)
+    if ((noScenes || !Conj) && week) vocabSession(course, week, state, 3).forEach(function (it) { if (!seenIds[it.id]) { filler.push(it); seenIds[it.id] = true; } });
     if (!noScenes) {
       var sc = nextScene(state);
       Frasi.ofScene(sc.id).filter(function (f) {
@@ -1450,7 +1490,7 @@
 
   var api = {
     shuffle: shuffle,
-    mixOptions: mixOptions,
+    mixOptions: mixOptions, oidoFichas: oidoFichas,
     sample: sample,
     itemsById: itemsById,
     conjugationDrill: conjugationDrill,

@@ -109,7 +109,11 @@ WEEK = {
             },
             {
                 "h": "No entender nada: Bahnhof, Schlauch y… España",
-                "r": "***Ich verstehe nur Bahnhof***, no entiendo nada. ***Ich stehe auf dem Schlauch***, no caigo. ***Das kommt mir spanisch vor***, me parece raro. Y cuando por fin caés, ***der Groschen ist gefallen***.",
+                "r": ("Si no entendés nada, decís ***ich verstehe nur Bahnhof***, «solo entiendo *estación*». "
+    "Si no caés, ***ich stehe auf dem Schlauch***, «estoy parado en la manguera». Si algo te "
+    "parece raro, ***das kommt mir spanisch vor***, «me suena a español»."),
+  "p": [("Y cuando por fin caés, decís ***der Groschen ist gefallen***, «cayó la moneda». Es "
+     "nuestro «me cayó la ficha».")],
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["Ich verstehe nur Bahnhof.", "no entiendo nada", "me suena a chino"],
                     ["auf dem Schlauch stehen", "no caer, estar bloqueado", "no caer"],
@@ -123,7 +127,8 @@ WEEK = {
                     ["Dass er plötzlich so freundlich ist, *kommt mir spanisch vor*.", "Que de repente sea tan amable me resulta sospechoso."],
                     ["Ach so! Jetzt *ist der Groschen gefallen*.", "¡Ah, ahora me cayó la ficha!"],
                 ],
-                "tip": "Su *Groschen* era la monedita de diez *Pfennig* de los viejos aparatos automáticos: misma imagen que nuestra ficha de teléfono, otra moneda.",
+                "tip": ("El *Groschen* era la monedita de diez *Pfennig* de los viejos aparatos automáticos. Es "
+    "la misma imagen que nuestra ficha de teléfono, con otra moneda."),
                 "q": [
                     q("*Ich verstehe nur Bahnhof* significa…", "no entiendo nada", ["no entiendo nada", "solo entiendo de trenes", "me parece raro"],
                       why="De todo lo que oye solo reconoce «estación». Se dice de lo que no se entiende, no de trenes."),
@@ -133,7 +138,10 @@ WEEK = {
             },
             {
                 "h": "Meter la pata, dar en el clavo",
-                "r": "***Ins Fettnäpfchen treten***, meter la pata. ***Den Nagel auf den Kopf treffen***, dar en el clavo. ***Um den heißen Brei herumreden***, andar con vueltas.",
+                "r": ("«Meter la pata» es ***ins Fettnäpfchen treten***, pisar el platito de la grasa. «Dar en "
+    "el clavo» es ***den Nagel auf den Kopf treffen***, pegarle al clavo en la cabeza. "
+    "«Andar con vueltas» es ***um den heißen Brei herumreden***, hablar alrededor de la "
+    "papilla caliente."),
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["ins Fettnäpfchen treten", "decir o hacer algo inoportuno", "meter la pata"],
                     ["um den heißen Brei herumreden", "no ir al grano", "andar con vueltas"],
@@ -219,7 +227,9 @@ WEEK = {
             {
                 "h": "Wer …, (der) …: el que…",
                 "r": "«El que ríe último» es ***wer** zuletzt **lacht***, con el verbo al final. Después sigue el otro verbo: ***wer** zuletzt lacht, **lacht** am besten*.",
-                "p": ["Si a esa persona le pasa algo con dativo, empieza con *wem*, y después se la retoma con *der*: ***wem** das nicht passt, **der** kann gehen*, al que no le guste, que se vaya."],
+                "p": [("Si a esa persona le pasa algo con dativo, empieza con *wem*. Después se la retoma según "
+     "lo que haga en la segunda parte: ***wem** das nicht passt, **der** kann gehen*, al que "
+     "no le guste, que se vaya.")],
                 "table": {"head": ["Parte con wer", "Principal", "Castellano"], "rows": [
                     ["Wer zuletzt lacht,", "lacht am besten.", "El que ríe último ríe mejor."],
                     ["Wer rastet,", "*der* rostet.", "El que se detiene se oxida."],
@@ -286,7 +296,7 @@ WEEK = {
                [
                 "groß",
                 "riesengroß",
-                "un gigante"
+                "gigantesco"
                ]
               ]
              },

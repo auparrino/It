@@ -992,7 +992,7 @@
         ["O que é um heterônimo, segundo o texto?", ["um autor inventado por inteiro", "um amigo poeta de Lisboa", "um nome falso para publicar", "um personagem de romance"], "um autor inventado por inteiro"],
         ["O que os especialistas descobriram sobre o «dia triunfal»?", ["que Caeiro já existia antes", "que os poemas eram de Reis", "que ele exagerou a história", "que ele o viveu em 1935"], "que ele exagerou a história"],
         ["De quem vem «Navegar é preciso»?", ["de Bernardo Soares", "do general Pompeu", "de Caetano Veloso", "de Luís de Camões"], "do general Pompeu"],
-        ["O que quer dizer «preciso» nessa frase?", ["impossível", "perigoso", "exato", "necessário"], "necessário"]
+        ["O que Pessoa deixou numa arca?", ["mais de 25 mil papéis", "um diário de 1914", "as cartas de Plutarco", "a coleção de Horácio"], "mais de 25 mil papéis"]
       ],
       hunt: { label: "Toque nos sobrenomes dos heterônimos", targets: ["caeiro", "reis", "campos", "soares"] } },
 

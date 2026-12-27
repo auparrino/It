@@ -2,6 +2,206 @@
  "week": 32,
  "level": "B2",
  "fuente": "w-32",
+ "ascolto": {
+  "title": "Der Zaun kommt zur Sprache",
+  "genre": "Sitzung im Gartenverein",
+  "es": "En Alemania mucha gente de la ciudad alquila una quinta chiquita en un club de jardines, con reglas para todo. En la reunión de hoy, el señor Brandl se queja de lo que armó su vecina nueva.",
+  "speakers": [
+   "Frau Yilmaz, Vorsitzende",
+   "Herr Brandl",
+   "Nele, seine neue Nachbarin"
+  ],
+  "sexes": [
+   "f",
+   "m",
+   "f"
+  ],
+  "turns": [
+   [
+    "A",
+    "So, liebe Gartenfreunde, kommen wir zum letzten Punkt der Tagesordnung: der Zaun zwischen Garten zwölf und Garten dreizehn. Herr Brandl, Sie wollten das zur Sprache bringen."
+   ],
+   [
+    "B",
+    "Allerdings! Seit vierzig Jahren gilt bei uns die Regel: höchstens ein Meter zwanzig. Und auf Nummer dreizehn steht jetzt so ein, na ja, so ein Ding aus Ästen, fast zwei Meter hoch!"
+   ],
+   [
+    "C",
+    "Das ist eine Hecke aus totem Holz, Herr Brandl. Da wohnen Igel drin."
+   ],
+   [
+    "B",
+    "Das ist ein Haufen Holz!"
+   ],
+   [
+    "A",
+    "Moment mal, bitte einer nach dem anderen. Nele, möchten Sie dazu Stellung nehmen?"
+   ],
+   [
+    "C",
+    "Gern. Also, von den ein Meter zwanzig wusste ich ehrlich gesagt nichts. Mir hat ja keiner Bescheid gesagt. Und ich finde, wir sollten mehr Rücksicht auf die Tiere nehmen."
+   ],
+   [
+    "B",
+    "Und wer nimmt Rücksicht auf mich? Seit drei Wochen haben meine Tomaten keine Sonne mehr!"
+   ],
+   [
+    "C",
+    "Oh. Die Tomaten? Das ist natürlich was anderes. Warum haben Sie denn nichts gesagt?"
+   ],
+   [
+    "B",
+    "Ich habe doch laut genug gehustet."
+   ],
+   [
+    "A",
+    "Husten ist aber kein Antrag, Herr Brandl."
+   ],
+   [
+    "C",
+    "Wissen Sie was? Ich mache die Hecke morgen niedriger. Ein Meter zwanzig, versprochen. Und die Igel bekommen bei mir hinten ein neues Haus."
+   ],
+   [
+    "B",
+    "Hm. Na ja. So schlimm sind die Igel ja auch nicht. Die fressen wenigstens die Schnecken."
+   ],
+   [
+    "A",
+    "Das klingt doch nach einem Kompromiss! Dann müssen wir heute ja gar keine Entscheidung mehr treffen."
+   ],
+   [
+    "B",
+    "Doch, doch. Ich möchte noch einen Antrag stellen."
+   ],
+   [
+    "A",
+    "Jetzt noch? Herr Brandl, es ist halb zehn."
+   ],
+   [
+    "B",
+    "Es geht ganz schnell. Ich stelle den Antrag, dass die Igel bleiben. Und dass man neuen Mitgliedern in Zukunft vorher Bescheid sagt."
+   ],
+   [
+    "A",
+    "Wer ist dafür? Alle. Schön, dann kommt das so ins Protokoll."
+   ],
+   [
+    "C",
+    "Danke, Herr Brandl! Und darf ich Sie noch um etwas bitten? Allein schaffe ich das morgen mit der Hecke nicht."
+   ],
+   [
+    "B",
+    "Um acht bin ich da. Ich bringe die Säge mit. Und Tomaten, falls noch welche rot werden."
+   ],
+   [
+    "A",
+    "Das schreibe ich jetzt nicht ins Protokoll. Aber schade ist es schon: So eine Säge sagt manchmal mehr als zwei Stunden Sitzung."
+   ]
+  ],
+  "gloss": {
+   "zur": "(zur Sprache bringen) plantear, poner el tema sobre la mesa",
+   "allerdings": "¡ya lo creo!",
+   "höchstens": "como máximo",
+   "Ästen": "(der Ast) ramas",
+   "Hecke": "(die Hecke) cerco (de plantas o de ramas)",
+   "Igel": "(der Igel) erizos",
+   "Haufen": "(der Haufen) montón",
+   "stellung": "(Stellung nehmen zu) dar su opinión sobre algo",
+   "rücksicht": "(Rücksicht nehmen auf) tener consideración con",
+   "gehustet": "(husten) tosido",
+   "antrag": "(einen Antrag stellen) presentar una moción, un pedido",
+   "Schnecken": "(die Schnecke) caracoles, babosas",
+   "ja": "(so schlimm sind sie ja auch nicht) bueno, tan terribles no son",
+   "doch": "(Doch, doch) sí, sí: contradice un «no»",
+   "Säge": "(die Säge) serrucho",
+   "falls": "por si, si es que"
+  },
+  "questions": [
+   [
+    "Was ärgert Herrn Brandl am meisten?",
+    [
+     "Die Igel haben seine Tomaten gefressen",
+     "Nele hat ihn nie am Zaun gegrüßt",
+     "Seine Tomaten stehen im Schatten",
+     "Sein eigener Zaun ist zu niedrig"
+    ],
+    "Seine Tomaten stehen im Schatten"
+   ],
+   [
+    "Warum ist Neles Hecke zu hoch?",
+    [
+     "Sie kannte die Regel nicht",
+     "Sie wollte Herrn Brandl nicht sehen",
+     "Frau Yilmaz hatte es ihr erlaubt",
+     "Sie hatte falsch gemessen"
+    ],
+    "Sie kannte die Regel nicht"
+   ],
+   [
+    "Was meint Frau Yilmaz mit «Husten ist aber kein Antrag»?",
+    [
+     "Kranke sollen lieber zu Hause bleiben",
+     "Anträge schickt man mit der Post",
+     "Herr Brandl hat heute genug geredet",
+     "Man muss klar sagen, was man möchte"
+    ],
+    "Man muss klar sagen, was man möchte"
+   ],
+   [
+    "Wofür stimmen am Ende alle?",
+    [
+     "Die Zäune dürfen höher werden",
+     "Die Igel dürfen im Garten bleiben",
+     "Nele muss ihren Garten abgeben",
+     "Herr Brandl leitet die nächste Sitzung"
+    ],
+    "Die Igel dürfen im Garten bleiben"
+   ],
+   [
+    "Woran merkt man, dass der Streit vorbei ist?",
+    [
+     "Herr Brandl hilft Nele bei der Arbeit",
+     "Herr Brandl schenkt Nele seinen Garten",
+     "Nele will keine Tiere mehr im Garten",
+     "Beide unterschreiben das Protokoll"
+    ],
+    "Herr Brandl hilft Nele bei der Arbeit"
+   ]
+  ],
+  "vf": [
+   [
+    "Herr Brandl hatte schon vorher mit Nele über die Tomaten gesprochen.",
+    "falsch"
+   ],
+   [
+    "Nele will die Hecke niedriger machen.",
+    "richtig"
+   ],
+   [
+    "Nele hat zwei kleine Kinder.",
+    "steht nicht im Text"
+   ],
+   [
+    "Herr Brandl sieht am Ende auch etwas Gutes an den Igeln.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Seit drei Wochen haben meine Tomaten keine Sonne mehr!",
+    "Also, von den ein Meter zwanzig wusste ich ehrlich gesagt nichts.",
+    "Warum haben Sie denn nichts gesagt? […] Ich habe doch laut genug gehustet.",
+    "Ich stelle den Antrag, dass die Igel bleiben. […] Wer ist dafür? Alle.",
+    "Um acht bin ich da. Ich bringe die Säge mit."
+   ],
+   "vf": [
+    "Warum haben Sie denn nichts gesagt?",
+    "Ich mache die Hecke morgen niedriger.",
+    "",
+    "Die fressen wenigstens die Schnecken."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -44,5 +244,117 @@
   "t": "Eine Zeitschrift fragt: «Können Gesten in der Politik mehr bewirken als Worte?» Schreib einen Leserbrief: Nimm den Kniefall von Willy Brandt als Beispiel, sag, wie die Leute damals reagierten, nimm Stellung und nenn ein Beispiel von heute oder aus deinem Land.",
   "es": "Carta de lector sobre si los gestos pueden más que las palabras: el ejemplo de Brandt, cómo reaccionó la gente, tu posición y un ejemplo tuyo. Usá *eine Entscheidung treffen, eine Rolle spielen, zum Ausdruck bringen*.",
   "model": "Sehr geehrte Redaktion,\n\nSie fragen, ob Gesten in der Politik mehr bewirken als Worte. Meiner Meinung nach lautet die Antwort: manchmal schon.\n\nDas beste Beispiel ist der Kniefall von Willy Brandt in Warschau 1970. In Deutschland war er damals umstritten. Laut einer Umfrage fand fast die Hälfte der Befragten die Geste übertrieben, und die Opposition übte scharfe Kritik. Trotzdem hat sie eine größere Rolle gespielt als viele Reden. Den Vertrag kennt heute kaum noch jemand, das Bild kennen Millionen.\n\nDer Grund ist einfach: Brandt traf die Entscheidung in diesem Moment, und das hat man ihm geglaubt. Er brachte etwas zum Ausdruck, was man nicht sagen konnte. Eine geplante Geste mit zehn Kameras wirkt dagegen oft leer. Auch in Argentinien gibt es Politiker, die gern Kinder umarmen, sobald ein Fotograf in der Nähe ist. Daran erinnert sich niemand.\n\nEine Geste ersetzt keinen Vertrag. Aber ohne sie bleibt ein Vertrag nur Papier.\n\nMit freundlichen Grüßen\nDiego Ferrari"
+ },
+ "breve": {
+  "title": "Die Altstadt wird autofrei",
+  "genre": "Lokalnachrichten",
+  "es": "El informativo de una radio local: la ciudad decidió sacar los autos del centro histórico.",
+  "speaker": "Nachrichtensprecher",
+  "voice": 0,
+  "text": [
+   "Radio Nordstadt, die Nachrichten um acht. Der Stadtrat hat gestern Abend nach langer Diskussion eine Entscheidung getroffen: Die Altstadt wird autofrei. Die neue Regel tritt am 1. Mai in Kraft.",
+   "Vor der Abstimmung hatten vor allem die Geschäfte Kritik geübt. Die Stadt stellt nun am Stadtrand 300 kostenlose Parkplätze zur Verfügung. Von dort fährt alle zehn Minuten ein Bus ins Zentrum.",
+   "Für den Vorschlag stimmten 27 Mitglieder des Stadtrats, 19 waren dagegen. Eine wichtige Rolle spielte ein Kompromiss: Wer in der Altstadt wohnt, darf weiter mit dem Auto bis vor die Tür fahren, aber nur bis zehn Uhr morgens.",
+   "Fragen können die Bürger am Donnerstag stellen. Dann nimmt die Bürgermeisterin im Rathaus Stellung. Beginn ist um 18 Uhr 30, eine Anmeldung ist nicht nötig. Die nächsten Nachrichten hören Sie um neun."
+  ],
+  "tabella": [
+   [
+    "Tag, an dem die Regel in Kraft tritt",
+    "1. Mai",
+    [
+     "1 Mai",
+     "1.5.",
+     "am 1. Mai",
+     "erster Mai"
+    ]
+   ],
+   [
+    "Zahl der kostenlosen Parkplätze",
+    "300",
+    [
+     "dreihundert",
+     "300 Parkplätze"
+    ]
+   ],
+   [
+    "Der Bus fährt alle … Minuten",
+    "10",
+    [
+     "zehn",
+     "10 Minuten",
+     "alle zehn Minuten",
+     "alle 10 Minuten"
+    ]
+   ],
+   [
+    "Stimmen für den Vorschlag",
+    "27",
+    [
+     "siebenundzwanzig"
+    ]
+   ],
+   [
+    "Beginn am Donnerstag (Uhrzeit)",
+    "18.30",
+    [
+     "18:30",
+     "18.30 Uhr",
+     "18 Uhr 30",
+     "halb sieben",
+     "um halb sieben",
+     "6.30"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Die Geschäfte waren mit dem Plan nicht zufrieden.",
+    true
+   ],
+   [
+    "Die Parkplätze am Stadtrand kosten etwas.",
+    false
+   ],
+   [
+    "Wer dort wohnt, darf morgens noch mit dem Auto fahren.",
+    true
+   ],
+   [
+    "Der ganze Stadtrat war für den Vorschlag.",
+    false
+   ],
+   [
+    "Die Bürgermeisterin beantwortet am Donnerstag Fragen.",
+    true
+   ],
+   [
+    "Man muss sich für den Donnerstag anmelden.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Stadtrat": "(der Stadtrat) concejo deliberante",
+   "tritt": "(in Kraft treten) entrar en vigencia",
+   "kritik": "(Kritik üben an) criticar",
+   "verfügung": "(zur Verfügung stellen) poner a disposición",
+   "rolle": "(eine Rolle spielen) tener un papel, pesar"
+  },
+  "citas": {
+   "tabella": [
+    "Die neue Regel tritt am 1. Mai in Kraft.",
+    "300 kostenlose Parkplätze",
+    "Von dort fährt alle zehn Minuten ein Bus ins Zentrum.",
+    "Für den Vorschlag stimmten 27 Mitglieder des Stadtrats",
+    "Beginn ist um 18 Uhr 30"
+   ],
+   "info": [
+    "Vor der Abstimmung hatten vor allem die Geschäfte Kritik geübt.",
+    "Die Stadt stellt nun am Stadtrand 300 kostenlose Parkplätze zur Verfügung.",
+    "Wer in der Altstadt wohnt, darf weiter mit dem Auto bis vor die Tür fahren, aber nur bis zehn Uhr morgens.",
+    "19 waren dagegen",
+    "Dann nimmt die Bürgermeisterin im Rathaus Stellung.",
+    "eine Anmeldung ist nicht nötig"
+   ]
+  }
  }
 }

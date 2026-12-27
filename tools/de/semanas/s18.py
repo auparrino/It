@@ -28,7 +28,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "weil: el verbo al final",
-                "r": "*Weil* es «porque», y manda el verbo al final de todo: *ich komme nicht, **weil** ich keine Zeit **habe***, no voy porque no tengo tiempo. Delante de *weil* va siempre una coma.",
+                "r": ("*Weil* es «porque», y manda el verbo al final de todo: *ich komme nicht, **weil** ich "
+    "keine Zeit **habe***, no voy porque no tengo tiempo. Cuando va en el medio, antes se "
+    "pone una coma."),
                 "p": ["Una frase así, que no puede ir sola y cuelga de otra, se llama **subordinada**. En alemán todas hacen lo mismo: el verbo se va al final."],
                 "table": {"head": ["Principal", "Subordinada con weil"], "rows": [
                     ["Ich bleibe zu Hause,", "weil ich krank *bin*."],
@@ -86,7 +88,8 @@ WEEK = {
                     ["Wir nehmen ein Taxi, *weil* es schon spät *ist*.", "Tomamos un taxi porque ya es tarde."],
                     ["Warum lernst du Deutsch? – *Weil* ich in Wien studieren *will*.", "¿Por qué estudiás alemán? – Porque quiero estudiar en Viena."],
                 ],
-                "more": ["Las otras conjunciones que no mueven el verbo son *und, aber, oder, sondern*: con *denn* forman el grupo de las «posición cero»."],
+                "more": [("Tampoco mueven el verbo *und, aber, oder* y *sondern*. Después de cualquiera de ellas, "
+     "igual que después de *denn*, la frase sigue con su orden de siempre.")],
                 "q": [
                     q("Completá: *Ich gehe schlafen, denn ich ___ müde.*", "bin", ["bin", "ist", "sein"],
                       why="*denn* no mueve nada: *ich bin* queda junto y conjugado, como en una oración suelta."),
@@ -242,11 +245,14 @@ WEEK = {
             {
                 "h": "Ich denke, dass…: qué la abre",
                 "r": "Un *dass* nunca empieza solo: cuelga de una frase corta que dice qué hacés con esa idea. La pensás (***ich denke**, dass…*), la sabés (***ich weiß**, dass…*), la esperás (***ich hoffe**, dass…*), la decís (***ich sage**, dass…*) o la juzgás (***es ist schade**, dass…*).",
-                "p": [
-                    "Armalo en dos pasos. Primero la frase corta, con su verbo en el segundo lugar, y una coma. Después *dass*, el que hace la acción, todo lo demás, y el verbo al final: *Ich denke, dass Ana heute im Büro **ist***.",
-                    "Con *es ist…* el castellano dice «es una lástima que». El alemán dice ***es** ist schade, dass*, y ese *es* no se puede sacar.",
-                    "Si no lo creés, la negación va adelante, como acá: *ich glaube **nicht**, dass er kommt*, no creo que venga.",
-                ],
+                "p": [("Armalo en dos pasos. Primero la frase corta, con su verbo en el segundo lugar, y una "
+     "coma. Después *dass*, el que hace la acción, todo lo demás, y el verbo al final: *Ich "
+     "denke, dass Ana heute im Büro **ist***. "),
+    (" Con *es ist…* el castellano dice «es una lástima que». El alemán dice ***es** ist "
+     "schade, dass*, con un *es* que no tenemos. Suelto también se dice *Schade, dass …*, sin "
+     "*es* y sin *ist*. "),
+    (" Si no lo creés, la negación va adelante, como acá: *ich glaube **nicht**, dass er "
+     "kommt*, no creo que venga.")],
                 "table": {"head": ["Qué hacés con la idea", "Alemán"], "rows": [
                     ["pensarla", "Ich denke / glaube / finde, dass …"],
                     ["saberla", "Ich weiß, dass …"],
@@ -263,8 +269,8 @@ WEEK = {
                 ],
                 "warn": "«Creo que sí» y «creo que no» no llevan *dass*: son *ich glaube **ja*** y *ich glaube **nicht***.",
                 "q": [
-                    q("«Es una lástima que no vengas.»", "Es ist schade, dass du nicht kommst.", ["Es ist schade, dass du nicht kommst.", "Ist schade, dass du nicht kommst.", "Es ist schade, dass du kommst nicht."],
-                      why="El *es* del principio no se puede sacar, y el verbo cierra la frase: *dass du nicht kommst*."),
+                    q("«Es una lástima que no vengas.»", "Es ist schade, dass du nicht kommst.", ["Es ist schade, dass du nicht kommst.", "Es schade, dass du nicht kommst.", "Es ist schade, dass du kommst nicht."],
+                      why="La frase de adelante necesita su verbo, *es **ist** schade*, y *kommst* cierra todo: *dass du nicht kommst*."),
                     q("Completá: *Ich denke, dass Ana um acht ___.*", "ankommt", ["ankommt", "kommt an", "ankommen"],
                       why="Al final, el verbo que se parte vuelve a juntarse: *dass Ana um acht ankommt*."),
                 ],

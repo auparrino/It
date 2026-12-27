@@ -63,8 +63,13 @@ WEEK = {
             },
             {
                 "h": "Η αίτηση, η βεβαίωση: los papeles y los verbos del trámite",
-                "r": "Llenás un formulario, *το έντυπο*, y presentás una solicitud, *η αίτηση*, con los papeles, *τα δικαιολογητικά*, antes del plazo, *η προθεσμία*. Te dan un certificado, *η βεβαίωση*, con sello, *η σφραγίδα*.",
-                "p": ["Presentar es *καταθέτω* o *υποβάλλω*; firmar, *υπογράφω*; expedir, *εκδίδω*."],
+                "r": ("En un trámite llenás *το έντυπο*, el formulario, y presentás *η αίτηση*, la solicitud. "
+    "Con ella van *τα δικαιολογητικά*, los papeles que piden. Tenés hasta *η προθεσμία*, el "
+    "plazo. Te dan *η βεβαίωση*, la constancia, con *η σφραγίδα*, el sello."),
+                "p": [("Presentar la solicitud es *καταθέτω* o *υποβάλλω*, y firmarla, *υπογράφω*. La oficina "
+     "la aprueba, *εγκρίνω*, y después expide el papel, *εκδίδω*."),
+    ("*Υποβάλλω* pierde una *λ* detrás de *να*: *πρέπει να υποβά**λ**ω την αίτηση*, tengo que "
+     "presentar la solicitud.")],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Aoristo (nosotros)", "Con να / θα"], "rows": [
                     ["καταθέτω (presentar, depositar)", "κατέθεσα", "καταθέσαμε", "να καταθέσω"],
                     ["υποβάλλω (presentar, elevar)", "υπέβαλα", "υποβάλαμε", "να υποβάλω"],
@@ -79,7 +84,8 @@ WEEK = {
                     ["Πρέπει να *υποβάλω* την υπεύθυνη δήλωση μέχρι την Παρασκευή.", "Tengo que presentar la declaración jurada hasta el viernes."],
                     ["*Υπογράψαμε* τη σύμβαση στον συμβολαιογράφο.", "Firmamos el contrato en la escribanía."],
                 ],
-                "warn": "En pasado la *έ-* va en el medio: *κατ**έ**θεσα την αίτηση*.",
+                "warn": ("Estos verbos llevan un pedacito pegado adelante, y en pasado la *έ-* va justo después: "
+    "*κατ**έ**θεσα την αίτηση*, presenté la solicitud. Igual *υπ**έ**γραψα*, firmé."),
                 "more": ["En la ventanilla vas a oír también *συμπληρώνω το έντυπο* (llenar el formulario) y *η υπογραφή* (la firma). La oficina de impuestos es *η εφορία*."],
                 "q": [
                     q("«Firmé el contrato» es…", "Υπέγραψα τη σύμβαση.", ["Υπέγραψα τη σύμβαση.", "Υπογράφω τη σύμβαση.", "Υπογράφτηκε η σύμβαση."],

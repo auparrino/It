@@ -188,6 +188,8 @@ def build():
         if fuera:
             w["mas"] = w.get("mas", []) + [v + [""] * (4 - len(v)) for v in w["vocab"] if v[0] in fuera]
             w["vocab"] = [v for v in w["vocab"] if v[0] not in fuera]
+    import palabras_leer
+    palabras_leer.poner(weeks, "el", lambda s, w: sillabo.min_week({"type": "cloze", "stem": "", "answer": s}, w)[0])
     course = {"title": "Δρόμος — griego moderno", "lang": "el", "seasons": [s for s in curso.SEASONS if any(s["weeks"][0] <= w["week"] <= s["weeks"][1] for w in curso.WEEKS)],
               "weeks": weeks, "items": items, "challenges": [], "sources": []}
     # los nombres que se escriben sin haberse enseñado (tools/lib/test_vocab_norma.py los lee de acá)

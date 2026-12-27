@@ -1307,7 +1307,7 @@
         [
           "Jonas hat heute Zeit.",
           "falsch",
-          "Das geht leider nicht."
+          "«Jetzt? Das geht leider nicht."
         ],
         [
           "Am Mittwoch kauft Jonas ein.",
@@ -2088,7 +2088,7 @@
         [
           "Diego ist in Wagen 23 geblieben.",
           "falsch",
-          "Seine Tasche ist in Wagen 23 geblieben."
+          "Er ist aufgestanden und hat im Zug ein Brötchen gegessen. Seine Tasche ist in Wagen 23 geblieben."
         ],
         [
           "Diego war zuerst in Düsseldorf und dann in Köln.",
@@ -3674,7 +3674,7 @@
           "Er unterschreibt sogar eine Quittung, mit einem falschen Namen"
         ],
         [
-          "Voigt wohnt bei seiner Schwester.",
+          "Voigt wohnt zuerst bei seiner Schwester.",
           "richtig"
         ],
         [
@@ -4875,7 +4875,7 @@
         [
           "Die Familie hat gewonnen.",
           "falsch",
-          "Keine ist richtig."
+          "Sie lesen die Zahlen. Keine ist richtig."
         ],
         [
           "Tom würde gern allein wohnen.",
@@ -6671,7 +6671,7 @@
         [
           "Das Werk von Beuys stand in Dortmund.",
           "falsch",
-          "1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt."
+          "1986 wurde in der Düsseldorfer Akademie eine Ecke voll Butter weggeputzt. Leider war auch sie Kunst, ein Werk von Joseph Beuys."
         ],
         [
           "Es gab eine Regel für das Putzpersonal.",
@@ -8971,7 +8971,7 @@
         [
           "Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.",
           "falsch",
-          "Das alles steht in Büchern, die er selbst veröffentlicht hat"
+          "Das alles steht in Büchern, die er selbst veröffentlicht hat. Darauf hat der italienische Philosoph Domenico Losurdo hingewiesen."
         ],
         [
           "Hitler hat in Weimar Nietzsches Notizen gelesen.",
@@ -9134,7 +9134,7 @@
         "wirklichkeit": "realidad",
         "übersehen": "pasado por alto",
         "befehlen": "damos órdenes",
-        "fluchen": "puteamos, maldecimos",
+        "fluchen": "insultamos, decimos malas palabras",
         "witze": "chistes",
         "untersuchungen": "investigaciones",
         "erschienen": "se publicaron",
@@ -10074,7 +10074,7 @@
         [
           "Die Feuerwehr hat die Katze gerettet.",
           "falsch",
-          "sie war ganz allein vom Baum gestiegen"
+          "Und auch sie selbst war nicht gerettet worden; sie war ganz allein vom Baum gestiegen"
         ],
         [
           "Überschriften werden jetzt laut vorgelesen.",

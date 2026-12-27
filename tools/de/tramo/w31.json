@@ -126,6 +126,212 @@
    ]
   }
  },
+ "ascolto": {
+  "title": "Da muss nur Luft raus",
+  "genre": "Gespräch mit dem Hausmeister",
+  "es": "La calefacción de la señora Albers no anda desde el viernes. Por fin llega el señor Kowalski, el encargado del edificio.",
+  "speakers": [
+   "Frau Albers, Mieterin",
+   "Herr Kowalski, Hausmeister"
+  ],
+  "sexes": [
+   "f",
+   "m"
+  ],
+  "turns": [
+   [
+    "A",
+    "Herr Kowalski, endlich! Kommen Sie rein, aber lassen Sie die Jacke lieber an. Im Wohnzimmer sind es vierzehn Grad."
+   ],
+   [
+    "B",
+    "Na, dann schauen wir mal. Seit wann ist die Heizung denn kalt?"
+   ],
+   [
+    "A",
+    "Seit Freitag. Und sie gluckert! Nachts klingt das, als würde jemand unter Wasser reden."
+   ],
+   [
+    "B",
+    "Das ist doch ein gutes Zeichen."
+   ],
+   [
+    "A",
+    "Ein gutes Zeichen?"
+   ],
+   [
+    "B",
+    "Ja, klar. Wenn es gluckert, ist Luft drin. Da muss nichts ausgetauscht werden, da muss nur Luft raus. Haben Sie so einen kleinen Schlüssel für die Heizung?"
+   ],
+   [
+    "A",
+    "Einen was?"
+   ],
+   [
+    "B",
+    "Macht nichts, ich habe immer drei dabei. Aber ein Glas brauche ich, und einen alten Lappen."
+   ],
+   [
+    "A",
+    "Hier, bitte. Muss die Heizung nicht zuerst ausgeschaltet werden?"
+   ],
+   [
+    "B",
+    "Doch, doch. Ist schon erledigt: Die Pumpe unten im Keller ist vorhin ausgeschaltet worden, von mir. So, jetzt halten Sie mal das Glas unter das Ventil. Nicht so weit weg!"
+   ],
+   [
+    "A",
+    "Es zischt! Ist das gefährlich?"
+   ],
+   [
+    "B",
+    "Ach was, das ist nur die Luft. Und jetzt kommt gleich Wasser. Sehen Sie? Fertig, Ventil zu."
+   ],
+   [
+    "A",
+    "Wie, das war's schon? Und dafür habe ich drei Nächte im Skianzug geschlafen?"
+   ],
+   [
+    "B",
+    "Tja, das wird einem halt nicht gesagt. Eigentlich sollte das jeden Herbst gemacht werden, in jeder Wohnung. Und das können Sie sogar selbst."
+   ],
+   [
+    "A",
+    "Aber in der Anleitung steht: «Das Gerät darf nur vom Fachmann geöffnet werden.»"
+   ],
+   [
+    "B",
+    "Damit ist der große Kessel im Keller gemeint, nicht Ihr Heizkörper hier."
+   ],
+   [
+    "A",
+    "Und was kostet mich das jetzt?"
+   ],
+   [
+    "B",
+    "Nichts. Aber eins muss noch erledigt werden: Unten muss der Wasserdruck geprüft werden. Wenn viel Luft rauskommt, fehlt nämlich oft Wasser."
+   ],
+   [
+    "A",
+    "Trinken Sie vorher wenigstens einen Kaffee?"
+   ],
+   [
+    "B",
+    "Da sage ich nicht Nein. Sagen Sie mal, der Wasserhahn da in der Küche, tropft der schon lange?"
+   ],
+   [
+    "A",
+    "Der? Na ja, seit ungefähr zwei Jahren."
+   ],
+   [
+    "B",
+    "Zwei Jahre! Frau Albers, der Kaffee muss warten."
+   ]
+  ],
+  "gloss": {
+   "gluckert": "(gluckern) hace glu glu",
+   "raus": "(da muss nur Luft raus) solo hay que sacarle el aire: forma hablada de «heraus»",
+   "Lappen": "(der Lappen) trapo",
+   "vorhin": "hace un rato",
+   "Ventil": "(das Ventil) válvula",
+   "zischt": "(zischen) hace «pssss»",
+   "tja": "y bueno…",
+   "halt": "(das wird einem halt nicht gesagt) eso, claro, nadie te lo dice",
+   "Skianzug": "(der Skianzug) traje de esquí",
+   "Fachmann": "(der Fachmann) especialista, técnico",
+   "Kessel": "(der Kessel) caldera",
+   "gemeint": "(damit ist … gemeint) eso se refiere a…",
+   "Heizkörper": "(der Heizkörper) radiador",
+   "Wasserdruck": "(der Wasserdruck) presión del agua",
+   "nämlich": "es que",
+   "tropft": "(tropfen) gotea"
+  },
+  "questions": [
+   [
+    "Warum gefällt dem Hausmeister das Geräusch?",
+    [
+     "Er hört daran, dass die Heizung neu ist",
+     "Er weiß jetzt, dass nur Luft drin ist",
+     "Er merkt so, dass die Pumpe läuft",
+     "Er findet die Wohnung dadurch schneller"
+    ],
+    "Er weiß jetzt, dass nur Luft drin ist"
+   ],
+   [
+    "Was muss Frau Albers bei der Reparatur tun?",
+    [
+     "Das Glas unter das Ventil halten",
+     "Im Keller die Pumpe ausschalten",
+     "Den Schlüssel aus dem Keller holen",
+     "Einen Fachmann anrufen"
+    ],
+    "Das Glas unter das Ventil halten"
+   ],
+   [
+    "Warum erwähnt Frau Albers den Skianzug?",
+    [
+     "Sie will am Wochenende in die Berge",
+     "Herr Kowalski soll sich wärmer anziehen",
+     "Sie sucht ihn schon seit drei Nächten",
+     "Sie hat lange für eine Kleinigkeit gefroren"
+    ],
+    "Sie hat lange für eine Kleinigkeit gefroren"
+   ],
+   [
+    "Für welches Gerät gilt der Satz aus der Anleitung?",
+    [
+     "Für den Heizkörper im Wohnzimmer",
+     "Für den Wasserhahn in der Küche",
+     "Für den Kessel im Keller",
+     "Für alle Heizkörper im Haus"
+    ],
+    "Für den Kessel im Keller"
+   ],
+   [
+    "Warum muss der Kaffee am Ende warten?",
+    [
+     "Herr Kowalski will gleich den Wasserhahn reparieren",
+     "Herr Kowalski muss sofort zu einer anderen Mieterin",
+     "Herr Kowalski trinkt bei der Arbeit nie Kaffee",
+     "Herr Kowalski findet den Kaffee noch zu heiß"
+    ],
+    "Herr Kowalski will gleich den Wasserhahn reparieren"
+   ]
+  ],
+  "vf": [
+   [
+    "Frau Albers wohnt allein in der Wohnung.",
+    "steht nicht im Text"
+   ],
+   [
+    "Die Pumpe wurde vor der Reparatur ausgeschaltet.",
+    "richtig"
+   ],
+   [
+    "Frau Albers muss vierzig Euro bezahlen.",
+    "falsch"
+   ],
+   [
+    "Im Keller muss noch etwas geprüft werden.",
+    "richtig"
+   ]
+  ],
+  "citas": {
+   "questions": [
+    "Wenn es gluckert, ist Luft drin. Da muss nichts ausgetauscht werden, da muss nur Luft raus.",
+    "So, jetzt halten Sie mal das Glas unter das Ventil.",
+    "Wie, das war's schon? Und dafür habe ich drei Nächte im Skianzug geschlafen?",
+    "Damit ist der große Kessel im Keller gemeint, nicht Ihr Heizkörper hier.",
+    "der Wasserhahn da in der Küche, tropft der schon lange? […] Zwei Jahre! Frau Albers, der Kaffee muss warten."
+   ],
+   "vf": [
+    "",
+    "Die Pumpe unten im Keller ist vorhin ausgeschaltet worden, von mir.",
+    "Und was kostet mich das jetzt? […] Nichts.",
+    "Unten muss der Wasserdruck geprüft werden."
+   ]
+  }
+ },
  "compito": {
   "punti": [
    [
@@ -166,5 +372,106 @@
   "t": "Du bist der Erzähler. Schreib einen Beschwerdebrief an die Firma: Schildere kurz, was passiert ist, erkläre, warum du mit dem Kundendienst unzufrieden bist, und fordere das Geld für den Kostenvoranschlag zurück. Setz eine Frist.",
   "es": "Carta de reclamo a la empresa: qué pasó, por qué no estás conforme, qué pedís y hasta cuándo. Registro formal, con *Sie*. Usá *muss … werden* o *ist zu*.",
   "model": "Sehr geehrte Damen und Herren,\n\nam 6. Mai blieb meine Waschmaschine mit der Meldung «E18» stehen. Laut Anleitung muss in diesem Fall der Kundendienst gerufen werden. Das habe ich getan.\n\nIhr Techniker war elf Minuten in meiner Wohnung und erklärte, die Pumpe müsse ausgetauscht werden. Dafür erhielt ich einen Kostenvoranschlag über 312 Euro. Zwei Tage später hat mein Nachbar das Sieb gereinigt. Seitdem funktioniert das Gerät wieder. Die Pumpe war also nie kaputt.\n\nIch bin sehr unzufrieden. Ein Fachmann hätte zuerst das Sieb prüfen müssen, denn in Ihrer eigenen Anleitung steht, dass es regelmäßig zu reinigen ist. Dass man mir stattdessen eine teure Reparatur anbietet, kann ich nicht akzeptieren.\n\nDeshalb fordere ich Sie auf, mir die 79 Euro für den Kostenvoranschlag zu erstatten. Bitte überweisen Sie den Betrag bis zum 30. Mai auf mein Konto. Eine Kopie der Rechnung liegt bei. Sollte ich bis dahin nichts von Ihnen hören, werde ich mich an die Verbraucherzentrale wenden.\n\nMit freundlichen Grüßen\nMartín Pereyra"
+ },
+ "breve": {
+  "title": "Bitte bleiben Sie am Apparat",
+  "genre": "Bandansage",
+  "es": "El contestador automático del servicio técnico de una marca de lavarropas.",
+  "speaker": "Automatische Stimme",
+  "voice": 1,
+  "text": [
+   "Herzlich willkommen beim Kundendienst der Firma Waschblitz. Ihr Anruf ist uns wichtig. Bitte halten Sie Ihre Gerätenummer bereit. Sie steht auf der Rückseite des Geräts und besteht aus neun Ziffern.",
+   "Wenn Ihr Gerät repariert werden muss, drücken Sie die Eins. Wenn ein Termin verschoben werden soll, drücken Sie die Zwei. Für Fragen zu einer Rechnung drücken Sie die Drei.",
+   "Bitte beachten Sie: Geräte, die älter als zehn Jahre sind, können nicht immer repariert werden, weil manche Ersatzteile nicht mehr hergestellt werden. Der Besuch des Technikers kostet 59 Euro. Dieser Betrag muss auch dann bezahlt werden, wenn Sie den Auftrag nicht erteilen.",
+   "Zurzeit sind alle Plätze besetzt. Die Wartezeit beträgt ungefähr 25 Minuten. Schneller geht es im Internet: Dort können Termine Tag und Nacht gebucht werden. Bleiben Sie bitte am Apparat. Und öffnen Sie das Gerät bis dahin nicht selbst!"
+  ],
+  "tabella": [
+   [
+    "Zahl der Ziffern in der Gerätenummer",
+    "9",
+    [
+     "neun",
+     "9 Ziffern",
+     "neun Ziffern"
+    ]
+   ],
+   [
+    "Taste, um einen Termin zu verschieben",
+    "2",
+    [
+     "zwei",
+     "die Zwei",
+     "die 2"
+    ]
+   ],
+   [
+    "Preis für den Besuch des Technikers (Euro)",
+    "59",
+    [
+     "neunundfünfzig",
+     "59 Euro",
+     "59 €"
+    ]
+   ],
+   [
+    "Wartezeit (Minuten)",
+    "25",
+    [
+     "fünfundzwanzig",
+     "25 Minuten",
+     "ungefähr 25"
+    ]
+   ]
+  ],
+  "info": [
+   [
+    "Die Gerätenummer steht hinten am Gerät.",
+    true
+   ],
+   [
+    "Wer keine Reparatur will, muss nichts bezahlen.",
+    false
+   ],
+   [
+    "Für alte Geräte gibt es manchmal keine Teile mehr.",
+    true
+   ],
+   [
+    "Bei Fragen zur Rechnung drückt man die Eins.",
+    false
+   ],
+   [
+    "Im Internet kann man auch nachts einen Termin buchen.",
+    true
+   ],
+   [
+    "Man soll das Gerät schon einmal öffnen.",
+    false
+   ]
+  ],
+  "gloss": {
+   "Ziffern": "(die Ziffer) cifras, dígitos",
+   "verschoben": "(verschieben) pasado para otro día",
+   "Betrag": "(der Betrag) monto",
+   "erteilen": "(den Auftrag erteilen) encargar el trabajo",
+   "beträgt": "(betragen) es de",
+   "apparat": "(am Apparat bleiben) no cortar, seguir en línea"
+  },
+  "citas": {
+   "tabella": [
+    "besteht aus neun Ziffern",
+    "Wenn ein Termin verschoben werden soll, drücken Sie die Zwei.",
+    "Der Besuch des Technikers kostet 59 Euro.",
+    "Die Wartezeit beträgt ungefähr 25 Minuten."
+   ],
+   "info": [
+    "Sie steht auf der Rückseite des Geräts",
+    "Dieser Betrag muss auch dann bezahlt werden, wenn Sie den Auftrag nicht erteilen.",
+    "weil manche Ersatzteile nicht mehr hergestellt werden",
+    "Für Fragen zu einer Rechnung drücken Sie die Drei.",
+    "Dort können Termine Tag und Nacht gebucht werden.",
+    "Und öffnen Sie das Gerät bis dahin nicht selbst!"
+   ]
+  }
  }
 }

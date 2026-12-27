@@ -211,7 +211,7 @@ Heute gibt es die Ausgabe der Italiener Colli und Montinari. Sie druckt die Noti
             ],
             "vf": [
                 ["Nietzsche fehlte 1885 bei der Hochzeit seiner Schwester.", "richtig"],
-                ["Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.", "falsch", "Das alles steht in Büchern, die er selbst veröffentlicht hat"],
+                ["Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.", "falsch", "Das alles steht in Büchern, die er selbst veröffentlicht hat. Darauf hat der italienische Philosoph Domenico Losurdo hingewiesen."],
                 ["Hitler hat in Weimar Nietzsches Notizen gelesen.", "steht nicht im Text"],
                 ["Nietzsches Schwester war mit einem Antisemiten verheiratet.", "richtig"],
                 ["Auch Nietzsche selbst hat hart über die Schwachen geschrieben.", "richtig"],
@@ -241,7 +241,7 @@ Wer Deutsch lernt, darf sich über diese Philosophie freuen. Eine Redewendung le
 """,
             "gloss": {
                 "käfer": "escarabajo", "wirklichkeit": "realidad", "übersehen": "pasado por alto", "befehlen": "damos órdenes",
-                "fluchen": "puteamos, maldecimos", "witze": "chistes", "untersuchungen": "investigaciones", "erschienen": "se publicaron",
+                "fluchen": "insultamos, decimos malas palabras", "witze": "chistes", "untersuchungen": "investigaciones", "erschienen": "se publicaron",
                 "gebrauch": "uso", "geheimen": "secreto", "inhalt": "contenido", "sprachspiel": "juego de lenguaje",
                 "schachtel": "caja", "hineinsehen": "miramos adentro de", "trösten": "consolamos",
                 "indem": "(indem man …:) por el solo hecho de", "wundert": "se extraña", "bedeutung": "significado",

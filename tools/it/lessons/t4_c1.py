@@ -70,8 +70,7 @@ EXTRA_BLOCKS = {
    ["*Non sarà mica* arrabbiato?", "¿No estará enojado, no?"],
    ["*Sarà*, ma non ci credo.", "Puede ser, pero no lo creo."]]},
         {"h": "Come se niente fosse",
-  "r": ("*Come se* va siempre con *fosse* o *avesse*: ***come se** niente **fosse***, como si "
-   "nada; ***come se** non lo **sapessi***, como si no lo supiera."),
+  "r": ("*Come se* va siempre con las formas del tipo *fosse*, *sapessi*, *avesse detto*. ***Come se** niente **fosse*** es como si nada. ***Come se** non lo **sapessi*** es como si no lo supiera."),
   "ex": [["È entrato *come se niente fosse*.", "Entró como si nada."],
    ["Mi guarda *come se avessi detto* una sciocchezza.", "Me mira como si hubiera dicho una pavada."],
    ["Fai *come se fossi* a casa tua.", "Hacé de cuenta que estás en tu casa."]]},
@@ -89,14 +88,16 @@ EXTRA_BLOCKS = {
    ["*Quanto* detto vale anche per voi.", "Lo dicho vale también para ustedes."],
    ["Ti ringrazio per *quanto* hai fatto.", "Te agradezco por todo lo que hiciste."]]},
         {"h": "Un bel niente, una buona mezz'ora",
-  "r": ("Delante de la palabra, *bello* y *buono* agrandan: *una **buona** mezz'ora*, media hora "
-   "larga; *un **bel** po'*, bastante; *un **bel** niente*, nada de nada. Es como nuestro "
-   "«una buena media hora»."),
+  "r": ("Decimos «una buena media hora» cuando fue más de media hora. En italiano *buono* y "
+    "*bello* agrandan igual, puestos delante: *una **buona** mezz'ora*, media hora larga; "
+    "*un **bel** po'*, un montón; *un **bel** niente*, nada de nada."),
+  "p": [("*Bell'e* delante de *pronto* o de *fatto* es «ya», «del todo»: *la cena è bell'e "
+     "pronta*, la cena ya está lista.")],
   "table": {"head": ["Expresión", "Castellano", "Ejemplo"],
    "rows": [["un bel niente", "nada de nada", "Non ho capito un bel niente."],
     ["un bel po' (di)", "un montón, bastante", "È un bel po' che non lo vedo."],
     ["una buona mezz'ora, un buon chilo", "media hora larga, un kilo largo", "Ho aspettato una buona mezz'ora."],
-    ["bell'e + participio", "ya del todo", "La cena è bell'e pronta."]]},
+    ["bell'e + pronto, fatto", "ya del todo", "La cena è bell'e pronta."]]},
   "ex": [["Non ho capito *un bel niente*.", "No entendí nada de nada."],
    ["Ho aspettato *una buona mezz'ora*.", "Esperé media hora larga."],
    ["La cena è *bell'e pronta*.", "La cena ya está lista."]]},
@@ -135,7 +136,7 @@ EXTRA_BLOCKS = {
     ],
     50: [
         {"h": "Formación y colocaciones: donde el calco falla",
-         "r": "Con las palabras que se parecen, el castellano ayuda… hasta que no. Estas son las que **no** salen calcando.",
+         "r": "Con las palabras que se parecen, el castellano ayuda casi siempre. Estas son las que no salen copiándolo, y conviene aprenderlas una por una.",
          "table": {"head": ["Italiano", "No es", "Castellano"],
                    "rows": [["difficile → difficoltà", "difficilità", "dificultad"],
                             ["efficace → efficacia", "efficacità", "eficacia"],

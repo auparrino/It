@@ -46,9 +46,9 @@
     8: { t: "Marco, un compañero nuevo, entra a tu curso de italiano. Mandale un mensaje de bienvenida: presentate en dos o tres líneas y hacele cinco preguntas para conocerlo (de dónde es, dónde vive, qué hace, cuándo tiene tiempo para un café).", min: 40,
          use: [["domande", 5, "5 preguntas"]],
          model: "Ciao Marco, benvenuto nel corso! Io sono Sofía, sono argentina e abito a Bologna da un anno. Lavoro in una libreria del centro e studio italiano la sera. E tu? Di dove sei? Dove abiti adesso? Che lavoro fai? Perché studi l'italiano? Quando sei libero per un caffè dopo la lezione? A giovedì!" },
-    9: { t: "Giulia, una amiga italiana, viene a visitarte el sábado y llega en tren. Escribile un mensaje para explicarle cómo llegar a tu casa desde la estación: qué toma, dónde baja, dónde queda tu casa y adónde van a la noche.", min: 45,
-         use: [["preposizioni", 6, "6 preposiciones (a, in, da, di, con, per…)"]],
-         model: "Ciao Giulia! Dalla stazione a casa mia è facile. Prendi l'autobus 27 davanti alla stazione e scendi in piazza Maggiore, dopo quattro fermate. Io abito in via Castiglione, al numero 12, sopra la farmacia Centrale. Il citofono è sul portone verde. Sabato sera andiamo a cena da Paolo, in centro, a piedi. Hai una giacca? La sera fa freddo. A sabato!" },
+    9: { t: "Giulia, una amiga italiana, viene a visitarte el sábado y llega en tren. Escribile un mensaje para explicarle cómo llegar a tu casa desde la estación: qué toma, dónde baja, dónde queda tu casa y adónde van a la noche. Pedile que compre dos cosas para comer.", min: 45,
+         use: [["preposizioni", 6, "6 preposiciones (a, in, da, di, con, per…)"], ["partitivo", 2, "2 cosas sin decir cuánto (del pane, della frutta…)"]],
+         model: "Ciao Giulia! Dalla stazione a casa mia è facile. Prendi l'autobus 27 davanti alla stazione e scendi in piazza Maggiore, dopo quattro fermate. Io abito in via Castiglione, al numero 12, sopra la farmacia Centrale. Il citofono è sul portone verde. Sabato sera andiamo a cena da Paolo, in centro, a piedi. Hai una giacca? La sera fa freddo. Per la colazione puoi comprare del pane e della frutta? A sabato!" },
     10: { t: "Tu hermana organiza una fiesta y te manda preguntas: «¿Conocés a Marco? ¿Invitás a los vecinos? ¿Llamás vos a la abuela?». Respondele con un mensaje, sin repetir los nombres: usá pronombres.", min: 40,
           use: [["pronomi", 4, "4 pronombres de objeto (lo, la, li, gli, le…)"]],
           model: "Ciao Laura! Marco? Sì, lo conosco bene: è il cugino di Paola. Lo chiamo stasera e gli dico della festa. I vicini? Li invito, certo, ma solo i signori del terzo piano. La nonna la chiamo io domani mattina: le parlo della festa e le chiedo la ricetta della torta. E tu mi mandi l'indirizzo del locale? A sabato!" },
@@ -385,6 +385,8 @@
       if (NEG[w]) add("negazioni");
       if (tense("futuro") || (/([aei]r|rr|dr|vr)(ò|ai|à|emo|ete|anno)$/.test(w) && w.length > 4 && !/^(però|perciò)$/.test(w) && !nounLike(w))) add("futuro");
       if (tense("condizionale") || (/(rei|resti|rebbe|remmo|reste|rebbero)$/.test(w) && w.length > 5 && !nounLike(w))) add("condizionale");
+      // «del pane»: right after a verb, or joined to another one («del pane e della frutta»)
+      if (/^(del|dello|della|dell'|dei|degli|delle)$/.test(w) && n && !V(n).length && (isVerb(prevW(i)) || isInf(prevW(i)) || PP(prevW(i)) || /^(e|anche)$/.test(prevW(i)) && f.partitivo)) add("partitivo");
       if (w === "ne" || w === "n'") add("ne");
       if (w === "ci" || w === "c'") add("ci");
       if (/^(glielo|gliela|glieli|gliele|gliene|gliel')$/.test(w) || (/^(me|te|ce|ve|se)$/.test(w) && /^(lo|la|li|le|ne|l')$/.test(n))) add("combinati");

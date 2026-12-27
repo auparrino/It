@@ -94,7 +94,12 @@ WEEK = {
             },
             {
                 "h": "Con treffen, stellen y nehmen",
-                "r": "Tres verbos hacen casi todas: *eine Entscheidung **treffen***, decidir; *einen Antrag **stellen***, presentar una solicitud; *Rücksicht **nehmen** auf*, tener consideración con.",
+                "r": ("Muchas de estas expresiones se arman con uno de tres verbos. «Tomar una decisión» es "
+    "*eine Entscheidung **treffen***. «Presentar una solicitud» es *einen Antrag "
+    "**stellen***. «Tener consideración con alguien» es *Rücksicht **nehmen** auf*."),
+  "p": [("No traduzcas el verbo, porque suelto quiere decir otra cosa: *treffen* es "
+     "«encontrarse», y acá no hay ningún encuentro. Aprendé las dos palabras juntas, como si "
+     "fueran una.")],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["eine Entscheidung treffen", "tomar una decisión"],
                     ["eine Vereinbarung treffen", "llegar a un acuerdo"],
@@ -153,7 +158,8 @@ WEEK = {
                     ["Kannst du *der Chefin Bescheid sagen*?", "¿Le podés avisar a la jefa?"],
                     ["*Weißt* du über das neue Projekt *Bescheid*?", "¿Estás al tanto del proyecto nuevo?"],
                 ],
-                "warn": "Al que le avisás va con *mir*, y *Bescheid* va sin artículo. *Der Bescheid*, con artículo, es la carta que te manda una oficina pública.",
+                "warn": ("Cuando te avisan a vos, se dice *mir*, no *mich*: *sag mir Bescheid*. *Bescheid* va sin "
+    "artículo. *Der Bescheid*, con artículo, es la carta que te manda una oficina pública."),
                 "more": ["Más formal que *Bescheid sagen*: *jemanden in Kenntnis setzen* (poner a alguien en conocimiento). En un mail: *Bitte setzen Sie mich in Kenntnis, sobald…*"],
                 "q": [
                     q("Completá: *Sag ___ bitte Bescheid!*", "mir", ["mir", "mich", "zu mir"],
@@ -164,7 +170,8 @@ WEEK = {
             },
             {
                 "h": "¿Para qué usarlas? Registro y matiz",
-                "r": "Suenan a oficina y a diario. *Wir **treffen** morgen eine **Entscheidung*** va en un mail de trabajo. A un amigo le decís *wir **entscheiden** morgen*.",
+                "r": ("Suenan a oficina y a noticiero. *Wir **treffen** morgen eine **Entscheidung*** va en un "
+    "mail de trabajo. A un amigo le decís *wir **entscheiden** morgen*."),
                 "p": ["Algunas no tienen reemplazo, y las usás siempre: *eine Rolle **spielen***, tener importancia; *in Kraft **treten***, entrar en vigor."],
                 "table": {"head": ["Más coloquial", "Más formal (Nomen-Verb-Verbindung)"], "rows": [
                     ["Wir entscheiden morgen.", "Wir treffen morgen eine Entscheidung."],
@@ -297,8 +304,11 @@ WEEK = {
             },
             {
              "h": "Hacer: machen, tun, lassen, es ist",
-             "r": "Una cosa concreta se hace con *machen*: *ich **mache** Kaffee*. Si lo hace otro por vos, *lassen*: *ich **lasse** mir die Haare schneiden*. El clima no hace nada: ***es ist** kalt*.",
-             "p": ["*Tun* queda en frases que ya conocés: *es **tut** weh*, me duele; *es **tut** mir leid*, lo siento; *ich habe viel zu **tun***, tengo mucho que hacer."],
+             "r": ("Una cosa concreta se hace con *machen*: *ich **mache** Kaffee*. Si lo hace otro por "
+    "vos, va *lassen*: *ich **lasse** mir die Haare schneiden*, me hago cortar el pelo. Y el "
+    "clima no hace nada: «hace frío» es ***es ist** kalt*."),
+             "p": [("*Tun* queda en frases que ya conocés. *Es **tut** weh* es «me duele», *es **tut** mir "
+     "leid* es «lo siento» e *ich habe viel zu **tun***, «tengo mucho que hacer».")],
              "table": {
               "head": [
                "Castellano",
@@ -356,7 +366,8 @@ WEEK = {
                "Hoy tengo mucho que hacer."
               ]
              ],
-             "warn": "«**Hace** dos años» tampoco: ***vor** zwei Jahren* si pasó y ***seit** zwei Jahren* si sigue.",
+             "warn": ("«**Hace** dos años» tampoco va con *machen*. Si ya pasó, es ***vor** zwei Jahren*. Si "
+    "todavía sigue, es ***seit** zwei Jahren*."),
              "q": [
               {
                "prompt": "«Hace frío.»",
@@ -396,7 +407,7 @@ WEEK = {
         ["die Verfügung", "la disposición", "Der Raum steht Ihnen den ganzen Tag zur Verfügung."],
         ["der Kompromiss", "el acuerdo intermedio, la solución de compromiso", "Nach langer Diskussion haben wir einen Kompromiss geschlossen."],
         ["das Anliegen", "el asunto, el pedido (que alguien plantea)", "Ich habe ein Anliegen: Können wir über mein Gehalt sprechen?"],
-        ["der Anspruch", "el derecho, la pretensión", "Die Renovierung nimmt viel Zeit in Anspruch."],
+        ["der Anspruch", "el derecho, la pretensión", "Sie haben Anspruch auf eine Entschädigung."],
         ["die Kenntnis", "el conocimiento (de un hecho)", "Ich habe Ihre Nachricht zur Kenntnis genommen."],
     ],
     "items": [

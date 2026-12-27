@@ -72,7 +72,7 @@ WEEK = {
                     ["Ich habe *Fieber* und *Husten*.", "Tengo fiebre y tos."],
                     ["Seit gestern habe ich *Schnupfen*.", "Desde ayer estoy resfriado (con mocos)."],
                 ],
-                "warn": "No empieces con *ich*. «Me duele» es *mir tut … weh*.",
+                "warn": "Con *wehtun* no empieces con *ich*. «Me duele» es *mir tut … weh*.",
                 "tip": "*Fieber*, *Husten* y *Schnupfen* van sin artículo: *ich habe Fieber*.",
                 "q": [
                     q("¿Cómo decís «me duele la espalda»?", "Mir tut der Rücken weh.", ["Mir tut der Rücken weh.", "Ich tue der Rücken weh.", "Mich tut der Rücken weh."],
@@ -117,8 +117,12 @@ WEEK = {
             },
             {
                 "h": "¿Reflexivo en castellano, reflexivo en alemán?",
-                "r": "Muchos coinciden: *sich setzen*, sentarse; *sich waschen*, lavarse. Otros no, y hay que aprenderlos uno por uno.",
-                "p": ["Nosotros decimos «me quedo» y «se duerme»; el alemán, *ich bleibe* y *er schläft ein*, sin nada. Al revés, «descansar» es *sich ausruhen*, con *sich*."],
+                "r": ("Muchos coinciden: «sentarse» es *sich setzen* y «lavarse» es *sich waschen*. Otros no, "
+    "y hay que aprenderlos uno por uno."),
+                "p": [("A veces el «se» es solo nuestro. «Me quedo» es *ich bleibe* y «se duerme» es *er "
+     "schläft ein*, sin nada más."),
+    ("A veces pasa al revés. «Descansar» no lleva «se», y en alemán es *sich ausruhen*: *ich "
+     "ruhe **mich** aus*, descanso.")],
                 "table": {"head": ["Castellano", "Alemán", "¿Reflexivo en alemán?"], "rows": [
                     ["quedarse", "bleiben", "no"],
                     ["irse", "gehen, weggehen", "no"],
@@ -137,14 +141,19 @@ WEEK = {
                 "q": [
                     q("«Me quedo en la cama.»", "Ich bleibe im Bett.", ["Ich bleibe im Bett.", "Ich bleibe mich im Bett.", "Ich bleibe mir im Bett."],
                       why="*bleiben* no lleva reflexivo, aunque digamos «me quedo»: *Ich bleibe im Bett*."),
-                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"],
-                      why="*sich ausruhen* va con el pronombre en acusativo, *dich*. Sin él queda trunco, y *dir* pediría otro objeto."),
+                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruht dich aus!", "Ruh dir aus!"],
+                      why="Le hablás a una sola persona: *ruh*, y el «te» es *dich*. *Ruht* es para varios, y *dir* pediría otro objeto."),
                 ],
             },
             {
                 "h": "Reflexivos en dativo: Ich wasche mir die Hände",
-                "r": "Si además del «me» decís qué te lavás, el «me» pasa a *mir*: *ich wasche **mich***, me lavo; *ich wasche **mir** die Hände*, me lavo las manos.",
-                "p": ["Contá las cosas. Si solo estás vos, *mich*. Si hay otra, las manos, los dientes, la pierna, *mir*. Con *du* pasa lo mismo: *dich*, *dir*. Los demás no cambian."],
+                "r": ("Si solo decís que te lavás, el «me» es *mich*: *ich wasche **mich***. Si además decís "
+    "qué te lavás, el «me» pasa a *mir*: *ich wasche **mir** die Hände*, me lavo las manos."),
+                "p": [("Contá las cosas. Si solo estás vos, va *mich*. Si hay algo más, como las manos, los "
+     "dientes o la pierna, va *mir*. Con *du* pasa lo mismo: *dich* si estás solo, *dir* si "
+     "hay algo más. Las demás personas no cambian."),
+    ("Esa otra cosa tiene que ir directa, sin una palabrita como *an* adelante. En *ich habe "
+     "**mich** am Knie verletzt*, me lastimé la rodilla, hay un *am*, y sigue *mich*.")],
                 "table": {"head": ["Persona", "Acusativo", "Dativo"], "rows": [
                     ["ich", "Ich wasche mich.", "Ich wasche mir die Hände."],
                     ["du", "Du wäschst dich.", "Du wäschst dir die Hände."],
@@ -213,7 +222,7 @@ WEEK = {
                     q("«¿Querés que te traiga agua?»", "Soll ich dir Wasser bringen?", ["Soll ich dir Wasser bringen?", "Muss ich dir Wasser bringen?", "Soll ich dich Wasser bringen?"],
                       why="El que ofrece pregunta *Soll ich…?* Y el agua es para vos: dativo, *dir*."),
                     q("«¡Sentate!» (a un amigo)", "Setz dich!", ["Setz dich!", "Setz dir!", "Setz!"],
-                      why="*sich setzen* lleva acusativo: *dich*. *Setz!* solo pregunta «¿a quién?»: es sentar a alguien."),
+                      why="*sich setzen* lleva acusativo: *dich*. *Setz!* solo te deja pensando a quién sentás, porque *setzen* sin *sich* es sentar a otro."),
                 ],
             },
             {
@@ -227,10 +236,10 @@ WEEK = {
                     ["*Gute Besserung!*", "¡Que se mejore! / ¡Que te mejores!"],
                 ],
                 "warn": "En *die Apotheke* venden remedios. El champú y el jabón están en *die Drogerie*.",
-                "more": [
-                    "*krankgeschrieben sein* = estar con licencia médica. Al trabajo le mandás *die Krankmeldung* (el certificado).",
-                    "Un turno urgente: *Ist es dringend?* – *Ja, sehr.*",
-                ],
+                "more": [("*krankgeschrieben sein* = estar con licencia médica. Al trabajo le mandás *die "
+     "Krankmeldung*, el aviso de que estás enfermo. El certificado del médico es *das "
+     "Attest*. "),
+    " Un turno urgente: *Ist es dringend?* – *Ja, sehr.*"],
                 "q": [
                     q("La receta del médico se lleva a…", "die Apotheke", ["die Apotheke", "die Drogerie", "die Praxis"],
                       why="Con receta, a la farmacia: *die Apotheke*. *die Drogerie* vende jabón y champú, y *die Praxis* es el consultorio."),
@@ -240,8 +249,14 @@ WEEK = {
             },
             {
                 "h": "Mir ist kalt, das ist mir egal: el dativo de quien lo siente",
-                "r": "Lo que sentís va con *mir*, no con *ich*: ***mir** ist kalt*, tengo frío; *das ist **mir** egal*, me da igual; *das ist **mir** peinlich*, me da vergüenza.",
-                "p": ["Si en castellano aparece un «me», casi seguro va *mir*. Falla en «tengo frío» y «estoy aburrido», que no tienen «me» y en alemán igual llevan *mir*."],
+                "r": ("Hay cosas que se sienten y que en alemán van con *mir*, no con *ich*. «Tengo frío» es "
+    "***mir** ist kalt*. «Me da igual» es *das ist **mir** egal*, y «me da vergüenza», *das "
+    "ist **mir** peinlich*."),
+                "p": [("En estas frases con *ist*, el «me» del castellano te avisa que va *mir*. Falla en "
+     "«tengo frío», en «estoy aburrido» y en «estoy descompuesto», que no tienen «me» y en "
+     "alemán igual llevan *mir*."),
+    ("No todo lo que sentís va así. Con «cansado» y con «triste» se sigue usando *ich*: *ich "
+     "bin müde*, *ich bin traurig*.")],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Mir ist kalt / warm.", "Tengo frío / calor."],
                     ["Mir ist schlecht / schwindlig.", "Estoy descompuesto/a / mareado/a."],
@@ -317,7 +332,7 @@ WEEK = {
         ch(1, "Elegí el reflexivo.", "Ich wasche ___.", "mich", ["mich", "mir", "sich"], "Sin otro objeto: *mich*."),
         ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Ich ___ mich erkältet.", "habe", ["habe", "bin", "werde"], "Los reflexivos van con *haben* en el Perfekt."),
         ch(1, "¿Cuál es correcta?", "(Me quedo en casa.)", "Ich bleibe zu Hause.", ["Ich bleibe zu Hause.", "Ich bleibe mich zu Hause.", "Ich bleibe mir zu Hause."], "*bleiben* no es reflexivo en alemán."),
-        ch(1, "¿Cuál es correcta?", "(Descansá.)", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"], "*sich ausruhen* sí es reflexivo: *Ruh dich aus!*"),
+        ch(1, "¿Cuál es correcta?", "(Descansá.)", "Ruh dich aus!", ["Ruh dich aus!", "Ruht dich aus!", "Ruh dir aus!"], "*sich ausruhen* sí es reflexivo: *Ruh dich aus!*"),
         cz(1, "Escribí el reflexivo.", "Wir fühlen ___ heute gut.", "uns", note="*wir* → *uns*."),
         cz(1, "Escribí el reflexivo.", "Du putzt ___ die Zähne.", "dir", note="Otro objeto (*die Zähne*): *dir*."),
         cz(1, "Escribí el reflexivo.", "Setzen Sie ___, bitte!", "sich", note="*Sie* (usted) → *sich*, en minúscula."),

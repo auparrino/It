@@ -67,3 +67,6 @@ T | Nikos se levanta temprano. | Ο Νίκος σηκώνεται νωρίς. | 
 T | Nos levantamos tarde. | Σηκωνόμαστε αργά. ~ Εμείς σηκωνόμαστε αργά. | *-όμαστε*, con la fuerza corrida.
 # 3
 T | Dormimos en el hotel. | Κοιμόμαστε στο ξενοδοχείο. ~ Εμείς κοιμόμαστε στο ξενοδοχείο. | *Κοιμάμαι* con «nosotros»: *κοιμόμαστε*.
+# 0
+H | Ο Νίκος σηκώνετ___ στις οχτώ. (falta el final: se oye «e») | αι | «Se levanta»: *-εται*, con *αι*.
+H | Εσείς μένετ___ εδώ; (falta el final: se oye «e») | ε | Con «ustedes», *-ετε*, con *ε*.

@@ -417,6 +417,8 @@ def main():
                 raise SystemExit("semana %d: el ejemplo de «%s» (vocab/mais.py) usa gramática posterior: %s" % (wk["week"], v[0], v[2]))
         if wk["week"] in MAIS:
             wk["mas"] = [list(v) for v in MAIS[wk["week"]]]
+    import palabras_leer
+    palabras_leer.poner(weeks, "pt", lambda s, w: rasgos_banco.grammar(s))
 
     course = {
         "title": "Rumo C1",
