@@ -115,24 +115,67 @@
       return n;
     };
   }
+  /* «Kauf Brot!», «Schreib mir», «Warte!», «Nehmen Sie den Bus»: at the beginning of what is said,
+     the verb without its person (the table of verbs is below). */
+  var ORDENES = null;
+  function ordenes() {
+    if (ORDENES) return ORDENES;
+    ORDENES = Object.create(null);
+    Object.keys(CONJ).forEach(function (inf) {
+      if (/^(?:können|müssen|wollen|sollen|dürfen|mögen|werden|wissen|haben|sein|kosten|regnen|schneien|passieren|gehören|dauern|gefallen)$/.test(inf)) return;
+      var ra = inf.replace(/e?n$/, ""), er = CONJ[inf].p[3], t = er.replace(/t$/, "");
+      // nimm, lies, iss, gib: the change of e to i stays; fahr, schlaf: the one of a to ä does not
+      if (/^[^aeiouäöü]*(?:e|ge|ver.*e|emp.*e)/.test(ra) && /i/.test(t) && !/i/.test(ra)) { ORDENES[/tt$/.test(er) ? t : t] = 1; return; }
+      ORDENES[ra + "e"] = 2;
+      if (!/[td]$|[^aeiourlhmn][mn]$|[^aeiou]el$/.test(ra)) ORDENES[ra] = 1;
+    });
+    "hilf iss lies nimm gib sieh sprich triff wirf vergiss versprich empfiehl bieg steig sei sag hab frag".split(" ").forEach(function (x) { ORDENES[x] = 1; });
+    return ORDENES;
+  }
+  function befehle(text, tk) {
+    var n = 0, O = ordenes();
+    tk.forEach(function (t, i) {
+      if (!t.w) return;
+      var p = tk[i - 1], nx = tk[i + 1], abre = t.start || !p || (p.p && !t.cap) || (/^(?:und|bitte|dann|also|oder|aber|danach|zuerst|erst|dort|hier|da)$/.test(p.w || "") && !t.cap);
+      if (!abre) return;
+      for (var k = i; k < tk.length && !(tk[k].p && /[.!?]/.test(tk[k].p)); k++);
+      if (tk[k] && tk[k].p === "?") return;
+      if (nx && nx.o === "Sie" ? INF[t.w] : O[t.w] === 1 && !(nx && /^(?:ich|er|sie|es)$/.test(nx.w || "")) || O[t.w] === 2 && t.start && !(nx && /^(?:ich|sie|er|es)$/.test(nx.w || ""))) n++;
+    });
+    return n;
+  }
+  // «eine blaue Jacke», «rote Schuhe», «ein schönes, altes Haus»
+  var DELANTE = /^(?:der|die|das|den|dem|des|(?:ein|kein|mein|dein|sein|ihr|unser|eur|dies|jed|welch|all)(?:e|en|em|er|es)?|euer|zwei|drei|vier|fünf|sechs|viele|einige|mehrere|im|am|zum|zur|beim|vom|ins|ans|mit|ohne|für)$/;
+  var COLOR = /^(?:rot|blau|grün|gelb|weiß|schwarz|braun|grau|groß|klein|alt|neu|schön|gut|warm|kalt|lang|kurz|frisch|nett|teur|günstig|billig|bequem|hell|dunkl|modern|toll|leicht|schwer|jung|dick|dünn|breit|eng|rund|weich|lecker|süß|heiß|deutsch|spanisch|italienisch|argentinisch|bunt|elegant|gemütlich|ruhig|freundlich|interessant|wichtig|hoh|link|recht|ganz|einfach|praktisch|gestreift)(?:e|en|er|es|em)$/;
+  function adjetivos(text, tk) {
+    var n = 0, antes = -9;
+    tk.forEach(function (t, i) {
+      if (!t.w || t.cap && !t.start || !/(?:e|en|er|es|em)$/.test(t.w) || t.w.length < 4 || (DELANTE.test(t.w)) || V[t.w] && !COLOR.test(t.w)) return;
+      var j = i + 1; while (tk[j] && (tk[j].p === "," || (tk[j].w && !tk[j].cap && (tk[j].w === "und" || COLOR.test(tk[j].w))))) j++;
+      if (!tk[j] || !tk[j].cap || /^(?:Sie|Ihnen|Ihr\p{L}*)$/u.test(tk[j].o)) return;
+      var p = tk[i - 1] && tk[i - 1].w || "";
+      if (COLOR.test(t.w) || (j === i + 1 && (DELANTE.test(p) || antes === i - 1) && !/^(?:oder|über|unter|unser\p{L}*|euer|aber|wieder|immer|gestern|gegen|neben|zwischen|sieben|hinter)$/u.test(t.w))) { n++; antes = i; }
+    });
+    return n;
+  }
   var RASGOS = {
-    gruss: /(?<!\p{L})(?:hallo|guten (?:tag|morgen|abend)|tschüss|auf wiedersehen|bis (?:bald|morgen)|gute nacht)(?!\p{L})/giu,
+    gruss: /(?<!\p{L})(?:hallo|hi|hey|guten (?:tag|morgen|abend)|tschüss?|auf wieder(?:sehen|hören)|bis (?:bald|morgen|später|dann|gleich|heute|\p{L}+tag|zum \p{L}+)|gute nacht|(?:viele|liebe|schöne|herzliche|beste) grüße|lieber?(?= \p{L}+[,!])|mach's gut)(?!\p{L})/giu,
     ich: /(?<!\p{L})ich(?!\p{L})/giu, frage: /\?/g,
     artikel: /(?<!\p{L})(?:der|die|das|ein|eine|einen)(?!\p{L})/giu, kein: /(?<!\p{L})kein(?:e|en)?(?!\p{L})/giu,
     haben: /(?<!\p{L})(?:habe|hast|hat|haben|habt)(?!\p{L})/giu, akk: /(?<!\p{L})(?:einen|keinen|den|meinen|deinen|seinen|ihren|unseren)(?!\p{L})/giu,
     zahl: /(?<!\p{L})(?:zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|\p{L}*zehn|\p{L}*zig|hundert)(?!\p{L})/giu,
     uhr: /(?<!\p{L})um (?:halb |viertel (?:vor|nach) )?(?:\p{L}+|\d+)(?: uhr)?/giu,
-    modal: /(?<!\p{L})(?:kann|kannst|können|könnt|muss|musst|müssen|müsst|will|willst|wollen|wollt|darf|darfst|dürfen|soll|sollst|sollen|möchte|möchtest|möchten)(?!\p{L})/giu,
+    modal: /(?<!\p{L})(?:kann|kannst|können|könnt|muss|musst|müssen|müsst|will|willst|wollen|wollt|darf|darfst|dürfen|dürft|soll|sollst|sollen|möchte|möchtest|möchten)(?!\p{L})/giu,
     trennbar: /(?<!\p{L})(?:auf|an|ein|ab|mit|aus|vor|zu|fern|zurück|vorbei|um)(?=\s*(?:[.!?,;]|und(?!\p{L})|$))/gimu,
-    befehl: /(?<!\p{L})(?:nimm|geh|steig|fahr|komm|warte|frag|ruf|lauf|bieg|nehmen sie|gehen sie|steigen sie|fahren sie)(?!\p{L})/giu,
+    befehl: befehle,
     weg: /(?<!\p{L})(?:links|rechts|geradeaus|zu fuß|an der ecke|an der ampel)(?!\p{L})/giu,
     poss: /(?<!\p{L})(?:mein|dein|sein|ihr|unser|euer|eur)(?:e|en|em|er|es)?(?=\s+\p{L})/giu,
     perfekt: perfekt(false), perfektSein: perfekt(true),
     dativ: /(?<!\p{L})(?:mir|dir|ihm|ihr|ihnen|uns|euch|dem|einem|einer|meinem|meiner|deinem|deiner|ihrem|ihrer|seinem|seiner|den|zum|zur|beim|vom)(?!\p{L})/giu,
     wohin: /(?<!\p{L})(?:ins|ans|aufs|(?:in|an|auf|unter|über|neben|hinter|vor) (?:den|die|das|einen|eine))(?!\p{L})/giu,
     wo: /(?<!\p{L})(?:im|am|(?:in|an|auf|unter|über|neben|hinter|vor) (?:dem|der|einem|einer))(?!\p{L})/giu,
-    adj: /(?<!\p{L})(?:der|die|das|den|dem|ein|eine|einen|einem|einer|kein|keine|keinen|mein|meine|meinen) \p{Ll}{2,}(?:e|en|er|es|em) \p{Lu}/gu,
-    komparativ: /(?<!\p{L})(?:\p{Ll}{3,}er als|am \p{Ll}+sten|besser|lieber|mehr|höher|wärmer|kälter|länger|größer|billiger|leerer|schöner|heißer|älter|jünger)(?!\p{L})/gu,
+    adj: adjetivos,
+    komparativ: /(?<!\p{L})(?:\p{Ll}{3,}er als|[Aa]m (?:\p{Ll}+sten|größten)|(?:schneller|langsamer|teurer|kleiner|ruhiger|lauter|gemütlicher|günstiger|moderner|heller|dunkler|interessanter|wichtiger|netter|praktischer|bequemer|gesünder|frischer|leichter|schwerer|stärker|näher|früher|später|öfter|weniger|kürzer|breiter|einfacher|schlechter|freundlicher)(?! \p{Lu})|besser|lieber|mehr|höher|wärmer|kälter|länger|größer|billiger|leerer|schöner|heißer|älter|jünger)(?!\p{L})/gu,
     krank: /(?<!\p{L})(?:fieber|hals|kopf|bauch|rücken|husten|arzt|ärztin|tabletten?|\p{L}*schmerzen|krank|gesund|erkältet|erkältung|wehgetan|weh)(?!\p{L})/giu,
     neben: /(?<!\p{L})(?:weil|dass|wenn|obwohl|damit|ob|bevor|nachdem)(?!\p{L})/giu,
     sie: /(?<!\p{L})(?:Sie|Ihnen|Ihr|Ihre|Ihren|Ihrem|Ihrer)(?!\p{L})/gu,
@@ -140,7 +183,7 @@
     praet: /(?<!\p{L})(?:war|waren|hatte|hatten|konnte|konnten|musste|mussten|wollte|wollten|durfte|durften|ging|gingen|kam|kamen|sah|sahen|gab|gaben|nahm|nahmen|fand|fanden|blieb|blieben|lief|liefen|fuhr|fuhren|schrieb|sprach|trank|saß|saßen|stand|standen|wusste|dachte|brachte|rief|schlief|aß|las|\p{Ll}{3,}(?:te|ten))(?!\p{L})/gu,
     als: /(?<!\p{L})als (?:ich|er|sie|wir|es|mein|meine|der|die|das)(?!\p{L})/giu,
     verbprep: /(?<!\p{L})(?:warte\p{Ll}*|gewartet|freu\p{Ll}*|gefreut|ärger\p{Ll}*|geärgert|interessier\p{Ll}*|erinner\p{Ll}*|träum\p{Ll}*|denk\p{Ll}*|gedacht|sorgen|sprech\p{Ll}*|achte\p{Ll}*|worauf|darauf|darüber|daran|dafür|wofür|worüber)(?!\p{L})/giu,
-    futur: /(?<!\p{L})(?:werde|wirst|wird|werden|werdet)(?!\p{L})/giu, zu: /(?<!\p{L})zu \p{Ll}+(?:en|n)(?!\p{L})/gu,
+    futur: /(?<!\p{L})(?:werde|wirst|wird|werden|werdet)(?!\p{L})/giu, zu: /(?<!\p{L})(?:zu \p{Ll}+(?:en|n)|(?:auf|an|ein|ab|mit|aus|vor|zu|fern|zurück|vorbei|um|weg|los|her|hin|nach|teil|statt|kennen)zu\p{Ll}{2,}(?:en|n))(?!\p{L})/gu,
     relativ: /, (?:(?:in|mit|von|auf|für|an|bei|zu|aus) )?(?:der|die|das|den|dem|denen|dessen|deren) \p{L}/gu,
     konj: /(?<!\p{L})(?:würde|würdest|würden|würdet|wäre|wärst|wären|hätte|hättest|hätten|könnte|könntest|könnten|müsste|müsstest|solltest|sollten|dürfte)(?!\p{L})/giu,
     genitiv: /(?<!\p{L})(?:wegen|trotz|während) (?:des|der|eines|einer|meines|meiner|\p{L}+)(?!\p{L})/giu
@@ -180,7 +223,7 @@
   var CONJ = Object.create(null), V = Object.create(null), INF = Object.create(null), PARTS = Object.create(null), SEPF = Object.create(null);
   function forma(f, inf, p, t) { var e = V[f] || (V[f] = { inf: inf, p: "", t: t }); if (e.p.indexOf(p) < 0) e.p += p; }
   function verbo(inf, er, pr, pa, aux) {
-    var ra = inf.replace(/e?n$/, ""), ich = /[^aeiou]el$/.test(ra) ? ra.replace(/el$/, "le") : ra + "e", ihr = ra + (/[td]$|[^aeiourlh][mn]$/.test(ra) ? "et" : "t");
+    var ra = inf.replace(/e?n$/, ""), ich = /[^aeiou]el$/.test(ra) ? ra.replace(/el$/, "le") : ra + "e", ihr = ra + (/[td]$|[^aeiourlhmn][mn]$/.test(ra) ? "et" : "t");
     er = er || ihr;
     var du = /(?:ß|s|z)t$/.test(er) ? er : /et$/.test(er) ? er.replace(/t$/, "st") : /^(?:hält|erhält|rät|tritt|gilt)$/.test(er) ? er + "st" : er.replace(/d?t$/, function (z) { return (z === "dt" ? "d" : "") + "st"; });
     pr = pr || ihr + "e";
@@ -191,7 +234,7 @@
   }
   STARK.split("|").forEach(function (l) { var p = l.split(" "); verbo(p[0], p[1], p[2], p[3], p[4]); });
   SCHWACH.split(" ").forEach(function (l) {
-    var p = l.split(":"), ra = p[0].replace(/e?n$/, ""), t = ra + (/[td]$|[^aeiourlh][mn]$/.test(ra) ? "et" : "t");
+    var p = l.split(":"), ra = p[0].replace(/e?n$/, ""), t = ra + (/[td]$|[^aeiourlhmn][mn]$/.test(ra) ? "et" : "t");
     verbo(p[0], null, null, (/ieren$|^(?:be|ver|er|ent|zer|ge|über|unter|wiederh|umarm)/.test(p[0]) && !/^(?:reden|erben)$/.test(p[0]) ? "" : "ge") + t, p[1]);
   });
   // los que no siguen a nadie
